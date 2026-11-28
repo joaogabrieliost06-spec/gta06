@@ -1,0 +1,523 @@
+{
+ "segments": [
+  {
+   "start": 2.76,
+   "end": 3.52,
+   "text": "moleque tentando",
+   "words": [
+    {
+     "word": "moleque",
+     "start": 2.76,
+     "end": 3.16
+    },
+    {
+     "word": "tentando",
+     "start": 3.16,
+     "end": 3.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.56,
+   "end": 4.65,
+   "text": "enfiar a cabeça",
+   "words": [
+    {
+     "word": "enfiar",
+     "start": 3.56,
+     "end": 3.76
+    },
+    {
+     "word": "a",
+     "start": 3.76,
+     "end": 3.94
+    },
+    {
+     "word": "cabeça",
+     "start": 3.94,
+     "end": 4.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.75,
+   "end": 10.42,
+   "text": "mergulha",
+   "words": [
+    {
+     "word": "mergulha",
+     "start": 9.75,
+     "end": 10.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.62,
+   "end": 12.51,
+   "text": "mergulha",
+   "words": [
+    {
+     "word": "mergulha",
+     "start": 11.62,
+     "end": 12.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.61,
+   "end": 14.88,
+   "text": "ah meu Deus, bugou",
+   "words": [
+    {
+     "word": "ah",
+     "start": 13.61,
+     "end": 13.83
+    },
+    {
+     "word": "meu",
+     "start": 13.83,
+     "end": 14.07
+    },
+    {
+     "word": "Deus,",
+     "start": 14.07,
+     "end": 14.25
+    },
+    {
+     "word": "bugou",
+     "start": 14.41,
+     "end": 14.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.34,
+   "end": 31.9,
+   "text": "para de enfiar",
+   "words": [
+    {
+     "word": "para",
+     "start": 31.34,
+     "end": 31.54
+    },
+    {
+     "word": "de",
+     "start": 31.54,
+     "end": 31.7
+    },
+    {
+     "word": "enfiar",
+     "start": 31.7,
+     "end": 31.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.94,
+   "end": 32.96,
+   "text": "a cabeça para baixo",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.94,
+     "end": 32.06
+    },
+    {
+     "word": "cabeça",
+     "start": 32.06,
+     "end": 32.32
+    },
+    {
+     "word": "para",
+     "start": 32.32,
+     "end": 32.48
+    },
+    {
+     "word": "baixo",
+     "start": 32.48,
+     "end": 32.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.0,
+   "end": 34.07,
+   "text": "nada para reto",
+   "words": [
+    {
+     "word": "nada",
+     "start": 33.0,
+     "end": 33.14
+    },
+    {
+     "word": "para",
+     "start": 33.14,
+     "end": 33.36
+    },
+    {
+     "word": "reto",
+     "start": 33.36,
+     "end": 34.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.46,
+   "end": 34.95,
+   "text": "por que você está",
+   "words": [
+    {
+     "word": "por",
+     "start": 34.46,
+     "end": 34.64
+    },
+    {
+     "word": "que",
+     "start": 34.64,
+     "end": 34.74
+    },
+    {
+     "word": "você",
+     "start": 34.74,
+     "end": 34.9
+    },
+    {
+     "word": "está",
+     "start": 34.9,
+     "end": 34.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.96,
+   "end": 35.76,
+   "text": "nadando para baixo",
+   "words": [
+    {
+     "word": "nadando",
+     "start": 34.96,
+     "end": 35.24
+    },
+    {
+     "word": "para",
+     "start": 35.24,
+     "end": 35.4
+    },
+    {
+     "word": "baixo",
+     "start": 35.4,
+     "end": 35.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.8,
+   "end": 36.26,
+   "text": "não estou segurando",
+   "words": [
+    {
+     "word": "não",
+     "start": 35.8,
+     "end": 35.86
+    },
+    {
+     "word": "estou",
+     "start": 35.86,
+     "end": 35.92
+    },
+    {
+     "word": "segurando",
+     "start": 35.92,
+     "end": 36.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.3,
+   "end": 37.26,
+   "text": "nada de mergulhar",
+   "words": [
+    {
+     "word": "nada",
+     "start": 36.3,
+     "end": 36.52
+    },
+    {
+     "word": "de",
+     "start": 36.52,
+     "end": 36.66
+    },
+    {
+     "word": "mergulhar",
+     "start": 36.66,
+     "end": 37.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.3,
+   "end": 38.52,
+   "text": "olha como é",
+   "words": [
+    {
+     "word": "olha",
+     "start": 37.3,
+     "end": 37.84
+    },
+    {
+     "word": "como",
+     "start": 38.28,
+     "end": 38.46
+    },
+    {
+     "word": "é",
+     "start": 38.46,
+     "end": 38.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.56,
+   "end": 39.16,
+   "text": "que ele está",
+   "words": [
+    {
+     "word": "que",
+     "start": 38.56,
+     "end": 38.58
+    },
+    {
+     "word": "ele",
+     "start": 38.58,
+     "end": 38.64
+    },
+    {
+     "word": "está",
+     "start": 38.64,
+     "end": 39.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.81,
+   "end": 52.41,
+   "text": "olha",
+   "words": [
+    {
+     "word": "olha",
+     "start": 51.81,
+     "end": 52.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.56,
+   "end": 57.69,
+   "text": "porra é essa",
+   "words": [
+    {
+     "word": "porra",
+     "start": 56.56,
+     "end": 57.12
+    },
+    {
+     "word": "é",
+     "start": 57.12,
+     "end": 57.28
+    },
+    {
+     "word": "essa",
+     "start": 57.28,
+     "end": 57.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.25,
+   "end": 63.34,
+   "text": "mano, que, mano, meu",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 61.25,
+     "end": 61.55
+    },
+    {
+     "word": "que,",
+     "start": 61.97,
+     "end": 62.05
+    },
+    {
+     "word": "mano,",
+     "start": 62.31,
+     "end": 62.73
+    },
+    {
+     "word": "meu",
+     "start": 62.97,
+     "end": 63.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.99,
+   "end": 70.88,
+   "text": "Deus do inferno",
+   "words": [
+    {
+     "word": "Deus",
+     "start": 69.99,
+     "end": 70.15
+    },
+    {
+     "word": "do",
+     "start": 70.15,
+     "end": 70.27
+    },
+    {
+     "word": "inferno",
+     "start": 70.27,
+     "end": 70.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.3,
+   "end": 73.9,
+   "text": "olha",
+   "words": [
+    {
+     "word": "olha",
+     "start": 73.3,
+     "end": 73.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.83,
+   "end": 75.63,
+   "text": "um monte de porta",
+   "words": [
+    {
+     "word": "um",
+     "start": 74.83,
+     "end": 74.89
+    },
+    {
+     "word": "monte",
+     "start": 74.89,
+     "end": 75.03
+    },
+    {
+     "word": "de",
+     "start": 75.03,
+     "end": 75.23
+    },
+    {
+     "word": "porta",
+     "start": 75.23,
+     "end": 75.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.67,
+   "end": 76.27,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 75.67,
+     "end": 76.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.63,
+   "end": 79.32,
+   "text": "que isso, bicho",
+   "words": [
+    {
+     "word": "que",
+     "start": 77.63,
+     "end": 77.77
+    },
+    {
+     "word": "isso,",
+     "start": 77.77,
+     "end": 78.51
+    },
+    {
+     "word": "bicho",
+     "start": 78.77,
+     "end": 79.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.01,
+   "end": 81.5,
+   "text": "será que isso é um sonho, velho?",
+   "words": [
+    {
+     "word": "será",
+     "start": 80.01,
+     "end": 80.17
+    },
+    {
+     "word": "que",
+     "start": 80.17,
+     "end": 80.27
+    },
+    {
+     "word": "isso",
+     "start": 80.27,
+     "end": 80.35
+    },
+    {
+     "word": "é",
+     "start": 80.35,
+     "end": 80.4
+    },
+    {
+     "word": "um",
+     "start": 80.4,
+     "end": 80.49
+    },
+    {
+     "word": "sonho,",
+     "start": 80.49,
+     "end": 80.91
+    },
+    {
+     "word": "velho?",
+     "start": 80.97,
+     "end": 81.5
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
