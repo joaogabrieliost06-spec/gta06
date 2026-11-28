@@ -1,0 +1,354 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 0.73,
+   "text": "Bom, vamos fazer",
+   "words": [
+    {
+     "word": "Bom,",
+     "start": 0.11,
+     "end": 0.35
+    },
+    {
+     "word": "vamos",
+     "start": 0.45,
+     "end": 0.55
+    },
+    {
+     "word": "fazer",
+     "start": 0.55,
+     "end": 0.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.77,
+   "end": 2.69,
+   "text": "a missão do Randy",
+   "words": [
+    {
+     "word": "a",
+     "start": 0.77,
+     "end": 0.87
+    },
+    {
+     "word": "missão",
+     "start": 0.87,
+     "end": 1.11
+    },
+    {
+     "word": "do",
+     "start": 1.11,
+     "end": 1.35
+    },
+    {
+     "word": "Randy",
+     "start": 1.35,
+     "end": 2.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.73,
+   "end": 3.43,
+   "text": "ver se o helicóptero",
+   "words": [
+    {
+     "word": "ver",
+     "start": 2.73,
+     "end": 2.81
+    },
+    {
+     "word": "se",
+     "start": 2.81,
+     "end": 2.93
+    },
+    {
+     "word": "o",
+     "start": 2.93,
+     "end": 2.99
+    },
+    {
+     "word": "helicóptero",
+     "start": 2.99,
+     "end": 3.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.47,
+   "end": 4.38,
+   "text": "volta. Vamos",
+   "words": [
+    {
+     "word": "volta.",
+     "start": 3.47,
+     "end": 3.71
+    },
+    {
+     "word": "Vamos",
+     "start": 3.71,
+     "end": 4.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.35,
+   "end": 6.81,
+   "text": "fazer a missão",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 6.35,
+     "end": 6.55
+    },
+    {
+     "word": "a",
+     "start": 6.55,
+     "end": 6.63
+    },
+    {
+     "word": "missão",
+     "start": 6.63,
+     "end": 6.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.85,
+   "end": 8.08,
+   "text": "do Randy. Que",
+   "words": [
+    {
+     "word": "do",
+     "start": 6.85,
+     "end": 6.95
+    },
+    {
+     "word": "Randy.",
+     "start": 6.95,
+     "end": 7.29
+    },
+    {
+     "word": "Que",
+     "start": 7.29,
+     "end": 8.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.37,
+   "end": 12.48,
+   "text": "isso, viado",
+   "words": [
+    {
+     "word": "isso,",
+     "start": 11.37,
+     "end": 11.65
+    },
+    {
+     "word": "viado",
+     "start": 11.85,
+     "end": 12.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.77,
+   "end": 13.65,
+   "text": "Moleque, eu acabei",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 12.77,
+     "end": 13.33
+    },
+    {
+     "word": "eu",
+     "start": 13.41,
+     "end": 13.46
+    },
+    {
+     "word": "acabei",
+     "start": 13.46,
+     "end": 13.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.69,
+   "end": 15.29,
+   "text": "de descobrir uma parada mó louca, mano",
+   "words": [
+    {
+     "word": "de",
+     "start": 13.69,
+     "end": 13.81
+    },
+    {
+     "word": "descobrir",
+     "start": 13.81,
+     "end": 14.09
+    },
+    {
+     "word": "uma",
+     "start": 14.09,
+     "end": 14.25
+    },
+    {
+     "word": "parada",
+     "start": 14.25,
+     "end": 14.53
+    },
+    {
+     "word": "mó",
+     "start": 14.53,
+     "end": 14.75
+    },
+    {
+     "word": "louca,",
+     "start": 14.75,
+     "end": 15.17
+    },
+    {
+     "word": "mano",
+     "start": 15.17,
+     "end": 15.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.33,
+   "end": 16.21,
+   "text": "Já zerou o jogo",
+   "words": [
+    {
+     "word": "Já",
+     "start": 15.33,
+     "end": 15.53
+    },
+    {
+     "word": "zerou",
+     "start": 15.53,
+     "end": 15.85
+    },
+    {
+     "word": "o",
+     "start": 15.85,
+     "end": 15.97
+    },
+    {
+     "word": "jogo",
+     "start": 15.97,
+     "end": 16.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.25,
+   "end": 16.99,
+   "text": "meu rei. Doideira",
+   "words": [
+    {
+     "word": "meu",
+     "start": 16.25,
+     "end": 16.35
+    },
+    {
+     "word": "rei.",
+     "start": 16.35,
+     "end": 16.55
+    },
+    {
+     "word": "Doideira",
+     "start": 16.55,
+     "end": 16.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.03,
+   "end": 17.94,
+   "text": "mano. Você",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 17.03,
+     "end": 17.17
+    },
+    {
+     "word": "Você",
+     "start": 17.17,
+     "end": 17.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.23,
+   "end": 25.5,
+   "text": "caiu. Você",
+   "words": [
+    {
+     "word": "caiu.",
+     "start": 24.23,
+     "end": 24.79
+    },
+    {
+     "word": "Você",
+     "start": 24.79,
+     "end": 25.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.51,
+   "end": 33.76,
+   "text": "morreu. Isso",
+   "words": [
+    {
+     "word": "morreu.",
+     "start": 32.51,
+     "end": 33.15
+    },
+    {
+     "word": "Isso",
+     "start": 33.15,
+     "end": 33.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.27,
+   "end": 50.5,
+   "text": "é... Quê?",
+   "words": [
+    {
+     "word": "é...",
+     "start": 49.27,
+     "end": 49.63
+    },
+    {
+     "word": "Quê?",
+     "start": 49.75,
+     "end": 50.5
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
