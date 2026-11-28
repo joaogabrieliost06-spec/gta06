@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, helicóptero, gato, cemitério, sobrenatural, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:03:48",
+   "fim": "0:04:45",
+   "titulo": "ACHO QUE EU MATEI UM CACHORRO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:12",
+   "fim": "0:06:15",
+   "titulo": "UFA, ACHOU O HELICÓPTERO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:08:10",
+   "fim": "0:08:50",
+   "titulo": "EU TENTEI, ME ESFORCEI"
+  },
+  {
+   "id": "04",
+   "inicio": "0:09:20",
+   "fim": "0:10:00",
+   "titulo": "COMO É QUE TU FREOU NA CURVA?"
+  },
+  {
+   "id": "05",
+   "inicio": "0:13:22",
+   "fim": "0:14:50",
+   "titulo": "EU NÃO SEI MAIS O QUE FAZER"
+  }
+ ]
+}
