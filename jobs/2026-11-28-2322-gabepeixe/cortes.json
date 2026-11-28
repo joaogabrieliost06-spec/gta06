@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, Dodô, Dodo, pilha, Sprunk, São Paulo, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:02:12",
+   "fim": "0:03:35",
+   "titulo": "NÃO ME PERGUNTA COMO, MAS EU FIZ"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:12",
+   "fim": "0:06:15",
+   "titulo": "TÁ DE SACANAGEM!"
+  },
+  {
+   "id": "03",
+   "inicio": "0:07:08",
+   "fim": "0:07:52",
+   "titulo": "GRANDE DODÔ, EX-ATACANTE DO SÃO PAULO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:10:02",
+   "fim": "0:11:32",
+   "titulo": "AGORA EU ENTENDI COMO FUNCIONA"
+  },
+  {
+   "id": "05",
+   "inicio": "0:14:50",
+   "fim": "0:15:35",
+   "titulo": "VAI CHEGAR VIVO"
+  }
+ ]
+}
