@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, Randy, Sultan, bug, bolsa, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:08:10",
+   "fim": "0:08:55",
+   "titulo": "SÓ DE CARRO QUE A GENTE GANHA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:13:06",
+   "fim": "0:14:35",
+   "titulo": "UM MINUTO E O CARA FAZ UM MILHÃO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:14:34",
+   "fim": "0:15:36",
+   "titulo": "283 MIL, ISSO É LOUCURA"
+  },
+  {
+   "id": "04",
+   "inicio": "0:15:36",
+   "fim": "0:16:55",
+   "titulo": "DESCULPA, BICHINHO"
+  }
+ ]
+}
