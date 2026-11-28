@@ -1,0 +1,880 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.76,
+   "text": "Não, você vem",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "você",
+     "start": 0.24,
+     "end": 0.58
+    },
+    {
+     "word": "vem",
+     "start": 0.58,
+     "end": 0.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.8,
+   "end": 1.47,
+   "text": "pra cá",
+   "words": [
+    {
+     "word": "pra",
+     "start": 0.8,
+     "end": 0.98
+    },
+    {
+     "word": "cá",
+     "start": 0.98,
+     "end": 1.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.7,
+   "end": 4.31,
+   "text": "não, Lucia. Tá",
+   "words": [
+    {
+     "word": "não,",
+     "start": 2.7,
+     "end": 2.92
+    },
+    {
+     "word": "Lucia.",
+     "start": 3.24,
+     "end": 3.52
+    },
+    {
+     "word": "Tá",
+     "start": 3.52,
+     "end": 4.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.68,
+   "end": 9.66,
+   "text": "aqui o aeroporto, vai me fazer ir",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 8.68,
+     "end": 8.86
+    },
+    {
+     "word": "o",
+     "start": 8.86,
+     "end": 8.98
+    },
+    {
+     "word": "aeroporto,",
+     "start": 8.98,
+     "end": 9.14
+    },
+    {
+     "word": "vai",
+     "start": 9.26,
+     "end": 9.31
+    },
+    {
+     "word": "me",
+     "start": 9.31,
+     "end": 9.38
+    },
+    {
+     "word": "fazer",
+     "start": 9.38,
+     "end": 9.58
+    },
+    {
+     "word": "ir",
+     "start": 9.58,
+     "end": 9.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.7,
+   "end": 11.25,
+   "text": "lá buscar ela. Vem",
+   "words": [
+    {
+     "word": "lá",
+     "start": 9.7,
+     "end": 9.74
+    },
+    {
+     "word": "buscar",
+     "start": 9.74,
+     "end": 10.08
+    },
+    {
+     "word": "ela.",
+     "start": 10.08,
+     "end": 10.4
+    },
+    {
+     "word": "Vem",
+     "start": 10.4,
+     "end": 11.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.66,
+   "end": 12.34,
+   "text": "aqui me buscar",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 11.66,
+     "end": 11.84
+    },
+    {
+     "word": "me",
+     "start": 11.84,
+     "end": 11.96
+    },
+    {
+     "word": "buscar",
+     "start": 11.96,
+     "end": 12.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.38,
+   "end": 13.27,
+   "text": "Porra",
+   "words": [
+    {
+     "word": "Porra",
+     "start": 12.38,
+     "end": 13.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.84,
+   "end": 15.03,
+   "text": "eu tô de avião",
+   "words": [
+    {
+     "word": "eu",
+     "start": 13.84,
+     "end": 13.92
+    },
+    {
+     "word": "tô",
+     "start": 13.92,
+     "end": 13.98
+    },
+    {
+     "word": "de",
+     "start": 13.98,
+     "end": 14.12
+    },
+    {
+     "word": "avião",
+     "start": 14.12,
+     "end": 15.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.5,
+   "end": 18.63,
+   "text": "Mano, por quê?",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 17.5,
+     "end": 17.86
+    },
+    {
+     "word": "por",
+     "start": 17.96,
+     "end": 18.08
+    },
+    {
+     "word": "quê?",
+     "start": 18.08,
+     "end": 18.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.36,
+   "end": 22.76,
+   "text": "Mulher do satanás",
+   "words": [
+    {
+     "word": "Mulher",
+     "start": 21.36,
+     "end": 21.72
+    },
+    {
+     "word": "do",
+     "start": 21.72,
+     "end": 21.86
+    },
+    {
+     "word": "satanás",
+     "start": 21.86,
+     "end": 22.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.8,
+   "end": 23.49,
+   "text": "Puta",
+   "words": [
+    {
+     "word": "Puta",
+     "start": 22.8,
+     "end": 23.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.88,
+   "end": 35.69,
+   "text": "bicho. Vai",
+   "words": [
+    {
+     "word": "bicho.",
+     "start": 34.88,
+     "end": 35.08
+    },
+    {
+     "word": "Vai",
+     "start": 35.08,
+     "end": 35.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.89,
+   "end": 38.96,
+   "text": "de avião? Não faz",
+   "words": [
+    {
+     "word": "de",
+     "start": 37.89,
+     "end": 38.01
+    },
+    {
+     "word": "avião?",
+     "start": 38.01,
+     "end": 38.39
+    },
+    {
+     "word": "Não",
+     "start": 38.39,
+     "end": 38.79
+    },
+    {
+     "word": "faz",
+     "start": 38.88,
+     "end": 38.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.0,
+   "end": 39.82,
+   "text": "sentido nenhum, né? Ela tá aqui",
+   "words": [
+    {
+     "word": "sentido",
+     "start": 39.0,
+     "end": 39.14
+    },
+    {
+     "word": "nenhum,",
+     "start": 39.14,
+     "end": 39.42
+    },
+    {
+     "word": "né?",
+     "start": 39.52,
+     "end": 39.57
+    },
+    {
+     "word": "Ela",
+     "start": 39.6,
+     "end": 39.65
+    },
+    {
+     "word": "tá",
+     "start": 39.65,
+     "end": 39.74
+    },
+    {
+     "word": "aqui",
+     "start": 39.74,
+     "end": 39.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.86,
+   "end": 40.38,
+   "text": "do lado. Como",
+   "words": [
+    {
+     "word": "do",
+     "start": 39.86,
+     "end": 39.98
+    },
+    {
+     "word": "lado.",
+     "start": 39.98,
+     "end": 40.2
+    },
+    {
+     "word": "Como",
+     "start": 40.2,
+     "end": 40.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.42,
+   "end": 41.18,
+   "text": "é que eu vou de avião?",
+   "words": [
+    {
+     "word": "é",
+     "start": 40.42,
+     "end": 40.52
+    },
+    {
+     "word": "que",
+     "start": 40.52,
+     "end": 40.67
+    },
+    {
+     "word": "eu",
+     "start": 40.67,
+     "end": 40.72
+    },
+    {
+     "word": "vou",
+     "start": 40.72,
+     "end": 40.77
+    },
+    {
+     "word": "de",
+     "start": 40.77,
+     "end": 40.82
+    },
+    {
+     "word": "avião?",
+     "start": 40.82,
+     "end": 41.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.22,
+   "end": 41.98,
+   "text": "Ela literalmente",
+   "words": [
+    {
+     "word": "Ela",
+     "start": 41.22,
+     "end": 41.48
+    },
+    {
+     "word": "literalmente",
+     "start": 41.48,
+     "end": 41.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.02,
+   "end": 42.56,
+   "text": "Caralho, nossa",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 42.02,
+     "end": 42.4
+    },
+    {
+     "word": "nossa",
+     "start": 42.44,
+     "end": 42.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.6,
+   "end": 43.83,
+   "text": "Lamborghini. Dá",
+   "words": [
+    {
+     "word": "Lamborghini.",
+     "start": 42.6,
+     "end": 43.18
+    },
+    {
+     "word": "Dá",
+     "start": 43.18,
+     "end": 43.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.7,
+   "end": 47.66,
+   "text": "vontade de ir a pé",
+   "words": [
+    {
+     "word": "vontade",
+     "start": 46.7,
+     "end": 46.96
+    },
+    {
+     "word": "de",
+     "start": 46.96,
+     "end": 47.22
+    },
+    {
+     "word": "ir",
+     "start": 47.22,
+     "end": 47.36
+    },
+    {
+     "word": "a",
+     "start": 47.36,
+     "end": 47.46
+    },
+    {
+     "word": "pé",
+     "start": 47.46,
+     "end": 47.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.7,
+   "end": 48.51,
+   "text": "Pô",
+   "words": [
+    {
+     "word": "Pô",
+     "start": 47.7,
+     "end": 48.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.95,
+   "end": 52.41,
+   "text": "é mal, meu rei",
+   "words": [
+    {
+     "word": "é",
+     "start": 51.95,
+     "end": 52.05
+    },
+    {
+     "word": "mal,",
+     "start": 52.05,
+     "end": 52.15
+    },
+    {
+     "word": "meu",
+     "start": 52.23,
+     "end": 52.33
+    },
+    {
+     "word": "rei",
+     "start": 52.33,
+     "end": 52.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.45,
+   "end": 53.59,
+   "text": "Aconteceu um acidente aqui. Eu",
+   "words": [
+    {
+     "word": "Aconteceu",
+     "start": 52.45,
+     "end": 52.87
+    },
+    {
+     "word": "um",
+     "start": 52.87,
+     "end": 52.95
+    },
+    {
+     "word": "acidente",
+     "start": 52.95,
+     "end": 53.31
+    },
+    {
+     "word": "aqui.",
+     "start": 53.31,
+     "end": 53.53
+    },
+    {
+     "word": "Eu",
+     "start": 53.53,
+     "end": 53.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.63,
+   "end": 54.13,
+   "text": "preciso pegar teu",
+   "words": [
+    {
+     "word": "preciso",
+     "start": 53.63,
+     "end": 53.77
+    },
+    {
+     "word": "pegar",
+     "start": 53.77,
+     "end": 54.01
+    },
+    {
+     "word": "teu",
+     "start": 54.01,
+     "end": 54.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.17,
+   "end": 55.08,
+   "text": "carro. Ela",
+   "words": [
+    {
+     "word": "carro.",
+     "start": 54.17,
+     "end": 54.53
+    },
+    {
+     "word": "Ela",
+     "start": 54.53,
+     "end": 55.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.24,
+   "end": 58.94,
+   "text": "tá fazendo compra",
+   "words": [
+    {
+     "word": "tá",
+     "start": 58.24,
+     "end": 58.36
+    },
+    {
+     "word": "fazendo",
+     "start": 58.36,
+     "end": 58.6
+    },
+    {
+     "word": "compra",
+     "start": 58.6,
+     "end": 58.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.98,
+   "end": 59.82,
+   "text": "nesse shopping, né?",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 58.98,
+     "end": 59.16
+    },
+    {
+     "word": "shopping,",
+     "start": 59.16,
+     "end": 59.48
+    },
+    {
+     "word": "né?",
+     "start": 59.52,
+     "end": 59.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.86,
+   "end": 60.46,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 59.86,
+     "end": 60.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.99,
+   "end": 65.6,
+   "text": "faz sentido eu ir",
+   "words": [
+    {
+     "word": "faz",
+     "start": 64.99,
+     "end": 65.17
+    },
+    {
+     "word": "sentido",
+     "start": 65.17,
+     "end": 65.43
+    },
+    {
+     "word": "eu",
+     "start": 65.43,
+     "end": 65.55
+    },
+    {
+     "word": "ir",
+     "start": 65.55,
+     "end": 65.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.59,
+   "end": 66.25,
+   "text": "buscá-la de avião",
+   "words": [
+    {
+     "word": "buscá-la",
+     "start": 65.59,
+     "end": 65.93
+    },
+    {
+     "word": "de",
+     "start": 65.93,
+     "end": 66.03
+    },
+    {
+     "word": "avião",
+     "start": 66.03,
+     "end": 66.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.29,
+   "end": 66.95,
+   "text": "galera. Ela tá aqui",
+   "words": [
+    {
+     "word": "galera.",
+     "start": 66.29,
+     "end": 66.43
+    },
+    {
+     "word": "Ela",
+     "start": 66.43,
+     "end": 66.63
+    },
+    {
+     "word": "tá",
+     "start": 66.63,
+     "end": 66.68
+    },
+    {
+     "word": "aqui",
+     "start": 66.68,
+     "end": 66.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.99,
+   "end": 67.95,
+   "text": "ó, ela tá",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 66.99,
+     "end": 67.11
+    },
+    {
+     "word": "ela",
+     "start": 67.11,
+     "end": 67.55
+    },
+    {
+     "word": "tá",
+     "start": 67.83,
+     "end": 67.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.99,
+   "end": 68.91,
+   "text": "num ponto de ônibus",
+   "words": [
+    {
+     "word": "num",
+     "start": 67.99,
+     "end": 68.13
+    },
+    {
+     "word": "ponto",
+     "start": 68.13,
+     "end": 68.41
+    },
+    {
+     "word": "de",
+     "start": 68.41,
+     "end": 68.57
+    },
+    {
+     "word": "ônibus",
+     "start": 68.57,
+     "end": 68.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.95,
+   "end": 69.55,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 68.95,
+     "end": 69.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.9,
+   "end": 85.92,
+   "text": "Puta que o pariu, entra",
+   "words": [
+    {
+     "word": "Puta",
+     "start": 83.9,
+     "end": 84.044
+    },
+    {
+     "word": "que",
+     "start": 84.044,
+     "end": 84.16
+    },
+    {
+     "word": "o",
+     "start": 84.16,
+     "end": 84.32
+    },
+    {
+     "word": "pariu,",
+     "start": 84.32,
+     "end": 85.06
+    },
+    {
+     "word": "entra",
+     "start": 85.46,
+     "end": 85.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.96,
+   "end": 86.93,
+   "text": "no carro",
+   "words": [
+    {
+     "word": "no",
+     "start": 85.96,
+     "end": 86.14
+    },
+    {
+     "word": "carro",
+     "start": 86.14,
+     "end": 86.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.42,
+   "end": 88.41,
+   "text": "mulher burra",
+   "words": [
+    {
+     "word": "mulher",
+     "start": 87.42,
+     "end": 87.72
+    },
+    {
+     "word": "burra",
+     "start": 87.72,
+     "end": 88.41
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
