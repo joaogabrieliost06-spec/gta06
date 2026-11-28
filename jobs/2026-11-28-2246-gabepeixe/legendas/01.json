@@ -1,0 +1,178 @@
+{
+ "segments": [
+  {
+   "start": 21.0,
+   "end": 22.37,
+   "text": "Peguei um chão aqui",
+   "words": [
+    {
+     "word": "Peguei",
+     "start": 21.0,
+     "end": 21.58
+    },
+    {
+     "word": "um",
+     "start": 21.58,
+     "end": 21.66
+    },
+    {
+     "word": "chão",
+     "start": 21.66,
+     "end": 21.9
+    },
+    {
+     "word": "aqui",
+     "start": 21.9,
+     "end": 22.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.0,
+   "end": 30.01,
+   "text": "Peguei chão",
+   "words": [
+    {
+     "word": "Peguei",
+     "start": 29.0,
+     "end": 29.58
+    },
+    {
+     "word": "chão",
+     "start": 29.58,
+     "end": 30.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.41,
+   "end": 36.52,
+   "text": "Duas balas",
+   "words": [
+    {
+     "word": "Duas",
+     "start": 35.41,
+     "end": 35.99
+    },
+    {
+     "word": "balas",
+     "start": 35.99,
+     "end": 36.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.39,
+   "end": 39.72,
+   "text": "Duas balas",
+   "words": [
+    {
+     "word": "Duas",
+     "start": 38.39,
+     "end": 38.97
+    },
+    {
+     "word": "balas",
+     "start": 38.97,
+     "end": 39.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.93,
+   "end": 40.79,
+   "text": "Acho que eu matei",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 39.93,
+     "end": 40.39
+    },
+    {
+     "word": "que",
+     "start": 40.39,
+     "end": 40.53
+    },
+    {
+     "word": "eu",
+     "start": 40.53,
+     "end": 40.58
+    },
+    {
+     "word": "matei",
+     "start": 40.58,
+     "end": 40.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.83,
+   "end": 42.06,
+   "text": "um cachorro viado",
+   "words": [
+    {
+     "word": "um",
+     "start": 40.83,
+     "end": 40.89
+    },
+    {
+     "word": "cachorro",
+     "start": 40.89,
+     "end": 41.37
+    },
+    {
+     "word": "viado",
+     "start": 41.37,
+     "end": 42.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.16,
+   "end": 55.18,
+   "text": "Que porra é essa",
+   "words": [
+    {
+     "word": "Que",
+     "start": 54.16,
+     "end": 54.44
+    },
+    {
+     "word": "porra",
+     "start": 54.44,
+     "end": 54.9
+    },
+    {
+     "word": "é",
+     "start": 54.9,
+     "end": 55.04
+    },
+    {
+     "word": "essa",
+     "start": 55.04,
+     "end": 55.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.22,
+   "end": 55.89,
+   "text": "viado?",
+   "words": [
+    {
+     "word": "viado?",
+     "start": 55.22,
+     "end": 55.89
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
