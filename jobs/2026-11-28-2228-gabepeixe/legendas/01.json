@@ -1,0 +1,265 @@
+{
+ "segments": [
+  {
+   "start": 3.12,
+   "end": 4.33,
+   "text": "a noite, pô",
+   "words": [
+    {
+     "word": "a",
+     "start": 3.12,
+     "end": 3.28
+    },
+    {
+     "word": "noite,",
+     "start": 3.28,
+     "end": 3.52
+    },
+    {
+     "word": "pô",
+     "start": 3.62,
+     "end": 4.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.23,
+   "end": 7.25,
+   "text": "vamos fazer limpo",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 6.23,
+     "end": 6.45
+    },
+    {
+     "word": "fazer",
+     "start": 6.45,
+     "end": 6.77
+    },
+    {
+     "word": "limpo",
+     "start": 6.77,
+     "end": 7.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.29,
+   "end": 7.89,
+   "text": "hein",
+   "words": [
+    {
+     "word": "hein",
+     "start": 7.29,
+     "end": 7.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.89,
+   "end": 26.57,
+   "text": "peguei meus 50",
+   "words": [
+    {
+     "word": "peguei",
+     "start": 25.89,
+     "end": 26.21
+    },
+    {
+     "word": "meus",
+     "start": 26.21,
+     "end": 26.33
+    },
+    {
+     "word": "50",
+     "start": 26.33,
+     "end": 26.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.61,
+   "end": 27.46,
+   "text": "de volta",
+   "words": [
+    {
+     "word": "de",
+     "start": 26.61,
+     "end": 26.87
+    },
+    {
+     "word": "volta",
+     "start": 26.87,
+     "end": 27.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.91,
+   "end": 28.73,
+   "text": "não paguei, peguei",
+   "words": [
+    {
+     "word": "não",
+     "start": 27.91,
+     "end": 27.99
+    },
+    {
+     "word": "paguei,",
+     "start": 27.99,
+     "end": 28.47
+    },
+    {
+     "word": "peguei",
+     "start": 28.51,
+     "end": 28.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.77,
+   "end": 32.29,
+   "text": "meus 50, tá aí",
+   "words": [
+    {
+     "word": "meus",
+     "start": 28.77,
+     "end": 28.85
+    },
+    {
+     "word": "50,",
+     "start": 28.85,
+     "end": 29.19
+    },
+    {
+     "word": "tá",
+     "start": 29.62,
+     "end": 31.62
+    },
+    {
+     "word": "aí",
+     "start": 31.62,
+     "end": 32.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.09,
+   "end": 38.99,
+   "text": "e ela tem um roxozão",
+   "words": [
+    {
+     "word": "e",
+     "start": 38.09,
+     "end": 38.19
+    },
+    {
+     "word": "ela",
+     "start": 38.19,
+     "end": 38.27
+    },
+    {
+     "word": "tem",
+     "start": 38.27,
+     "end": 38.45
+    },
+    {
+     "word": "um",
+     "start": 38.45,
+     "end": 38.57
+    },
+    {
+     "word": "roxozão",
+     "start": 38.57,
+     "end": 38.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.03,
+   "end": 39.96,
+   "text": "de narguilé aqui",
+   "words": [
+    {
+     "word": "de",
+     "start": 39.03,
+     "end": 39.15
+    },
+    {
+     "word": "narguilé",
+     "start": 39.15,
+     "end": 39.59
+    },
+    {
+     "word": "aqui",
+     "start": 39.59,
+     "end": 39.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.65,
+   "end": 41.21,
+   "text": "o roxozão",
+   "words": [
+    {
+     "word": "o",
+     "start": 40.65,
+     "end": 40.81
+    },
+    {
+     "word": "roxozão",
+     "start": 40.81,
+     "end": 41.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.25,
+   "end": 42.1,
+   "text": "de narguilé",
+   "words": [
+    {
+     "word": "de",
+     "start": 41.25,
+     "end": 41.35
+    },
+    {
+     "word": "narguilé",
+     "start": 41.35,
+     "end": 42.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.83,
+   "end": 43.8,
+   "text": "fala dele",
+   "words": [
+    {
+     "word": "fala",
+     "start": 42.83,
+     "end": 43.11
+    },
+    {
+     "word": "dele",
+     "start": 43.11,
+     "end": 43.8
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
