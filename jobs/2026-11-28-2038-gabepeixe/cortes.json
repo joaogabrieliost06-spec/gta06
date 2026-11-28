@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, Randy, avião, entrega, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:09:48",
+   "fim": "0:10:30",
+   "titulo": "NÃO FUI EU, FOI O JOGO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:11:38",
+   "fim": "0:12:42",
+   "titulo": "EU SOU MUITO BOM DE AVIÃOZINHO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:13:00",
+   "fim": "0:13:45",
+   "titulo": "GUARDARAM MEU AVIÃO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:20",
+   "fim": "0:17:45",
+   "titulo": "ONDE EU CAÍ, MANO?"
+  }
+ ]
+}
