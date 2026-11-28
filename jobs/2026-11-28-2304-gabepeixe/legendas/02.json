@@ -1,0 +1,874 @@
+{
+ "segments": [
+  {
+   "start": 2.09,
+   "end": 3.0,
+   "text": "É um rato?",
+   "words": [
+    {
+     "word": "É",
+     "start": 2.09,
+     "end": 2.27
+    },
+    {
+     "word": "um",
+     "start": 2.27,
+     "end": 2.35
+    },
+    {
+     "word": "rato?",
+     "start": 2.35,
+     "end": 3.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.13,
+   "end": 10.69,
+   "text": "Será que esse rato",
+   "words": [
+    {
+     "word": "Será",
+     "start": 10.13,
+     "end": 10.25
+    },
+    {
+     "word": "que",
+     "start": 10.25,
+     "end": 10.35
+    },
+    {
+     "word": "esse",
+     "start": 10.35,
+     "end": 10.51
+    },
+    {
+     "word": "rato",
+     "start": 10.51,
+     "end": 10.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.73,
+   "end": 11.37,
+   "text": "eu consigo chamar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 10.73,
+     "end": 10.83
+    },
+    {
+     "word": "consigo",
+     "start": 10.83,
+     "end": 11.09
+    },
+    {
+     "word": "chamar",
+     "start": 11.09,
+     "end": 11.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.41,
+   "end": 12.23,
+   "text": "o gato? Vou botar aqui",
+   "words": [
+    {
+     "word": "o",
+     "start": 11.41,
+     "end": 11.49
+    },
+    {
+     "word": "gato?",
+     "start": 11.49,
+     "end": 11.77
+    },
+    {
+     "word": "Vou",
+     "start": 11.81,
+     "end": 11.91
+    },
+    {
+     "word": "botar",
+     "start": 11.91,
+     "end": 12.15
+    },
+    {
+     "word": "aqui",
+     "start": 12.15,
+     "end": 12.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.27,
+   "end": 12.85,
+   "text": "na frente, vai",
+   "words": [
+    {
+     "word": "na",
+     "start": 12.27,
+     "end": 12.39
+    },
+    {
+     "word": "frente,",
+     "start": 12.39,
+     "end": 12.67
+    },
+    {
+     "word": "vai",
+     "start": 12.77,
+     "end": 12.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.89,
+   "end": 13.62,
+   "text": "saber, né?",
+   "words": [
+    {
+     "word": "saber,",
+     "start": 12.89,
+     "end": 13.19
+    },
+    {
+     "word": "né?",
+     "start": 13.31,
+     "end": 13.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.6,
+   "end": 19.24,
+   "text": "Fazer um ritual",
+   "words": [
+    {
+     "word": "Fazer",
+     "start": 18.6,
+     "end": 18.9
+    },
+    {
+     "word": "um",
+     "start": 18.9,
+     "end": 18.96
+    },
+    {
+     "word": "ritual",
+     "start": 18.96,
+     "end": 19.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.28,
+   "end": 20.07,
+   "text": "aqui, ó",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 19.28,
+     "end": 19.66
+    },
+    {
+     "word": "ó",
+     "start": 19.66,
+     "end": 20.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.36,
+   "end": 24.36,
+   "text": "Vem lá, irmão, não",
+   "words": [
+    {
+     "word": "Vem",
+     "start": 23.36,
+     "end": 23.74
+    },
+    {
+     "word": "lá,",
+     "start": 23.74,
+     "end": 23.88
+    },
+    {
+     "word": "irmão,",
+     "start": 23.98,
+     "end": 24.14
+    },
+    {
+     "word": "não",
+     "start": 24.2,
+     "end": 24.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.4,
+   "end": 25.28,
+   "text": "sei mais o que eu",
+   "words": [
+    {
+     "word": "sei",
+     "start": 24.4,
+     "end": 24.48
+    },
+    {
+     "word": "mais",
+     "start": 24.48,
+     "end": 24.96
+    },
+    {
+     "word": "o",
+     "start": 24.96,
+     "end": 25.08
+    },
+    {
+     "word": "que",
+     "start": 25.08,
+     "end": 25.23
+    },
+    {
+     "word": "eu",
+     "start": 25.23,
+     "end": 25.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.18,
+   "end": 25.97,
+   "text": "faço. Vou",
+   "words": [
+    {
+     "word": "faço.",
+     "start": 25.18,
+     "end": 25.4
+    },
+    {
+     "word": "Vou",
+     "start": 25.4,
+     "end": 25.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.49,
+   "end": 34.05,
+   "text": "botar essa porra",
+   "words": [
+    {
+     "word": "botar",
+     "start": 33.49,
+     "end": 33.61
+    },
+    {
+     "word": "essa",
+     "start": 33.61,
+     "end": 33.77
+    },
+    {
+     "word": "porra",
+     "start": 33.77,
+     "end": 34.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.09,
+   "end": 35.08,
+   "text": "aqui, vai aqui, né?",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 34.09,
+     "end": 34.29
+    },
+    {
+     "word": "vai",
+     "start": 34.35,
+     "end": 34.51
+    },
+    {
+     "word": "aqui,",
+     "start": 34.51,
+     "end": 34.67
+    },
+    {
+     "word": "né?",
+     "start": 34.73,
+     "end": 35.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.33,
+   "end": 39.97,
+   "text": "Ele fica andando",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 39.33,
+     "end": 39.55
+    },
+    {
+     "word": "fica",
+     "start": 39.55,
+     "end": 39.77
+    },
+    {
+     "word": "andando",
+     "start": 39.77,
+     "end": 39.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.01,
+   "end": 40.69,
+   "text": "pra um lado e pro outro",
+   "words": [
+    {
+     "word": "pra",
+     "start": 40.01,
+     "end": 40.17
+    },
+    {
+     "word": "um",
+     "start": 40.17,
+     "end": 40.22
+    },
+    {
+     "word": "lado",
+     "start": 40.22,
+     "end": 40.33
+    },
+    {
+     "word": "e",
+     "start": 40.33,
+     "end": 40.41
+    },
+    {
+     "word": "pro",
+     "start": 40.41,
+     "end": 40.51
+    },
+    {
+     "word": "outro",
+     "start": 40.51,
+     "end": 40.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.73,
+   "end": 41.64,
+   "text": "ó. Ó",
+   "words": [
+    {
+     "word": "ó.",
+     "start": 40.73,
+     "end": 40.93
+    },
+    {
+     "word": "Ó",
+     "start": 40.93,
+     "end": 41.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.7,
+   "end": 50.93,
+   "text": "algo de paranormal",
+   "words": [
+    {
+     "word": "algo",
+     "start": 49.7,
+     "end": 50.0
+    },
+    {
+     "word": "de",
+     "start": 50.0,
+     "end": 50.08
+    },
+    {
+     "word": "paranormal",
+     "start": 50.08,
+     "end": 50.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.0,
+   "end": 51.95,
+   "text": "viado. Se",
+   "words": [
+    {
+     "word": "viado.",
+     "start": 51.0,
+     "end": 51.28
+    },
+    {
+     "word": "Se",
+     "start": 51.28,
+     "end": 51.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.25,
+   "end": 58.81,
+   "text": "bem que eu achei",
+   "words": [
+    {
+     "word": "bem",
+     "start": 58.25,
+     "end": 58.33
+    },
+    {
+     "word": "que",
+     "start": 58.33,
+     "end": 58.47
+    },
+    {
+     "word": "eu",
+     "start": 58.47,
+     "end": 58.57
+    },
+    {
+     "word": "achei",
+     "start": 58.57,
+     "end": 58.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.85,
+   "end": 59.71,
+   "text": "um animal, foi",
+   "words": [
+    {
+     "word": "um",
+     "start": 58.85,
+     "end": 59.11
+    },
+    {
+     "word": "animal,",
+     "start": 59.11,
+     "end": 59.49
+    },
+    {
+     "word": "foi",
+     "start": 59.49,
+     "end": 59.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.75,
+   "end": 60.72,
+   "text": "de dia, né?",
+   "words": [
+    {
+     "word": "de",
+     "start": 59.75,
+     "end": 59.95
+    },
+    {
+     "word": "dia,",
+     "start": 59.95,
+     "end": 60.27
+    },
+    {
+     "word": "né?",
+     "start": 60.35,
+     "end": 60.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.25,
+   "end": 62.27,
+   "text": "Mas eu não sei",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 61.25,
+     "end": 61.57
+    },
+    {
+     "word": "eu",
+     "start": 61.57,
+     "end": 61.71
+    },
+    {
+     "word": "não",
+     "start": 61.71,
+     "end": 61.81
+    },
+    {
+     "word": "sei",
+     "start": 61.81,
+     "end": 62.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.31,
+   "end": 63.09,
+   "text": "mano. É aí",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 62.31,
+     "end": 62.51
+    },
+    {
+     "word": "É",
+     "start": 62.51,
+     "end": 63.01
+    },
+    {
+     "word": "aí",
+     "start": 63.01,
+     "end": 63.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.13,
+   "end": 64.17,
+   "text": "que tá. Eu não",
+   "words": [
+    {
+     "word": "que",
+     "start": 63.13,
+     "end": 63.27
+    },
+    {
+     "word": "tá.",
+     "start": 63.27,
+     "end": 63.41
+    },
+    {
+     "word": "Eu",
+     "start": 63.41,
+     "end": 63.97
+    },
+    {
+     "word": "não",
+     "start": 64.03,
+     "end": 64.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.21,
+   "end": 65.17,
+   "text": "sei, tipo assim, eu",
+   "words": [
+    {
+     "word": "sei,",
+     "start": 64.21,
+     "end": 64.47
+    },
+    {
+     "word": "tipo",
+     "start": 64.57,
+     "end": 64.73
+    },
+    {
+     "word": "assim,",
+     "start": 64.73,
+     "end": 64.93
+    },
+    {
+     "word": "eu",
+     "start": 65.03,
+     "end": 65.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.21,
+   "end": 65.89,
+   "text": "vi que um gato",
+   "words": [
+    {
+     "word": "vi",
+     "start": 65.21,
+     "end": 65.39
+    },
+    {
+     "word": "que",
+     "start": 65.39,
+     "end": 65.53
+    },
+    {
+     "word": "um",
+     "start": 65.53,
+     "end": 65.65
+    },
+    {
+     "word": "gato",
+     "start": 65.65,
+     "end": 65.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.93,
+   "end": 66.74,
+   "text": "sumiu",
+   "words": [
+    {
+     "word": "sumiu",
+     "start": 65.93,
+     "end": 66.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.09,
+   "end": 67.79,
+   "text": "Mas eu não sei",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 67.09,
+     "end": 67.45
+    },
+    {
+     "word": "eu",
+     "start": 67.45,
+     "end": 67.61
+    },
+    {
+     "word": "não",
+     "start": 67.61,
+     "end": 67.67
+    },
+    {
+     "word": "sei",
+     "start": 67.67,
+     "end": 67.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.83,
+   "end": 68.37,
+   "text": "se ele aparece",
+   "words": [
+    {
+     "word": "se",
+     "start": 67.83,
+     "end": 67.95
+    },
+    {
+     "word": "ele",
+     "start": 67.95,
+     "end": 68.07
+    },
+    {
+     "word": "aparece",
+     "start": 68.07,
+     "end": 68.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.41,
+   "end": 69.25,
+   "text": "em outro lugar, esse",
+   "words": [
+    {
+     "word": "em",
+     "start": 68.41,
+     "end": 68.65
+    },
+    {
+     "word": "outro",
+     "start": 68.65,
+     "end": 68.81
+    },
+    {
+     "word": "lugar,",
+     "start": 68.81,
+     "end": 69.07
+    },
+    {
+     "word": "esse",
+     "start": 69.13,
+     "end": 69.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.29,
+   "end": 70.75,
+   "text": "gato. Eu não sei",
+   "words": [
+    {
+     "word": "gato.",
+     "start": 69.29,
+     "end": 69.79
+    },
+    {
+     "word": "Eu",
+     "start": 69.79,
+     "end": 70.37
+    },
+    {
+     "word": "não",
+     "start": 70.49,
+     "end": 70.61
+    },
+    {
+     "word": "sei",
+     "start": 70.61,
+     "end": 70.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.79,
+   "end": 71.87,
+   "text": "se é outro bicho",
+   "words": [
+    {
+     "word": "se",
+     "start": 70.79,
+     "end": 70.95
+    },
+    {
+     "word": "é",
+     "start": 70.95,
+     "end": 71.05
+    },
+    {
+     "word": "outro",
+     "start": 71.05,
+     "end": 71.33
+    },
+    {
+     "word": "bicho",
+     "start": 71.33,
+     "end": 71.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.91,
+   "end": 72.87,
+   "text": "Eu não sei",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 71.91,
+     "end": 72.55
+    },
+    {
+     "word": "não",
+     "start": 72.55,
+     "end": 72.69
+    },
+    {
+     "word": "sei",
+     "start": 72.69,
+     "end": 72.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.91,
+   "end": 73.79,
+   "text": "se tem a ver",
+   "words": [
+    {
+     "word": "se",
+     "start": 72.91,
+     "end": 73.11
+    },
+    {
+     "word": "tem",
+     "start": 73.11,
+     "end": 73.47
+    },
+    {
+     "word": "a",
+     "start": 73.47,
+     "end": 73.65
+    },
+    {
+     "word": "ver",
+     "start": 73.65,
+     "end": 73.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.83,
+   "end": 75.04,
+   "text": "com relação. Atenção",
+   "words": [
+    {
+     "word": "com",
+     "start": 73.83,
+     "end": 74.09
+    },
+    {
+     "word": "relação.",
+     "start": 74.09,
+     "end": 74.37
+    },
+    {
+     "word": "Atenção",
+     "start": 74.37,
+     "end": 75.04
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
