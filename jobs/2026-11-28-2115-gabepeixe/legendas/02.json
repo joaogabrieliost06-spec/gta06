@@ -1,0 +1,295 @@
+{
+ "segments": [
+  {
+   "start": 3.91,
+   "end": 4.8,
+   "text": "já sabe né",
+   "words": [
+    {
+     "word": "já",
+     "start": 3.91,
+     "end": 4.07
+    },
+    {
+     "word": "sabe",
+     "start": 4.07,
+     "end": 4.41
+    },
+    {
+     "word": "né",
+     "start": 4.41,
+     "end": 4.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.61,
+   "end": 7.4,
+   "text": "já sabe",
+   "words": [
+    {
+     "word": "já",
+     "start": 6.61,
+     "end": 6.77
+    },
+    {
+     "word": "sabe",
+     "start": 6.77,
+     "end": 7.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.43,
+   "end": 9.03,
+   "text": "qual",
+   "words": [
+    {
+     "word": "qual",
+     "start": 8.43,
+     "end": 9.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.35,
+   "end": 10.53,
+   "text": "não bate não, favor",
+   "words": [
+    {
+     "word": "não",
+     "start": 9.35,
+     "end": 9.65
+    },
+    {
+     "word": "bate",
+     "start": 9.65,
+     "end": 9.91
+    },
+    {
+     "word": "não,",
+     "start": 9.91,
+     "end": 10.09
+    },
+    {
+     "word": "favor",
+     "start": 10.25,
+     "end": 10.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.57,
+   "end": 11.81,
+   "text": "vou mijar, eu quero",
+   "words": [
+    {
+     "word": "vou",
+     "start": 10.57,
+     "end": 10.71
+    },
+    {
+     "word": "mijar,",
+     "start": 10.71,
+     "end": 11.17
+    },
+    {
+     "word": "eu",
+     "start": 11.61,
+     "end": 11.67
+    },
+    {
+     "word": "quero",
+     "start": 11.67,
+     "end": 11.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.85,
+   "end": 12.45,
+   "text": "ver o chat todo",
+   "words": [
+    {
+     "word": "ver",
+     "start": 11.85,
+     "end": 11.99
+    },
+    {
+     "word": "o",
+     "start": 11.99,
+     "end": 12.11
+    },
+    {
+     "word": "chat",
+     "start": 12.11,
+     "end": 12.29
+    },
+    {
+     "word": "todo",
+     "start": 12.29,
+     "end": 12.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.49,
+   "end": 13.53,
+   "text": "escolhendo, o azul",
+   "words": [
+    {
+     "word": "escolhendo,",
+     "start": 12.49,
+     "end": 12.99
+    },
+    {
+     "word": "o",
+     "start": 13.13,
+     "end": 13.23
+    },
+    {
+     "word": "azul",
+     "start": 13.23,
+     "end": 13.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.57,
+   "end": 14.66,
+   "text": "ou o prata",
+   "words": [
+    {
+     "word": "ou",
+     "start": 13.57,
+     "end": 13.99
+    },
+    {
+     "word": "o",
+     "start": 13.99,
+     "end": 14.13
+    },
+    {
+     "word": "prata",
+     "start": 14.13,
+     "end": 14.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.59,
+   "end": 16.29,
+   "text": "o azul ou",
+   "words": [
+    {
+     "word": "o",
+     "start": 15.59,
+     "end": 15.71
+    },
+    {
+     "word": "azul",
+     "start": 15.71,
+     "end": 16.03
+    },
+    {
+     "word": "ou",
+     "start": 16.03,
+     "end": 16.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.33,
+   "end": 17.47,
+   "text": "o prata, o azul",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.33,
+     "end": 16.53
+    },
+    {
+     "word": "prata,",
+     "start": 16.53,
+     "end": 16.81
+    },
+    {
+     "word": "o",
+     "start": 16.99,
+     "end": 17.21
+    },
+    {
+     "word": "azul",
+     "start": 17.21,
+     "end": 17.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.51,
+   "end": 18.5,
+   "text": "ou o prata",
+   "words": [
+    {
+     "word": "ou",
+     "start": 17.51,
+     "end": 17.81
+    },
+    {
+     "word": "o",
+     "start": 17.81,
+     "end": 17.97
+    },
+    {
+     "word": "prata",
+     "start": 17.97,
+     "end": 18.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.78,
+   "end": 35.87,
+   "text": "o azul ou o prata?",
+   "words": [
+    {
+     "word": "o",
+     "start": 32.78,
+     "end": 32.92
+    },
+    {
+     "word": "azul",
+     "start": 32.92,
+     "end": 33.04
+    },
+    {
+     "word": "ou",
+     "start": 33.04,
+     "end": 35.02
+    },
+    {
+     "word": "o",
+     "start": 35.02,
+     "end": 35.17
+    },
+    {
+     "word": "prata?",
+     "start": 35.17,
+     "end": 35.87
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
