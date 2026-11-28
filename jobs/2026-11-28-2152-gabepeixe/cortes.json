@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, Palmeiras, Corinthians, Libertadores, espólio, bug, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:01:14",
+   "fim": "0:02:00",
+   "titulo": "TÁ MEIO DIABÓLICA A PARADA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:07:48",
+   "fim": "0:09:10",
+   "titulo": "O BUG DO DINHEIRO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:09:35",
+   "fim": "0:10:45",
+   "titulo": "O BAGULHO FICA BUGADO MESMO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:12:16",
+   "fim": "0:13:45",
+   "titulo": "QUEM DESCOBRIU ISSO?"
+  },
+  {
+   "id": "05",
+   "inicio": "0:16:15",
+   "fim": "0:17:20",
+   "titulo": "O PALMEIRAS FOI CAMPEÃO"
+  }
+ ]
+}
