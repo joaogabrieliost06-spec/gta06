@@ -1,0 +1,685 @@
+{
+ "segments": [
+  {
+   "start": 1.39,
+   "end": 2.23,
+   "text": "Mano, qual que",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.39,
+     "end": 1.79
+    },
+    {
+     "word": "qual",
+     "start": 1.91,
+     "end": 2.15
+    },
+    {
+     "word": "que",
+     "start": 2.15,
+     "end": 2.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.27,
+   "end": 3.09,
+   "text": "é a fita aqui",
+   "words": [
+    {
+     "word": "é",
+     "start": 2.27,
+     "end": 2.33
+    },
+    {
+     "word": "a",
+     "start": 2.33,
+     "end": 2.43
+    },
+    {
+     "word": "fita",
+     "start": 2.43,
+     "end": 2.77
+    },
+    {
+     "word": "aqui",
+     "start": 2.77,
+     "end": 3.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.13,
+   "end": 4.02,
+   "text": "velho?",
+   "words": [
+    {
+     "word": "velho?",
+     "start": 3.13,
+     "end": 4.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.27,
+   "end": 6.16,
+   "text": "Ai, caralho",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 5.27,
+     "end": 5.51
+    },
+    {
+     "word": "caralho",
+     "start": 5.61,
+     "end": 6.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.5,
+   "end": 7.6,
+   "text": "que susto",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.5,
+     "end": 6.54
+    },
+    {
+     "word": "susto",
+     "start": 6.54,
+     "end": 7.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.64,
+   "end": 8.83,
+   "text": "porra. Mano",
+   "words": [
+    {
+     "word": "porra.",
+     "start": 7.64,
+     "end": 8.1
+    },
+    {
+     "word": "Mano",
+     "start": 8.1,
+     "end": 8.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.95,
+   "end": 15.38,
+   "text": "tá vendo que tá aberto piscando e eu",
+   "words": [
+    {
+     "word": "tá",
+     "start": 13.95,
+     "end": 13.99
+    },
+    {
+     "word": "vendo",
+     "start": 13.99,
+     "end": 14.15
+    },
+    {
+     "word": "que",
+     "start": 14.15,
+     "end": 14.29
+    },
+    {
+     "word": "tá",
+     "start": 14.29,
+     "end": 14.37
+    },
+    {
+     "word": "aberto",
+     "start": 14.37,
+     "end": 14.73
+    },
+    {
+     "word": "piscando",
+     "start": 14.73,
+     "end": 15.21
+    },
+    {
+     "word": "e",
+     "start": 15.21,
+     "end": 15.33
+    },
+    {
+     "word": "eu",
+     "start": 15.33,
+     "end": 15.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.37,
+   "end": 16.26,
+   "text": "não consigo entrar?",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.37,
+     "end": 15.45
+    },
+    {
+     "word": "consigo",
+     "start": 15.45,
+     "end": 15.71
+    },
+    {
+     "word": "entrar?",
+     "start": 15.71,
+     "end": 16.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.75,
+   "end": 20.47,
+   "text": "Mano, que que tem",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 19.75,
+     "end": 20.07
+    },
+    {
+     "word": "que",
+     "start": 20.11,
+     "end": 20.19
+    },
+    {
+     "word": "que",
+     "start": 20.19,
+     "end": 20.29
+    },
+    {
+     "word": "tem",
+     "start": 20.29,
+     "end": 20.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.51,
+   "end": 21.54,
+   "text": "aí dentro, mano?",
+   "words": [
+    {
+     "word": "aí",
+     "start": 20.51,
+     "end": 20.63
+    },
+    {
+     "word": "dentro,",
+     "start": 20.63,
+     "end": 20.99
+    },
+    {
+     "word": "mano?",
+     "start": 21.07,
+     "end": 21.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.06,
+   "end": 27.97,
+   "text": "Olha aí, mano",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 27.06,
+     "end": 27.28
+    },
+    {
+     "word": "aí,",
+     "start": 27.28,
+     "end": 27.42
+    },
+    {
+     "word": "mano",
+     "start": 27.54,
+     "end": 27.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.36,
+   "end": 31.18,
+   "text": "não dá pra quebrar",
+   "words": [
+    {
+     "word": "não",
+     "start": 30.36,
+     "end": 30.5
+    },
+    {
+     "word": "dá",
+     "start": 30.5,
+     "end": 30.64
+    },
+    {
+     "word": "pra",
+     "start": 30.64,
+     "end": 30.8
+    },
+    {
+     "word": "quebrar",
+     "start": 30.8,
+     "end": 31.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.22,
+   "end": 31.82,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 31.22,
+     "end": 31.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.19,
+   "end": 35.79,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 35.19,
+     "end": 35.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.99,
+   "end": 36.91,
+   "text": "aqui tá com um bagulho",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 35.99,
+     "end": 36.33
+    },
+    {
+     "word": "tá",
+     "start": 36.33,
+     "end": 36.47
+    },
+    {
+     "word": "com",
+     "start": 36.47,
+     "end": 36.63
+    },
+    {
+     "word": "um",
+     "start": 36.63,
+     "end": 36.71
+    },
+    {
+     "word": "bagulho",
+     "start": 36.71,
+     "end": 36.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.95,
+   "end": 37.95,
+   "text": "de animal, não sei se tem a ver",
+   "words": [
+    {
+     "word": "de",
+     "start": 36.95,
+     "end": 37.03
+    },
+    {
+     "word": "animal,",
+     "start": 37.03,
+     "end": 37.39
+    },
+    {
+     "word": "não",
+     "start": 37.47,
+     "end": 37.57
+    },
+    {
+     "word": "sei",
+     "start": 37.57,
+     "end": 37.63
+    },
+    {
+     "word": "se",
+     "start": 37.63,
+     "end": 37.75
+    },
+    {
+     "word": "tem",
+     "start": 37.75,
+     "end": 37.81
+    },
+    {
+     "word": "a",
+     "start": 37.81,
+     "end": 37.89
+    },
+    {
+     "word": "ver",
+     "start": 37.89,
+     "end": 37.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.99,
+   "end": 39.14,
+   "text": "com gato, viado, sei",
+   "words": [
+    {
+     "word": "com",
+     "start": 37.99,
+     "end": 38.17
+    },
+    {
+     "word": "gato,",
+     "start": 38.17,
+     "end": 38.65
+    },
+    {
+     "word": "viado,",
+     "start": 38.75,
+     "end": 38.99
+    },
+    {
+     "word": "sei",
+     "start": 39.09,
+     "end": 39.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.15,
+   "end": 39.77,
+   "text": "se o gato aparece",
+   "words": [
+    {
+     "word": "se",
+     "start": 39.15,
+     "end": 39.25
+    },
+    {
+     "word": "o",
+     "start": 39.25,
+     "end": 39.33
+    },
+    {
+     "word": "gato",
+     "start": 39.33,
+     "end": 39.49
+    },
+    {
+     "word": "aparece",
+     "start": 39.49,
+     "end": 39.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.81,
+   "end": 40.7,
+   "text": "depois",
+   "words": [
+    {
+     "word": "depois",
+     "start": 39.81,
+     "end": 40.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.99,
+   "end": 41.51,
+   "text": "não se tem a ver se",
+   "words": [
+    {
+     "word": "não",
+     "start": 40.99,
+     "end": 41.07
+    },
+    {
+     "word": "se",
+     "start": 41.07,
+     "end": 41.21
+    },
+    {
+     "word": "tem",
+     "start": 41.21,
+     "end": 41.27
+    },
+    {
+     "word": "a",
+     "start": 41.27,
+     "end": 41.33
+    },
+    {
+     "word": "ver",
+     "start": 41.33,
+     "end": 41.41
+    },
+    {
+     "word": "se",
+     "start": 41.41,
+     "end": 41.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.55,
+   "end": 42.72,
+   "text": "a mulher me liga",
+   "words": [
+    {
+     "word": "a",
+     "start": 41.55,
+     "end": 41.63
+    },
+    {
+     "word": "mulher",
+     "start": 41.63,
+     "end": 41.79
+    },
+    {
+     "word": "me",
+     "start": 41.79,
+     "end": 42.01
+    },
+    {
+     "word": "liga",
+     "start": 42.01,
+     "end": 42.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.38,
+   "end": 47.5,
+   "text": "impossível, mano",
+   "words": [
+    {
+     "word": "impossível,",
+     "start": 46.38,
+     "end": 47.16
+    },
+    {
+     "word": "mano",
+     "start": 47.32,
+     "end": 47.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.54,
+   "end": 48.33,
+   "text": "Eita",
+   "words": [
+    {
+     "word": "Eita",
+     "start": 47.54,
+     "end": 48.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.98,
+   "end": 51.44,
+   "text": "é um negócio de corrida, será que alguém sabe",
+   "words": [
+    {
+     "word": "é",
+     "start": 49.98,
+     "end": 50.04
+    },
+    {
+     "word": "um",
+     "start": 50.04,
+     "end": 50.12
+    },
+    {
+     "word": "negócio",
+     "start": 50.12,
+     "end": 50.26
+    },
+    {
+     "word": "de",
+     "start": 50.26,
+     "end": 50.44
+    },
+    {
+     "word": "corrida,",
+     "start": 50.44,
+     "end": 50.88
+    },
+    {
+     "word": "será",
+     "start": 50.96,
+     "end": 51.04
+    },
+    {
+     "word": "que",
+     "start": 51.04,
+     "end": 51.14
+    },
+    {
+     "word": "alguém",
+     "start": 51.14,
+     "end": 51.3
+    },
+    {
+     "word": "sabe",
+     "start": 51.3,
+     "end": 51.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.48,
+   "end": 52.35,
+   "text": "de alguma coisa?",
+   "words": [
+    {
+     "word": "de",
+     "start": 51.48,
+     "end": 51.6
+    },
+    {
+     "word": "alguma",
+     "start": 51.6,
+     "end": 51.72
+    },
+    {
+     "word": "coisa?",
+     "start": 51.72,
+     "end": 52.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.41,
+   "end": 62.21,
+   "text": "Mano, tu viu isso",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 61.41,
+     "end": 61.73
+    },
+    {
+     "word": "tu",
+     "start": 61.77,
+     "end": 61.83
+    },
+    {
+     "word": "viu",
+     "start": 61.83,
+     "end": 62.03
+    },
+    {
+     "word": "isso",
+     "start": 62.03,
+     "end": 62.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.25,
+   "end": 62.85,
+   "text": "aqui?",
+   "words": [
+    {
+     "word": "aqui?",
+     "start": 62.25,
+     "end": 62.85
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
