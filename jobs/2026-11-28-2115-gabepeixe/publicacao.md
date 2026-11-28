@@ -23,9 +23,3 @@
 - **Descrição:** Perseguição, carro e tiro: o Gabe finalmente sente o Grand Theft Auto de verdade. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** Gabe animado + texto "ISSO É GTA"
-
-## 05: Tudo isso por 25 mil?
-- **Título:** "TUDO ISSO POR 25 MIL, PÔ?" 💸 gabepeixe no GTA 6
-- **Descrição:** O Gabe termina a última missão do Randy e não acredita no pagamento. Créditos: gabepeixe – https://kick.com/gabepeixe
-- **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
-- **Thumbnail:** Gabe indignado + texto "25 MIL?"
