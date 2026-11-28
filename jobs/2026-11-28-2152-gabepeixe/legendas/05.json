@@ -1,0 +1,687 @@
+{
+ "segments": [
+  {
+   "start": 4.75,
+   "end": 5.42,
+   "text": "Mano, acho que",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 4.75,
+     "end": 5.15
+    },
+    {
+     "word": "acho",
+     "start": 5.21,
+     "end": 5.37
+    },
+    {
+     "word": "que",
+     "start": 5.37,
+     "end": 5.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.45,
+   "end": 7.02,
+   "text": "o. Palmeiras tá, tá",
+   "words": [
+    {
+     "word": "o.",
+     "start": 5.45,
+     "end": 5.55
+    },
+    {
+     "word": "Palmeiras",
+     "start": 5.55,
+     "end": 5.93
+    },
+    {
+     "word": "tá,",
+     "start": 5.93,
+     "end": 6.15
+    },
+    {
+     "word": "tá",
+     "start": 6.37,
+     "end": 7.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.11,
+   "end": 7.71,
+   "text": "porra",
+   "words": [
+    {
+     "word": "porra",
+     "start": 7.11,
+     "end": 7.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.29,
+   "end": 9.48,
+   "text": "que isso, mano?",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.29,
+     "end": 8.41
+    },
+    {
+     "word": "isso,",
+     "start": 8.41,
+     "end": 8.85
+    },
+    {
+     "word": "mano?",
+     "start": 9.01,
+     "end": 9.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.09,
+   "end": 10.69,
+   "text": "Ih",
+   "words": [
+    {
+     "word": "Ih",
+     "start": 10.09,
+     "end": 10.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.02,
+   "end": 11.74,
+   "text": "Palmeiras levou",
+   "words": [
+    {
+     "word": "Palmeiras",
+     "start": 11.02,
+     "end": 11.46
+    },
+    {
+     "word": "levou",
+     "start": 11.46,
+     "end": 11.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.78,
+   "end": 13.01,
+   "text": "mesmo, campeão?",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 11.78,
+     "end": 12.06
+    },
+    {
+     "word": "campeão?",
+     "start": 12.22,
+     "end": 13.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.11,
+   "end": 15.26,
+   "text": "Caralho, bicho",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 14.11,
+     "end": 14.55
+    },
+    {
+     "word": "bicho",
+     "start": 14.69,
+     "end": 15.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.82,
+   "end": 18.6,
+   "text": "tá bom, Flamengo",
+   "words": [
+    {
+     "word": "tá",
+     "start": 17.82,
+     "end": 17.98
+    },
+    {
+     "word": "bom,",
+     "start": 17.98,
+     "end": 18.18
+    },
+    {
+     "word": "Flamengo",
+     "start": 18.24,
+     "end": 18.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.64,
+   "end": 20.11,
+   "text": "ganhou o. Brasileirão, né?",
+   "words": [
+    {
+     "word": "ganhou",
+     "start": 18.64,
+     "end": 18.98
+    },
+    {
+     "word": "o.",
+     "start": 18.98,
+     "end": 19.2
+    },
+    {
+     "word": "Brasileirão,",
+     "start": 19.2,
+     "end": 19.7
+    },
+    {
+     "word": "né?",
+     "start": 19.8,
+     "end": 20.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.59,
+   "end": 21.07,
+   "text": "Calma aí, mas",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 20.59,
+     "end": 20.83
+    },
+    {
+     "word": "aí,",
+     "start": 20.83,
+     "end": 20.91
+    },
+    {
+     "word": "mas",
+     "start": 20.97,
+     "end": 21.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.11,
+   "end": 21.63,
+   "text": "o. Palmeiras foi",
+   "words": [
+    {
+     "word": "o.",
+     "start": 21.11,
+     "end": 21.27
+    },
+    {
+     "word": "Palmeiras",
+     "start": 21.27,
+     "end": 21.55
+    },
+    {
+     "word": "foi",
+     "start": 21.55,
+     "end": 21.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.67,
+   "end": 23.06,
+   "text": "campeão do que, Libertadores?",
+   "words": [
+    {
+     "word": "campeão",
+     "start": 21.67,
+     "end": 22.01
+    },
+    {
+     "word": "do",
+     "start": 22.01,
+     "end": 22.09
+    },
+    {
+     "word": "que,",
+     "start": 22.09,
+     "end": 22.17
+    },
+    {
+     "word": "Libertadores?",
+     "start": 22.25,
+     "end": 23.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.36,
+   "end": 26.14,
+   "text": "Deve tá triste",
+   "words": [
+    {
+     "word": "Deve",
+     "start": 25.36,
+     "end": 25.8
+    },
+    {
+     "word": "tá",
+     "start": 25.8,
+     "end": 25.92
+    },
+    {
+     "word": "triste",
+     "start": 25.92,
+     "end": 26.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.18,
+   "end": 27.1,
+   "text": "pros corintianos",
+   "words": [
+    {
+     "word": "pros",
+     "start": 26.18,
+     "end": 26.38
+    },
+    {
+     "word": "corintianos",
+     "start": 26.38,
+     "end": 27.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.14,
+   "end": 28.14,
+   "text": "viado, corintianos",
+   "words": [
+    {
+     "word": "viado,",
+     "start": 27.14,
+     "end": 27.42
+    },
+    {
+     "word": "corintianos",
+     "start": 27.68,
+     "end": 28.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.18,
+   "end": 29.29,
+   "text": "deve tá, pá",
+   "words": [
+    {
+     "word": "deve",
+     "start": 28.18,
+     "end": 28.34
+    },
+    {
+     "word": "tá,",
+     "start": 28.34,
+     "end": 28.56
+    },
+    {
+     "word": "pá",
+     "start": 28.9,
+     "end": 29.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.41,
+   "end": 35.37,
+   "text": "o mal venceu, quem",
+   "words": [
+    {
+     "word": "o",
+     "start": 34.41,
+     "end": 34.51
+    },
+    {
+     "word": "mal",
+     "start": 34.51,
+     "end": 34.69
+    },
+    {
+     "word": "venceu,",
+     "start": 34.69,
+     "end": 35.19
+    },
+    {
+     "word": "quem",
+     "start": 35.27,
+     "end": 35.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.41,
+   "end": 36.07,
+   "text": "tá feliz com essa",
+   "words": [
+    {
+     "word": "tá",
+     "start": 35.41,
+     "end": 35.55
+    },
+    {
+     "word": "feliz",
+     "start": 35.55,
+     "end": 35.87
+    },
+    {
+     "word": "com",
+     "start": 35.87,
+     "end": 35.99
+    },
+    {
+     "word": "essa",
+     "start": 35.99,
+     "end": 36.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.11,
+   "end": 37.22,
+   "text": "notícia aí, galera?",
+   "words": [
+    {
+     "word": "notícia",
+     "start": 36.11,
+     "end": 36.53
+    },
+    {
+     "word": "aí,",
+     "start": 36.53,
+     "end": 36.67
+    },
+    {
+     "word": "galera?",
+     "start": 36.77,
+     "end": 37.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.0,
+   "end": 38.56,
+   "text": "Quem tá feliz",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 38.0,
+     "end": 38.2
+    },
+    {
+     "word": "tá",
+     "start": 38.2,
+     "end": 38.34
+    },
+    {
+     "word": "feliz",
+     "start": 38.34,
+     "end": 38.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.6,
+   "end": 39.38,
+   "text": "com essa notícia aí",
+   "words": [
+    {
+     "word": "com",
+     "start": 38.6,
+     "end": 38.74
+    },
+    {
+     "word": "essa",
+     "start": 38.74,
+     "end": 38.84
+    },
+    {
+     "word": "notícia",
+     "start": 38.84,
+     "end": 39.22
+    },
+    {
+     "word": "aí",
+     "start": 39.22,
+     "end": 39.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.42,
+   "end": 40.02,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 39.42,
+     "end": 40.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.65,
+   "end": 47.73,
+   "text": "Agora abre mais uma vaga",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 46.65,
+     "end": 46.91
+    },
+    {
+     "word": "abre",
+     "start": 46.91,
+     "end": 47.17
+    },
+    {
+     "word": "mais",
+     "start": 47.17,
+     "end": 47.37
+    },
+    {
+     "word": "uma",
+     "start": 47.37,
+     "end": 47.51
+    },
+    {
+     "word": "vaga",
+     "start": 47.51,
+     "end": 47.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.77,
+   "end": 48.68,
+   "text": "pra. Liberta?",
+   "words": [
+    {
+     "word": "pra.",
+     "start": 47.77,
+     "end": 47.89
+    },
+    {
+     "word": "Liberta?",
+     "start": 47.89,
+     "end": 48.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.75,
+   "end": 50.74,
+   "text": "Porra, viado",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 49.75,
+     "end": 50.05
+    },
+    {
+     "word": "viado",
+     "start": 50.13,
+     "end": 50.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.94,
+   "end": 57.65,
+   "text": "aí é foda, viado",
+   "words": [
+    {
+     "word": "aí",
+     "start": 55.94,
+     "end": 56.16
+    },
+    {
+     "word": "é",
+     "start": 56.16,
+     "end": 56.4
+    },
+    {
+     "word": "foda,",
+     "start": 56.4,
+     "end": 56.98
+    },
+    {
+     "word": "viado",
+     "start": 57.16,
+     "end": 57.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.73,
+   "end": 59.51,
+   "text": "infelizmente",
+   "words": [
+    {
+     "word": "infelizmente",
+     "start": 58.73,
+     "end": 59.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.55,
+   "end": 60.07,
+   "text": "o. Palmeiras ganhou",
+   "words": [
+    {
+     "word": "o.",
+     "start": 59.55,
+     "end": 59.67
+    },
+    {
+     "word": "Palmeiras",
+     "start": 59.67,
+     "end": 59.95
+    },
+    {
+     "word": "ganhou",
+     "start": 59.95,
+     "end": 60.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.11,
+   "end": 61.06,
+   "text": "o. Libertadores",
+   "words": [
+    {
+     "word": "o.",
+     "start": 60.11,
+     "end": 60.21
+    },
+    {
+     "word": "Libertadores",
+     "start": 60.21,
+     "end": 61.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.27,
+   "end": 62.96,
+   "text": "mano, aí é foda",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 61.27,
+     "end": 61.71
+    },
+    {
+     "word": "aí",
+     "start": 61.93,
+     "end": 62.07
+    },
+    {
+     "word": "é",
+     "start": 62.07,
+     "end": 62.25
+    },
+    {
+     "word": "foda",
+     "start": 62.25,
+     "end": 62.96
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
