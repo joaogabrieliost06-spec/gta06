@@ -1,0 +1,976 @@
+{
+ "segments": [
+  {
+   "start": 23.79,
+   "end": 24.81,
+   "text": "Rocco é um cachorro",
+   "words": [
+    {
+     "word": "Rocco",
+     "start": 23.79,
+     "end": 24.27
+    },
+    {
+     "word": "é",
+     "start": 24.27,
+     "end": 24.39
+    },
+    {
+     "word": "um",
+     "start": 24.39,
+     "end": 24.44
+    },
+    {
+     "word": "cachorro",
+     "start": 24.44,
+     "end": 24.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.85,
+   "end": 25.45,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 24.85,
+     "end": 25.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.63,
+   "end": 35.62,
+   "text": "Vambora então. Vamos",
+   "words": [
+    {
+     "word": "Vambora",
+     "start": 34.63,
+     "end": 35.03
+    },
+    {
+     "word": "então.",
+     "start": 35.03,
+     "end": 35.09
+    },
+    {
+     "word": "Vamos",
+     "start": 35.09,
+     "end": 35.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.74,
+   "end": 36.99,
+   "text": "pegar",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 35.74,
+     "end": 36.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.03,
+   "end": 37.77,
+   "text": "o helicóptero, Lucia",
+   "words": [
+    {
+     "word": "o",
+     "start": 37.03,
+     "end": 37.11
+    },
+    {
+     "word": "helicóptero,",
+     "start": 37.11,
+     "end": 37.55
+    },
+    {
+     "word": "Lucia",
+     "start": 37.61,
+     "end": 37.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.81,
+   "end": 38.62,
+   "text": "Vem comigo",
+   "words": [
+    {
+     "word": "Vem",
+     "start": 37.81,
+     "end": 37.99
+    },
+    {
+     "word": "comigo",
+     "start": 37.99,
+     "end": 38.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.01,
+   "end": 46.03,
+   "text": "Relaxa, meu perfil",
+   "words": [
+    {
+     "word": "Relaxa,",
+     "start": 45.01,
+     "end": 45.69
+    },
+    {
+     "word": "meu",
+     "start": 45.71,
+     "end": 45.81
+    },
+    {
+     "word": "perfil",
+     "start": 45.81,
+     "end": 46.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.07,
+   "end": 46.85,
+   "text": "tava psicopata e",
+   "words": [
+    {
+     "word": "tava",
+     "start": 46.07,
+     "end": 46.21
+    },
+    {
+     "word": "psicopata",
+     "start": 46.21,
+     "end": 46.79
+    },
+    {
+     "word": "e",
+     "start": 46.79,
+     "end": 46.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.89,
+   "end": 47.95,
+   "text": "o final foi do caralho. Cara",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.89,
+     "end": 46.95
+    },
+    {
+     "word": "final",
+     "start": 46.95,
+     "end": 47.09
+    },
+    {
+     "word": "foi",
+     "start": 47.09,
+     "end": 47.23
+    },
+    {
+     "word": "do",
+     "start": 47.23,
+     "end": 47.33
+    },
+    {
+     "word": "caralho.",
+     "start": 47.33,
+     "end": 47.69
+    },
+    {
+     "word": "Cara",
+     "start": 47.69,
+     "end": 47.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.99,
+   "end": 48.85,
+   "text": "final do jogo tem",
+   "words": [
+    {
+     "word": "final",
+     "start": 47.99,
+     "end": 48.25
+    },
+    {
+     "word": "do",
+     "start": 48.25,
+     "end": 48.47
+    },
+    {
+     "word": "jogo",
+     "start": 48.47,
+     "end": 48.69
+    },
+    {
+     "word": "tem",
+     "start": 48.69,
+     "end": 48.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.89,
+   "end": 49.95,
+   "text": "muitos diferentes",
+   "words": [
+    {
+     "word": "muitos",
+     "start": 48.89,
+     "end": 49.35
+    },
+    {
+     "word": "diferentes",
+     "start": 49.35,
+     "end": 49.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.99,
+   "end": 50.62,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 49.99,
+     "end": 50.07
+    },
+    {
+     "word": "ligado?",
+     "start": 50.07,
+     "end": 50.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.15,
+   "end": 52.01,
+   "text": "Só que eu confesso",
+   "words": [
+    {
+     "word": "Só",
+     "start": 51.15,
+     "end": 51.49
+    },
+    {
+     "word": "que",
+     "start": 51.49,
+     "end": 51.61
+    },
+    {
+     "word": "eu",
+     "start": 51.61,
+     "end": 51.69
+    },
+    {
+     "word": "confesso",
+     "start": 51.69,
+     "end": 52.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.05,
+   "end": 52.75,
+   "text": "pra vocês, mano",
+   "words": [
+    {
+     "word": "pra",
+     "start": 52.05,
+     "end": 52.19
+    },
+    {
+     "word": "vocês,",
+     "start": 52.19,
+     "end": 52.55
+    },
+    {
+     "word": "mano",
+     "start": 52.59,
+     "end": 52.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.79,
+   "end": 53.57,
+   "text": "Que eu não queria",
+   "words": [
+    {
+     "word": "Que",
+     "start": 52.79,
+     "end": 52.99
+    },
+    {
+     "word": "eu",
+     "start": 52.99,
+     "end": 53.11
+    },
+    {
+     "word": "não",
+     "start": 53.11,
+     "end": 53.25
+    },
+    {
+     "word": "queria",
+     "start": 53.25,
+     "end": 53.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.61,
+   "end": 54.9,
+   "text": "que os dois... tipo",
+   "words": [
+    {
+     "word": "que",
+     "start": 53.61,
+     "end": 53.81
+    },
+    {
+     "word": "os",
+     "start": 53.81,
+     "end": 53.99
+    },
+    {
+     "word": "dois...",
+     "start": 53.99,
+     "end": 54.25
+    },
+    {
+     "word": "tipo",
+     "start": 54.25,
+     "end": 54.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.94,
+   "end": 55.54,
+   "text": "assim",
+   "words": [
+    {
+     "word": "assim",
+     "start": 54.94,
+     "end": 55.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.95,
+   "end": 56.52,
+   "text": "a não ser",
+   "words": [
+    {
+     "word": "a",
+     "start": 55.95,
+     "end": 56.31
+    },
+    {
+     "word": "não",
+     "start": 56.31,
+     "end": 56.47
+    },
+    {
+     "word": "ser",
+     "start": 56.47,
+     "end": 56.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.55,
+   "end": 57.19,
+   "text": "que tenha um final",
+   "words": [
+    {
+     "word": "que",
+     "start": 56.55,
+     "end": 56.67
+    },
+    {
+     "word": "tenha",
+     "start": 56.67,
+     "end": 56.81
+    },
+    {
+     "word": "um",
+     "start": 56.81,
+     "end": 56.95
+    },
+    {
+     "word": "final",
+     "start": 56.95,
+     "end": 57.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.23,
+   "end": 58.37,
+   "text": "no qual os dois",
+   "words": [
+    {
+     "word": "no",
+     "start": 57.23,
+     "end": 57.43
+    },
+    {
+     "word": "qual",
+     "start": 57.43,
+     "end": 57.69
+    },
+    {
+     "word": "os",
+     "start": 57.69,
+     "end": 58.17
+    },
+    {
+     "word": "dois",
+     "start": 58.17,
+     "end": 58.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.41,
+   "end": 59.31,
+   "text": "saem juntos, pegam",
+   "words": [
+    {
+     "word": "saem",
+     "start": 58.41,
+     "end": 58.77
+    },
+    {
+     "word": "juntos,",
+     "start": 58.77,
+     "end": 59.05
+    },
+    {
+     "word": "pegam",
+     "start": 59.21,
+     "end": 59.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.35,
+   "end": 60.88,
+   "text": "o filho e vão embora de boa",
+   "words": [
+    {
+     "word": "o",
+     "start": 59.35,
+     "end": 59.47
+    },
+    {
+     "word": "filho",
+     "start": 59.47,
+     "end": 59.63
+    },
+    {
+     "word": "e",
+     "start": 59.63,
+     "end": 59.71
+    },
+    {
+     "word": "vão",
+     "start": 59.71,
+     "end": 59.79
+    },
+    {
+     "word": "embora",
+     "start": 59.79,
+     "end": 60.13
+    },
+    {
+     "word": "de",
+     "start": 60.13,
+     "end": 60.27
+    },
+    {
+     "word": "boa",
+     "start": 60.27,
+     "end": 60.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.29,
+   "end": 62.91,
+   "text": "o que eu acho que seria legal. Eu",
+   "words": [
+    {
+     "word": "o",
+     "start": 61.29,
+     "end": 61.31
+    },
+    {
+     "word": "que",
+     "start": 61.31,
+     "end": 61.39
+    },
+    {
+     "word": "eu",
+     "start": 61.39,
+     "end": 61.49
+    },
+    {
+     "word": "acho",
+     "start": 61.49,
+     "end": 61.55
+    },
+    {
+     "word": "que",
+     "start": 61.55,
+     "end": 61.63
+    },
+    {
+     "word": "seria",
+     "start": 61.63,
+     "end": 61.81
+    },
+    {
+     "word": "legal.",
+     "start": 61.81,
+     "end": 62.17
+    },
+    {
+     "word": "Eu",
+     "start": 62.17,
+     "end": 62.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.95,
+   "end": 64.81,
+   "text": "queria ter uma parada. Tipo",
+   "words": [
+    {
+     "word": "queria",
+     "start": 62.95,
+     "end": 63.17
+    },
+    {
+     "word": "ter",
+     "start": 63.17,
+     "end": 63.33
+    },
+    {
+     "word": "uma",
+     "start": 63.33,
+     "end": 63.67
+    },
+    {
+     "word": "parada.",
+     "start": 63.67,
+     "end": 64.07
+    },
+    {
+     "word": "Tipo",
+     "start": 64.07,
+     "end": 64.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.85,
+   "end": 66.07,
+   "text": "assim, eu acho que morrer alguém",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 64.85,
+     "end": 65.01
+    },
+    {
+     "word": "eu",
+     "start": 65.11,
+     "end": 65.21
+    },
+    {
+     "word": "acho",
+     "start": 65.21,
+     "end": 65.33
+    },
+    {
+     "word": "que",
+     "start": 65.33,
+     "end": 65.45
+    },
+    {
+     "word": "morrer",
+     "start": 65.45,
+     "end": 65.85
+    },
+    {
+     "word": "alguém",
+     "start": 65.85,
+     "end": 66.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.11,
+   "end": 66.95,
+   "text": "Não seria ruim não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 66.11,
+     "end": 66.27
+    },
+    {
+     "word": "seria",
+     "start": 66.27,
+     "end": 66.49
+    },
+    {
+     "word": "ruim",
+     "start": 66.49,
+     "end": 66.75
+    },
+    {
+     "word": "não",
+     "start": 66.75,
+     "end": 66.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.99,
+   "end": 67.88,
+   "text": "mano. Mas",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 66.99,
+     "end": 67.21
+    },
+    {
+     "word": "Mas",
+     "start": 67.21,
+     "end": 67.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.32,
+   "end": 69.13,
+   "text": "também, né?",
+   "words": [
+    {
+     "word": "também,",
+     "start": 68.32,
+     "end": 68.66
+    },
+    {
+     "word": "né?",
+     "start": 68.76,
+     "end": 69.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.91,
+   "end": 71.15,
+   "text": "Eu gosto desse plot",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 69.91,
+     "end": 70.27
+    },
+    {
+     "word": "gosto",
+     "start": 70.27,
+     "end": 70.55
+    },
+    {
+     "word": "desse",
+     "start": 70.55,
+     "end": 70.79
+    },
+    {
+     "word": "plot",
+     "start": 70.79,
+     "end": 71.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.19,
+   "end": 72.57,
+   "text": "ou morrer alguém",
+   "words": [
+    {
+     "word": "ou",
+     "start": 71.19,
+     "end": 71.47
+    },
+    {
+     "word": "morrer",
+     "start": 71.47,
+     "end": 72.15
+    },
+    {
+     "word": "alguém",
+     "start": 72.15,
+     "end": 72.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.61,
+   "end": 73.11,
+   "text": "acontecer alguma",
+   "words": [
+    {
+     "word": "acontecer",
+     "start": 72.61,
+     "end": 72.95
+    },
+    {
+     "word": "alguma",
+     "start": 72.95,
+     "end": 73.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.15,
+   "end": 74.19,
+   "text": "coisa diferente, sei",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 73.15,
+     "end": 73.41
+    },
+    {
+     "word": "diferente,",
+     "start": 73.41,
+     "end": 73.87
+    },
+    {
+     "word": "sei",
+     "start": 74.01,
+     "end": 74.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.23,
+   "end": 74.84,
+   "text": "lá, mano",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 74.23,
+     "end": 74.45
+    },
+    {
+     "word": "mano",
+     "start": 74.47,
+     "end": 74.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.83,
+   "end": 80.46,
+   "text": "Tipo",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 79.83,
+     "end": 80.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.8,
+   "end": 81.32,
+   "text": "algo que me",
+   "words": [
+    {
+     "word": "algo",
+     "start": 80.8,
+     "end": 81.12
+    },
+    {
+     "word": "que",
+     "start": 81.12,
+     "end": 81.24
+    },
+    {
+     "word": "me",
+     "start": 81.24,
+     "end": 81.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.36,
+   "end": 82.18,
+   "text": "surpreenda, é isso",
+   "words": [
+    {
+     "word": "surpreenda,",
+     "start": 81.36,
+     "end": 81.96
+    },
+    {
+     "word": "é",
+     "start": 82.02,
+     "end": 82.12
+    },
+    {
+     "word": "isso",
+     "start": 82.12,
+     "end": 82.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.22,
+   "end": 82.94,
+   "text": "que eu quero, tá?",
+   "words": [
+    {
+     "word": "que",
+     "start": 82.22,
+     "end": 82.32
+    },
+    {
+     "word": "eu",
+     "start": 82.32,
+     "end": 82.37
+    },
+    {
+     "word": "quero,",
+     "start": 82.37,
+     "end": 82.62
+    },
+    {
+     "word": "tá?",
+     "start": 82.8,
+     "end": 82.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.98,
+   "end": 83.72,
+   "text": "Não é morrer alguém",
+   "words": [
+    {
+     "word": "Não",
+     "start": 82.98,
+     "end": 83.1
+    },
+    {
+     "word": "é",
+     "start": 83.1,
+     "end": 83.18
+    },
+    {
+     "word": "morrer",
+     "start": 83.18,
+     "end": 83.5
+    },
+    {
+     "word": "alguém",
+     "start": 83.5,
+     "end": 83.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.76,
+   "end": 84.89,
+   "text": "é algo que me surpreenda",
+   "words": [
+    {
+     "word": "é",
+     "start": 83.76,
+     "end": 83.84
+    },
+    {
+     "word": "algo",
+     "start": 83.84,
+     "end": 83.92
+    },
+    {
+     "word": "que",
+     "start": 83.92,
+     "end": 84.0
+    },
+    {
+     "word": "me",
+     "start": 84.0,
+     "end": 84.1
+    },
+    {
+     "word": "surpreenda",
+     "start": 84.1,
+     "end": 84.89
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
