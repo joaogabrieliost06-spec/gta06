@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, Randy, Peixão, moto, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:02:38",
+   "fim": "0:04:05",
+   "titulo": "MOTO É MEU PIOR VEÍCULO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:07:34",
+   "fim": "0:09:02",
+   "titulo": "AZUL OU PRATA, CHAT?"
+  },
+  {
+   "id": "03",
+   "inicio": "0:09:55",
+   "fim": "0:10:45",
+   "titulo": "SEM BATER, PEIXÃO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:15:05",
+   "fim": "0:16:00",
+   "titulo": "A MISSÃO QUE TEM A VER COM O NOME DO JOGO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:42",
+   "fim": "0:19:10",
+   "titulo": "TUDO ISSO POR 25 MIL"
+  }
+ ]
+}
