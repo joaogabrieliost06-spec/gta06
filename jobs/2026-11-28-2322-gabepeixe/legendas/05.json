@@ -1,0 +1,125 @@
+{
+ "segments": [
+  {
+   "start": 7.31,
+   "end": 8.04,
+   "text": "Morreu",
+   "words": [
+    {
+     "word": "Morreu",
+     "start": 7.31,
+     "end": 8.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.89,
+   "end": 9.65,
+   "text": "tá aparecendo",
+   "words": [
+    {
+     "word": "tá",
+     "start": 8.89,
+     "end": 9.17
+    },
+    {
+     "word": "aparecendo",
+     "start": 9.17,
+     "end": 9.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.69,
+   "end": 10.51,
+   "text": "mais pra",
+   "words": [
+    {
+     "word": "mais",
+     "start": 9.69,
+     "end": 9.95
+    },
+    {
+     "word": "pra",
+     "start": 9.95,
+     "end": 10.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.55,
+   "end": 11.16,
+   "text": "Vai",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 10.55,
+     "end": 11.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.84,
+   "end": 22.33,
+   "text": "chegar vivo, vai",
+   "words": [
+    {
+     "word": "chegar",
+     "start": 21.84,
+     "end": 22.0
+    },
+    {
+     "word": "vivo,",
+     "start": 22.0,
+     "end": 22.22
+    },
+    {
+     "word": "vai",
+     "start": 22.28,
+     "end": 22.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.36,
+   "end": 22.92,
+   "text": "chegar vivo sim",
+   "words": [
+    {
+     "word": "chegar",
+     "start": 22.36,
+     "end": 22.5
+    },
+    {
+     "word": "vivo",
+     "start": 22.5,
+     "end": 22.74
+    },
+    {
+     "word": "sim",
+     "start": 22.74,
+     "end": 22.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.96,
+   "end": 23.56,
+   "text": "galera",
+   "words": [
+    {
+     "word": "galera",
+     "start": 22.96,
+     "end": 23.56
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
