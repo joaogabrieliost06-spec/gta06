@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, carro forte, joalheria, Yaj, Sultan, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:07:17",
+   "fim": "0:07:44",
+   "titulo": "QUERENDO ENGANAR MALANDRO?"
+  },
+  {
+   "id": "02",
+   "inicio": "0:12:30",
+   "fim": "0:13:30",
+   "titulo": "A FUGA É PERFEITA"
+  },
+  {
+   "id": "03",
+   "inicio": "0:15:15",
+   "fim": "0:15:56",
+   "titulo": "HOMEM QUE FALA TCHAU PRA HOMEM?"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:05",
+   "fim": "0:16:58",
+   "titulo": "TAVA TUDO TÃO BONITINHO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:40",
+   "fim": "0:18:42",
+   "titulo": "ME DENUNCIARAM DE QUÊ?"
+  }
+ ]
+}
