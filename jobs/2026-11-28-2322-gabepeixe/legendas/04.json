@@ -1,0 +1,443 @@
+{
+ "segments": [
+  {
+   "start": 1.67,
+   "end": 2.5,
+   "text": "eu entendi",
+   "words": [
+    {
+     "word": "eu",
+     "start": 1.67,
+     "end": 1.83
+    },
+    {
+     "word": "entendi",
+     "start": 1.83,
+     "end": 2.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.79,
+   "end": 5.87,
+   "text": "agora que eu entendi",
+   "words": [
+    {
+     "word": "agora",
+     "start": 4.79,
+     "end": 5.23
+    },
+    {
+     "word": "que",
+     "start": 5.23,
+     "end": 5.41
+    },
+    {
+     "word": "eu",
+     "start": 5.41,
+     "end": 5.47
+    },
+    {
+     "word": "entendi",
+     "start": 5.47,
+     "end": 5.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.91,
+   "end": 6.55,
+   "text": "como é que funciona",
+   "words": [
+    {
+     "word": "como",
+     "start": 5.91,
+     "end": 6.09
+    },
+    {
+     "word": "é",
+     "start": 6.09,
+     "end": 6.19
+    },
+    {
+     "word": "que",
+     "start": 6.19,
+     "end": 6.25
+    },
+    {
+     "word": "funciona",
+     "start": 6.25,
+     "end": 6.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.59,
+   "end": 7.7,
+   "text": "o rolê aqui, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 6.59,
+     "end": 6.75
+    },
+    {
+     "word": "rolê",
+     "start": 6.75,
+     "end": 7.01
+    },
+    {
+     "word": "aqui,",
+     "start": 7.01,
+     "end": 7.21
+    },
+    {
+     "word": "mano",
+     "start": 7.39,
+     "end": 7.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.74,
+   "end": 12.78,
+   "text": "por isso que as pilhas acabam",
+   "words": [
+    {
+     "word": "por",
+     "start": 11.74,
+     "end": 11.94
+    },
+    {
+     "word": "isso",
+     "start": 11.94,
+     "end": 12.02
+    },
+    {
+     "word": "que",
+     "start": 12.02,
+     "end": 12.14
+    },
+    {
+     "word": "as",
+     "start": 12.14,
+     "end": 12.26
+    },
+    {
+     "word": "pilhas",
+     "start": 12.26,
+     "end": 12.5
+    },
+    {
+     "word": "acabam",
+     "start": 12.5,
+     "end": 12.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.82,
+   "end": 13.66,
+   "text": "por isso que a galera usa pilha",
+   "words": [
+    {
+     "word": "por",
+     "start": 12.82,
+     "end": 12.94
+    },
+    {
+     "word": "isso",
+     "start": 12.94,
+     "end": 13.02
+    },
+    {
+     "word": "que",
+     "start": 13.02,
+     "end": 13.1
+    },
+    {
+     "word": "a",
+     "start": 13.1,
+     "end": 13.2
+    },
+    {
+     "word": "galera",
+     "start": 13.2,
+     "end": 13.28
+    },
+    {
+     "word": "usa",
+     "start": 13.28,
+     "end": 13.46
+    },
+    {
+     "word": "pilha",
+     "start": 13.46,
+     "end": 13.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.7,
+   "end": 14.59,
+   "text": "recarregável",
+   "words": [
+    {
+     "word": "recarregável",
+     "start": 13.7,
+     "end": 14.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.14,
+   "end": 19.82,
+   "text": "porque a pilha",
+   "words": [
+    {
+     "word": "porque",
+     "start": 19.14,
+     "end": 19.34
+    },
+    {
+     "word": "a",
+     "start": 19.34,
+     "end": 19.6
+    },
+    {
+     "word": "pilha",
+     "start": 19.6,
+     "end": 19.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.86,
+   "end": 21.37,
+   "text": "normal acaba muito",
+   "words": [
+    {
+     "word": "normal",
+     "start": 19.86,
+     "end": 20.26
+    },
+    {
+     "word": "acaba",
+     "start": 20.26,
+     "end": 21.0
+    },
+    {
+     "word": "muito",
+     "start": 21.05,
+     "end": 21.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.41,
+   "end": 22.54,
+   "text": "rápido, viado",
+   "words": [
+    {
+     "word": "rápido,",
+     "start": 21.41,
+     "end": 21.79
+    },
+    {
+     "word": "viado",
+     "start": 21.97,
+     "end": 22.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.26,
+   "end": 24.08,
+   "text": "pilha normal acaba",
+   "words": [
+    {
+     "word": "pilha",
+     "start": 23.26,
+     "end": 23.66
+    },
+    {
+     "word": "normal",
+     "start": 23.66,
+     "end": 23.86
+    },
+    {
+     "word": "acaba",
+     "start": 23.86,
+     "end": 24.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.12,
+   "end": 24.93,
+   "text": "muito rápido",
+   "words": [
+    {
+     "word": "muito",
+     "start": 24.12,
+     "end": 24.38
+    },
+    {
+     "word": "rápido",
+     "start": 24.38,
+     "end": 24.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.4,
+   "end": 28.29,
+   "text": "banana, então",
+   "words": [
+    {
+     "word": "banana,",
+     "start": 27.4,
+     "end": 27.7
+    },
+    {
+     "word": "então",
+     "start": 27.9,
+     "end": 28.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.96,
+   "end": 30.48,
+   "text": "porra, Dodô",
+   "words": [
+    {
+     "word": "porra,",
+     "start": 29.96,
+     "end": 30.22
+    },
+    {
+     "word": "Dodô",
+     "start": 30.24,
+     "end": 30.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.52,
+   "end": 31.78,
+   "text": "exigente pra caralho, hein",
+   "words": [
+    {
+     "word": "exigente",
+     "start": 30.52,
+     "end": 30.96
+    },
+    {
+     "word": "pra",
+     "start": 30.96,
+     "end": 31.18
+    },
+    {
+     "word": "caralho,",
+     "start": 31.18,
+     "end": 31.64
+    },
+    {
+     "word": "hein",
+     "start": 31.66,
+     "end": 31.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.82,
+   "end": 32.89,
+   "text": "o foda da puta",
+   "words": [
+    {
+     "word": "o",
+     "start": 31.82,
+     "end": 31.88
+    },
+    {
+     "word": "foda",
+     "start": 31.88,
+     "end": 32.1
+    },
+    {
+     "word": "da",
+     "start": 32.1,
+     "end": 32.36
+    },
+    {
+     "word": "puta",
+     "start": 32.36,
+     "end": 32.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.17,
+   "end": 34.11,
+   "text": "come essa porra aí",
+   "words": [
+    {
+     "word": "come",
+     "start": 33.17,
+     "end": 33.31
+    },
+    {
+     "word": "essa",
+     "start": 33.31,
+     "end": 33.51
+    },
+    {
+     "word": "porra",
+     "start": 33.51,
+     "end": 33.93
+    },
+    {
+     "word": "aí",
+     "start": 33.93,
+     "end": 34.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.15,
+   "end": 34.75,
+   "text": "ô, seu",
+   "words": [
+    {
+     "word": "ô,",
+     "start": 34.15,
+     "end": 34.23
+    },
+    {
+     "word": "seu",
+     "start": 34.35,
+     "end": 34.75
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
