@@ -1,0 +1,556 @@
+{
+ "segments": [
+  {
+   "start": 0.27,
+   "end": 0.85,
+   "text": "O único interior",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.27,
+     "end": 0.51
+    },
+    {
+     "word": "único",
+     "start": 0.51,
+     "end": 0.59
+    },
+    {
+     "word": "interior",
+     "start": 0.59,
+     "end": 0.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.89,
+   "end": 1.59,
+   "text": "que tem nisso aqui",
+   "words": [
+    {
+     "word": "que",
+     "start": 0.89,
+     "end": 1.05
+    },
+    {
+     "word": "tem",
+     "start": 1.05,
+     "end": 1.21
+    },
+    {
+     "word": "nisso",
+     "start": 1.21,
+     "end": 1.45
+    },
+    {
+     "word": "aqui",
+     "start": 1.45,
+     "end": 1.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.63,
+   "end": 2.56,
+   "text": "é isso aqui, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 1.63,
+     "end": 1.71
+    },
+    {
+     "word": "isso",
+     "start": 1.71,
+     "end": 1.87
+    },
+    {
+     "word": "aqui,",
+     "start": 1.87,
+     "end": 2.13
+    },
+    {
+     "word": "mano",
+     "start": 2.13,
+     "end": 2.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.41,
+   "end": 4.32,
+   "text": "Cheguei",
+   "words": [
+    {
+     "word": "Cheguei",
+     "start": 3.41,
+     "end": 4.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.57,
+   "end": 6.77,
+   "text": "Achei o interior",
+   "words": [
+    {
+     "word": "Achei",
+     "start": 5.57,
+     "end": 6.27
+    },
+    {
+     "word": "o",
+     "start": 6.27,
+     "end": 6.33
+    },
+    {
+     "word": "interior",
+     "start": 6.33,
+     "end": 6.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.81,
+   "end": 7.68,
+   "text": "mas bonita",
+   "words": [
+    {
+     "word": "mas",
+     "start": 6.81,
+     "end": 6.95
+    },
+    {
+     "word": "bonita",
+     "start": 6.95,
+     "end": 7.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.33,
+   "end": 21.99,
+   "text": "a porta, diga-se",
+   "words": [
+    {
+     "word": "a",
+     "start": 21.33,
+     "end": 21.412
+    },
+    {
+     "word": "porta,",
+     "start": 21.412,
+     "end": 21.701
+    },
+    {
+     "word": "diga-se",
+     "start": 21.701,
+     "end": 21.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.03,
+   "end": 23.02,
+   "text": "de passagem",
+   "words": [
+    {
+     "word": "de",
+     "start": 22.03,
+     "end": 22.13
+    },
+    {
+     "word": "passagem",
+     "start": 22.13,
+     "end": 23.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.83,
+   "end": 25.48,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 24.83,
+     "end": 25.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.8,
+   "end": 27.31,
+   "text": "essa é bonita demais",
+   "words": [
+    {
+     "word": "essa",
+     "start": 25.8,
+     "end": 26.04
+    },
+    {
+     "word": "é",
+     "start": 26.04,
+     "end": 26.18
+    },
+    {
+     "word": "bonita",
+     "start": 26.18,
+     "end": 26.6
+    },
+    {
+     "word": "demais",
+     "start": 26.6,
+     "end": 27.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.75,
+   "end": 28.87,
+   "text": "Mas não é",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 27.75,
+     "end": 28.41
+    },
+    {
+     "word": "não",
+     "start": 28.41,
+     "end": 28.73
+    },
+    {
+     "word": "é",
+     "start": 28.73,
+     "end": 28.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.91,
+   "end": 29.67,
+   "text": "o que precisamos",
+   "words": [
+    {
+     "word": "o",
+     "start": 28.91,
+     "end": 28.97
+    },
+    {
+     "word": "que",
+     "start": 28.97,
+     "end": 29.07
+    },
+    {
+     "word": "precisamos",
+     "start": 29.07,
+     "end": 29.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.71,
+   "end": 30.88,
+   "text": "na real. Olha",
+   "words": [
+    {
+     "word": "na",
+     "start": 29.71,
+     "end": 29.87
+    },
+    {
+     "word": "real.",
+     "start": 29.87,
+     "end": 30.15
+    },
+    {
+     "word": "Olha",
+     "start": 30.15,
+     "end": 30.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.67,
+   "end": 32.13,
+   "text": "o que tava aí",
+   "words": [
+    {
+     "word": "o",
+     "start": 31.67,
+     "end": 31.75
+    },
+    {
+     "word": "que",
+     "start": 31.75,
+     "end": 31.8
+    },
+    {
+     "word": "tava",
+     "start": 31.8,
+     "end": 32.01
+    },
+    {
+     "word": "aí",
+     "start": 32.01,
+     "end": 32.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.17,
+   "end": 33.01,
+   "text": "escondido esse tempo",
+   "words": [
+    {
+     "word": "escondido",
+     "start": 32.17,
+     "end": 32.61
+    },
+    {
+     "word": "esse",
+     "start": 32.61,
+     "end": 32.79
+    },
+    {
+     "word": "tempo",
+     "start": 32.79,
+     "end": 33.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.05,
+   "end": 34.26,
+   "text": "todo. Pô",
+   "words": [
+    {
+     "word": "todo.",
+     "start": 33.05,
+     "end": 33.47
+    },
+    {
+     "word": "Pô",
+     "start": 33.47,
+     "end": 34.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.71,
+   "end": 40.21,
+   "text": "não faz sentido",
+   "words": [
+    {
+     "word": "não",
+     "start": 39.71,
+     "end": 39.75
+    },
+    {
+     "word": "faz",
+     "start": 39.75,
+     "end": 39.95
+    },
+    {
+     "word": "sentido",
+     "start": 39.95,
+     "end": 40.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.25,
+   "end": 41.43,
+   "text": "aquela foto. Será",
+   "words": [
+    {
+     "word": "aquela",
+     "start": 40.25,
+     "end": 40.49
+    },
+    {
+     "word": "foto.",
+     "start": 40.49,
+     "end": 40.93
+    },
+    {
+     "word": "Será",
+     "start": 40.93,
+     "end": 41.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.47,
+   "end": 42.13,
+   "text": "que não tem nada",
+   "words": [
+    {
+     "word": "que",
+     "start": 41.47,
+     "end": 41.61
+    },
+    {
+     "word": "não",
+     "start": 41.61,
+     "end": 41.75
+    },
+    {
+     "word": "tem",
+     "start": 41.75,
+     "end": 41.93
+    },
+    {
+     "word": "nada",
+     "start": 41.93,
+     "end": 42.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.17,
+   "end": 42.98,
+   "text": "a ver, galera?",
+   "words": [
+    {
+     "word": "a",
+     "start": 42.17,
+     "end": 42.31
+    },
+    {
+     "word": "ver,",
+     "start": 42.31,
+     "end": 42.43
+    },
+    {
+     "word": "galera?",
+     "start": 42.49,
+     "end": 42.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.87,
+   "end": 45.32,
+   "text": "Mentiras, pô. Não",
+   "words": [
+    {
+     "word": "Mentiras,",
+     "start": 43.87,
+     "end": 44.27
+    },
+    {
+     "word": "pô.",
+     "start": 44.43,
+     "end": 44.75
+    },
+    {
+     "word": "Não",
+     "start": 44.75,
+     "end": 45.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.57,
+   "end": 46.45,
+   "text": "é possível que o jogo ia deixar",
+   "words": [
+    {
+     "word": "é",
+     "start": 45.57,
+     "end": 45.65
+    },
+    {
+     "word": "possível",
+     "start": 45.65,
+     "end": 45.89
+    },
+    {
+     "word": "que",
+     "start": 45.89,
+     "end": 46.01
+    },
+    {
+     "word": "o",
+     "start": 46.01,
+     "end": 46.06
+    },
+    {
+     "word": "jogo",
+     "start": 46.06,
+     "end": 46.21
+    },
+    {
+     "word": "ia",
+     "start": 46.21,
+     "end": 46.27
+    },
+    {
+     "word": "deixar",
+     "start": 46.27,
+     "end": 46.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.49,
+   "end": 47.35,
+   "text": "essa ponta solta",
+   "words": [
+    {
+     "word": "essa",
+     "start": 46.49,
+     "end": 46.63
+    },
+    {
+     "word": "ponta",
+     "start": 46.63,
+     "end": 46.95
+    },
+    {
+     "word": "solta",
+     "start": 46.95,
+     "end": 47.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.39,
+   "end": 47.99,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 47.39,
+     "end": 47.99
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
