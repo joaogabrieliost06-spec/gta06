@@ -1,0 +1,73 @@
+{
+ "segments": [
+  {
+   "start": 3.71,
+   "end": 15.97,
+   "text": "Tá de sacanagem!",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 3.71,
+     "end": 12.84
+    },
+    {
+     "word": "de",
+     "start": 14.0,
+     "end": 14.4
+    },
+    {
+     "word": "sacanagem!",
+     "start": 14.4,
+     "end": 15.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.96,
+   "end": 58.1,
+   "text": "Mano, que porra",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 56.96,
+     "end": 57.56
+    },
+    {
+     "word": "que",
+     "start": 57.62,
+     "end": 57.7
+    },
+    {
+     "word": "porra",
+     "start": 57.7,
+     "end": 58.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.14,
+   "end": 59.13,
+   "text": "é essa, viado?",
+   "words": [
+    {
+     "word": "é",
+     "start": 58.14,
+     "end": 58.28
+    },
+    {
+     "word": "essa,",
+     "start": 58.28,
+     "end": 58.5
+    },
+    {
+     "word": "viado?",
+     "start": 58.66,
+     "end": 59.13
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
