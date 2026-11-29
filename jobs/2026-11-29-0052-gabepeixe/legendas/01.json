@@ -1,0 +1,1201 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.05,
+   "text": "Só banco merda",
+   "words": [
+    {
+     "word": "Só",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "banco",
+     "start": 0.12,
+     "end": 0.24
+    },
+    {
+     "word": "merda",
+     "start": 0.24,
+     "end": 1.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.48,
+   "end": 2.22,
+   "text": "não, esse banco eu",
+   "words": [
+    {
+     "word": "não,",
+     "start": 1.48,
+     "end": 1.62
+    },
+    {
+     "word": "esse",
+     "start": 1.68,
+     "end": 1.88
+    },
+    {
+     "word": "banco",
+     "start": 1.88,
+     "end": 2.14
+    },
+    {
+     "word": "eu",
+     "start": 2.14,
+     "end": 2.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.26,
+   "end": 3.96,
+   "text": "nem vi se tinha",
+   "words": [
+    {
+     "word": "nem",
+     "start": 2.26,
+     "end": 3.36
+    },
+    {
+     "word": "vi",
+     "start": 3.36,
+     "end": 3.52
+    },
+    {
+     "word": "se",
+     "start": 3.52,
+     "end": 3.7
+    },
+    {
+     "word": "tinha",
+     "start": 3.7,
+     "end": 3.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.0,
+   "end": 5.42,
+   "text": "alguma coisa por trás, só",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 4.0,
+     "end": 4.24
+    },
+    {
+     "word": "coisa",
+     "start": 4.24,
+     "end": 4.48
+    },
+    {
+     "word": "por",
+     "start": 4.48,
+     "end": 4.64
+    },
+    {
+     "word": "trás,",
+     "start": 4.64,
+     "end": 4.96
+    },
+    {
+     "word": "só",
+     "start": 5.36,
+     "end": 5.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.46,
+   "end": 5.91,
+   "text": "que mano, eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.46,
+     "end": 5.6
+    },
+    {
+     "word": "mano,",
+     "start": 5.6,
+     "end": 5.74
+    },
+    {
+     "word": "eu",
+     "start": 5.86,
+     "end": 5.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.94,
+   "end": 6.9,
+   "text": "simplesmente só",
+   "words": [
+    {
+     "word": "simplesmente",
+     "start": 5.94,
+     "end": 6.42
+    },
+    {
+     "word": "só",
+     "start": 6.42,
+     "end": 6.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.94,
+   "end": 8.12,
+   "text": "passei do lado",
+   "words": [
+    {
+     "word": "passei",
+     "start": 6.94,
+     "end": 7.8
+    },
+    {
+     "word": "do",
+     "start": 7.8,
+     "end": 7.94
+    },
+    {
+     "word": "lado",
+     "start": 7.94,
+     "end": 8.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.16,
+   "end": 9.06,
+   "text": "do bagulho e deu",
+   "words": [
+    {
+     "word": "do",
+     "start": 8.16,
+     "end": 8.32
+    },
+    {
+     "word": "bagulho",
+     "start": 8.32,
+     "end": 8.74
+    },
+    {
+     "word": "e",
+     "start": 8.74,
+     "end": 8.94
+    },
+    {
+     "word": "deu",
+     "start": 8.94,
+     "end": 9.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.1,
+   "end": 10.27,
+   "text": "ruim, viado, tipo",
+   "words": [
+    {
+     "word": "ruim,",
+     "start": 9.1,
+     "end": 9.36
+    },
+    {
+     "word": "viado,",
+     "start": 9.54,
+     "end": 9.7
+    },
+    {
+     "word": "tipo",
+     "start": 9.8,
+     "end": 10.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.96,
+   "end": 12.1,
+   "text": "eu parei meu carro",
+   "words": [
+    {
+     "word": "eu",
+     "start": 10.96,
+     "end": 11.16
+    },
+    {
+     "word": "parei",
+     "start": 11.16,
+     "end": 11.48
+    },
+    {
+     "word": "meu",
+     "start": 11.48,
+     "end": 11.64
+    },
+    {
+     "word": "carro",
+     "start": 11.64,
+     "end": 12.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.14,
+   "end": 13.14,
+   "text": "não faz sentido nenhum, não tava",
+   "words": [
+    {
+     "word": "não",
+     "start": 12.14,
+     "end": 12.18
+    },
+    {
+     "word": "faz",
+     "start": 12.18,
+     "end": 12.36
+    },
+    {
+     "word": "sentido",
+     "start": 12.36,
+     "end": 12.58
+    },
+    {
+     "word": "nenhum,",
+     "start": 12.58,
+     "end": 12.8
+    },
+    {
+     "word": "não",
+     "start": 12.92,
+     "end": 13.04
+    },
+    {
+     "word": "tava",
+     "start": 13.04,
+     "end": 13.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.18,
+   "end": 13.96,
+   "text": "mascarado, tava",
+   "words": [
+    {
+     "word": "mascarado,",
+     "start": 13.18,
+     "end": 13.78
+    },
+    {
+     "word": "tava",
+     "start": 13.88,
+     "end": 13.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.0,
+   "end": 15.03,
+   "text": "com meu carro",
+   "words": [
+    {
+     "word": "com",
+     "start": 14.0,
+     "end": 14.16
+    },
+    {
+     "word": "meu",
+     "start": 14.16,
+     "end": 14.32
+    },
+    {
+     "word": "carro",
+     "start": 14.32,
+     "end": 15.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.34,
+   "end": 16.12,
+   "text": "não tinha, pego",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.34,
+     "end": 15.4
+    },
+    {
+     "word": "tinha,",
+     "start": 15.4,
+     "end": 15.7
+    },
+    {
+     "word": "pego",
+     "start": 15.96,
+     "end": 16.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.16,
+   "end": 17.19,
+   "text": "a arma na mão",
+   "words": [
+    {
+     "word": "a",
+     "start": 16.16,
+     "end": 16.26
+    },
+    {
+     "word": "arma",
+     "start": 16.26,
+     "end": 16.44
+    },
+    {
+     "word": "na",
+     "start": 16.44,
+     "end": 16.62
+    },
+    {
+     "word": "mão",
+     "start": 16.62,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.6,
+   "end": 18.2,
+   "text": "tipo",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 17.6,
+     "end": 18.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.53,
+   "end": 19.84,
+   "text": "caralho, ué",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 18.53,
+     "end": 19.03
+    },
+    {
+     "word": "ué",
+     "start": 19.45,
+     "end": 19.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.3,
+   "end": 20.82,
+   "text": "não tinha feito",
+   "words": [
+    {
+     "word": "não",
+     "start": 20.3,
+     "end": 20.52
+    },
+    {
+     "word": "tinha",
+     "start": 20.52,
+     "end": 20.64
+    },
+    {
+     "word": "feito",
+     "start": 20.64,
+     "end": 20.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.86,
+   "end": 21.46,
+   "text": "nada",
+   "words": [
+    {
+     "word": "nada",
+     "start": 20.86,
+     "end": 21.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.94,
+   "end": 24.61,
+   "text": "tá ligado",
+   "words": [
+    {
+     "word": "tá",
+     "start": 23.94,
+     "end": 24.04
+    },
+    {
+     "word": "ligado",
+     "start": 24.04,
+     "end": 24.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.94,
+   "end": 33.42,
+   "text": "não fez sentido",
+   "words": [
+    {
+     "word": "não",
+     "start": 32.94,
+     "end": 33.06
+    },
+    {
+     "word": "fez",
+     "start": 33.06,
+     "end": 33.22
+    },
+    {
+     "word": "sentido",
+     "start": 33.22,
+     "end": 33.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.46,
+   "end": 34.61,
+   "text": "nenhum, eu",
+   "words": [
+    {
+     "word": "nenhum,",
+     "start": 33.46,
+     "end": 33.76
+    },
+    {
+     "word": "eu",
+     "start": 34.18,
+     "end": 34.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.04,
+   "end": 45.98,
+   "text": "acho também, né, eu",
+   "words": [
+    {
+     "word": "acho",
+     "start": 45.04,
+     "end": 45.2
+    },
+    {
+     "word": "também,",
+     "start": 45.2,
+     "end": 45.44
+    },
+    {
+     "word": "né,",
+     "start": 45.56,
+     "end": 45.61
+    },
+    {
+     "word": "eu",
+     "start": 45.84,
+     "end": 45.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.02,
+   "end": 46.48,
+   "text": "fiz alguma coisa",
+   "words": [
+    {
+     "word": "fiz",
+     "start": 46.02,
+     "end": 46.14
+    },
+    {
+     "word": "alguma",
+     "start": 46.14,
+     "end": 46.3
+    },
+    {
+     "word": "coisa",
+     "start": 46.3,
+     "end": 46.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.52,
+   "end": 47.26,
+   "text": "de errado, chat, eu",
+   "words": [
+    {
+     "word": "de",
+     "start": 46.52,
+     "end": 46.66
+    },
+    {
+     "word": "errado,",
+     "start": 46.66,
+     "end": 46.82
+    },
+    {
+     "word": "chat,",
+     "start": 46.96,
+     "end": 47.08
+    },
+    {
+     "word": "eu",
+     "start": 47.2,
+     "end": 47.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.3,
+   "end": 47.99,
+   "text": "não vi, mano",
+   "words": [
+    {
+     "word": "não",
+     "start": 47.3,
+     "end": 47.42
+    },
+    {
+     "word": "vi,",
+     "start": 47.42,
+     "end": 47.54
+    },
+    {
+     "word": "mano",
+     "start": 47.64,
+     "end": 47.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.69,
+   "end": 51.68,
+   "text": "naquele banco lá",
+   "words": [
+    {
+     "word": "naquele",
+     "start": 50.69,
+     "end": 51.01
+    },
+    {
+     "word": "banco",
+     "start": 51.01,
+     "end": 51.25
+    },
+    {
+     "word": "lá",
+     "start": 51.25,
+     "end": 51.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.16,
+   "end": 68.14,
+   "text": "você não teve calma",
+   "words": [
+    {
+     "word": "você",
+     "start": 67.16,
+     "end": 67.4
+    },
+    {
+     "word": "não",
+     "start": 67.4,
+     "end": 67.5
+    },
+    {
+     "word": "teve",
+     "start": 67.5,
+     "end": 67.66
+    },
+    {
+     "word": "calma",
+     "start": 67.66,
+     "end": 68.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.18,
+   "end": 68.87,
+   "text": "irmão",
+   "words": [
+    {
+     "word": "irmão",
+     "start": 68.18,
+     "end": 68.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.2,
+   "end": 70.04,
+   "text": "como assim, mano",
+   "words": [
+    {
+     "word": "como",
+     "start": 69.2,
+     "end": 69.42
+    },
+    {
+     "word": "assim,",
+     "start": 69.42,
+     "end": 69.66
+    },
+    {
+     "word": "mano",
+     "start": 69.82,
+     "end": 70.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.08,
+   "end": 71.18,
+   "text": "por que eles estão fazendo perímetro",
+   "words": [
+    {
+     "word": "por",
+     "start": 70.08,
+     "end": 70.24
+    },
+    {
+     "word": "que",
+     "start": 70.24,
+     "end": 70.34
+    },
+    {
+     "word": "eles",
+     "start": 70.34,
+     "end": 70.46
+    },
+    {
+     "word": "estão",
+     "start": 70.46,
+     "end": 70.52
+    },
+    {
+     "word": "fazendo",
+     "start": 70.52,
+     "end": 70.74
+    },
+    {
+     "word": "perímetro",
+     "start": 70.84,
+     "end": 71.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.22,
+   "end": 72.76,
+   "text": "aqui se eu já",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 71.22,
+     "end": 71.42
+    },
+    {
+     "word": "se",
+     "start": 71.42,
+     "end": 71.62
+    },
+    {
+     "word": "eu",
+     "start": 71.62,
+     "end": 71.86
+    },
+    {
+     "word": "já",
+     "start": 71.86,
+     "end": 72.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.8,
+   "end": 74.23,
+   "text": "paro de cozinhar",
+   "words": [
+    {
+     "word": "paro",
+     "start": 72.8,
+     "end": 73.4
+    },
+    {
+     "word": "de",
+     "start": 73.4,
+     "end": 73.56
+    },
+    {
+     "word": "cozinhar",
+     "start": 73.56,
+     "end": 74.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.39,
+   "end": 74.99,
+   "text": "Enfim",
+   "words": [
+    {
+     "word": "Enfim",
+     "start": 74.39,
+     "end": 74.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.05,
+   "end": 76.25,
+   "text": "eu não fiz nada, viado",
+   "words": [
+    {
+     "word": "eu",
+     "start": 75.05,
+     "end": 75.13
+    },
+    {
+     "word": "não",
+     "start": 75.13,
+     "end": 75.25
+    },
+    {
+     "word": "fiz",
+     "start": 75.25,
+     "end": 75.45
+    },
+    {
+     "word": "nada,",
+     "start": 75.45,
+     "end": 75.73
+    },
+    {
+     "word": "viado",
+     "start": 75.97,
+     "end": 76.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.29,
+   "end": 77.07,
+   "text": "Tipo, eu não",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 76.29,
+     "end": 76.51
+    },
+    {
+     "word": "eu",
+     "start": 76.55,
+     "end": 76.6
+    },
+    {
+     "word": "não",
+     "start": 76.6,
+     "end": 77.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.11,
+   "end": 77.83,
+   "text": "Mano, eu não entendi",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 77.11,
+     "end": 77.47
+    },
+    {
+     "word": "eu",
+     "start": 77.53,
+     "end": 77.58
+    },
+    {
+     "word": "não",
+     "start": 77.58,
+     "end": 77.63
+    },
+    {
+     "word": "entendi",
+     "start": 77.63,
+     "end": 77.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.87,
+   "end": 78.47,
+   "text": "nada porque o cara",
+   "words": [
+    {
+     "word": "nada",
+     "start": 77.87,
+     "end": 78.07
+    },
+    {
+     "word": "porque",
+     "start": 78.07,
+     "end": 78.25
+    },
+    {
+     "word": "o",
+     "start": 78.25,
+     "end": 78.41
+    },
+    {
+     "word": "cara",
+     "start": 78.41,
+     "end": 78.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.51,
+   "end": 79.38,
+   "text": "veio pra cima de mim e deu",
+   "words": [
+    {
+     "word": "veio",
+     "start": 78.51,
+     "end": 78.67
+    },
+    {
+     "word": "pra",
+     "start": 78.67,
+     "end": 78.77
+    },
+    {
+     "word": "cima",
+     "start": 78.77,
+     "end": 78.93
+    },
+    {
+     "word": "de",
+     "start": 78.93,
+     "end": 79.07
+    },
+    {
+     "word": "mim",
+     "start": 79.07,
+     "end": 79.21
+    },
+    {
+     "word": "e",
+     "start": 79.21,
+     "end": 79.33
+    },
+    {
+     "word": "deu",
+     "start": 79.33,
+     "end": 79.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.41,
+   "end": 80.25,
+   "text": "o crime denunciado",
+   "words": [
+    {
+     "word": "o",
+     "start": 79.41,
+     "end": 79.51
+    },
+    {
+     "word": "crime",
+     "start": 79.51,
+     "end": 79.63
+    },
+    {
+     "word": "denunciado",
+     "start": 79.63,
+     "end": 80.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.29,
+   "end": 80.91,
+   "text": "Eu não tentei roubar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 80.29,
+     "end": 80.31
+    },
+    {
+     "word": "não",
+     "start": 80.31,
+     "end": 80.41
+    },
+    {
+     "word": "tentei",
+     "start": 80.41,
+     "end": 80.65
+    },
+    {
+     "word": "roubar",
+     "start": 80.65,
+     "end": 80.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.95,
+   "end": 81.45,
+   "text": "ele. Eu não tava",
+   "words": [
+    {
+     "word": "ele.",
+     "start": 80.95,
+     "end": 81.15
+    },
+    {
+     "word": "Eu",
+     "start": 81.23,
+     "end": 81.28
+    },
+    {
+     "word": "não",
+     "start": 81.28,
+     "end": 81.35
+    },
+    {
+     "word": "tava",
+     "start": 81.35,
+     "end": 81.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.49,
+   "end": 82.11,
+   "text": "de arma, não tava",
+   "words": [
+    {
+     "word": "de",
+     "start": 81.49,
+     "end": 81.65
+    },
+    {
+     "word": "arma,",
+     "start": 81.65,
+     "end": 81.91
+    },
+    {
+     "word": "não",
+     "start": 81.97,
+     "end": 82.05
+    },
+    {
+     "word": "tava",
+     "start": 82.05,
+     "end": 82.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.15,
+   "end": 82.99,
+   "text": "de máscara",
+   "words": [
+    {
+     "word": "de",
+     "start": 82.15,
+     "end": 82.31
+    },
+    {
+     "word": "máscara",
+     "start": 82.31,
+     "end": 82.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.03,
+   "end": 84.03,
+   "text": "Eu não fiz nada",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 83.03,
+     "end": 83.33
+    },
+    {
+     "word": "não",
+     "start": 83.33,
+     "end": 83.43
+    },
+    {
+     "word": "fiz",
+     "start": 83.43,
+     "end": 83.59
+    },
+    {
+     "word": "nada",
+     "start": 83.59,
+     "end": 84.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.07,
+   "end": 84.73,
+   "text": "Tipo, literalmente",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 84.07,
+     "end": 84.23
+    },
+    {
+     "word": "literalmente",
+     "start": 84.33,
+     "end": 84.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.77,
+   "end": 85.56,
+   "text": "eu não fiz nada",
+   "words": [
+    {
+     "word": "eu",
+     "start": 84.77,
+     "end": 84.85
+    },
+    {
+     "word": "não",
+     "start": 84.85,
+     "end": 84.91
+    },
+    {
+     "word": "fiz",
+     "start": 84.91,
+     "end": 85.05
+    },
+    {
+     "word": "nada",
+     "start": 85.05,
+     "end": 85.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.27,
+   "end": 87.81,
+   "text": "Simplesmente o cara",
+   "words": [
+    {
+     "word": "Simplesmente",
+     "start": 87.27,
+     "end": 87.59
+    },
+    {
+     "word": "o",
+     "start": 87.59,
+     "end": 87.71
+    },
+    {
+     "word": "cara",
+     "start": 87.71,
+     "end": 87.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.85,
+   "end": 89.14,
+   "text": "só foda-se",
+   "words": [
+    {
+     "word": "só",
+     "start": 87.85,
+     "end": 88.09
+    },
+    {
+     "word": "foda-se",
+     "start": 88.43,
+     "end": 89.14
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
