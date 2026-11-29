@@ -1,0 +1,628 @@
+{
+ "segments": [
+  {
+   "start": 2.25,
+   "end": 3.79,
+   "text": "caramba, peço perdão",
+   "words": [
+    {
+     "word": "caramba,",
+     "start": 2.25,
+     "end": 2.83
+    },
+    {
+     "word": "peço",
+     "start": 2.99,
+     "end": 3.41
+    },
+    {
+     "word": "perdão",
+     "start": 3.41,
+     "end": 3.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.83,
+   "end": 4.83,
+   "text": "senhor, por bater",
+   "words": [
+    {
+     "word": "senhor,",
+     "start": 3.83,
+     "end": 4.13
+    },
+    {
+     "word": "por",
+     "start": 4.39,
+     "end": 4.65
+    },
+    {
+     "word": "bater",
+     "start": 4.65,
+     "end": 4.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.87,
+   "end": 5.89,
+   "text": "no seu carro",
+   "words": [
+    {
+     "word": "no",
+     "start": 4.87,
+     "end": 5.09
+    },
+    {
+     "word": "seu",
+     "start": 5.09,
+     "end": 5.27
+    },
+    {
+     "word": "carro",
+     "start": 5.27,
+     "end": 5.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.93,
+   "end": 7.04,
+   "text": "seu merdinha",
+   "words": [
+    {
+     "word": "seu",
+     "start": 5.93,
+     "end": 6.13
+    },
+    {
+     "word": "merdinha",
+     "start": 6.13,
+     "end": 7.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.71,
+   "end": 8.64,
+   "text": "perdeu ele",
+   "words": [
+    {
+     "word": "perdeu",
+     "start": 7.71,
+     "end": 8.17
+    },
+    {
+     "word": "ele",
+     "start": 8.17,
+     "end": 8.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.33,
+   "end": 14.04,
+   "text": "ué",
+   "words": [
+    {
+     "word": "ué",
+     "start": 13.33,
+     "end": 14.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.73,
+   "end": 15.33,
+   "text": "ué",
+   "words": [
+    {
+     "word": "ué",
+     "start": 14.73,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.35,
+   "end": 17.8,
+   "text": "achei que era uma. Porsche, viado",
+   "words": [
+    {
+     "word": "achei",
+     "start": 16.35,
+     "end": 16.47
+    },
+    {
+     "word": "que",
+     "start": 16.47,
+     "end": 16.57
+    },
+    {
+     "word": "era",
+     "start": 16.57,
+     "end": 16.62
+    },
+    {
+     "word": "uma.",
+     "start": 16.62,
+     "end": 16.77
+    },
+    {
+     "word": "Porsche,",
+     "start": 16.77,
+     "end": 17.15
+    },
+    {
+     "word": "viado",
+     "start": 17.31,
+     "end": 17.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.18,
+   "end": 36.9,
+   "text": "sou o pior motorista",
+   "words": [
+    {
+     "word": "sou",
+     "start": 35.18,
+     "end": 35.42
+    },
+    {
+     "word": "o",
+     "start": 35.42,
+     "end": 35.7
+    },
+    {
+     "word": "pior",
+     "start": 35.7,
+     "end": 35.88
+    },
+    {
+     "word": "motorista",
+     "start": 35.88,
+     "end": 36.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.94,
+   "end": 40.09,
+   "text": "do mundo, disparado",
+   "words": [
+    {
+     "word": "do",
+     "start": 36.94,
+     "end": 37.68
+    },
+    {
+     "word": "mundo,",
+     "start": 38.08,
+     "end": 38.8
+    },
+    {
+     "word": "disparado",
+     "start": 38.8,
+     "end": 40.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.0,
+   "end": 43.96,
+   "text": "fudeu minha moto",
+   "words": [
+    {
+     "word": "fudeu",
+     "start": 43.0,
+     "end": 43.38
+    },
+    {
+     "word": "minha",
+     "start": 43.38,
+     "end": 43.56
+    },
+    {
+     "word": "moto",
+     "start": 43.56,
+     "end": 43.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.0,
+   "end": 45.25,
+   "text": "lá longe",
+   "words": [
+    {
+     "word": "lá",
+     "start": 44.0,
+     "end": 44.4
+    },
+    {
+     "word": "longe",
+     "start": 44.4,
+     "end": 45.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.7,
+   "end": 46.58,
+   "text": "num prédio",
+   "words": [
+    {
+     "word": "num",
+     "start": 45.7,
+     "end": 45.9
+    },
+    {
+     "word": "prédio",
+     "start": 45.9,
+     "end": 46.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.62,
+   "end": 48.23,
+   "text": "seu arrombado",
+   "words": [
+    {
+     "word": "seu",
+     "start": 46.62,
+     "end": 47.06
+    },
+    {
+     "word": "arrombado",
+     "start": 47.06,
+     "end": 48.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.83,
+   "end": 49.29,
+   "text": "prefiro roubar",
+   "words": [
+    {
+     "word": "prefiro",
+     "start": 48.83,
+     "end": 49.09
+    },
+    {
+     "word": "roubar",
+     "start": 49.09,
+     "end": 49.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.33,
+   "end": 50.01,
+   "text": "um carro do que ela pegar",
+   "words": [
+    {
+     "word": "um",
+     "start": 49.33,
+     "end": 49.43
+    },
+    {
+     "word": "carro",
+     "start": 49.43,
+     "end": 49.63
+    },
+    {
+     "word": "do",
+     "start": 49.63,
+     "end": 49.71
+    },
+    {
+     "word": "que",
+     "start": 49.71,
+     "end": 49.77
+    },
+    {
+     "word": "ela",
+     "start": 49.77,
+     "end": 49.85
+    },
+    {
+     "word": "pegar",
+     "start": 49.85,
+     "end": 50.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.05,
+   "end": 50.74,
+   "text": "minha moto",
+   "words": [
+    {
+     "word": "minha",
+     "start": 50.05,
+     "end": 50.21
+    },
+    {
+     "word": "moto",
+     "start": 50.21,
+     "end": 50.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.23,
+   "end": 52.7,
+   "text": "num prédio em construção",
+   "words": [
+    {
+     "word": "num",
+     "start": 51.23,
+     "end": 51.41
+    },
+    {
+     "word": "prédio",
+     "start": 51.41,
+     "end": 51.67
+    },
+    {
+     "word": "em",
+     "start": 51.67,
+     "end": 51.83
+    },
+    {
+     "word": "construção",
+     "start": 51.83,
+     "end": 52.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.57,
+   "end": 58.05,
+   "text": "cara, acho que",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 57.57,
+     "end": 57.79
+    },
+    {
+     "word": "acho",
+     "start": 57.91,
+     "end": 57.99
+    },
+    {
+     "word": "que",
+     "start": 57.99,
+     "end": 58.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.09,
+   "end": 59.13,
+   "text": "é melhor esperar 25",
+   "words": [
+    {
+     "word": "é",
+     "start": 58.09,
+     "end": 58.17
+    },
+    {
+     "word": "melhor",
+     "start": 58.17,
+     "end": 58.33
+    },
+    {
+     "word": "esperar",
+     "start": 58.33,
+     "end": 58.63
+    },
+    {
+     "word": "25",
+     "start": 58.63,
+     "end": 59.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.17,
+   "end": 59.77,
+   "text": "minutos pro",
+   "words": [
+    {
+     "word": "minutos",
+     "start": 59.17,
+     "end": 59.61
+    },
+    {
+     "word": "pro",
+     "start": 59.61,
+     "end": 59.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.81,
+   "end": 60.51,
+   "text": "meu carro chegar",
+   "words": [
+    {
+     "word": "meu",
+     "start": 59.81,
+     "end": 60.09
+    },
+    {
+     "word": "carro",
+     "start": 60.09,
+     "end": 60.33
+    },
+    {
+     "word": "chegar",
+     "start": 60.33,
+     "end": 60.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.55,
+   "end": 61.35,
+   "text": "no destino",
+   "words": [
+    {
+     "word": "no",
+     "start": 60.55,
+     "end": 60.73
+    },
+    {
+     "word": "destino",
+     "start": 60.73,
+     "end": 61.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.39,
+   "end": 62.4,
+   "text": "no piloto automático, sem",
+   "words": [
+    {
+     "word": "no",
+     "start": 61.39,
+     "end": 61.59
+    },
+    {
+     "word": "piloto",
+     "start": 61.59,
+     "end": 61.79
+    },
+    {
+     "word": "automático,",
+     "start": 61.79,
+     "end": 62.23
+    },
+    {
+     "word": "sem",
+     "start": 62.35,
+     "end": 62.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.43,
+   "end": 63.11,
+   "text": "quebrar, do que eu",
+   "words": [
+    {
+     "word": "quebrar,",
+     "start": 62.43,
+     "end": 62.77
+    },
+    {
+     "word": "do",
+     "start": 62.91,
+     "end": 62.96
+    },
+    {
+     "word": "que",
+     "start": 62.96,
+     "end": 63.05
+    },
+    {
+     "word": "eu",
+     "start": 63.05,
+     "end": 63.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.15,
+   "end": 63.63,
+   "text": "dirigir e ficar",
+   "words": [
+    {
+     "word": "dirigir",
+     "start": 63.15,
+     "end": 63.49
+    },
+    {
+     "word": "e",
+     "start": 63.49,
+     "end": 63.57
+    },
+    {
+     "word": "ficar",
+     "start": 63.57,
+     "end": 63.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.67,
+   "end": 64.35,
+   "text": "quebrando e gastando",
+   "words": [
+    {
+     "word": "quebrando",
+     "start": 63.67,
+     "end": 64.03
+    },
+    {
+     "word": "e",
+     "start": 64.03,
+     "end": 64.11
+    },
+    {
+     "word": "gastando",
+     "start": 64.11,
+     "end": 64.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.39,
+   "end": 64.99,
+   "text": "dinheiro",
+   "words": [
+    {
+     "word": "dinheiro",
+     "start": 64.39,
+     "end": 64.99
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
