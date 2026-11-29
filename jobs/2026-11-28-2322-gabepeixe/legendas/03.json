@@ -1,0 +1,112 @@
+{
+ "segments": [
+  {
+   "start": 3.08,
+   "end": 4.09,
+   "text": "Rapaz",
+   "words": [
+    {
+     "word": "Rapaz",
+     "start": 3.08,
+     "end": 4.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.76,
+   "end": 6.51,
+   "text": "negócio tá perigoso",
+   "words": [
+    {
+     "word": "negócio",
+     "start": 4.76,
+     "end": 4.98
+    },
+    {
+     "word": "tá",
+     "start": 4.98,
+     "end": 5.2
+    },
+    {
+     "word": "perigoso",
+     "start": 5.28,
+     "end": 6.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.8,
+   "end": 34.13,
+   "text": "Se bater",
+   "words": [
+    {
+     "word": "Se",
+     "start": 32.8,
+     "end": 33.56
+    },
+    {
+     "word": "bater",
+     "start": 33.56,
+     "end": 34.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.76,
+   "end": 37.48,
+   "text": "grande Dodô",
+   "words": [
+    {
+     "word": "grande",
+     "start": 36.76,
+     "end": 36.98
+    },
+    {
+     "word": "Dodô",
+     "start": 36.98,
+     "end": 37.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.52,
+   "end": 38.46,
+   "text": "ex-atacante do São",
+   "words": [
+    {
+     "word": "ex-atacante",
+     "start": 37.52,
+     "end": 38.2
+    },
+    {
+     "word": "do",
+     "start": 38.2,
+     "end": 38.34
+    },
+    {
+     "word": "São",
+     "start": 38.34,
+     "end": 38.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.5,
+   "end": 39.11,
+   "text": "Paulo",
+   "words": [
+    {
+     "word": "Paulo",
+     "start": 38.5,
+     "end": 39.11
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
