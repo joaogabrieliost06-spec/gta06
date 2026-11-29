@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, carro forte, banco, stealth, Ocean Beach, PS5, Playstation, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:04:47",
+   "fim": "0:06:16",
+   "titulo": "EU NÃO FIZ NADA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:07:44",
+   "fim": "0:08:14",
+   "titulo": "ELES LEMBRAM DE VOCÊ? MENTIRA"
+  },
+  {
+   "id": "03",
+   "inicio": "0:09:15",
+   "fim": "0:10:36",
+   "titulo": "EU SÓ QUERIA UM BANCO NO STEALTH"
+  },
+  {
+   "id": "04",
+   "inicio": "0:11:52",
+   "fim": "0:13:04",
+   "titulo": "MAIS FÁCIL GANHAR NA MEGA-SENA"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:05",
+   "fim": "0:17:56",
+   "titulo": "QUEM NÃO TEM PLAY, DÁ PRO AMIGO"
+  }
+ ]
+}
