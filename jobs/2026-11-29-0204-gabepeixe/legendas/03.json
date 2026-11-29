@@ -1,0 +1,508 @@
+{
+ "segments": [
+  {
+   "start": 1.99,
+   "end": 2.89,
+   "text": "Isso era um ritual",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 1.99,
+     "end": 2.29
+    },
+    {
+     "word": "era",
+     "start": 2.29,
+     "end": 2.41
+    },
+    {
+     "word": "um",
+     "start": 2.41,
+     "end": 2.51
+    },
+    {
+     "word": "ritual",
+     "start": 2.51,
+     "end": 2.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.93,
+   "end": 3.8,
+   "text": "no",
+   "words": [
+    {
+     "word": "no",
+     "start": 2.93,
+     "end": 3.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.25,
+   "end": 4.89,
+   "text": "qual só precisava",
+   "words": [
+    {
+     "word": "qual",
+     "start": 4.25,
+     "end": 4.45
+    },
+    {
+     "word": "só",
+     "start": 4.45,
+     "end": 4.59
+    },
+    {
+     "word": "precisava",
+     "start": 4.59,
+     "end": 4.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.93,
+   "end": 5.77,
+   "text": "acender uma vela",
+   "words": [
+    {
+     "word": "acender",
+     "start": 4.93,
+     "end": 5.21
+    },
+    {
+     "word": "uma",
+     "start": 5.21,
+     "end": 5.39
+    },
+    {
+     "word": "vela",
+     "start": 5.39,
+     "end": 5.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.81,
+   "end": 7.01,
+   "text": "pra reviver o gato",
+   "words": [
+    {
+     "word": "pra",
+     "start": 5.81,
+     "end": 6.05
+    },
+    {
+     "word": "reviver",
+     "start": 6.05,
+     "end": 6.55
+    },
+    {
+     "word": "o",
+     "start": 6.55,
+     "end": 6.67
+    },
+    {
+     "word": "gato",
+     "start": 6.67,
+     "end": 7.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.05,
+   "end": 7.65,
+   "text": "o gato preto",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.05,
+     "end": 7.15
+    },
+    {
+     "word": "gato",
+     "start": 7.15,
+     "end": 7.35
+    },
+    {
+     "word": "preto",
+     "start": 7.35,
+     "end": 7.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.69,
+   "end": 8.7,
+   "text": "que tinha morrido",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.69,
+     "end": 7.79
+    },
+    {
+     "word": "tinha",
+     "start": 7.79,
+     "end": 7.95
+    },
+    {
+     "word": "morrido",
+     "start": 7.95,
+     "end": 8.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.07,
+   "end": 10.17,
+   "text": "Basicamente eu tava",
+   "words": [
+    {
+     "word": "Basicamente",
+     "start": 9.07,
+     "end": 9.85
+    },
+    {
+     "word": "eu",
+     "start": 9.85,
+     "end": 10.03
+    },
+    {
+     "word": "tava",
+     "start": 10.03,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.21,
+   "end": 10.85,
+   "text": "vendo ele",
+   "words": [
+    {
+     "word": "vendo",
+     "start": 10.21,
+     "end": 10.51
+    },
+    {
+     "word": "ele",
+     "start": 10.51,
+     "end": 10.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.89,
+   "end": 12.28,
+   "text": "em espírito me",
+   "words": [
+    {
+     "word": "em",
+     "start": 10.89,
+     "end": 11.51
+    },
+    {
+     "word": "espírito",
+     "start": 11.66,
+     "end": 12.2
+    },
+    {
+     "word": "me",
+     "start": 12.2,
+     "end": 12.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.32,
+   "end": 13.28,
+   "text": "levando pros lugares",
+   "words": [
+    {
+     "word": "levando",
+     "start": 12.32,
+     "end": 12.66
+    },
+    {
+     "word": "pros",
+     "start": 12.66,
+     "end": 12.84
+    },
+    {
+     "word": "lugares",
+     "start": 12.84,
+     "end": 13.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.32,
+   "end": 14.13,
+   "text": "pra",
+   "words": [
+    {
+     "word": "pra",
+     "start": 13.32,
+     "end": 14.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.99,
+   "end": 15.67,
+   "text": "poder ajudar ele",
+   "words": [
+    {
+     "word": "poder",
+     "start": 14.99,
+     "end": 15.23
+    },
+    {
+     "word": "ajudar",
+     "start": 15.23,
+     "end": 15.55
+    },
+    {
+     "word": "ele",
+     "start": 15.55,
+     "end": 15.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.71,
+   "end": 16.31,
+   "text": "a",
+   "words": [
+    {
+     "word": "a",
+     "start": 15.71,
+     "end": 16.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.13,
+   "end": 28.78,
+   "text": "Ok",
+   "words": [
+    {
+     "word": "Ok",
+     "start": 28.13,
+     "end": 28.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.23,
+   "end": 30.42,
+   "text": "o que vocês acharam?",
+   "words": [
+    {
+     "word": "o",
+     "start": 29.23,
+     "end": 29.37
+    },
+    {
+     "word": "que",
+     "start": 29.37,
+     "end": 29.42
+    },
+    {
+     "word": "vocês",
+     "start": 29.42,
+     "end": 29.69
+    },
+    {
+     "word": "acharam?",
+     "start": 29.69,
+     "end": 30.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.89,
+   "end": 44.45,
+   "text": "Na verdade, e",
+   "words": [
+    {
+     "word": "Na",
+     "start": 43.89,
+     "end": 44.05
+    },
+    {
+     "word": "verdade,",
+     "start": 44.05,
+     "end": 44.31
+    },
+    {
+     "word": "e",
+     "start": 44.37,
+     "end": 44.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.49,
+   "end": 45.3,
+   "text": "a casa agora?",
+   "words": [
+    {
+     "word": "a",
+     "start": 44.49,
+     "end": 44.59
+    },
+    {
+     "word": "casa",
+     "start": 44.59,
+     "end": 44.77
+    },
+    {
+     "word": "agora?",
+     "start": 44.77,
+     "end": 45.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.43,
+   "end": 59.43,
+   "text": "Não, eu naquela sala",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 58.43,
+     "end": 58.59
+    },
+    {
+     "word": "eu",
+     "start": 58.71,
+     "end": 58.87
+    },
+    {
+     "word": "naquela",
+     "start": 58.87,
+     "end": 59.21
+    },
+    {
+     "word": "sala",
+     "start": 59.21,
+     "end": 59.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.47,
+   "end": 59.93,
+   "text": "tava esperando",
+   "words": [
+    {
+     "word": "tava",
+     "start": 59.47,
+     "end": 59.63
+    },
+    {
+     "word": "esperando",
+     "start": 59.63,
+     "end": 59.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.97,
+   "end": 61.31,
+   "text": "uma parada não ter",
+   "words": [
+    {
+     "word": "uma",
+     "start": 59.97,
+     "end": 60.15
+    },
+    {
+     "word": "parada",
+     "start": 60.15,
+     "end": 60.59
+    },
+    {
+     "word": "não",
+     "start": 60.59,
+     "end": 61.13
+    },
+    {
+     "word": "ter",
+     "start": 61.13,
+     "end": 61.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.35,
+   "end": 62.43,
+   "text": "sido ruim, foi legal",
+   "words": [
+    {
+     "word": "sido",
+     "start": 61.35,
+     "end": 61.57
+    },
+    {
+     "word": "ruim,",
+     "start": 61.57,
+     "end": 62.07
+    },
+    {
+     "word": "foi",
+     "start": 62.15,
+     "end": 62.23
+    },
+    {
+     "word": "legal",
+     "start": 62.23,
+     "end": 62.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.47,
+   "end": 63.3,
+   "text": "pra caralho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 62.47,
+     "end": 62.65
+    },
+    {
+     "word": "caralho",
+     "start": 62.65,
+     "end": 63.3
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
