@@ -1,0 +1,833 @@
+{
+ "segments": [
+  {
+   "start": 2.35,
+   "end": 2.85,
+   "text": "Mano, eu não",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 2.35,
+     "end": 2.69
+    },
+    {
+     "word": "eu",
+     "start": 2.73,
+     "end": 2.78
+    },
+    {
+     "word": "não",
+     "start": 2.78,
+     "end": 2.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.89,
+   "end": 4.07,
+   "text": "tô, juro por Deus",
+   "words": [
+    {
+     "word": "tô,",
+     "start": 2.89,
+     "end": 3.09
+    },
+    {
+     "word": "juro",
+     "start": 3.29,
+     "end": 3.39
+    },
+    {
+     "word": "por",
+     "start": 3.39,
+     "end": 3.57
+    },
+    {
+     "word": "Deus",
+     "start": 3.57,
+     "end": 4.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.11,
+   "end": 4.61,
+   "text": "que eu não tô fazendo",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.11,
+     "end": 4.15
+    },
+    {
+     "word": "eu",
+     "start": 4.15,
+     "end": 4.21
+    },
+    {
+     "word": "não",
+     "start": 4.21,
+     "end": 4.29
+    },
+    {
+     "word": "tô",
+     "start": 4.29,
+     "end": 4.41
+    },
+    {
+     "word": "fazendo",
+     "start": 4.41,
+     "end": 4.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.65,
+   "end": 5.64,
+   "text": "de propósito, viado",
+   "words": [
+    {
+     "word": "de",
+     "start": 4.65,
+     "end": 4.77
+    },
+    {
+     "word": "propósito,",
+     "start": 4.77,
+     "end": 5.19
+    },
+    {
+     "word": "viado",
+     "start": 5.25,
+     "end": 5.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.81,
+   "end": 8.03,
+   "text": "Pela minha vida",
+   "words": [
+    {
+     "word": "Pela",
+     "start": 6.81,
+     "end": 7.35
+    },
+    {
+     "word": "minha",
+     "start": 7.35,
+     "end": 7.57
+    },
+    {
+     "word": "vida",
+     "start": 7.57,
+     "end": 8.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.07,
+   "end": 8.81,
+   "text": "e tudo que",
+   "words": [
+    {
+     "word": "e",
+     "start": 8.07,
+     "end": 8.57
+    },
+    {
+     "word": "tudo",
+     "start": 8.57,
+     "end": 8.75
+    },
+    {
+     "word": "que",
+     "start": 8.75,
+     "end": 8.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.85,
+   "end": 9.6,
+   "text": "é mais sagrado, eu",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.85,
+     "end": 8.93
+    },
+    {
+     "word": "mais",
+     "start": 8.93,
+     "end": 9.07
+    },
+    {
+     "word": "sagrado,",
+     "start": 9.07,
+     "end": 9.47
+    },
+    {
+     "word": "eu",
+     "start": 9.55,
+     "end": 9.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.61,
+   "end": 10.07,
+   "text": "não tô fazendo",
+   "words": [
+    {
+     "word": "não",
+     "start": 9.61,
+     "end": 9.69
+    },
+    {
+     "word": "tô",
+     "start": 9.69,
+     "end": 9.85
+    },
+    {
+     "word": "fazendo",
+     "start": 9.85,
+     "end": 10.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.11,
+   "end": 10.93,
+   "text": "de propósito, viado",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.11,
+     "end": 10.23
+    },
+    {
+     "word": "propósito,",
+     "start": 10.23,
+     "end": 10.67
+    },
+    {
+     "word": "viado",
+     "start": 10.77,
+     "end": 10.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.97,
+   "end": 11.68,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 10.97,
+     "end": 11.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.34,
+   "end": 18.95,
+   "text": "juro, e se prepara",
+   "words": [
+    {
+     "word": "juro,",
+     "start": 17.34,
+     "end": 17.74
+    },
+    {
+     "word": "e",
+     "start": 17.95,
+     "end": 18.23
+    },
+    {
+     "word": "se",
+     "start": 18.23,
+     "end": 18.37
+    },
+    {
+     "word": "prepara",
+     "start": 18.37,
+     "end": 18.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.99,
+   "end": 19.59,
+   "text": "tá?",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 18.99,
+     "end": 19.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.92,
+   "end": 20.84,
+   "text": "Eu zerando o jogo",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 19.92,
+     "end": 20.16
+    },
+    {
+     "word": "zerando",
+     "start": 20.16,
+     "end": 20.5
+    },
+    {
+     "word": "o",
+     "start": 20.5,
+     "end": 20.6
+    },
+    {
+     "word": "jogo",
+     "start": 20.6,
+     "end": 20.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.88,
+   "end": 21.75,
+   "text": "tendo o meu final",
+   "words": [
+    {
+     "word": "tendo",
+     "start": 20.88,
+     "end": 20.98
+    },
+    {
+     "word": "o",
+     "start": 20.98,
+     "end": 21.08
+    },
+    {
+     "word": "meu",
+     "start": 21.08,
+     "end": 21.14
+    },
+    {
+     "word": "final",
+     "start": 21.14,
+     "end": 21.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.96,
+   "end": 22.78,
+   "text": "independente de como",
+   "words": [
+    {
+     "word": "independente",
+     "start": 21.96,
+     "end": 22.54
+    },
+    {
+     "word": "de",
+     "start": 22.54,
+     "end": 22.64
+    },
+    {
+     "word": "como",
+     "start": 22.64,
+     "end": 22.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.82,
+   "end": 24.12,
+   "text": "for. Eu vou acabar",
+   "words": [
+    {
+     "word": "for.",
+     "start": 22.82,
+     "end": 23.12
+    },
+    {
+     "word": "Eu",
+     "start": 23.12,
+     "end": 23.64
+    },
+    {
+     "word": "vou",
+     "start": 23.64,
+     "end": 23.8
+    },
+    {
+     "word": "acabar",
+     "start": 23.8,
+     "end": 24.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.16,
+   "end": 25.05,
+   "text": "com essa cidade, eu",
+   "words": [
+    {
+     "word": "com",
+     "start": 24.16,
+     "end": 24.4
+    },
+    {
+     "word": "essa",
+     "start": 24.4,
+     "end": 24.54
+    },
+    {
+     "word": "cidade,",
+     "start": 24.54,
+     "end": 24.86
+    },
+    {
+     "word": "eu",
+     "start": 25.0,
+     "end": 25.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.02,
+   "end": 25.58,
+   "text": "vou fazer as coisas",
+   "words": [
+    {
+     "word": "vou",
+     "start": 25.02,
+     "end": 25.1
+    },
+    {
+     "word": "fazer",
+     "start": 25.1,
+     "end": 25.28
+    },
+    {
+     "word": "as",
+     "start": 25.28,
+     "end": 25.42
+    },
+    {
+     "word": "coisas",
+     "start": 25.42,
+     "end": 25.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.62,
+   "end": 26.42,
+   "text": "mais absurdas",
+   "words": [
+    {
+     "word": "mais",
+     "start": 25.62,
+     "end": 25.84
+    },
+    {
+     "word": "absurdas",
+     "start": 25.84,
+     "end": 26.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.46,
+   "end": 27.82,
+   "text": "no jogo. Eu vou explodir todo mundo",
+   "words": [
+    {
+     "word": "no",
+     "start": 26.46,
+     "end": 26.56
+    },
+    {
+     "word": "jogo.",
+     "start": 26.56,
+     "end": 26.68
+    },
+    {
+     "word": "Eu",
+     "start": 26.68,
+     "end": 26.76
+    },
+    {
+     "word": "vou",
+     "start": 26.76,
+     "end": 26.84
+    },
+    {
+     "word": "explodir",
+     "start": 26.84,
+     "end": 27.2
+    },
+    {
+     "word": "todo",
+     "start": 27.2,
+     "end": 27.44
+    },
+    {
+     "word": "mundo",
+     "start": 27.44,
+     "end": 27.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.86,
+   "end": 28.89,
+   "text": "viado. Eu",
+   "words": [
+    {
+     "word": "viado.",
+     "start": 27.86,
+     "end": 28.2
+    },
+    {
+     "word": "Eu",
+     "start": 28.2,
+     "end": 28.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.96,
+   "end": 31.5,
+   "text": "vou fazer seis",
+   "words": [
+    {
+     "word": "vou",
+     "start": 30.96,
+     "end": 31.08
+    },
+    {
+     "word": "fazer",
+     "start": 31.08,
+     "end": 31.28
+    },
+    {
+     "word": "seis",
+     "start": 31.28,
+     "end": 31.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.54,
+   "end": 32.56,
+   "text": "estrelas, mano. Eu",
+   "words": [
+    {
+     "word": "estrelas,",
+     "start": 31.54,
+     "end": 32.0
+    },
+    {
+     "word": "mano.",
+     "start": 32.04,
+     "end": 32.24
+    },
+    {
+     "word": "Eu",
+     "start": 32.24,
+     "end": 32.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.6,
+   "end": 33.72,
+   "text": "vou arrancar um braço, eu vou",
+   "words": [
+    {
+     "word": "vou",
+     "start": 32.6,
+     "end": 32.7
+    },
+    {
+     "word": "arrancar",
+     "start": 32.7,
+     "end": 33.0
+    },
+    {
+     "word": "um",
+     "start": 33.0,
+     "end": 33.12
+    },
+    {
+     "word": "braço,",
+     "start": 33.12,
+     "end": 33.44
+    },
+    {
+     "word": "eu",
+     "start": 33.54,
+     "end": 33.6
+    },
+    {
+     "word": "vou",
+     "start": 33.6,
+     "end": 33.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.76,
+   "end": 34.48,
+   "text": "dar tiro na cara",
+   "words": [
+    {
+     "word": "dar",
+     "start": 33.76,
+     "end": 33.9
+    },
+    {
+     "word": "tiro",
+     "start": 33.9,
+     "end": 34.12
+    },
+    {
+     "word": "na",
+     "start": 34.12,
+     "end": 34.3
+    },
+    {
+     "word": "cara",
+     "start": 34.3,
+     "end": 34.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.52,
+   "end": 35.24,
+   "text": "e explodir a cara",
+   "words": [
+    {
+     "word": "e",
+     "start": 34.52,
+     "end": 34.6
+    },
+    {
+     "word": "explodir",
+     "start": 34.6,
+     "end": 34.96
+    },
+    {
+     "word": "a",
+     "start": 34.96,
+     "end": 35.1
+    },
+    {
+     "word": "cara",
+     "start": 35.1,
+     "end": 35.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.28,
+   "end": 36.06,
+   "text": "do filho da puta",
+   "words": [
+    {
+     "word": "do",
+     "start": 35.28,
+     "end": 35.4
+    },
+    {
+     "word": "filho",
+     "start": 35.4,
+     "end": 35.58
+    },
+    {
+     "word": "da",
+     "start": 35.58,
+     "end": 35.72
+    },
+    {
+     "word": "puta",
+     "start": 35.72,
+     "end": 36.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.1,
+   "end": 37.37,
+   "text": "Eu vou fazer coisa",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 36.1,
+     "end": 36.68
+    },
+    {
+     "word": "vou",
+     "start": 36.89,
+     "end": 36.99
+    },
+    {
+     "word": "fazer",
+     "start": 36.99,
+     "end": 37.19
+    },
+    {
+     "word": "coisa",
+     "start": 37.19,
+     "end": 37.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.41,
+   "end": 37.89,
+   "text": "que ninguém fez",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.41,
+     "end": 37.53
+    },
+    {
+     "word": "ninguém",
+     "start": 37.53,
+     "end": 37.71
+    },
+    {
+     "word": "fez",
+     "start": 37.71,
+     "end": 37.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.93,
+   "end": 39.02,
+   "text": "no jogo. Se",
+   "words": [
+    {
+     "word": "no",
+     "start": 37.93,
+     "end": 38.03
+    },
+    {
+     "word": "jogo.",
+     "start": 38.03,
+     "end": 38.29
+    },
+    {
+     "word": "Se",
+     "start": 38.29,
+     "end": 39.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.69,
+   "end": 40.75,
+   "text": "eu puder amarrar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 39.69,
+     "end": 39.79
+    },
+    {
+     "word": "puder",
+     "start": 39.79,
+     "end": 40.07
+    },
+    {
+     "word": "amarrar",
+     "start": 40.07,
+     "end": 40.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.79,
+   "end": 41.41,
+   "text": "o cara e enfiar",
+   "words": [
+    {
+     "word": "o",
+     "start": 40.79,
+     "end": 40.87
+    },
+    {
+     "word": "cara",
+     "start": 40.87,
+     "end": 41.13
+    },
+    {
+     "word": "e",
+     "start": 41.13,
+     "end": 41.23
+    },
+    {
+     "word": "enfiar",
+     "start": 41.23,
+     "end": 41.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.45,
+   "end": 42.05,
+   "text": "o",
+   "words": [
+    {
+     "word": "o",
+     "start": 41.45,
+     "end": 42.05
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
