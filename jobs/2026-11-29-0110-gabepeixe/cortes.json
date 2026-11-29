@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, carro forte, banco, patinete, controle, Bob, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:04:08",
+   "fim": "0:05:08",
+   "titulo": "EU QUE SOU UM RECLAMÃO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:06:00",
+   "fim": "0:07:25",
+   "titulo": "PRIMEIRO ROUBO DE PATINETE"
+  },
+  {
+   "id": "03",
+   "inicio": "0:08:10",
+   "fim": "0:09:00",
+   "titulo": "PODE BOTAR O PIOR BANCO PRA MIM"
+  },
+  {
+   "id": "04",
+   "inicio": "0:10:10",
+   "fim": "0:10:48",
+   "titulo": "VOCÊ ATIROU NA LUCIA"
+  },
+  {
+   "id": "05",
+   "inicio": "0:12:34",
+   "fim": "0:14:02",
+   "titulo": "É BURRICE E AZAR AO MESMO TEMPO"
+  }
+ ]
+}
