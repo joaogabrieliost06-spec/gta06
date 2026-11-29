@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Lucia, Vice City, Ocean Drive, portal, banco, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:02:28",
+   "fim": "0:03:50",
+   "titulo": "O PORTAL DO VICE CITY"
+  },
+  {
+   "id": "02",
+   "inicio": "0:08:52",
+   "fim": "0:10:00",
+   "titulo": "PEÇO PERDÃO, SENHOR"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:03",
+   "fim": "0:10:40",
+   "titulo": "O QUE É ISSO, LUCIA?"
+  },
+  {
+   "id": "04",
+   "inicio": "0:14:05",
+   "fim": "0:14:55",
+   "titulo": "TAVA ESCONDIDO ESSE TEMPO TODO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:15:38",
+   "fim": "0:16:24",
+   "titulo": "AMANHÃ É A ÚLTIMA MISSÃO"
+  }
+ ]
+}
