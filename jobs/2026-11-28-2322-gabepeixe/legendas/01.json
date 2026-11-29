@@ -1,0 +1,606 @@
+{
+ "segments": [
+  {
+   "start": 0.04,
+   "end": 1.55,
+   "text": "que loucura velho",
+   "words": [
+    {
+     "word": "que",
+     "start": 0.04,
+     "end": 0.24
+    },
+    {
+     "word": "loucura",
+     "start": 0.24,
+     "end": 0.7
+    },
+    {
+     "word": "velho",
+     "start": 0.7,
+     "end": 1.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.66,
+   "end": 6.71,
+   "text": "que eu roubei um ovo, fiquei",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.66,
+     "end": 5.76
+    },
+    {
+     "word": "eu",
+     "start": 5.76,
+     "end": 5.86
+    },
+    {
+     "word": "roubei",
+     "start": 5.86,
+     "end": 6.14
+    },
+    {
+     "word": "um",
+     "start": 6.14,
+     "end": 6.28
+    },
+    {
+     "word": "ovo,",
+     "start": 6.28,
+     "end": 6.5
+    },
+    {
+     "word": "fiquei",
+     "start": 6.66,
+     "end": 6.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.72,
+   "end": 7.67,
+   "text": "fechado",
+   "words": [
+    {
+     "word": "fechado",
+     "start": 6.72,
+     "end": 7.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.43,
+   "end": 8.95,
+   "text": "é umas paradas",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.43,
+     "end": 8.47
+    },
+    {
+     "word": "umas",
+     "start": 8.47,
+     "end": 8.61
+    },
+    {
+     "word": "paradas",
+     "start": 8.61,
+     "end": 8.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.99,
+   "end": 9.75,
+   "text": "que acontecem",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.99,
+     "end": 9.13
+    },
+    {
+     "word": "acontecem",
+     "start": 9.13,
+     "end": 9.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.79,
+   "end": 11.39,
+   "text": "que não dá pra acreditar velho",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.79,
+     "end": 9.89
+    },
+    {
+     "word": "não",
+     "start": 9.89,
+     "end": 10.15
+    },
+    {
+     "word": "dá",
+     "start": 10.15,
+     "end": 10.25
+    },
+    {
+     "word": "pra",
+     "start": 10.25,
+     "end": 10.35
+    },
+    {
+     "word": "acreditar",
+     "start": 10.35,
+     "end": 10.87
+    },
+    {
+     "word": "velho",
+     "start": 10.87,
+     "end": 11.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.43,
+   "end": 12.03,
+   "text": "se",
+   "words": [
+    {
+     "word": "se",
+     "start": 11.43,
+     "end": 12.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.61,
+   "end": 27.11,
+   "text": "nem ter por aqui",
+   "words": [
+    {
+     "word": "nem",
+     "start": 26.61,
+     "end": 26.69
+    },
+    {
+     "word": "ter",
+     "start": 26.69,
+     "end": 26.81
+    },
+    {
+     "word": "por",
+     "start": 26.81,
+     "end": 27.01
+    },
+    {
+     "word": "aqui",
+     "start": 27.01,
+     "end": 27.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.15,
+   "end": 28.16,
+   "text": "que é ovo andando",
+   "words": [
+    {
+     "word": "que",
+     "start": 27.15,
+     "end": 27.31
+    },
+    {
+     "word": "é",
+     "start": 27.31,
+     "end": 27.37
+    },
+    {
+     "word": "ovo",
+     "start": 27.37,
+     "end": 27.53
+    },
+    {
+     "word": "andando",
+     "start": 27.53,
+     "end": 28.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.79,
+   "end": 32.93,
+   "text": "como que é essa",
+   "words": [
+    {
+     "word": "como",
+     "start": 31.79,
+     "end": 32.07
+    },
+    {
+     "word": "que",
+     "start": 32.07,
+     "end": 32.17
+    },
+    {
+     "word": "é",
+     "start": 32.57,
+     "end": 32.75
+    },
+    {
+     "word": "essa",
+     "start": 32.75,
+     "end": 32.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.97,
+   "end": 33.57,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 32.97,
+     "end": 33.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.13,
+   "end": 65.6,
+   "text": "melhor que ir",
+   "words": [
+    {
+     "word": "melhor",
+     "start": 65.13,
+     "end": 65.41
+    },
+    {
+     "word": "que",
+     "start": 65.41,
+     "end": 65.55
+    },
+    {
+     "word": "ir",
+     "start": 65.55,
+     "end": 65.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.61,
+   "end": 66.21,
+   "text": "andando",
+   "words": [
+    {
+     "word": "andando",
+     "start": 65.61,
+     "end": 66.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.1,
+   "end": 67.64,
+   "text": "não me pergunta",
+   "words": [
+    {
+     "word": "não",
+     "start": 67.1,
+     "end": 67.22
+    },
+    {
+     "word": "me",
+     "start": 67.22,
+     "end": 67.34
+    },
+    {
+     "word": "pergunta",
+     "start": 67.34,
+     "end": 67.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.68,
+   "end": 68.73,
+   "text": "como, mas eu fiz",
+   "words": [
+    {
+     "word": "como,",
+     "start": 67.68,
+     "end": 67.96
+    },
+    {
+     "word": "mas",
+     "start": 68.04,
+     "end": 68.16
+    },
+    {
+     "word": "eu",
+     "start": 68.16,
+     "end": 68.26
+    },
+    {
+     "word": "fiz",
+     "start": 68.26,
+     "end": 68.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.55,
+   "end": 71.23,
+   "text": "isso aqui ele anda",
+   "words": [
+    {
+     "word": "isso",
+     "start": 70.55,
+     "end": 70.77
+    },
+    {
+     "word": "aqui",
+     "start": 70.77,
+     "end": 70.93
+    },
+    {
+     "word": "ele",
+     "start": 70.93,
+     "end": 71.09
+    },
+    {
+     "word": "anda",
+     "start": 71.09,
+     "end": 71.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.27,
+   "end": 72.41,
+   "text": "na grama também mano, não é só",
+   "words": [
+    {
+     "word": "na",
+     "start": 71.27,
+     "end": 71.41
+    },
+    {
+     "word": "grama",
+     "start": 71.41,
+     "end": 71.71
+    },
+    {
+     "word": "também",
+     "start": 71.71,
+     "end": 71.97
+    },
+    {
+     "word": "mano,",
+     "start": 71.97,
+     "end": 72.15
+    },
+    {
+     "word": "não",
+     "start": 72.25,
+     "end": 72.3
+    },
+    {
+     "word": "é",
+     "start": 72.3,
+     "end": 72.35
+    },
+    {
+     "word": "só",
+     "start": 72.35,
+     "end": 72.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.45,
+   "end": 73.02,
+   "text": "na água não, só",
+   "words": [
+    {
+     "word": "na",
+     "start": 72.45,
+     "end": 72.55
+    },
+    {
+     "word": "água",
+     "start": 72.55,
+     "end": 72.73
+    },
+    {
+     "word": "não,",
+     "start": 72.73,
+     "end": 72.85
+    },
+    {
+     "word": "só",
+     "start": 72.97,
+     "end": 73.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.05,
+   "end": 73.95,
+   "text": "pra você saber cara",
+   "words": [
+    {
+     "word": "pra",
+     "start": 73.05,
+     "end": 73.15
+    },
+    {
+     "word": "você",
+     "start": 73.15,
+     "end": 73.23
+    },
+    {
+     "word": "saber",
+     "start": 73.23,
+     "end": 73.57
+    },
+    {
+     "word": "cara",
+     "start": 73.57,
+     "end": 73.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.99,
+   "end": 75.2,
+   "text": "ele é bem forte",
+   "words": [
+    {
+     "word": "ele",
+     "start": 73.99,
+     "end": 74.07
+    },
+    {
+     "word": "é",
+     "start": 74.07,
+     "end": 74.25
+    },
+    {
+     "word": "bem",
+     "start": 74.25,
+     "end": 74.63
+    },
+    {
+     "word": "forte",
+     "start": 74.63,
+     "end": 75.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.09,
+   "end": 77.01,
+   "text": "eu consegui roubar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 76.09,
+     "end": 76.17
+    },
+    {
+     "word": "consegui",
+     "start": 76.17,
+     "end": 76.71
+    },
+    {
+     "word": "roubar",
+     "start": 76.71,
+     "end": 77.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.05,
+   "end": 77.99,
+   "text": "o tal do ovo",
+   "words": [
+    {
+     "word": "o",
+     "start": 77.05,
+     "end": 77.29
+    },
+    {
+     "word": "tal",
+     "start": 77.29,
+     "end": 77.47
+    },
+    {
+     "word": "do",
+     "start": 77.47,
+     "end": 77.65
+    },
+    {
+     "word": "ovo",
+     "start": 77.65,
+     "end": 77.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.03,
+   "end": 78.63,
+   "text": "não foi nem difícil",
+   "words": [
+    {
+     "word": "não",
+     "start": 78.03,
+     "end": 78.09
+    },
+    {
+     "word": "foi",
+     "start": 78.09,
+     "end": 78.31
+    },
+    {
+     "word": "nem",
+     "start": 78.31,
+     "end": 78.39
+    },
+    {
+     "word": "difícil",
+     "start": 78.39,
+     "end": 78.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.67,
+   "end": 79.44,
+   "text": "de achar",
+   "words": [
+    {
+     "word": "de",
+     "start": 78.67,
+     "end": 78.81
+    },
+    {
+     "word": "achar",
+     "start": 78.81,
+     "end": 79.44
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
