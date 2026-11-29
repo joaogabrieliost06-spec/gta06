@@ -1,0 +1,952 @@
+{
+ "segments": [
+  {
+   "start": 2.28,
+   "end": 3.06,
+   "text": "Não, eu vou roubar",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 2.28,
+     "end": 2.54
+    },
+    {
+     "word": "eu",
+     "start": 2.66,
+     "end": 2.76
+    },
+    {
+     "word": "vou",
+     "start": 2.76,
+     "end": 2.88
+    },
+    {
+     "word": "roubar",
+     "start": 2.88,
+     "end": 3.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.1,
+   "end": 3.62,
+   "text": "um banco de stealth",
+   "words": [
+    {
+     "word": "um",
+     "start": 3.1,
+     "end": 3.2
+    },
+    {
+     "word": "banco",
+     "start": 3.2,
+     "end": 3.32
+    },
+    {
+     "word": "de",
+     "start": 3.32,
+     "end": 3.5
+    },
+    {
+     "word": "stealth",
+     "start": 3.5,
+     "end": 3.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.66,
+   "end": 4.47,
+   "text": "também, galera",
+   "words": [
+    {
+     "word": "também,",
+     "start": 3.66,
+     "end": 3.92
+    },
+    {
+     "word": "galera",
+     "start": 4.02,
+     "end": 4.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.87,
+   "end": 5.43,
+   "text": "acho que vai faltar",
+   "words": [
+    {
+     "word": "acho",
+     "start": 4.87,
+     "end": 5.03
+    },
+    {
+     "word": "que",
+     "start": 5.03,
+     "end": 5.11
+    },
+    {
+     "word": "vai",
+     "start": 5.11,
+     "end": 5.21
+    },
+    {
+     "word": "faltar",
+     "start": 5.21,
+     "end": 5.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.47,
+   "end": 6.67,
+   "text": "um pouquinho de dinheiro também",
+   "words": [
+    {
+     "word": "um",
+     "start": 5.47,
+     "end": 5.57
+    },
+    {
+     "word": "pouquinho",
+     "start": 5.57,
+     "end": 5.81
+    },
+    {
+     "word": "de",
+     "start": 5.81,
+     "end": 5.95
+    },
+    {
+     "word": "dinheiro",
+     "start": 5.95,
+     "end": 6.31
+    },
+    {
+     "word": "também",
+     "start": 6.31,
+     "end": 6.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.71,
+   "end": 7.94,
+   "text": "né. Não sei como",
+   "words": [
+    {
+     "word": "né.",
+     "start": 6.71,
+     "end": 6.85
+    },
+    {
+     "word": "Não",
+     "start": 6.85,
+     "end": 7.31
+    },
+    {
+     "word": "sei",
+     "start": 7.72,
+     "end": 7.77
+    },
+    {
+     "word": "como",
+     "start": 7.77,
+     "end": 7.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.98,
+   "end": 8.79,
+   "text": "é que vai ser",
+   "words": [
+    {
+     "word": "é",
+     "start": 7.98,
+     "end": 8.04
+    },
+    {
+     "word": "que",
+     "start": 8.04,
+     "end": 8.1
+    },
+    {
+     "word": "vai",
+     "start": 8.1,
+     "end": 8.24
+    },
+    {
+     "word": "ser",
+     "start": 8.24,
+     "end": 8.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.59,
+   "end": 13.31,
+   "text": "Caralho, agora, eu",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 12.59,
+     "end": 12.91
+    },
+    {
+     "word": "agora,",
+     "start": 12.99,
+     "end": 13.21
+    },
+    {
+     "word": "eu",
+     "start": 13.21,
+     "end": 13.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.35,
+   "end": 14.35,
+   "text": "queria muito saber o que tem ali",
+   "words": [
+    {
+     "word": "queria",
+     "start": 13.35,
+     "end": 13.53
+    },
+    {
+     "word": "muito",
+     "start": 13.53,
+     "end": 13.75
+    },
+    {
+     "word": "saber",
+     "start": 13.75,
+     "end": 13.95
+    },
+    {
+     "word": "o",
+     "start": 13.95,
+     "end": 14.05
+    },
+    {
+     "word": "que",
+     "start": 14.05,
+     "end": 14.1
+    },
+    {
+     "word": "tem",
+     "start": 14.1,
+     "end": 14.29
+    },
+    {
+     "word": "ali",
+     "start": 14.29,
+     "end": 14.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.39,
+   "end": 15.68,
+   "text": "em cima, viado. Que",
+   "words": [
+    {
+     "word": "em",
+     "start": 14.39,
+     "end": 14.49
+    },
+    {
+     "word": "cima,",
+     "start": 14.49,
+     "end": 14.67
+    },
+    {
+     "word": "viado.",
+     "start": 14.69,
+     "end": 15.05
+    },
+    {
+     "word": "Que",
+     "start": 15.05,
+     "end": 15.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.52,
+   "end": 28.61,
+   "text": "dia você vai pro. Japão?",
+   "words": [
+    {
+     "word": "dia",
+     "start": 27.52,
+     "end": 27.64
+    },
+    {
+     "word": "você",
+     "start": 27.64,
+     "end": 27.74
+    },
+    {
+     "word": "vai",
+     "start": 27.74,
+     "end": 27.84
+    },
+    {
+     "word": "pro.",
+     "start": 27.84,
+     "end": 27.96
+    },
+    {
+     "word": "Japão?",
+     "start": 27.96,
+     "end": 28.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.03,
+   "end": 29.98,
+   "text": "É, rapaziada, eu vou",
+   "words": [
+    {
+     "word": "É,",
+     "start": 29.03,
+     "end": 29.27
+    },
+    {
+     "word": "rapaziada,",
+     "start": 29.47,
+     "end": 29.83
+    },
+    {
+     "word": "eu",
+     "start": 29.83,
+     "end": 29.93
+    },
+    {
+     "word": "vou",
+     "start": 29.93,
+     "end": 29.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.99,
+   "end": 32.62,
+   "text": "pro Japão na terça-feira",
+   "words": [
+    {
+     "word": "pro",
+     "start": 29.99,
+     "end": 30.11
+    },
+    {
+     "word": "Japão",
+     "start": 30.11,
+     "end": 30.49
+    },
+    {
+     "word": "na",
+     "start": 30.49,
+     "end": 30.77
+    },
+    {
+     "word": "terça-feira",
+     "start": 30.77,
+     "end": 32.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.9,
+   "end": 34.92,
+   "text": "Tipo, terça-feira",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 33.9,
+     "end": 34.22
+    },
+    {
+     "word": "terça-feira",
+     "start": 34.22,
+     "end": 34.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.96,
+   "end": 35.42,
+   "text": "na realidade",
+   "words": [
+    {
+     "word": "na",
+     "start": 34.96,
+     "end": 35.0
+    },
+    {
+     "word": "realidade",
+     "start": 35.0,
+     "end": 35.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.46,
+   "end": 36.16,
+   "text": "o nosso voo",
+   "words": [
+    {
+     "word": "o",
+     "start": 35.46,
+     "end": 35.88
+    },
+    {
+     "word": "nosso",
+     "start": 35.88,
+     "end": 35.98
+    },
+    {
+     "word": "voo",
+     "start": 35.98,
+     "end": 36.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.2,
+   "end": 37.0,
+   "text": "é na quarta, 1h30",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.2,
+     "end": 36.28
+    },
+    {
+     "word": "na",
+     "start": 36.28,
+     "end": 36.4
+    },
+    {
+     "word": "quarta,",
+     "start": 36.4,
+     "end": 36.7
+    },
+    {
+     "word": "1h30",
+     "start": 36.78,
+     "end": 37.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.04,
+   "end": 37.64,
+   "text": "da manhã. Mas",
+   "words": [
+    {
+     "word": "da",
+     "start": 37.04,
+     "end": 37.2
+    },
+    {
+     "word": "manhã.",
+     "start": 37.2,
+     "end": 37.4
+    },
+    {
+     "word": "Mas",
+     "start": 37.4,
+     "end": 37.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.68,
+   "end": 38.48,
+   "text": "pra mim é terça",
+   "words": [
+    {
+     "word": "pra",
+     "start": 37.68,
+     "end": 38.02
+    },
+    {
+     "word": "mim",
+     "start": 38.02,
+     "end": 38.14
+    },
+    {
+     "word": "é",
+     "start": 38.14,
+     "end": 38.22
+    },
+    {
+     "word": "terça",
+     "start": 38.22,
+     "end": 38.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.52,
+   "end": 39.58,
+   "text": "que eu vou para o aeroporto à noite",
+   "words": [
+    {
+     "word": "que",
+     "start": 38.52,
+     "end": 38.6
+    },
+    {
+     "word": "eu",
+     "start": 38.6,
+     "end": 38.65
+    },
+    {
+     "word": "vou",
+     "start": 38.65,
+     "end": 38.72
+    },
+    {
+     "word": "para",
+     "start": 38.72,
+     "end": 38.84
+    },
+    {
+     "word": "o",
+     "start": 38.84,
+     "end": 38.96
+    },
+    {
+     "word": "aeroporto",
+     "start": 38.96,
+     "end": 39.16
+    },
+    {
+     "word": "à",
+     "start": 39.16,
+     "end": 39.3
+    },
+    {
+     "word": "noite",
+     "start": 39.3,
+     "end": 39.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.62,
+   "end": 40.22,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 39.62,
+     "end": 40.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.29,
+   "end": 41.67,
+   "text": "Aí eu vou organizar",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 40.29,
+     "end": 40.87
+    },
+    {
+     "word": "eu",
+     "start": 40.87,
+     "end": 41.13
+    },
+    {
+     "word": "vou",
+     "start": 41.13,
+     "end": 41.35
+    },
+    {
+     "word": "organizar",
+     "start": 41.35,
+     "end": 41.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.71,
+   "end": 42.61,
+   "text": "tudo, vai eu",
+   "words": [
+    {
+     "word": "tudo,",
+     "start": 41.71,
+     "end": 42.01
+    },
+    {
+     "word": "vai",
+     "start": 42.15,
+     "end": 42.31
+    },
+    {
+     "word": "eu",
+     "start": 42.31,
+     "end": 42.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.65,
+   "end": 43.97,
+   "text": "estagiário e. Brabox",
+   "words": [
+    {
+     "word": "estagiário",
+     "start": 42.65,
+     "end": 43.21
+    },
+    {
+     "word": "e.",
+     "start": 43.21,
+     "end": 43.37
+    },
+    {
+     "word": "Brabox",
+     "start": 43.37,
+     "end": 43.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.01,
+   "end": 45.08,
+   "text": "mano. E",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 44.01,
+     "end": 44.25
+    },
+    {
+     "word": "E",
+     "start": 44.25,
+     "end": 45.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.52,
+   "end": 51.12,
+   "text": "aí o. Coringa vai",
+   "words": [
+    {
+     "word": "aí",
+     "start": 50.52,
+     "end": 50.62
+    },
+    {
+     "word": "o.",
+     "start": 50.62,
+     "end": 50.76
+    },
+    {
+     "word": "Coringa",
+     "start": 50.76,
+     "end": 51.04
+    },
+    {
+     "word": "vai",
+     "start": 51.04,
+     "end": 51.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.16,
+   "end": 52.08,
+   "text": "dois dias depois",
+   "words": [
+    {
+     "word": "dois",
+     "start": 51.16,
+     "end": 51.4
+    },
+    {
+     "word": "dias",
+     "start": 51.4,
+     "end": 51.62
+    },
+    {
+     "word": "depois",
+     "start": 51.62,
+     "end": 52.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.12,
+   "end": 53.36,
+   "text": "que ele tem uma parada",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.12,
+     "end": 52.14
+    },
+    {
+     "word": "ele",
+     "start": 52.14,
+     "end": 52.26
+    },
+    {
+     "word": "tem",
+     "start": 52.26,
+     "end": 52.42
+    },
+    {
+     "word": "uma",
+     "start": 52.42,
+     "end": 53.1
+    },
+    {
+     "word": "parada",
+     "start": 53.1,
+     "end": 53.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.4,
+   "end": 53.86,
+   "text": "pra fazer, acho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 53.4,
+     "end": 53.54
+    },
+    {
+     "word": "fazer,",
+     "start": 53.54,
+     "end": 53.76
+    },
+    {
+     "word": "acho",
+     "start": 53.8,
+     "end": 53.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.9,
+   "end": 54.5,
+   "text": "que uma pulga, né",
+   "words": [
+    {
+     "word": "que",
+     "start": 53.9,
+     "end": 53.94
+    },
+    {
+     "word": "uma",
+     "start": 53.94,
+     "end": 54.04
+    },
+    {
+     "word": "pulga,",
+     "start": 54.04,
+     "end": 54.42
+    },
+    {
+     "word": "né",
+     "start": 54.44,
+     "end": 54.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.54,
+   "end": 55.29,
+   "text": "Mas",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 54.54,
+     "end": 55.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.39,
+   "end": 58.65,
+   "text": "não vi internet, não vi nada. Tem",
+   "words": [
+    {
+     "word": "não",
+     "start": 57.39,
+     "end": 57.51
+    },
+    {
+     "word": "vi",
+     "start": 57.51,
+     "end": 57.65
+    },
+    {
+     "word": "internet,",
+     "start": 57.65,
+     "end": 58.03
+    },
+    {
+     "word": "não",
+     "start": 58.23,
+     "end": 58.29
+    },
+    {
+     "word": "vi",
+     "start": 58.29,
+     "end": 58.41
+    },
+    {
+     "word": "nada.",
+     "start": 58.41,
+     "end": 58.55
+    },
+    {
+     "word": "Tem",
+     "start": 58.55,
+     "end": 58.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.69,
+   "end": 59.43,
+   "text": "nem lugar reservado",
+   "words": [
+    {
+     "word": "nem",
+     "start": 58.69,
+     "end": 58.83
+    },
+    {
+     "word": "lugar",
+     "start": 58.83,
+     "end": 59.03
+    },
+    {
+     "word": "reservado",
+     "start": 59.03,
+     "end": 59.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.47,
+   "end": 60.05,
+   "text": "pra ficar. Vou",
+   "words": [
+    {
+     "word": "pra",
+     "start": 59.47,
+     "end": 59.61
+    },
+    {
+     "word": "ficar.",
+     "start": 59.61,
+     "end": 59.83
+    },
+    {
+     "word": "Vou",
+     "start": 59.83,
+     "end": 60.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.09,
+   "end": 61.05,
+   "text": "reservar isso",
+   "words": [
+    {
+     "word": "reservar",
+     "start": 60.09,
+     "end": 60.97
+    },
+    {
+     "word": "isso",
+     "start": 60.97,
+     "end": 61.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.09,
+   "end": 63.56,
+   "text": "provavelmente na própria terça-feira",
+   "words": [
+    {
+     "word": "provavelmente",
+     "start": 61.09,
+     "end": 61.53
+    },
+    {
+     "word": "na",
+     "start": 61.53,
+     "end": 62.25
+    },
+    {
+     "word": "própria",
+     "start": 62.43,
+     "end": 62.69
+    },
+    {
+     "word": "terça-feira",
+     "start": 62.69,
+     "end": 63.56
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
