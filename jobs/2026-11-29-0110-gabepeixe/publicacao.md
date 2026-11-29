@@ -18,12 +18,6 @@
 - **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** Banco + texto "O PIOR"
 
-## 04: Você atirou na Lucia
-- **Título:** "VOCÊ ATIROU NA LUCIA?" 😱 gabepeixe no GTA 6
-- **Descrição:** O assalto desanda e ninguém entende por que o cara passou pela Lucia sem fazer nada. Créditos: gabepeixe – https://kick.com/gabepeixe
-- **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
-- **Thumbnail:** Lucia + texto "ATIROU?"
-
 ## 05: É burrice e azar ao mesmo tempo
 - **Título:** "NÃO TEM CONDIÇÃO DE EU ZERAR ESSE JOGO" 🤦 gabepeixe no GTA 6
 - **Descrição:** Boneco que não sai, carro forte que alarma: o Gabe conclui que é burrice e azar ao mesmo tempo. Créditos: gabepeixe – https://kick.com/gabepeixe
