@@ -12,12 +12,6 @@
 - **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** Gabe incrédulo + texto "MENTIRA"
 
-## 03: A sofrência que eu tive com esse bicho
-- **Título:** "A SOFRÊNCIA QUE EU TIVE PRA ESSE BICHO VIVER" 💢 gabepeixe no GTA 6
-- **Descrição:** Depois de tanto sufoco com o Dodô, o Gabe desiste do perfil criminal e quer explodir todo mundo. Créditos: gabepeixe – https://kick.com/gabepeixe
-- **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
-- **Thumbnail:** Gabe bravo + texto "VOU EXPLODIR TODOS"
-
 ## 04: Vou pro Japão na terça
 - **Título:** "O GABE VAI PRO JAPÃO NA TERÇA" ✈️ gabepeixe no GTA 6
 - **Descrição:** No meio do GTA 6, o Gabe conta da viagem pro Japão e admite que ainda não reservou nada. Créditos: gabepeixe – https://kick.com/gabepeixe
