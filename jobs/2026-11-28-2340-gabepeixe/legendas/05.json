@@ -1,0 +1,710 @@
+{
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 2.04,
+   "text": "Mano, então, deram",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.0,
+     "end": 1.3
+    },
+    {
+     "word": "então,",
+     "start": 1.36,
+     "end": 1.54
+    },
+    {
+     "word": "deram",
+     "start": 1.72,
+     "end": 2.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.08,
+   "end": 2.84,
+   "text": "um carro pra gente",
+   "words": [
+    {
+     "word": "um",
+     "start": 2.08,
+     "end": 2.26
+    },
+    {
+     "word": "carro",
+     "start": 2.26,
+     "end": 2.48
+    },
+    {
+     "word": "pra",
+     "start": 2.48,
+     "end": 2.68
+    },
+    {
+     "word": "gente",
+     "start": 2.68,
+     "end": 2.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.88,
+   "end": 3.67,
+   "text": "aqui, o Range, né",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 2.88,
+     "end": 3.08
+    },
+    {
+     "word": "o",
+     "start": 3.18,
+     "end": 3.23
+    },
+    {
+     "word": "Range,",
+     "start": 3.23,
+     "end": 3.46
+    },
+    {
+     "word": "né",
+     "start": 3.62,
+     "end": 3.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.68,
+   "end": 4.38,
+   "text": "na missão dele",
+   "words": [
+    {
+     "word": "na",
+     "start": 3.68,
+     "end": 3.78
+    },
+    {
+     "word": "missão",
+     "start": 3.78,
+     "end": 4.1
+    },
+    {
+     "word": "dele",
+     "start": 4.1,
+     "end": 4.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.42,
+   "end": 5.02,
+   "text": "vamos ver",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 4.42,
+     "end": 4.52
+    },
+    {
+     "word": "ver",
+     "start": 4.52,
+     "end": 5.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.77,
+   "end": 6.51,
+   "text": "que é uma. Lambo",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.77,
+     "end": 5.89
+    },
+    {
+     "word": "é",
+     "start": 5.89,
+     "end": 5.94
+    },
+    {
+     "word": "uma.",
+     "start": 5.94,
+     "end": 6.09
+    },
+    {
+     "word": "Lambo",
+     "start": 6.09,
+     "end": 6.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.55,
+   "end": 7.76,
+   "text": "eu acho, uma. Tempesta",
+   "words": [
+    {
+     "word": "eu",
+     "start": 6.55,
+     "end": 6.65
+    },
+    {
+     "word": "acho,",
+     "start": 6.65,
+     "end": 6.77
+    },
+    {
+     "word": "uma.",
+     "start": 6.83,
+     "end": 6.91
+    },
+    {
+     "word": "Tempesta",
+     "start": 6.91,
+     "end": 7.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.64,
+   "end": 22.41,
+   "text": "Nossa, viado. Agora",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 20.64,
+     "end": 21.06
+    },
+    {
+     "word": "viado.",
+     "start": 21.06,
+     "end": 21.48
+    },
+    {
+     "word": "Agora",
+     "start": 21.48,
+     "end": 22.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.72,
+   "end": 23.8,
+   "text": "a. Tempesta do. Raul",
+   "words": [
+    {
+     "word": "a.",
+     "start": 22.72,
+     "end": 22.88
+    },
+    {
+     "word": "Tempesta",
+     "start": 22.88,
+     "end": 23.36
+    },
+    {
+     "word": "do.",
+     "start": 23.36,
+     "end": 23.52
+    },
+    {
+     "word": "Raul",
+     "start": 23.52,
+     "end": 23.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.84,
+   "end": 24.42,
+   "text": "é um veículo",
+   "words": [
+    {
+     "word": "é",
+     "start": 23.84,
+     "end": 24.06
+    },
+    {
+     "word": "um",
+     "start": 24.06,
+     "end": 24.14
+    },
+    {
+     "word": "veículo",
+     "start": 24.14,
+     "end": 24.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.46,
+   "end": 25.35,
+   "text": "adquirido",
+   "words": [
+    {
+     "word": "adquirido",
+     "start": 24.46,
+     "end": 25.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.43,
+   "end": 28.09,
+   "text": "Puta que pariu, olha o veículo",
+   "words": [
+    {
+     "word": "Puta",
+     "start": 26.43,
+     "end": 26.85
+    },
+    {
+     "word": "que",
+     "start": 26.85,
+     "end": 27.19
+    },
+    {
+     "word": "pariu,",
+     "start": 27.19,
+     "end": 27.71
+    },
+    {
+     "word": "olha",
+     "start": 27.79,
+     "end": 27.84
+    },
+    {
+     "word": "o",
+     "start": 27.84,
+     "end": 27.89
+    },
+    {
+     "word": "veículo",
+     "start": 27.89,
+     "end": 28.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.13,
+   "end": 28.88,
+   "text": "que ganhamos",
+   "words": [
+    {
+     "word": "que",
+     "start": 28.13,
+     "end": 28.31
+    },
+    {
+     "word": "ganhamos",
+     "start": 28.31,
+     "end": 28.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.03,
+   "end": 31.7,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 31.03,
+     "end": 31.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.05,
+   "end": 32.69,
+   "text": "isso por terminar",
+   "words": [
+    {
+     "word": "isso",
+     "start": 32.05,
+     "end": 32.33
+    },
+    {
+     "word": "por",
+     "start": 32.33,
+     "end": 32.47
+    },
+    {
+     "word": "terminar",
+     "start": 32.47,
+     "end": 32.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.73,
+   "end": 33.75,
+   "text": "as missões do Range",
+   "words": [
+    {
+     "word": "as",
+     "start": 32.73,
+     "end": 32.87
+    },
+    {
+     "word": "missões",
+     "start": 32.87,
+     "end": 33.15
+    },
+    {
+     "word": "do",
+     "start": 33.15,
+     "end": 33.31
+    },
+    {
+     "word": "Range",
+     "start": 33.31,
+     "end": 33.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.79,
+   "end": 34.39,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 33.79,
+     "end": 34.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.62,
+   "end": 43.52,
+   "text": "Que isso",
+   "words": [
+    {
+     "word": "Que",
+     "start": 42.62,
+     "end": 43.04
+    },
+    {
+     "word": "isso",
+     "start": 43.04,
+     "end": 43.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.56,
+   "end": 44.61,
+   "text": "que covardia",
+   "words": [
+    {
+     "word": "que",
+     "start": 43.56,
+     "end": 43.66
+    },
+    {
+     "word": "covardia",
+     "start": 43.66,
+     "end": 44.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.51,
+   "end": 49.39,
+   "text": "Você pode vender",
+   "words": [
+    {
+     "word": "Você",
+     "start": 48.51,
+     "end": 48.93
+    },
+    {
+     "word": "pode",
+     "start": 48.93,
+     "end": 49.19
+    },
+    {
+     "word": "vender",
+     "start": 49.19,
+     "end": 49.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.43,
+   "end": 49.99,
+   "text": "ele, pô, mas já",
+   "words": [
+    {
+     "word": "ele,",
+     "start": 49.43,
+     "end": 49.59
+    },
+    {
+     "word": "pô,",
+     "start": 49.69,
+     "end": 49.75
+    },
+    {
+     "word": "mas",
+     "start": 49.77,
+     "end": 49.93
+    },
+    {
+     "word": "já",
+     "start": 49.93,
+     "end": 49.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.03,
+   "end": 50.92,
+   "text": "tá registrado",
+   "words": [
+    {
+     "word": "tá",
+     "start": 50.03,
+     "end": 50.11
+    },
+    {
+     "word": "registrado",
+     "start": 50.11,
+     "end": 50.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.85,
+   "end": 52.52,
+   "text": "Nave?",
+   "words": [
+    {
+     "word": "Nave?",
+     "start": 51.85,
+     "end": 52.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.63,
+   "end": 57.77,
+   "text": "Nave demais, nave",
+   "words": [
+    {
+     "word": "Nave",
+     "start": 56.63,
+     "end": 57.05
+    },
+    {
+     "word": "demais,",
+     "start": 57.05,
+     "end": 57.47
+    },
+    {
+     "word": "nave",
+     "start": 57.57,
+     "end": 57.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.81,
+   "end": 58.62,
+   "text": "demais",
+   "words": [
+    {
+     "word": "demais",
+     "start": 57.81,
+     "end": 58.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.29,
+   "end": 62.08,
+   "text": "Nave demais, demais",
+   "words": [
+    {
+     "word": "Nave",
+     "start": 60.29,
+     "end": 60.77
+    },
+    {
+     "word": "demais,",
+     "start": 60.77,
+     "end": 61.25
+    },
+    {
+     "word": "demais",
+     "start": 61.29,
+     "end": 62.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.54,
+   "end": 63.4,
+   "text": "Lucia, é seguinte",
+   "words": [
+    {
+     "word": "Lucia,",
+     "start": 62.54,
+     "end": 63.02
+    },
+    {
+     "word": "é",
+     "start": 63.08,
+     "end": 63.16
+    },
+    {
+     "word": "seguinte",
+     "start": 63.16,
+     "end": 63.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.44,
+   "end": 64.0,
+   "text": "A gente tem",
+   "words": [
+    {
+     "word": "A",
+     "start": 63.44,
+     "end": 63.74
+    },
+    {
+     "word": "gente",
+     "start": 63.74,
+     "end": 63.88
+    },
+    {
+     "word": "tem",
+     "start": 63.88,
+     "end": 64.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.04,
+   "end": 64.7,
+   "text": "que estar preparado",
+   "words": [
+    {
+     "word": "que",
+     "start": 64.04,
+     "end": 64.12
+    },
+    {
+     "word": "estar",
+     "start": 64.12,
+     "end": 64.22
+    },
+    {
+     "word": "preparado",
+     "start": 64.22,
+     "end": 64.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.74,
+   "end": 65.28,
+   "text": "para o melhor",
+   "words": [
+    {
+     "word": "para",
+     "start": 64.74,
+     "end": 64.92
+    },
+    {
+     "word": "o",
+     "start": 64.92,
+     "end": 65.02
+    },
+    {
+     "word": "melhor",
+     "start": 65.02,
+     "end": 65.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.32,
+   "end": 67.0,
+   "text": "E para o pior",
+   "words": [
+    {
+     "word": "E",
+     "start": 65.32,
+     "end": 65.86
+    },
+    {
+     "word": "para",
+     "start": 66.13,
+     "end": 66.35
+    },
+    {
+     "word": "o",
+     "start": 66.35,
+     "end": 66.49
+    },
+    {
+     "word": "pior",
+     "start": 66.49,
+     "end": 67.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.07,
+   "end": 67.67,
+   "text": "beleza?",
+   "words": [
+    {
+     "word": "beleza?",
+     "start": 67.07,
+     "end": 67.67
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
