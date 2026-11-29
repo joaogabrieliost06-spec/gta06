@@ -24,8 +24,8 @@
 - **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** Vela + texto "RITUAL"
 
-## 05: Abriu o Celbit, agora fudeu
-- **Título:** "ABRIU O CELBIT DENTRO DO GTA, AGORA FUDEU" 🔮 gabepeixe no GTA 6
+## 05: Virei o Celbit, agora fudeu
+- **Título:** "VIREI O CELBIT DENTRO DO GTA, AGORA FUDEU" 🔮 gabepeixe no GTA 6
 - **Descrição:** Letras na parede e um alfabeto novo: o Gabe acha que caiu num enigma do Celbit. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** Parede com símbolos + texto "ENIGMA"
