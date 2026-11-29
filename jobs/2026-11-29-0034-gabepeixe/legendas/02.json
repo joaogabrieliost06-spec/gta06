@@ -1,0 +1,459 @@
+{
+ "segments": [
+  {
+   "start": 2.22,
+   "end": 3.47,
+   "text": "Toma café já",
+   "words": [
+    {
+     "word": "Toma",
+     "start": 2.22,
+     "end": 2.66
+    },
+    {
+     "word": "café",
+     "start": 2.66,
+     "end": 2.96
+    },
+    {
+     "word": "já",
+     "start": 2.96,
+     "end": 3.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.19,
+   "end": 10.71,
+   "text": "voltar pra beber",
+   "words": [
+    {
+     "word": "voltar",
+     "start": 10.19,
+     "end": 10.41
+    },
+    {
+     "word": "pra",
+     "start": 10.41,
+     "end": 10.55
+    },
+    {
+     "word": "beber",
+     "start": 10.55,
+     "end": 10.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.75,
+   "end": 11.83,
+   "text": "um café. Hoje",
+   "words": [
+    {
+     "word": "um",
+     "start": 10.75,
+     "end": 10.85
+    },
+    {
+     "word": "café.",
+     "start": 10.85,
+     "end": 11.21
+    },
+    {
+     "word": "Hoje",
+     "start": 11.21,
+     "end": 11.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.87,
+   "end": 12.43,
+   "text": "o dia vai ser",
+   "words": [
+    {
+     "word": "o",
+     "start": 11.87,
+     "end": 11.99
+    },
+    {
+     "word": "dia",
+     "start": 11.99,
+     "end": 12.07
+    },
+    {
+     "word": "vai",
+     "start": 12.07,
+     "end": 12.25
+    },
+    {
+     "word": "ser",
+     "start": 12.25,
+     "end": 12.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.47,
+   "end": 13.45,
+   "text": "diferente, tá",
+   "words": [
+    {
+     "word": "diferente,",
+     "start": 12.47,
+     "end": 13.11
+    },
+    {
+     "word": "tá",
+     "start": 13.31,
+     "end": 13.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.49,
+   "end": 14.15,
+   "text": "galera? Ontem foi um dia",
+   "words": [
+    {
+     "word": "galera?",
+     "start": 13.49,
+     "end": 13.59
+    },
+    {
+     "word": "Ontem",
+     "start": 13.69,
+     "end": 13.87
+    },
+    {
+     "word": "foi",
+     "start": 13.87,
+     "end": 13.99
+    },
+    {
+     "word": "um",
+     "start": 13.99,
+     "end": 14.07
+    },
+    {
+     "word": "dia",
+     "start": 14.07,
+     "end": 14.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.19,
+   "end": 14.94,
+   "text": "estressante, hoje",
+   "words": [
+    {
+     "word": "estressante,",
+     "start": 14.19,
+     "end": 14.77
+    },
+    {
+     "word": "hoje",
+     "start": 14.89,
+     "end": 14.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.97,
+   "end": 15.55,
+   "text": "vai ser um dia",
+   "words": [
+    {
+     "word": "vai",
+     "start": 14.97,
+     "end": 15.15
+    },
+    {
+     "word": "ser",
+     "start": 15.15,
+     "end": 15.33
+    },
+    {
+     "word": "um",
+     "start": 15.33,
+     "end": 15.43
+    },
+    {
+     "word": "dia",
+     "start": 15.43,
+     "end": 15.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.59,
+   "end": 17.74,
+   "text": "legal. Um dia bacana",
+   "words": [
+    {
+     "word": "legal.",
+     "start": 15.59,
+     "end": 16.17
+    },
+    {
+     "word": "Um",
+     "start": 16.17,
+     "end": 16.67
+    },
+    {
+     "word": "dia",
+     "start": 17.1,
+     "end": 17.18
+    },
+    {
+     "word": "bacana",
+     "start": 17.18,
+     "end": 17.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.78,
+   "end": 19.1,
+   "text": "um dia que vamos viver o futuro",
+   "words": [
+    {
+     "word": "um",
+     "start": 17.78,
+     "end": 17.84
+    },
+    {
+     "word": "dia",
+     "start": 17.84,
+     "end": 17.92
+    },
+    {
+     "word": "que",
+     "start": 17.92,
+     "end": 18.04
+    },
+    {
+     "word": "vamos",
+     "start": 18.04,
+     "end": 18.24
+    },
+    {
+     "word": "viver",
+     "start": 18.24,
+     "end": 18.58
+    },
+    {
+     "word": "o",
+     "start": 18.58,
+     "end": 18.76
+    },
+    {
+     "word": "futuro",
+     "start": 18.76,
+     "end": 19.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.14,
+   "end": 20.63,
+   "text": "e esquecer o passado",
+   "words": [
+    {
+     "word": "e",
+     "start": 19.14,
+     "end": 19.38
+    },
+    {
+     "word": "esquecer",
+     "start": 19.38,
+     "end": 19.76
+    },
+    {
+     "word": "o",
+     "start": 19.76,
+     "end": 19.88
+    },
+    {
+     "word": "passado",
+     "start": 19.88,
+     "end": 20.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.75,
+   "end": 25.68,
+   "text": "Bebe o café, para",
+   "words": [
+    {
+     "word": "Bebe",
+     "start": 24.75,
+     "end": 25.15
+    },
+    {
+     "word": "o",
+     "start": 25.15,
+     "end": 25.21
+    },
+    {
+     "word": "café,",
+     "start": 25.21,
+     "end": 25.49
+    },
+    {
+     "word": "para",
+     "start": 25.63,
+     "end": 25.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.71,
+   "end": 26.66,
+   "text": "de falar, pô",
+   "words": [
+    {
+     "word": "de",
+     "start": 25.71,
+     "end": 25.83
+    },
+    {
+     "word": "falar,",
+     "start": 25.83,
+     "end": 26.09
+    },
+    {
+     "word": "pô",
+     "start": 26.11,
+     "end": 26.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.87,
+   "end": 33.49,
+   "text": "Abençoada, abençoada",
+   "words": [
+    {
+     "word": "Abençoada,",
+     "start": 31.87,
+     "end": 32.65
+    },
+    {
+     "word": "abençoada",
+     "start": 32.93,
+     "end": 33.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.53,
+   "end": 34.49,
+   "text": "demais, abençoada",
+   "words": [
+    {
+     "word": "demais,",
+     "start": 33.53,
+     "end": 33.75
+    },
+    {
+     "word": "abençoada",
+     "start": 33.85,
+     "end": 34.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.53,
+   "end": 35.13,
+   "text": "Deixa",
+   "words": [
+    {
+     "word": "Deixa",
+     "start": 34.53,
+     "end": 35.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.34,
+   "end": 41.16,
+   "text": "eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 39.34,
+     "end": 41.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.2,
+   "end": 42.11,
+   "text": "clicar no. Y",
+   "words": [
+    {
+     "word": "clicar",
+     "start": 41.2,
+     "end": 41.42
+    },
+    {
+     "word": "no.",
+     "start": 41.42,
+     "end": 41.58
+    },
+    {
+     "word": "Y",
+     "start": 41.58,
+     "end": 42.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.52,
+   "end": 43.32,
+   "text": "eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 42.52,
+     "end": 43.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.36,
+   "end": 44.03,
+   "text": "Obrigado",
+   "words": [
+    {
+     "word": "Obrigado",
+     "start": 43.36,
+     "end": 44.03
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
