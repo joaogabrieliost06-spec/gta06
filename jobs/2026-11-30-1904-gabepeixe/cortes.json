@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, GTA 6, Jason, Lucia, Mendes, Robertinho, Coringa, McDonald's, Mc Lanche Feliz, blindado, IPVA, chat, mano, viado",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:40", "fim": "0:03:10", "titulo": "TEVE UM FINAL RUIM"},
+  {"id": "02", "inicio": "0:07:30", "fim": "0:08:59", "titulo": "A MENDES É SERIAL KILLER?"},
+  {"id": "03", "inicio": "0:12:05", "fim": "0:13:35", "titulo": "O MC LANCHE FELIZ DO ROBERTINHO"},
+  {"id": "04", "inicio": "0:16:58", "fim": "0:18:28", "titulo": "BLINDADO! QUASE MEIA MILHA"}
+ ]
+}
