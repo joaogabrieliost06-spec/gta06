@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Coringa, Brabox, Celta, São Paulo, Rondônia, Acre, Transamazônica, Brasília, chat, mano, viado",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:09", "fim": "0:03:39", "titulo": "FOI UM CELTA"},
+  {"id": "02", "inicio": "0:03:51", "fim": "0:05:24", "titulo": "ISSO AÍ É SÃO PAULO"},
+  {"id": "03", "inicio": "0:15:09", "fim": "0:16:24", "titulo": "TOUR DE CARRO PELO BRASIL"},
+  {"id": "04", "inicio": "0:17:16", "fim": "0:18:49", "titulo": "O PONTO DE ENCONTRO É RONDÔNIA"}
+ ]
+}
