@@ -1,0 +1,306 @@
+{
+ "segments": [
+  {
+   "start": 12.31,
+   "end": 13.19,
+   "text": "Mano, esse carro",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 12.31,
+     "end": 12.81
+    },
+    {
+     "word": "esse",
+     "start": 12.95,
+     "end": 13.0
+    },
+    {
+     "word": "carro",
+     "start": 13.0,
+     "end": 13.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.23,
+   "end": 14.37,
+   "text": "cabota pra qualquer",
+   "words": [
+    {
+     "word": "cabota",
+     "start": 13.23,
+     "end": 13.89
+    },
+    {
+     "word": "pra",
+     "start": 13.89,
+     "end": 14.03
+    },
+    {
+     "word": "qualquer",
+     "start": 14.03,
+     "end": 14.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.41,
+   "end": 15.58,
+   "text": "coisa esse jogo",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 14.41,
+     "end": 14.73
+    },
+    {
+     "word": "esse",
+     "start": 14.73,
+     "end": 14.97
+    },
+    {
+     "word": "jogo",
+     "start": 14.97,
+     "end": 15.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.6,
+   "end": 17.79,
+   "text": "moral, a",
+   "words": [
+    {
+     "word": "moral,",
+     "start": 16.6,
+     "end": 17.14
+    },
+    {
+     "word": "a",
+     "start": 17.24,
+     "end": 17.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.62,
+   "end": 23.85,
+   "text": "moral Mano",
+   "words": [
+    {
+     "word": "moral",
+     "start": 22.62,
+     "end": 23.02
+    },
+    {
+     "word": "Mano",
+     "start": 23.02,
+     "end": 23.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.34,
+   "end": 27.86,
+   "text": "meu motor tá",
+   "words": [
+    {
+     "word": "meu",
+     "start": 27.34,
+     "end": 27.42
+    },
+    {
+     "word": "motor",
+     "start": 27.42,
+     "end": 27.74
+    },
+    {
+     "word": "tá",
+     "start": 27.74,
+     "end": 27.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.9,
+   "end": 29.09,
+   "text": "falhando, eu acho",
+   "words": [
+    {
+     "word": "falhando,",
+     "start": 27.9,
+     "end": 28.48
+    },
+    {
+     "word": "eu",
+     "start": 28.52,
+     "end": 28.66
+    },
+    {
+     "word": "acho",
+     "start": 28.66,
+     "end": 29.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.91,
+   "end": 36.88,
+   "text": "Ok, parça O",
+   "words": [
+    {
+     "word": "Ok,",
+     "start": 34.91,
+     "end": 35.37
+    },
+    {
+     "word": "parça",
+     "start": 35.51,
+     "end": 36.11
+    },
+    {
+     "word": "O",
+     "start": 36.11,
+     "end": 36.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.17,
+   "end": 61.62,
+   "text": "carro",
+   "words": [
+    {
+     "word": "carro",
+     "start": 50.17,
+     "end": 61.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.64,
+   "end": 74.1,
+   "text": "tá puxando pra direita, mano Tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 72.64,
+     "end": 72.8
+    },
+    {
+     "word": "puxando",
+     "start": 72.8,
+     "end": 73.1
+    },
+    {
+     "word": "pra",
+     "start": 73.1,
+     "end": 73.26
+    },
+    {
+     "word": "direita,",
+     "start": 73.26,
+     "end": 73.72
+    },
+    {
+     "word": "mano",
+     "start": 73.82,
+     "end": 73.96
+    },
+    {
+     "word": "Tá",
+     "start": 73.96,
+     "end": 74.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.14,
+   "end": 74.6,
+   "text": "andando sozinho",
+   "words": [
+    {
+     "word": "andando",
+     "start": 74.14,
+     "end": 74.36
+    },
+    {
+     "word": "sozinho",
+     "start": 74.36,
+     "end": 74.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.64,
+   "end": 75.41,
+   "text": "pra direita",
+   "words": [
+    {
+     "word": "pra",
+     "start": 74.64,
+     "end": 74.78
+    },
+    {
+     "word": "direita",
+     "start": 74.78,
+     "end": 75.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.24,
+   "end": 77.99,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 77.24,
+     "end": 77.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.14,
+   "end": 85.17,
+   "text": "p***, esse carro tá",
+   "words": [
+    {
+     "word": "p***,",
+     "start": 84.14,
+     "end": 84.48
+    },
+    {
+     "word": "esse",
+     "start": 84.48,
+     "end": 84.6
+    },
+    {
+     "word": "carro",
+     "start": 84.6,
+     "end": 84.78
+    },
+    {
+     "word": "tá",
+     "start": 84.78,
+     "end": 85.17
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
