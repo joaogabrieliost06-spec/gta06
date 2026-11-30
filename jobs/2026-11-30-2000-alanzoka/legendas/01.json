@@ -1,0 +1,1825 @@
+{
+ "segments": [
+  {
+   "start": 0.59,
+   "end": 1.51,
+   "text": "O nome do filme",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.59,
+     "end": 0.77
+    },
+    {
+     "word": "nome",
+     "start": 0.77,
+     "end": 0.91
+    },
+    {
+     "word": "do",
+     "start": 0.91,
+     "end": 1.05
+    },
+    {
+     "word": "filme",
+     "start": 1.05,
+     "end": 1.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.55,
+   "end": 2.07,
+   "text": "cara, eu vou",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 1.55,
+     "end": 1.83
+    },
+    {
+     "word": "eu",
+     "start": 1.93,
+     "end": 2.01
+    },
+    {
+     "word": "vou",
+     "start": 2.01,
+     "end": 2.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.11,
+   "end": 3.01,
+   "text": "perguntar o chatGPT",
+   "words": [
+    {
+     "word": "perguntar",
+     "start": 2.11,
+     "end": 2.31
+    },
+    {
+     "word": "o",
+     "start": 2.31,
+     "end": 2.41
+    },
+    {
+     "word": "chatGPT",
+     "start": 2.41,
+     "end": 3.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.05,
+   "end": 4.17,
+   "text": "porque vocês vão perguntar pra ele",
+   "words": [
+    {
+     "word": "porque",
+     "start": 3.05,
+     "end": 3.19
+    },
+    {
+     "word": "vocês",
+     "start": 3.19,
+     "end": 3.35
+    },
+    {
+     "word": "vão",
+     "start": 3.35,
+     "end": 3.49
+    },
+    {
+     "word": "perguntar",
+     "start": 3.49,
+     "end": 3.83
+    },
+    {
+     "word": "pra",
+     "start": 3.83,
+     "end": 3.97
+    },
+    {
+     "word": "ele",
+     "start": 3.97,
+     "end": 4.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.21,
+   "end": 5.03,
+   "text": "porque vocês não sabem o nome desse",
+   "words": [
+    {
+     "word": "porque",
+     "start": 4.21,
+     "end": 4.29
+    },
+    {
+     "word": "vocês",
+     "start": 4.29,
+     "end": 4.45
+    },
+    {
+     "word": "não",
+     "start": 4.45,
+     "end": 4.55
+    },
+    {
+     "word": "sabem",
+     "start": 4.55,
+     "end": 4.77
+    },
+    {
+     "word": "o",
+     "start": 4.77,
+     "end": 4.85
+    },
+    {
+     "word": "nome",
+     "start": 4.85,
+     "end": 4.9
+    },
+    {
+     "word": "desse",
+     "start": 4.9,
+     "end": 5.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.07,
+   "end": 5.67,
+   "text": "filme",
+   "words": [
+    {
+     "word": "filme",
+     "start": 5.07,
+     "end": 5.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.18,
+   "end": 7.21,
+   "text": "um filme muito velho, mano, vou",
+   "words": [
+    {
+     "word": "um",
+     "start": 6.18,
+     "end": 6.26
+    },
+    {
+     "word": "filme",
+     "start": 6.26,
+     "end": 6.38
+    },
+    {
+     "word": "muito",
+     "start": 6.38,
+     "end": 6.62
+    },
+    {
+     "word": "velho,",
+     "start": 6.62,
+     "end": 6.94
+    },
+    {
+     "word": "mano,",
+     "start": 7.0,
+     "end": 7.1
+    },
+    {
+     "word": "vou",
+     "start": 7.16,
+     "end": 7.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.22,
+   "end": 7.74,
+   "text": "perguntar pra ele",
+   "words": [
+    {
+     "word": "perguntar",
+     "start": 7.22,
+     "end": 7.54
+    },
+    {
+     "word": "pra",
+     "start": 7.54,
+     "end": 7.66
+    },
+    {
+     "word": "ele",
+     "start": 7.66,
+     "end": 7.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.78,
+   "end": 8.66,
+   "text": "vamos ver se ele acha, se ele não",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 7.78,
+     "end": 7.84
+    },
+    {
+     "word": "ver",
+     "start": 7.84,
+     "end": 7.94
+    },
+    {
+     "word": "se",
+     "start": 7.94,
+     "end": 8.0
+    },
+    {
+     "word": "ele",
+     "start": 8.0,
+     "end": 8.1
+    },
+    {
+     "word": "acha,",
+     "start": 8.1,
+     "end": 8.34
+    },
+    {
+     "word": "se",
+     "start": 8.36,
+     "end": 8.52
+    },
+    {
+     "word": "ele",
+     "start": 8.52,
+     "end": 8.6
+    },
+    {
+     "word": "não",
+     "start": 8.6,
+     "end": 8.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.7,
+   "end": 9.91,
+   "text": "achar, vocês procuram",
+   "words": [
+    {
+     "word": "achar,",
+     "start": 8.7,
+     "end": 8.96
+    },
+    {
+     "word": "vocês",
+     "start": 8.98,
+     "end": 9.1
+    },
+    {
+     "word": "procuram",
+     "start": 9.1,
+     "end": 9.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.49,
+   "end": 11.1,
+   "text": "Não, mas eu vou",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 10.49,
+     "end": 10.81
+    },
+    {
+     "word": "mas",
+     "start": 10.91,
+     "end": 10.97
+    },
+    {
+     "word": "eu",
+     "start": 10.97,
+     "end": 11.05
+    },
+    {
+     "word": "vou",
+     "start": 11.05,
+     "end": 11.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.13,
+   "end": 11.77,
+   "text": "falar exatamente",
+   "words": [
+    {
+     "word": "falar",
+     "start": 11.13,
+     "end": 11.37
+    },
+    {
+     "word": "exatamente",
+     "start": 11.37,
+     "end": 11.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.81,
+   "end": 12.29,
+   "text": "qual que é, vocês",
+   "words": [
+    {
+     "word": "qual",
+     "start": 11.81,
+     "end": 12.03
+    },
+    {
+     "word": "que",
+     "start": 12.03,
+     "end": 12.09
+    },
+    {
+     "word": "é,",
+     "start": 12.09,
+     "end": 12.17
+    },
+    {
+     "word": "vocês",
+     "start": 12.23,
+     "end": 12.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.33,
+   "end": 13.39,
+   "text": "vão ouvir, vou falar",
+   "words": [
+    {
+     "word": "vão",
+     "start": 12.33,
+     "end": 12.47
+    },
+    {
+     "word": "ouvir,",
+     "start": 12.47,
+     "end": 12.77
+    },
+    {
+     "word": "vou",
+     "start": 13.05,
+     "end": 13.23
+    },
+    {
+     "word": "falar",
+     "start": 13.23,
+     "end": 13.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.43,
+   "end": 14.14,
+   "text": "por voz",
+   "words": [
+    {
+     "word": "por",
+     "start": 13.43,
+     "end": 13.59
+    },
+    {
+     "word": "voz",
+     "start": 13.59,
+     "end": 14.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.12,
+   "end": 18.0,
+   "text": "Me fala o nome",
+   "words": [
+    {
+     "word": "Me",
+     "start": 17.12,
+     "end": 17.44
+    },
+    {
+     "word": "fala",
+     "start": 17.44,
+     "end": 17.76
+    },
+    {
+     "word": "o",
+     "start": 17.76,
+     "end": 17.86
+    },
+    {
+     "word": "nome",
+     "start": 17.86,
+     "end": 18.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.04,
+   "end": 19.38,
+   "text": "de um filme que eu não lembro",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.04,
+     "end": 18.14
+    },
+    {
+     "word": "um",
+     "start": 18.14,
+     "end": 18.22
+    },
+    {
+     "word": "filme",
+     "start": 18.22,
+     "end": 18.46
+    },
+    {
+     "word": "que",
+     "start": 18.46,
+     "end": 18.6
+    },
+    {
+     "word": "eu",
+     "start": 18.6,
+     "end": 18.68
+    },
+    {
+     "word": "não",
+     "start": 18.68,
+     "end": 18.78
+    },
+    {
+     "word": "lembro",
+     "start": 18.78,
+     "end": 19.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.42,
+   "end": 20.06,
+   "text": "ele é um filme",
+   "words": [
+    {
+     "word": "ele",
+     "start": 19.42,
+     "end": 19.62
+    },
+    {
+     "word": "é",
+     "start": 19.62,
+     "end": 19.72
+    },
+    {
+     "word": "um",
+     "start": 19.72,
+     "end": 19.82
+    },
+    {
+     "word": "filme",
+     "start": 19.82,
+     "end": 20.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.1,
+   "end": 20.68,
+   "text": "lá do final",
+   "words": [
+    {
+     "word": "lá",
+     "start": 20.1,
+     "end": 20.28
+    },
+    {
+     "word": "do",
+     "start": 20.28,
+     "end": 20.48
+    },
+    {
+     "word": "final",
+     "start": 20.48,
+     "end": 20.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.72,
+   "end": 21.96,
+   "text": "dos anos 90, talvez",
+   "words": [
+    {
+     "word": "dos",
+     "start": 20.72,
+     "end": 20.94
+    },
+    {
+     "word": "anos",
+     "start": 20.94,
+     "end": 21.12
+    },
+    {
+     "word": "90,",
+     "start": 21.12,
+     "end": 21.58
+    },
+    {
+     "word": "talvez",
+     "start": 21.8,
+     "end": 21.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.0,
+   "end": 23.14,
+   "text": "começo dos anos 2000",
+   "words": [
+    {
+     "word": "começo",
+     "start": 22.0,
+     "end": 22.4
+    },
+    {
+     "word": "dos",
+     "start": 22.4,
+     "end": 22.54
+    },
+    {
+     "word": "anos",
+     "start": 22.54,
+     "end": 22.66
+    },
+    {
+     "word": "2000",
+     "start": 22.66,
+     "end": 23.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.18,
+   "end": 23.88,
+   "text": "Em",
+   "words": [
+    {
+     "word": "Em",
+     "start": 23.18,
+     "end": 23.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.92,
+   "end": 25.46,
+   "text": "que",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.92,
+     "end": 25.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.5,
+   "end": 27.52,
+   "text": "tinha dois gorilas",
+   "words": [
+    {
+     "word": "tinha",
+     "start": 25.5,
+     "end": 25.94
+    },
+    {
+     "word": "dois",
+     "start": 25.94,
+     "end": 26.88
+    },
+    {
+     "word": "gorilas",
+     "start": 27.0,
+     "end": 27.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.56,
+   "end": 28.79,
+   "text": "eu acho, ou um",
+   "words": [
+    {
+     "word": "eu",
+     "start": 27.56,
+     "end": 27.62
+    },
+    {
+     "word": "acho,",
+     "start": 27.62,
+     "end": 27.96
+    },
+    {
+     "word": "ou",
+     "start": 28.1,
+     "end": 28.26
+    },
+    {
+     "word": "um",
+     "start": 28.26,
+     "end": 28.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.2,
+   "end": 30.38,
+   "text": "e daí a mulher",
+   "words": [
+    {
+     "word": "e",
+     "start": 29.2,
+     "end": 29.28
+    },
+    {
+     "word": "daí",
+     "start": 29.28,
+     "end": 29.56
+    },
+    {
+     "word": "a",
+     "start": 29.56,
+     "end": 30.06
+    },
+    {
+     "word": "mulher",
+     "start": 30.06,
+     "end": 30.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.42,
+   "end": 31.6,
+   "text": "ensinava o gorila",
+   "words": [
+    {
+     "word": "ensinava",
+     "start": 30.42,
+     "end": 31.1
+    },
+    {
+     "word": "o",
+     "start": 31.1,
+     "end": 31.36
+    },
+    {
+     "word": "gorila",
+     "start": 31.36,
+     "end": 31.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.64,
+   "end": 32.76,
+   "text": "a se comunicar Daí",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.64,
+     "end": 31.72
+    },
+    {
+     "word": "se",
+     "start": 31.72,
+     "end": 31.86
+    },
+    {
+     "word": "comunicar",
+     "start": 31.86,
+     "end": 32.46
+    },
+    {
+     "word": "Daí",
+     "start": 32.46,
+     "end": 32.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.8,
+   "end": 33.42,
+   "text": "ela ficava falando",
+   "words": [
+    {
+     "word": "ela",
+     "start": 32.8,
+     "end": 32.86
+    },
+    {
+     "word": "ficava",
+     "start": 32.86,
+     "end": 33.1
+    },
+    {
+     "word": "falando",
+     "start": 33.1,
+     "end": 33.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.46,
+   "end": 34.3,
+   "text": "com ela com voz",
+   "words": [
+    {
+     "word": "com",
+     "start": 33.46,
+     "end": 33.62
+    },
+    {
+     "word": "ela",
+     "start": 33.62,
+     "end": 33.74
+    },
+    {
+     "word": "com",
+     "start": 33.74,
+     "end": 33.94
+    },
+    {
+     "word": "voz",
+     "start": 33.94,
+     "end": 34.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.34,
+   "end": 35.22,
+   "text": "sabe? Daí ela tinha",
+   "words": [
+    {
+     "word": "sabe?",
+     "start": 34.34,
+     "end": 34.62
+    },
+    {
+     "word": "Daí",
+     "start": 34.76,
+     "end": 34.94
+    },
+    {
+     "word": "ela",
+     "start": 34.94,
+     "end": 35.06
+    },
+    {
+     "word": "tinha",
+     "start": 35.06,
+     "end": 35.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.26,
+   "end": 36.4,
+   "text": "um bagulhinho",
+   "words": [
+    {
+     "word": "um",
+     "start": 35.26,
+     "end": 35.46
+    },
+    {
+     "word": "bagulhinho",
+     "start": 35.46,
+     "end": 36.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.44,
+   "end": 37.4,
+   "text": "que ela usava na voz Ela",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.44,
+     "end": 36.54
+    },
+    {
+     "word": "ela",
+     "start": 36.54,
+     "end": 36.62
+    },
+    {
+     "word": "usava",
+     "start": 36.62,
+     "end": 36.9
+    },
+    {
+     "word": "na",
+     "start": 36.9,
+     "end": 37.06
+    },
+    {
+     "word": "voz",
+     "start": 37.06,
+     "end": 37.32
+    },
+    {
+     "word": "Ela",
+     "start": 37.32,
+     "end": 37.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.44,
+   "end": 38.2,
+   "text": "se comunicava com",
+   "words": [
+    {
+     "word": "se",
+     "start": 37.44,
+     "end": 37.62
+    },
+    {
+     "word": "comunicava",
+     "start": 37.62,
+     "end": 38.1
+    },
+    {
+     "word": "com",
+     "start": 38.1,
+     "end": 38.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.24,
+   "end": 39.34,
+   "text": "a gorila E daí",
+   "words": [
+    {
+     "word": "a",
+     "start": 38.24,
+     "end": 38.3
+    },
+    {
+     "word": "gorila",
+     "start": 38.3,
+     "end": 38.68
+    },
+    {
+     "word": "E",
+     "start": 38.68,
+     "end": 39.16
+    },
+    {
+     "word": "daí",
+     "start": 39.16,
+     "end": 39.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.38,
+   "end": 40.14,
+   "text": "depois quebra",
+   "words": [
+    {
+     "word": "depois",
+     "start": 39.38,
+     "end": 39.76
+    },
+    {
+     "word": "quebra",
+     "start": 39.76,
+     "end": 40.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.18,
+   "end": 40.84,
+   "text": "o negócio de voz",
+   "words": [
+    {
+     "word": "o",
+     "start": 40.18,
+     "end": 40.24
+    },
+    {
+     "word": "negócio",
+     "start": 40.24,
+     "end": 40.52
+    },
+    {
+     "word": "de",
+     "start": 40.52,
+     "end": 40.66
+    },
+    {
+     "word": "voz",
+     "start": 40.66,
+     "end": 40.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.88,
+   "end": 41.38,
+   "text": "Eu acho que ela",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 40.88,
+     "end": 41.04
+    },
+    {
+     "word": "acho",
+     "start": 41.04,
+     "end": 41.24
+    },
+    {
+     "word": "que",
+     "start": 41.24,
+     "end": 41.32
+    },
+    {
+     "word": "ela",
+     "start": 41.32,
+     "end": 41.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.42,
+   "end": 42.76,
+   "text": "começa a se comunicar pelos",
+   "words": [
+    {
+     "word": "começa",
+     "start": 41.42,
+     "end": 41.7
+    },
+    {
+     "word": "a",
+     "start": 41.7,
+     "end": 41.82
+    },
+    {
+     "word": "se",
+     "start": 41.82,
+     "end": 41.94
+    },
+    {
+     "word": "comunicar",
+     "start": 41.94,
+     "end": 42.46
+    },
+    {
+     "word": "pelos",
+     "start": 42.46,
+     "end": 42.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.8,
+   "end": 43.65,
+   "text": "sinais",
+   "words": [
+    {
+     "word": "sinais",
+     "start": 42.8,
+     "end": 43.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.76,
+   "end": 45.54,
+   "text": "Qual que é nome",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 44.76,
+     "end": 45.24
+    },
+    {
+     "word": "que",
+     "start": 45.24,
+     "end": 45.36
+    },
+    {
+     "word": "é",
+     "start": 45.36,
+     "end": 45.44
+    },
+    {
+     "word": "nome",
+     "start": 45.44,
+     "end": 45.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.58,
+   "end": 47.05,
+   "text": "desse filme, mano?",
+   "words": [
+    {
+     "word": "desse",
+     "start": 45.58,
+     "end": 45.78
+    },
+    {
+     "word": "filme,",
+     "start": 45.78,
+     "end": 46.34
+    },
+    {
+     "word": "mano?",
+     "start": 46.4,
+     "end": 47.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.08,
+   "end": 49.13,
+   "text": "Chama Congo!",
+   "words": [
+    {
+     "word": "Chama",
+     "start": 48.08,
+     "end": 48.48
+    },
+    {
+     "word": "Congo!",
+     "start": 48.48,
+     "end": 49.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.67,
+   "end": 51.12,
+   "text": "De 1995",
+   "words": [
+    {
+     "word": "De",
+     "start": 49.67,
+     "end": 50.03
+    },
+    {
+     "word": "1995",
+     "start": 50.03,
+     "end": 51.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.33,
+   "end": 52.29,
+   "text": "é esse mesmo Chama",
+   "words": [
+    {
+     "word": "é",
+     "start": 51.33,
+     "end": 51.45
+    },
+    {
+     "word": "esse",
+     "start": 51.45,
+     "end": 51.61
+    },
+    {
+     "word": "mesmo",
+     "start": 51.61,
+     "end": 51.99
+    },
+    {
+     "word": "Chama",
+     "start": 51.99,
+     "end": 52.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.33,
+   "end": 53.57,
+   "text": "Congo Eu amava esse",
+   "words": [
+    {
+     "word": "Congo",
+     "start": 52.33,
+     "end": 52.77
+    },
+    {
+     "word": "Eu",
+     "start": 52.77,
+     "end": 53.05
+    },
+    {
+     "word": "amava",
+     "start": 53.05,
+     "end": 53.45
+    },
+    {
+     "word": "esse",
+     "start": 53.45,
+     "end": 53.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.61,
+   "end": 54.98,
+   "text": "filme, velho Eu",
+   "words": [
+    {
+     "word": "filme,",
+     "start": 53.61,
+     "end": 53.85
+    },
+    {
+     "word": "velho",
+     "start": 53.93,
+     "end": 54.25
+    },
+    {
+     "word": "Eu",
+     "start": 54.25,
+     "end": 54.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.25,
+   "end": 56.99,
+   "text": "amava esse filme",
+   "words": [
+    {
+     "word": "amava",
+     "start": 56.25,
+     "end": 56.61
+    },
+    {
+     "word": "esse",
+     "start": 56.61,
+     "end": 56.77
+    },
+    {
+     "word": "filme",
+     "start": 56.77,
+     "end": 56.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.03,
+   "end": 57.63,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 57.03,
+     "end": 57.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.48,
+   "end": 59.67,
+   "text": "Congo, mano",
+   "words": [
+    {
+     "word": "Congo,",
+     "start": 58.48,
+     "end": 59.08
+    },
+    {
+     "word": "mano",
+     "start": 59.24,
+     "end": 59.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.59,
+   "end": 61.19,
+   "text": "tá?",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 60.59,
+     "end": 61.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.32,
+   "end": 64.25,
+   "text": "Muito foda, mano Eu",
+   "words": [
+    {
+     "word": "Muito",
+     "start": 62.32,
+     "end": 62.72
+    },
+    {
+     "word": "foda,",
+     "start": 62.72,
+     "end": 63.12
+    },
+    {
+     "word": "mano",
+     "start": 63.2,
+     "end": 63.52
+    },
+    {
+     "word": "Eu",
+     "start": 63.52,
+     "end": 64.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.63,
+   "end": 65.65,
+   "text": "não lembro exatamente o plot",
+   "words": [
+    {
+     "word": "não",
+     "start": 64.63,
+     "end": 64.71
+    },
+    {
+     "word": "lembro",
+     "start": 64.71,
+     "end": 64.89
+    },
+    {
+     "word": "exatamente",
+     "start": 64.89,
+     "end": 65.19
+    },
+    {
+     "word": "o",
+     "start": 65.19,
+     "end": 65.43
+    },
+    {
+     "word": "plot",
+     "start": 65.43,
+     "end": 65.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.69,
+   "end": 66.81,
+   "text": "Mas eu lembro que dá alguma merda",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 65.69,
+     "end": 65.87
+    },
+    {
+     "word": "eu",
+     "start": 65.87,
+     "end": 65.95
+    },
+    {
+     "word": "lembro",
+     "start": 65.95,
+     "end": 66.05
+    },
+    {
+     "word": "que",
+     "start": 66.05,
+     "end": 66.13
+    },
+    {
+     "word": "dá",
+     "start": 66.13,
+     "end": 66.21
+    },
+    {
+     "word": "alguma",
+     "start": 66.21,
+     "end": 66.47
+    },
+    {
+     "word": "merda",
+     "start": 66.47,
+     "end": 66.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.85,
+   "end": 67.45,
+   "text": "no lugar que eles",
+   "words": [
+    {
+     "word": "no",
+     "start": 66.85,
+     "end": 66.97
+    },
+    {
+     "word": "lugar",
+     "start": 66.97,
+     "end": 67.19
+    },
+    {
+     "word": "que",
+     "start": 67.19,
+     "end": 67.33
+    },
+    {
+     "word": "eles",
+     "start": 67.33,
+     "end": 67.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.49,
+   "end": 68.85,
+   "text": "estão E, mano, dá",
+   "words": [
+    {
+     "word": "estão",
+     "start": 67.49,
+     "end": 67.71
+    },
+    {
+     "word": "E,",
+     "start": 67.71,
+     "end": 68.35
+    },
+    {
+     "word": "mano,",
+     "start": 68.51,
+     "end": 68.67
+    },
+    {
+     "word": "dá",
+     "start": 68.79,
+     "end": 68.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.89,
+   "end": 69.65,
+   "text": "medo esse filme Tem",
+   "words": [
+    {
+     "word": "medo",
+     "start": 68.89,
+     "end": 69.13
+    },
+    {
+     "word": "esse",
+     "start": 69.13,
+     "end": 69.31
+    },
+    {
+     "word": "filme",
+     "start": 69.31,
+     "end": 69.51
+    },
+    {
+     "word": "Tem",
+     "start": 69.51,
+     "end": 69.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.69,
+   "end": 70.19,
+   "text": "uns gorila",
+   "words": [
+    {
+     "word": "uns",
+     "start": 69.69,
+     "end": 69.91
+    },
+    {
+     "word": "gorila",
+     "start": 69.91,
+     "end": 70.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.23,
+   "end": 71.07,
+   "text": "assassinos lá, eu",
+   "words": [
+    {
+     "word": "assassinos",
+     "start": 70.23,
+     "end": 70.83
+    },
+    {
+     "word": "lá,",
+     "start": 70.83,
+     "end": 70.95
+    },
+    {
+     "word": "eu",
+     "start": 71.01,
+     "end": 71.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.11,
+   "end": 71.78,
+   "text": "acho que é",
+   "words": [
+    {
+     "word": "acho",
+     "start": 71.11,
+     "end": 71.27
+    },
+    {
+     "word": "que",
+     "start": 71.63,
+     "end": 71.73
+    },
+    {
+     "word": "é",
+     "start": 71.73,
+     "end": 71.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.79,
+   "end": 72.39,
+   "text": "um gorila meio",
+   "words": [
+    {
+     "word": "um",
+     "start": 71.79,
+     "end": 71.93
+    },
+    {
+     "word": "gorila",
+     "start": 71.93,
+     "end": 72.29
+    },
+    {
+     "word": "meio",
+     "start": 72.29,
+     "end": 72.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.43,
+   "end": 73.3,
+   "text": "albino, pelo que eu",
+   "words": [
+    {
+     "word": "albino,",
+     "start": 72.43,
+     "end": 72.95
+    },
+    {
+     "word": "pelo",
+     "start": 73.03,
+     "end": 73.13
+    },
+    {
+     "word": "que",
+     "start": 73.13,
+     "end": 73.25
+    },
+    {
+     "word": "eu",
+     "start": 73.25,
+     "end": 73.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.29,
+   "end": 73.92,
+   "text": "me lembro",
+   "words": [
+    {
+     "word": "me",
+     "start": 73.29,
+     "end": 73.43
+    },
+    {
+     "word": "lembro",
+     "start": 73.43,
+     "end": 73.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.94,
+   "end": 75.87,
+   "text": "Eu acho",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 74.94,
+     "end": 75.38
+    },
+    {
+     "word": "acho",
+     "start": 75.38,
+     "end": 75.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.14,
+   "end": 78.08,
+   "text": "eu tinha medo desse",
+   "words": [
+    {
+     "word": "eu",
+     "start": 77.14,
+     "end": 77.3
+    },
+    {
+     "word": "tinha",
+     "start": 77.3,
+     "end": 77.66
+    },
+    {
+     "word": "medo",
+     "start": 77.66,
+     "end": 77.94
+    },
+    {
+     "word": "desse",
+     "start": 77.94,
+     "end": 78.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.12,
+   "end": 79.11,
+   "text": "filme Era",
+   "words": [
+    {
+     "word": "filme",
+     "start": 78.12,
+     "end": 78.38
+    },
+    {
+     "word": "Era",
+     "start": 78.38,
+     "end": 79.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.32,
+   "end": 80.98,
+   "text": "uns gorila meio",
+   "words": [
+    {
+     "word": "uns",
+     "start": 80.32,
+     "end": 80.5
+    },
+    {
+     "word": "gorila",
+     "start": 80.5,
+     "end": 80.9
+    },
+    {
+     "word": "meio",
+     "start": 80.9,
+     "end": 80.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.02,
+   "end": 82.25,
+   "text": "monstruosos Mas",
+   "words": [
+    {
+     "word": "monstruosos",
+     "start": 81.02,
+     "end": 81.78
+    },
+    {
+     "word": "Mas",
+     "start": 81.78,
+     "end": 82.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.88,
+   "end": 84.02,
+   "text": "era mó bonitinho",
+   "words": [
+    {
+     "word": "era",
+     "start": 82.88,
+     "end": 83.38
+    },
+    {
+     "word": "mó",
+     "start": 83.38,
+     "end": 83.5
+    },
+    {
+     "word": "bonitinho",
+     "start": 83.5,
+     "end": 84.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.06,
+   "end": 85.41,
+   "text": "que agora já se comunicava",
+   "words": [
+    {
+     "word": "que",
+     "start": 84.06,
+     "end": 84.1
+    },
+    {
+     "word": "agora",
+     "start": 84.1,
+     "end": 84.2
+    },
+    {
+     "word": "já",
+     "start": 84.2,
+     "end": 84.34
+    },
+    {
+     "word": "se",
+     "start": 84.34,
+     "end": 84.44
+    },
+    {
+     "word": "comunicava",
+     "start": 84.44,
+     "end": 85.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.62,
+   "end": 86.18,
+   "text": "Adorava esse filme",
+   "words": [
+    {
+     "word": "Adorava",
+     "start": 85.62,
+     "end": 85.98
+    },
+    {
+     "word": "esse",
+     "start": 85.98,
+     "end": 86.1
+    },
+    {
+     "word": "filme",
+     "start": 86.1,
+     "end": 86.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.22,
+   "end": 87.01,
+   "text": "quando era criança",
+   "words": [
+    {
+     "word": "quando",
+     "start": 86.22,
+     "end": 86.4
+    },
+    {
+     "word": "era",
+     "start": 86.4,
+     "end": 86.48
+    },
+    {
+     "word": "criança",
+     "start": 86.48,
+     "end": 87.01
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
