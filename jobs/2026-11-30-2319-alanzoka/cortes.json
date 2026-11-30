@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Jason, Lucia, Dodo, Ana Maria, pixel, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:40", "fim": "0:03:10", "titulo": "ESSE BICHO NÃO VOA AINDA"},
+  {"id": "02", "inicio": "0:03:20", "fim": "0:04:50", "titulo": "ONDE ELE CAIU?"},
+  {"id": "03", "inicio": "0:07:35", "fim": "0:09:05", "titulo": "ELE ME IGNOROU!"},
+  {"id": "04", "inicio": "0:16:00", "fim": "0:17:10", "titulo": "A LUCIA SAIU DA JAULA"}
+ ]
+}
