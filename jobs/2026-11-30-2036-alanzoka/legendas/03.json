@@ -1,0 +1,888 @@
+{
+ "segments": [
+  {
+   "start": 2.15,
+   "end": 2.69,
+   "text": "É paulista",
+   "words": [
+    {
+     "word": "É",
+     "start": 2.15,
+     "end": 2.35
+    },
+    {
+     "word": "paulista",
+     "start": 2.35,
+     "end": 2.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.73,
+   "end": 3.86,
+   "text": "ou paulistano?",
+   "words": [
+    {
+     "word": "ou",
+     "start": 2.73,
+     "end": 2.89
+    },
+    {
+     "word": "paulistano?",
+     "start": 2.89,
+     "end": 3.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.91,
+   "end": 4.56,
+   "text": "Sei lá, cara, não",
+   "words": [
+    {
+     "word": "Sei",
+     "start": 3.91,
+     "end": 4.15
+    },
+    {
+     "word": "lá,",
+     "start": 4.15,
+     "end": 4.29
+    },
+    {
+     "word": "cara,",
+     "start": 4.39,
+     "end": 4.45
+    },
+    {
+     "word": "não",
+     "start": 4.51,
+     "end": 4.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.57,
+   "end": 5.3,
+   "text": "sei a diferença, eu",
+   "words": [
+    {
+     "word": "sei",
+     "start": 4.57,
+     "end": 4.69
+    },
+    {
+     "word": "a",
+     "start": 4.69,
+     "end": 4.75
+    },
+    {
+     "word": "diferença,",
+     "start": 4.75,
+     "end": 5.07
+    },
+    {
+     "word": "eu",
+     "start": 5.25,
+     "end": 5.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.33,
+   "end": 5.99,
+   "text": "sou de São Paulo",
+   "words": [
+    {
+     "word": "sou",
+     "start": 5.33,
+     "end": 5.43
+    },
+    {
+     "word": "de",
+     "start": 5.43,
+     "end": 5.51
+    },
+    {
+     "word": "São",
+     "start": 5.51,
+     "end": 5.63
+    },
+    {
+     "word": "Paulo",
+     "start": 5.63,
+     "end": 5.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.03,
+   "end": 7.07,
+   "text": "São Paulo, Paulo",
+   "words": [
+    {
+     "word": "São",
+     "start": 6.03,
+     "end": 6.15
+    },
+    {
+     "word": "Paulo,",
+     "start": 6.15,
+     "end": 6.51
+    },
+    {
+     "word": "Paulo",
+     "start": 6.69,
+     "end": 7.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.11,
+   "end": 8.08,
+   "text": "São Paulo, aula",
+   "words": [
+    {
+     "word": "São",
+     "start": 7.11,
+     "end": 7.25
+    },
+    {
+     "word": "Paulo,",
+     "start": 7.25,
+     "end": 7.57
+    },
+    {
+     "word": "aula",
+     "start": 7.73,
+     "end": 8.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.35,
+   "end": 9.31,
+   "text": "eu sou paulistano",
+   "words": [
+    {
+     "word": "eu",
+     "start": 8.35,
+     "end": 8.51
+    },
+    {
+     "word": "sou",
+     "start": 8.51,
+     "end": 8.61
+    },
+    {
+     "word": "paulistano",
+     "start": 8.61,
+     "end": 9.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.35,
+   "end": 9.95,
+   "text": "então, né?",
+   "words": [
+    {
+     "word": "então,",
+     "start": 9.35,
+     "end": 9.51
+    },
+    {
+     "word": "né?",
+     "start": 9.59,
+     "end": 9.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.15,
+   "end": 11.09,
+   "text": "É que paulista faz",
+   "words": [
+    {
+     "word": "É",
+     "start": 10.15,
+     "end": 10.25
+    },
+    {
+     "word": "que",
+     "start": 10.25,
+     "end": 10.33
+    },
+    {
+     "word": "paulista",
+     "start": 10.33,
+     "end": 10.89
+    },
+    {
+     "word": "faz",
+     "start": 10.89,
+     "end": 11.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.13,
+   "end": 11.59,
+   "text": "mais sentido",
+   "words": [
+    {
+     "word": "mais",
+     "start": 11.13,
+     "end": 11.29
+    },
+    {
+     "word": "sentido",
+     "start": 11.29,
+     "end": 11.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.63,
+   "end": 12.71,
+   "text": "pra quem é de São Paulo, né",
+   "words": [
+    {
+     "word": "pra",
+     "start": 11.63,
+     "end": 11.81
+    },
+    {
+     "word": "quem",
+     "start": 11.81,
+     "end": 11.89
+    },
+    {
+     "word": "é",
+     "start": 11.89,
+     "end": 11.97
+    },
+    {
+     "word": "de",
+     "start": 11.97,
+     "end": 12.02
+    },
+    {
+     "word": "São",
+     "start": 12.02,
+     "end": 12.15
+    },
+    {
+     "word": "Paulo,",
+     "start": 12.15,
+     "end": 12.47
+    },
+    {
+     "word": "né",
+     "start": 12.57,
+     "end": 12.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.75,
+   "end": 13.35,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 12.75,
+     "end": 13.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.41,
+   "end": 15.49,
+   "text": "Não paulistano",
+   "words": [
+    {
+     "word": "Não",
+     "start": 14.41,
+     "end": 14.59
+    },
+    {
+     "word": "paulistano",
+     "start": 14.59,
+     "end": 15.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.53,
+   "end": 16.65,
+   "text": "velho, paulistano eu",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 15.53,
+     "end": 15.67
+    },
+    {
+     "word": "paulistano",
+     "start": 15.85,
+     "end": 16.53
+    },
+    {
+     "word": "eu",
+     "start": 16.53,
+     "end": 16.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.69,
+   "end": 17.21,
+   "text": "acho que abrange",
+   "words": [
+    {
+     "word": "acho",
+     "start": 16.69,
+     "end": 16.77
+    },
+    {
+     "word": "que",
+     "start": 16.77,
+     "end": 16.87
+    },
+    {
+     "word": "abrange",
+     "start": 16.87,
+     "end": 17.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.25,
+   "end": 18.13,
+   "text": "mais, né?",
+   "words": [
+    {
+     "word": "mais,",
+     "start": 17.25,
+     "end": 17.61
+    },
+    {
+     "word": "né?",
+     "start": 17.77,
+     "end": 18.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.17,
+   "end": 19.42,
+   "text": "Eu sou paulista",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 18.17,
+     "end": 18.39
+    },
+    {
+     "word": "sou",
+     "start": 18.39,
+     "end": 18.51
+    },
+    {
+     "word": "paulista",
+     "start": 18.51,
+     "end": 19.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.91,
+   "end": 21.01,
+   "text": "paulistano, sei",
+   "words": [
+    {
+     "word": "paulistano,",
+     "start": 19.91,
+     "end": 20.55
+    },
+    {
+     "word": "sei",
+     "start": 20.91,
+     "end": 21.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.05,
+   "end": 21.9,
+   "text": "lá que eu sou",
+   "words": [
+    {
+     "word": "lá",
+     "start": 21.05,
+     "end": 21.19
+    },
+    {
+     "word": "que",
+     "start": 21.19,
+     "end": 21.31
+    },
+    {
+     "word": "eu",
+     "start": 21.31,
+     "end": 21.43
+    },
+    {
+     "word": "sou",
+     "start": 21.43,
+     "end": 21.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.42,
+   "end": 23.2,
+   "text": "paulista faz mais",
+   "words": [
+    {
+     "word": "paulista",
+     "start": 22.42,
+     "end": 22.86
+    },
+    {
+     "word": "faz",
+     "start": 22.86,
+     "end": 23.08
+    },
+    {
+     "word": "mais",
+     "start": 23.08,
+     "end": 23.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.24,
+   "end": 24.9,
+   "text": "sentido que paulistano, velho, mas eu sou",
+   "words": [
+    {
+     "word": "sentido",
+     "start": 23.24,
+     "end": 23.54
+    },
+    {
+     "word": "que",
+     "start": 23.54,
+     "end": 23.68
+    },
+    {
+     "word": "paulistano,",
+     "start": 23.68,
+     "end": 24.34
+    },
+    {
+     "word": "velho,",
+     "start": 24.46,
+     "end": 24.56
+    },
+    {
+     "word": "mas",
+     "start": 24.62,
+     "end": 24.7
+    },
+    {
+     "word": "eu",
+     "start": 24.7,
+     "end": 24.8
+    },
+    {
+     "word": "sou",
+     "start": 24.8,
+     "end": 24.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.94,
+   "end": 26.07,
+   "text": "paulistano, então",
+   "words": [
+    {
+     "word": "paulistano,",
+     "start": 24.94,
+     "end": 25.54
+    },
+    {
+     "word": "então",
+     "start": 25.6,
+     "end": 26.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.73,
+   "end": 29.05,
+   "text": "Paulista é grande",
+   "words": [
+    {
+     "word": "Paulista",
+     "start": 27.73,
+     "end": 28.61
+    },
+    {
+     "word": "é",
+     "start": 28.61,
+     "end": 28.83
+    },
+    {
+     "word": "grande",
+     "start": 28.83,
+     "end": 29.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.09,
+   "end": 30.06,
+   "text": "São Paulo interior",
+   "words": [
+    {
+     "word": "São",
+     "start": 29.09,
+     "end": 29.29
+    },
+    {
+     "word": "Paulo",
+     "start": 29.29,
+     "end": 29.51
+    },
+    {
+     "word": "interior",
+     "start": 29.51,
+     "end": 30.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.55,
+   "end": 32.15,
+   "text": "capital é paulistano",
+   "words": [
+    {
+     "word": "capital",
+     "start": 30.55,
+     "end": 31.05
+    },
+    {
+     "word": "é",
+     "start": 31.05,
+     "end": 31.39
+    },
+    {
+     "word": "paulistano",
+     "start": 31.39,
+     "end": 32.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.19,
+   "end": 32.72,
+   "text": "Então eu sou",
+   "words": [
+    {
+     "word": "Então",
+     "start": 32.19,
+     "end": 32.53
+    },
+    {
+     "word": "eu",
+     "start": 32.53,
+     "end": 32.67
+    },
+    {
+     "word": "sou",
+     "start": 32.67,
+     "end": 32.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.71,
+   "end": 33.48,
+   "text": "paulistano, que eu",
+   "words": [
+    {
+     "word": "paulistano,",
+     "start": 32.71,
+     "end": 33.29
+    },
+    {
+     "word": "que",
+     "start": 33.31,
+     "end": 33.43
+    },
+    {
+     "word": "eu",
+     "start": 33.43,
+     "end": 33.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.49,
+   "end": 34.55,
+   "text": "sou SP capital",
+   "words": [
+    {
+     "word": "sou",
+     "start": 33.49,
+     "end": 33.59
+    },
+    {
+     "word": "SP",
+     "start": 33.59,
+     "end": 33.99
+    },
+    {
+     "word": "capital",
+     "start": 33.99,
+     "end": 34.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.59,
+   "end": 36.64,
+   "text": "Velho, capital Maior",
+   "words": [
+    {
+     "word": "Velho,",
+     "start": 34.59,
+     "end": 34.99
+    },
+    {
+     "word": "capital",
+     "start": 35.05,
+     "end": 35.57
+    },
+    {
+     "word": "Maior",
+     "start": 35.57,
+     "end": 36.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.37,
+   "end": 38.01,
+   "text": "metrópolis",
+   "words": [
+    {
+     "word": "metrópolis",
+     "start": 37.37,
+     "end": 38.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.05,
+   "end": 38.59,
+   "text": "megalópolis",
+   "words": [
+    {
+     "word": "megalópolis",
+     "start": 38.05,
+     "end": 38.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.63,
+   "end": 39.88,
+   "text": "do Brasil Velho",
+   "words": [
+    {
+     "word": "do",
+     "start": 38.63,
+     "end": 38.71
+    },
+    {
+     "word": "Brasil",
+     "start": 38.71,
+     "end": 39.13
+    },
+    {
+     "word": "Velho",
+     "start": 39.13,
+     "end": 39.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.93,
+   "end": 41.27,
+   "text": "talvez do mundo São",
+   "words": [
+    {
+     "word": "talvez",
+     "start": 39.93,
+     "end": 40.21
+    },
+    {
+     "word": "do",
+     "start": 40.21,
+     "end": 40.41
+    },
+    {
+     "word": "mundo",
+     "start": 40.41,
+     "end": 40.77
+    },
+    {
+     "word": "São",
+     "start": 40.77,
+     "end": 41.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.31,
+   "end": 42.88,
+   "text": "Paulo City, velho",
+   "words": [
+    {
+     "word": "Paulo",
+     "start": 41.31,
+     "end": 41.69
+    },
+    {
+     "word": "City,",
+     "start": 41.69,
+     "end": 42.07
+    },
+    {
+     "word": "velho",
+     "start": 42.17,
+     "end": 42.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.67,
+   "end": 44.73,
+   "text": "tá ligado parça",
+   "words": [
+    {
+     "word": "tá",
+     "start": 43.67,
+     "end": 43.83
+    },
+    {
+     "word": "ligado",
+     "start": 43.83,
+     "end": 44.15
+    },
+    {
+     "word": "parça",
+     "start": 44.15,
+     "end": 44.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.77,
+   "end": 45.93,
+   "text": "Guarda pra vida tu",
+   "words": [
+    {
+     "word": "Guarda",
+     "start": 44.77,
+     "end": 45.27
+    },
+    {
+     "word": "pra",
+     "start": 45.27,
+     "end": 45.35
+    },
+    {
+     "word": "vida",
+     "start": 45.35,
+     "end": 45.63
+    },
+    {
+     "word": "tu",
+     "start": 45.63,
+     "end": 45.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.97,
+   "end": 47.24,
+   "text": "tá A canter pra",
+   "words": [
+    {
+     "word": "tá",
+     "start": 45.97,
+     "end": 46.03
+    },
+    {
+     "word": "A",
+     "start": 46.03,
+     "end": 46.51
+    },
+    {
+     "word": "canter",
+     "start": 46.51,
+     "end": 46.75
+    },
+    {
+     "word": "pra",
+     "start": 46.75,
+     "end": 47.24
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
