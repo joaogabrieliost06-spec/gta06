@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Dodo, queijo, mortadela, TikToker, túnel, farol, onça, pendrive, bicicleta, buzina, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:06:35", "fim": "0:08:05", "titulo": "QUEIJO E MORTADELA"},
+  {"id": "02", "inicio": "0:08:23", "fim": "0:09:50", "titulo": "NADA VAI ME PARAR"},
+  {"id": "03", "inicio": "0:10:05", "fim": "0:11:30", "titulo": "SOU TIKTOKER, MANO"},
+  {"id": "04", "inicio": "0:12:28", "fim": "0:13:25", "titulo": "O PENDRIVE DO MEU PAI"},
+  {"id": "05", "inicio": "0:17:27", "fim": "0:18:57", "titulo": "NINGUÉM SAI DA FRENTE"}
+ ]
+}
