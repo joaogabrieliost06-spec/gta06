@@ -1,0 +1,1250 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.04,
+   "text": "Gente, voltei",
+   "words": [
+    {
+     "word": "Gente,",
+     "start": 0.2,
+     "end": 0.42
+    },
+    {
+     "word": "voltei",
+     "start": 0.58,
+     "end": 1.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.08,
+   "end": 2.29,
+   "text": "perdoem a demora",
+   "words": [
+    {
+     "word": "perdoem",
+     "start": 1.08,
+     "end": 1.42
+    },
+    {
+     "word": "a",
+     "start": 1.42,
+     "end": 1.52
+    },
+    {
+     "word": "demora",
+     "start": 1.52,
+     "end": 2.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.77,
+   "end": 3.95,
+   "text": "voltei talvez um pouquinho mais",
+   "words": [
+    {
+     "word": "voltei",
+     "start": 2.77,
+     "end": 3.03
+    },
+    {
+     "word": "talvez",
+     "start": 3.03,
+     "end": 3.23
+    },
+    {
+     "word": "um",
+     "start": 3.23,
+     "end": 3.41
+    },
+    {
+     "word": "pouquinho",
+     "start": 3.41,
+     "end": 3.71
+    },
+    {
+     "word": "mais",
+     "start": 3.71,
+     "end": 3.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.99,
+   "end": 4.81,
+   "text": "molhado",
+   "words": [
+    {
+     "word": "molhado",
+     "start": 3.99,
+     "end": 4.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.85,
+   "end": 5.78,
+   "text": "eu comecei a dar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 4.85,
+     "end": 5.01
+    },
+    {
+     "word": "comecei",
+     "start": 5.01,
+     "end": 5.63
+    },
+    {
+     "word": "a",
+     "start": 5.63,
+     "end": 5.73
+    },
+    {
+     "word": "dar",
+     "start": 5.73,
+     "end": 5.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.81,
+   "end": 6.47,
+   "text": "banho no meu filho",
+   "words": [
+    {
+     "word": "banho",
+     "start": 5.81,
+     "end": 5.97
+    },
+    {
+     "word": "no",
+     "start": 5.97,
+     "end": 6.05
+    },
+    {
+     "word": "meu",
+     "start": 6.05,
+     "end": 6.21
+    },
+    {
+     "word": "filho",
+     "start": 6.21,
+     "end": 6.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.51,
+   "end": 7.89,
+   "text": "e passei a tocha",
+   "words": [
+    {
+     "word": "e",
+     "start": 6.51,
+     "end": 7.01
+    },
+    {
+     "word": "passei",
+     "start": 7.15,
+     "end": 7.47
+    },
+    {
+     "word": "a",
+     "start": 7.47,
+     "end": 7.57
+    },
+    {
+     "word": "tocha",
+     "start": 7.57,
+     "end": 7.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.93,
+   "end": 9.62,
+   "text": "pra Maitê no meio",
+   "words": [
+    {
+     "word": "pra",
+     "start": 7.93,
+     "end": 8.39
+    },
+    {
+     "word": "Maitê",
+     "start": 8.73,
+     "end": 8.95
+    },
+    {
+     "word": "no",
+     "start": 8.95,
+     "end": 9.17
+    },
+    {
+     "word": "meio",
+     "start": 9.17,
+     "end": 9.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.1,
+   "end": 12.02,
+   "text": "meu braço, como é que tá?",
+   "words": [
+    {
+     "word": "meu",
+     "start": 11.1,
+     "end": 11.24
+    },
+    {
+     "word": "braço,",
+     "start": 11.24,
+     "end": 11.56
+    },
+    {
+     "word": "como",
+     "start": 11.62,
+     "end": 11.7
+    },
+    {
+     "word": "é",
+     "start": 11.7,
+     "end": 11.76
+    },
+    {
+     "word": "que",
+     "start": 11.76,
+     "end": 11.84
+    },
+    {
+     "word": "tá?",
+     "start": 11.84,
+     "end": 12.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.06,
+   "end": 12.58,
+   "text": "Tá encharcado?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 12.06,
+     "end": 12.2
+    },
+    {
+     "word": "encharcado?",
+     "start": 12.2,
+     "end": 12.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.62,
+   "end": 13.08,
+   "text": "Não dá pra ver",
+   "words": [
+    {
+     "word": "Não",
+     "start": 12.62,
+     "end": 12.68
+    },
+    {
+     "word": "dá",
+     "start": 12.68,
+     "end": 12.8
+    },
+    {
+     "word": "pra",
+     "start": 12.8,
+     "end": 12.9
+    },
+    {
+     "word": "ver",
+     "start": 12.9,
+     "end": 13.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.12,
+   "end": 13.75,
+   "text": "tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 13.12,
+     "end": 13.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.8,
+   "end": 15.95,
+   "text": "encharcado, mano",
+   "words": [
+    {
+     "word": "encharcado,",
+     "start": 14.8,
+     "end": 15.48
+    },
+    {
+     "word": "mano",
+     "start": 15.56,
+     "end": 15.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.37,
+   "end": 17.23,
+   "text": "ele tava comendo",
+   "words": [
+    {
+     "word": "ele",
+     "start": 16.37,
+     "end": 16.53
+    },
+    {
+     "word": "tava",
+     "start": 16.53,
+     "end": 16.71
+    },
+    {
+     "word": "comendo",
+     "start": 16.71,
+     "end": 17.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.27,
+   "end": 18.18,
+   "text": "tava sujo",
+   "words": [
+    {
+     "word": "tava",
+     "start": 17.27,
+     "end": 17.39
+    },
+    {
+     "word": "sujo",
+     "start": 17.39,
+     "end": 18.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.03,
+   "end": 19.95,
+   "text": "ele tava jantando",
+   "words": [
+    {
+     "word": "ele",
+     "start": 19.03,
+     "end": 19.19
+    },
+    {
+     "word": "tava",
+     "start": 19.19,
+     "end": 19.35
+    },
+    {
+     "word": "jantando",
+     "start": 19.35,
+     "end": 19.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.99,
+   "end": 20.45,
+   "text": "quem que janta",
+   "words": [
+    {
+     "word": "quem",
+     "start": 19.99,
+     "end": 20.13
+    },
+    {
+     "word": "que",
+     "start": 20.13,
+     "end": 20.27
+    },
+    {
+     "word": "janta",
+     "start": 20.27,
+     "end": 20.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.49,
+   "end": 21.52,
+   "text": "às 5 da tarde?",
+   "words": [
+    {
+     "word": "às",
+     "start": 20.49,
+     "end": 20.65
+    },
+    {
+     "word": "5",
+     "start": 20.65,
+     "end": 20.75
+    },
+    {
+     "word": "da",
+     "start": 20.75,
+     "end": 20.89
+    },
+    {
+     "word": "tarde?",
+     "start": 20.89,
+     "end": 21.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.12,
+   "end": 24.15,
+   "text": "Fala sério, tô",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 23.12,
+     "end": 23.26
+    },
+    {
+     "word": "sério,",
+     "start": 23.26,
+     "end": 23.64
+    },
+    {
+     "word": "tô",
+     "start": 23.82,
+     "end": 24.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.33,
+   "end": 29.16,
+   "text": "molhado, mano",
+   "words": [
+    {
+     "word": "molhado,",
+     "start": 28.33,
+     "end": 28.75
+    },
+    {
+     "word": "mano",
+     "start": 28.81,
+     "end": 29.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.73,
+   "end": 31.57,
+   "text": "O cap, o cap",
+   "words": [
+    {
+     "word": "O",
+     "start": 29.73,
+     "end": 30.21
+    },
+    {
+     "word": "cap,",
+     "start": 30.21,
+     "end": 30.59
+    },
+    {
+     "word": "o",
+     "start": 30.73,
+     "end": 30.89
+    },
+    {
+     "word": "cap",
+     "start": 30.89,
+     "end": 31.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.61,
+   "end": 32.75,
+   "text": "janta 5 da tarde",
+   "words": [
+    {
+     "word": "janta",
+     "start": 31.61,
+     "end": 32.01
+    },
+    {
+     "word": "5",
+     "start": 32.01,
+     "end": 32.31
+    },
+    {
+     "word": "da",
+     "start": 32.31,
+     "end": 32.45
+    },
+    {
+     "word": "tarde",
+     "start": 32.45,
+     "end": 32.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.79,
+   "end": 33.78,
+   "text": "Disso, isso",
+   "words": [
+    {
+     "word": "Disso,",
+     "start": 32.79,
+     "end": 33.21
+    },
+    {
+     "word": "isso",
+     "start": 33.39,
+     "end": 33.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.6,
+   "end": 35.48,
+   "text": "manezinho Ah",
+   "words": [
+    {
+     "word": "manezinho",
+     "start": 34.6,
+     "end": 35.22
+    },
+    {
+     "word": "Ah",
+     "start": 35.22,
+     "end": 35.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.52,
+   "end": 37.56,
+   "text": "minha câmera tá invertida Diário",
+   "words": [
+    {
+     "word": "minha",
+     "start": 35.52,
+     "end": 35.62
+    },
+    {
+     "word": "câmera",
+     "start": 35.62,
+     "end": 35.86
+    },
+    {
+     "word": "tá",
+     "start": 35.86,
+     "end": 35.98
+    },
+    {
+     "word": "invertida",
+     "start": 35.98,
+     "end": 36.56
+    },
+    {
+     "word": "Diário",
+     "start": 36.68,
+     "end": 37.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.6,
+   "end": 38.54,
+   "text": "do manezinho da ilha",
+   "words": [
+    {
+     "word": "do",
+     "start": 37.6,
+     "end": 37.74
+    },
+    {
+     "word": "manezinho",
+     "start": 37.74,
+     "end": 38.22
+    },
+    {
+     "word": "da",
+     "start": 38.22,
+     "end": 38.36
+    },
+    {
+     "word": "ilha",
+     "start": 38.36,
+     "end": 38.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.58,
+   "end": 40.77,
+   "text": "que eu ganhei do Galagô Tá, agora",
+   "words": [
+    {
+     "word": "que",
+     "start": 38.58,
+     "end": 38.7
+    },
+    {
+     "word": "eu",
+     "start": 38.7,
+     "end": 38.76
+    },
+    {
+     "word": "ganhei",
+     "start": 38.76,
+     "end": 38.94
+    },
+    {
+     "word": "do",
+     "start": 38.94,
+     "end": 39.04
+    },
+    {
+     "word": "Galagô",
+     "start": 39.04,
+     "end": 39.56
+    },
+    {
+     "word": "Tá,",
+     "start": 39.56,
+     "end": 40.1
+    },
+    {
+     "word": "agora",
+     "start": 40.51,
+     "end": 40.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.81,
+   "end": 42.14,
+   "text": "eu sei Todos",
+   "words": [
+    {
+     "word": "eu",
+     "start": 40.81,
+     "end": 40.97
+    },
+    {
+     "word": "sei",
+     "start": 40.97,
+     "end": 41.29
+    },
+    {
+     "word": "Todos",
+     "start": 41.29,
+     "end": 42.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.1,
+   "end": 45.3,
+   "text": "todas as frases",
+   "words": [
+    {
+     "word": "todas",
+     "start": 44.1,
+     "end": 44.56
+    },
+    {
+     "word": "as",
+     "start": 44.56,
+     "end": 44.82
+    },
+    {
+     "word": "frases",
+     "start": 44.82,
+     "end": 45.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.34,
+   "end": 45.98,
+   "text": "Dos manezinhos",
+   "words": [
+    {
+     "word": "Dos",
+     "start": 45.34,
+     "end": 45.6
+    },
+    {
+     "word": "manezinhos",
+     "start": 45.6,
+     "end": 45.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.02,
+   "end": 47.17,
+   "text": "da ilha, tá",
+   "words": [
+    {
+     "word": "da",
+     "start": 46.02,
+     "end": 46.14
+    },
+    {
+     "word": "ilha,",
+     "start": 46.14,
+     "end": 46.48
+    },
+    {
+     "word": "tá",
+     "start": 46.5,
+     "end": 47.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.49,
+   "end": 55.9,
+   "text": "Uhum, uhum",
+   "words": [
+    {
+     "word": "Uhum,",
+     "start": 54.49,
+     "end": 55.11
+    },
+    {
+     "word": "uhum",
+     "start": 55.23,
+     "end": 55.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.71,
+   "end": 58.61,
+   "text": "agora, irmão Deixa",
+   "words": [
+    {
+     "word": "agora,",
+     "start": 57.71,
+     "end": 58.09
+    },
+    {
+     "word": "irmão",
+     "start": 58.25,
+     "end": 58.47
+    },
+    {
+     "word": "Deixa",
+     "start": 58.47,
+     "end": 58.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.65,
+   "end": 59.25,
+   "text": "eu ver",
+   "words": [
+    {
+     "word": "eu",
+     "start": 58.65,
+     "end": 58.75
+    },
+    {
+     "word": "ver",
+     "start": 58.75,
+     "end": 59.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.95,
+   "end": 63.87,
+   "text": "A importância",
+   "words": [
+    {
+     "word": "A",
+     "start": 62.95,
+     "end": 63.43
+    },
+    {
+     "word": "importância",
+     "start": 63.43,
+     "end": 63.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.91,
+   "end": 65.41,
+   "text": "da expressão Mofate",
+   "words": [
+    {
+     "word": "da",
+     "start": 63.91,
+     "end": 64.05
+    },
+    {
+     "word": "expressão",
+     "start": 64.05,
+     "end": 64.71
+    },
+    {
+     "word": "Mofate",
+     "start": 64.71,
+     "end": 65.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.45,
+   "end": 67.46,
+   "text": "com a pomba na balaia Daí",
+   "words": [
+    {
+     "word": "com",
+     "start": 65.45,
+     "end": 65.57
+    },
+    {
+     "word": "a",
+     "start": 65.57,
+     "end": 65.65
+    },
+    {
+     "word": "pomba",
+     "start": 65.65,
+     "end": 65.89
+    },
+    {
+     "word": "na",
+     "start": 65.89,
+     "end": 65.97
+    },
+    {
+     "word": "balaia",
+     "start": 65.97,
+     "end": 66.47
+    },
+    {
+     "word": "Daí",
+     "start": 66.47,
+     "end": 67.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.79,
+   "end": 70.33,
+   "text": "tu mofate com",
+   "words": [
+    {
+     "word": "tu",
+     "start": 69.79,
+     "end": 69.87
+    },
+    {
+     "word": "mofate",
+     "start": 69.87,
+     "end": 70.25
+    },
+    {
+     "word": "com",
+     "start": 70.25,
+     "end": 70.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.37,
+   "end": 71.44,
+   "text": "a pomba na balaia",
+   "words": [
+    {
+     "word": "a",
+     "start": 70.37,
+     "end": 70.43
+    },
+    {
+     "word": "pomba",
+     "start": 70.43,
+     "end": 70.69
+    },
+    {
+     "word": "na",
+     "start": 70.69,
+     "end": 70.74
+    },
+    {
+     "word": "balaia",
+     "start": 70.74,
+     "end": 71.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.65,
+   "end": 72.73,
+   "text": "Nada melhor do",
+   "words": [
+    {
+     "word": "Nada",
+     "start": 71.65,
+     "end": 72.31
+    },
+    {
+     "word": "melhor",
+     "start": 72.31,
+     "end": 72.63
+    },
+    {
+     "word": "do",
+     "start": 72.63,
+     "end": 72.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.77,
+   "end": 73.53,
+   "text": "que não fazer nada",
+   "words": [
+    {
+     "word": "que",
+     "start": 72.77,
+     "end": 72.87
+    },
+    {
+     "word": "não",
+     "start": 72.87,
+     "end": 72.97
+    },
+    {
+     "word": "fazer",
+     "start": 72.97,
+     "end": 73.21
+    },
+    {
+     "word": "nada",
+     "start": 73.21,
+     "end": 73.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.57,
+   "end": 74.38,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 73.57,
+     "end": 74.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.23,
+   "end": 75.87,
+   "text": "não é assim o sotaque",
+   "words": [
+    {
+     "word": "não",
+     "start": 75.23,
+     "end": 75.31
+    },
+    {
+     "word": "é",
+     "start": 75.31,
+     "end": 75.37
+    },
+    {
+     "word": "assim",
+     "start": 75.37,
+     "end": 75.51
+    },
+    {
+     "word": "o",
+     "start": 75.51,
+     "end": 75.61
+    },
+    {
+     "word": "sotaque",
+     "start": 75.61,
+     "end": 75.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.91,
+   "end": 76.8,
+   "text": "de Florianópolis, ó",
+   "words": [
+    {
+     "word": "de",
+     "start": 75.91,
+     "end": 76.05
+    },
+    {
+     "word": "Florianópolis,",
+     "start": 76.05,
+     "end": 76.59
+    },
+    {
+     "word": "ó",
+     "start": 76.61,
+     "end": 76.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.84,
+   "end": 78.02,
+   "text": "Manézinho manja",
+   "words": [
+    {
+     "word": "Manézinho",
+     "start": 76.84,
+     "end": 77.74
+    },
+    {
+     "word": "manja",
+     "start": 77.74,
+     "end": 78.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.06,
+   "end": 79.51,
+   "text": "muito Lá",
+   "words": [
+    {
+     "word": "muito",
+     "start": 78.06,
+     "end": 78.54
+    },
+    {
+     "word": "Lá",
+     "start": 78.54,
+     "end": 79.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.89,
+   "end": 80.43,
+   "text": "em cima do",
+   "words": [
+    {
+     "word": "em",
+     "start": 79.89,
+     "end": 80.05
+    },
+    {
+     "word": "cima",
+     "start": 80.05,
+     "end": 80.31
+    },
+    {
+     "word": "do",
+     "start": 80.31,
+     "end": 80.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.47,
+   "end": 81.86,
+   "text": "que ele morro Eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 80.47,
+     "end": 80.61
+    },
+    {
+     "word": "ele",
+     "start": 80.61,
+     "end": 80.75
+    },
+    {
+     "word": "morro",
+     "start": 80.75,
+     "end": 81.17
+    },
+    {
+     "word": "Eu",
+     "start": 81.17,
+     "end": 81.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.21,
+   "end": 82.99,
+   "text": "te benzo, eu te",
+   "words": [
+    {
+     "word": "te",
+     "start": 82.21,
+     "end": 82.37
+    },
+    {
+     "word": "benzo,",
+     "start": 82.37,
+     "end": 82.77
+    },
+    {
+     "word": "eu",
+     "start": 82.89,
+     "end": 82.94
+    },
+    {
+     "word": "te",
+     "start": 82.94,
+     "end": 82.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.99,
+   "end": 84.11,
+   "text": "curo E amanhã vai",
+   "words": [
+    {
+     "word": "curo",
+     "start": 82.99,
+     "end": 83.47
+    },
+    {
+     "word": "E",
+     "start": 83.47,
+     "end": 83.71
+    },
+    {
+     "word": "amanhã",
+     "start": 83.71,
+     "end": 83.99
+    },
+    {
+     "word": "vai",
+     "start": 83.99,
+     "end": 84.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.15,
+   "end": 85.32,
+   "text": "cagar duro",
+   "words": [
+    {
+     "word": "cagar",
+     "start": 84.15,
+     "end": 84.49
+    },
+    {
+     "word": "duro",
+     "start": 84.49,
+     "end": 85.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.94,
+   "end": 90.22,
+   "text": "Tu não mentes",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 86.94,
+     "end": 87.34
+    },
+    {
+     "word": "não",
+     "start": 87.71,
+     "end": 89.35
+    },
+    {
+     "word": "mentes",
+     "start": 89.35,
+     "end": 90.22
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
