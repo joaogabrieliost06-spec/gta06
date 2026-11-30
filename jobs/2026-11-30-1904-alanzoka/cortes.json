@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Jason, Lucia, fps, input lag, câmera cinematográfica, barrel roll, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:00", "fim": "0:01:29", "titulo": "A CULPA NÃO É MINHA, MANO"},
+  {"id": "02", "inicio": "0:04:20", "fim": "0:05:45", "titulo": "ELA TÁ MUITO FORTE"},
+  {"id": "03", "inicio": "0:08:24", "fim": "0:09:35", "titulo": "O MASTRO TEM FÍSICA"},
+  {"id": "04", "inicio": "0:10:09", "fim": "0:11:25", "titulo": "NUNCA MAIS CÂMERA CINEMATOGRÁFICA"},
+  {"id": "05", "inicio": "0:12:58", "fim": "0:13:50", "titulo": "DE ONDE SAIU ESSE PRÉDIO"}
+ ]
+}
