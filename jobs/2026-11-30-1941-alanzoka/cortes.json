@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Jason, Lucia, Jeremy, chimpanzé, Operação Chimpanzé, capô, ambulância, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:20", "fim": "0:02:30", "titulo": "ELE ENTREGOU O CARRO SEM CAPÔ"},
+  {"id": "02", "inicio": "0:03:55", "fim": "0:05:20", "titulo": "O CARRO TÁ ANDANDO SOZINHO"},
+  {"id": "03", "inicio": "0:05:30", "fim": "0:07:00", "titulo": "ESSE FILME EXISTE, CHAT"},
+  {"id": "04", "inicio": "0:17:30", "fim": "0:19:00", "titulo": "O CHIMPANZÉ GÊNIO"}
+ ]
+}
