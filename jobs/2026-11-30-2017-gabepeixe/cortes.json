@@ -1,0 +1,10 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Coringa, Brabox, Loud, Kings League, Fluxo, Fúria, Japão, Guarulhos, chat, mano, viado",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:45", "fim": "0:02:15", "titulo": "SEMIFINAL E FINAL NO MESMO DIA"},
+  {"id": "02", "inicio": "0:16:48", "fim": "0:18:18", "titulo": "ELE QUEBROU A ANTENA DO CAMINHÃO"},
+  {"id": "03", "inicio": "0:18:46", "fim": "0:19:59", "titulo": "O CARA DESCEU E MARTELOU"}
+ ]
+}
