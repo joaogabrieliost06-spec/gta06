@@ -1,0 +1,501 @@
+{
+ "segments": [
+  {
+   "start": 5.1,
+   "end": 5.95,
+   "text": "Ai, ai, ai",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 5.1,
+     "end": 5.32
+    },
+    {
+     "word": "ai,",
+     "start": 5.36,
+     "end": 5.46
+    },
+    {
+     "word": "ai",
+     "start": 5.58,
+     "end": 5.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.89,
+   "end": 11.3,
+   "text": "você errei o caminho, velho",
+   "words": [
+    {
+     "word": "você",
+     "start": 9.89,
+     "end": 9.95
+    },
+    {
+     "word": "errei",
+     "start": 9.95,
+     "end": 10.09
+    },
+    {
+     "word": "o",
+     "start": 10.09,
+     "end": 10.17
+    },
+    {
+     "word": "caminho,",
+     "start": 10.17,
+     "end": 10.49
+    },
+    {
+     "word": "velho",
+     "start": 10.59,
+     "end": 11.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.7,
+   "end": 13.39,
+   "text": "Meu Deus, calma, eu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 12.7,
+     "end": 12.88
+    },
+    {
+     "word": "Deus,",
+     "start": 12.88,
+     "end": 13.08
+    },
+    {
+     "word": "calma,",
+     "start": 13.18,
+     "end": 13.32
+    },
+    {
+     "word": "eu",
+     "start": 13.34,
+     "end": 13.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.42,
+   "end": 14.19,
+   "text": "errei o caminho?",
+   "words": [
+    {
+     "word": "errei",
+     "start": 13.42,
+     "end": 13.6
+    },
+    {
+     "word": "o",
+     "start": 13.6,
+     "end": 13.68
+    },
+    {
+     "word": "caminho?",
+     "start": 13.68,
+     "end": 14.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.26,
+   "end": 14.86,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 14.26,
+     "end": 14.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.39,
+   "end": 17.15,
+   "text": "caminho é esse",
+   "words": [
+    {
+     "word": "caminho",
+     "start": 16.39,
+     "end": 16.71
+    },
+    {
+     "word": "é",
+     "start": 16.71,
+     "end": 16.87
+    },
+    {
+     "word": "esse",
+     "start": 16.87,
+     "end": 17.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.19,
+   "end": 17.84,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 17.19,
+     "end": 17.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.76,
+   "end": 23.36,
+   "text": "Ué",
+   "words": [
+    {
+     "word": "Ué",
+     "start": 22.76,
+     "end": 23.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.05,
+   "end": 27.57,
+   "text": "eu tô andando",
+   "words": [
+    {
+     "word": "eu",
+     "start": 27.05,
+     "end": 27.29
+    },
+    {
+     "word": "tô",
+     "start": 27.29,
+     "end": 27.45
+    },
+    {
+     "word": "andando",
+     "start": 27.45,
+     "end": 27.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.61,
+   "end": 28.5,
+   "text": "em círculo",
+   "words": [
+    {
+     "word": "em",
+     "start": 27.61,
+     "end": 27.71
+    },
+    {
+     "word": "círculo",
+     "start": 27.71,
+     "end": 28.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.45,
+   "end": 45.05,
+   "text": "Ué",
+   "words": [
+    {
+     "word": "Ué",
+     "start": 44.45,
+     "end": 45.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.49,
+   "end": 46.39,
+   "text": "gente, meu GPS",
+   "words": [
+    {
+     "word": "gente,",
+     "start": 45.49,
+     "end": 45.67
+    },
+    {
+     "word": "meu",
+     "start": 45.89,
+     "end": 45.99
+    },
+    {
+     "word": "GPS",
+     "start": 45.99,
+     "end": 46.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.43,
+   "end": 47.29,
+   "text": "bugou, mano",
+   "words": [
+    {
+     "word": "bugou,",
+     "start": 46.43,
+     "end": 46.97
+    },
+    {
+     "word": "mano",
+     "start": 47.05,
+     "end": 47.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.33,
+   "end": 48.37,
+   "text": "Que porra é essa",
+   "words": [
+    {
+     "word": "Que",
+     "start": 47.33,
+     "end": 47.63
+    },
+    {
+     "word": "porra",
+     "start": 47.63,
+     "end": 47.97
+    },
+    {
+     "word": "é",
+     "start": 47.97,
+     "end": 48.09
+    },
+    {
+     "word": "essa",
+     "start": 48.09,
+     "end": 48.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.41,
+   "end": 49.32,
+   "text": "mano Ah",
+   "words": [
+    {
+     "word": "mano",
+     "start": 48.41,
+     "end": 48.61
+    },
+    {
+     "word": "Ah",
+     "start": 48.61,
+     "end": 49.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.57,
+   "end": 51.21,
+   "text": "não, agora arrumou",
+   "words": [
+    {
+     "word": "não,",
+     "start": 50.57,
+     "end": 50.63
+    },
+    {
+     "word": "agora",
+     "start": 50.71,
+     "end": 50.83
+    },
+    {
+     "word": "arrumou",
+     "start": 50.83,
+     "end": 51.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.25,
+   "end": 51.85,
+   "text": "Meu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 51.25,
+     "end": 51.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.89,
+   "end": 53.11,
+   "text": "Deus, agora mudou",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 51.89,
+     "end": 52.21
+    },
+    {
+     "word": "agora",
+     "start": 52.61,
+     "end": 52.75
+    },
+    {
+     "word": "mudou",
+     "start": 52.75,
+     "end": 53.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.15,
+   "end": 54.08,
+   "text": "o caminho, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 53.15,
+     "end": 53.27
+    },
+    {
+     "word": "caminho,",
+     "start": 53.27,
+     "end": 53.59
+    },
+    {
+     "word": "mano",
+     "start": 53.63,
+     "end": 54.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.29,
+   "end": 63.18,
+   "text": "Agora arrumou",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 62.29,
+     "end": 62.61
+    },
+    {
+     "word": "arrumou",
+     "start": 62.61,
+     "end": 63.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.04,
+   "end": 64.65,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 64.04,
+     "end": 64.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.55,
+   "end": 77.21,
+   "text": "agora minha música",
+   "words": [
+    {
+     "word": "agora",
+     "start": 76.55,
+     "end": 76.71
+    },
+    {
+     "word": "minha",
+     "start": 76.71,
+     "end": 76.85
+    },
+    {
+     "word": "música",
+     "start": 76.85,
+     "end": 77.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.25,
+   "end": 78.0,
+   "text": "mano, eu tô sentindo, eu",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 77.25,
+     "end": 77.29
+    },
+    {
+     "word": "eu",
+     "start": 77.35,
+     "end": 77.4
+    },
+    {
+     "word": "tô",
+     "start": 77.4,
+     "end": 77.47
+    },
+    {
+     "word": "sentindo,",
+     "start": 77.47,
+     "end": 77.89
+    },
+    {
+     "word": "eu",
+     "start": 77.95,
+     "end": 78.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.01,
+   "end": 78.74,
+   "text": "tô sentindo",
+   "words": [
+    {
+     "word": "tô",
+     "start": 78.01,
+     "end": 78.09
+    },
+    {
+     "word": "sentindo",
+     "start": 78.09,
+     "end": 78.74
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
