@@ -1,0 +1,940 @@
+{
+ "segments": [
+  {
+   "start": 0.68,
+   "end": 1.5,
+   "text": "— vai⁠ ficar⁠ solteiro⁠",
+   "words": [
+    {
+     "word": "— vai⁠",
+     "start": 0.68,
+     "end": 0.86
+    },
+    {
+     "word": "ficar⁠",
+     "start": 0.86,
+     "end": 1.12
+    },
+    {
+     "word": "solteiro⁠",
+     "start": 1.12,
+     "end": 1.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.54,
+   "end": 2.45,
+   "text": "pra⁠ sempre⁠",
+   "words": [
+    {
+     "word": "pra⁠",
+     "start": 1.54,
+     "end": 1.72
+    },
+    {
+     "word": "sempre⁠",
+     "start": 1.72,
+     "end": 2.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.6,
+   "end": 3.42,
+   "text": "Ninguém⁠ te⁠ quer⁠",
+   "words": [
+    {
+     "word": "Ninguém⁠",
+     "start": 2.6,
+     "end": 2.94
+    },
+    {
+     "word": "te⁠",
+     "start": 2.94,
+     "end": 3.1
+    },
+    {
+     "word": "quer⁠",
+     "start": 3.1,
+     "end": 3.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.46,
+   "end": 4.69,
+   "text": "mano,⁠ misericórdia⁠",
+   "words": [
+    {
+     "word": "mano,⁠",
+     "start": 3.46,
+     "end": 3.58
+    },
+    {
+     "word": "misericórdia⁠",
+     "start": 3.84,
+     "end": 4.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.54,
+   "end": 8.52,
+   "text": "— Isso⁠ aí⁠ que⁠ é⁠ o⁠ mais⁠ legal⁠",
+   "words": [
+    {
+     "word": "— Isso⁠",
+     "start": 7.54,
+     "end": 7.98
+    },
+    {
+     "word": "aí⁠",
+     "start": 7.98,
+     "end": 8.14
+    },
+    {
+     "word": "que⁠",
+     "start": 8.14,
+     "end": 8.19
+    },
+    {
+     "word": "é⁠",
+     "start": 8.19,
+     "end": 8.24
+    },
+    {
+     "word": "o⁠",
+     "start": 8.24,
+     "end": 8.29
+    },
+    {
+     "word": "mais⁠",
+     "start": 8.29,
+     "end": 8.36
+    },
+    {
+     "word": "legal⁠",
+     "start": 8.36,
+     "end": 8.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.56,
+   "end": 9.35,
+   "text": "foi⁠ o⁠ Naruto⁠",
+   "words": [
+    {
+     "word": "foi⁠",
+     "start": 8.56,
+     "end": 8.72
+    },
+    {
+     "word": "o⁠",
+     "start": 8.72,
+     "end": 8.77
+    },
+    {
+     "word": "Naruto⁠",
+     "start": 8.77,
+     "end": 9.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.54,
+   "end": 10.08,
+   "text": "lá,⁠ rapaziada⁠",
+   "words": [
+    {
+     "word": "lá,⁠",
+     "start": 9.54,
+     "end": 9.7
+    },
+    {
+     "word": "rapaziada⁠",
+     "start": 9.72,
+     "end": 10.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.12,
+   "end": 10.6,
+   "text": "— Primeiramente⁠",
+   "words": [
+    {
+     "word": "— Primeiramente⁠",
+     "start": 10.12,
+     "end": 10.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.64,
+   "end": 11.64,
+   "text": "licença⁠ pra⁠ chegar⁠",
+   "words": [
+    {
+     "word": "licença⁠",
+     "start": 10.64,
+     "end": 11.0
+    },
+    {
+     "word": "pra⁠",
+     "start": 11.0,
+     "end": 11.2
+    },
+    {
+     "word": "chegar⁠",
+     "start": 11.2,
+     "end": 11.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.68,
+   "end": 12.28,
+   "text": "valeu?⁠",
+   "words": [
+    {
+     "word": "valeu?⁠",
+     "start": 11.68,
+     "end": 12.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.38,
+   "end": 13.38,
+   "text": "Agora,⁠ rapidão⁠",
+   "words": [
+    {
+     "word": "Agora,⁠",
+     "start": 12.38,
+     "end": 12.76
+    },
+    {
+     "word": "rapidão⁠",
+     "start": 13.04,
+     "end": 13.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.42,
+   "end": 14.86,
+   "text": "Coringa,⁠ dois⁠ parabéns⁠ aí⁠ pro⁠ teu⁠",
+   "words": [
+    {
+     "word": "Coringa,⁠",
+     "start": 13.42,
+     "end": 13.68
+    },
+    {
+     "word": "dois⁠",
+     "start": 13.72,
+     "end": 13.84
+    },
+    {
+     "word": "parabéns⁠",
+     "start": 13.84,
+     "end": 14.38
+    },
+    {
+     "word": "aí⁠",
+     "start": 14.38,
+     "end": 14.5
+    },
+    {
+     "word": "pro⁠",
+     "start": 14.5,
+     "end": 14.68
+    },
+    {
+     "word": "teu⁠",
+     "start": 14.68,
+     "end": 14.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.9,
+   "end": 15.56,
+   "text": "casamento⁠",
+   "words": [
+    {
+     "word": "casamento⁠",
+     "start": 14.9,
+     "end": 15.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.6,
+   "end": 16.06,
+   "text": "Valeu,⁠ irmão?⁠",
+   "words": [
+    {
+     "word": "Valeu,⁠",
+     "start": 15.6,
+     "end": 15.76
+    },
+    {
+     "word": "irmão?⁠",
+     "start": 15.82,
+     "end": 16.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.1,
+   "end": 17.48,
+   "text": "— Mas⁠ todo⁠ mundo⁠ vai⁠",
+   "words": [
+    {
+     "word": "— Mas⁠",
+     "start": 16.1,
+     "end": 16.54
+    },
+    {
+     "word": "todo⁠",
+     "start": 16.54,
+     "end": 17.06
+    },
+    {
+     "word": "mundo⁠",
+     "start": 17.06,
+     "end": 17.34
+    },
+    {
+     "word": "vai⁠",
+     "start": 17.34,
+     "end": 17.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.52,
+   "end": 18.56,
+   "text": "normalizar⁠ esse⁠ tipo⁠",
+   "words": [
+    {
+     "word": "normalizar⁠",
+     "start": 17.52,
+     "end": 18.1
+    },
+    {
+     "word": "esse⁠",
+     "start": 18.1,
+     "end": 18.34
+    },
+    {
+     "word": "tipo⁠",
+     "start": 18.34,
+     "end": 18.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.6,
+   "end": 19.34,
+   "text": "de⁠ casamento⁠ que⁠ ele⁠",
+   "words": [
+    {
+     "word": "de⁠",
+     "start": 18.6,
+     "end": 18.72
+    },
+    {
+     "word": "casamento⁠",
+     "start": 18.72,
+     "end": 19.14
+    },
+    {
+     "word": "que⁠",
+     "start": 19.14,
+     "end": 19.26
+    },
+    {
+     "word": "ele⁠",
+     "start": 19.26,
+     "end": 19.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.38,
+   "end": 19.98,
+   "text": "fez⁠",
+   "words": [
+    {
+     "word": "fez⁠",
+     "start": 19.38,
+     "end": 19.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.27,
+   "end": 20.75,
+   "text": "Não⁠ é⁠ possível⁠",
+   "words": [
+    {
+     "word": "Não⁠",
+     "start": 20.27,
+     "end": 20.33
+    },
+    {
+     "word": "é⁠",
+     "start": 20.33,
+     "end": 20.39
+    },
+    {
+     "word": "possível⁠",
+     "start": 20.39,
+     "end": 20.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.79,
+   "end": 21.37,
+   "text": "que⁠ a⁠ mulher⁠ tá⁠",
+   "words": [
+    {
+     "word": "que⁠",
+     "start": 20.79,
+     "end": 20.91
+    },
+    {
+     "word": "a⁠",
+     "start": 20.91,
+     "end": 21.01
+    },
+    {
+     "word": "mulher⁠",
+     "start": 21.01,
+     "end": 21.19
+    },
+    {
+     "word": "tá⁠",
+     "start": 21.19,
+     "end": 21.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.41,
+   "end": 22.11,
+   "text": "alugando⁠",
+   "words": [
+    {
+     "word": "alugando⁠",
+     "start": 21.41,
+     "end": 22.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.15,
+   "end": 23.36,
+   "text": "minha⁠ cabeça⁠ aqui⁠",
+   "words": [
+    {
+     "word": "minha⁠",
+     "start": 22.15,
+     "end": 22.33
+    },
+    {
+     "word": "cabeça⁠",
+     "start": 22.33,
+     "end": 22.85
+    },
+    {
+     "word": "aqui⁠",
+     "start": 22.85,
+     "end": 23.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.47,
+   "end": 24.17,
+   "text": "Agora⁠ eu⁠ vou⁠ ter⁠",
+   "words": [
+    {
+     "word": "Agora⁠",
+     "start": 23.47,
+     "end": 23.91
+    },
+    {
+     "word": "eu⁠",
+     "start": 23.91,
+     "end": 24.01
+    },
+    {
+     "word": "vou⁠",
+     "start": 24.01,
+     "end": 24.09
+    },
+    {
+     "word": "ter⁠",
+     "start": 24.09,
+     "end": 24.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.21,
+   "end": 24.93,
+   "text": "que⁠ casar⁠",
+   "words": [
+    {
+     "word": "que⁠",
+     "start": 24.21,
+     "end": 24.35
+    },
+    {
+     "word": "casar⁠",
+     "start": 24.35,
+     "end": 24.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.97,
+   "end": 25.84,
+   "text": "A⁠ merda⁠ aí⁠",
+   "words": [
+    {
+     "word": "A⁠",
+     "start": 24.97,
+     "end": 25.07
+    },
+    {
+     "word": "merda⁠",
+     "start": 25.07,
+     "end": 25.43
+    },
+    {
+     "word": "aí⁠",
+     "start": 25.43,
+     "end": 25.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.19,
+   "end": 27.25,
+   "text": "— A⁠ merda⁠ aí⁠",
+   "words": [
+    {
+     "word": "— A⁠",
+     "start": 26.19,
+     "end": 26.63
+    },
+    {
+     "word": "merda⁠",
+     "start": 26.63,
+     "end": 27.07
+    },
+    {
+     "word": "aí⁠",
+     "start": 27.07,
+     "end": 27.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.29,
+   "end": 28.06,
+   "text": "é⁠ podre⁠",
+   "words": [
+    {
+     "word": "é⁠",
+     "start": 27.29,
+     "end": 27.49
+    },
+    {
+     "word": "podre⁠",
+     "start": 27.49,
+     "end": 28.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.05,
+   "end": 33.37,
+   "text": "— É,⁠ meus⁠ amigos,⁠ eu⁠",
+   "words": [
+    {
+     "word": "— É,⁠",
+     "start": 32.05,
+     "end": 32.39
+    },
+    {
+     "word": "meus⁠",
+     "start": 32.61,
+     "end": 32.67
+    },
+    {
+     "word": "amigos,⁠",
+     "start": 32.67,
+     "end": 33.03
+    },
+    {
+     "word": "eu⁠",
+     "start": 33.13,
+     "end": 33.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.41,
+   "end": 34.57,
+   "text": "recebi⁠ umas⁠ mensagenzinhas⁠",
+   "words": [
+    {
+     "word": "recebi⁠",
+     "start": 33.41,
+     "end": 33.79
+    },
+    {
+     "word": "umas⁠",
+     "start": 33.79,
+     "end": 33.93
+    },
+    {
+     "word": "mensagenzinhas⁠",
+     "start": 33.93,
+     "end": 34.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.61,
+   "end": 35.38,
+   "text": "assim⁠ também⁠",
+   "words": [
+    {
+     "word": "assim⁠",
+     "start": 34.61,
+     "end": 34.77
+    },
+    {
+     "word": "também⁠",
+     "start": 34.77,
+     "end": 35.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.03,
+   "end": 36.59,
+   "text": "Caralho,⁠ agora⁠",
+   "words": [
+    {
+     "word": "Caralho,⁠",
+     "start": 36.03,
+     "end": 36.37
+    },
+    {
+     "word": "agora⁠",
+     "start": 36.49,
+     "end": 36.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.63,
+   "end": 37.11,
+   "text": "fudiu⁠",
+   "words": [
+    {
+     "word": "fudiu⁠",
+     "start": 36.63,
+     "end": 37.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.15,
+   "end": 38.07,
+   "text": "Sabe, rapaziada, sabe",
+   "words": [
+    {
+     "word": "Sabe,",
+     "start": 37.15,
+     "end": 37.31
+    },
+    {
+     "word": "rapaziada,",
+     "start": 37.35,
+     "end": 37.87
+    },
+    {
+     "word": "sabe",
+     "start": 37.99,
+     "end": 38.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.11,
+   "end": 38.93,
+   "text": "o Gabepeixe, sabe",
+   "words": [
+    {
+     "word": "o",
+     "start": 38.11,
+     "end": 38.23
+    },
+    {
+     "word": "Gabepeixe,",
+     "start": 38.23,
+     "end": 38.75
+    },
+    {
+     "word": "sabe",
+     "start": 38.87,
+     "end": 38.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.97,
+   "end": 40.37,
+   "text": "o Brabox, Coringa",
+   "words": [
+    {
+     "word": "o",
+     "start": 38.97,
+     "end": 39.13
+    },
+    {
+     "word": "Brabox,",
+     "start": 39.13,
+     "end": 39.638
+    },
+    {
+     "word": "Coringa",
+     "start": 39.638,
+     "end": 40.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.41,
+   "end": 41.11,
+   "text": "Sabe. o dinheiro ali",
+   "words": [
+    {
+     "word": "Sabe.",
+     "start": 40.41,
+     "end": 40.57
+    },
+    {
+     "word": "o",
+     "start": 40.73,
+     "end": 40.85
+    },
+    {
+     "word": "dinheiro",
+     "start": 40.85,
+     "end": 40.93
+    },
+    {
+     "word": "ali",
+     "start": 40.93,
+     "end": 41.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.15,
+   "end": 41.67,
+   "text": "atrás",
+   "words": [
+    {
+     "word": "atrás",
+     "start": 41.15,
+     "end": 41.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.71,
+   "end": 42.37,
+   "text": "Tem uma coisa para",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 41.71,
+     "end": 42.03
+    },
+    {
+     "word": "uma",
+     "start": 42.03,
+     "end": 42.11
+    },
+    {
+     "word": "coisa",
+     "start": 42.11,
+     "end": 42.29
+    },
+    {
+     "word": "para",
+     "start": 42.29,
+     "end": 42.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.41,
+   "end": 43.07,
+   "text": "dizer para vocês",
+   "words": [
+    {
+     "word": "dizer",
+     "start": 42.41,
+     "end": 42.59
+    },
+    {
+     "word": "para",
+     "start": 42.59,
+     "end": 42.71
+    },
+    {
+     "word": "vocês",
+     "start": 42.71,
+     "end": 43.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.11,
+   "end": 43.63,
+   "text": "rapaziada",
+   "words": [
+    {
+     "word": "rapaziada",
+     "start": 43.11,
+     "end": 43.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.67,
+   "end": 44.47,
+   "text": "Jesus é o caminho",
+   "words": [
+    {
+     "word": "Jesus",
+     "start": 43.67,
+     "end": 43.93
+    },
+    {
+     "word": "é",
+     "start": 43.93,
+     "end": 44.15
+    },
+    {
+     "word": "o",
+     "start": 44.15,
+     "end": 44.2
+    },
+    {
+     "word": "caminho",
+     "start": 44.2,
+     "end": 44.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.51,
+   "end": 45.93,
+   "text": "a verdade é a vida, viu, mano?",
+   "words": [
+    {
+     "word": "a",
+     "start": 44.51,
+     "end": 44.57
+    },
+    {
+     "word": "verdade",
+     "start": 44.57,
+     "end": 44.77
+    },
+    {
+     "word": "é",
+     "start": 44.77,
+     "end": 44.97
+    },
+    {
+     "word": "a",
+     "start": 44.97,
+     "end": 45.05
+    },
+    {
+     "word": "vida,",
+     "start": 45.05,
+     "end": 45.27
+    },
+    {
+     "word": "viu,",
+     "start": 45.33,
+     "end": 45.47
+    },
+    {
+     "word": "mano?",
+     "start": 45.63,
+     "end": 45.93
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
