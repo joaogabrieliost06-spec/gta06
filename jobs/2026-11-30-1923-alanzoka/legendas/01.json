@@ -1,0 +1,952 @@
+{
+ "segments": [
+  {
+   "start": 7.47,
+   "end": 8.23,
+   "text": "Mano, minha roda",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 7.47,
+     "end": 7.57
+    },
+    {
+     "word": "minha",
+     "start": 7.59,
+     "end": 7.73
+    },
+    {
+     "word": "roda",
+     "start": 7.73,
+     "end": 8.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.27,
+   "end": 8.87,
+   "text": "como",
+   "words": [
+    {
+     "word": "como",
+     "start": 8.27,
+     "end": 8.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.95,
+   "end": 9.67,
+   "text": "que você foi a roda do",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.95,
+     "end": 9.13
+    },
+    {
+     "word": "você",
+     "start": 9.13,
+     "end": 9.18
+    },
+    {
+     "word": "foi",
+     "start": 9.18,
+     "end": 9.23
+    },
+    {
+     "word": "a",
+     "start": 9.23,
+     "end": 9.33
+    },
+    {
+     "word": "roda",
+     "start": 9.33,
+     "end": 9.59
+    },
+    {
+     "word": "do",
+     "start": 9.59,
+     "end": 9.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.71,
+   "end": 10.52,
+   "text": "meu carro?",
+   "words": [
+    {
+     "word": "meu",
+     "start": 9.71,
+     "end": 9.81
+    },
+    {
+     "word": "carro?",
+     "start": 9.81,
+     "end": 10.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.18,
+   "end": 17.69,
+   "text": "Gente, eu fui",
+   "words": [
+    {
+     "word": "Gente,",
+     "start": 17.18,
+     "end": 17.5
+    },
+    {
+     "word": "eu",
+     "start": 17.56,
+     "end": 17.64
+    },
+    {
+     "word": "fui",
+     "start": 17.64,
+     "end": 17.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.72,
+   "end": 18.73,
+   "text": "atropelado",
+   "words": [
+    {
+     "word": "atropelado",
+     "start": 17.72,
+     "end": 18.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.57,
+   "end": 26.09,
+   "text": "Mentira, eu mudei",
+   "words": [
+    {
+     "word": "Mentira,",
+     "start": 25.57,
+     "end": 25.89
+    },
+    {
+     "word": "eu",
+     "start": 25.89,
+     "end": 26.01
+    },
+    {
+     "word": "mudei",
+     "start": 26.01,
+     "end": 26.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.13,
+   "end": 26.63,
+   "text": "de ideia, não quero",
+   "words": [
+    {
+     "word": "de",
+     "start": 26.13,
+     "end": 26.23
+    },
+    {
+     "word": "ideia,",
+     "start": 26.23,
+     "end": 26.37
+    },
+    {
+     "word": "não",
+     "start": 26.43,
+     "end": 26.53
+    },
+    {
+     "word": "quero",
+     "start": 26.53,
+     "end": 26.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.67,
+   "end": 27.82,
+   "text": "você não Quero",
+   "words": [
+    {
+     "word": "você",
+     "start": 26.67,
+     "end": 26.91
+    },
+    {
+     "word": "não",
+     "start": 26.91,
+     "end": 27.07
+    },
+    {
+     "word": "Quero",
+     "start": 27.07,
+     "end": 27.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.61,
+   "end": 29.82,
+   "text": "você Relaxa",
+   "words": [
+    {
+     "word": "você",
+     "start": 28.61,
+     "end": 28.95
+    },
+    {
+     "word": "Relaxa",
+     "start": 28.95,
+     "end": 29.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.84,
+   "end": 33.63,
+   "text": "a polícia acho que não viu eu",
+   "words": [
+    {
+     "word": "a",
+     "start": 32.84,
+     "end": 32.96
+    },
+    {
+     "word": "polícia",
+     "start": 32.96,
+     "end": 33.14
+    },
+    {
+     "word": "acho",
+     "start": 33.14,
+     "end": 33.26
+    },
+    {
+     "word": "que",
+     "start": 33.26,
+     "end": 33.32
+    },
+    {
+     "word": "não",
+     "start": 33.32,
+     "end": 33.42
+    },
+    {
+     "word": "viu",
+     "start": 33.42,
+     "end": 33.58
+    },
+    {
+     "word": "eu",
+     "start": 33.58,
+     "end": 33.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.66,
+   "end": 34.3,
+   "text": "roubando a moto",
+   "words": [
+    {
+     "word": "roubando",
+     "start": 33.66,
+     "end": 33.94
+    },
+    {
+     "word": "a",
+     "start": 33.94,
+     "end": 34.06
+    },
+    {
+     "word": "moto",
+     "start": 34.06,
+     "end": 34.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.34,
+   "end": 35.17,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 34.34,
+     "end": 35.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.37,
+   "end": 38.22,
+   "text": "fuga",
+   "words": [
+    {
+     "word": "fuga",
+     "start": 36.37,
+     "end": 38.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.78,
+   "end": 46.75,
+   "text": "bebê. Nem",
+   "words": [
+    {
+     "word": "bebê.",
+     "start": 45.78,
+     "end": 46.12
+    },
+    {
+     "word": "Nem",
+     "start": 46.12,
+     "end": 46.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.13,
+   "end": 52.2,
+   "text": "muito pra lá não",
+   "words": [
+    {
+     "word": "muito",
+     "start": 51.13,
+     "end": 51.43
+    },
+    {
+     "word": "pra",
+     "start": 51.43,
+     "end": 51.59
+    },
+    {
+     "word": "lá",
+     "start": 51.59,
+     "end": 51.75
+    },
+    {
+     "word": "não",
+     "start": 51.75,
+     "end": 52.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.66,
+   "end": 60.17,
+   "text": "Cara, na moral, mano",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 58.66,
+     "end": 59.2
+    },
+    {
+     "word": "na",
+     "start": 59.3,
+     "end": 59.4
+    },
+    {
+     "word": "moral,",
+     "start": 59.4,
+     "end": 59.66
+    },
+    {
+     "word": "mano",
+     "start": 59.68,
+     "end": 60.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.85,
+   "end": 63.66,
+   "text": "Gente",
+   "words": [
+    {
+     "word": "Gente",
+     "start": 62.85,
+     "end": 63.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.92,
+   "end": 65.09,
+   "text": "é ridículo esse jogo",
+   "words": [
+    {
+     "word": "é",
+     "start": 63.92,
+     "end": 64.24
+    },
+    {
+     "word": "ridículo",
+     "start": 64.24,
+     "end": 64.62
+    },
+    {
+     "word": "esse",
+     "start": 64.62,
+     "end": 64.8
+    },
+    {
+     "word": "jogo",
+     "start": 64.8,
+     "end": 65.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.13,
+   "end": 65.73,
+   "text": "Mano, porque",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 65.13,
+     "end": 65.61
+    },
+    {
+     "word": "porque",
+     "start": 65.65,
+     "end": 65.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.77,
+   "end": 66.37,
+   "text": "as motos são",
+   "words": [
+    {
+     "word": "as",
+     "start": 65.77,
+     "end": 66.09
+    },
+    {
+     "word": "motos",
+     "start": 66.09,
+     "end": 66.29
+    },
+    {
+     "word": "são",
+     "start": 66.29,
+     "end": 66.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.41,
+   "end": 67.03,
+   "text": "diferentes, tem moto",
+   "words": [
+    {
+     "word": "diferentes,",
+     "start": 66.41,
+     "end": 66.69
+    },
+    {
+     "word": "tem",
+     "start": 66.77,
+     "end": 66.89
+    },
+    {
+     "word": "moto",
+     "start": 66.89,
+     "end": 67.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.07,
+   "end": 67.83,
+   "text": "que você dá grau",
+   "words": [
+    {
+     "word": "que",
+     "start": 67.07,
+     "end": 67.17
+    },
+    {
+     "word": "você",
+     "start": 67.17,
+     "end": 67.27
+    },
+    {
+     "word": "dá",
+     "start": 67.27,
+     "end": 67.41
+    },
+    {
+     "word": "grau",
+     "start": 67.41,
+     "end": 67.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.87,
+   "end": 68.8,
+   "text": "ela não cai",
+   "words": [
+    {
+     "word": "ela",
+     "start": 67.87,
+     "end": 68.07
+    },
+    {
+     "word": "não",
+     "start": 68.07,
+     "end": 68.25
+    },
+    {
+     "word": "cai",
+     "start": 68.25,
+     "end": 68.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.05,
+   "end": 70.05,
+   "text": "Essa cai, eu nunca",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 69.05,
+     "end": 69.37
+    },
+    {
+     "word": "cai,",
+     "start": 69.37,
+     "end": 69.69
+    },
+    {
+     "word": "eu",
+     "start": 69.81,
+     "end": 69.91
+    },
+    {
+     "word": "nunca",
+     "start": 69.91,
+     "end": 70.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.09,
+   "end": 70.97,
+   "text": "peguei essa porra dessa moto na",
+   "words": [
+    {
+     "word": "peguei",
+     "start": 70.09,
+     "end": 70.35
+    },
+    {
+     "word": "essa",
+     "start": 70.35,
+     "end": 70.49
+    },
+    {
+     "word": "porra",
+     "start": 70.49,
+     "end": 70.69
+    },
+    {
+     "word": "dessa",
+     "start": 70.69,
+     "end": 70.79
+    },
+    {
+     "word": "moto",
+     "start": 70.79,
+     "end": 70.91
+    },
+    {
+     "word": "na",
+     "start": 70.91,
+     "end": 70.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.01,
+   "end": 71.8,
+   "text": "minha vida, mano",
+   "words": [
+    {
+     "word": "minha",
+     "start": 71.01,
+     "end": 71.11
+    },
+    {
+     "word": "vida,",
+     "start": 71.11,
+     "end": 71.33
+    },
+    {
+     "word": "mano",
+     "start": 71.39,
+     "end": 71.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.4,
+   "end": 73.7,
+   "text": "Essa raspa a bunda",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 72.4,
+     "end": 72.9
+    },
+    {
+     "word": "raspa",
+     "start": 72.9,
+     "end": 73.26
+    },
+    {
+     "word": "a",
+     "start": 73.26,
+     "end": 73.42
+    },
+    {
+     "word": "bunda",
+     "start": 73.42,
+     "end": 73.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.74,
+   "end": 74.96,
+   "text": "velho A moto",
+   "words": [
+    {
+     "word": "velho",
+     "start": 73.74,
+     "end": 73.94
+    },
+    {
+     "word": "A",
+     "start": 73.94,
+     "end": 74.18
+    },
+    {
+     "word": "moto",
+     "start": 74.18,
+     "end": 74.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.0,
+   "end": 75.84,
+   "text": "de cross, você não",
+   "words": [
+    {
+     "word": "de",
+     "start": 75.0,
+     "end": 75.18
+    },
+    {
+     "word": "cross,",
+     "start": 75.18,
+     "end": 75.48
+    },
+    {
+     "word": "você",
+     "start": 75.58,
+     "end": 75.72
+    },
+    {
+     "word": "não",
+     "start": 75.72,
+     "end": 75.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.88,
+   "end": 76.93,
+   "text": "raspa a bunda",
+   "words": [
+    {
+     "word": "raspa",
+     "start": 75.88,
+     "end": 76.24
+    },
+    {
+     "word": "a",
+     "start": 76.24,
+     "end": 76.36
+    },
+    {
+     "word": "bunda",
+     "start": 76.36,
+     "end": 76.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.65,
+   "end": 80.59,
+   "text": "Ai, mano, nossa",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 79.65,
+     "end": 80.17
+    },
+    {
+     "word": "mano,",
+     "start": 80.27,
+     "end": 80.35
+    },
+    {
+     "word": "nossa",
+     "start": 80.49,
+     "end": 80.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.63,
+   "end": 81.37,
+   "text": "o jogo me estressa",
+   "words": [
+    {
+     "word": "o",
+     "start": 80.63,
+     "end": 80.73
+    },
+    {
+     "word": "jogo",
+     "start": 80.73,
+     "end": 80.79
+    },
+    {
+     "word": "me",
+     "start": 80.79,
+     "end": 80.91
+    },
+    {
+     "word": "estressa",
+     "start": 80.91,
+     "end": 81.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.41,
+   "end": 82.09,
+   "text": "às vezes, cara",
+   "words": [
+    {
+     "word": "às",
+     "start": 81.41,
+     "end": 81.53
+    },
+    {
+     "word": "vezes,",
+     "start": 81.53,
+     "end": 81.75
+    },
+    {
+     "word": "cara",
+     "start": 81.85,
+     "end": 82.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.13,
+   "end": 82.76,
+   "text": "de verdade",
+   "words": [
+    {
+     "word": "de",
+     "start": 82.13,
+     "end": 82.17
+    },
+    {
+     "word": "verdade",
+     "start": 82.17,
+     "end": 82.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.07,
+   "end": 84.02,
+   "text": "Nossa, mano",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 83.07,
+     "end": 83.35
+    },
+    {
+     "word": "mano",
+     "start": 83.63,
+     "end": 84.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.93,
+   "end": 85.63,
+   "text": "perdi mil reais",
+   "words": [
+    {
+     "word": "perdi",
+     "start": 84.93,
+     "end": 85.23
+    },
+    {
+     "word": "mil",
+     "start": 85.23,
+     "end": 85.39
+    },
+    {
+     "word": "reais",
+     "start": 85.39,
+     "end": 85.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.67,
+   "end": 86.27,
+   "text": "ainda",
+   "words": [
+    {
+     "word": "ainda",
+     "start": 85.67,
+     "end": 86.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.53,
+   "end": 88.11,
+   "text": "Por isso que ande",
+   "words": [
+    {
+     "word": "Por",
+     "start": 87.53,
+     "end": 87.73
+    },
+    {
+     "word": "isso",
+     "start": 87.73,
+     "end": 87.83
+    },
+    {
+     "word": "que",
+     "start": 87.83,
+     "end": 87.93
+    },
+    {
+     "word": "ande",
+     "start": 87.93,
+     "end": 88.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 88.15,
+   "end": 88.63,
+   "text": "carro, não ande",
+   "words": [
+    {
+     "word": "carro,",
+     "start": 88.15,
+     "end": 88.29
+    },
+    {
+     "word": "não",
+     "start": 88.41,
+     "end": 88.46
+    },
+    {
+     "word": "ande",
+     "start": 88.46,
+     "end": 88.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 88.67,
+   "end": 89.42,
+   "text": "moto, velho",
+   "words": [
+    {
+     "word": "moto,",
+     "start": 88.67,
+     "end": 88.89
+    },
+    {
+     "word": "velho",
+     "start": 89.03,
+     "end": 89.42
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
