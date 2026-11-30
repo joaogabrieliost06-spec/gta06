@@ -1,0 +1,474 @@
+{
+ "segments": [
+  {
+   "start": 3.83,
+   "end": 4.8,
+   "text": "Tá inteiro?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 3.83,
+     "end": 4.19
+    },
+    {
+     "word": "inteiro?",
+     "start": 4.19,
+     "end": 4.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.64,
+   "end": 8.72,
+   "text": "Cara, foi o Valet",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 7.64,
+     "end": 8.0
+    },
+    {
+     "word": "foi",
+     "start": 8.12,
+     "end": 8.2
+    },
+    {
+     "word": "o",
+     "start": 8.2,
+     "end": 8.34
+    },
+    {
+     "word": "Valet",
+     "start": 8.34,
+     "end": 8.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.76,
+   "end": 9.5,
+   "text": "que fez esse capô",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.76,
+     "end": 8.9
+    },
+    {
+     "word": "fez",
+     "start": 8.9,
+     "end": 9.16
+    },
+    {
+     "word": "esse",
+     "start": 9.16,
+     "end": 9.32
+    },
+    {
+     "word": "capô",
+     "start": 9.32,
+     "end": 9.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.54,
+   "end": 10.11,
+   "text": "do meu carro, ele",
+   "words": [
+    {
+     "word": "do",
+     "start": 9.54,
+     "end": 9.64
+    },
+    {
+     "word": "meu",
+     "start": 9.64,
+     "end": 9.8
+    },
+    {
+     "word": "carro,",
+     "start": 9.8,
+     "end": 9.98
+    },
+    {
+     "word": "ele",
+     "start": 10.06,
+     "end": 10.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.14,
+   "end": 11.21,
+   "text": "tava inteiro, mano",
+   "words": [
+    {
+     "word": "tava",
+     "start": 10.14,
+     "end": 10.3
+    },
+    {
+     "word": "inteiro,",
+     "start": 10.3,
+     "end": 10.7
+    },
+    {
+     "word": "mano",
+     "start": 10.8,
+     "end": 11.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.48,
+   "end": 13.44,
+   "text": "entrega o carro sem",
+   "words": [
+    {
+     "word": "entrega",
+     "start": 12.48,
+     "end": 12.88
+    },
+    {
+     "word": "o",
+     "start": 12.88,
+     "end": 12.94
+    },
+    {
+     "word": "carro",
+     "start": 12.94,
+     "end": 13.1
+    },
+    {
+     "word": "sem",
+     "start": 13.1,
+     "end": 13.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.48,
+   "end": 15.27,
+   "text": "capô, mano",
+   "words": [
+    {
+     "word": "capô,",
+     "start": 13.48,
+     "end": 14.64
+    },
+    {
+     "word": "mano",
+     "start": 14.68,
+     "end": 15.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.45,
+   "end": 17.35,
+   "text": "Mano, minha música",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 16.45,
+     "end": 16.99
+    },
+    {
+     "word": "minha",
+     "start": 16.99,
+     "end": 17.07
+    },
+    {
+     "word": "música",
+     "start": 17.07,
+     "end": 17.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.39,
+   "end": 18.34,
+   "text": "vai vir Cara",
+   "words": [
+    {
+     "word": "vai",
+     "start": 17.39,
+     "end": 17.57
+    },
+    {
+     "word": "vir",
+     "start": 17.57,
+     "end": 17.75
+    },
+    {
+     "word": "Cara",
+     "start": 17.75,
+     "end": 18.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.52,
+   "end": 37.0,
+   "text": "como pode?",
+   "words": [
+    {
+     "word": "como",
+     "start": 36.52,
+     "end": 36.62
+    },
+    {
+     "word": "pode?",
+     "start": 36.62,
+     "end": 37.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.04,
+   "end": 37.86,
+   "text": "A porra de uma ambulância",
+   "words": [
+    {
+     "word": "A",
+     "start": 37.04,
+     "end": 37.1
+    },
+    {
+     "word": "porra",
+     "start": 37.1,
+     "end": 37.28
+    },
+    {
+     "word": "de",
+     "start": 37.28,
+     "end": 37.33
+    },
+    {
+     "word": "uma",
+     "start": 37.33,
+     "end": 37.44
+    },
+    {
+     "word": "ambulância",
+     "start": 37.44,
+     "end": 37.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.9,
+   "end": 38.68,
+   "text": "fazendo uma merda",
+   "words": [
+    {
+     "word": "fazendo",
+     "start": 37.9,
+     "end": 38.22
+    },
+    {
+     "word": "uma",
+     "start": 38.22,
+     "end": 38.4
+    },
+    {
+     "word": "merda",
+     "start": 38.4,
+     "end": 38.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.72,
+   "end": 39.79,
+   "text": "dessa Meu",
+   "words": [
+    {
+     "word": "dessa",
+     "start": 38.72,
+     "end": 39.08
+    },
+    {
+     "word": "Meu",
+     "start": 39.08,
+     "end": 39.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.03,
+   "end": 49.77,
+   "text": "Deus, Travis Scott",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 49.03,
+     "end": 49.21
+    },
+    {
+     "word": "Travis",
+     "start": 49.29,
+     "end": 49.43
+    },
+    {
+     "word": "Scott",
+     "start": 49.43,
+     "end": 49.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.81,
+   "end": 50.37,
+   "text": "pelo amor de Deus",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 49.81,
+     "end": 49.95
+    },
+    {
+     "word": "amor",
+     "start": 49.95,
+     "end": 50.11
+    },
+    {
+     "word": "de",
+     "start": 50.11,
+     "end": 50.25
+    },
+    {
+     "word": "Deus",
+     "start": 50.25,
+     "end": 50.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.41,
+   "end": 51.31,
+   "text": "essa música aí, pô",
+   "words": [
+    {
+     "word": "essa",
+     "start": 50.41,
+     "end": 50.51
+    },
+    {
+     "word": "música",
+     "start": 50.51,
+     "end": 50.79
+    },
+    {
+     "word": "aí,",
+     "start": 50.79,
+     "end": 50.99
+    },
+    {
+     "word": "pô",
+     "start": 51.05,
+     "end": 51.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.35,
+   "end": 52.36,
+   "text": "todo respeito",
+   "words": [
+    {
+     "word": "todo",
+     "start": 51.35,
+     "end": 51.53
+    },
+    {
+     "word": "respeito",
+     "start": 51.53,
+     "end": 52.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.45,
+   "end": 62.47,
+   "text": "Tava pra ter feito",
+   "words": [
+    {
+     "word": "Tava",
+     "start": 61.45,
+     "end": 61.81
+    },
+    {
+     "word": "pra",
+     "start": 61.81,
+     "end": 61.99
+    },
+    {
+     "word": "ter",
+     "start": 61.99,
+     "end": 62.17
+    },
+    {
+     "word": "feito",
+     "start": 62.17,
+     "end": 62.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.51,
+   "end": 63.48,
+   "text": "uma melhor, mano",
+   "words": [
+    {
+     "word": "uma",
+     "start": 62.51,
+     "end": 62.65
+    },
+    {
+     "word": "melhor,",
+     "start": 62.65,
+     "end": 62.97
+    },
+    {
+     "word": "mano",
+     "start": 63.09,
+     "end": 63.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.39,
+   "end": 68.02,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 67.39,
+     "end": 68.02
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
