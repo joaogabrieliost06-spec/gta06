@@ -1,0 +1,1459 @@
+{
+ "segments": [
+  {
+   "start": 0.24,
+   "end": 1.3,
+   "text": "ano",
+   "words": [
+    {
+     "word": "ano",
+     "start": 0.24,
+     "end": 1.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.34,
+   "end": 2.08,
+   "text": "tal da Noah, Brea",
+   "words": [
+    {
+     "word": "tal",
+     "start": 1.34,
+     "end": 1.58
+    },
+    {
+     "word": "da",
+     "start": 1.58,
+     "end": 1.72
+    },
+    {
+     "word": "Noah,",
+     "start": 1.72,
+     "end": 1.88
+    },
+    {
+     "word": "Brea",
+     "start": 2.0,
+     "end": 2.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.12,
+   "end": 3.12,
+   "text": "Plus 43, Douglas",
+   "words": [
+    {
+     "word": "Plus",
+     "start": 2.12,
+     "end": 2.24
+    },
+    {
+     "word": "43,",
+     "start": 2.24,
+     "end": 2.74
+    },
+    {
+     "word": "Douglas",
+     "start": 2.96,
+     "end": 3.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.16,
+   "end": 3.84,
+   "text": "Santana, Brea Plus",
+   "words": [
+    {
+     "word": "Santana,",
+     "start": 3.16,
+     "end": 3.52
+    },
+    {
+     "word": "Brea",
+     "start": 3.62,
+     "end": 3.72
+    },
+    {
+     "word": "Plus",
+     "start": 3.72,
+     "end": 3.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.88,
+   "end": 5.38,
+   "text": "4, a RCLN, Brea",
+   "words": [
+    {
+     "word": "4,",
+     "start": 3.88,
+     "end": 4.24
+    },
+    {
+     "word": "a",
+     "start": 4.48,
+     "end": 4.58
+    },
+    {
+     "word": "RCLN,",
+     "start": 4.58,
+     "end": 5.2
+    },
+    {
+     "word": "Brea",
+     "start": 5.3,
+     "end": 5.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.42,
+   "end": 6.28,
+   "text": "Plus Sub também",
+   "words": [
+    {
+     "word": "Plus",
+     "start": 5.42,
+     "end": 5.58
+    },
+    {
+     "word": "Sub",
+     "start": 5.58,
+     "end": 5.88
+    },
+    {
+     "word": "também",
+     "start": 5.88,
+     "end": 6.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.32,
+   "end": 7.26,
+   "text": "Lusquinha Puto, Brea",
+   "words": [
+    {
+     "word": "Lusquinha",
+     "start": 6.32,
+     "end": 6.72
+    },
+    {
+     "word": "Puto,",
+     "start": 6.72,
+     "end": 7.06
+    },
+    {
+     "word": "Brea",
+     "start": 7.18,
+     "end": 7.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.3,
+   "end": 8.03,
+   "text": "Plus Sub",
+   "words": [
+    {
+     "word": "Plus",
+     "start": 7.3,
+     "end": 7.48
+    },
+    {
+     "word": "Sub",
+     "start": 7.48,
+     "end": 8.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.28,
+   "end": 8.8,
+   "text": "Jean -Felic, Brea",
+   "words": [
+    {
+     "word": "Jean",
+     "start": 8.28,
+     "end": 8.38
+    },
+    {
+     "word": "-Felic,",
+     "start": 8.38,
+     "end": 8.62
+    },
+    {
+     "word": "Brea",
+     "start": 8.68,
+     "end": 8.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.84,
+   "end": 9.68,
+   "text": "Plus 13 meses, B",
+   "words": [
+    {
+     "word": "Plus",
+     "start": 8.84,
+     "end": 9.0
+    },
+    {
+     "word": "13",
+     "start": 9.0,
+     "end": 9.28
+    },
+    {
+     "word": "meses,",
+     "start": 9.28,
+     "end": 9.52
+    },
+    {
+     "word": "B",
+     "start": 9.62,
+     "end": 9.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.72,
+   "end": 10.36,
+   "text": "-Cover, Brea Plus",
+   "words": [
+    {
+     "word": "-Cover,",
+     "start": 9.72,
+     "end": 10.02
+    },
+    {
+     "word": "Brea",
+     "start": 10.14,
+     "end": 10.28
+    },
+    {
+     "word": "Plus",
+     "start": 10.28,
+     "end": 10.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.4,
+   "end": 11.26,
+   "text": "Sub, velho Davan",
+   "words": [
+    {
+     "word": "Sub,",
+     "start": 10.4,
+     "end": 10.64
+    },
+    {
+     "word": "velho",
+     "start": 10.74,
+     "end": 10.88
+    },
+    {
+     "word": "Davan",
+     "start": 10.88,
+     "end": 11.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.3,
+   "end": 11.84,
+   "text": "Brea Plus Sub",
+   "words": [
+    {
+     "word": "Brea",
+     "start": 11.3,
+     "end": 11.48
+    },
+    {
+     "word": "Plus",
+     "start": 11.48,
+     "end": 11.6
+    },
+    {
+     "word": "Sub",
+     "start": 11.6,
+     "end": 11.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.88,
+   "end": 12.87,
+   "text": "se deu pro Alenur",
+   "words": [
+    {
+     "word": "se",
+     "start": 11.88,
+     "end": 11.9
+    },
+    {
+     "word": "deu",
+     "start": 11.9,
+     "end": 11.98
+    },
+    {
+     "word": "pro",
+     "start": 11.98,
+     "end": 12.12
+    },
+    {
+     "word": "Alenur",
+     "start": 12.12,
+     "end": 12.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.14,
+   "end": 13.88,
+   "text": "Lucas Lima, Brea",
+   "words": [
+    {
+     "word": "Lucas",
+     "start": 13.14,
+     "end": 13.42
+    },
+    {
+     "word": "Lima,",
+     "start": 13.42,
+     "end": 13.68
+    },
+    {
+     "word": "Brea",
+     "start": 13.78,
+     "end": 13.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.92,
+   "end": 14.98,
+   "text": "Plus 13, chat",
+   "words": [
+    {
+     "word": "Plus",
+     "start": 13.92,
+     "end": 14.06
+    },
+    {
+     "word": "13,",
+     "start": 14.06,
+     "end": 14.42
+    },
+    {
+     "word": "chat",
+     "start": 14.64,
+     "end": 14.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.02,
+   "end": 16.24,
+   "text": "obrigado que não deu sub, mandou beats",
+   "words": [
+    {
+     "word": "obrigado",
+     "start": 15.02,
+     "end": 15.18
+    },
+    {
+     "word": "que",
+     "start": 15.18,
+     "end": 15.34
+    },
+    {
+     "word": "não",
+     "start": 15.34,
+     "end": 15.39
+    },
+    {
+     "word": "deu",
+     "start": 15.39,
+     "end": 15.46
+    },
+    {
+     "word": "sub,",
+     "start": 15.46,
+     "end": 15.7
+    },
+    {
+     "word": "mandou",
+     "start": 15.8,
+     "end": 15.98
+    },
+    {
+     "word": "beats",
+     "start": 15.98,
+     "end": 16.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.28,
+   "end": 17.01,
+   "text": "acompanhando geral",
+   "words": [
+    {
+     "word": "acompanhando",
+     "start": 16.28,
+     "end": 16.56
+    },
+    {
+     "word": "geral",
+     "start": 16.56,
+     "end": 17.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.1,
+   "end": 17.97,
+   "text": "amanhã tamo aí",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 17.1,
+     "end": 17.36
+    },
+    {
+     "word": "tamo",
+     "start": 17.36,
+     "end": 17.58
+    },
+    {
+     "word": "aí",
+     "start": 17.58,
+     "end": 17.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.26,
+   "end": 19.16,
+   "text": "horário, a hora que eu chegar",
+   "words": [
+    {
+     "word": "horário,",
+     "start": 18.26,
+     "end": 18.62
+    },
+    {
+     "word": "a",
+     "start": 18.7,
+     "end": 18.84
+    },
+    {
+     "word": "hora",
+     "start": 18.84,
+     "end": 18.9
+    },
+    {
+     "word": "que",
+     "start": 18.9,
+     "end": 19.0
+    },
+    {
+     "word": "eu",
+     "start": 19.0,
+     "end": 19.05
+    },
+    {
+     "word": "chegar",
+     "start": 19.05,
+     "end": 19.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.2,
+   "end": 20.14,
+   "text": "da academia, pode",
+   "words": [
+    {
+     "word": "da",
+     "start": 19.2,
+     "end": 19.32
+    },
+    {
+     "word": "academia,",
+     "start": 19.32,
+     "end": 19.64
+    },
+    {
+     "word": "pode",
+     "start": 19.98,
+     "end": 20.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.18,
+   "end": 21.61,
+   "text": "ser uma da tarde",
+   "words": [
+    {
+     "word": "ser",
+     "start": 20.18,
+     "end": 20.48
+    },
+    {
+     "word": "uma",
+     "start": 20.48,
+     "end": 20.86
+    },
+    {
+     "word": "da",
+     "start": 20.86,
+     "end": 20.98
+    },
+    {
+     "word": "tarde",
+     "start": 20.98,
+     "end": 21.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.72,
+   "end": 22.56,
+   "text": "quer dizer, uma da tarde eu acho",
+   "words": [
+    {
+     "word": "quer",
+     "start": 21.72,
+     "end": 21.86
+    },
+    {
+     "word": "dizer,",
+     "start": 21.86,
+     "end": 21.91
+    },
+    {
+     "word": "uma",
+     "start": 21.96,
+     "end": 22.06
+    },
+    {
+     "word": "da",
+     "start": 22.06,
+     "end": 22.2
+    },
+    {
+     "word": "tarde",
+     "start": 22.2,
+     "end": 22.34
+    },
+    {
+     "word": "eu",
+     "start": 22.34,
+     "end": 22.48
+    },
+    {
+     "word": "acho",
+     "start": 22.48,
+     "end": 22.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.6,
+   "end": 23.2,
+   "text": "que é impossível, só",
+   "words": [
+    {
+     "word": "que",
+     "start": 22.6,
+     "end": 22.66
+    },
+    {
+     "word": "é",
+     "start": 22.66,
+     "end": 22.72
+    },
+    {
+     "word": "impossível,",
+     "start": 22.72,
+     "end": 23.06
+    },
+    {
+     "word": "só",
+     "start": 23.12,
+     "end": 23.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.24,
+   "end": 23.72,
+   "text": "se eu for muito",
+   "words": [
+    {
+     "word": "se",
+     "start": 23.24,
+     "end": 23.32
+    },
+    {
+     "word": "eu",
+     "start": 23.32,
+     "end": 23.4
+    },
+    {
+     "word": "for",
+     "start": 23.4,
+     "end": 23.52
+    },
+    {
+     "word": "muito",
+     "start": 23.52,
+     "end": 23.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.76,
+   "end": 24.32,
+   "text": "cedo pra academia",
+   "words": [
+    {
+     "word": "cedo",
+     "start": 23.76,
+     "end": 23.94
+    },
+    {
+     "word": "pra",
+     "start": 23.94,
+     "end": 24.06
+    },
+    {
+     "word": "academia",
+     "start": 24.06,
+     "end": 24.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.36,
+   "end": 24.94,
+   "text": "e meu treino for",
+   "words": [
+    {
+     "word": "e",
+     "start": 24.36,
+     "end": 24.46
+    },
+    {
+     "word": "meu",
+     "start": 24.46,
+     "end": 24.58
+    },
+    {
+     "word": "treino",
+     "start": 24.58,
+     "end": 24.76
+    },
+    {
+     "word": "for",
+     "start": 24.76,
+     "end": 24.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.98,
+   "end": 26.38,
+   "text": "rápido, não sei se meu treino",
+   "words": [
+    {
+     "word": "rápido,",
+     "start": 24.98,
+     "end": 25.58
+    },
+    {
+     "word": "não",
+     "start": 25.82,
+     "end": 25.92
+    },
+    {
+     "word": "sei",
+     "start": 25.92,
+     "end": 26.02
+    },
+    {
+     "word": "se",
+     "start": 26.02,
+     "end": 26.1
+    },
+    {
+     "word": "meu",
+     "start": 26.1,
+     "end": 26.22
+    },
+    {
+     "word": "treino",
+     "start": 26.22,
+     "end": 26.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.42,
+   "end": 27.35,
+   "text": "de amanhã demora",
+   "words": [
+    {
+     "word": "de",
+     "start": 26.42,
+     "end": 26.5
+    },
+    {
+     "word": "amanhã",
+     "start": 26.5,
+     "end": 26.68
+    },
+    {
+     "word": "demora",
+     "start": 26.68,
+     "end": 27.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.98,
+   "end": 29.02,
+   "text": "amanhã eu vou meter um full body",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 27.98,
+     "end": 28.16
+    },
+    {
+     "word": "eu",
+     "start": 28.16,
+     "end": 28.24
+    },
+    {
+     "word": "vou",
+     "start": 28.24,
+     "end": 28.3
+    },
+    {
+     "word": "meter",
+     "start": 28.3,
+     "end": 28.46
+    },
+    {
+     "word": "um",
+     "start": 28.46,
+     "end": 28.58
+    },
+    {
+     "word": "full",
+     "start": 28.58,
+     "end": 28.8
+    },
+    {
+     "word": "body",
+     "start": 28.8,
+     "end": 29.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.06,
+   "end": 30.61,
+   "text": "que eu não fui hoje, Daí",
+   "words": [
+    {
+     "word": "que",
+     "start": 29.06,
+     "end": 29.16
+    },
+    {
+     "word": "eu",
+     "start": 29.16,
+     "end": 29.22
+    },
+    {
+     "word": "não",
+     "start": 29.22,
+     "end": 29.3
+    },
+    {
+     "word": "fui",
+     "start": 29.3,
+     "end": 29.48
+    },
+    {
+     "word": "hoje,",
+     "start": 29.48,
+     "end": 29.82
+    },
+    {
+     "word": "Daí",
+     "start": 29.82,
+     "end": 30.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.83,
+   "end": 31.73,
+   "text": "amanhã seria um full",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 30.83,
+     "end": 31.11
+    },
+    {
+     "word": "seria",
+     "start": 31.11,
+     "end": 31.37
+    },
+    {
+     "word": "um",
+     "start": 31.37,
+     "end": 31.53
+    },
+    {
+     "word": "full",
+     "start": 31.53,
+     "end": 31.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.77,
+   "end": 32.3,
+   "text": "body Eu não sei",
+   "words": [
+    {
+     "word": "body",
+     "start": 31.77,
+     "end": 32.03
+    },
+    {
+     "word": "Eu",
+     "start": 32.03,
+     "end": 32.17
+    },
+    {
+     "word": "não",
+     "start": 32.17,
+     "end": 32.25
+    },
+    {
+     "word": "sei",
+     "start": 32.25,
+     "end": 32.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.31,
+   "end": 33.29,
+   "text": "se demora meu treino",
+   "words": [
+    {
+     "word": "se",
+     "start": 32.31,
+     "end": 32.67
+    },
+    {
+     "word": "demora",
+     "start": 32.67,
+     "end": 32.99
+    },
+    {
+     "word": "meu",
+     "start": 32.99,
+     "end": 33.13
+    },
+    {
+     "word": "treino",
+     "start": 33.13,
+     "end": 33.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.33,
+   "end": 34.14,
+   "text": "de full body",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.33,
+     "end": 33.39
+    },
+    {
+     "word": "full",
+     "start": 33.39,
+     "end": 33.59
+    },
+    {
+     "word": "body",
+     "start": 33.59,
+     "end": 34.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.32,
+   "end": 36.64,
+   "text": "Então, mano, vamos",
+   "words": [
+    {
+     "word": "Então,",
+     "start": 35.32,
+     "end": 35.88
+    },
+    {
+     "word": "mano,",
+     "start": 36.12,
+     "end": 36.34
+    },
+    {
+     "word": "vamos",
+     "start": 36.54,
+     "end": 36.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.68,
+   "end": 37.44,
+   "text": "ver aí Eu acho",
+   "words": [
+    {
+     "word": "ver",
+     "start": 36.68,
+     "end": 36.9
+    },
+    {
+     "word": "aí",
+     "start": 36.9,
+     "end": 37.08
+    },
+    {
+     "word": "Eu",
+     "start": 37.08,
+     "end": 37.32
+    },
+    {
+     "word": "acho",
+     "start": 37.32,
+     "end": 37.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.48,
+   "end": 38.16,
+   "text": "que duas é mais",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.48,
+     "end": 37.58
+    },
+    {
+     "word": "duas",
+     "start": 37.58,
+     "end": 37.86
+    },
+    {
+     "word": "é",
+     "start": 37.86,
+     "end": 38.02
+    },
+    {
+     "word": "mais",
+     "start": 38.02,
+     "end": 38.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.2,
+   "end": 39.21,
+   "text": "safe É",
+   "words": [
+    {
+     "word": "safe",
+     "start": 38.2,
+     "end": 38.52
+    },
+    {
+     "word": "É",
+     "start": 38.52,
+     "end": 39.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.62,
+   "end": 40.48,
+   "text": "duas e meia, mano",
+   "words": [
+    {
+     "word": "duas",
+     "start": 39.62,
+     "end": 39.72
+    },
+    {
+     "word": "e",
+     "start": 39.72,
+     "end": 39.88
+    },
+    {
+     "word": "meia,",
+     "start": 39.88,
+     "end": 40.24
+    },
+    {
+     "word": "mano",
+     "start": 40.28,
+     "end": 40.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.52,
+   "end": 41.51,
+   "text": "sei lá, velho",
+   "words": [
+    {
+     "word": "sei",
+     "start": 40.52,
+     "end": 40.72
+    },
+    {
+     "word": "lá,",
+     "start": 40.72,
+     "end": 40.94
+    },
+    {
+     "word": "velho",
+     "start": 40.96,
+     "end": 41.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.68,
+   "end": 44.51,
+   "text": "Duas e meia, tá",
+   "words": [
+    {
+     "word": "Duas",
+     "start": 43.68,
+     "end": 44.0
+    },
+    {
+     "word": "e",
+     "start": 44.0,
+     "end": 44.12
+    },
+    {
+     "word": "meia,",
+     "start": 44.12,
+     "end": 44.38
+    },
+    {
+     "word": "tá",
+     "start": 44.46,
+     "end": 44.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.5,
+   "end": 45.13,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 44.5,
+     "end": 45.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.55,
+   "end": 49.18,
+   "text": "Vamos",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 48.55,
+     "end": 49.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.39,
+   "end": 50.87,
+   "text": "ver, né?",
+   "words": [
+    {
+     "word": "ver,",
+     "start": 50.39,
+     "end": 50.61
+    },
+    {
+     "word": "né?",
+     "start": 50.69,
+     "end": 50.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.91,
+   "end": 51.99,
+   "text": "Eu vou tentar começar o mais cedo",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 50.91,
+     "end": 51.01
+    },
+    {
+     "word": "vou",
+     "start": 51.01,
+     "end": 51.11
+    },
+    {
+     "word": "tentar",
+     "start": 51.11,
+     "end": 51.31
+    },
+    {
+     "word": "começar",
+     "start": 51.31,
+     "end": 51.65
+    },
+    {
+     "word": "o",
+     "start": 51.65,
+     "end": 51.75
+    },
+    {
+     "word": "mais",
+     "start": 51.75,
+     "end": 51.87
+    },
+    {
+     "word": "cedo",
+     "start": 51.87,
+     "end": 51.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.03,
+   "end": 52.69,
+   "text": "que eu consegui",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.03,
+     "end": 52.13
+    },
+    {
+     "word": "eu",
+     "start": 52.13,
+     "end": 52.21
+    },
+    {
+     "word": "consegui",
+     "start": 52.21,
+     "end": 52.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.73,
+   "end": 53.83,
+   "text": "Mas eu não tô conseguindo",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 52.73,
+     "end": 53.27
+    },
+    {
+     "word": "eu",
+     "start": 53.27,
+     "end": 53.37
+    },
+    {
+     "word": "não",
+     "start": 53.37,
+     "end": 53.45
+    },
+    {
+     "word": "tô",
+     "start": 53.45,
+     "end": 53.55
+    },
+    {
+     "word": "conseguindo",
+     "start": 53.55,
+     "end": 53.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.87,
+   "end": 54.53,
+   "text": "começar muito cedo",
+   "words": [
+    {
+     "word": "começar",
+     "start": 53.87,
+     "end": 54.17
+    },
+    {
+     "word": "muito",
+     "start": 54.17,
+     "end": 54.37
+    },
+    {
+     "word": "cedo",
+     "start": 54.37,
+     "end": 54.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.57,
+   "end": 55.8,
+   "text": "não Quando eu vou pra academia",
+   "words": [
+    {
+     "word": "não",
+     "start": 54.57,
+     "end": 54.71
+    },
+    {
+     "word": "Quando",
+     "start": 54.71,
+     "end": 54.85
+    },
+    {
+     "word": "eu",
+     "start": 54.85,
+     "end": 54.93
+    },
+    {
+     "word": "vou",
+     "start": 54.93,
+     "end": 55.01
+    },
+    {
+     "word": "pra",
+     "start": 55.01,
+     "end": 55.13
+    },
+    {
+     "word": "academia",
+     "start": 55.13,
+     "end": 55.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.88,
+   "end": 57.76,
+   "text": "Mas é isso, chat",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 56.88,
+     "end": 57.26
+    },
+    {
+     "word": "é",
+     "start": 57.26,
+     "end": 57.36
+    },
+    {
+     "word": "isso,",
+     "start": 57.36,
+     "end": 57.48
+    },
+    {
+     "word": "chat",
+     "start": 57.52,
+     "end": 57.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.8,
+   "end": 58.34,
+   "text": "boa noite, obrigado",
+   "words": [
+    {
+     "word": "boa",
+     "start": 57.8,
+     "end": 57.88
+    },
+    {
+     "word": "noite,",
+     "start": 57.88,
+     "end": 58.1
+    },
+    {
+     "word": "obrigado",
+     "start": 58.18,
+     "end": 58.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.38,
+   "end": 59.06,
+   "text": "pelo apoio de todos",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 58.38,
+     "end": 58.62
+    },
+    {
+     "word": "apoio",
+     "start": 58.62,
+     "end": 58.84
+    },
+    {
+     "word": "de",
+     "start": 58.84,
+     "end": 58.92
+    },
+    {
+     "word": "todos",
+     "start": 58.92,
+     "end": 59.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.1,
+   "end": 60.08,
+   "text": "Nos vemos amanhã",
+   "words": [
+    {
+     "word": "Nos",
+     "start": 59.1,
+     "end": 59.26
+    },
+    {
+     "word": "vemos",
+     "start": 59.26,
+     "end": 59.42
+    },
+    {
+     "word": "amanhã",
+     "start": 59.42,
+     "end": 60.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.12,
+   "end": 61.73,
+   "text": "tchau e eu fui",
+   "words": [
+    {
+     "word": "tchau",
+     "start": 60.12,
+     "end": 60.4
+    },
+    {
+     "word": "e",
+     "start": 60.4,
+     "end": 60.74
+    },
+    {
+     "word": "eu",
+     "start": 60.74,
+     "end": 61.0
+    },
+    {
+     "word": "fui",
+     "start": 61.0,
+     "end": 61.73
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
