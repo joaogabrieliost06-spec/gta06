@@ -1,0 +1,530 @@
+{
+ "segments": [
+  {
+   "start": 3.24,
+   "end": 4.67,
+   "text": "Tá na frente, cara!",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 3.24,
+     "end": 3.44
+    },
+    {
+     "word": "na",
+     "start": 3.44,
+     "end": 3.54
+    },
+    {
+     "word": "frente,",
+     "start": 3.54,
+     "end": 4.0
+    },
+    {
+     "word": "cara!",
+     "start": 4.16,
+     "end": 4.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.03,
+   "end": 6.65,
+   "text": "Mano, pelo amor",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 6.03,
+     "end": 6.43
+    },
+    {
+     "word": "pelo",
+     "start": 6.45,
+     "end": 6.55
+    },
+    {
+     "word": "amor",
+     "start": 6.55,
+     "end": 6.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.69,
+   "end": 7.36,
+   "text": "de deus",
+   "words": [
+    {
+     "word": "de",
+     "start": 6.69,
+     "end": 6.81
+    },
+    {
+     "word": "deus",
+     "start": 6.81,
+     "end": 7.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.39,
+   "end": 30.97,
+   "text": "esse é o pior",
+   "words": [
+    {
+     "word": "esse",
+     "start": 30.39,
+     "end": 30.49
+    },
+    {
+     "word": "é",
+     "start": 30.49,
+     "end": 30.59
+    },
+    {
+     "word": "o",
+     "start": 30.59,
+     "end": 30.67
+    },
+    {
+     "word": "pior",
+     "start": 30.67,
+     "end": 30.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.01,
+   "end": 31.77,
+   "text": "jogo que eu joguei",
+   "words": [
+    {
+     "word": "jogo",
+     "start": 31.01,
+     "end": 31.31
+    },
+    {
+     "word": "que",
+     "start": 31.31,
+     "end": 31.47
+    },
+    {
+     "word": "eu",
+     "start": 31.47,
+     "end": 31.53
+    },
+    {
+     "word": "joguei",
+     "start": 31.53,
+     "end": 31.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.81,
+   "end": 33.34,
+   "text": "na minha vida, talvez, né Tô",
+   "words": [
+    {
+     "word": "na",
+     "start": 31.81,
+     "end": 31.83
+    },
+    {
+     "word": "minha",
+     "start": 31.83,
+     "end": 31.93
+    },
+    {
+     "word": "vida,",
+     "start": 31.93,
+     "end": 32.17
+    },
+    {
+     "word": "talvez,",
+     "start": 32.17,
+     "end": 32.43
+    },
+    {
+     "word": "né",
+     "start": 32.57,
+     "end": 32.73
+    },
+    {
+     "word": "Tô",
+     "start": 32.73,
+     "end": 33.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.14,
+   "end": 38.09,
+   "text": "nem brincando, mano",
+   "words": [
+    {
+     "word": "nem",
+     "start": 37.14,
+     "end": 37.24
+    },
+    {
+     "word": "brincando,",
+     "start": 37.24,
+     "end": 37.66
+    },
+    {
+     "word": "mano",
+     "start": 37.68,
+     "end": 38.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.65,
+   "end": 41.71,
+   "text": "Olha meu carro",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 40.65,
+     "end": 40.97
+    },
+    {
+     "word": "meu",
+     "start": 40.97,
+     "end": 41.27
+    },
+    {
+     "word": "carro",
+     "start": 41.27,
+     "end": 41.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.75,
+   "end": 42.93,
+   "text": "cara! Meu carro tá andando",
+   "words": [
+    {
+     "word": "cara!",
+     "start": 41.75,
+     "end": 41.93
+    },
+    {
+     "word": "Meu",
+     "start": 42.15,
+     "end": 42.43
+    },
+    {
+     "word": "carro",
+     "start": 42.43,
+     "end": 42.63
+    },
+    {
+     "word": "tá",
+     "start": 42.63,
+     "end": 42.75
+    },
+    {
+     "word": "andando",
+     "start": 42.75,
+     "end": 42.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.97,
+   "end": 44.03,
+   "text": "na diagonal, cara",
+   "words": [
+    {
+     "word": "na",
+     "start": 42.97,
+     "end": 43.09
+    },
+    {
+     "word": "diagonal,",
+     "start": 43.09,
+     "end": 43.51
+    },
+    {
+     "word": "cara",
+     "start": 43.83,
+     "end": 44.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.07,
+   "end": 44.84,
+   "text": "Meu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 44.07,
+     "end": 44.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.78,
+   "end": 47.24,
+   "text": "carro ele anda",
+   "words": [
+    {
+     "word": "carro",
+     "start": 46.78,
+     "end": 47.04
+    },
+    {
+     "word": "ele",
+     "start": 47.04,
+     "end": 47.14
+    },
+    {
+     "word": "anda",
+     "start": 47.14,
+     "end": 47.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.28,
+   "end": 48.13,
+   "text": "na diagonal, ele não",
+   "words": [
+    {
+     "word": "na",
+     "start": 47.28,
+     "end": 47.4
+    },
+    {
+     "word": "diagonal,",
+     "start": 47.4,
+     "end": 47.8
+    },
+    {
+     "word": "ele",
+     "start": 47.98,
+     "end": 48.08
+    },
+    {
+     "word": "não",
+     "start": 48.08,
+     "end": 48.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.16,
+   "end": 49.49,
+   "text": "faz curva, ele",
+   "words": [
+    {
+     "word": "faz",
+     "start": 48.16,
+     "end": 48.4
+    },
+    {
+     "word": "curva,",
+     "start": 48.4,
+     "end": 48.88
+    },
+    {
+     "word": "ele",
+     "start": 48.9,
+     "end": 49.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.27,
+   "end": 53.11,
+   "text": "Olha, ele tá andando",
+   "words": [
+    {
+     "word": "Olha,",
+     "start": 52.27,
+     "end": 52.65
+    },
+    {
+     "word": "ele",
+     "start": 52.81,
+     "end": 52.86
+    },
+    {
+     "word": "tá",
+     "start": 52.86,
+     "end": 52.91
+    },
+    {
+     "word": "andando",
+     "start": 52.91,
+     "end": 53.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.15,
+   "end": 54.29,
+   "text": "meio que ponto",
+   "words": [
+    {
+     "word": "meio",
+     "start": 53.15,
+     "end": 53.31
+    },
+    {
+     "word": "que",
+     "start": 53.31,
+     "end": 53.63
+    },
+    {
+     "word": "ponto",
+     "start": 53.63,
+     "end": 54.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.33,
+   "end": 55.23,
+   "text": "e vírgula, mano",
+   "words": [
+    {
+     "word": "e",
+     "start": 54.33,
+     "end": 54.55
+    },
+    {
+     "word": "vírgula,",
+     "start": 54.55,
+     "end": 54.97
+    },
+    {
+     "word": "mano",
+     "start": 55.07,
+     "end": 55.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.27,
+   "end": 56.06,
+   "text": "ó Ah",
+   "words": [
+    {
+     "word": "ó",
+     "start": 55.27,
+     "end": 55.43
+    },
+    {
+     "word": "Ah",
+     "start": 55.43,
+     "end": 56.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.56,
+   "end": 60.1,
+   "text": "eu tô testando",
+   "words": [
+    {
+     "word": "eu",
+     "start": 59.56,
+     "end": 59.6
+    },
+    {
+     "word": "tô",
+     "start": 59.6,
+     "end": 59.72
+    },
+    {
+     "word": "testando",
+     "start": 59.72,
+     "end": 60.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.14,
+   "end": 60.88,
+   "text": "intensivamente",
+   "words": [
+    {
+     "word": "intensivamente",
+     "start": 60.14,
+     "end": 60.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.92,
+   "end": 61.94,
+   "text": "o sistema de dano",
+   "words": [
+    {
+     "word": "o",
+     "start": 60.92,
+     "end": 61.14
+    },
+    {
+     "word": "sistema",
+     "start": 61.14,
+     "end": 61.48
+    },
+    {
+     "word": "de",
+     "start": 61.48,
+     "end": 61.68
+    },
+    {
+     "word": "dano",
+     "start": 61.68,
+     "end": 61.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.98,
+   "end": 62.87,
+   "text": "do jogo",
+   "words": [
+    {
+     "word": "do",
+     "start": 61.98,
+     "end": 62.12
+    },
+    {
+     "word": "jogo",
+     "start": 62.12,
+     "end": 62.87
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

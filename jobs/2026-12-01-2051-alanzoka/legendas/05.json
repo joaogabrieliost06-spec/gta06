@@ -1,0 +1,635 @@
+{
+ "segments": [
+  {
+   "start": 3.37,
+   "end": 4.41,
+   "text": "Eu preciso de carro de alta velocidade",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 3.37,
+     "end": 3.51
+    },
+    {
+     "word": "preciso",
+     "start": 3.51,
+     "end": 3.56
+    },
+    {
+     "word": "de",
+     "start": 3.56,
+     "end": 3.67
+    },
+    {
+     "word": "carro",
+     "start": 3.67,
+     "end": 3.79
+    },
+    {
+     "word": "de",
+     "start": 3.79,
+     "end": 3.91
+    },
+    {
+     "word": "alta",
+     "start": 3.91,
+     "end": 4.01
+    },
+    {
+     "word": "velocidade",
+     "start": 4.01,
+     "end": 4.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.45,
+   "end": 4.91,
+   "text": "eu preciso de carro",
+   "words": [
+    {
+     "word": "eu",
+     "start": 4.45,
+     "end": 4.59
+    },
+    {
+     "word": "preciso",
+     "start": 4.59,
+     "end": 4.69
+    },
+    {
+     "word": "de",
+     "start": 4.69,
+     "end": 4.85
+    },
+    {
+     "word": "carro",
+     "start": 4.85,
+     "end": 4.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.95,
+   "end": 5.55,
+   "text": "de alta velocidade",
+   "words": [
+    {
+     "word": "de",
+     "start": 4.95,
+     "end": 5.05
+    },
+    {
+     "word": "alta",
+     "start": 5.05,
+     "end": 5.19
+    },
+    {
+     "word": "velocidade",
+     "start": 5.19,
+     "end": 5.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.59,
+   "end": 6.12,
+   "text": "eu preciso de carro",
+   "words": [
+    {
+     "word": "eu",
+     "start": 5.59,
+     "end": 5.79
+    },
+    {
+     "word": "preciso",
+     "start": 5.79,
+     "end": 5.91
+    },
+    {
+     "word": "de",
+     "start": 5.91,
+     "end": 6.07
+    },
+    {
+     "word": "carro",
+     "start": 6.07,
+     "end": 6.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.11,
+   "end": 8.22,
+   "text": "de alta velocidade",
+   "words": [
+    {
+     "word": "de",
+     "start": 6.11,
+     "end": 6.19
+    },
+    {
+     "word": "alta",
+     "start": 6.19,
+     "end": 6.31
+    },
+    {
+     "word": "velocidade",
+     "start": 6.31,
+     "end": 8.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.55,
+   "end": 18.19,
+   "text": "Carro elétrico",
+   "words": [
+    {
+     "word": "Carro",
+     "start": 17.55,
+     "end": 17.83
+    },
+    {
+     "word": "elétrico",
+     "start": 17.83,
+     "end": 18.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.23,
+   "end": 19.76,
+   "text": "mano, muito torque",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 18.23,
+     "end": 18.37
+    },
+    {
+     "word": "muito",
+     "start": 18.61,
+     "end": 19.07
+    },
+    {
+     "word": "torque",
+     "start": 19.07,
+     "end": 19.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.99,
+   "end": 20.73,
+   "text": "mas limita, vai",
+   "words": [
+    {
+     "word": "mas",
+     "start": 19.99,
+     "end": 20.11
+    },
+    {
+     "word": "limita,",
+     "start": 20.11,
+     "end": 20.59
+    },
+    {
+     "word": "vai",
+     "start": 20.67,
+     "end": 20.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.77,
+   "end": 21.25,
+   "text": "limitar essa",
+   "words": [
+    {
+     "word": "limitar",
+     "start": 20.77,
+     "end": 21.09
+    },
+    {
+     "word": "essa",
+     "start": 21.09,
+     "end": 21.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.29,
+   "end": 22.76,
+   "text": "por 180, mano",
+   "words": [
+    {
+     "word": "por",
+     "start": 21.29,
+     "end": 21.49
+    },
+    {
+     "word": "180,",
+     "start": 21.49,
+     "end": 22.05
+    },
+    {
+     "word": "mano",
+     "start": 22.29,
+     "end": 22.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.66,
+   "end": 28.2,
+   "text": "Torque instantâneo",
+   "words": [
+    {
+     "word": "Torque",
+     "start": 27.66,
+     "end": 27.94
+    },
+    {
+     "word": "instantâneo",
+     "start": 27.94,
+     "end": 28.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.24,
+   "end": 28.84,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 28.24,
+     "end": 28.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.96,
+   "end": 37.56,
+   "text": "Nível",
+   "words": [
+    {
+     "word": "Nível",
+     "start": 36.96,
+     "end": 37.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.64,
+   "end": 42.62,
+   "text": "de bateria crítico",
+   "words": [
+    {
+     "word": "de",
+     "start": 41.64,
+     "end": 41.78
+    },
+    {
+     "word": "bateria",
+     "start": 41.78,
+     "end": 42.18
+    },
+    {
+     "word": "crítico",
+     "start": 42.18,
+     "end": 42.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.66,
+   "end": 43.34,
+   "text": "Ah, vai te tomar",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 42.66,
+     "end": 42.94
+    },
+    {
+     "word": "vai",
+     "start": 43.04,
+     "end": 43.14
+    },
+    {
+     "word": "te",
+     "start": 43.14,
+     "end": 43.26
+    },
+    {
+     "word": "tomar",
+     "start": 43.26,
+     "end": 43.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.38,
+   "end": 44.71,
+   "text": "no teu cu, velho",
+   "words": [
+    {
+     "word": "no",
+     "start": 43.38,
+     "end": 43.56
+    },
+    {
+     "word": "teu",
+     "start": 43.56,
+     "end": 43.72
+    },
+    {
+     "word": "cu,",
+     "start": 43.72,
+     "end": 44.04
+    },
+    {
+     "word": "velho",
+     "start": 44.1,
+     "end": 44.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.12,
+   "end": 46.27,
+   "text": "Alguém tem um",
+   "words": [
+    {
+     "word": "Alguém",
+     "start": 45.12,
+     "end": 45.44
+    },
+    {
+     "word": "tem",
+     "start": 45.44,
+     "end": 45.56
+    },
+    {
+     "word": "um",
+     "start": 45.56,
+     "end": 46.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.49,
+   "end": 48.09,
+   "text": "powerbank aí?",
+   "words": [
+    {
+     "word": "powerbank",
+     "start": 46.49,
+     "end": 47.73
+    },
+    {
+     "word": "aí?",
+     "start": 47.73,
+     "end": 48.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.13,
+   "end": 48.73,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 48.13,
+     "end": 48.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.38,
+   "end": 63.88,
+   "text": "gente tá num carro que",
+   "words": [
+    {
+     "word": "gente",
+     "start": 63.38,
+     "end": 63.48
+    },
+    {
+     "word": "tá",
+     "start": 63.48,
+     "end": 63.58
+    },
+    {
+     "word": "num",
+     "start": 63.58,
+     "end": 63.66
+    },
+    {
+     "word": "carro",
+     "start": 63.66,
+     "end": 63.78
+    },
+    {
+     "word": "que",
+     "start": 63.78,
+     "end": 63.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.92,
+   "end": 64.56,
+   "text": "presta, mano, tipo",
+   "words": [
+    {
+     "word": "presta,",
+     "start": 63.92,
+     "end": 64.24
+    },
+    {
+     "word": "mano,",
+     "start": 64.32,
+     "end": 64.38
+    },
+    {
+     "word": "tipo",
+     "start": 64.46,
+     "end": 64.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.6,
+   "end": 65.85,
+   "text": "esse Vai, vai, vai",
+   "words": [
+    {
+     "word": "esse",
+     "start": 64.6,
+     "end": 64.84
+    },
+    {
+     "word": "Vai,",
+     "start": 64.84,
+     "end": 65.18
+    },
+    {
+     "word": "vai,",
+     "start": 65.28,
+     "end": 65.38
+    },
+    {
+     "word": "vai",
+     "start": 65.44,
+     "end": 65.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.14,
+   "end": 67.86,
+   "text": "Mete a polo do pé, mete",
+   "words": [
+    {
+     "word": "Mete",
+     "start": 67.14,
+     "end": 67.3
+    },
+    {
+     "word": "a",
+     "start": 67.3,
+     "end": 67.44
+    },
+    {
+     "word": "polo",
+     "start": 67.44,
+     "end": 67.62
+    },
+    {
+     "word": "do",
+     "start": 67.62,
+     "end": 67.68
+    },
+    {
+     "word": "pé,",
+     "start": 67.68,
+     "end": 67.74
+    },
+    {
+     "word": "mete",
+     "start": 67.8,
+     "end": 67.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.9,
+   "end": 68.5,
+   "text": "a polo do pé",
+   "words": [
+    {
+     "word": "a",
+     "start": 67.9,
+     "end": 68.0
+    },
+    {
+     "word": "polo",
+     "start": 68.0,
+     "end": 68.22
+    },
+    {
+     "word": "do",
+     "start": 68.22,
+     "end": 68.27
+    },
+    {
+     "word": "pé",
+     "start": 68.27,
+     "end": 68.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.54,
+   "end": 69.49,
+   "text": "Vamos, Jay!",
+   "words": [
+    {
+     "word": "Vamos,",
+     "start": 68.54,
+     "end": 69.02
+    },
+    {
+     "word": "Jay!",
+     "start": 69.1,
+     "end": 69.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.34,
+   "end": 72.82,
+   "text": "carro tem",
+   "words": [
+    {
+     "word": "carro",
+     "start": 72.34,
+     "end": 72.7
+    },
+    {
+     "word": "tem",
+     "start": 72.7,
+     "end": 72.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.86,
+   "end": 73.83,
+   "text": "rastreador, mano",
+   "words": [
+    {
+     "word": "rastreador,",
+     "start": 72.86,
+     "end": 73.4
+    },
+    {
+     "word": "mano",
+     "start": 73.4,
+     "end": 73.83
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
