@@ -1,0 +1,482 @@
+{
+ "segments": [
+  {
+   "start": 1.35,
+   "end": 2.65,
+   "text": "Verdade ou mentira",
+   "words": [
+    {
+     "word": "Verdade",
+     "start": 1.35,
+     "end": 1.85
+    },
+    {
+     "word": "ou",
+     "start": 1.85,
+     "end": 1.95
+    },
+    {
+     "word": "mentira",
+     "start": 1.95,
+     "end": 2.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.69,
+   "end": 3.76,
+   "text": "mano, eu vou",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 2.69,
+     "end": 2.79
+    },
+    {
+     "word": "eu",
+     "start": 2.93,
+     "end": 3.07
+    },
+    {
+     "word": "vou",
+     "start": 3.07,
+     "end": 3.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.4,
+   "end": 6.15,
+   "text": "eu vou, caralho",
+   "words": [
+    {
+     "word": "eu",
+     "start": 4.4,
+     "end": 4.56
+    },
+    {
+     "word": "vou,",
+     "start": 4.56,
+     "end": 5.24
+    },
+    {
+     "word": "caralho",
+     "start": 5.64,
+     "end": 6.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.72,
+   "end": 20.07,
+   "text": "Peixe suicida, mano",
+   "words": [
+    {
+     "word": "Peixe",
+     "start": 18.72,
+     "end": 19.16
+    },
+    {
+     "word": "suicida,",
+     "start": 19.16,
+     "end": 19.6
+    },
+    {
+     "word": "mano",
+     "start": 19.72,
+     "end": 20.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.8,
+   "end": 39.49,
+   "text": "Eu só queria pescar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 37.8,
+     "end": 38.16
+    },
+    {
+     "word": "só",
+     "start": 38.16,
+     "end": 38.26
+    },
+    {
+     "word": "queria",
+     "start": 38.26,
+     "end": 38.48
+    },
+    {
+     "word": "pescar",
+     "start": 38.48,
+     "end": 39.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.05,
+   "end": 46.58,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 44.05,
+     "end": 46.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.91,
+   "end": 47.65,
+   "text": "os peixes morreram",
+   "words": [
+    {
+     "word": "os",
+     "start": 46.91,
+     "end": 47.11
+    },
+    {
+     "word": "peixes",
+     "start": 47.19,
+     "end": 47.39
+    },
+    {
+     "word": "morreram",
+     "start": 47.39,
+     "end": 47.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.69,
+   "end": 48.62,
+   "text": "afogados",
+   "words": [
+    {
+     "word": "afogados",
+     "start": 47.69,
+     "end": 48.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.03,
+   "end": 68.73,
+   "text": "Irmão, se você não",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 68.03,
+     "end": 68.39
+    },
+    {
+     "word": "se",
+     "start": 68.47,
+     "end": 68.52
+    },
+    {
+     "word": "você",
+     "start": 68.52,
+     "end": 68.67
+    },
+    {
+     "word": "não",
+     "start": 68.67,
+     "end": 68.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.77,
+   "end": 69.43,
+   "text": "matar os tiras",
+   "words": [
+    {
+     "word": "matar",
+     "start": 68.77,
+     "end": 68.95
+    },
+    {
+     "word": "os",
+     "start": 68.95,
+     "end": 69.21
+    },
+    {
+     "word": "tiras",
+     "start": 69.21,
+     "end": 69.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.47,
+   "end": 69.93,
+   "text": "a gente nunca vai",
+   "words": [
+    {
+     "word": "a",
+     "start": 69.47,
+     "end": 69.55
+    },
+    {
+     "word": "gente",
+     "start": 69.55,
+     "end": 69.61
+    },
+    {
+     "word": "nunca",
+     "start": 69.61,
+     "end": 69.83
+    },
+    {
+     "word": "vai",
+     "start": 69.83,
+     "end": 69.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.97,
+   "end": 70.9,
+   "text": "sair daqui, mano",
+   "words": [
+    {
+     "word": "sair",
+     "start": 69.97,
+     "end": 70.15
+    },
+    {
+     "word": "daqui,",
+     "start": 70.15,
+     "end": 70.37
+    },
+    {
+     "word": "mano",
+     "start": 70.51,
+     "end": 70.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.73,
+   "end": 74.69,
+   "text": "Irmão, eu vou morrer, cara",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 73.73,
+     "end": 73.97
+    },
+    {
+     "word": "eu",
+     "start": 74.07,
+     "end": 74.12
+    },
+    {
+     "word": "vou",
+     "start": 74.12,
+     "end": 74.19
+    },
+    {
+     "word": "morrer,",
+     "start": 74.19,
+     "end": 74.51
+    },
+    {
+     "word": "cara",
+     "start": 74.57,
+     "end": 74.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.73,
+   "end": 75.19,
+   "text": "se você não matar",
+   "words": [
+    {
+     "word": "se",
+     "start": 74.73,
+     "end": 74.81
+    },
+    {
+     "word": "você",
+     "start": 74.81,
+     "end": 74.93
+    },
+    {
+     "word": "não",
+     "start": 74.93,
+     "end": 75.07
+    },
+    {
+     "word": "matar",
+     "start": 75.07,
+     "end": 75.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.23,
+   "end": 75.83,
+   "text": "eles",
+   "words": [
+    {
+     "word": "eles",
+     "start": 75.23,
+     "end": 75.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.53,
+   "end": 81.71,
+   "text": "Irmão, eu vou morrer",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 80.53,
+     "end": 80.89
+    },
+    {
+     "word": "eu",
+     "start": 81.03,
+     "end": 81.25
+    },
+    {
+     "word": "vou",
+     "start": 81.25,
+     "end": 81.43
+    },
+    {
+     "word": "morrer",
+     "start": 81.43,
+     "end": 81.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.75,
+   "end": 82.29,
+   "text": "se você não matar",
+   "words": [
+    {
+     "word": "se",
+     "start": 81.75,
+     "end": 81.89
+    },
+    {
+     "word": "você",
+     "start": 81.89,
+     "end": 82.03
+    },
+    {
+     "word": "não",
+     "start": 82.03,
+     "end": 82.15
+    },
+    {
+     "word": "matar",
+     "start": 82.15,
+     "end": 82.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.33,
+   "end": 83.22,
+   "text": "os tiras",
+   "words": [
+    {
+     "word": "os",
+     "start": 82.33,
+     "end": 82.51
+    },
+    {
+     "word": "tiras",
+     "start": 82.51,
+     "end": 83.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.16,
+   "end": 85.74,
+   "text": "Vou fazer eles",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 85.16,
+     "end": 85.18
+    },
+    {
+     "word": "fazer",
+     "start": 85.18,
+     "end": 85.38
+    },
+    {
+     "word": "eles",
+     "start": 85.38,
+     "end": 85.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.78,
+   "end": 86.74,
+   "text": "baterem nas boias",
+   "words": [
+    {
+     "word": "baterem",
+     "start": 85.78,
+     "end": 86.1
+    },
+    {
+     "word": "nas",
+     "start": 86.1,
+     "end": 86.28
+    },
+    {
+     "word": "boias",
+     "start": 86.28,
+     "end": 86.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 86.78,
+   "end": 87.38,
+   "text": "calma",
+   "words": [
+    {
+     "word": "calma",
+     "start": 86.78,
+     "end": 87.38
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

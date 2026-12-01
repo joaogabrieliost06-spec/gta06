@@ -1,0 +1,706 @@
+{
+ "segments": [
+  {
+   "start": 4.66,
+   "end": 5.56,
+   "text": "Esse daqui é grande",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 4.66,
+     "end": 4.98
+    },
+    {
+     "word": "daqui",
+     "start": 4.98,
+     "end": 5.12
+    },
+    {
+     "word": "é",
+     "start": 5.12,
+     "end": 5.2
+    },
+    {
+     "word": "grande",
+     "start": 5.2,
+     "end": 5.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.6,
+   "end": 6.2,
+   "text": "tá?",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 5.6,
+     "end": 6.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.25,
+   "end": 13.31,
+   "text": "Esse daqui é gigante, mano",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 12.25,
+     "end": 12.37
+    },
+    {
+     "word": "daqui",
+     "start": 12.37,
+     "end": 12.51
+    },
+    {
+     "word": "é",
+     "start": 12.51,
+     "end": 12.59
+    },
+    {
+     "word": "gigante,",
+     "start": 12.59,
+     "end": 13.05
+    },
+    {
+     "word": "mano",
+     "start": 13.15,
+     "end": 13.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.35,
+   "end": 14.07,
+   "text": "é o maior peixe que eu já peguei",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.35,
+     "end": 13.43
+    },
+    {
+     "word": "o",
+     "start": 13.43,
+     "end": 13.48
+    },
+    {
+     "word": "maior",
+     "start": 13.48,
+     "end": 13.57
+    },
+    {
+     "word": "peixe",
+     "start": 13.57,
+     "end": 13.77
+    },
+    {
+     "word": "que",
+     "start": 13.77,
+     "end": 13.85
+    },
+    {
+     "word": "eu",
+     "start": 13.85,
+     "end": 13.9
+    },
+    {
+     "word": "já",
+     "start": 13.9,
+     "end": 13.95
+    },
+    {
+     "word": "peguei",
+     "start": 13.95,
+     "end": 14.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.11,
+   "end": 14.59,
+   "text": "na minha carreira",
+   "words": [
+    {
+     "word": "na",
+     "start": 14.11,
+     "end": 14.15
+    },
+    {
+     "word": "minha",
+     "start": 14.15,
+     "end": 14.25
+    },
+    {
+     "word": "carreira",
+     "start": 14.25,
+     "end": 14.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.63,
+   "end": 15.23,
+   "text": "talvez",
+   "words": [
+    {
+     "word": "talvez",
+     "start": 14.63,
+     "end": 15.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.93,
+   "end": 20.56,
+   "text": "até precisar de ajuda pra",
+   "words": [
+    {
+     "word": "até",
+     "start": 18.93,
+     "end": 19.05
+    },
+    {
+     "word": "precisar",
+     "start": 19.05,
+     "end": 19.27
+    },
+    {
+     "word": "de",
+     "start": 19.27,
+     "end": 19.37
+    },
+    {
+     "word": "ajuda",
+     "start": 19.37,
+     "end": 19.69
+    },
+    {
+     "word": "pra",
+     "start": 19.69,
+     "end": 20.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.62,
+   "end": 21.91,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 20.62,
+     "end": 21.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.7,
+   "end": 23.84,
+   "text": "ele tá vindo atrás do barco, isso",
+   "words": [
+    {
+     "word": "ele",
+     "start": 22.7,
+     "end": 22.76
+    },
+    {
+     "word": "tá",
+     "start": 22.76,
+     "end": 22.86
+    },
+    {
+     "word": "vindo",
+     "start": 22.86,
+     "end": 23.0
+    },
+    {
+     "word": "atrás",
+     "start": 23.0,
+     "end": 23.18
+    },
+    {
+     "word": "do",
+     "start": 23.18,
+     "end": 23.4
+    },
+    {
+     "word": "barco,",
+     "start": 23.4,
+     "end": 23.74
+    },
+    {
+     "word": "isso",
+     "start": 23.76,
+     "end": 23.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.88,
+   "end": 24.78,
+   "text": "que é foda, velho",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.88,
+     "end": 23.96
+    },
+    {
+     "word": "é",
+     "start": 23.96,
+     "end": 24.06
+    },
+    {
+     "word": "foda,",
+     "start": 24.06,
+     "end": 24.46
+    },
+    {
+     "word": "velho",
+     "start": 24.6,
+     "end": 24.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.82,
+   "end": 26.07,
+   "text": "isso pode me foder",
+   "words": [
+    {
+     "word": "isso",
+     "start": 24.82,
+     "end": 25.02
+    },
+    {
+     "word": "pode",
+     "start": 25.02,
+     "end": 25.26
+    },
+    {
+     "word": "me",
+     "start": 25.26,
+     "end": 25.4
+    },
+    {
+     "word": "foder",
+     "start": 25.4,
+     "end": 26.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.97,
+   "end": 30.98,
+   "text": "Calma, ele tá vindo?",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 29.97,
+     "end": 30.29
+    },
+    {
+     "word": "ele",
+     "start": 30.29,
+     "end": 30.37
+    },
+    {
+     "word": "tá",
+     "start": 30.37,
+     "end": 30.47
+    },
+    {
+     "word": "vindo?",
+     "start": 30.47,
+     "end": 30.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.45,
+   "end": 35.04,
+   "text": "Meu Deus, ele",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 34.45,
+     "end": 34.77
+    },
+    {
+     "word": "Deus,",
+     "start": 34.77,
+     "end": 34.91
+    },
+    {
+     "word": "ele",
+     "start": 34.99,
+     "end": 35.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.01,
+   "end": 35.78,
+   "text": "é muito grande",
+   "words": [
+    {
+     "word": "é",
+     "start": 35.01,
+     "end": 35.05
+    },
+    {
+     "word": "muito",
+     "start": 35.05,
+     "end": 35.21
+    },
+    {
+     "word": "grande",
+     "start": 35.21,
+     "end": 35.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.59,
+   "end": 39.19,
+   "text": "Bora!",
+   "words": [
+    {
+     "word": "Bora!",
+     "start": 38.59,
+     "end": 39.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.92,
+   "end": 48.52,
+   "text": "Nice",
+   "words": [
+    {
+     "word": "Nice",
+     "start": 47.92,
+     "end": 48.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.17,
+   "end": 62.44,
+   "text": "Caralho, eu",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 61.17,
+     "end": 61.79
+    },
+    {
+     "word": "eu",
+     "start": 61.79,
+     "end": 62.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.07,
+   "end": 65.11,
+   "text": "Tá, vamos pra missão",
+   "words": [
+    {
+     "word": "Tá,",
+     "start": 64.07,
+     "end": 64.29
+    },
+    {
+     "word": "vamos",
+     "start": 64.39,
+     "end": 64.65
+    },
+    {
+     "word": "pra",
+     "start": 64.65,
+     "end": 64.85
+    },
+    {
+     "word": "missão",
+     "start": 64.85,
+     "end": 65.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.15,
+   "end": 66.22,
+   "text": "agora, finalmente?",
+   "words": [
+    {
+     "word": "agora,",
+     "start": 65.15,
+     "end": 65.43
+    },
+    {
+     "word": "finalmente?",
+     "start": 65.53,
+     "end": 66.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.75,
+   "end": 67.57,
+   "text": "Ou vocês acham",
+   "words": [
+    {
+     "word": "Ou",
+     "start": 66.75,
+     "end": 67.07
+    },
+    {
+     "word": "vocês",
+     "start": 67.07,
+     "end": 67.39
+    },
+    {
+     "word": "acham",
+     "start": 67.39,
+     "end": 67.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.61,
+   "end": 68.15,
+   "text": "que vai acontecer",
+   "words": [
+    {
+     "word": "que",
+     "start": 67.61,
+     "end": 67.71
+    },
+    {
+     "word": "vai",
+     "start": 67.71,
+     "end": 67.93
+    },
+    {
+     "word": "acontecer",
+     "start": 67.93,
+     "end": 68.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.19,
+   "end": 68.74,
+   "text": "alguma coisa no meio",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 68.19,
+     "end": 68.35
+    },
+    {
+     "word": "coisa",
+     "start": 68.35,
+     "end": 68.59
+    },
+    {
+     "word": "no",
+     "start": 68.59,
+     "end": 68.69
+    },
+    {
+     "word": "meio",
+     "start": 68.69,
+     "end": 68.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.73,
+   "end": 69.25,
+   "text": "do caminho que vai",
+   "words": [
+    {
+     "word": "do",
+     "start": 68.73,
+     "end": 68.81
+    },
+    {
+     "word": "caminho",
+     "start": 68.81,
+     "end": 69.07
+    },
+    {
+     "word": "que",
+     "start": 69.07,
+     "end": 69.19
+    },
+    {
+     "word": "vai",
+     "start": 69.19,
+     "end": 69.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.29,
+   "end": 70.04,
+   "text": "me impedir de ir",
+   "words": [
+    {
+     "word": "me",
+     "start": 69.29,
+     "end": 69.43
+    },
+    {
+     "word": "impedir",
+     "start": 69.43,
+     "end": 69.91
+    },
+    {
+     "word": "de",
+     "start": 69.91,
+     "end": 69.99
+    },
+    {
+     "word": "ir",
+     "start": 69.99,
+     "end": 70.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.07,
+   "end": 70.94,
+   "text": "pra missão, mano?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 70.07,
+     "end": 70.15
+    },
+    {
+     "word": "missão,",
+     "start": 70.15,
+     "end": 70.51
+    },
+    {
+     "word": "mano?",
+     "start": 70.57,
+     "end": 70.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.49,
+   "end": 74.33,
+   "text": "Não, não me força",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 73.49,
+     "end": 73.75
+    },
+    {
+     "word": "não",
+     "start": 73.83,
+     "end": 73.97
+    },
+    {
+     "word": "me",
+     "start": 73.97,
+     "end": 74.13
+    },
+    {
+     "word": "força",
+     "start": 74.13,
+     "end": 74.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.37,
+   "end": 75.01,
+   "text": "a fazer isso",
+   "words": [
+    {
+     "word": "a",
+     "start": 74.37,
+     "end": 74.53
+    },
+    {
+     "word": "fazer",
+     "start": 74.53,
+     "end": 74.73
+    },
+    {
+     "word": "isso",
+     "start": 74.73,
+     "end": 75.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.05,
+   "end": 75.69,
+   "text": "caralho, pescou",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 75.05,
+     "end": 75.33
+    },
+    {
+     "word": "pescou",
+     "start": 75.41,
+     "end": 75.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.73,
+   "end": 76.33,
+   "text": "muito",
+   "words": [
+    {
+     "word": "muito",
+     "start": 75.73,
+     "end": 76.33
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
