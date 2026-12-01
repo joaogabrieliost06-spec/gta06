@@ -1,0 +1,471 @@
+{
+ "segments": [
+  {
+   "start": 0.46,
+   "end": 0.98,
+   "text": "Meu Deus, achei",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 0.46,
+     "end": 0.7
+    },
+    {
+     "word": "Deus,",
+     "start": 0.7,
+     "end": 0.8
+    },
+    {
+     "word": "achei",
+     "start": 0.88,
+     "end": 0.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.02,
+   "end": 2.08,
+   "text": "uma loja nova, chat",
+   "words": [
+    {
+     "word": "uma",
+     "start": 1.02,
+     "end": 1.14
+    },
+    {
+     "word": "loja",
+     "start": 1.14,
+     "end": 1.38
+    },
+    {
+     "word": "nova,",
+     "start": 1.38,
+     "end": 1.64
+    },
+    {
+     "word": "chat",
+     "start": 1.7,
+     "end": 2.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.12,
+   "end": 3.39,
+   "text": "agora que eu vou brilhar, mano",
+   "words": [
+    {
+     "word": "agora",
+     "start": 2.12,
+     "end": 2.32
+    },
+    {
+     "word": "que",
+     "start": 2.32,
+     "end": 2.46
+    },
+    {
+     "word": "eu",
+     "start": 2.46,
+     "end": 2.52
+    },
+    {
+     "word": "vou",
+     "start": 2.52,
+     "end": 2.6
+    },
+    {
+     "word": "brilhar,",
+     "start": 2.6,
+     "end": 2.92
+    },
+    {
+     "word": "mano",
+     "start": 2.98,
+     "end": 3.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.8,
+   "end": 16.6,
+   "text": "Cobra levou",
+   "words": [
+    {
+     "word": "Cobra",
+     "start": 15.8,
+     "end": 16.38
+    },
+    {
+     "word": "levou",
+     "start": 16.38,
+     "end": 16.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.64,
+   "end": 17.27,
+   "text": "rasteira, como é",
+   "words": [
+    {
+     "word": "rasteira,",
+     "start": 16.64,
+     "end": 17.02
+    },
+    {
+     "word": "como",
+     "start": 17.08,
+     "end": 17.22
+    },
+    {
+     "word": "é",
+     "start": 17.22,
+     "end": 17.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.3,
+   "end": 17.94,
+   "text": "que uma cobra leva",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.3,
+     "end": 17.34
+    },
+    {
+     "word": "uma",
+     "start": 17.34,
+     "end": 17.46
+    },
+    {
+     "word": "cobra",
+     "start": 17.46,
+     "end": 17.76
+    },
+    {
+     "word": "leva",
+     "start": 17.76,
+     "end": 17.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.98,
+   "end": 18.97,
+   "text": "rasteira, mano?",
+   "words": [
+    {
+     "word": "rasteira,",
+     "start": 17.98,
+     "end": 18.56
+    },
+    {
+     "word": "mano?",
+     "start": 18.6,
+     "end": 18.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.35,
+   "end": 19.89,
+   "text": "Cabe de música",
+   "words": [
+    {
+     "word": "Cabe",
+     "start": 19.35,
+     "end": 19.55
+    },
+    {
+     "word": "de",
+     "start": 19.55,
+     "end": 19.69
+    },
+    {
+     "word": "música",
+     "start": 19.69,
+     "end": 19.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.93,
+   "end": 21.0,
+   "text": "é essa, velho Mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 19.93,
+     "end": 20.19
+    },
+    {
+     "word": "essa,",
+     "start": 20.19,
+     "end": 20.27
+    },
+    {
+     "word": "velho",
+     "start": 20.33,
+     "end": 20.55
+    },
+    {
+     "word": "Mano",
+     "start": 20.55,
+     "end": 21.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.61,
+   "end": 29.21,
+   "text": "eu já vim nessa loja, cara, eu já",
+   "words": [
+    {
+     "word": "eu",
+     "start": 27.61,
+     "end": 27.63
+    },
+    {
+     "word": "já",
+     "start": 27.63,
+     "end": 27.69
+    },
+    {
+     "word": "vim",
+     "start": 27.69,
+     "end": 27.85
+    },
+    {
+     "word": "nessa",
+     "start": 27.85,
+     "end": 28.03
+    },
+    {
+     "word": "loja,",
+     "start": 28.03,
+     "end": 28.51
+    },
+    {
+     "word": "cara,",
+     "start": 28.65,
+     "end": 28.87
+    },
+    {
+     "word": "eu",
+     "start": 28.99,
+     "end": 29.13
+    },
+    {
+     "word": "já",
+     "start": 29.13,
+     "end": 29.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.25,
+   "end": 30.94,
+   "text": "tenho todas as roupas do jogo",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 29.25,
+     "end": 29.43
+    },
+    {
+     "word": "todas",
+     "start": 29.43,
+     "end": 29.73
+    },
+    {
+     "word": "as",
+     "start": 29.73,
+     "end": 29.93
+    },
+    {
+     "word": "roupas",
+     "start": 29.93,
+     "end": 30.17
+    },
+    {
+     "word": "do",
+     "start": 30.17,
+     "end": 30.27
+    },
+    {
+     "word": "jogo",
+     "start": 30.27,
+     "end": 30.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.04,
+   "end": 50.54,
+   "text": "Preciso, preciso",
+   "words": [
+    {
+     "word": "Preciso,",
+     "start": 50.04,
+     "end": 50.36
+    },
+    {
+     "word": "preciso",
+     "start": 50.42,
+     "end": 50.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.58,
+   "end": 51.06,
+   "text": "de uma personal",
+   "words": [
+    {
+     "word": "de",
+     "start": 50.58,
+     "end": 50.68
+    },
+    {
+     "word": "uma",
+     "start": 50.68,
+     "end": 50.78
+    },
+    {
+     "word": "personal",
+     "start": 50.78,
+     "end": 51.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.1,
+   "end": 52.01,
+   "text": "stylist",
+   "words": [
+    {
+     "word": "stylist",
+     "start": 51.1,
+     "end": 52.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.3,
+   "end": 70.34,
+   "text": "Nossa, que acabou",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 69.3,
+     "end": 69.62
+    },
+    {
+     "word": "que",
+     "start": 69.74,
+     "end": 69.92
+    },
+    {
+     "word": "acabou",
+     "start": 69.92,
+     "end": 70.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.38,
+   "end": 70.98,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 70.38,
+     "end": 70.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.44,
+   "end": 72.0,
+   "text": "Caralho, o Ed",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 71.44,
+     "end": 71.76
+    },
+    {
+     "word": "o",
+     "start": 71.82,
+     "end": 71.92
+    },
+    {
+     "word": "Ed",
+     "start": 71.92,
+     "end": 72.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.04,
+   "end": 72.73,
+   "text": "Banana!",
+   "words": [
+    {
+     "word": "Banana!",
+     "start": 72.04,
+     "end": 72.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.63,
+   "end": 77.84,
+   "text": "Virei o Ed Banana!",
+   "words": [
+    {
+     "word": "Virei",
+     "start": 76.63,
+     "end": 76.95
+    },
+    {
+     "word": "o",
+     "start": 76.95,
+     "end": 77.05
+    },
+    {
+     "word": "Ed",
+     "start": 77.05,
+     "end": 77.17
+    },
+    {
+     "word": "Banana!",
+     "start": 77.17,
+     "end": 77.84
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

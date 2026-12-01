@@ -1,0 +1,765 @@
+{
+ "segments": [
+  {
+   "start": 5.37,
+   "end": 6.37,
+   "text": "Caralho, que fera",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 5.37,
+     "end": 5.69
+    },
+    {
+     "word": "que",
+     "start": 5.75,
+     "end": 5.89
+    },
+    {
+     "word": "fera",
+     "start": 5.89,
+     "end": 6.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.41,
+   "end": 7.24,
+   "text": "hein, demais",
+   "words": [
+    {
+     "word": "hein,",
+     "start": 6.41,
+     "end": 6.57
+    },
+    {
+     "word": "demais",
+     "start": 6.57,
+     "end": 7.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.11,
+   "end": 9.77,
+   "text": "Cara, às vezes a gente tem",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 9.11,
+     "end": 9.43
+    },
+    {
+     "word": "às",
+     "start": 9.51,
+     "end": 9.56
+    },
+    {
+     "word": "vezes",
+     "start": 9.56,
+     "end": 9.61
+    },
+    {
+     "word": "a",
+     "start": 9.61,
+     "end": 9.66
+    },
+    {
+     "word": "gente",
+     "start": 9.66,
+     "end": 9.71
+    },
+    {
+     "word": "tem",
+     "start": 9.71,
+     "end": 9.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.81,
+   "end": 10.75,
+   "text": "que colar no brechó",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.81,
+     "end": 9.91
+    },
+    {
+     "word": "colar",
+     "start": 9.91,
+     "end": 10.07
+    },
+    {
+     "word": "no",
+     "start": 10.07,
+     "end": 10.19
+    },
+    {
+     "word": "brechó",
+     "start": 10.19,
+     "end": 10.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.79,
+   "end": 11.39,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 10.79,
+     "end": 11.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.61,
+   "end": 12.33,
+   "text": "Às vezes é",
+   "words": [
+    {
+     "word": "Às",
+     "start": 11.61,
+     "end": 12.17
+    },
+    {
+     "word": "vezes",
+     "start": 12.17,
+     "end": 12.27
+    },
+    {
+     "word": "é",
+     "start": 12.27,
+     "end": 12.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.37,
+   "end": 12.95,
+   "text": "no brechó que",
+   "words": [
+    {
+     "word": "no",
+     "start": 12.37,
+     "end": 12.47
+    },
+    {
+     "word": "brechó",
+     "start": 12.47,
+     "end": 12.87
+    },
+    {
+     "word": "que",
+     "start": 12.87,
+     "end": 12.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.99,
+   "end": 13.47,
+   "text": "a gente vai achar",
+   "words": [
+    {
+     "word": "a",
+     "start": 12.99,
+     "end": 13.07
+    },
+    {
+     "word": "gente",
+     "start": 13.07,
+     "end": 13.12
+    },
+    {
+     "word": "vai",
+     "start": 13.12,
+     "end": 13.25
+    },
+    {
+     "word": "achar",
+     "start": 13.25,
+     "end": 13.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.51,
+   "end": 14.6,
+   "text": "O que a gente precisa",
+   "words": [
+    {
+     "word": "O",
+     "start": 13.51,
+     "end": 13.57
+    },
+    {
+     "word": "que",
+     "start": 13.57,
+     "end": 13.65
+    },
+    {
+     "word": "a",
+     "start": 13.65,
+     "end": 13.73
+    },
+    {
+     "word": "gente",
+     "start": 13.73,
+     "end": 13.81
+    },
+    {
+     "word": "precisa",
+     "start": 13.81,
+     "end": 14.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.47,
+   "end": 19.22,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 18.47,
+     "end": 18.57
+    },
+    {
+     "word": "ligado?",
+     "start": 18.57,
+     "end": 19.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.37,
+   "end": 20.35,
+   "text": "Às vezes a gente fica tentando",
+   "words": [
+    {
+     "word": "Às",
+     "start": 19.37,
+     "end": 19.57
+    },
+    {
+     "word": "vezes",
+     "start": 19.57,
+     "end": 19.62
+    },
+    {
+     "word": "a",
+     "start": 19.62,
+     "end": 19.67
+    },
+    {
+     "word": "gente",
+     "start": 19.67,
+     "end": 19.81
+    },
+    {
+     "word": "fica",
+     "start": 19.81,
+     "end": 19.99
+    },
+    {
+     "word": "tentando",
+     "start": 19.99,
+     "end": 20.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.39,
+   "end": 21.31,
+   "text": "em loja cara Louis",
+   "words": [
+    {
+     "word": "em",
+     "start": 20.39,
+     "end": 20.49
+    },
+    {
+     "word": "loja",
+     "start": 20.49,
+     "end": 20.79
+    },
+    {
+     "word": "cara",
+     "start": 20.79,
+     "end": 21.09
+    },
+    {
+     "word": "Louis",
+     "start": 21.09,
+     "end": 21.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.35,
+   "end": 22.48,
+   "text": "Vuitton, Gucci",
+   "words": [
+    {
+     "word": "Vuitton,",
+     "start": 21.35,
+     "end": 21.77
+    },
+    {
+     "word": "Gucci",
+     "start": 21.95,
+     "end": 22.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.79,
+   "end": 23.61,
+   "text": "mas tudo que a gente Precisa",
+   "words": [
+    {
+     "word": "mas",
+     "start": 22.79,
+     "end": 22.87
+    },
+    {
+     "word": "tudo",
+     "start": 22.87,
+     "end": 23.05
+    },
+    {
+     "word": "que",
+     "start": 23.05,
+     "end": 23.13
+    },
+    {
+     "word": "a",
+     "start": 23.13,
+     "end": 23.23
+    },
+    {
+     "word": "gente",
+     "start": 23.23,
+     "end": 23.31
+    },
+    {
+     "word": "Precisa",
+     "start": 23.31,
+     "end": 23.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.65,
+   "end": 24.71,
+   "text": "é colar num brechózinho",
+   "words": [
+    {
+     "word": "é",
+     "start": 23.65,
+     "end": 23.75
+    },
+    {
+     "word": "colar",
+     "start": 23.75,
+     "end": 23.99
+    },
+    {
+     "word": "num",
+     "start": 23.99,
+     "end": 24.09
+    },
+    {
+     "word": "brechózinho",
+     "start": 24.09,
+     "end": 24.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.75,
+   "end": 25.35,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 24.75,
+     "end": 25.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.24,
+   "end": 43.84,
+   "text": "Já dizia",
+   "words": [
+    {
+     "word": "Já",
+     "start": 43.24,
+     "end": 43.56
+    },
+    {
+     "word": "dizia",
+     "start": 43.56,
+     "end": 43.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.88,
+   "end": 44.46,
+   "text": "o Macklemore",
+   "words": [
+    {
+     "word": "o",
+     "start": 43.88,
+     "end": 43.975
+    },
+    {
+     "word": "Macklemore",
+     "start": 43.975,
+     "end": 44.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.5,
+   "end": 45.63,
+   "text": "É, mano",
+   "words": [
+    {
+     "word": "É,",
+     "start": 44.5,
+     "end": 44.86
+    },
+    {
+     "word": "mano",
+     "start": 45.06,
+     "end": 45.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.44,
+   "end": 47.69,
+   "text": "Thrift Shop Cara",
+   "words": [
+    {
+     "word": "Thrift",
+     "start": 46.44,
+     "end": 46.68
+    },
+    {
+     "word": "Shop",
+     "start": 46.68,
+     "end": 47.02
+    },
+    {
+     "word": "Cara",
+     "start": 47.02,
+     "end": 47.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.67,
+   "end": 51.19,
+   "text": "esqueci, eu sabia",
+   "words": [
+    {
+     "word": "esqueci,",
+     "start": 50.67,
+     "end": 51.01
+    },
+    {
+     "word": "eu",
+     "start": 51.05,
+     "end": 51.1
+    },
+    {
+     "word": "sabia",
+     "start": 51.1,
+     "end": 51.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.23,
+   "end": 51.87,
+   "text": "a letra dessa música",
+   "words": [
+    {
+     "word": "a",
+     "start": 51.23,
+     "end": 51.33
+    },
+    {
+     "word": "letra",
+     "start": 51.33,
+     "end": 51.51
+    },
+    {
+     "word": "dessa",
+     "start": 51.51,
+     "end": 51.65
+    },
+    {
+     "word": "música",
+     "start": 51.65,
+     "end": 51.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.91,
+   "end": 53.2,
+   "text": "inteira, mano Eu",
+   "words": [
+    {
+     "word": "inteira,",
+     "start": 51.91,
+     "end": 52.25
+    },
+    {
+     "word": "mano",
+     "start": 52.27,
+     "end": 52.47
+    },
+    {
+     "word": "Eu",
+     "start": 52.47,
+     "end": 53.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.4,
+   "end": 56.2,
+   "text": "esqueci até o ritmo",
+   "words": [
+    {
+     "word": "esqueci",
+     "start": 55.4,
+     "end": 55.7
+    },
+    {
+     "word": "até",
+     "start": 55.7,
+     "end": 55.82
+    },
+    {
+     "word": "o",
+     "start": 55.82,
+     "end": 55.94
+    },
+    {
+     "word": "ritmo",
+     "start": 55.94,
+     "end": 56.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.24,
+   "end": 56.84,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 56.24,
+     "end": 56.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.69,
+   "end": 64.45,
+   "text": "Aí, cara",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 63.69,
+     "end": 64.01
+    },
+    {
+     "word": "cara",
+     "start": 64.21,
+     "end": 64.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.49,
+   "end": 66.42,
+   "text": "tô falando, mano Tô",
+   "words": [
+    {
+     "word": "tô",
+     "start": 64.49,
+     "end": 64.57
+    },
+    {
+     "word": "falando,",
+     "start": 64.57,
+     "end": 65.07
+    },
+    {
+     "word": "mano",
+     "start": 65.21,
+     "end": 65.61
+    },
+    {
+     "word": "Tô",
+     "start": 65.61,
+     "end": 66.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.25,
+   "end": 71.03,
+   "text": "falando, é isso",
+   "words": [
+    {
+     "word": "falando,",
+     "start": 70.25,
+     "end": 70.67
+    },
+    {
+     "word": "é",
+     "start": 70.87,
+     "end": 70.97
+    },
+    {
+     "word": "isso",
+     "start": 70.97,
+     "end": 71.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.07,
+   "end": 71.87,
+   "text": "que a gente precisa",
+   "words": [
+    {
+     "word": "que",
+     "start": 71.07,
+     "end": 71.15
+    },
+    {
+     "word": "a",
+     "start": 71.15,
+     "end": 71.23
+    },
+    {
+     "word": "gente",
+     "start": 71.23,
+     "end": 71.29
+    },
+    {
+     "word": "precisa",
+     "start": 71.29,
+     "end": 71.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.91,
+   "end": 72.74,
+   "text": "Essa",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 71.91,
+     "end": 72.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.58,
+   "end": 81.21,
+   "text": "eu nunca fui, vou",
+   "words": [
+    {
+     "word": "eu",
+     "start": 80.58,
+     "end": 80.68
+    },
+    {
+     "word": "nunca",
+     "start": 80.68,
+     "end": 80.86
+    },
+    {
+     "word": "fui,",
+     "start": 80.86,
+     "end": 81.08
+    },
+    {
+     "word": "vou",
+     "start": 81.16,
+     "end": 81.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.2,
+   "end": 82.23,
+   "text": "comprar todas, mano",
+   "words": [
+    {
+     "word": "comprar",
+     "start": 81.2,
+     "end": 81.46
+    },
+    {
+     "word": "todas,",
+     "start": 81.46,
+     "end": 81.78
+    },
+    {
+     "word": "mano",
+     "start": 81.84,
+     "end": 82.23
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
