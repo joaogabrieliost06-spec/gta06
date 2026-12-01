@@ -1,0 +1,45 @@
+{
+ "segments": [
+  {
+   "start": 32.22,
+   "end": 33.43,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 32.22,
+     "end": 33.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.64,
+   "end": 36.83,
+   "text": "cara perdeu o dedo",
+   "words": [
+    {
+     "word": "cara",
+     "start": 34.64,
+     "end": 35.6
+    },
+    {
+     "word": "perdeu",
+     "start": 35.6,
+     "end": 36.02
+    },
+    {
+     "word": "o",
+     "start": 36.02,
+     "end": 36.1
+    },
+    {
+     "word": "dedo",
+     "start": 36.1,
+     "end": 36.83
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

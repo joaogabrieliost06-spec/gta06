@@ -1,0 +1,401 @@
+{
+ "segments": [
+  {
+   "start": 0.59,
+   "end": 1.15,
+   "text": "Ah, quando ele",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 0.59,
+     "end": 0.87
+    },
+    {
+     "word": "quando",
+     "start": 0.91,
+     "end": 1.09
+    },
+    {
+     "word": "ele",
+     "start": 1.09,
+     "end": 1.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.19,
+   "end": 1.79,
+   "text": "segura assim, ele",
+   "words": [
+    {
+     "word": "segura",
+     "start": 1.19,
+     "end": 1.43
+    },
+    {
+     "word": "assim,",
+     "start": 1.43,
+     "end": 1.67
+    },
+    {
+     "word": "ele",
+     "start": 1.73,
+     "end": 1.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.83,
+   "end": 2.29,
+   "text": "entra no piloto",
+   "words": [
+    {
+     "word": "entra",
+     "start": 1.83,
+     "end": 1.95
+    },
+    {
+     "word": "no",
+     "start": 1.95,
+     "end": 2.09
+    },
+    {
+     "word": "piloto",
+     "start": 2.09,
+     "end": 2.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.33,
+   "end": 3.26,
+   "text": "automático",
+   "words": [
+    {
+     "word": "automático",
+     "start": 2.33,
+     "end": 3.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.25,
+   "end": 12.79,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 12.25,
+     "end": 12.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.83,
+   "end": 14.62,
+   "text": "o bicho já tá gigante eles",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.83,
+     "end": 12.89
+    },
+    {
+     "word": "bicho",
+     "start": 12.89,
+     "end": 12.99
+    },
+    {
+     "word": "já",
+     "start": 12.99,
+     "end": 13.15
+    },
+    {
+     "word": "tá",
+     "start": 13.15,
+     "end": 13.23
+    },
+    {
+     "word": "gigante",
+     "start": 13.23,
+     "end": 13.83
+    },
+    {
+     "word": "eles",
+     "start": 14.11,
+     "end": 14.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.35,
+   "end": 17.16,
+   "text": "Que",
+   "words": [
+    {
+     "word": "Que",
+     "start": 16.35,
+     "end": 17.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.69,
+   "end": 24.35,
+   "text": "isso, Jason?",
+   "words": [
+    {
+     "word": "isso,",
+     "start": 23.69,
+     "end": 23.89
+    },
+    {
+     "word": "Jason?",
+     "start": 23.99,
+     "end": 24.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.39,
+   "end": 25.19,
+   "text": "Mano, o Jason fez",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 24.39,
+     "end": 24.59
+    },
+    {
+     "word": "o",
+     "start": 24.63,
+     "end": 24.69
+    },
+    {
+     "word": "Jason",
+     "start": 24.69,
+     "end": 24.83
+    },
+    {
+     "word": "fez",
+     "start": 24.83,
+     "end": 25.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.23,
+   "end": 26.93,
+   "text": "um drift sozinho",
+   "words": [
+    {
+     "word": "um",
+     "start": 25.23,
+     "end": 25.53
+    },
+    {
+     "word": "drift",
+     "start": 25.61,
+     "end": 26.37
+    },
+    {
+     "word": "sozinho",
+     "start": 26.37,
+     "end": 26.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.97,
+   "end": 27.9,
+   "text": "Quando você tá",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 26.97,
+     "end": 27.75
+    },
+    {
+     "word": "você",
+     "start": 27.75,
+     "end": 27.85
+    },
+    {
+     "word": "tá",
+     "start": 27.85,
+     "end": 27.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.91,
+   "end": 28.75,
+   "text": "com câmera no bicho",
+   "words": [
+    {
+     "word": "com",
+     "start": 27.91,
+     "end": 28.07
+    },
+    {
+     "word": "câmera",
+     "start": 28.07,
+     "end": 28.33
+    },
+    {
+     "word": "no",
+     "start": 28.33,
+     "end": 28.49
+    },
+    {
+     "word": "bicho",
+     "start": 28.49,
+     "end": 28.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.79,
+   "end": 29.27,
+   "text": "ele entra em piloto",
+   "words": [
+    {
+     "word": "ele",
+     "start": 28.79,
+     "end": 28.83
+    },
+    {
+     "word": "entra",
+     "start": 28.83,
+     "end": 28.97
+    },
+    {
+     "word": "em",
+     "start": 28.97,
+     "end": 29.03
+    },
+    {
+     "word": "piloto",
+     "start": 29.03,
+     "end": 29.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.31,
+   "end": 29.95,
+   "text": "automático",
+   "words": [
+    {
+     "word": "automático",
+     "start": 29.31,
+     "end": 29.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.99,
+   "end": 30.94,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 29.99,
+     "end": 30.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.63,
+   "end": 37.47,
+   "text": "o bicho tá giga",
+   "words": [
+    {
+     "word": "o",
+     "start": 36.63,
+     "end": 36.71
+    },
+    {
+     "word": "bicho",
+     "start": 36.71,
+     "end": 36.85
+    },
+    {
+     "word": "tá",
+     "start": 36.85,
+     "end": 37.01
+    },
+    {
+     "word": "giga",
+     "start": 37.01,
+     "end": 37.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.51,
+   "end": 38.11,
+   "text": "já",
+   "words": [
+    {
+     "word": "já",
+     "start": 37.51,
+     "end": 38.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.29,
+   "end": 41.42,
+   "text": "outro",
+   "words": [
+    {
+     "word": "outro",
+     "start": 39.29,
+     "end": 41.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.77,
+   "end": 42.82,
+   "text": "dedo pra ele",
+   "words": [
+    {
+     "word": "dedo",
+     "start": 41.77,
+     "end": 42.05
+    },
+    {
+     "word": "pra",
+     "start": 42.05,
+     "end": 42.27
+    },
+    {
+     "word": "ele",
+     "start": 42.27,
+     "end": 42.82
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
