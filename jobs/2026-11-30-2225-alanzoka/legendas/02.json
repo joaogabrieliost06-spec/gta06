@@ -1,0 +1,901 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.01,
+   "text": "Muito ruim, velho",
+   "words": [
+    {
+     "word": "Muito",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "ruim,",
+     "start": 0.22,
+     "end": 0.44
+    },
+    {
+     "word": "velho",
+     "start": 0.52,
+     "end": 1.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.23,
+   "end": 2.17,
+   "text": "a moral, velho",
+   "words": [
+    {
+     "word": "a",
+     "start": 1.23,
+     "end": 1.35
+    },
+    {
+     "word": "moral,",
+     "start": 1.35,
+     "end": 1.65
+    },
+    {
+     "word": "velho",
+     "start": 1.79,
+     "end": 2.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.21,
+   "end": 2.75,
+   "text": "por isso que",
+   "words": [
+    {
+     "word": "por",
+     "start": 2.21,
+     "end": 2.57
+    },
+    {
+     "word": "isso",
+     "start": 2.57,
+     "end": 2.65
+    },
+    {
+     "word": "que",
+     "start": 2.65,
+     "end": 2.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.79,
+   "end": 3.47,
+   "text": "o David Spokes jogou",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.79,
+     "end": 2.83
+    },
+    {
+     "word": "David",
+     "start": 2.83,
+     "end": 2.93
+    },
+    {
+     "word": "Spokes",
+     "start": 3.09,
+     "end": 3.29
+    },
+    {
+     "word": "jogou",
+     "start": 3.29,
+     "end": 3.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.51,
+   "end": 4.37,
+   "text": "uma merda, velho",
+   "words": [
+    {
+     "word": "uma",
+     "start": 3.51,
+     "end": 3.61
+    },
+    {
+     "word": "merda,",
+     "start": 3.61,
+     "end": 4.01
+    },
+    {
+     "word": "velho",
+     "start": 4.11,
+     "end": 4.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.41,
+   "end": 5.16,
+   "text": "por isso",
+   "words": [
+    {
+     "word": "por",
+     "start": 4.41,
+     "end": 4.65
+    },
+    {
+     "word": "isso",
+     "start": 4.65,
+     "end": 5.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.14,
+   "end": 7.76,
+   "text": "concordo, Atropelei",
+   "words": [
+    {
+     "word": "concordo,",
+     "start": 6.14,
+     "end": 6.74
+    },
+    {
+     "word": "Atropelei",
+     "start": 7.16,
+     "end": 7.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.8,
+   "end": 8.34,
+   "text": "o que, velho?",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.8,
+     "end": 7.94
+    },
+    {
+     "word": "que,",
+     "start": 7.94,
+     "end": 8.06
+    },
+    {
+     "word": "velho?",
+     "start": 8.2,
+     "end": 8.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.38,
+   "end": 9.43,
+   "text": "Atropelei um coelho?",
+   "words": [
+    {
+     "word": "Atropelei",
+     "start": 8.38,
+     "end": 8.6
+    },
+    {
+     "word": "um",
+     "start": 8.6,
+     "end": 8.7
+    },
+    {
+     "word": "coelho?",
+     "start": 8.7,
+     "end": 9.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.23,
+   "end": 13.3,
+   "text": "Coelho, mano Caralho",
+   "words": [
+    {
+     "word": "Coelho,",
+     "start": 12.23,
+     "end": 12.55
+    },
+    {
+     "word": "mano",
+     "start": 12.61,
+     "end": 12.69
+    },
+    {
+     "word": "Caralho",
+     "start": 12.69,
+     "end": 13.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.66,
+   "end": 29.69,
+   "text": "só quero um tatuete",
+   "words": [
+    {
+     "word": "só",
+     "start": 28.66,
+     "end": 28.74
+    },
+    {
+     "word": "quero",
+     "start": 28.74,
+     "end": 28.92
+    },
+    {
+     "word": "um",
+     "start": 28.92,
+     "end": 29.04
+    },
+    {
+     "word": "tatuete",
+     "start": 29.04,
+     "end": 29.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.12,
+   "end": 31.97,
+   "text": "tatuete",
+   "words": [
+    {
+     "word": "tatuete",
+     "start": 31.12,
+     "end": 31.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.44,
+   "end": 37.11,
+   "text": "tatuete",
+   "words": [
+    {
+     "word": "tatuete",
+     "start": 36.44,
+     "end": 37.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.94,
+   "end": 39.96,
+   "text": "achei dois, mas eu",
+   "words": [
+    {
+     "word": "achei",
+     "start": 38.94,
+     "end": 39.16
+    },
+    {
+     "word": "dois,",
+     "start": 39.16,
+     "end": 39.56
+    },
+    {
+     "word": "mas",
+     "start": 39.74,
+     "end": 39.88
+    },
+    {
+     "word": "eu",
+     "start": 39.88,
+     "end": 39.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.0,
+   "end": 41.78,
+   "text": "tava com a arma erradica, arma",
+   "words": [
+    {
+     "word": "tava",
+     "start": 40.0,
+     "end": 40.12
+    },
+    {
+     "word": "com",
+     "start": 40.12,
+     "end": 40.3
+    },
+    {
+     "word": "a",
+     "start": 40.3,
+     "end": 40.35
+    },
+    {
+     "word": "arma",
+     "start": 40.35,
+     "end": 40.46
+    },
+    {
+     "word": "erradica,",
+     "start": 40.46,
+     "end": 41.18
+    },
+    {
+     "word": "arma",
+     "start": 41.48,
+     "end": 41.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.82,
+   "end": 43.13,
+   "text": "erradica",
+   "words": [
+    {
+     "word": "erradica",
+     "start": 41.82,
+     "end": 43.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.61,
+   "end": 45.09,
+   "text": "não estava com",
+   "words": [
+    {
+     "word": "não",
+     "start": 44.61,
+     "end": 44.69
+    },
+    {
+     "word": "estava",
+     "start": 44.69,
+     "end": 44.87
+    },
+    {
+     "word": "com",
+     "start": 44.87,
+     "end": 45.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.13,
+   "end": 46.32,
+   "text": "a arma correctica",
+   "words": [
+    {
+     "word": "a",
+     "start": 45.13,
+     "end": 45.17
+    },
+    {
+     "word": "arma",
+     "start": 45.17,
+     "end": 45.31
+    },
+    {
+     "word": "correctica",
+     "start": 45.31,
+     "end": 46.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.35,
+   "end": 49.38,
+   "text": "Inferno, meu, olha",
+   "words": [
+    {
+     "word": "Inferno,",
+     "start": 48.35,
+     "end": 48.67
+    },
+    {
+     "word": "meu,",
+     "start": 48.73,
+     "end": 48.85
+    },
+    {
+     "word": "olha",
+     "start": 49.26,
+     "end": 49.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.42,
+   "end": 49.92,
+   "text": "o tanto de animal",
+   "words": [
+    {
+     "word": "o",
+     "start": 49.42,
+     "end": 49.48
+    },
+    {
+     "word": "tanto",
+     "start": 49.48,
+     "end": 49.54
+    },
+    {
+     "word": "de",
+     "start": 49.54,
+     "end": 49.7
+    },
+    {
+     "word": "animal",
+     "start": 49.7,
+     "end": 49.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.96,
+   "end": 51.04,
+   "text": "que tem aqui, ó, tem uma tartaruga",
+   "words": [
+    {
+     "word": "que",
+     "start": 49.96,
+     "end": 50.12
+    },
+    {
+     "word": "tem",
+     "start": 50.12,
+     "end": 50.2
+    },
+    {
+     "word": "aqui,",
+     "start": 50.2,
+     "end": 50.34
+    },
+    {
+     "word": "ó,",
+     "start": 50.4,
+     "end": 50.45
+    },
+    {
+     "word": "tem",
+     "start": 50.45,
+     "end": 50.5
+    },
+    {
+     "word": "uma",
+     "start": 50.5,
+     "end": 50.64
+    },
+    {
+     "word": "tartaruga",
+     "start": 50.64,
+     "end": 51.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.08,
+   "end": 51.74,
+   "text": "que nunca rastrei",
+   "words": [
+    {
+     "word": "que",
+     "start": 51.08,
+     "end": 51.2
+    },
+    {
+     "word": "nunca",
+     "start": 51.2,
+     "end": 51.34
+    },
+    {
+     "word": "rastrei",
+     "start": 51.34,
+     "end": 51.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.78,
+   "end": 52.65,
+   "text": "aqui, mano",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 51.78,
+     "end": 52.06
+    },
+    {
+     "word": "mano",
+     "start": 52.2,
+     "end": 52.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.17,
+   "end": 61.84,
+   "text": "Meu Deus, o chat",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 61.17,
+     "end": 61.49
+    },
+    {
+     "word": "Deus,",
+     "start": 61.49,
+     "end": 61.63
+    },
+    {
+     "word": "o",
+     "start": 61.73,
+     "end": 61.79
+    },
+    {
+     "word": "chat",
+     "start": 61.79,
+     "end": 61.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.83,
+   "end": 62.77,
+   "text": "chama um easter egg",
+   "words": [
+    {
+     "word": "chama",
+     "start": 61.83,
+     "end": 62.09
+    },
+    {
+     "word": "um",
+     "start": 62.09,
+     "end": 62.17
+    },
+    {
+     "word": "easter",
+     "start": 62.17,
+     "end": 62.49
+    },
+    {
+     "word": "egg",
+     "start": 62.49,
+     "end": 62.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.81,
+   "end": 63.41,
+   "text": "meu Deus",
+   "words": [
+    {
+     "word": "meu",
+     "start": 62.81,
+     "end": 62.91
+    },
+    {
+     "word": "Deus",
+     "start": 62.91,
+     "end": 63.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.74,
+   "end": 64.36,
+   "text": "meu Deus, achamos",
+   "words": [
+    {
+     "word": "meu",
+     "start": 63.74,
+     "end": 63.94
+    },
+    {
+     "word": "Deus,",
+     "start": 63.94,
+     "end": 64.1
+    },
+    {
+     "word": "achamos",
+     "start": 64.16,
+     "end": 64.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.4,
+   "end": 65.43,
+   "text": "easter egg, velho",
+   "words": [
+    {
+     "word": "easter",
+     "start": 64.4,
+     "end": 64.66
+    },
+    {
+     "word": "egg,",
+     "start": 64.66,
+     "end": 64.82
+    },
+    {
+     "word": "velho",
+     "start": 64.94,
+     "end": 65.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.76,
+   "end": 69.24,
+   "text": "Achamos o easter egg",
+   "words": [
+    {
+     "word": "Achamos",
+     "start": 66.76,
+     "end": 67.82
+    },
+    {
+     "word": "o",
+     "start": 67.82,
+     "end": 68.3
+    },
+    {
+     "word": "easter",
+     "start": 68.3,
+     "end": 68.76
+    },
+    {
+     "word": "egg",
+     "start": 68.76,
+     "end": 69.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.28,
+   "end": 70.25,
+   "text": "Da",
+   "words": [
+    {
+     "word": "Da",
+     "start": 69.28,
+     "end": 70.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.33,
+   "end": 73.59,
+   "text": "panela Da panela",
+   "words": [
+    {
+     "word": "panela",
+     "start": 71.33,
+     "end": 72.61
+    },
+    {
+     "word": "Da",
+     "start": 72.61,
+     "end": 72.95
+    },
+    {
+     "word": "panela",
+     "start": 72.95,
+     "end": 73.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.63,
+   "end": 74.8,
+   "text": "na floresta",
+   "words": [
+    {
+     "word": "na",
+     "start": 73.63,
+     "end": 73.81
+    },
+    {
+     "word": "floresta",
+     "start": 73.81,
+     "end": 74.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.66,
+   "end": 77.03,
+   "text": "Achamos o easter egg",
+   "words": [
+    {
+     "word": "Achamos",
+     "start": 75.66,
+     "end": 76.66
+    },
+    {
+     "word": "o",
+     "start": 76.66,
+     "end": 76.78
+    },
+    {
+     "word": "easter",
+     "start": 76.78,
+     "end": 76.98
+    },
+    {
+     "word": "egg",
+     "start": 76.98,
+     "end": 77.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.06,
+   "end": 77.52,
+   "text": "da panela",
+   "words": [
+    {
+     "word": "da",
+     "start": 77.06,
+     "end": 77.18
+    },
+    {
+     "word": "panela",
+     "start": 77.18,
+     "end": 77.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.56,
+   "end": 78.14,
+   "text": "na floresta",
+   "words": [
+    {
+     "word": "na",
+     "start": 77.56,
+     "end": 77.68
+    },
+    {
+     "word": "floresta",
+     "start": 77.68,
+     "end": 78.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.18,
+   "end": 79.24,
+   "text": "Meu Deus, tô até",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 78.18,
+     "end": 78.52
+    },
+    {
+     "word": "Deus,",
+     "start": 78.52,
+     "end": 79.0
+    },
+    {
+     "word": "tô",
+     "start": 79.08,
+     "end": 79.14
+    },
+    {
+     "word": "até",
+     "start": 79.14,
+     "end": 79.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.28,
+   "end": 79.95,
+   "text": "tremendo",
+   "words": [
+    {
+     "word": "tremendo",
+     "start": 79.28,
+     "end": 79.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.69,
+   "end": 84.08,
+   "text": "Absurdo isso Eu",
+   "words": [
+    {
+     "word": "Absurdo",
+     "start": 82.69,
+     "end": 83.31
+    },
+    {
+     "word": "isso",
+     "start": 83.31,
+     "end": 83.51
+    },
+    {
+     "word": "Eu",
+     "start": 83.51,
+     "end": 84.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 88.24,
+   "end": 90.01,
+   "text": "vi, eu vi, escreveu",
+   "words": [
+    {
+     "word": "vi,",
+     "start": 88.24,
+     "end": 88.74
+    },
+    {
+     "word": "eu",
+     "start": 89.02,
+     "end": 89.24
+    },
+    {
+     "word": "vi,",
+     "start": 89.24,
+     "end": 89.34
+    },
+    {
+     "word": "escreveu",
+     "start": 89.4,
+     "end": 90.01
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
