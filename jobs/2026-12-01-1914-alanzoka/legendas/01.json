@@ -1,0 +1,864 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.16,
+   "text": "Tem que perder um pouco essa bomba",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "que",
+     "start": 0.14,
+     "end": 0.22
+    },
+    {
+     "word": "perder",
+     "start": 0.22,
+     "end": 0.38
+    },
+    {
+     "word": "um",
+     "start": 0.38,
+     "end": 0.5
+    },
+    {
+     "word": "pouco",
+     "start": 0.5,
+     "end": 0.64
+    },
+    {
+     "word": "essa",
+     "start": 0.64,
+     "end": 0.78
+    },
+    {
+     "word": "bomba",
+     "start": 0.78,
+     "end": 1.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.2,
+   "end": 2.34,
+   "text": "mano, precisa comer muito donut, velho",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 1.2,
+     "end": 1.26
+    },
+    {
+     "word": "precisa",
+     "start": 1.32,
+     "end": 1.4
+    },
+    {
+     "word": "comer",
+     "start": 1.4,
+     "end": 1.6
+    },
+    {
+     "word": "muito",
+     "start": 1.6,
+     "end": 1.82
+    },
+    {
+     "word": "donut,",
+     "start": 1.82,
+     "end": 2.06
+    },
+    {
+     "word": "velho",
+     "start": 2.18,
+     "end": 2.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.38,
+   "end": 3.31,
+   "text": "precisa achar uns donuts",
+   "words": [
+    {
+     "word": "precisa",
+     "start": 2.38,
+     "end": 2.46
+    },
+    {
+     "word": "achar",
+     "start": 2.46,
+     "end": 2.66
+    },
+    {
+     "word": "uns",
+     "start": 2.66,
+     "end": 2.8
+    },
+    {
+     "word": "donuts",
+     "start": 2.8,
+     "end": 3.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.62,
+   "end": 5.2,
+   "text": "Sarongue, o que é",
+   "words": [
+    {
+     "word": "Sarongue,",
+     "start": 4.62,
+     "end": 4.9
+    },
+    {
+     "word": "o",
+     "start": 4.94,
+     "end": 5.0
+    },
+    {
+     "word": "que",
+     "start": 5.0,
+     "end": 5.15
+    },
+    {
+     "word": "é",
+     "start": 5.15,
+     "end": 5.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.1,
+   "end": 6.09,
+   "text": "um sarongue?",
+   "words": [
+    {
+     "word": "um",
+     "start": 5.1,
+     "end": 5.2
+    },
+    {
+     "word": "sarongue?",
+     "start": 5.2,
+     "end": 6.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.38,
+   "end": 7.74,
+   "text": "Nossa, um sarongue",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 6.38,
+     "end": 6.66
+    },
+    {
+     "word": "um",
+     "start": 6.78,
+     "end": 6.88
+    },
+    {
+     "word": "sarongue",
+     "start": 6.88,
+     "end": 7.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.78,
+   "end": 8.38,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 7.78,
+     "end": 8.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.1,
+   "end": 9.62,
+   "text": "Nossa, sarongue",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 9.1,
+     "end": 9.38
+    },
+    {
+     "word": "sarongue",
+     "start": 9.38,
+     "end": 9.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.66,
+   "end": 10.77,
+   "text": "é insano, chat",
+   "words": [
+    {
+     "word": "é",
+     "start": 9.66,
+     "end": 9.78
+    },
+    {
+     "word": "insano,",
+     "start": 9.78,
+     "end": 10.12
+    },
+    {
+     "word": "chat",
+     "start": 10.22,
+     "end": 10.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.53,
+   "end": 12.17,
+   "text": "Meu Deus, eu preciso",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 11.53,
+     "end": 11.81
+    },
+    {
+     "word": "Deus,",
+     "start": 11.81,
+     "end": 11.95
+    },
+    {
+     "word": "eu",
+     "start": 12.01,
+     "end": 12.06
+    },
+    {
+     "word": "preciso",
+     "start": 12.06,
+     "end": 12.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.21,
+   "end": 13.52,
+   "text": "muito de um sarongue",
+   "words": [
+    {
+     "word": "muito",
+     "start": 12.21,
+     "end": 12.43
+    },
+    {
+     "word": "de",
+     "start": 12.43,
+     "end": 12.55
+    },
+    {
+     "word": "um",
+     "start": 12.55,
+     "end": 12.61
+    },
+    {
+     "word": "sarongue",
+     "start": 12.61,
+     "end": 13.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.69,
+   "end": 20.67,
+   "text": "Nossa, eu vou fazer",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 19.69,
+     "end": 20.19
+    },
+    {
+     "word": "eu",
+     "start": 20.33,
+     "end": 20.41
+    },
+    {
+     "word": "vou",
+     "start": 20.41,
+     "end": 20.49
+    },
+    {
+     "word": "fazer",
+     "start": 20.49,
+     "end": 20.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.71,
+   "end": 21.63,
+   "text": "um look de sarongue",
+   "words": [
+    {
+     "word": "um",
+     "start": 20.71,
+     "end": 20.81
+    },
+    {
+     "word": "look",
+     "start": 20.81,
+     "end": 20.99
+    },
+    {
+     "word": "de",
+     "start": 20.99,
+     "end": 21.13
+    },
+    {
+     "word": "sarongue",
+     "start": 21.13,
+     "end": 21.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.67,
+   "end": 22.27,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 21.67,
+     "end": 22.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.36,
+   "end": 25.4,
+   "text": "Cara, a tá com umas roupas",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 24.36,
+     "end": 24.78
+    },
+    {
+     "word": "a",
+     "start": 24.82,
+     "end": 24.9
+    },
+    {
+     "word": "tá",
+     "start": 24.9,
+     "end": 24.98
+    },
+    {
+     "word": "com",
+     "start": 24.98,
+     "end": 25.08
+    },
+    {
+     "word": "umas",
+     "start": 25.08,
+     "end": 25.2
+    },
+    {
+     "word": "roupas",
+     "start": 25.2,
+     "end": 25.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.44,
+   "end": 26.04,
+   "text": "legais, velho",
+   "words": [
+    {
+     "word": "legais,",
+     "start": 25.44,
+     "end": 25.76
+    },
+    {
+     "word": "velho",
+     "start": 25.84,
+     "end": 26.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.08,
+   "end": 26.98,
+   "text": "pra fazer Ele",
+   "words": [
+    {
+     "word": "pra",
+     "start": 26.08,
+     "end": 26.24
+    },
+    {
+     "word": "fazer",
+     "start": 26.24,
+     "end": 26.86
+    },
+    {
+     "word": "Ele",
+     "start": 26.86,
+     "end": 26.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.02,
+   "end": 28.02,
+   "text": "nem sabe o que é, lógico",
+   "words": [
+    {
+     "word": "nem",
+     "start": 27.02,
+     "end": 27.16
+    },
+    {
+     "word": "sabe",
+     "start": 27.16,
+     "end": 27.36
+    },
+    {
+     "word": "o",
+     "start": 27.36,
+     "end": 27.48
+    },
+    {
+     "word": "que",
+     "start": 27.48,
+     "end": 27.56
+    },
+    {
+     "word": "é,",
+     "start": 27.56,
+     "end": 27.76
+    },
+    {
+     "word": "lógico",
+     "start": 27.82,
+     "end": 28.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.06,
+   "end": 30.84,
+   "text": "que eu sei, é uma canga Ué",
+   "words": [
+    {
+     "word": "que",
+     "start": 28.06,
+     "end": 28.12
+    },
+    {
+     "word": "eu",
+     "start": 28.12,
+     "end": 28.2
+    },
+    {
+     "word": "sei,",
+     "start": 28.2,
+     "end": 28.34
+    },
+    {
+     "word": "é",
+     "start": 28.46,
+     "end": 28.54
+    },
+    {
+     "word": "uma",
+     "start": 28.54,
+     "end": 29.28
+    },
+    {
+     "word": "canga",
+     "start": 29.59,
+     "end": 30.05
+    },
+    {
+     "word": "Ué",
+     "start": 30.05,
+     "end": 30.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.66,
+   "end": 32.32,
+   "text": "acabei de perceber",
+   "words": [
+    {
+     "word": "acabei",
+     "start": 31.66,
+     "end": 31.9
+    },
+    {
+     "word": "de",
+     "start": 31.9,
+     "end": 32.02
+    },
+    {
+     "word": "perceber",
+     "start": 32.02,
+     "end": 32.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.36,
+   "end": 33.49,
+   "text": "o que é um sarongue",
+   "words": [
+    {
+     "word": "o",
+     "start": 32.36,
+     "end": 32.52
+    },
+    {
+     "word": "que",
+     "start": 32.52,
+     "end": 32.57
+    },
+    {
+     "word": "é",
+     "start": 32.57,
+     "end": 32.64
+    },
+    {
+     "word": "um",
+     "start": 32.64,
+     "end": 32.7
+    },
+    {
+     "word": "sarongue",
+     "start": 32.7,
+     "end": 33.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.45,
+   "end": 38.99,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 38.45,
+     "end": 38.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.03,
+   "end": 39.85,
+   "text": "eu vou montar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 39.03,
+     "end": 39.25
+    },
+    {
+     "word": "vou",
+     "start": 39.25,
+     "end": 39.41
+    },
+    {
+     "word": "montar",
+     "start": 39.41,
+     "end": 39.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.89,
+   "end": 41.64,
+   "text": "o look mais lindo",
+   "words": [
+    {
+     "word": "o",
+     "start": 39.89,
+     "end": 40.17
+    },
+    {
+     "word": "look",
+     "start": 40.17,
+     "end": 40.51
+    },
+    {
+     "word": "mais",
+     "start": 40.6,
+     "end": 41.32
+    },
+    {
+     "word": "lindo",
+     "start": 41.32,
+     "end": 41.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.68,
+   "end": 42.22,
+   "text": "do mundo Agora eu",
+   "words": [
+    {
+     "word": "do",
+     "start": 41.68,
+     "end": 41.82
+    },
+    {
+     "word": "mundo",
+     "start": 41.82,
+     "end": 41.96
+    },
+    {
+     "word": "Agora",
+     "start": 41.96,
+     "end": 42.16
+    },
+    {
+     "word": "eu",
+     "start": 42.16,
+     "end": 42.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.26,
+   "end": 42.94,
+   "text": "tô pronto, mano",
+   "words": [
+    {
+     "word": "tô",
+     "start": 42.26,
+     "end": 42.32
+    },
+    {
+     "word": "pronto,",
+     "start": 42.32,
+     "end": 42.6
+    },
+    {
+     "word": "mano",
+     "start": 42.7,
+     "end": 42.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.98,
+   "end": 43.64,
+   "text": "Agora eu tô pronto",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 42.98,
+     "end": 43.16
+    },
+    {
+     "word": "eu",
+     "start": 43.16,
+     "end": 43.28
+    },
+    {
+     "word": "tô",
+     "start": 43.28,
+     "end": 43.36
+    },
+    {
+     "word": "pronto",
+     "start": 43.36,
+     "end": 43.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.68,
+   "end": 44.28,
+   "text": "eu acho",
+   "words": [
+    {
+     "word": "eu",
+     "start": 43.68,
+     "end": 43.78
+    },
+    {
+     "word": "acho",
+     "start": 43.78,
+     "end": 44.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.16,
+   "end": 47.67,
+   "text": "Agora eu que eu",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 47.16,
+     "end": 47.38
+    },
+    {
+     "word": "eu",
+     "start": 47.38,
+     "end": 47.54
+    },
+    {
+     "word": "que",
+     "start": 47.54,
+     "end": 47.62
+    },
+    {
+     "word": "eu",
+     "start": 47.62,
+     "end": 47.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.66,
+   "end": 48.39,
+   "text": "tô pronto",
+   "words": [
+    {
+     "word": "tô",
+     "start": 47.66,
+     "end": 47.76
+    },
+    {
+     "word": "pronto",
+     "start": 47.76,
+     "end": 48.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.5,
+   "end": 53.11,
+   "text": "Finalmente",
+   "words": [
+    {
+     "word": "Finalmente",
+     "start": 52.5,
+     "end": 53.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.58,
+   "end": 54.6,
+   "text": "Demorou mais",
+   "words": [
+    {
+     "word": "Demorou",
+     "start": 53.58,
+     "end": 53.94
+    },
+    {
+     "word": "mais",
+     "start": 54.28,
+     "end": 54.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.64,
+   "end": 55.24,
+   "text": "Ué?",
+   "words": [
+    {
+     "word": "Ué?",
+     "start": 54.64,
+     "end": 55.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.38,
+   "end": 60.5,
+   "text": "Demorou, mas veio",
+   "words": [
+    {
+     "word": "Demorou,",
+     "start": 59.38,
+     "end": 59.74
+    },
+    {
+     "word": "mas",
+     "start": 59.88,
+     "end": 60.0
+    },
+    {
+     "word": "veio",
+     "start": 60.0,
+     "end": 60.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.54,
+   "end": 61.14,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 60.54,
+     "end": 61.14
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

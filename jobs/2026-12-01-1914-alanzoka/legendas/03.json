@@ -1,0 +1,579 @@
+{
+ "segments": [
+  {
+   "start": 11.44,
+   "end": 12.46,
+   "text": "sorvete de sobremesa",
+   "words": [
+    {
+     "word": "sorvete",
+     "start": 11.44,
+     "end": 11.84
+    },
+    {
+     "word": "de",
+     "start": 11.84,
+     "end": 12.0
+    },
+    {
+     "word": "sobremesa",
+     "start": 12.0,
+     "end": 12.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.5,
+   "end": 13.08,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 12.5,
+     "end": 13.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.12,
+   "end": 24.31,
+   "text": "quero",
+   "words": [
+    {
+     "word": "quero",
+     "start": 13.12,
+     "end": 24.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.59,
+   "end": 25.87,
+   "text": "um shake de morango",
+   "words": [
+    {
+     "word": "um",
+     "start": 24.59,
+     "end": 24.85
+    },
+    {
+     "word": "shake",
+     "start": 24.85,
+     "end": 25.13
+    },
+    {
+     "word": "de",
+     "start": 25.13,
+     "end": 25.41
+    },
+    {
+     "word": "morango",
+     "start": 25.41,
+     "end": 25.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.91,
+   "end": 27.11,
+   "text": "e um sorvete",
+   "words": [
+    {
+     "word": "e",
+     "start": 25.91,
+     "end": 26.67
+    },
+    {
+     "word": "um",
+     "start": 26.67,
+     "end": 26.77
+    },
+    {
+     "word": "sorvete",
+     "start": 26.77,
+     "end": 27.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.15,
+   "end": 27.88,
+   "text": "de flocos",
+   "words": [
+    {
+     "word": "de",
+     "start": 27.15,
+     "end": 27.31
+    },
+    {
+     "word": "flocos",
+     "start": 27.31,
+     "end": 27.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.16,
+   "end": 48.64,
+   "text": "Acabou, velho",
+   "words": [
+    {
+     "word": "Acabou,",
+     "start": 48.16,
+     "end": 48.48
+    },
+    {
+     "word": "velho",
+     "start": 48.5,
+     "end": 48.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.68,
+   "end": 49.5,
+   "text": "Acabou. Nunca mais vou",
+   "words": [
+    {
+     "word": "Acabou.",
+     "start": 48.68,
+     "end": 49.0
+    },
+    {
+     "word": "Nunca",
+     "start": 49.12,
+     "end": 49.28
+    },
+    {
+     "word": "mais",
+     "start": 49.28,
+     "end": 49.44
+    },
+    {
+     "word": "vou",
+     "start": 49.44,
+     "end": 49.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.54,
+   "end": 50.02,
+   "text": "na academia na",
+   "words": [
+    {
+     "word": "na",
+     "start": 49.54,
+     "end": 49.62
+    },
+    {
+     "word": "academia",
+     "start": 49.62,
+     "end": 49.88
+    },
+    {
+     "word": "na",
+     "start": 49.88,
+     "end": 50.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.06,
+   "end": 50.75,
+   "text": "minha vida",
+   "words": [
+    {
+     "word": "minha",
+     "start": 50.06,
+     "end": 50.18
+    },
+    {
+     "word": "vida",
+     "start": 50.18,
+     "end": 50.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.2,
+   "end": 60.53,
+   "text": "Você quer alguma coisa, bebê?",
+   "words": [
+    {
+     "word": "Você",
+     "start": 59.2,
+     "end": 59.32
+    },
+    {
+     "word": "quer",
+     "start": 59.32,
+     "end": 59.42
+    },
+    {
+     "word": "alguma",
+     "start": 59.42,
+     "end": 59.62
+    },
+    {
+     "word": "coisa,",
+     "start": 59.62,
+     "end": 59.9
+    },
+    {
+     "word": "bebê?",
+     "start": 59.98,
+     "end": 60.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.78,
+   "end": 67.2,
+   "text": "Dá um shake de chocolate pro",
+   "words": [
+    {
+     "word": "Dá",
+     "start": 65.78,
+     "end": 65.92
+    },
+    {
+     "word": "um",
+     "start": 65.92,
+     "end": 66.02
+    },
+    {
+     "word": "shake",
+     "start": 66.02,
+     "end": 66.2
+    },
+    {
+     "word": "de",
+     "start": 66.2,
+     "end": 66.42
+    },
+    {
+     "word": "chocolate",
+     "start": 66.42,
+     "end": 66.96
+    },
+    {
+     "word": "pro",
+     "start": 66.96,
+     "end": 67.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.24,
+   "end": 69.73,
+   "text": "meu bebezão",
+   "words": [
+    {
+     "word": "meu",
+     "start": 67.24,
+     "end": 68.7
+    },
+    {
+     "word": "bebezão",
+     "start": 68.7,
+     "end": 69.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.28,
+   "end": 70.88,
+   "text": "Aí",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 70.28,
+     "end": 70.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.57,
+   "end": 72.62,
+   "text": "Pronto, bebê",
+   "words": [
+    {
+     "word": "Pronto,",
+     "start": 71.57,
+     "end": 71.89
+    },
+    {
+     "word": "bebê",
+     "start": 71.99,
+     "end": 72.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.99,
+   "end": 80.85,
+   "text": "Cara, ele já pegou",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 79.99,
+     "end": 80.31
+    },
+    {
+     "word": "ele",
+     "start": 80.41,
+     "end": 80.47
+    },
+    {
+     "word": "já",
+     "start": 80.47,
+     "end": 80.57
+    },
+    {
+     "word": "pegou",
+     "start": 80.57,
+     "end": 80.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.89,
+   "end": 81.47,
+   "text": "pra ele, pô",
+   "words": [
+    {
+     "word": "pra",
+     "start": 80.89,
+     "end": 81.05
+    },
+    {
+     "word": "ele,",
+     "start": 81.05,
+     "end": 81.29
+    },
+    {
+     "word": "pô",
+     "start": 81.41,
+     "end": 81.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.51,
+   "end": 82.15,
+   "text": "Então eu vou tomar",
+   "words": [
+    {
+     "word": "Então",
+     "start": 81.51,
+     "end": 81.61
+    },
+    {
+     "word": "eu",
+     "start": 81.61,
+     "end": 81.73
+    },
+    {
+     "word": "vou",
+     "start": 81.73,
+     "end": 81.79
+    },
+    {
+     "word": "tomar",
+     "start": 81.79,
+     "end": 82.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.19,
+   "end": 82.77,
+   "text": "né? Eu ia dar",
+   "words": [
+    {
+     "word": "né?",
+     "start": 82.19,
+     "end": 82.25
+    },
+    {
+     "word": "Eu",
+     "start": 82.41,
+     "end": 82.57
+    },
+    {
+     "word": "ia",
+     "start": 82.57,
+     "end": 82.69
+    },
+    {
+     "word": "dar",
+     "start": 82.69,
+     "end": 82.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.81,
+   "end": 83.82,
+   "text": "pra ele, mas",
+   "words": [
+    {
+     "word": "pra",
+     "start": 82.81,
+     "end": 82.97
+    },
+    {
+     "word": "ele,",
+     "start": 82.97,
+     "end": 83.19
+    },
+    {
+     "word": "mas",
+     "start": 83.27,
+     "end": 83.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.8,
+   "end": 85.7,
+   "text": "já que ele já",
+   "words": [
+    {
+     "word": "já",
+     "start": 84.8,
+     "end": 85.42
+    },
+    {
+     "word": "que",
+     "start": 85.42,
+     "end": 85.54
+    },
+    {
+     "word": "ele",
+     "start": 85.54,
+     "end": 85.64
+    },
+    {
+     "word": "já",
+     "start": 85.64,
+     "end": 85.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.74,
+   "end": 86.61,
+   "text": "pegou pra ele, eu",
+   "words": [
+    {
+     "word": "pegou",
+     "start": 85.74,
+     "end": 86.08
+    },
+    {
+     "word": "pra",
+     "start": 86.08,
+     "end": 86.26
+    },
+    {
+     "word": "ele,",
+     "start": 86.26,
+     "end": 86.46
+    },
+    {
+     "word": "eu",
+     "start": 86.56,
+     "end": 86.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.62,
+   "end": 87.42,
+   "text": "vou tomar eu mesma",
+   "words": [
+    {
+     "word": "vou",
+     "start": 86.62,
+     "end": 86.72
+    },
+    {
+     "word": "tomar",
+     "start": 86.72,
+     "end": 86.98
+    },
+    {
+     "word": "eu",
+     "start": 86.98,
+     "end": 87.12
+    },
+    {
+     "word": "mesma",
+     "start": 87.12,
+     "end": 87.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 87.46,
+   "end": 88.06,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 87.46,
+     "end": 88.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 88.64,
+   "end": 89.69,
+   "text": "Ah, que delícia",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 88.64,
+     "end": 88.78
+    },
+    {
+     "word": "que",
+     "start": 88.86,
+     "end": 89.0
+    },
+    {
+     "word": "delícia",
+     "start": 89.0,
+     "end": 89.69
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
