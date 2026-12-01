@@ -1,0 +1,257 @@
+{
+ "segments": [
+  {
+   "start": 2.03,
+   "end": 3.03,
+   "text": "Cara, é uma bomba",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 2.03,
+     "end": 2.17
+    },
+    {
+     "word": "é",
+     "start": 2.29,
+     "end": 2.37
+    },
+    {
+     "word": "uma",
+     "start": 2.37,
+     "end": 2.51
+    },
+    {
+     "word": "bomba",
+     "start": 2.51,
+     "end": 3.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.07,
+   "end": 3.67,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 3.07,
+     "end": 3.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.43,
+   "end": 8.31,
+   "text": "Nossa, tem muito",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 7.43,
+     "end": 7.83
+    },
+    {
+     "word": "tem",
+     "start": 8.05,
+     "end": 8.13
+    },
+    {
+     "word": "muito",
+     "start": 8.13,
+     "end": 8.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.35,
+   "end": 10.22,
+   "text": "peixe mesmo Ui",
+   "words": [
+    {
+     "word": "peixe",
+     "start": 8.35,
+     "end": 8.67
+    },
+    {
+     "word": "mesmo",
+     "start": 8.67,
+     "end": 9.19
+    },
+    {
+     "word": "Ui",
+     "start": 9.19,
+     "end": 10.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.62,
+   "end": 15.5,
+   "text": "Poxa, matou os",
+   "words": [
+    {
+     "word": "Poxa,",
+     "start": 14.62,
+     "end": 15.1
+    },
+    {
+     "word": "matou",
+     "start": 15.16,
+     "end": 15.42
+    },
+    {
+     "word": "os",
+     "start": 15.42,
+     "end": 15.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.54,
+   "end": 17.25,
+   "text": "mergulhadores",
+   "words": [
+    {
+     "word": "mergulhadores",
+     "start": 15.54,
+     "end": 17.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.44,
+   "end": 70.4,
+   "text": "Mergulho, como é que eu vou pegar",
+   "words": [
+    {
+     "word": "Mergulho,",
+     "start": 69.44,
+     "end": 69.8
+    },
+    {
+     "word": "como",
+     "start": 69.9,
+     "end": 69.98
+    },
+    {
+     "word": "é",
+     "start": 69.98,
+     "end": 70.06
+    },
+    {
+     "word": "que",
+     "start": 70.06,
+     "end": 70.11
+    },
+    {
+     "word": "eu",
+     "start": 70.11,
+     "end": 70.16
+    },
+    {
+     "word": "vou",
+     "start": 70.16,
+     "end": 70.24
+    },
+    {
+     "word": "pegar",
+     "start": 70.24,
+     "end": 70.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.44,
+   "end": 71.35,
+   "text": "o fish",
+   "words": [
+    {
+     "word": "o",
+     "start": 70.44,
+     "end": 70.7
+    },
+    {
+     "word": "fish",
+     "start": 70.7,
+     "end": 71.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.37,
+   "end": 73.42,
+   "text": "cat, mano?",
+   "words": [
+    {
+     "word": "cat,",
+     "start": 72.37,
+     "end": 72.85
+    },
+    {
+     "word": "mano?",
+     "start": 73.03,
+     "end": 73.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.65,
+   "end": 82.6,
+   "text": "Meu Deus, mano",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 81.65,
+     "end": 81.79
+    },
+    {
+     "word": "Deus,",
+     "start": 81.79,
+     "end": 81.97
+    },
+    {
+     "word": "mano",
+     "start": 82.17,
+     "end": 82.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 89.06,
+   "end": 90.23,
+   "text": "Irmão, não vai dar",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 89.06,
+     "end": 89.42
+    },
+    {
+     "word": "não",
+     "start": 89.52,
+     "end": 89.6
+    },
+    {
+     "word": "vai",
+     "start": 89.6,
+     "end": 89.82
+    },
+    {
+     "word": "dar",
+     "start": 89.82,
+     "end": 90.23
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
