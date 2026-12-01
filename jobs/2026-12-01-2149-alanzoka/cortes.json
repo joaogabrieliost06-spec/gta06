@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, Raul, barco, motor, rotor, helicóptero, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:35", "fim": "0:04:05", "titulo": "MEU FILHO É MILIONÁRIO"},
+  {"id": "02", "inicio": "0:09:30", "fim": "0:11:00", "titulo": "F PRO RAUL"},
+  {"id": "03", "inicio": "0:11:20", "fim": "0:12:50", "titulo": "EU SÓ VOU NA BALA MESMO"},
+  {"id": "04", "inicio": "0:16:45", "fim": "0:18:10", "titulo": "COMO EU VOU ATIRAR NO MOTOR?"},
+  {"id": "05", "inicio": "0:18:15", "fim": "0:19:45", "titulo": "CONGELARAM NOSSAS CONTAS"}
+ ]
+}
