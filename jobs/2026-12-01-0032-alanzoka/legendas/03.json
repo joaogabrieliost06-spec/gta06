@@ -1,0 +1,116 @@
+{
+ "segments": [
+  {
+   "start": 7.98,
+   "end": 9.08,
+   "text": "Ah, mano, maior vibe",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 7.98,
+     "end": 8.38
+    },
+    {
+     "word": "mano,",
+     "start": 8.58,
+     "end": 8.63
+    },
+    {
+     "word": "maior",
+     "start": 8.7,
+     "end": 8.86
+    },
+    {
+     "word": "vibe",
+     "start": 8.86,
+     "end": 9.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.12,
+   "end": 10.18,
+   "text": "de fim de jogo",
+   "words": [
+    {
+     "word": "de",
+     "start": 9.12,
+     "end": 9.28
+    },
+    {
+     "word": "fim",
+     "start": 9.28,
+     "end": 9.48
+    },
+    {
+     "word": "de",
+     "start": 9.48,
+     "end": 9.64
+    },
+    {
+     "word": "jogo",
+     "start": 9.64,
+     "end": 10.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.22,
+   "end": 10.91,
+   "text": "pô, essa missão eu",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 10.22,
+     "end": 10.36
+    },
+    {
+     "word": "essa",
+     "start": 10.42,
+     "end": 10.52
+    },
+    {
+     "word": "missão",
+     "start": 10.52,
+     "end": 10.86
+    },
+    {
+     "word": "eu",
+     "start": 10.86,
+     "end": 10.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.94,
+   "end": 12.35,
+   "text": "não gostei não, pô",
+   "words": [
+    {
+     "word": "não",
+     "start": 10.94,
+     "end": 10.98
+    },
+    {
+     "word": "gostei",
+     "start": 10.98,
+     "end": 11.36
+    },
+    {
+     "word": "não,",
+     "start": 11.36,
+     "end": 11.58
+    },
+    {
+     "word": "pô",
+     "start": 11.6,
+     "end": 12.35
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

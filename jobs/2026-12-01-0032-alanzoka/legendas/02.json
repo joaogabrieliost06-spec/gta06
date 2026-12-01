@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "start": 11.94,
+   "end": 13.77,
+   "text": "aí e e aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 11.94,
+     "end": 12.96
+    },
+    {
+     "word": "e",
+     "start": 12.96,
+     "end": 13.28
+    },
+    {
+     "word": "e",
+     "start": 13.28,
+     "end": 13.34
+    },
+    {
+     "word": "aí",
+     "start": 13.34,
+     "end": 13.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.01,
+   "end": 42.37,
+   "text": "1 milhão",
+   "words": [
+    {
+     "word": "1",
+     "start": 41.01,
+     "end": 41.97
+    },
+    {
+     "word": "milhão",
+     "start": 41.97,
+     "end": 42.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.41,
+   "end": 43.8,
+   "text": "e quinhentos likes",
+   "words": [
+    {
+     "word": "e",
+     "start": 42.41,
+     "end": 42.57
+    },
+    {
+     "word": "quinhentos",
+     "start": 42.57,
+     "end": 43.07
+    },
+    {
+     "word": "likes",
+     "start": 43.07,
+     "end": 43.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.71,
+   "end": 55.31,
+   "text": "yeah!",
+   "words": [
+    {
+     "word": "yeah!",
+     "start": 54.71,
+     "end": 55.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.01,
+   "end": 61.77,
+   "text": "Bom",
+   "words": [
+    {
+     "word": "Bom",
+     "start": 61.01,
+     "end": 61.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.81,
+   "end": 62.31,
+   "text": "Tor tá vibrando",
+   "words": [
+    {
+     "word": "Tor",
+     "start": 61.81,
+     "end": 61.83
+    },
+    {
+     "word": "tá",
+     "start": 61.83,
+     "end": 61.99
+    },
+    {
+     "word": "vibrando",
+     "start": 61.99,
+     "end": 62.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.35,
+   "end": 63.28,
+   "text": "gostoso, viu?",
+   "words": [
+    {
+     "word": "gostoso,",
+     "start": 62.35,
+     "end": 62.85
+    },
+    {
+     "word": "viu?",
+     "start": 62.91,
+     "end": 63.28
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

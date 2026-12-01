@@ -1,0 +1,127 @@
+{
+ "segments": [
+  {
+   "start": 32.89,
+   "end": 35.15,
+   "text": "porra assim Essa",
+   "words": [
+    {
+     "word": "porra",
+     "start": 32.89,
+     "end": 34.05
+    },
+    {
+     "word": "assim",
+     "start": 34.05,
+     "end": 34.1
+    },
+    {
+     "word": "Essa",
+     "start": 34.1,
+     "end": 35.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.19,
+   "end": 36.56,
+   "text": "letra não dá, mano",
+   "words": [
+    {
+     "word": "letra",
+     "start": 35.19,
+     "end": 35.69
+    },
+    {
+     "word": "não",
+     "start": 35.69,
+     "end": 35.89
+    },
+    {
+     "word": "dá,",
+     "start": 35.89,
+     "end": 36.03
+    },
+    {
+     "word": "mano",
+     "start": 36.09,
+     "end": 36.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.7,
+   "end": 62.83,
+   "text": "tô",
+   "words": [
+    {
+     "word": "tô",
+     "start": 61.7,
+     "end": 62.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.31,
+   "end": 67.12,
+   "text": "jogando",
+   "words": [
+    {
+     "word": "jogando",
+     "start": 66.31,
+     "end": 67.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.15,
+   "end": 70.95,
+   "text": "Ó, eu e",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 70.15,
+     "end": 70.59
+    },
+    {
+     "word": "eu",
+     "start": 70.73,
+     "end": 70.83
+    },
+    {
+     "word": "e",
+     "start": 70.83,
+     "end": 70.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.99,
+   "end": 72.38,
+   "text": "ela tamo juntinho",
+   "words": [
+    {
+     "word": "ela",
+     "start": 70.99,
+     "end": 71.21
+    },
+    {
+     "word": "tamo",
+     "start": 71.21,
+     "end": 71.51
+    },
+    {
+     "word": "juntinho",
+     "start": 71.51,
+     "end": 72.38
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
