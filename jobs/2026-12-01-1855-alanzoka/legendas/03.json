@@ -1,0 +1,902 @@
+{
+ "segments": [
+  {
+   "start": 6.18,
+   "end": 7.47,
+   "text": "Veja o",
+   "words": [
+    {
+     "word": "Veja",
+     "start": 6.18,
+     "end": 6.7
+    },
+    {
+     "word": "o",
+     "start": 6.7,
+     "end": 7.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.84,
+   "end": 9.36,
+   "text": "que tem de bom",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.84,
+     "end": 8.9
+    },
+    {
+     "word": "tem",
+     "start": 8.9,
+     "end": 9.08
+    },
+    {
+     "word": "de",
+     "start": 9.08,
+     "end": 9.2
+    },
+    {
+     "word": "bom",
+     "start": 9.2,
+     "end": 9.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.4,
+   "end": 10.19,
+   "text": "aqui, velho",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 9.4,
+     "end": 9.6
+    },
+    {
+     "word": "velho",
+     "start": 9.68,
+     "end": 10.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.15,
+   "end": 12.44,
+   "text": "Camiseta",
+   "words": [
+    {
+     "word": "Camiseta",
+     "start": 11.15,
+     "end": 12.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.23,
+   "end": 13.71,
+   "text": "Bota",
+   "words": [
+    {
+     "word": "Bota",
+     "start": 13.23,
+     "end": 13.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.75,
+   "end": 14.33,
+   "text": "umas camisetinhas",
+   "words": [
+    {
+     "word": "umas",
+     "start": 13.75,
+     "end": 13.91
+    },
+    {
+     "word": "camisetinhas",
+     "start": 13.91,
+     "end": 14.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.37,
+   "end": 15.27,
+   "text": "legal pra ela",
+   "words": [
+    {
+     "word": "legal",
+     "start": 14.37,
+     "end": 14.65
+    },
+    {
+     "word": "pra",
+     "start": 14.65,
+     "end": 14.89
+    },
+    {
+     "word": "ela",
+     "start": 14.89,
+     "end": 15.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.31,
+   "end": 17.33,
+   "text": "Pro Jason também tem",
+   "words": [
+    {
+     "word": "Pro",
+     "start": 15.31,
+     "end": 15.81
+    },
+    {
+     "word": "Jason",
+     "start": 16.11,
+     "end": 16.41
+    },
+    {
+     "word": "também",
+     "start": 16.41,
+     "end": 16.89
+    },
+    {
+     "word": "tem",
+     "start": 16.89,
+     "end": 17.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.37,
+   "end": 18.0,
+   "text": "Bom",
+   "words": [
+    {
+     "word": "Bom",
+     "start": 17.37,
+     "end": 18.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.16,
+   "end": 23.29,
+   "text": "pra todas, mano",
+   "words": [
+    {
+     "word": "pra",
+     "start": 22.16,
+     "end": 22.3
+    },
+    {
+     "word": "todas,",
+     "start": 22.3,
+     "end": 22.7
+    },
+    {
+     "word": "mano",
+     "start": 22.72,
+     "end": 23.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.97,
+   "end": 27.22,
+   "text": "Roupa de banho",
+   "words": [
+    {
+     "word": "Roupa",
+     "start": 25.97,
+     "end": 26.49
+    },
+    {
+     "word": "de",
+     "start": 26.49,
+     "end": 26.61
+    },
+    {
+     "word": "banho",
+     "start": 26.61,
+     "end": 27.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.89,
+   "end": 28.99,
+   "text": "gostei dessa roupa",
+   "words": [
+    {
+     "word": "gostei",
+     "start": 27.89,
+     "end": 28.51
+    },
+    {
+     "word": "dessa",
+     "start": 28.51,
+     "end": 28.77
+    },
+    {
+     "word": "roupa",
+     "start": 28.77,
+     "end": 28.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.03,
+   "end": 30.1,
+   "text": "de banho Eu",
+   "words": [
+    {
+     "word": "de",
+     "start": 29.03,
+     "end": 29.13
+    },
+    {
+     "word": "banho",
+     "start": 29.13,
+     "end": 29.47
+    },
+    {
+     "word": "Eu",
+     "start": 29.47,
+     "end": 30.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.21,
+   "end": 31.67,
+   "text": "não tava um banho",
+   "words": [
+    {
+     "word": "não",
+     "start": 31.21,
+     "end": 31.31
+    },
+    {
+     "word": "tava",
+     "start": 31.31,
+     "end": 31.43
+    },
+    {
+     "word": "um",
+     "start": 31.43,
+     "end": 31.53
+    },
+    {
+     "word": "banho",
+     "start": 31.53,
+     "end": 31.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.71,
+   "end": 33.25,
+   "text": "com roupa, entendi",
+   "words": [
+    {
+     "word": "com",
+     "start": 31.71,
+     "end": 31.81
+    },
+    {
+     "word": "roupa,",
+     "start": 31.81,
+     "end": 32.39
+    },
+    {
+     "word": "entendi",
+     "start": 32.54,
+     "end": 33.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.09,
+   "end": 37.29,
+   "text": "Cara, mano, regata",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 36.09,
+     "end": 36.51
+    },
+    {
+     "word": "mano,",
+     "start": 36.63,
+     "end": 36.73
+    },
+    {
+     "word": "regata",
+     "start": 36.81,
+     "end": 37.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.33,
+   "end": 38.72,
+   "text": "não Muito 180",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.33,
+     "end": 37.63
+    },
+    {
+     "word": "Muito",
+     "start": 37.63,
+     "end": 37.91
+    },
+    {
+     "word": "180",
+     "start": 37.91,
+     "end": 38.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.89,
+   "end": 40.11,
+   "text": "velho, ninguém merece usar regata",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 38.89,
+     "end": 38.99
+    },
+    {
+     "word": "ninguém",
+     "start": 39.03,
+     "end": 39.17
+    },
+    {
+     "word": "merece",
+     "start": 39.17,
+     "end": 39.51
+    },
+    {
+     "word": "usar",
+     "start": 39.51,
+     "end": 39.71
+    },
+    {
+     "word": "regata",
+     "start": 39.71,
+     "end": 40.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.15,
+   "end": 40.75,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 40.15,
+     "end": 40.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.84,
+   "end": 42.9,
+   "text": "Calção de banho",
+   "words": [
+    {
+     "word": "Calção",
+     "start": 41.84,
+     "end": 42.66
+    },
+    {
+     "word": "de",
+     "start": 42.66,
+     "end": 42.78
+    },
+    {
+     "word": "banho",
+     "start": 42.78,
+     "end": 42.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.94,
+   "end": 44.06,
+   "text": "pro Jason Gostei",
+   "words": [
+    {
+     "word": "pro",
+     "start": 42.94,
+     "end": 43.1
+    },
+    {
+     "word": "Jason",
+     "start": 43.1,
+     "end": 43.4
+    },
+    {
+     "word": "Gostei",
+     "start": 43.4,
+     "end": 44.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.1,
+   "end": 45.27,
+   "text": "gostei, gostei",
+   "words": [
+    {
+     "word": "gostei,",
+     "start": 44.1,
+     "end": 44.5
+    },
+    {
+     "word": "gostei",
+     "start": 44.52,
+     "end": 45.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.48,
+   "end": 48.75,
+   "text": "Blusa de manga longa",
+   "words": [
+    {
+     "word": "Blusa",
+     "start": 46.48,
+     "end": 47.48
+    },
+    {
+     "word": "de",
+     "start": 47.48,
+     "end": 47.6
+    },
+    {
+     "word": "manga",
+     "start": 47.6,
+     "end": 47.82
+    },
+    {
+     "word": "longa",
+     "start": 47.82,
+     "end": 48.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.79,
+   "end": 49.39,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 48.79,
+     "end": 49.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.09,
+   "end": 50.92,
+   "text": "mentira",
+   "words": [
+    {
+     "word": "mentira",
+     "start": 50.09,
+     "end": 50.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.18,
+   "end": 54.88,
+   "text": "moletom também não",
+   "words": [
+    {
+     "word": "moletom",
+     "start": 54.18,
+     "end": 54.56
+    },
+    {
+     "word": "também",
+     "start": 54.56,
+     "end": 54.78
+    },
+    {
+     "word": "não",
+     "start": 54.78,
+     "end": 54.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.92,
+   "end": 56.25,
+   "text": "senti Só",
+   "words": [
+    {
+     "word": "senti",
+     "start": 54.92,
+     "end": 55.46
+    },
+    {
+     "word": "Só",
+     "start": 55.46,
+     "end": 56.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.71,
+   "end": 58.31,
+   "text": "isso que tem nessa",
+   "words": [
+    {
+     "word": "isso",
+     "start": 57.71,
+     "end": 57.95
+    },
+    {
+     "word": "que",
+     "start": 57.95,
+     "end": 58.03
+    },
+    {
+     "word": "tem",
+     "start": 58.03,
+     "end": 58.17
+    },
+    {
+     "word": "nessa",
+     "start": 58.17,
+     "end": 58.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.35,
+   "end": 59.21,
+   "text": "pomba dessa loja",
+   "words": [
+    {
+     "word": "pomba",
+     "start": 58.35,
+     "end": 58.63
+    },
+    {
+     "word": "dessa",
+     "start": 58.63,
+     "end": 58.81
+    },
+    {
+     "word": "loja",
+     "start": 58.81,
+     "end": 59.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.25,
+   "end": 60.84,
+   "text": "velho Tem bola de vôlei",
+   "words": [
+    {
+     "word": "velho",
+     "start": 59.25,
+     "end": 59.39
+    },
+    {
+     "word": "Tem",
+     "start": 59.39,
+     "end": 59.51
+    },
+    {
+     "word": "bola",
+     "start": 59.51,
+     "end": 59.69
+    },
+    {
+     "word": "de",
+     "start": 59.69,
+     "end": 59.83
+    },
+    {
+     "word": "vôlei",
+     "start": 59.83,
+     "end": 60.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.89,
+   "end": 61.49,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 60.89,
+     "end": 61.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.15,
+   "end": 64.21,
+   "text": "que foi? Hum, que? Você gostou",
+   "words": [
+    {
+     "word": "que",
+     "start": 63.15,
+     "end": 63.19
+    },
+    {
+     "word": "foi?",
+     "start": 63.19,
+     "end": 63.43
+    },
+    {
+     "word": "Hum,",
+     "start": 63.53,
+     "end": 63.63
+    },
+    {
+     "word": "que?",
+     "start": 63.75,
+     "end": 63.83
+    },
+    {
+     "word": "Você",
+     "start": 63.91,
+     "end": 63.96
+    },
+    {
+     "word": "gostou",
+     "start": 63.96,
+     "end": 64.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.25,
+   "end": 65.08,
+   "text": "da roupa?",
+   "words": [
+    {
+     "word": "da",
+     "start": 64.25,
+     "end": 64.31
+    },
+    {
+     "word": "roupa?",
+     "start": 64.31,
+     "end": 65.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.35,
+   "end": 71.19,
+   "text": "Chinelo de dedo",
+   "words": [
+    {
+     "word": "Chinelo",
+     "start": 70.35,
+     "end": 70.67
+    },
+    {
+     "word": "de",
+     "start": 70.67,
+     "end": 70.83
+    },
+    {
+     "word": "dedo",
+     "start": 70.83,
+     "end": 71.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.23,
+   "end": 71.87,
+   "text": "mano. Bora comprar",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 71.23,
+     "end": 71.33
+    },
+    {
+     "word": "Bora",
+     "start": 71.51,
+     "end": 71.61
+    },
+    {
+     "word": "comprar",
+     "start": 71.61,
+     "end": 71.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.91,
+   "end": 73.0,
+   "text": "uma Havaiana aqui",
+   "words": [
+    {
+     "word": "uma",
+     "start": 71.91,
+     "end": 72.03
+    },
+    {
+     "word": "Havaiana",
+     "start": 72.03,
+     "end": 72.49
+    },
+    {
+     "word": "aqui",
+     "start": 72.49,
+     "end": 73.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.42,
+   "end": 76.4,
+   "text": "Pro Jason também",
+   "words": [
+    {
+     "word": "Pro",
+     "start": 75.42,
+     "end": 75.7
+    },
+    {
+     "word": "Jason",
+     "start": 75.7,
+     "end": 75.94
+    },
+    {
+     "word": "também",
+     "start": 75.94,
+     "end": 76.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.44,
+   "end": 77.04,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 76.44,
+     "end": 77.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.5,
+   "end": 85.16,
+   "text": "Opa, óculos",
+   "words": [
+    {
+     "word": "Opa,",
+     "start": 84.5,
+     "end": 84.78
+    },
+    {
+     "word": "óculos",
+     "start": 84.88,
+     "end": 85.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.2,
+   "end": 86.1,
+   "text": "A gente precisa de óculos de sol",
+   "words": [
+    {
+     "word": "A",
+     "start": 85.2,
+     "end": 85.22
+    },
+    {
+     "word": "gente",
+     "start": 85.22,
+     "end": 85.28
+    },
+    {
+     "word": "precisa",
+     "start": 85.28,
+     "end": 85.44
+    },
+    {
+     "word": "de",
+     "start": 85.44,
+     "end": 85.54
+    },
+    {
+     "word": "óculos",
+     "start": 85.54,
+     "end": 85.8
+    },
+    {
+     "word": "de",
+     "start": 85.8,
+     "end": 85.94
+    },
+    {
+     "word": "sol",
+     "start": 85.94,
+     "end": 86.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 86.14,
+   "end": 86.74,
+   "text": "novo",
+   "words": [
+    {
+     "word": "novo",
+     "start": 86.14,
+     "end": 86.74
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

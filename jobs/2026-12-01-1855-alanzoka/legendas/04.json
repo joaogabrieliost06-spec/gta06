@@ -1,0 +1,940 @@
+{
+ "segments": [
+  {
+   "start": 0.14,
+   "end": 1.29,
+   "text": "essa chinela aí",
+   "words": [
+    {
+     "word": "essa",
+     "start": 0.14,
+     "end": 0.32
+    },
+    {
+     "word": "chinela",
+     "start": 0.32,
+     "end": 0.9
+    },
+    {
+     "word": "aí",
+     "start": 0.9,
+     "end": 1.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.05,
+   "end": 3.48,
+   "text": "sandália horrorosa",
+   "words": [
+    {
+     "word": "sandália",
+     "start": 2.05,
+     "end": 2.65
+    },
+    {
+     "word": "horrorosa",
+     "start": 2.65,
+     "end": 3.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.62,
+   "end": 5.68,
+   "text": "short pro Jason",
+   "words": [
+    {
+     "word": "short",
+     "start": 4.62,
+     "end": 4.88
+    },
+    {
+     "word": "pro",
+     "start": 4.88,
+     "end": 5.08
+    },
+    {
+     "word": "Jason",
+     "start": 5.08,
+     "end": 5.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.72,
+   "end": 6.83,
+   "text": "compra todos, mano",
+   "words": [
+    {
+     "word": "compra",
+     "start": 5.72,
+     "end": 5.9
+    },
+    {
+     "word": "todos,",
+     "start": 5.9,
+     "end": 6.26
+    },
+    {
+     "word": "mano",
+     "start": 6.44,
+     "end": 6.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.34,
+   "end": 7.92,
+   "text": "seu filho passando",
+   "words": [
+    {
+     "word": "seu",
+     "start": 7.34,
+     "end": 7.46
+    },
+    {
+     "word": "filho",
+     "start": 7.46,
+     "end": 7.64
+    },
+    {
+     "word": "passando",
+     "start": 7.64,
+     "end": 7.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.96,
+   "end": 8.53,
+   "text": "fome lá e você",
+   "words": [
+    {
+     "word": "fome",
+     "start": 7.96,
+     "end": 8.26
+    },
+    {
+     "word": "lá",
+     "start": 8.26,
+     "end": 8.4
+    },
+    {
+     "word": "e",
+     "start": 8.4,
+     "end": 8.48
+    },
+    {
+     "word": "você",
+     "start": 8.48,
+     "end": 8.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.56,
+   "end": 9.53,
+   "text": "compra no short",
+   "words": [
+    {
+     "word": "compra",
+     "start": 8.56,
+     "end": 8.82
+    },
+    {
+     "word": "no",
+     "start": 8.82,
+     "end": 8.96
+    },
+    {
+     "word": "short",
+     "start": 8.96,
+     "end": 9.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.8,
+   "end": 13.82,
+   "text": "louco, aqui tem umas roupas",
+   "words": [
+    {
+     "word": "louco,",
+     "start": 12.8,
+     "end": 13.26
+    },
+    {
+     "word": "aqui",
+     "start": 13.28,
+     "end": 13.4
+    },
+    {
+     "word": "tem",
+     "start": 13.4,
+     "end": 13.52
+    },
+    {
+     "word": "umas",
+     "start": 13.52,
+     "end": 13.66
+    },
+    {
+     "word": "roupas",
+     "start": 13.66,
+     "end": 13.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.86,
+   "end": 14.99,
+   "text": "legais, meu",
+   "words": [
+    {
+     "word": "legais,",
+     "start": 13.86,
+     "end": 14.28
+    },
+    {
+     "word": "meu",
+     "start": 14.44,
+     "end": 14.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.33,
+   "end": 20.86,
+   "text": "ô, louco",
+   "words": [
+    {
+     "word": "ô,",
+     "start": 19.33,
+     "end": 19.59
+    },
+    {
+     "word": "louco",
+     "start": 19.77,
+     "end": 20.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.27,
+   "end": 21.87,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 21.27,
+     "end": 21.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.56,
+   "end": 24.5,
+   "text": "nossa, aqui é roupa",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 23.56,
+     "end": 23.98
+    },
+    {
+     "word": "aqui",
+     "start": 24.0,
+     "end": 24.16
+    },
+    {
+     "word": "é",
+     "start": 24.16,
+     "end": 24.26
+    },
+    {
+     "word": "roupa",
+     "start": 24.26,
+     "end": 24.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.54,
+   "end": 25.99,
+   "text": "de oncinha, mano",
+   "words": [
+    {
+     "word": "de",
+     "start": 24.54,
+     "end": 24.64
+    },
+    {
+     "word": "oncinha,",
+     "start": 24.64,
+     "end": 25.28
+    },
+    {
+     "word": "mano",
+     "start": 25.4,
+     "end": 25.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.17,
+   "end": 28.57,
+   "text": "olha, nossa, essas",
+   "words": [
+    {
+     "word": "olha,",
+     "start": 27.17,
+     "end": 27.55
+    },
+    {
+     "word": "nossa,",
+     "start": 27.83,
+     "end": 28.15
+    },
+    {
+     "word": "essas",
+     "start": 28.45,
+     "end": 28.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.61,
+   "end": 29.32,
+   "text": "daqui acabou",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 28.61,
+     "end": 28.77
+    },
+    {
+     "word": "acabou",
+     "start": 28.77,
+     "end": 29.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.9,
+   "end": 31.74,
+   "text": "essas daqui acabou",
+   "words": [
+    {
+     "word": "essas",
+     "start": 29.9,
+     "end": 30.2
+    },
+    {
+     "word": "daqui",
+     "start": 30.2,
+     "end": 30.76
+    },
+    {
+     "word": "acabou",
+     "start": 30.76,
+     "end": 31.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.78,
+   "end": 32.42,
+   "text": "insanas, essas daqui",
+   "words": [
+    {
+     "word": "insanas,",
+     "start": 31.78,
+     "end": 32.12
+    },
+    {
+     "word": "essas",
+     "start": 32.2,
+     "end": 32.32
+    },
+    {
+     "word": "daqui",
+     "start": 32.32,
+     "end": 32.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.46,
+   "end": 33.31,
+   "text": "são insanas",
+   "words": [
+    {
+     "word": "são",
+     "start": 32.46,
+     "end": 32.6
+    },
+    {
+     "word": "insanas",
+     "start": 32.6,
+     "end": 33.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.88,
+   "end": 34.56,
+   "text": "essas daqui são",
+   "words": [
+    {
+     "word": "essas",
+     "start": 33.88,
+     "end": 34.2
+    },
+    {
+     "word": "daqui",
+     "start": 34.2,
+     "end": 34.44
+    },
+    {
+     "word": "são",
+     "start": 34.44,
+     "end": 34.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.6,
+   "end": 35.75,
+   "text": "insanas Tem",
+   "words": [
+    {
+     "word": "insanas",
+     "start": 34.6,
+     "end": 35.1
+    },
+    {
+     "word": "Tem",
+     "start": 35.1,
+     "end": 35.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.56,
+   "end": 39.46,
+   "text": "umas calcinhas legal",
+   "words": [
+    {
+     "word": "umas",
+     "start": 38.56,
+     "end": 38.84
+    },
+    {
+     "word": "calcinhas",
+     "start": 38.84,
+     "end": 39.24
+    },
+    {
+     "word": "legal",
+     "start": 39.24,
+     "end": 39.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.5,
+   "end": 40.73,
+   "text": "pra ela também aqui",
+   "words": [
+    {
+     "word": "pra",
+     "start": 39.5,
+     "end": 39.76
+    },
+    {
+     "word": "ela",
+     "start": 39.76,
+     "end": 39.92
+    },
+    {
+     "word": "também",
+     "start": 39.92,
+     "end": 40.18
+    },
+    {
+     "word": "aqui",
+     "start": 40.18,
+     "end": 40.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.07,
+   "end": 43.54,
+   "text": "essa daqui Nossa",
+   "words": [
+    {
+     "word": "essa",
+     "start": 42.07,
+     "end": 42.23
+    },
+    {
+     "word": "daqui",
+     "start": 42.23,
+     "end": 42.55
+    },
+    {
+     "word": "Nossa",
+     "start": 42.55,
+     "end": 43.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.22,
+   "end": 45.09,
+   "text": "gostei",
+   "words": [
+    {
+     "word": "gostei",
+     "start": 44.22,
+     "end": 45.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.26,
+   "end": 47.72,
+   "text": "Alan like, essas",
+   "words": [
+    {
+     "word": "Alan",
+     "start": 46.26,
+     "end": 46.94
+    },
+    {
+     "word": "like,",
+     "start": 46.94,
+     "end": 47.36
+    },
+    {
+     "word": "essas",
+     "start": 47.38,
+     "end": 47.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.76,
+   "end": 48.74,
+   "text": "calças são alan like",
+   "words": [
+    {
+     "word": "calças",
+     "start": 47.76,
+     "end": 48.12
+    },
+    {
+     "word": "são",
+     "start": 48.12,
+     "end": 48.22
+    },
+    {
+     "word": "alan",
+     "start": 48.22,
+     "end": 48.42
+    },
+    {
+     "word": "like",
+     "start": 48.42,
+     "end": 48.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.78,
+   "end": 50.07,
+   "text": "Calça não é blusa",
+   "words": [
+    {
+     "word": "Calça",
+     "start": 48.78,
+     "end": 49.28
+    },
+    {
+     "word": "não",
+     "start": 49.28,
+     "end": 49.4
+    },
+    {
+     "word": "é",
+     "start": 49.4,
+     "end": 49.5
+    },
+    {
+     "word": "blusa",
+     "start": 49.5,
+     "end": 50.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.22,
+   "end": 60.76,
+   "text": "short mostrando",
+   "words": [
+    {
+     "word": "short",
+     "start": 60.22,
+     "end": 60.48
+    },
+    {
+     "word": "mostrando",
+     "start": 60.48,
+     "end": 60.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.8,
+   "end": 62.58,
+   "text": "a calcinha Gostei",
+   "words": [
+    {
+     "word": "a",
+     "start": 60.8,
+     "end": 60.9
+    },
+    {
+     "word": "calcinha",
+     "start": 60.9,
+     "end": 61.64
+    },
+    {
+     "word": "Gostei",
+     "start": 61.64,
+     "end": 62.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.62,
+   "end": 63.51,
+   "text": "Quer dizer, não",
+   "words": [
+    {
+     "word": "Quer",
+     "start": 62.62,
+     "end": 63.12
+    },
+    {
+     "word": "dizer,",
+     "start": 63.3,
+     "end": 63.4
+    },
+    {
+     "word": "não",
+     "start": 63.46,
+     "end": 63.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.54,
+   "end": 64.54,
+   "text": "é calcinha isso, né",
+   "words": [
+    {
+     "word": "é",
+     "start": 63.54,
+     "end": 63.6
+    },
+    {
+     "word": "calcinha",
+     "start": 63.6,
+     "end": 64.0
+    },
+    {
+     "word": "isso,",
+     "start": 64.0,
+     "end": 64.24
+    },
+    {
+     "word": "né",
+     "start": 64.24,
+     "end": 64.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.58,
+   "end": 65.23,
+   "text": "Acho que é",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 64.58,
+     "end": 64.74
+    },
+    {
+     "word": "que",
+     "start": 64.74,
+     "end": 64.86
+    },
+    {
+     "word": "é",
+     "start": 64.86,
+     "end": 65.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.93,
+   "end": 70.51,
+   "text": "Acho que eu vou",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 69.93,
+     "end": 70.31
+    },
+    {
+     "word": "que",
+     "start": 70.31,
+     "end": 70.37
+    },
+    {
+     "word": "eu",
+     "start": 70.37,
+     "end": 70.45
+    },
+    {
+     "word": "vou",
+     "start": 70.45,
+     "end": 70.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.55,
+   "end": 71.35,
+   "text": "botar o shortinho",
+   "words": [
+    {
+     "word": "botar",
+     "start": 70.55,
+     "end": 70.75
+    },
+    {
+     "word": "o",
+     "start": 70.75,
+     "end": 70.85
+    },
+    {
+     "word": "shortinho",
+     "start": 70.85,
+     "end": 71.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.39,
+   "end": 71.99,
+   "text": "meu",
+   "words": [
+    {
+     "word": "meu",
+     "start": 71.39,
+     "end": 71.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.29,
+   "end": 76.74,
+   "text": "Remover, remove",
+   "words": [
+    {
+     "word": "Remover,",
+     "start": 75.29,
+     "end": 75.97
+    },
+    {
+     "word": "remove",
+     "start": 76.07,
+     "end": 76.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.27,
+   "end": 79.47,
+   "text": "Gostei, eu gosto de mostrar",
+   "words": [
+    {
+     "word": "Gostei,",
+     "start": 78.27,
+     "end": 78.99
+    },
+    {
+     "word": "eu",
+     "start": 79.05,
+     "end": 79.1
+    },
+    {
+     "word": "gosto",
+     "start": 79.1,
+     "end": 79.19
+    },
+    {
+     "word": "de",
+     "start": 79.19,
+     "end": 79.25
+    },
+    {
+     "word": "mostrar",
+     "start": 79.25,
+     "end": 79.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.51,
+   "end": 80.32,
+   "text": "a calcinha",
+   "words": [
+    {
+     "word": "a",
+     "start": 79.51,
+     "end": 79.63
+    },
+    {
+     "word": "calcinha",
+     "start": 79.63,
+     "end": 80.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.08,
+   "end": 83.42,
+   "text": "Nice, nice, gostei",
+   "words": [
+    {
+     "word": "Nice,",
+     "start": 82.08,
+     "end": 82.64
+    },
+    {
+     "word": "nice,",
+     "start": 82.72,
+     "end": 82.98
+    },
+    {
+     "word": "gostei",
+     "start": 83.08,
+     "end": 83.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.46,
+   "end": 84.56,
+   "text": "dos vestidos Gostei",
+   "words": [
+    {
+     "word": "dos",
+     "start": 83.46,
+     "end": 83.58
+    },
+    {
+     "word": "vestidos",
+     "start": 83.58,
+     "end": 84.12
+    },
+    {
+     "word": "Gostei",
+     "start": 84.12,
+     "end": 84.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.6,
+   "end": 85.65,
+   "text": "dos vestidos também",
+   "words": [
+    {
+     "word": "dos",
+     "start": 84.6,
+     "end": 84.7
+    },
+    {
+     "word": "vestidos",
+     "start": 84.7,
+     "end": 85.12
+    },
+    {
+     "word": "também",
+     "start": 85.12,
+     "end": 85.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 89.13,
+   "end": 90.02,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 89.13,
+     "end": 90.02
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

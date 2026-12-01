@@ -1,0 +1,980 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.98,
+   "text": "Estou economizando",
+   "words": [
+    {
+     "word": "Estou",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "word": "economizando",
+     "start": 0.28,
+     "end": 0.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.02,
+   "end": 1.76,
+   "text": "pro futuro da",
+   "words": [
+    {
+     "word": "pro",
+     "start": 1.02,
+     "end": 1.4
+    },
+    {
+     "word": "futuro",
+     "start": 1.4,
+     "end": 1.66
+    },
+    {
+     "word": "da",
+     "start": 1.66,
+     "end": 1.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.8,
+   "end": 2.56,
+   "text": "sua família pra desbloquear",
+   "words": [
+    {
+     "word": "sua",
+     "start": 1.8,
+     "end": 1.92
+    },
+    {
+     "word": "família",
+     "start": 1.92,
+     "end": 2.18
+    },
+    {
+     "word": "pra",
+     "start": 2.18,
+     "end": 2.3
+    },
+    {
+     "word": "desbloquear",
+     "start": 2.3,
+     "end": 2.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.6,
+   "end": 3.58,
+   "text": "uma nova meta de poupança, bota",
+   "words": [
+    {
+     "word": "uma",
+     "start": 2.6,
+     "end": 2.68
+    },
+    {
+     "word": "nova",
+     "start": 2.68,
+     "end": 2.86
+    },
+    {
+     "word": "meta",
+     "start": 2.86,
+     "end": 3.02
+    },
+    {
+     "word": "de",
+     "start": 3.02,
+     "end": 3.1
+    },
+    {
+     "word": "poupança,",
+     "start": 3.1,
+     "end": 3.4
+    },
+    {
+     "word": "bota",
+     "start": 3.46,
+     "end": 3.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.62,
+   "end": 4.3,
+   "text": "o dinheiro pra jogo",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.62,
+     "end": 3.7
+    },
+    {
+     "word": "dinheiro",
+     "start": 3.7,
+     "end": 3.86
+    },
+    {
+     "word": "pra",
+     "start": 3.86,
+     "end": 4.02
+    },
+    {
+     "word": "jogo",
+     "start": 4.02,
+     "end": 4.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.34,
+   "end": 5.22,
+   "text": "Sua última meta",
+   "words": [
+    {
+     "word": "Sua",
+     "start": 4.34,
+     "end": 4.86
+    },
+    {
+     "word": "última",
+     "start": 4.86,
+     "end": 4.96
+    },
+    {
+     "word": "meta",
+     "start": 4.96,
+     "end": 5.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.26,
+   "end": 6.02,
+   "text": "da poupança família",
+   "words": [
+    {
+     "word": "da",
+     "start": 5.26,
+     "end": 5.38
+    },
+    {
+     "word": "poupança",
+     "start": 5.38,
+     "end": 5.78
+    },
+    {
+     "word": "família",
+     "start": 5.78,
+     "end": 6.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.06,
+   "end": 7.0,
+   "text": "de 2 milhões foi",
+   "words": [
+    {
+     "word": "de",
+     "start": 6.06,
+     "end": 6.3
+    },
+    {
+     "word": "2",
+     "start": 6.3,
+     "end": 6.52
+    },
+    {
+     "word": "milhões",
+     "start": 6.52,
+     "end": 6.82
+    },
+    {
+     "word": "foi",
+     "start": 6.82,
+     "end": 7.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.04,
+   "end": 8.0,
+   "text": "desbloqueado, o futuro",
+   "words": [
+    {
+     "word": "desbloqueado,",
+     "start": 7.04,
+     "end": 7.48
+    },
+    {
+     "word": "o",
+     "start": 7.5,
+     "end": 7.58
+    },
+    {
+     "word": "futuro",
+     "start": 7.58,
+     "end": 8.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.04,
+   "end": 8.94,
+   "text": "Calma, mas eu já",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 8.04,
+     "end": 8.4
+    },
+    {
+     "word": "mas",
+     "start": 8.52,
+     "end": 8.74
+    },
+    {
+     "word": "eu",
+     "start": 8.74,
+     "end": 8.88
+    },
+    {
+     "word": "já",
+     "start": 8.88,
+     "end": 8.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.98,
+   "end": 9.7,
+   "text": "tenho 1 milhão",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 8.98,
+     "end": 9.18
+    },
+    {
+     "word": "1",
+     "start": 9.18,
+     "end": 9.4
+    },
+    {
+     "word": "milhão",
+     "start": 9.4,
+     "end": 9.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.74,
+   "end": 10.2,
+   "text": "então preciso de 1",
+   "words": [
+    {
+     "word": "então",
+     "start": 9.74,
+     "end": 9.82
+    },
+    {
+     "word": "preciso",
+     "start": 9.82,
+     "end": 10.0
+    },
+    {
+     "word": "de",
+     "start": 10.0,
+     "end": 10.12
+    },
+    {
+     "word": "1",
+     "start": 10.12,
+     "end": 10.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.24,
+   "end": 11.06,
+   "text": "milhão teoricamente",
+   "words": [
+    {
+     "word": "milhão",
+     "start": 10.24,
+     "end": 10.44
+    },
+    {
+     "word": "teoricamente",
+     "start": 10.44,
+     "end": 11.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.1,
+   "end": 11.7,
+   "text": "não?",
+   "words": [
+    {
+     "word": "não?",
+     "start": 11.1,
+     "end": 11.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.12,
+   "end": 13.06,
+   "text": "Agregou um bocado",
+   "words": [
+    {
+     "word": "Agregou",
+     "start": 12.12,
+     "end": 12.56
+    },
+    {
+     "word": "um",
+     "start": 12.56,
+     "end": 12.66
+    },
+    {
+     "word": "bocado",
+     "start": 12.66,
+     "end": 13.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.1,
+   "end": 13.86,
+   "text": "pagamos 200 mil",
+   "words": [
+    {
+     "word": "pagamos",
+     "start": 13.1,
+     "end": 13.38
+    },
+    {
+     "word": "200",
+     "start": 13.38,
+     "end": 13.7
+    },
+    {
+     "word": "mil",
+     "start": 13.7,
+     "end": 13.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.9,
+   "end": 14.48,
+   "text": "de juros na nossa",
+   "words": [
+    {
+     "word": "de",
+     "start": 13.9,
+     "end": 14.04
+    },
+    {
+     "word": "juros",
+     "start": 14.04,
+     "end": 14.26
+    },
+    {
+     "word": "na",
+     "start": 14.26,
+     "end": 14.4
+    },
+    {
+     "word": "nossa",
+     "start": 14.4,
+     "end": 14.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.52,
+   "end": 15.22,
+   "text": "conta de poupança",
+   "words": [
+    {
+     "word": "conta",
+     "start": 14.52,
+     "end": 14.76
+    },
+    {
+     "word": "de",
+     "start": 14.76,
+     "end": 14.88
+    },
+    {
+     "word": "poupança",
+     "start": 14.88,
+     "end": 15.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.26,
+   "end": 16.4,
+   "text": "família Meu Deus",
+   "words": [
+    {
+     "word": "família",
+     "start": 15.26,
+     "end": 15.76
+    },
+    {
+     "word": "Meu",
+     "start": 15.76,
+     "end": 16.12
+    },
+    {
+     "word": "Deus",
+     "start": 16.12,
+     "end": 16.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.44,
+   "end": 17.04,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 16.44,
+     "end": 17.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.91,
+   "end": 18.86,
+   "text": "calma, eu",
+   "words": [
+    {
+     "word": "calma,",
+     "start": 17.91,
+     "end": 18.21
+    },
+    {
+     "word": "eu",
+     "start": 18.47,
+     "end": 18.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.87,
+   "end": 22.53,
+   "text": "tenho 400 mil Ah",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 20.87,
+     "end": 21.01
+    },
+    {
+     "word": "400",
+     "start": 21.01,
+     "end": 21.35
+    },
+    {
+     "word": "mil",
+     "start": 21.35,
+     "end": 21.89
+    },
+    {
+     "word": "Ah",
+     "start": 21.89,
+     "end": 22.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.57,
+   "end": 24.07,
+   "text": "800 mil só, pô",
+   "words": [
+    {
+     "word": "800",
+     "start": 22.57,
+     "end": 22.95
+    },
+    {
+     "word": "mil",
+     "start": 22.95,
+     "end": 23.47
+    },
+    {
+     "word": "só,",
+     "start": 23.47,
+     "end": 23.81
+    },
+    {
+     "word": "pô",
+     "start": 23.97,
+     "end": 24.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.11,
+   "end": 24.87,
+   "text": "pelo amor de Deus",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 24.11,
+     "end": 24.25
+    },
+    {
+     "word": "amor",
+     "start": 24.25,
+     "end": 24.39
+    },
+    {
+     "word": "de",
+     "start": 24.39,
+     "end": 24.57
+    },
+    {
+     "word": "Deus",
+     "start": 24.57,
+     "end": 24.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.91,
+   "end": 26.4,
+   "text": "tranquilidade máxima",
+   "words": [
+    {
+     "word": "tranquilidade",
+     "start": 24.91,
+     "end": 25.55
+    },
+    {
+     "word": "máxima",
+     "start": 25.55,
+     "end": 26.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.49,
+   "end": 27.69,
+   "text": "Pode transferir aí",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 26.49,
+     "end": 27.07
+    },
+    {
+     "word": "transferir",
+     "start": 27.07,
+     "end": 27.63
+    },
+    {
+     "word": "aí",
+     "start": 27.63,
+     "end": 27.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.73,
+   "end": 28.25,
+   "text": "pra nossa conta",
+   "words": [
+    {
+     "word": "pra",
+     "start": 27.73,
+     "end": 27.85
+    },
+    {
+     "word": "nossa",
+     "start": 27.85,
+     "end": 28.03
+    },
+    {
+     "word": "conta",
+     "start": 28.03,
+     "end": 28.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.29,
+   "end": 29.13,
+   "text": "família aí, mano",
+   "words": [
+    {
+     "word": "família",
+     "start": 28.29,
+     "end": 28.73
+    },
+    {
+     "word": "aí,",
+     "start": 28.73,
+     "end": 28.95
+    },
+    {
+     "word": "mano",
+     "start": 29.05,
+     "end": 29.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.17,
+   "end": 31.27,
+   "text": "Pode botar 200 já",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 29.17,
+     "end": 29.73
+    },
+    {
+     "word": "botar",
+     "start": 29.94,
+     "end": 30.24
+    },
+    {
+     "word": "200",
+     "start": 30.24,
+     "end": 30.48
+    },
+    {
+     "word": "já",
+     "start": 30.48,
+     "end": 31.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.3,
+   "end": 35.73,
+   "text": "200, né, só pra",
+   "words": [
+    {
+     "word": "200,",
+     "start": 34.3,
+     "end": 34.52
+    },
+    {
+     "word": "né,",
+     "start": 34.92,
+     "end": 35.06
+    },
+    {
+     "word": "só",
+     "start": 35.18,
+     "end": 35.3
+    },
+    {
+     "word": "pra",
+     "start": 35.3,
+     "end": 35.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.55,
+   "end": 39.08,
+   "text": "começar, ó",
+   "words": [
+    {
+     "word": "começar,",
+     "start": 37.55,
+     "end": 38.49
+    },
+    {
+     "word": "ó",
+     "start": 38.73,
+     "end": 39.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.51,
+   "end": 40.12,
+   "text": "228",
+   "words": [
+    {
+     "word": "228",
+     "start": 39.51,
+     "end": 40.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.03,
+   "end": 41.63,
+   "text": "nice",
+   "words": [
+    {
+     "word": "nice",
+     "start": 41.03,
+     "end": 41.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.22,
+   "end": 43.44,
+   "text": "falta 500 mil, 500",
+   "words": [
+    {
+     "word": "falta",
+     "start": 42.22,
+     "end": 42.38
+    },
+    {
+     "word": "500",
+     "start": 42.38,
+     "end": 42.78
+    },
+    {
+     "word": "mil,",
+     "start": 42.78,
+     "end": 43.14
+    },
+    {
+     "word": "500",
+     "start": 43.22,
+     "end": 43.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.48,
+   "end": 44.46,
+   "text": "mil, mano, pô",
+   "words": [
+    {
+     "word": "mil,",
+     "start": 43.48,
+     "end": 43.82
+    },
+    {
+     "word": "mano,",
+     "start": 43.94,
+     "end": 44.08
+    },
+    {
+     "word": "pô",
+     "start": 44.26,
+     "end": 44.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.5,
+   "end": 45.26,
+   "text": "pelo amor de Deus",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 44.5,
+     "end": 44.66
+    },
+    {
+     "word": "amor",
+     "start": 44.66,
+     "end": 44.82
+    },
+    {
+     "word": "de",
+     "start": 44.82,
+     "end": 44.98
+    },
+    {
+     "word": "Deus",
+     "start": 44.98,
+     "end": 45.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.3,
+   "end": 45.9,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 45.3,
+     "end": 45.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.74,
+   "end": 48.85,
+   "text": "Só me conhece quem",
+   "words": [
+    {
+     "word": "Só",
+     "start": 47.74,
+     "end": 48.1
+    },
+    {
+     "word": "me",
+     "start": 48.15,
+     "end": 48.31
+    },
+    {
+     "word": "conhece",
+     "start": 48.31,
+     "end": 48.71
+    },
+    {
+     "word": "quem",
+     "start": 48.71,
+     "end": 48.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.89,
+   "end": 49.72,
+   "text": "importa",
+   "words": [
+    {
+     "word": "importa",
+     "start": 48.89,
+     "end": 49.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.42,
+   "end": 51.7,
+   "text": "de uma lenda pra outra, bem",
+   "words": [
+    {
+     "word": "de",
+     "start": 50.42,
+     "end": 50.52
+    },
+    {
+     "word": "uma",
+     "start": 50.52,
+     "end": 50.6
+    },
+    {
+     "word": "lenda",
+     "start": 50.6,
+     "end": 50.82
+    },
+    {
+     "word": "pra",
+     "start": 50.82,
+     "end": 50.98
+    },
+    {
+     "word": "outra,",
+     "start": 50.98,
+     "end": 51.3
+    },
+    {
+     "word": "bem",
+     "start": 51.56,
+     "end": 51.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.74,
+   "end": 52.6,
+   "text": "-vindo a Vice City",
+   "words": [
+    {
+     "word": "-vindo",
+     "start": 51.74,
+     "end": 51.96
+    },
+    {
+     "word": "a",
+     "start": 51.96,
+     "end": 52.08
+    },
+    {
+     "word": "Vice",
+     "start": 52.08,
+     "end": 52.22
+    },
+    {
+     "word": "City",
+     "start": 52.22,
+     "end": 52.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.64,
+   "end": 53.37,
+   "text": "Megamon",
+   "words": [
+    {
+     "word": "Megamon",
+     "start": 52.64,
+     "end": 53.37
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
