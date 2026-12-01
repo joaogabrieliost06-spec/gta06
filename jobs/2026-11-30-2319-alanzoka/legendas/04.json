@@ -1,3 +1,32 @@
 {
- "segments": []
+ "segments": [
+  {
+   "start": 35.63,
+   "end": 41.28,
+   "text": "A porra, a porra",
+   "words": [
+    {
+     "word": "A",
+     "start": 35.63,
+     "end": 37.03
+    },
+    {
+     "word": "porra,",
+     "start": 37.03,
+     "end": 38.43
+    },
+    {
+     "word": "a",
+     "start": 38.63,
+     "end": 39.09
+    },
+    {
+     "word": "porra",
+     "start": 39.09,
+     "end": 41.28
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
 }
