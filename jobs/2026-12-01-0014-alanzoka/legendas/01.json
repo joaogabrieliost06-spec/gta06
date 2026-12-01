@@ -1,0 +1,542 @@
+{
+ "segments": [
+  {
+   "start": 5.1,
+   "end": 7.38,
+   "text": "Gente famosa",
+   "words": [
+    {
+     "word": "Gente",
+     "start": 5.1,
+     "end": 6.26
+    },
+    {
+     "word": "famosa",
+     "start": 6.26,
+     "end": 7.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.42,
+   "end": 8.45,
+   "text": "que ostenta",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.42,
+     "end": 7.62
+    },
+    {
+     "word": "ostenta",
+     "start": 7.62,
+     "end": 8.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.22,
+   "end": 9.9,
+   "text": "Quem",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 9.22,
+     "end": 9.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.94,
+   "end": 19.77,
+   "text": "que ostenta, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.94,
+     "end": 18.78
+    },
+    {
+     "word": "ostenta,",
+     "start": 18.78,
+     "end": 19.36
+    },
+    {
+     "word": "mano",
+     "start": 19.4,
+     "end": 19.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.81,
+   "end": 30.68,
+   "text": "23 mil seguidores",
+   "words": [
+    {
+     "word": "23",
+     "start": 28.81,
+     "end": 29.09
+    },
+    {
+     "word": "mil",
+     "start": 29.09,
+     "end": 29.65
+    },
+    {
+     "word": "seguidores",
+     "start": 29.65,
+     "end": 30.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.01,
+   "end": 31.89,
+   "text": "oferta de 20 mil",
+   "words": [
+    {
+     "word": "oferta",
+     "start": 31.01,
+     "end": 31.37
+    },
+    {
+     "word": "de",
+     "start": 31.37,
+     "end": 31.55
+    },
+    {
+     "word": "20",
+     "start": 31.55,
+     "end": 31.67
+    },
+    {
+     "word": "mil",
+     "start": 31.67,
+     "end": 31.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.93,
+   "end": 32.91,
+   "text": "Flopado, 23 mil",
+   "words": [
+    {
+     "word": "Flopado,",
+     "start": 31.93,
+     "end": 32.43
+    },
+    {
+     "word": "23",
+     "start": 32.49,
+     "end": 32.71
+    },
+    {
+     "word": "mil",
+     "start": 32.71,
+     "end": 32.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.95,
+   "end": 33.45,
+   "text": "seguidor",
+   "words": [
+    {
+     "word": "seguidor",
+     "start": 32.95,
+     "end": 33.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.49,
+   "end": 34.53,
+   "text": "60 milhão",
+   "words": [
+    {
+     "word": "60",
+     "start": 33.49,
+     "end": 34.09
+    },
+    {
+     "word": "milhão",
+     "start": 34.09,
+     "end": 34.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.57,
+   "end": 35.68,
+   "text": "de seguidor!",
+   "words": [
+    {
+     "word": "de",
+     "start": 34.57,
+     "end": 34.87
+    },
+    {
+     "word": "seguidor!",
+     "start": 34.87,
+     "end": 35.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.31,
+   "end": 38.93,
+   "text": "Pode",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 38.31,
+     "end": 38.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.97,
+   "end": 40.22,
+   "text": "entrar, pode entrar",
+   "words": [
+    {
+     "word": "entrar,",
+     "start": 38.97,
+     "end": 39.31
+    },
+    {
+     "word": "pode",
+     "start": 39.47,
+     "end": 39.65
+    },
+    {
+     "word": "entrar",
+     "start": 39.65,
+     "end": 40.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.65,
+   "end": 44.27,
+   "text": "Cadê?",
+   "words": [
+    {
+     "word": "Cadê?",
+     "start": 43.65,
+     "end": 44.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.31,
+   "end": 44.95,
+   "text": "É o filho do",
+   "words": [
+    {
+     "word": "É",
+     "start": 44.31,
+     "end": 44.63
+    },
+    {
+     "word": "o",
+     "start": 44.63,
+     "end": 44.71
+    },
+    {
+     "word": "filho",
+     "start": 44.71,
+     "end": 44.87
+    },
+    {
+     "word": "do",
+     "start": 44.87,
+     "end": 44.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.99,
+   "end": 45.64,
+   "text": "Michael?",
+   "words": [
+    {
+     "word": "Michael?",
+     "start": 44.99,
+     "end": 45.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.29,
+   "end": 48.82,
+   "text": "É o filho",
+   "words": [
+    {
+     "word": "É",
+     "start": 46.29,
+     "end": 46.47
+    },
+    {
+     "word": "o",
+     "start": 46.47,
+     "end": 47.33
+    },
+    {
+     "word": "filho",
+     "start": 47.33,
+     "end": 48.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.86,
+   "end": 50.17,
+   "text": "do porra do Michael!",
+   "words": [
+    {
+     "word": "do",
+     "start": 48.86,
+     "end": 49.04
+    },
+    {
+     "word": "porra",
+     "start": 49.04,
+     "end": 49.32
+    },
+    {
+     "word": "do",
+     "start": 49.32,
+     "end": 49.4
+    },
+    {
+     "word": "Michael!",
+     "start": 49.4,
+     "end": 50.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.5,
+   "end": 52.71,
+   "text": "Nossa, tá acabadaço!",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 50.5,
+     "end": 51.16
+    },
+    {
+     "word": "tá",
+     "start": 51.28,
+     "end": 51.36
+    },
+    {
+     "word": "acabadaço!",
+     "start": 51.36,
+     "end": 52.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.09,
+   "end": 64.06,
+   "text": "Só",
+   "words": [
+    {
+     "word": "Só",
+     "start": 63.09,
+     "end": 64.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.95,
+   "end": 66.18,
+   "text": "mais Jimmy",
+   "words": [
+    {
+     "word": "mais",
+     "start": 64.95,
+     "end": 65.67
+    },
+    {
+     "word": "Jimmy",
+     "start": 65.67,
+     "end": 66.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.39,
+   "end": 69.67,
+   "text": "Cinco mil seguidor",
+   "words": [
+    {
+     "word": "Cinco",
+     "start": 68.39,
+     "end": 69.11
+    },
+    {
+     "word": "mil",
+     "start": 69.11,
+     "end": 69.25
+    },
+    {
+     "word": "seguidor",
+     "start": 69.25,
+     "end": 69.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.71,
+   "end": 72.29,
+   "text": "Flopado, flopado 150",
+   "words": [
+    {
+     "word": "Flopado,",
+     "start": 69.71,
+     "end": 70.77
+    },
+    {
+     "word": "flopado",
+     "start": 70.77,
+     "end": 71.65
+    },
+    {
+     "word": "150",
+     "start": 71.65,
+     "end": 72.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.33,
+   "end": 74.99,
+   "text": "mil Meio flopadinho ainda, né",
+   "words": [
+    {
+     "word": "mil",
+     "start": 72.33,
+     "end": 73.05
+    },
+    {
+     "word": "Meio",
+     "start": 73.05,
+     "end": 73.83
+    },
+    {
+     "word": "flopadinho",
+     "start": 73.83,
+     "end": 74.57
+    },
+    {
+     "word": "ainda,",
+     "start": 74.57,
+     "end": 74.85
+    },
+    {
+     "word": "né",
+     "start": 74.89,
+     "end": 74.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.03,
+   "end": 82.69,
+   "text": "Vou chamar",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 75.03,
+     "end": 76.11
+    },
+    {
+     "word": "chamar",
+     "start": 76.53,
+     "end": 82.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.73,
+   "end": 83.49,
+   "text": "ele e vou chamar",
+   "words": [
+    {
+     "word": "ele",
+     "start": 82.73,
+     "end": 83.09
+    },
+    {
+     "word": "e",
+     "start": 83.09,
+     "end": 83.23
+    },
+    {
+     "word": "vou",
+     "start": 83.23,
+     "end": 83.31
+    },
+    {
+     "word": "chamar",
+     "start": 83.31,
+     "end": 83.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.53,
+   "end": 84.5,
+   "text": "o Michael, né",
+   "words": [
+    {
+     "word": "o",
+     "start": 83.53,
+     "end": 83.63
+    },
+    {
+     "word": "Michael,",
+     "start": 83.63,
+     "end": 83.99
+    },
+    {
+     "word": "né",
+     "start": 84.13,
+     "end": 84.5
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

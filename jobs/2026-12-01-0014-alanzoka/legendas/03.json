@@ -1,0 +1,114 @@
+{
+ "segments": [
+  {
+   "start": 10.21,
+   "end": 11.34,
+   "text": "Ah, o",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 10.21,
+     "end": 10.57
+    },
+    {
+     "word": "o",
+     "start": 10.93,
+     "end": 11.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.84,
+   "end": 14.03,
+   "text": "que você tá fazendo?",
+   "words": [
+    {
+     "word": "que",
+     "start": 12.84,
+     "end": 12.94
+    },
+    {
+     "word": "você",
+     "start": 12.94,
+     "end": 13.1
+    },
+    {
+     "word": "tá",
+     "start": 13.1,
+     "end": 13.22
+    },
+    {
+     "word": "fazendo?",
+     "start": 13.22,
+     "end": 14.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.41,
+   "end": 25.38,
+   "text": "Ué, cara",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 24.41,
+     "end": 24.77
+    },
+    {
+     "word": "cara",
+     "start": 24.87,
+     "end": 25.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.99,
+   "end": 42.63,
+   "text": "Mano, vai ser",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 41.99,
+     "end": 42.35
+    },
+    {
+     "word": "vai",
+     "start": 42.43,
+     "end": 42.49
+    },
+    {
+     "word": "ser",
+     "start": 42.49,
+     "end": 42.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.67,
+   "end": 43.7,
+   "text": "o Jimmy, velho",
+   "words": [
+    {
+     "word": "o",
+     "start": 42.67,
+     "end": 42.83
+    },
+    {
+     "word": "Jimmy,",
+     "start": 42.83,
+     "end": 43.05
+    },
+    {
+     "word": "velho",
+     "start": 43.27,
+     "end": 43.7
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
