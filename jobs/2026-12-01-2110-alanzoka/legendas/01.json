@@ -1,0 +1,114 @@
+{
+ "segments": [
+  {
+   "start": 2.19,
+   "end": 2.97,
+   "text": "Fim das contas eu",
+   "words": [
+    {
+     "word": "Fim",
+     "start": 2.19,
+     "end": 2.39
+    },
+    {
+     "word": "das",
+     "start": 2.39,
+     "end": 2.49
+    },
+    {
+     "word": "contas",
+     "start": 2.49,
+     "end": 2.87
+    },
+    {
+     "word": "eu",
+     "start": 2.87,
+     "end": 2.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.01,
+   "end": 4.44,
+   "text": "não dei fuga, velho",
+   "words": [
+    {
+     "word": "não",
+     "start": 3.01,
+     "end": 3.13
+    },
+    {
+     "word": "dei",
+     "start": 3.13,
+     "end": 3.29
+    },
+    {
+     "word": "fuga,",
+     "start": 3.29,
+     "end": 3.73
+    },
+    {
+     "word": "velho",
+     "start": 3.75,
+     "end": 4.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.71,
+   "end": 9.36,
+   "text": "Cadê",
+   "words": [
+    {
+     "word": "Cadê",
+     "start": 8.71,
+     "end": 9.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.97,
+   "end": 45.96,
+   "text": "a porra do Jason",
+   "words": [
+    {
+     "word": "a",
+     "start": 44.97,
+     "end": 45.09
+    },
+    {
+     "word": "porra",
+     "start": 45.09,
+     "end": 45.29
+    },
+    {
+     "word": "do",
+     "start": 45.29,
+     "end": 45.37
+    },
+    {
+     "word": "Jason",
+     "start": 45.37,
+     "end": 45.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.01,
+   "end": 46.61,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 46.01,
+     "end": 46.61
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
