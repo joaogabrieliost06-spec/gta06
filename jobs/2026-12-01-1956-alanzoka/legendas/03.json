@@ -1,0 +1,515 @@
+{
+ "segments": [
+  {
+   "start": 3.15,
+   "end": 4.41,
+   "text": "Ah, caralho",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 3.15,
+     "end": 3.61
+    },
+    {
+     "word": "caralho",
+     "start": 3.99,
+     "end": 4.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.45,
+   "end": 5.01,
+   "text": "carregamos muito",
+   "words": [
+    {
+     "word": "carregamos",
+     "start": 4.45,
+     "end": 4.83
+    },
+    {
+     "word": "muito",
+     "start": 4.83,
+     "end": 5.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.05,
+   "end": 5.99,
+   "text": "dinheiro nessa, tá?",
+   "words": [
+    {
+     "word": "dinheiro",
+     "start": 5.05,
+     "end": 5.31
+    },
+    {
+     "word": "nessa,",
+     "start": 5.31,
+     "end": 5.57
+    },
+    {
+     "word": "tá?",
+     "start": 5.71,
+     "end": 5.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.03,
+   "end": 6.63,
+   "text": "Só",
+   "words": [
+    {
+     "word": "Só",
+     "start": 6.03,
+     "end": 6.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.76,
+   "end": 7.36,
+   "text": "trocar de carro",
+   "words": [
+    {
+     "word": "trocar",
+     "start": 6.76,
+     "end": 7.04
+    },
+    {
+     "word": "de",
+     "start": 7.04,
+     "end": 7.18
+    },
+    {
+     "word": "carro",
+     "start": 7.18,
+     "end": 7.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.4,
+   "end": 8.54,
+   "text": "que a gente tá reconhecendo essa",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.4,
+     "end": 7.54
+    },
+    {
+     "word": "a",
+     "start": 7.54,
+     "end": 7.64
+    },
+    {
+     "word": "gente",
+     "start": 7.64,
+     "end": 7.74
+    },
+    {
+     "word": "tá",
+     "start": 7.74,
+     "end": 7.88
+    },
+    {
+     "word": "reconhecendo",
+     "start": 7.88,
+     "end": 8.4
+    },
+    {
+     "word": "essa",
+     "start": 8.4,
+     "end": 8.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.58,
+   "end": 9.49,
+   "text": "região, mano",
+   "words": [
+    {
+     "word": "região,",
+     "start": 8.58,
+     "end": 8.98
+    },
+    {
+     "word": "mano",
+     "start": 9.08,
+     "end": 9.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.09,
+   "end": 13.65,
+   "text": "next stage eu gosto",
+   "words": [
+    {
+     "word": "next",
+     "start": 13.09,
+     "end": 13.29
+    },
+    {
+     "word": "stage",
+     "start": 13.29,
+     "end": 13.51
+    },
+    {
+     "word": "eu",
+     "start": 13.51,
+     "end": 13.59
+    },
+    {
+     "word": "gosto",
+     "start": 13.59,
+     "end": 13.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.69,
+   "end": 14.68,
+   "text": "de arriscar, né?",
+   "words": [
+    {
+     "word": "de",
+     "start": 13.69,
+     "end": 13.79
+    },
+    {
+     "word": "arriscar,",
+     "start": 13.79,
+     "end": 14.31
+    },
+    {
+     "word": "né?",
+     "start": 14.35,
+     "end": 14.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.52,
+   "end": 23.16,
+   "text": "Bugou o som",
+   "words": [
+    {
+     "word": "Bugou",
+     "start": 22.52,
+     "end": 22.86
+    },
+    {
+     "word": "o",
+     "start": 22.86,
+     "end": 23.0
+    },
+    {
+     "word": "som",
+     "start": 23.0,
+     "end": 23.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.2,
+   "end": 24.27,
+   "text": "o som do boost",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.2,
+     "end": 23.26
+    },
+    {
+     "word": "som",
+     "start": 23.26,
+     "end": 23.34
+    },
+    {
+     "word": "do",
+     "start": 23.34,
+     "end": 23.68
+    },
+    {
+     "word": "boost",
+     "start": 23.68,
+     "end": 24.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.94,
+   "end": 25.57,
+   "text": "bonito",
+   "words": [
+    {
+     "word": "bonito",
+     "start": 24.94,
+     "end": 25.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.93,
+   "end": 66.58,
+   "text": "Irmão",
+   "words": [
+    {
+     "word": "Irmão",
+     "start": 65.93,
+     "end": 66.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.11,
+   "end": 67.71,
+   "text": "aqui a gente",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 67.11,
+     "end": 67.49
+    },
+    {
+     "word": "a",
+     "start": 67.49,
+     "end": 67.63
+    },
+    {
+     "word": "gente",
+     "start": 67.63,
+     "end": 67.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.75,
+   "end": 69.59,
+   "text": "estourou 116 mil",
+   "words": [
+    {
+     "word": "estourou",
+     "start": 67.75,
+     "end": 68.19
+    },
+    {
+     "word": "116",
+     "start": 68.19,
+     "end": 69.17
+    },
+    {
+     "word": "mil",
+     "start": 69.17,
+     "end": 69.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.63,
+   "end": 70.23,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 69.63,
+     "end": 70.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.9,
+   "end": 76.33,
+   "text": "116 mil, mano",
+   "words": [
+    {
+     "word": "116",
+     "start": 74.9,
+     "end": 75.3
+    },
+    {
+     "word": "mil,",
+     "start": 75.3,
+     "end": 75.7
+    },
+    {
+     "word": "mano",
+     "start": 75.78,
+     "end": 76.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.92,
+   "end": 85.02,
+   "text": "e... eu não vou perguntar",
+   "words": [
+    {
+     "word": "e...",
+     "start": 83.92,
+     "end": 84.32
+    },
+    {
+     "word": "eu",
+     "start": 84.32,
+     "end": 84.48
+    },
+    {
+     "word": "não",
+     "start": 84.48,
+     "end": 84.56
+    },
+    {
+     "word": "vou",
+     "start": 84.56,
+     "end": 84.66
+    },
+    {
+     "word": "perguntar",
+     "start": 84.66,
+     "end": 85.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.06,
+   "end": 85.84,
+   "text": "de trabalho agora",
+   "words": [
+    {
+     "word": "de",
+     "start": 85.06,
+     "end": 85.18
+    },
+    {
+     "word": "trabalho",
+     "start": 85.18,
+     "end": 85.48
+    },
+    {
+     "word": "agora",
+     "start": 85.48,
+     "end": 85.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.88,
+   "end": 87.0,
+   "text": "porque às vezes vai ser por tempo",
+   "words": [
+    {
+     "word": "porque",
+     "start": 85.88,
+     "end": 85.98
+    },
+    {
+     "word": "às",
+     "start": 85.98,
+     "end": 86.1
+    },
+    {
+     "word": "vezes",
+     "start": 86.1,
+     "end": 86.18
+    },
+    {
+     "word": "vai",
+     "start": 86.18,
+     "end": 86.32
+    },
+    {
+     "word": "ser",
+     "start": 86.32,
+     "end": 86.46
+    },
+    {
+     "word": "por",
+     "start": 86.46,
+     "end": 86.66
+    },
+    {
+     "word": "tempo",
+     "start": 86.66,
+     "end": 87.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.04,
+   "end": 88.02,
+   "text": "e eu quero dormir",
+   "words": [
+    {
+     "word": "e",
+     "start": 87.04,
+     "end": 87.24
+    },
+    {
+     "word": "eu",
+     "start": 87.24,
+     "end": 87.34
+    },
+    {
+     "word": "quero",
+     "start": 87.34,
+     "end": 87.62
+    },
+    {
+     "word": "dormir",
+     "start": 87.62,
+     "end": 88.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 88.06,
+   "end": 89.09,
+   "text": "fazer amor, velho",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 88.06,
+     "end": 88.22
+    },
+    {
+     "word": "amor,",
+     "start": 88.22,
+     "end": 88.58
+    },
+    {
+     "word": "velho",
+     "start": 88.62,
+     "end": 89.09
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
