@@ -1,0 +1,456 @@
+{
+ "segments": [
+  {
+   "start": 10.31,
+   "end": 14.26,
+   "text": "É que eu",
+   "words": [
+    {
+     "word": "É",
+     "start": 10.31,
+     "end": 10.67
+    },
+    {
+     "word": "que",
+     "start": 10.67,
+     "end": 11.03
+    },
+    {
+     "word": "eu",
+     "start": 11.03,
+     "end": 14.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.25,
+   "end": 20.46,
+   "text": "fujo pelo mar, mano",
+   "words": [
+    {
+     "word": "fujo",
+     "start": 19.25,
+     "end": 19.47
+    },
+    {
+     "word": "pelo",
+     "start": 19.47,
+     "end": 19.65
+    },
+    {
+     "word": "mar,",
+     "start": 19.65,
+     "end": 19.95
+    },
+    {
+     "word": "mano",
+     "start": 20.03,
+     "end": 20.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.51,
+   "end": 24.66,
+   "text": "Tenho arma ainda?",
+   "words": [
+    {
+     "word": "Tenho",
+     "start": 23.51,
+     "end": 23.87
+    },
+    {
+     "word": "arma",
+     "start": 23.87,
+     "end": 24.13
+    },
+    {
+     "word": "ainda?",
+     "start": 24.13,
+     "end": 24.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.12,
+   "end": 26.76,
+   "text": "Ah, tem um jet",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 26.12,
+     "end": 26.48
+    },
+    {
+     "word": "tem",
+     "start": 26.5,
+     "end": 26.55
+    },
+    {
+     "word": "um",
+     "start": 26.55,
+     "end": 26.66
+    },
+    {
+     "word": "jet",
+     "start": 26.66,
+     "end": 26.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.8,
+   "end": 28.08,
+   "text": "ski aqui, pô, vou meter o pé",
+   "words": [
+    {
+     "word": "ski",
+     "start": 26.8,
+     "end": 27.08
+    },
+    {
+     "word": "aqui,",
+     "start": 27.08,
+     "end": 27.3
+    },
+    {
+     "word": "pô,",
+     "start": 27.38,
+     "end": 27.52
+    },
+    {
+     "word": "vou",
+     "start": 27.56,
+     "end": 27.66
+    },
+    {
+     "word": "meter",
+     "start": 27.66,
+     "end": 27.88
+    },
+    {
+     "word": "o",
+     "start": 27.88,
+     "end": 27.98
+    },
+    {
+     "word": "pé",
+     "start": 27.98,
+     "end": 28.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.12,
+   "end": 28.78,
+   "text": "de jet ski, cê",
+   "words": [
+    {
+     "word": "de",
+     "start": 28.12,
+     "end": 28.2
+    },
+    {
+     "word": "jet",
+     "start": 28.2,
+     "end": 28.34
+    },
+    {
+     "word": "ski,",
+     "start": 28.34,
+     "end": 28.58
+    },
+    {
+     "word": "cê",
+     "start": 28.68,
+     "end": 28.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.82,
+   "end": 29.71,
+   "text": "é louco Pra",
+   "words": [
+    {
+     "word": "é",
+     "start": 28.82,
+     "end": 28.88
+    },
+    {
+     "word": "louco",
+     "start": 28.88,
+     "end": 29.12
+    },
+    {
+     "word": "Pra",
+     "start": 29.12,
+     "end": 29.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.09,
+   "end": 40.34,
+   "text": "salvar",
+   "words": [
+    {
+     "word": "salvar",
+     "start": 38.09,
+     "end": 40.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.71,
+   "end": 42.18,
+   "text": "o jogo, mano Não",
+   "words": [
+    {
+     "word": "o",
+     "start": 40.71,
+     "end": 40.87
+    },
+    {
+     "word": "jogo,",
+     "start": 40.87,
+     "end": 41.17
+    },
+    {
+     "word": "mano",
+     "start": 41.25,
+     "end": 41.53
+    },
+    {
+     "word": "Não",
+     "start": 41.53,
+     "end": 42.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.53,
+   "end": 43.61,
+   "text": "dá, gente, tá no meio da missão",
+   "words": [
+    {
+     "word": "dá,",
+     "start": 42.53,
+     "end": 42.71
+    },
+    {
+     "word": "gente,",
+     "start": 42.79,
+     "end": 42.85
+    },
+    {
+     "word": "tá",
+     "start": 42.93,
+     "end": 42.98
+    },
+    {
+     "word": "no",
+     "start": 42.98,
+     "end": 43.05
+    },
+    {
+     "word": "meio",
+     "start": 43.05,
+     "end": 43.13
+    },
+    {
+     "word": "da",
+     "start": 43.13,
+     "end": 43.25
+    },
+    {
+     "word": "missão",
+     "start": 43.25,
+     "end": 43.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.65,
+   "end": 44.55,
+   "text": "ainda, velho",
+   "words": [
+    {
+     "word": "ainda,",
+     "start": 43.65,
+     "end": 43.91
+    },
+    {
+     "word": "velho",
+     "start": 43.91,
+     "end": 44.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.59,
+   "end": 45.52,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 44.59,
+     "end": 45.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.71,
+   "end": 48.55,
+   "text": "será que eu não vou conseguir fazer",
+   "words": [
+    {
+     "word": "será",
+     "start": 47.71,
+     "end": 47.79
+    },
+    {
+     "word": "que",
+     "start": 47.79,
+     "end": 47.91
+    },
+    {
+     "word": "eu",
+     "start": 47.91,
+     "end": 47.97
+    },
+    {
+     "word": "não",
+     "start": 47.97,
+     "end": 48.03
+    },
+    {
+     "word": "vou",
+     "start": 48.03,
+     "end": 48.13
+    },
+    {
+     "word": "conseguir",
+     "start": 48.13,
+     "end": 48.37
+    },
+    {
+     "word": "fazer",
+     "start": 48.37,
+     "end": 48.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.59,
+   "end": 49.82,
+   "text": "nunca mais nada?",
+   "words": [
+    {
+     "word": "nunca",
+     "start": 48.59,
+     "end": 48.83
+    },
+    {
+     "word": "mais",
+     "start": 48.83,
+     "end": 49.17
+    },
+    {
+     "word": "nada?",
+     "start": 49.17,
+     "end": 49.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.38,
+   "end": 51.96,
+   "text": "Minhas missões",
+   "words": [
+    {
+     "word": "Minhas",
+     "start": 51.38,
+     "end": 51.74
+    },
+    {
+     "word": "missões",
+     "start": 51.74,
+     "end": 51.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.0,
+   "end": 52.83,
+   "text": "sumiram",
+   "words": [
+    {
+     "word": "sumiram",
+     "start": 52.0,
+     "end": 52.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.49,
+   "end": 56.24,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 54.49,
+     "end": 56.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.38,
+   "end": 64.43,
+   "text": "sabia, pô",
+   "words": [
+    {
+     "word": "sabia,",
+     "start": 60.38,
+     "end": 62.96
+    },
+    {
+     "word": "pô",
+     "start": 63.32,
+     "end": 64.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.69,
+   "end": 68.42,
+   "text": "triste",
+   "words": [
+    {
+     "word": "triste",
+     "start": 67.69,
+     "end": 68.42
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

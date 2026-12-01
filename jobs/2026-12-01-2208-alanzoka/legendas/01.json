@@ -1,0 +1,281 @@
+{
+ "segments": [
+  {
+   "start": 7.72,
+   "end": 8.86,
+   "text": "Calma, a gente perdeu",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 7.72,
+     "end": 8.32
+    },
+    {
+     "word": "a",
+     "start": 8.42,
+     "end": 8.47
+    },
+    {
+     "word": "gente",
+     "start": 8.47,
+     "end": 8.54
+    },
+    {
+     "word": "perdeu",
+     "start": 8.54,
+     "end": 8.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.9,
+   "end": 10.29,
+   "text": "tudo, até os carros",
+   "words": [
+    {
+     "word": "tudo,",
+     "start": 8.9,
+     "end": 9.16
+    },
+    {
+     "word": "até",
+     "start": 9.2,
+     "end": 9.38
+    },
+    {
+     "word": "os",
+     "start": 9.38,
+     "end": 9.58
+    },
+    {
+     "word": "carros",
+     "start": 9.58,
+     "end": 10.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.13,
+   "end": 12.98,
+   "text": "Meu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 12.13,
+     "end": 12.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.25,
+   "end": 15.09,
+   "text": "Deus, ué",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 14.25,
+     "end": 14.43
+    },
+    {
+     "word": "ué",
+     "start": 14.87,
+     "end": 15.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.13,
+   "end": 15.94,
+   "text": "meu celular bugou",
+   "words": [
+    {
+     "word": "meu",
+     "start": 15.13,
+     "end": 15.19
+    },
+    {
+     "word": "celular",
+     "start": 15.19,
+     "end": 15.37
+    },
+    {
+     "word": "bugou",
+     "start": 15.37,
+     "end": 15.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.22,
+   "end": 25.67,
+   "text": "Conta congelada",
+   "words": [
+    {
+     "word": "Conta",
+     "start": 24.22,
+     "end": 24.82
+    },
+    {
+     "word": "congelada",
+     "start": 24.82,
+     "end": 25.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.96,
+   "end": 28.64,
+   "text": "pagar alguém, conta",
+   "words": [
+    {
+     "word": "pagar",
+     "start": 26.96,
+     "end": 27.48
+    },
+    {
+     "word": "alguém,",
+     "start": 27.48,
+     "end": 28.02
+    },
+    {
+     "word": "conta",
+     "start": 28.34,
+     "end": 28.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.68,
+   "end": 30.48,
+   "text": "congelada Calma",
+   "words": [
+    {
+     "word": "congelada",
+     "start": 28.68,
+     "end": 29.28
+    },
+    {
+     "word": "Calma",
+     "start": 29.28,
+     "end": 30.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.52,
+   "end": 31.23,
+   "text": "bebezinha",
+   "words": [
+    {
+     "word": "bebezinha",
+     "start": 30.52,
+     "end": 31.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.53,
+   "end": 33.53,
+   "text": "Caralho, bloquearam",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 32.53,
+     "end": 33.13
+    },
+    {
+     "word": "bloquearam",
+     "start": 33.17,
+     "end": 33.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.57,
+   "end": 34.88,
+   "text": "tudo nós, mano",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 33.57,
+     "end": 33.81
+    },
+    {
+     "word": "nós,",
+     "start": 33.81,
+     "end": 34.21
+    },
+    {
+     "word": "mano",
+     "start": 34.31,
+     "end": 34.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.59,
+   "end": 69.36,
+   "text": "Vamos",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 68.59,
+     "end": 69.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.64,
+   "end": 70.27,
+   "text": "nessa bomba aqui",
+   "words": [
+    {
+     "word": "nessa",
+     "start": 69.64,
+     "end": 69.88
+    },
+    {
+     "word": "bomba",
+     "start": 69.88,
+     "end": 70.22
+    },
+    {
+     "word": "aqui",
+     "start": 70.22,
+     "end": 70.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.3,
+   "end": 70.93,
+   "text": "mesmo, né?",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 70.3,
+     "end": 70.54
+    },
+    {
+     "word": "né?",
+     "start": 70.58,
+     "end": 70.93
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
