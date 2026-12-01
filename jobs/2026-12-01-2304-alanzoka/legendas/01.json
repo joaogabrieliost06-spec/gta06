@@ -1,0 +1,366 @@
+{
+ "segments": [
+  {
+   "start": 4.63,
+   "end": 5.69,
+   "text": "Entra? Não dá pra entrar",
+   "words": [
+    {
+     "word": "Entra?",
+     "start": 4.63,
+     "end": 4.91
+    },
+    {
+     "word": "Não",
+     "start": 5.03,
+     "end": 5.11
+    },
+    {
+     "word": "dá",
+     "start": 5.11,
+     "end": 5.25
+    },
+    {
+     "word": "pra",
+     "start": 5.25,
+     "end": 5.41
+    },
+    {
+     "word": "entrar",
+     "start": 5.41,
+     "end": 5.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.73,
+   "end": 6.33,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 5.73,
+     "end": 6.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.61,
+   "end": 8.53,
+   "text": "Os mais caros?",
+   "words": [
+    {
+     "word": "Os",
+     "start": 7.61,
+     "end": 7.762
+    },
+    {
+     "word": "mais",
+     "start": 7.762,
+     "end": 8.015
+    },
+    {
+     "word": "caros?",
+     "start": 8.015,
+     "end": 8.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.57,
+   "end": 9.29,
+   "text": "Ah, os mais caros",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 8.57,
+     "end": 8.73
+    },
+    {
+     "word": "os",
+     "start": 8.83,
+     "end": 8.93
+    },
+    {
+     "word": "mais",
+     "start": 8.93,
+     "end": 9.097
+    },
+    {
+     "word": "caros",
+     "start": 9.097,
+     "end": 9.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.33,
+   "end": 9.98,
+   "text": "cara, então",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 9.33,
+     "end": 9.49
+    },
+    {
+     "word": "então",
+     "start": 9.53,
+     "end": 9.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.19,
+   "end": 13.69,
+   "text": "nem vi que tava aberto o caminhão Achei que ele tinha",
+   "words": [
+    {
+     "word": "nem",
+     "start": 12.19,
+     "end": 12.33
+    },
+    {
+     "word": "vi",
+     "start": 12.33,
+     "end": 12.43
+    },
+    {
+     "word": "que",
+     "start": 12.43,
+     "end": 12.51
+    },
+    {
+     "word": "tava",
+     "start": 12.51,
+     "end": 12.63
+    },
+    {
+     "word": "aberto",
+     "start": 12.63,
+     "end": 12.95
+    },
+    {
+     "word": "o",
+     "start": 12.95,
+     "end": 13.07
+    },
+    {
+     "word": "caminhão",
+     "start": 13.07,
+     "end": 13.29
+    },
+    {
+     "word": "Achei",
+     "start": 13.29,
+     "end": 13.45
+    },
+    {
+     "word": "que",
+     "start": 13.45,
+     "end": 13.55
+    },
+    {
+     "word": "ele",
+     "start": 13.55,
+     "end": 13.63
+    },
+    {
+     "word": "tinha",
+     "start": 13.63,
+     "end": 13.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.73,
+   "end": 14.84,
+   "text": "fechado, mano",
+   "words": [
+    {
+     "word": "fechado,",
+     "start": 13.73,
+     "end": 14.29
+    },
+    {
+     "word": "mano",
+     "start": 14.43,
+     "end": 14.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.21,
+   "end": 18.81,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 18.21,
+     "end": 18.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.58,
+   "end": 27.08,
+   "text": "jurava que eu vi",
+   "words": [
+    {
+     "word": "jurava",
+     "start": 26.58,
+     "end": 26.86
+    },
+    {
+     "word": "que",
+     "start": 26.86,
+     "end": 26.98
+    },
+    {
+     "word": "eu",
+     "start": 26.98,
+     "end": 27.03
+    },
+    {
+     "word": "vi",
+     "start": 27.03,
+     "end": 27.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.12,
+   "end": 28.0,
+   "text": "o fechar o caminhão",
+   "words": [
+    {
+     "word": "o",
+     "start": 27.12,
+     "end": 27.22
+    },
+    {
+     "word": "fechar",
+     "start": 27.22,
+     "end": 27.58
+    },
+    {
+     "word": "o",
+     "start": 27.58,
+     "end": 27.68
+    },
+    {
+     "word": "caminhão",
+     "start": 27.68,
+     "end": 28.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.04,
+   "end": 28.77,
+   "text": "mano Ah",
+   "words": [
+    {
+     "word": "mano",
+     "start": 28.04,
+     "end": 28.26
+    },
+    {
+     "word": "Ah",
+     "start": 28.26,
+     "end": 28.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.53,
+   "end": 33.73,
+   "text": "pro Iapé também, mano O jogo me",
+   "words": [
+    {
+     "word": "pro",
+     "start": 32.53,
+     "end": 32.61
+    },
+    {
+     "word": "Iapé",
+     "start": 32.61,
+     "end": 32.97
+    },
+    {
+     "word": "também,",
+     "start": 32.97,
+     "end": 33.21
+    },
+    {
+     "word": "mano",
+     "start": 33.33,
+     "end": 33.45
+    },
+    {
+     "word": "O",
+     "start": 33.45,
+     "end": 33.57
+    },
+    {
+     "word": "jogo",
+     "start": 33.57,
+     "end": 33.65
+    },
+    {
+     "word": "me",
+     "start": 33.65,
+     "end": 33.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.77,
+   "end": 34.74,
+   "text": "deu duas opções",
+   "words": [
+    {
+     "word": "deu",
+     "start": 33.77,
+     "end": 33.91
+    },
+    {
+     "word": "duas",
+     "start": 33.91,
+     "end": 34.11
+    },
+    {
+     "word": "opções",
+     "start": 34.11,
+     "end": 34.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.51,
+   "end": 40.11,
+   "text": "É?",
+   "words": [
+    {
+     "word": "É?",
+     "start": 39.51,
+     "end": 40.11
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "segments": [
+  {
+   "start": 0.97,
+   "end": 1.7,
+   "text": "Didi?",
+   "words": [
+    {
+     "word": "Didi?",
+     "start": 0.97,
+     "end": 1.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.85,
+   "end": 12.66,
+   "text": "É o Nico Bellic?",
+   "words": [
+    {
+     "word": "É",
+     "start": 9.85,
+     "end": 10.93
+    },
+    {
+     "word": "o",
+     "start": 10.93,
+     "end": 11.75
+    },
+    {
+     "word": "Nico",
+     "start": 11.75,
+     "end": 11.91
+    },
+    {
+     "word": "Bellic?",
+     "start": 11.91,
+     "end": 12.66
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
