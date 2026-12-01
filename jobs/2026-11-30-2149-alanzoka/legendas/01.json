@@ -1,0 +1,436 @@
+{
+ "segments": [
+  {
+   "start": 10.95,
+   "end": 11.79,
+   "text": "Estão contando",
+   "words": [
+    {
+     "word": "Estão",
+     "start": 10.95,
+     "end": 11.39
+    },
+    {
+     "word": "contando",
+     "start": 11.39,
+     "end": 11.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.83,
+   "end": 12.83,
+   "text": "as pessoas Posso",
+   "words": [
+    {
+     "word": "as",
+     "start": 11.83,
+     "end": 11.95
+    },
+    {
+     "word": "pessoas",
+     "start": 11.95,
+     "end": 12.31
+    },
+    {
+     "word": "Posso",
+     "start": 12.31,
+     "end": 12.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.87,
+   "end": 14.07,
+   "text": "meter o pé?",
+   "words": [
+    {
+     "word": "meter",
+     "start": 12.87,
+     "end": 13.01
+    },
+    {
+     "word": "o",
+     "start": 13.01,
+     "end": 13.15
+    },
+    {
+     "word": "pé?",
+     "start": 13.15,
+     "end": 14.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.11,
+   "end": 15.34,
+   "text": "Meti o pé Meu",
+   "words": [
+    {
+     "word": "Meti",
+     "start": 14.11,
+     "end": 14.35
+    },
+    {
+     "word": "o",
+     "start": 14.35,
+     "end": 14.4
+    },
+    {
+     "word": "pé",
+     "start": 14.4,
+     "end": 14.61
+    },
+    {
+     "word": "Meu",
+     "start": 14.61,
+     "end": 15.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.18,
+   "end": 27.99,
+   "text": "Deus, tá vindo bombeiro, mano A",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 26.18,
+     "end": 26.3
+    },
+    {
+     "word": "tá",
+     "start": 26.36,
+     "end": 26.41
+    },
+    {
+     "word": "vindo",
+     "start": 26.41,
+     "end": 26.54
+    },
+    {
+     "word": "bombeiro,",
+     "start": 26.54,
+     "end": 27.08
+    },
+    {
+     "word": "mano",
+     "start": 27.08,
+     "end": 27.26
+    },
+    {
+     "word": "A",
+     "start": 27.26,
+     "end": 27.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.69,
+   "end": 29.19,
+   "text": "bag?",
+   "words": [
+    {
+     "word": "bag?",
+     "start": 28.69,
+     "end": 29.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.23,
+   "end": 29.93,
+   "text": "Meu Deus, esqueci",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 29.23,
+     "end": 29.41
+    },
+    {
+     "word": "Deus,",
+     "start": 29.41,
+     "end": 29.55
+    },
+    {
+     "word": "esqueci",
+     "start": 29.73,
+     "end": 29.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.97,
+   "end": 31.2,
+   "text": "minha bag Não",
+   "words": [
+    {
+     "word": "minha",
+     "start": 29.97,
+     "end": 30.07
+    },
+    {
+     "word": "bag",
+     "start": 30.07,
+     "end": 30.43
+    },
+    {
+     "word": "Não",
+     "start": 30.43,
+     "end": 31.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.73,
+   "end": 45.21,
+   "text": "dá pra pegar",
+   "words": [
+    {
+     "word": "dá",
+     "start": 44.73,
+     "end": 44.87
+    },
+    {
+     "word": "pra",
+     "start": 44.87,
+     "end": 44.99
+    },
+    {
+     "word": "pegar",
+     "start": 44.99,
+     "end": 45.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.25,
+   "end": 46.36,
+   "text": "a bag, pô",
+   "words": [
+    {
+     "word": "a",
+     "start": 45.25,
+     "end": 45.39
+    },
+    {
+     "word": "bag,",
+     "start": 45.39,
+     "end": 45.61
+    },
+    {
+     "word": "pô",
+     "start": 45.65,
+     "end": 46.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.21,
+   "end": 65.21,
+   "text": "Wrong way que",
+   "words": [
+    {
+     "word": "Wrong",
+     "start": 64.21,
+     "end": 64.49
+    },
+    {
+     "word": "way",
+     "start": 64.49,
+     "end": 64.85
+    },
+    {
+     "word": "que",
+     "start": 65.09,
+     "end": 65.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.25,
+   "end": 66.63,
+   "text": "é o... Ué, wrong way mais",
+   "words": [
+    {
+     "word": "é",
+     "start": 65.25,
+     "end": 65.33
+    },
+    {
+     "word": "o...",
+     "start": 65.33,
+     "end": 65.65
+    },
+    {
+     "word": "Ué,",
+     "start": 65.65,
+     "end": 65.89
+    },
+    {
+     "word": "wrong",
+     "start": 65.97,
+     "end": 66.15
+    },
+    {
+     "word": "way",
+     "start": 66.15,
+     "end": 66.43
+    },
+    {
+     "word": "mais",
+     "start": 66.43,
+     "end": 66.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.67,
+   "end": 67.32,
+   "text": "abre?",
+   "words": [
+    {
+     "word": "abre?",
+     "start": 66.67,
+     "end": 67.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.64,
+   "end": 68.56,
+   "text": "Vou sair pelo wrong",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 67.64,
+     "end": 67.92
+    },
+    {
+     "word": "sair",
+     "start": 67.92,
+     "end": 68.1
+    },
+    {
+     "word": "pelo",
+     "start": 68.1,
+     "end": 68.32
+    },
+    {
+     "word": "wrong",
+     "start": 68.32,
+     "end": 68.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.6,
+   "end": 69.61,
+   "text": "way, então, mesmo",
+   "words": [
+    {
+     "word": "way,",
+     "start": 68.6,
+     "end": 68.9
+    },
+    {
+     "word": "então,",
+     "start": 68.9,
+     "end": 69.16
+    },
+    {
+     "word": "mesmo",
+     "start": 69.22,
+     "end": 69.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.66,
+   "end": 75.35,
+   "text": "Indetectável",
+   "words": [
+    {
+     "word": "Indetectável",
+     "start": 74.66,
+     "end": 75.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.56,
+   "end": 81.04,
+   "text": "é mais",
+   "words": [
+    {
+     "word": "é",
+     "start": 80.56,
+     "end": 80.86
+    },
+    {
+     "word": "mais",
+     "start": 80.86,
+     "end": 81.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.08,
+   "end": 82.18,
+   "text": "uma principal, hein",
+   "words": [
+    {
+     "word": "uma",
+     "start": 81.08,
+     "end": 81.2
+    },
+    {
+     "word": "principal,",
+     "start": 81.2,
+     "end": 81.8
+    },
+    {
+     "word": "hein",
+     "start": 81.98,
+     "end": 82.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.22,
+   "end": 83.21,
+   "text": "Fala dele",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 82.22,
+     "end": 82.56
+    },
+    {
+     "word": "dele",
+     "start": 82.56,
+     "end": 83.21
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
