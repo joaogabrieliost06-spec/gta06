@@ -1,0 +1,10 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, carro forte, caixa forte, alarme, fuga, polícia, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:12:25", "fim": "0:13:55", "titulo": "MENTIRAM PRA MIM!"},
+  {"id": "02", "inicio": "0:13:55", "fim": "0:15:25", "titulo": "A FUGA MAIS RÁPIDA DA MINHA VIDA"},
+  {"id": "03", "inicio": "0:16:00", "fim": "0:17:30", "titulo": "116 MIL, MANO"}
+ ]
+}
