@@ -1,0 +1,126 @@
+{
+ "segments": [
+  {
+   "start": 11.03,
+   "end": 12.27,
+   "text": "Por isso que eles estavam falando pra ela pegar",
+   "words": [
+    {
+     "word": "Por",
+     "start": 11.03,
+     "end": 11.15
+    },
+    {
+     "word": "isso",
+     "start": 11.15,
+     "end": 11.23
+    },
+    {
+     "word": "que",
+     "start": 11.23,
+     "end": 11.31
+    },
+    {
+     "word": "eles",
+     "start": 11.31,
+     "end": 11.43
+    },
+    {
+     "word": "estavam",
+     "start": 11.43,
+     "end": 11.53
+    },
+    {
+     "word": "falando",
+     "start": 11.53,
+     "end": 11.87
+    },
+    {
+     "word": "pra",
+     "start": 11.87,
+     "end": 11.99
+    },
+    {
+     "word": "ela",
+     "start": 11.99,
+     "end": 12.13
+    },
+    {
+     "word": "pegar",
+     "start": 12.13,
+     "end": 12.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.31,
+   "end": 13.7,
+   "text": "um carro elétrico",
+   "words": [
+    {
+     "word": "um",
+     "start": 12.31,
+     "end": 12.43
+    },
+    {
+     "word": "carro",
+     "start": 12.43,
+     "end": 12.73
+    },
+    {
+     "word": "elétrico",
+     "start": 12.73,
+     "end": 13.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.92,
+   "end": 25.74,
+   "text": "Porque eles são",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 24.92,
+     "end": 25.24
+    },
+    {
+     "word": "eles",
+     "start": 25.24,
+     "end": 25.56
+    },
+    {
+     "word": "são",
+     "start": 25.56,
+     "end": 25.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.78,
+   "end": 26.99,
+   "text": "contra o combustível",
+   "words": [
+    {
+     "word": "contra",
+     "start": 25.78,
+     "end": 26.02
+    },
+    {
+     "word": "o",
+     "start": 26.02,
+     "end": 26.14
+    },
+    {
+     "word": "combustível",
+     "start": 26.14,
+     "end": 26.99
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
