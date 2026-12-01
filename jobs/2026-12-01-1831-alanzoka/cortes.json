@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, Raul, Nate, Omar, aeroporto, avião, rabo de peixe, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:05", "fim": "0:02:35", "titulo": "QUE PLANO BOM, HEIN"},
+  {"id": "02", "inicio": "0:06:00", "fim": "0:07:30", "titulo": "O GOLPE DEU ERRADO"},
+  {"id": "03", "inicio": "0:07:30", "fim": "0:09:00", "titulo": "F PRO NATE"},
+  {"id": "04", "inicio": "0:13:50", "fim": "0:15:20", "titulo": "ELE QUEBROU A COLUNA DELA"},
+  {"id": "05", "inicio": "0:17:25", "fim": "0:18:55", "titulo": "TIROTEIO DENTRO DO AVIÃO"}
+ ]
+}
