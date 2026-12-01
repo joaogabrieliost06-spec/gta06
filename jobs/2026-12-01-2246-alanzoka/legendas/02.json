@@ -1,0 +1,231 @@
+{
+ "segments": [
+  {
+   "start": 0.3,
+   "end": 0.82,
+   "text": "O que, eu passo",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.3,
+     "end": 0.5
+    },
+    {
+     "word": "que,",
+     "start": 0.58,
+     "end": 0.63
+    },
+    {
+     "word": "eu",
+     "start": 0.63,
+     "end": 0.77
+    },
+    {
+     "word": "passo",
+     "start": 0.77,
+     "end": 0.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.8,
+   "end": 1.6,
+   "text": "por baixo, mano?",
+   "words": [
+    {
+     "word": "por",
+     "start": 0.8,
+     "end": 0.98
+    },
+    {
+     "word": "baixo,",
+     "start": 0.98,
+     "end": 1.3
+    },
+    {
+     "word": "mano?",
+     "start": 1.4,
+     "end": 1.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.64,
+   "end": 2.32,
+   "text": "Eu tenho um dom",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 1.64,
+     "end": 1.74
+    },
+    {
+     "word": "tenho",
+     "start": 1.74,
+     "end": 1.88
+    },
+    {
+     "word": "um",
+     "start": 1.88,
+     "end": 2.1
+    },
+    {
+     "word": "dom",
+     "start": 2.1,
+     "end": 2.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.36,
+   "end": 2.96,
+   "text": "tá?",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 2.36,
+     "end": 2.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.2,
+   "end": 6.06,
+   "text": "O jogo não deixou",
+   "words": [
+    {
+     "word": "O",
+     "start": 5.2,
+     "end": 5.44
+    },
+    {
+     "word": "jogo",
+     "start": 5.44,
+     "end": 5.62
+    },
+    {
+     "word": "não",
+     "start": 5.62,
+     "end": 5.74
+    },
+    {
+     "word": "deixou",
+     "start": 5.74,
+     "end": 6.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.1,
+   "end": 6.97,
+   "text": "o jogo não deixou",
+   "words": [
+    {
+     "word": "o",
+     "start": 6.1,
+     "end": 6.18
+    },
+    {
+     "word": "jogo",
+     "start": 6.18,
+     "end": 6.26
+    },
+    {
+     "word": "não",
+     "start": 6.26,
+     "end": 6.36
+    },
+    {
+     "word": "deixou",
+     "start": 6.36,
+     "end": 6.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.59,
+   "end": 84.45,
+   "text": "Cara, ficou melhor",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 83.59,
+     "end": 83.91
+    },
+    {
+     "word": "ficou",
+     "start": 84.01,
+     "end": 84.13
+    },
+    {
+     "word": "melhor",
+     "start": 84.13,
+     "end": 84.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.49,
+   "end": 85.29,
+   "text": "eu ele copiar assim",
+   "words": [
+    {
+     "word": "eu",
+     "start": 84.49,
+     "end": 84.69
+    },
+    {
+     "word": "ele",
+     "start": 84.69,
+     "end": 84.81
+    },
+    {
+     "word": "copiar",
+     "start": 84.81,
+     "end": 85.13
+    },
+    {
+     "word": "assim",
+     "start": 85.13,
+     "end": 85.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.33,
+   "end": 86.12,
+   "text": "e falar pra vocês",
+   "words": [
+    {
+     "word": "e",
+     "start": 85.33,
+     "end": 85.43
+    },
+    {
+     "word": "falar",
+     "start": 85.43,
+     "end": 85.53
+    },
+    {
+     "word": "pra",
+     "start": 85.53,
+     "end": 85.65
+    },
+    {
+     "word": "vocês",
+     "start": 85.65,
+     "end": 86.12
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

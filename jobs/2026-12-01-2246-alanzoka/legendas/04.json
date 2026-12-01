@@ -1,0 +1,142 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 9.11,
+   "text": "Não letal, então posso",
+   "words": [
+    {
+     "word": "Não",
+     "start": 0.0,
+     "end": 8.35
+    },
+    {
+     "word": "letal,",
+     "start": 8.35,
+     "end": 8.71
+    },
+    {
+     "word": "então",
+     "start": 8.81,
+     "end": 8.89
+    },
+    {
+     "word": "posso",
+     "start": 8.89,
+     "end": 9.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.15,
+   "end": 9.81,
+   "text": "sair dando bala",
+   "words": [
+    {
+     "word": "sair",
+     "start": 9.15,
+     "end": 9.41
+    },
+    {
+     "word": "dando",
+     "start": 9.41,
+     "end": 9.59
+    },
+    {
+     "word": "bala",
+     "start": 9.59,
+     "end": 9.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.85,
+   "end": 10.51,
+   "text": "em todo mundo",
+   "words": [
+    {
+     "word": "em",
+     "start": 9.85,
+     "end": 9.95
+    },
+    {
+     "word": "todo",
+     "start": 9.95,
+     "end": 10.13
+    },
+    {
+     "word": "mundo",
+     "start": 10.13,
+     "end": 10.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.55,
+   "end": 11.51,
+   "text": "e eu vou virar",
+   "words": [
+    {
+     "word": "e",
+     "start": 10.55,
+     "end": 10.93
+    },
+    {
+     "word": "eu",
+     "start": 10.93,
+     "end": 11.07
+    },
+    {
+     "word": "vou",
+     "start": 11.07,
+     "end": 11.25
+    },
+    {
+     "word": "virar",
+     "start": 11.25,
+     "end": 11.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.55,
+   "end": 12.37,
+   "text": "bonzinho de novo",
+   "words": [
+    {
+     "word": "bonzinho",
+     "start": 11.55,
+     "end": 11.91
+    },
+    {
+     "word": "de",
+     "start": 11.91,
+     "end": 12.07
+    },
+    {
+     "word": "novo",
+     "start": 12.07,
+     "end": 12.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.41,
+   "end": 13.01,
+   "text": "hein?",
+   "words": [
+    {
+     "word": "hein?",
+     "start": 12.41,
+     "end": 13.01
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
