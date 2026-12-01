@@ -1,0 +1,466 @@
+{
+ "segments": [
+  {
+   "start": 2.86,
+   "end": 3.66,
+   "text": "Eu alcanço os caras",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 2.86,
+     "end": 3.04
+    },
+    {
+     "word": "alcanço",
+     "start": 3.04,
+     "end": 3.36
+    },
+    {
+     "word": "os",
+     "start": 3.36,
+     "end": 3.5
+    },
+    {
+     "word": "caras",
+     "start": 3.5,
+     "end": 3.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.7,
+   "end": 5.11,
+   "text": "pra caralho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 3.7,
+     "end": 3.84
+    },
+    {
+     "word": "caralho",
+     "start": 3.84,
+     "end": 5.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.41,
+   "end": 23.35,
+   "text": "o seu horroroso, sai",
+   "words": [
+    {
+     "word": "o",
+     "start": 22.41,
+     "end": 22.55
+    },
+    {
+     "word": "seu",
+     "start": 22.55,
+     "end": 22.6
+    },
+    {
+     "word": "horroroso,",
+     "start": 22.6,
+     "end": 23.17
+    },
+    {
+     "word": "sai",
+     "start": 23.23,
+     "end": 23.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.39,
+   "end": 25.02,
+   "text": "da frente, mano O",
+   "words": [
+    {
+     "word": "da",
+     "start": 23.39,
+     "end": 23.49
+    },
+    {
+     "word": "frente,",
+     "start": 23.49,
+     "end": 23.89
+    },
+    {
+     "word": "mano",
+     "start": 24.07,
+     "end": 24.33
+    },
+    {
+     "word": "O",
+     "start": 24.33,
+     "end": 25.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.45,
+   "end": 27.91,
+   "text": "cara fica me dando",
+   "words": [
+    {
+     "word": "cara",
+     "start": 27.45,
+     "end": 27.53
+    },
+    {
+     "word": "fica",
+     "start": 27.53,
+     "end": 27.69
+    },
+    {
+     "word": "me",
+     "start": 27.69,
+     "end": 27.81
+    },
+    {
+     "word": "dando",
+     "start": 27.81,
+     "end": 27.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.95,
+   "end": 28.79,
+   "text": "block aqui, esse",
+   "words": [
+    {
+     "word": "block",
+     "start": 27.95,
+     "end": 28.31
+    },
+    {
+     "word": "aqui,",
+     "start": 28.31,
+     "end": 28.57
+    },
+    {
+     "word": "esse",
+     "start": 28.67,
+     "end": 28.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.83,
+   "end": 30.0,
+   "text": "nuba Mano",
+   "words": [
+    {
+     "word": "nuba",
+     "start": 28.83,
+     "end": 29.21
+    },
+    {
+     "word": "Mano",
+     "start": 29.21,
+     "end": 30.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.99,
+   "end": 36.49,
+   "text": "eu vim pelo pior",
+   "words": [
+    {
+     "word": "eu",
+     "start": 35.99,
+     "end": 36.01
+    },
+    {
+     "word": "vim",
+     "start": 36.01,
+     "end": 36.13
+    },
+    {
+     "word": "pelo",
+     "start": 36.13,
+     "end": 36.29
+    },
+    {
+     "word": "pior",
+     "start": 36.29,
+     "end": 36.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.53,
+   "end": 37.3,
+   "text": "caminho do jogo, eu",
+   "words": [
+    {
+     "word": "caminho",
+     "start": 36.53,
+     "end": 36.83
+    },
+    {
+     "word": "do",
+     "start": 36.83,
+     "end": 36.97
+    },
+    {
+     "word": "jogo,",
+     "start": 36.97,
+     "end": 37.17
+    },
+    {
+     "word": "eu",
+     "start": 37.25,
+     "end": 37.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.31,
+   "end": 38.32,
+   "text": "acho, velho Que",
+   "words": [
+    {
+     "word": "acho,",
+     "start": 37.31,
+     "end": 37.49
+    },
+    {
+     "word": "velho",
+     "start": 37.55,
+     "end": 37.83
+    },
+    {
+     "word": "Que",
+     "start": 37.83,
+     "end": 38.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.17,
+   "end": 53.1,
+   "text": "ruim, velho",
+   "words": [
+    {
+     "word": "ruim,",
+     "start": 52.17,
+     "end": 52.35
+    },
+    {
+     "word": "velho",
+     "start": 52.41,
+     "end": 53.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.89,
+   "end": 58.74,
+   "text": "falando da hora aqui",
+   "words": [
+    {
+     "word": "falando",
+     "start": 56.89,
+     "end": 57.19
+    },
+    {
+     "word": "da",
+     "start": 57.19,
+     "end": 57.43
+    },
+    {
+     "word": "hora",
+     "start": 57.43,
+     "end": 57.61
+    },
+    {
+     "word": "aqui",
+     "start": 57.61,
+     "end": 58.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.96,
+   "end": 70.27,
+   "text": "Um já foi",
+   "words": [
+    {
+     "word": "Um",
+     "start": 68.96,
+     "end": 69.32
+    },
+    {
+     "word": "já",
+     "start": 69.32,
+     "end": 69.68
+    },
+    {
+     "word": "foi",
+     "start": 69.68,
+     "end": 70.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.81,
+   "end": 79.39,
+   "text": "Esse carro",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 78.81,
+     "end": 79.21
+    },
+    {
+     "word": "carro",
+     "start": 79.21,
+     "end": 79.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.43,
+   "end": 80.35,
+   "text": "não tem freio",
+   "words": [
+    {
+     "word": "não",
+     "start": 79.43,
+     "end": 79.57
+    },
+    {
+     "word": "tem",
+     "start": 79.57,
+     "end": 79.71
+    },
+    {
+     "word": "freio",
+     "start": 79.71,
+     "end": 80.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.39,
+   "end": 81.61,
+   "text": "literalmente é o pior carro",
+   "words": [
+    {
+     "word": "literalmente",
+     "start": 80.39,
+     "end": 81.05
+    },
+    {
+     "word": "é",
+     "start": 81.05,
+     "end": 81.19
+    },
+    {
+     "word": "o",
+     "start": 81.19,
+     "end": 81.24
+    },
+    {
+     "word": "pior",
+     "start": 81.24,
+     "end": 81.45
+    },
+    {
+     "word": "carro",
+     "start": 81.45,
+     "end": 81.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.65,
+   "end": 82.35,
+   "text": "que eu já usei",
+   "words": [
+    {
+     "word": "que",
+     "start": 81.65,
+     "end": 81.81
+    },
+    {
+     "word": "eu",
+     "start": 81.81,
+     "end": 81.87
+    },
+    {
+     "word": "já",
+     "start": 81.87,
+     "end": 81.92
+    },
+    {
+     "word": "usei",
+     "start": 81.92,
+     "end": 82.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.39,
+   "end": 83.11,
+   "text": "talvez, na história",
+   "words": [
+    {
+     "word": "talvez,",
+     "start": 82.39,
+     "end": 82.59
+    },
+    {
+     "word": "na",
+     "start": 82.75,
+     "end": 82.81
+    },
+    {
+     "word": "história",
+     "start": 82.81,
+     "end": 83.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.15,
+   "end": 84.18,
+   "text": "dos videogames",
+   "words": [
+    {
+     "word": "dos",
+     "start": 83.15,
+     "end": 83.37
+    },
+    {
+     "word": "videogames",
+     "start": 83.37,
+     "end": 84.18
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

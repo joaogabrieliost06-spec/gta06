@@ -1,0 +1,642 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.91,
+   "text": "Fala lá, velho",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "lá,",
+     "start": 0.12,
+     "end": 0.36
+    },
+    {
+     "word": "velho",
+     "start": 0.38,
+     "end": 0.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.1,
+   "end": 5.45,
+   "text": "Fala lá, velho",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 4.1,
+     "end": 4.46
+    },
+    {
+     "word": "lá,",
+     "start": 4.46,
+     "end": 4.52
+    },
+    {
+     "word": "velho",
+     "start": 4.52,
+     "end": 5.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.13,
+   "end": 13.03,
+   "text": "Fala lá, direita",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 12.13,
+     "end": 12.49
+    },
+    {
+     "word": "lá,",
+     "start": 12.49,
+     "end": 12.57
+    },
+    {
+     "word": "direita",
+     "start": 12.73,
+     "end": 13.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.07,
+   "end": 13.99,
+   "text": "tinha uma pela esquerda",
+   "words": [
+    {
+     "word": "tinha",
+     "start": 13.07,
+     "end": 13.15
+    },
+    {
+     "word": "uma",
+     "start": 13.15,
+     "end": 13.27
+    },
+    {
+     "word": "pela",
+     "start": 13.43,
+     "end": 13.69
+    },
+    {
+     "word": "esquerda",
+     "start": 13.69,
+     "end": 13.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.03,
+   "end": 14.83,
+   "text": "e mamei de óculos",
+   "words": [
+    {
+     "word": "e",
+     "start": 14.03,
+     "end": 14.11
+    },
+    {
+     "word": "mamei",
+     "start": 14.11,
+     "end": 14.35
+    },
+    {
+     "word": "de",
+     "start": 14.35,
+     "end": 14.45
+    },
+    {
+     "word": "óculos",
+     "start": 14.45,
+     "end": 14.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.87,
+   "end": 15.8,
+   "text": "mano Mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 14.87,
+     "end": 15.03
+    },
+    {
+     "word": "Mano",
+     "start": 15.03,
+     "end": 15.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.61,
+   "end": 19.33,
+   "text": "eu bati no quê?",
+   "words": [
+    {
+     "word": "eu",
+     "start": 18.61,
+     "end": 18.69
+    },
+    {
+     "word": "bati",
+     "start": 18.69,
+     "end": 18.95
+    },
+    {
+     "word": "no",
+     "start": 18.95,
+     "end": 19.07
+    },
+    {
+     "word": "quê?",
+     "start": 19.07,
+     "end": 19.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.37,
+   "end": 20.49,
+   "text": "Fala pra mim Cara",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 19.37,
+     "end": 19.47
+    },
+    {
+     "word": "pra",
+     "start": 19.47,
+     "end": 19.61
+    },
+    {
+     "word": "mim",
+     "start": 19.61,
+     "end": 19.79
+    },
+    {
+     "word": "Cara",
+     "start": 19.79,
+     "end": 20.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.53,
+   "end": 21.59,
+   "text": "meu carro simplesmente",
+   "words": [
+    {
+     "word": "meu",
+     "start": 20.53,
+     "end": 20.63
+    },
+    {
+     "word": "carro",
+     "start": 20.63,
+     "end": 20.81
+    },
+    {
+     "word": "simplesmente",
+     "start": 20.81,
+     "end": 21.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.63,
+   "end": 22.79,
+   "text": "que gol, e saiu",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.63,
+     "end": 21.93
+    },
+    {
+     "word": "gol,",
+     "start": 21.93,
+     "end": 22.25
+    },
+    {
+     "word": "e",
+     "start": 22.51,
+     "end": 22.63
+    },
+    {
+     "word": "saiu",
+     "start": 22.63,
+     "end": 22.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.83,
+   "end": 24.52,
+   "text": "voando, velho",
+   "words": [
+    {
+     "word": "voando,",
+     "start": 22.83,
+     "end": 23.35
+    },
+    {
+     "word": "velho",
+     "start": 23.39,
+     "end": 24.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.92,
+   "end": 26.58,
+   "text": "É o pior jogo",
+   "words": [
+    {
+     "word": "É",
+     "start": 25.92,
+     "end": 26.08
+    },
+    {
+     "word": "o",
+     "start": 26.08,
+     "end": 26.16
+    },
+    {
+     "word": "pior",
+     "start": 26.16,
+     "end": 26.34
+    },
+    {
+     "word": "jogo",
+     "start": 26.34,
+     "end": 26.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.62,
+   "end": 28.09,
+   "text": "já feito na história",
+   "words": [
+    {
+     "word": "já",
+     "start": 26.62,
+     "end": 26.74
+    },
+    {
+     "word": "feito",
+     "start": 26.74,
+     "end": 27.06
+    },
+    {
+     "word": "na",
+     "start": 27.06,
+     "end": 27.2
+    },
+    {
+     "word": "história",
+     "start": 27.2,
+     "end": 28.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.23,
+   "end": 30.86,
+   "text": "vai perder Game of the Year",
+   "words": [
+    {
+     "word": "vai",
+     "start": 30.23,
+     "end": 30.35
+    },
+    {
+     "word": "perder",
+     "start": 30.35,
+     "end": 30.55
+    },
+    {
+     "word": "Game",
+     "start": 30.55,
+     "end": 30.71
+    },
+    {
+     "word": "of",
+     "start": 30.71,
+     "end": 30.76
+    },
+    {
+     "word": "the",
+     "start": 30.76,
+     "end": 30.81
+    },
+    {
+     "word": "Year",
+     "start": 30.81,
+     "end": 30.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.85,
+   "end": 32.04,
+   "text": "Day pro Zelda, mano",
+   "words": [
+    {
+     "word": "Day",
+     "start": 30.85,
+     "end": 30.97
+    },
+    {
+     "word": "pro",
+     "start": 30.97,
+     "end": 31.17
+    },
+    {
+     "word": "Zelda,",
+     "start": 31.17,
+     "end": 31.53
+    },
+    {
+     "word": "mano",
+     "start": 31.61,
+     "end": 32.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.5,
+   "end": 43.01,
+   "text": "toma, toma, nuba",
+   "words": [
+    {
+     "word": "toma,",
+     "start": 41.5,
+     "end": 41.72
+    },
+    {
+     "word": "toma,",
+     "start": 41.94,
+     "end": 42.36
+    },
+    {
+     "word": "nuba",
+     "start": 42.52,
+     "end": 43.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.86,
+   "end": 46.53,
+   "text": "Meu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 45.86,
+     "end": 46.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.94,
+   "end": 50.76,
+   "text": "Deus, meu Deus",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 49.94,
+     "end": 50.08
+    },
+    {
+     "word": "meu",
+     "start": 50.5,
+     "end": 50.62
+    },
+    {
+     "word": "Deus",
+     "start": 50.62,
+     "end": 50.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.8,
+   "end": 51.37,
+   "text": "meu Deus, meu",
+   "words": [
+    {
+     "word": "meu",
+     "start": 50.8,
+     "end": 50.94
+    },
+    {
+     "word": "Deus,",
+     "start": 50.94,
+     "end": 51.04
+    },
+    {
+     "word": "meu",
+     "start": 51.32,
+     "end": 51.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.38,
+   "end": 52.69,
+   "text": "meu Deus, meu Deus",
+   "words": [
+    {
+     "word": "meu",
+     "start": 51.38,
+     "end": 51.44
+    },
+    {
+     "word": "Deus,",
+     "start": 51.44,
+     "end": 51.56
+    },
+    {
+     "word": "meu",
+     "start": 51.56,
+     "end": 52.12
+    },
+    {
+     "word": "Deus",
+     "start": 52.12,
+     "end": 52.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.82,
+   "end": 53.34,
+   "text": "Calma, calma",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 52.82,
+     "end": 53.12
+    },
+    {
+     "word": "calma",
+     "start": 53.18,
+     "end": 53.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.38,
+   "end": 54.14,
+   "text": "nós viram, nós passam",
+   "words": [
+    {
+     "word": "nós",
+     "start": 53.38,
+     "end": 53.46
+    },
+    {
+     "word": "viram,",
+     "start": 53.46,
+     "end": 53.72
+    },
+    {
+     "word": "nós",
+     "start": 53.76,
+     "end": 53.86
+    },
+    {
+     "word": "passam",
+     "start": 53.86,
+     "end": 54.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.18,
+   "end": 54.9,
+   "text": "nós passam os caras",
+   "words": [
+    {
+     "word": "nós",
+     "start": 54.18,
+     "end": 54.3
+    },
+    {
+     "word": "passam",
+     "start": 54.3,
+     "end": 54.58
+    },
+    {
+     "word": "os",
+     "start": 54.58,
+     "end": 54.72
+    },
+    {
+     "word": "caras",
+     "start": 54.72,
+     "end": 54.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.94,
+   "end": 56.15,
+   "text": "nós passam os caras",
+   "words": [
+    {
+     "word": "nós",
+     "start": 54.94,
+     "end": 55.04
+    },
+    {
+     "word": "passam",
+     "start": 55.04,
+     "end": 55.28
+    },
+    {
+     "word": "os",
+     "start": 55.28,
+     "end": 55.48
+    },
+    {
+     "word": "caras",
+     "start": 55.48,
+     "end": 56.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.94,
+   "end": 87.59,
+   "text": "Ai, ai, ai",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 85.94,
+     "end": 86.06
+    },
+    {
+     "word": "ai,",
+     "start": 86.48,
+     "end": 86.7
+    },
+    {
+     "word": "ai",
+     "start": 87.14,
+     "end": 87.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 88.63,
+   "end": 89.23,
+   "text": "tchau",
+   "words": [
+    {
+     "word": "tchau",
+     "start": 88.63,
+     "end": 89.23
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

@@ -1,0 +1,740 @@
+{
+ "segments": [
+  {
+   "start": 4.17,
+   "end": 5.35,
+   "text": "Olha essa jaquetinha",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 4.17,
+     "end": 4.49
+    },
+    {
+     "word": "essa",
+     "start": 4.49,
+     "end": 4.73
+    },
+    {
+     "word": "jaquetinha",
+     "start": 4.73,
+     "end": 5.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.39,
+   "end": 6.39,
+   "text": "aqui, velho, nossa",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 5.39,
+     "end": 5.67
+    },
+    {
+     "word": "velho,",
+     "start": 5.83,
+     "end": 6.05
+    },
+    {
+     "word": "nossa",
+     "start": 6.15,
+     "end": 6.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.43,
+   "end": 7.33,
+   "text": "essa daqui é absurda, tá, essa",
+   "words": [
+    {
+     "word": "essa",
+     "start": 6.43,
+     "end": 6.55
+    },
+    {
+     "word": "daqui",
+     "start": 6.55,
+     "end": 6.69
+    },
+    {
+     "word": "é",
+     "start": 6.69,
+     "end": 6.75
+    },
+    {
+     "word": "absurda,",
+     "start": 6.75,
+     "end": 7.11
+    },
+    {
+     "word": "tá,",
+     "start": 7.17,
+     "end": 7.25
+    },
+    {
+     "word": "essa",
+     "start": 7.25,
+     "end": 7.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.37,
+   "end": 7.89,
+   "text": "daqui é pra acabar",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 7.37,
+     "end": 7.53
+    },
+    {
+     "word": "é",
+     "start": 7.53,
+     "end": 7.59
+    },
+    {
+     "word": "pra",
+     "start": 7.59,
+     "end": 7.69
+    },
+    {
+     "word": "acabar",
+     "start": 7.69,
+     "end": 7.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.93,
+   "end": 8.9,
+   "text": "com o jogo, tome",
+   "words": [
+    {
+     "word": "com",
+     "start": 7.93,
+     "end": 8.09
+    },
+    {
+     "word": "o",
+     "start": 8.09,
+     "end": 8.17
+    },
+    {
+     "word": "jogo,",
+     "start": 8.17,
+     "end": 8.31
+    },
+    {
+     "word": "tome",
+     "start": 8.41,
+     "end": 8.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.41,
+   "end": 21.81,
+   "text": "caralho, caralho",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 20.41,
+     "end": 20.85
+    },
+    {
+     "word": "caralho",
+     "start": 21.13,
+     "end": 21.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.85,
+   "end": 23.52,
+   "text": "mano, eu tô estilo",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 21.85,
+     "end": 21.93
+    },
+    {
+     "word": "eu",
+     "start": 22.11,
+     "end": 22.23
+    },
+    {
+     "word": "tô",
+     "start": 22.23,
+     "end": 22.43
+    },
+    {
+     "word": "estilo",
+     "start": 22.43,
+     "end": 23.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.31,
+   "end": 25.24,
+   "text": "estilo",
+   "words": [
+    {
+     "word": "estilo",
+     "start": 24.31,
+     "end": 25.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.59,
+   "end": 26.75,
+   "text": "estilo, cara, conf",
+   "words": [
+    {
+     "word": "estilo,",
+     "start": 25.59,
+     "end": 25.75
+    },
+    {
+     "word": "cara,",
+     "start": 26.09,
+     "end": 26.21
+    },
+    {
+     "word": "conf",
+     "start": 26.37,
+     "end": 26.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.79,
+   "end": 27.79,
+   "text": "mano, roupa conf",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 26.79,
+     "end": 26.95
+    },
+    {
+     "word": "roupa",
+     "start": 27.09,
+     "end": 27.43
+    },
+    {
+     "word": "conf",
+     "start": 27.43,
+     "end": 27.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.83,
+   "end": 28.69,
+   "text": "vocês não sabem o que é roupa",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 27.83,
+     "end": 27.95
+    },
+    {
+     "word": "não",
+     "start": 27.95,
+     "end": 28.11
+    },
+    {
+     "word": "sabem",
+     "start": 28.11,
+     "end": 28.29
+    },
+    {
+     "word": "o",
+     "start": 28.29,
+     "end": 28.41
+    },
+    {
+     "word": "que",
+     "start": 28.41,
+     "end": 28.46
+    },
+    {
+     "word": "é",
+     "start": 28.46,
+     "end": 28.51
+    },
+    {
+     "word": "roupa",
+     "start": 28.51,
+     "end": 28.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.73,
+   "end": 29.58,
+   "text": "conf, velho",
+   "words": [
+    {
+     "word": "conf,",
+     "start": 28.73,
+     "end": 28.99
+    },
+    {
+     "word": "velho",
+     "start": 29.13,
+     "end": 29.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.25,
+   "end": 39.24,
+   "text": "roupa conf",
+   "words": [
+    {
+     "word": "roupa",
+     "start": 38.25,
+     "end": 38.59
+    },
+    {
+     "word": "conf",
+     "start": 38.59,
+     "end": 39.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.94,
+   "end": 42.98,
+   "text": "olha essa daqui",
+   "words": [
+    {
+     "word": "olha",
+     "start": 41.94,
+     "end": 42.26
+    },
+    {
+     "word": "essa",
+     "start": 42.26,
+     "end": 42.56
+    },
+    {
+     "word": "daqui",
+     "start": 42.56,
+     "end": 42.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.02,
+   "end": 43.48,
+   "text": "mano, essa daqui",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 43.02,
+     "end": 43.12
+    },
+    {
+     "word": "essa",
+     "start": 43.24,
+     "end": 43.36
+    },
+    {
+     "word": "daqui",
+     "start": 43.36,
+     "end": 43.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.52,
+   "end": 44.31,
+   "text": "é pra acabar",
+   "words": [
+    {
+     "word": "é",
+     "start": 43.52,
+     "end": 43.6
+    },
+    {
+     "word": "pra",
+     "start": 43.6,
+     "end": 43.72
+    },
+    {
+     "word": "acabar",
+     "start": 43.72,
+     "end": 44.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.66,
+   "end": 46.81,
+   "text": "essa é insana, tá",
+   "words": [
+    {
+     "word": "essa",
+     "start": 45.66,
+     "end": 45.9
+    },
+    {
+     "word": "é",
+     "start": 45.9,
+     "end": 45.98
+    },
+    {
+     "word": "insana,",
+     "start": 45.98,
+     "end": 46.36
+    },
+    {
+     "word": "tá",
+     "start": 46.5,
+     "end": 46.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.42,
+   "end": 55.96,
+   "text": "hop, tomara",
+   "words": [
+    {
+     "word": "hop,",
+     "start": 55.42,
+     "end": 55.62
+    },
+    {
+     "word": "tomara",
+     "start": 55.74,
+     "end": 55.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.0,
+   "end": 56.81,
+   "text": "que caia",
+   "words": [
+    {
+     "word": "que",
+     "start": 56.0,
+     "end": 56.2
+    },
+    {
+     "word": "caia",
+     "start": 56.2,
+     "end": 56.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.39,
+   "end": 60.29,
+   "text": "absurdo, absurdo",
+   "words": [
+    {
+     "word": "absurdo,",
+     "start": 59.39,
+     "end": 59.73
+    },
+    {
+     "word": "absurdo",
+     "start": 59.83,
+     "end": 60.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.33,
+   "end": 61.02,
+   "text": "absurdo",
+   "words": [
+    {
+     "word": "absurdo",
+     "start": 60.33,
+     "end": 61.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.05,
+   "end": 64.28,
+   "text": "não, esse daqui eu não gostei, não",
+   "words": [
+    {
+     "word": "não,",
+     "start": 63.05,
+     "end": 63.17
+    },
+    {
+     "word": "esse",
+     "start": 63.23,
+     "end": 63.31
+    },
+    {
+     "word": "daqui",
+     "start": 63.31,
+     "end": 63.43
+    },
+    {
+     "word": "eu",
+     "start": 63.43,
+     "end": 63.49
+    },
+    {
+     "word": "não",
+     "start": 63.49,
+     "end": 63.57
+    },
+    {
+     "word": "gostei,",
+     "start": 63.57,
+     "end": 63.89
+    },
+    {
+     "word": "não",
+     "start": 63.97,
+     "end": 64.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.49,
+   "end": 67.49,
+   "text": "ó, tem máscara nova",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 66.49,
+     "end": 66.61
+    },
+    {
+     "word": "tem",
+     "start": 66.67,
+     "end": 66.75
+    },
+    {
+     "word": "máscara",
+     "start": 66.75,
+     "end": 67.15
+    },
+    {
+     "word": "nova",
+     "start": 67.15,
+     "end": 67.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.53,
+   "end": 68.13,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 67.53,
+     "end": 68.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.3,
+   "end": 76.08,
+   "text": "bom, comprei tudo",
+   "words": [
+    {
+     "word": "bom,",
+     "start": 75.3,
+     "end": 75.46
+    },
+    {
+     "word": "comprei",
+     "start": 75.54,
+     "end": 75.82
+    },
+    {
+     "word": "tudo",
+     "start": 75.82,
+     "end": 76.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.12,
+   "end": 76.74,
+   "text": "depois eu vou montar",
+   "words": [
+    {
+     "word": "depois",
+     "start": 76.12,
+     "end": 76.24
+    },
+    {
+     "word": "eu",
+     "start": 76.24,
+     "end": 76.36
+    },
+    {
+     "word": "vou",
+     "start": 76.36,
+     "end": 76.46
+    },
+    {
+     "word": "montar",
+     "start": 76.46,
+     "end": 76.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.78,
+   "end": 78.09,
+   "text": "meu look",
+   "words": [
+    {
+     "word": "meu",
+     "start": 76.78,
+     "end": 76.98
+    },
+    {
+     "word": "look",
+     "start": 76.98,
+     "end": 78.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.17,
+   "end": 82.97,
+   "text": "pra fala, hein",
+   "words": [
+    {
+     "word": "pra",
+     "start": 82.17,
+     "end": 82.33
+    },
+    {
+     "word": "fala,",
+     "start": 82.33,
+     "end": 82.69
+    },
+    {
+     "word": "hein",
+     "start": 82.79,
+     "end": 82.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.01,
+   "end": 83.61,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 83.01,
+     "end": 83.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.4,
+   "end": 87.02,
+   "text": "E o chat",
+   "words": [
+    {
+     "word": "E",
+     "start": 86.4,
+     "end": 86.76
+    },
+    {
+     "word": "o",
+     "start": 86.76,
+     "end": 86.88
+    },
+    {
+     "word": "chat",
+     "start": 86.88,
+     "end": 87.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.06,
+   "end": 88.34,
+   "text": "brechózinho, mano",
+   "words": [
+    {
+     "word": "brechózinho,",
+     "start": 87.06,
+     "end": 87.88
+    },
+    {
+     "word": "mano",
+     "start": 88.08,
+     "end": 88.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 88.38,
+   "end": 89.21,
+   "text": "rendeu, hein?",
+   "words": [
+    {
+     "word": "rendeu,",
+     "start": 88.38,
+     "end": 88.82
+    },
+    {
+     "word": "hein?",
+     "start": 88.88,
+     "end": 89.21
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
