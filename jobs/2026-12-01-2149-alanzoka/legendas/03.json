@@ -1,0 +1,406 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 0.86,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 0.11,
+     "end": 0.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.27,
+   "end": 3.75,
+   "text": "não mato ninguém",
+   "words": [
+    {
+     "word": "não",
+     "start": 3.27,
+     "end": 3.31
+    },
+    {
+     "word": "mato",
+     "start": 3.31,
+     "end": 3.53
+    },
+    {
+     "word": "ninguém",
+     "start": 3.53,
+     "end": 3.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.79,
+   "end": 4.75,
+   "text": "nessa pomba, foda",
+   "words": [
+    {
+     "word": "nessa",
+     "start": 3.79,
+     "end": 4.05
+    },
+    {
+     "word": "pomba,",
+     "start": 4.05,
+     "end": 4.51
+    },
+    {
+     "word": "foda",
+     "start": 4.57,
+     "end": 4.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.79,
+   "end": 5.39,
+   "text": "-se",
+   "words": [
+    {
+     "word": "-se",
+     "start": 4.79,
+     "end": 5.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.3,
+   "end": 25.82,
+   "text": "não posso matar",
+   "words": [
+    {
+     "word": "não",
+     "start": 25.3,
+     "end": 25.4
+    },
+    {
+     "word": "posso",
+     "start": 25.4,
+     "end": 25.6
+    },
+    {
+     "word": "matar",
+     "start": 25.6,
+     "end": 25.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.86,
+   "end": 26.89,
+   "text": "muita gente",
+   "words": [
+    {
+     "word": "muita",
+     "start": 25.86,
+     "end": 26.1
+    },
+    {
+     "word": "gente",
+     "start": 26.1,
+     "end": 26.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.65,
+   "end": 31.2,
+   "text": "Fude, fude aí A",
+   "words": [
+    {
+     "word": "Fude,",
+     "start": 29.65,
+     "end": 30.05
+    },
+    {
+     "word": "fude",
+     "start": 30.15,
+     "end": 30.35
+    },
+    {
+     "word": "aí",
+     "start": 30.35,
+     "end": 30.59
+    },
+    {
+     "word": "A",
+     "start": 30.59,
+     "end": 31.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.01,
+   "end": 38.73,
+   "text": "cabeça, ombro, joelho",
+   "words": [
+    {
+     "word": "cabeça,",
+     "start": 38.01,
+     "end": 38.19
+    },
+    {
+     "word": "ombro,",
+     "start": 38.29,
+     "end": 38.45
+    },
+    {
+     "word": "joelho",
+     "start": 38.45,
+     "end": 38.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.77,
+   "end": 39.53,
+   "text": "pé, mano, a era",
+   "words": [
+    {
+     "word": "pé,",
+     "start": 38.77,
+     "end": 38.87
+    },
+    {
+     "word": "mano,",
+     "start": 39.03,
+     "end": 39.11
+    },
+    {
+     "word": "a",
+     "start": 39.17,
+     "end": 39.45
+    },
+    {
+     "word": "era",
+     "start": 39.45,
+     "end": 39.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.57,
+   "end": 40.54,
+   "text": "a Xuxa",
+   "words": [
+    {
+     "word": "a",
+     "start": 39.57,
+     "end": 39.69
+    },
+    {
+     "word": "Xuxa",
+     "start": 39.69,
+     "end": 40.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.52,
+   "end": 42.17,
+   "text": "Bora",
+   "words": [
+    {
+     "word": "Bora",
+     "start": 41.52,
+     "end": 42.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.22,
+   "end": 43.87,
+   "text": "Vou",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 43.22,
+     "end": 43.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.71,
+   "end": 64.45,
+   "text": "fugir pra onde",
+   "words": [
+    {
+     "word": "fugir",
+     "start": 63.71,
+     "end": 63.97
+    },
+    {
+     "word": "pra",
+     "start": 63.97,
+     "end": 64.11
+    },
+    {
+     "word": "onde",
+     "start": 64.11,
+     "end": 64.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.49,
+   "end": 65.9,
+   "text": "mano, que eu não sei Eu",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 64.49,
+     "end": 64.57
+    },
+    {
+     "word": "que",
+     "start": 64.63,
+     "end": 64.73
+    },
+    {
+     "word": "eu",
+     "start": 64.73,
+     "end": 64.78
+    },
+    {
+     "word": "não",
+     "start": 64.78,
+     "end": 64.85
+    },
+    {
+     "word": "sei",
+     "start": 64.85,
+     "end": 65.07
+    },
+    {
+     "word": "Eu",
+     "start": 65.07,
+     "end": 65.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.41,
+   "end": 69.94,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 67.41,
+     "end": 69.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.11,
+   "end": 72.87,
+   "text": "pego cover não",
+   "words": [
+    {
+     "word": "pego",
+     "start": 72.11,
+     "end": 72.33
+    },
+    {
+     "word": "cover",
+     "start": 72.45,
+     "end": 72.67
+    },
+    {
+     "word": "não",
+     "start": 72.67,
+     "end": 72.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.91,
+   "end": 73.57,
+   "text": "bebê, eu só vou",
+   "words": [
+    {
+     "word": "bebê,",
+     "start": 72.91,
+     "end": 73.13
+    },
+    {
+     "word": "eu",
+     "start": 73.21,
+     "end": 73.26
+    },
+    {
+     "word": "só",
+     "start": 73.26,
+     "end": 73.33
+    },
+    {
+     "word": "vou",
+     "start": 73.33,
+     "end": 73.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.61,
+   "end": 74.59,
+   "text": "na bala mesmo, foda",
+   "words": [
+    {
+     "word": "na",
+     "start": 73.61,
+     "end": 73.75
+    },
+    {
+     "word": "bala",
+     "start": 73.75,
+     "end": 74.05
+    },
+    {
+     "word": "mesmo,",
+     "start": 74.05,
+     "end": 74.29
+    },
+    {
+     "word": "foda",
+     "start": 74.33,
+     "end": 74.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.63,
+   "end": 75.23,
+   "text": "-se",
+   "words": [
+    {
+     "word": "-se",
+     "start": 74.63,
+     "end": 75.23
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

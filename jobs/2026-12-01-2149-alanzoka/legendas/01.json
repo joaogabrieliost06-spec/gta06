@@ -1,0 +1,353 @@
+{
+ "segments": [
+  {
+   "start": 3.21,
+   "end": 4.07,
+   "text": "Tá bom, não quero",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 3.21,
+     "end": 3.67
+    },
+    {
+     "word": "bom,",
+     "start": 3.67,
+     "end": 3.83
+    },
+    {
+     "word": "não",
+     "start": 3.87,
+     "end": 3.97
+    },
+    {
+     "word": "quero",
+     "start": 3.97,
+     "end": 4.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.11,
+   "end": 4.71,
+   "text": "mais trabalho",
+   "words": [
+    {
+     "word": "mais",
+     "start": 4.11,
+     "end": 4.33
+    },
+    {
+     "word": "trabalho",
+     "start": 4.33,
+     "end": 4.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.75,
+   "end": 6.88,
+   "text": "um 192 mil, chat",
+   "words": [
+    {
+     "word": "um",
+     "start": 4.75,
+     "end": 4.83
+    },
+    {
+     "word": "192",
+     "start": 4.83,
+     "end": 5.91
+    },
+    {
+     "word": "mil,",
+     "start": 5.91,
+     "end": 6.21
+    },
+    {
+     "word": "chat",
+     "start": 6.35,
+     "end": 6.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.83,
+   "end": 27.84,
+   "text": "Onde",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 26.83,
+     "end": 27.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.01,
+   "end": 30.47,
+   "text": "que é a minha missão",
+   "words": [
+    {
+     "word": "que",
+     "start": 30.01,
+     "end": 30.09
+    },
+    {
+     "word": "é",
+     "start": 30.09,
+     "end": 30.15
+    },
+    {
+     "word": "a",
+     "start": 30.15,
+     "end": 30.21
+    },
+    {
+     "word": "minha",
+     "start": 30.21,
+     "end": 30.26
+    },
+    {
+     "word": "missão",
+     "start": 30.26,
+     "end": 30.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.51,
+   "end": 31.34,
+   "text": "principal?",
+   "words": [
+    {
+     "word": "principal?",
+     "start": 30.51,
+     "end": 31.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.81,
+   "end": 32.79,
+   "text": "Passa na recepção",
+   "words": [
+    {
+     "word": "Passa",
+     "start": 31.81,
+     "end": 32.05
+    },
+    {
+     "word": "na",
+     "start": 32.05,
+     "end": 32.19
+    },
+    {
+     "word": "recepção",
+     "start": 32.19,
+     "end": 32.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.83,
+   "end": 33.43,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 32.83,
+     "end": 33.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.03,
+   "end": 50.79,
+   "text": "Vou transferir",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 50.03,
+     "end": 50.39
+    },
+    {
+     "word": "transferir",
+     "start": 50.39,
+     "end": 50.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.83,
+   "end": 51.67,
+   "text": "pro meu filho, mano",
+   "words": [
+    {
+     "word": "pro",
+     "start": 50.83,
+     "end": 51.03
+    },
+    {
+     "word": "meu",
+     "start": 51.03,
+     "end": 51.21
+    },
+    {
+     "word": "filho,",
+     "start": 51.21,
+     "end": 51.45
+    },
+    {
+     "word": "mano",
+     "start": 51.53,
+     "end": 51.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.71,
+   "end": 52.56,
+   "text": "Chat",
+   "words": [
+    {
+     "word": "Chat",
+     "start": 51.71,
+     "end": 52.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.41,
+   "end": 64.34,
+   "text": "meu",
+   "words": [
+    {
+     "word": "meu",
+     "start": 63.41,
+     "end": 64.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.36,
+   "end": 67.41,
+   "text": "filho é milionário",
+   "words": [
+    {
+     "word": "filho",
+     "start": 65.36,
+     "end": 65.86
+    },
+    {
+     "word": "é",
+     "start": 65.86,
+     "end": 66.18
+    },
+    {
+     "word": "milionário",
+     "start": 66.18,
+     "end": 67.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.85,
+   "end": 69.3,
+   "text": "Né?",
+   "words": [
+    {
+     "word": "Né?",
+     "start": 67.85,
+     "end": 69.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.5,
+   "end": 77.1,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 76.5,
+     "end": 77.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.18,
+   "end": 81.26,
+   "text": "a utilidade máxima",
+   "words": [
+    {
+     "word": "a",
+     "start": 80.18,
+     "end": 80.2
+    },
+    {
+     "word": "utilidade",
+     "start": 80.2,
+     "end": 80.54
+    },
+    {
+     "word": "máxima",
+     "start": 80.54,
+     "end": 81.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.3,
+   "end": 82.49,
+   "text": "do jogo também",
+   "words": [
+    {
+     "word": "do",
+     "start": 81.3,
+     "end": 81.62
+    },
+    {
+     "word": "jogo",
+     "start": 81.62,
+     "end": 81.86
+    },
+    {
+     "word": "também",
+     "start": 81.86,
+     "end": 82.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.95,
+   "end": 86.88,
+   "text": "Tchau!",
+   "words": [
+    {
+     "word": "Tchau!",
+     "start": 84.95,
+     "end": 86.88
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

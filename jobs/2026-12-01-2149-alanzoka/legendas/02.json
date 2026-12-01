@@ -1,0 +1,323 @@
+{
+ "segments": [
+  {
+   "start": 2.83,
+   "end": 3.57,
+   "text": "É possível que até",
+   "words": [
+    {
+     "word": "É",
+     "start": 2.83,
+     "end": 3.03
+    },
+    {
+     "word": "possível",
+     "start": 3.03,
+     "end": 3.33
+    },
+    {
+     "word": "que",
+     "start": 3.33,
+     "end": 3.45
+    },
+    {
+     "word": "até",
+     "start": 3.45,
+     "end": 3.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.61,
+   "end": 5.01,
+   "text": "o Raul é um traíra, velho",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.61,
+     "end": 3.73
+    },
+    {
+     "word": "Raul",
+     "start": 3.73,
+     "end": 3.95
+    },
+    {
+     "word": "é",
+     "start": 3.95,
+     "end": 4.07
+    },
+    {
+     "word": "um",
+     "start": 4.07,
+     "end": 4.17
+    },
+    {
+     "word": "traíra,",
+     "start": 4.17,
+     "end": 4.67
+    },
+    {
+     "word": "velho",
+     "start": 4.83,
+     "end": 5.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.05,
+   "end": 6.03,
+   "text": "Tem sangue aqui",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 5.05,
+     "end": 5.39
+    },
+    {
+     "word": "sangue",
+     "start": 5.39,
+     "end": 5.77
+    },
+    {
+     "word": "aqui",
+     "start": 5.77,
+     "end": 6.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.07,
+   "end": 6.67,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 6.07,
+     "end": 6.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.91,
+   "end": 13.06,
+   "text": "Mano, ele morreu",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 11.91,
+     "end": 12.31
+    },
+    {
+     "word": "ele",
+     "start": 12.33,
+     "end": 12.45
+    },
+    {
+     "word": "morreu",
+     "start": 12.45,
+     "end": 13.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.75,
+   "end": 15.4,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 14.75,
+     "end": 15.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.45,
+   "end": 17.58,
+   "text": "torturaram ele",
+   "words": [
+    {
+     "word": "torturaram",
+     "start": 16.45,
+     "end": 16.99
+    },
+    {
+     "word": "ele",
+     "start": 16.99,
+     "end": 17.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.47,
+   "end": 73.01,
+   "text": "quer que eu mate",
+   "words": [
+    {
+     "word": "quer",
+     "start": 72.47,
+     "end": 72.59
+    },
+    {
+     "word": "que",
+     "start": 72.59,
+     "end": 72.73
+    },
+    {
+     "word": "eu",
+     "start": 72.73,
+     "end": 72.81
+    },
+    {
+     "word": "mate",
+     "start": 72.81,
+     "end": 73.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.05,
+   "end": 75.22,
+   "text": "ele. Ele quer que",
+   "words": [
+    {
+     "word": "ele.",
+     "start": 73.05,
+     "end": 73.19
+    },
+    {
+     "word": "Ele",
+     "start": 73.19,
+     "end": 73.29
+    },
+    {
+     "word": "quer",
+     "start": 73.29,
+     "end": 73.61
+    },
+    {
+     "word": "que",
+     "start": 73.61,
+     "end": 75.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.95,
+   "end": 86.8,
+   "text": "eu mate ele",
+   "words": [
+    {
+     "word": "eu",
+     "start": 81.95,
+     "end": 85.87
+    },
+    {
+     "word": "mate",
+     "start": 85.87,
+     "end": 86.19
+    },
+    {
+     "word": "ele",
+     "start": 86.19,
+     "end": 86.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.41,
+   "end": 87.89,
+   "text": "Melhor do que ele",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 87.41,
+     "end": 87.69
+    },
+    {
+     "word": "do",
+     "start": 87.69,
+     "end": 87.77
+    },
+    {
+     "word": "que",
+     "start": 87.77,
+     "end": 87.83
+    },
+    {
+     "word": "ele",
+     "start": 87.83,
+     "end": 87.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.93,
+   "end": 88.84,
+   "text": "sofrer, chat",
+   "words": [
+    {
+     "word": "sofrer,",
+     "start": 87.93,
+     "end": 88.35
+    },
+    {
+     "word": "chat",
+     "start": 88.37,
+     "end": 88.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 89.01,
+   "end": 90.16,
+   "text": "Melhor do que ele sofrer, mano",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 89.01,
+     "end": 89.17
+    },
+    {
+     "word": "do",
+     "start": 89.17,
+     "end": 89.22
+    },
+    {
+     "word": "que",
+     "start": 89.22,
+     "end": 89.33
+    },
+    {
+     "word": "ele",
+     "start": 89.33,
+     "end": 89.43
+    },
+    {
+     "word": "sofrer,",
+     "start": 89.43,
+     "end": 89.83
+    },
+    {
+     "word": "mano",
+     "start": 89.85,
+     "end": 90.16
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
