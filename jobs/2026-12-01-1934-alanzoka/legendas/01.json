@@ -1,0 +1,145 @@
+{
+ "segments": [
+  {
+   "start": 7.27,
+   "end": 8.09,
+   "text": "É o pessoal que não sabe",
+   "words": [
+    {
+     "word": "É",
+     "start": 7.27,
+     "end": 7.35
+    },
+    {
+     "word": "o",
+     "start": 7.35,
+     "end": 7.45
+    },
+    {
+     "word": "pessoal",
+     "start": 7.45,
+     "end": 7.59
+    },
+    {
+     "word": "que",
+     "start": 7.59,
+     "end": 7.73
+    },
+    {
+     "word": "não",
+     "start": 7.73,
+     "end": 7.87
+    },
+    {
+     "word": "sabe",
+     "start": 7.87,
+     "end": 8.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.13,
+   "end": 8.67,
+   "text": "dirigir, cara",
+   "words": [
+    {
+     "word": "dirigir,",
+     "start": 8.13,
+     "end": 8.59
+    },
+    {
+     "word": "cara",
+     "start": 8.61,
+     "end": 8.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.71,
+   "end": 9.54,
+   "text": "é assustador, tá",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.71,
+     "end": 8.83
+    },
+    {
+     "word": "assustador,",
+     "start": 8.83,
+     "end": 9.41
+    },
+    {
+     "word": "tá",
+     "start": 9.49,
+     "end": 9.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.57,
+   "end": 10.17,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 9.57,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.99,
+   "end": 76.72,
+   "text": "Mano, eu",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 75.99,
+     "end": 76.27
+    },
+    {
+     "word": "eu",
+     "start": 76.33,
+     "end": 76.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 88.18,
+   "end": 88.78,
+   "text": "bem",
+   "words": [
+    {
+     "word": "bem",
+     "start": 88.18,
+     "end": 88.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 89.03,
+   "end": 90.1,
+   "text": "Ah, devolveram",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 89.03,
+     "end": 89.23
+    },
+    {
+     "word": "devolveram",
+     "start": 89.31,
+     "end": 90.1
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
