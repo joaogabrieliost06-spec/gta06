@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Jason, Lucia, pijama, loja, Ed Banana, brechó, Louis Vuitton, Gucci, look, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:04:40", "fim": "0:05:59", "titulo": "NÃO TÔ DE PIJAMA"},
+  {"id": "02", "inicio": "0:12:19", "fim": "0:13:49", "titulo": "VIREI O ED BANANA"},
+  {"id": "03", "inicio": "0:16:50", "fim": "0:18:15", "titulo": "TEM QUE COLAR NO BRECHÓ"},
+  {"id": "04", "inicio": "0:18:28", "fim": "0:19:58", "titulo": "O LOOK QUE ACABA COM O JOGO"}
+ ]
+}
