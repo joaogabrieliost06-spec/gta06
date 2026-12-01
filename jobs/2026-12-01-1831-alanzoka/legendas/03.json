@@ -1,0 +1,114 @@
+{
+ "segments": [
+  {
+   "start": 61.83,
+   "end": 64.2,
+   "text": "Bem que eu fiz essa",
+   "words": [
+    {
+     "word": "Bem",
+     "start": 61.83,
+     "end": 62.63
+    },
+    {
+     "word": "que",
+     "start": 63.8,
+     "end": 63.9
+    },
+    {
+     "word": "eu",
+     "start": 63.9,
+     "end": 63.96
+    },
+    {
+     "word": "fiz",
+     "start": 63.96,
+     "end": 64.1
+    },
+    {
+     "word": "essa",
+     "start": 64.1,
+     "end": 64.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.24,
+   "end": 64.96,
+   "text": "missão ontem, chat",
+   "words": [
+    {
+     "word": "missão",
+     "start": 64.24,
+     "end": 64.52
+    },
+    {
+     "word": "ontem,",
+     "start": 64.52,
+     "end": 64.8
+    },
+    {
+     "word": "chat",
+     "start": 64.8,
+     "end": 64.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.0,
+   "end": 65.97,
+   "text": "Irmão",
+   "words": [
+    {
+     "word": "Irmão",
+     "start": 65.0,
+     "end": 65.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.14,
+   "end": 77.6,
+   "text": "a equipe tá",
+   "words": [
+    {
+     "word": "a",
+     "start": 77.14,
+     "end": 77.216
+    },
+    {
+     "word": "equipe",
+     "start": 77.216,
+     "end": 77.48
+    },
+    {
+     "word": "tá",
+     "start": 77.48,
+     "end": 77.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.64,
+   "end": 78.24,
+   "text": "na área",
+   "words": [
+    {
+     "word": "na",
+     "start": 77.64,
+     "end": 77.78
+    },
+    {
+     "word": "área",
+     "start": 77.78,
+     "end": 78.24
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "segments": [
+  {
+   "start": 58.1,
+   "end": 58.7,
+   "text": "Nossa!",
+   "words": [
+    {
+     "word": "Nossa!",
+     "start": 58.1,
+     "end": 58.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.74,
+   "end": 59.34,
+   "text": "Não!",
+   "words": [
+    {
+     "word": "Não!",
+     "start": 58.74,
+     "end": 59.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.58,
+   "end": 82.64,
+   "text": "Nossa, vou sequestrar",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 81.58,
+     "end": 81.94
+    },
+    {
+     "word": "vou",
+     "start": 81.94,
+     "end": 82.2
+    },
+    {
+     "word": "sequestrar",
+     "start": 82.2,
+     "end": 82.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.68,
+   "end": 83.36,
+   "text": "o Raul ainda, não",
+   "words": [
+    {
+     "word": "o",
+     "start": 82.68,
+     "end": 82.74
+    },
+    {
+     "word": "Raul",
+     "start": 82.74,
+     "end": 83.02
+    },
+    {
+     "word": "ainda,",
+     "start": 83.02,
+     "end": 83.24
+    },
+    {
+     "word": "não",
+     "start": 83.3,
+     "end": 83.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.4,
+   "end": 84.0,
+   "text": "é possível",
+   "words": [
+    {
+     "word": "é",
+     "start": 83.4,
+     "end": 83.5
+    },
+    {
+     "word": "possível",
+     "start": 83.5,
+     "end": 84.0
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
