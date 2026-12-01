@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, sarongue, canga, banco, shopping, máscara, alarme, milkshake, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:38", "fim": "0:02:40", "titulo": "O QUE É UM SARONGUE?"},
+  {"id": "02", "inicio": "0:04:28", "fim": "0:05:58", "titulo": "POR QUE EU VOU BOTAR MÁSCARA?"},
+  {"id": "03", "inicio": "0:07:20", "fim": "0:08:50", "titulo": "SHAKE PRO MEU BEBEZÃO"},
+  {"id": "04", "inicio": "0:10:45", "fim": "0:12:15", "titulo": "PULA, JASON!"},
+  {"id": "05", "inicio": "0:14:35", "fim": "0:16:05", "titulo": "NÃO APERTA O ALARME!"}
+ ]
+}
