@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, alarme, cofre, SWAT, banco, moto, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:04:20", "fim": "0:05:30", "titulo": "O ALARME DESSE JOGO É BURRO"},
+  {"id": "02", "inicio": "0:05:35", "fim": "0:07:05", "titulo": "PEGA ELE E ME DEIXA MORRER"},
+  {"id": "03", "inicio": "0:08:55", "fim": "0:10:20", "titulo": "ESCONDIDO IGUAL SCOOBY-DOO"},
+  {"id": "04", "inicio": "0:16:55", "fim": "0:18:25", "titulo": "NÓS JÁ FUGIMOS DE COISA PIOR"},
+  {"id": "05", "inicio": "0:18:40", "fim": "0:19:55", "titulo": "123 MIL NO BOLSO"}
+ ]
+}
