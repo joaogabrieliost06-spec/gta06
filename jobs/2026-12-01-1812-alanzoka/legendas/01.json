@@ -1,0 +1,145 @@
+{
+ "segments": [
+  {
+   "start": 7.58,
+   "end": 9.45,
+   "text": "que você",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.58,
+     "end": 8.14
+    },
+    {
+     "word": "você",
+     "start": 8.14,
+     "end": 9.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.55,
+   "end": 13.41,
+   "text": "tira essa porra",
+   "words": [
+    {
+     "word": "tira",
+     "start": 12.55,
+     "end": 12.75
+    },
+    {
+     "word": "essa",
+     "start": 12.75,
+     "end": 12.93
+    },
+    {
+     "word": "porra",
+     "start": 12.93,
+     "end": 13.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.45,
+   "end": 15.66,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 13.45,
+     "end": 15.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.11,
+   "end": 16.69,
+   "text": "foi essa porra no",
+   "words": [
+    {
+     "word": "foi",
+     "start": 16.11,
+     "end": 16.21
+    },
+    {
+     "word": "essa",
+     "start": 16.21,
+     "end": 16.39
+    },
+    {
+     "word": "porra",
+     "start": 16.39,
+     "end": 16.59
+    },
+    {
+     "word": "no",
+     "start": 16.59,
+     "end": 16.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.73,
+   "end": 17.9,
+   "text": "cu?",
+   "words": [
+    {
+     "word": "cu?",
+     "start": 16.73,
+     "end": 17.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.33,
+   "end": 81.89,
+   "text": "Eu queria um café",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 20.33,
+     "end": 20.89
+    },
+    {
+     "word": "queria",
+     "start": 81.17,
+     "end": 81.35
+    },
+    {
+     "word": "um",
+     "start": 81.35,
+     "end": 81.47
+    },
+    {
+     "word": "café",
+     "start": 81.47,
+     "end": 81.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.93,
+   "end": 82.53,
+   "text": "né mãe?",
+   "words": [
+    {
+     "word": "né",
+     "start": 81.93,
+     "end": 81.97
+    },
+    {
+     "word": "mãe?",
+     "start": 81.97,
+     "end": 82.53
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
