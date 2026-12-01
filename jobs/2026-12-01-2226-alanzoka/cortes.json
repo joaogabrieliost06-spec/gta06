@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, save, autosave, pizza, missão, YouTube, café, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:40", "fim": "0:03:05", "titulo": "ESSE VÍDEO VAI TER 3 HORAS"},
+  {"id": "02", "inicio": "0:04:35", "fim": "0:06:05", "titulo": "NÃO VOU MATAR ELE"},
+  {"id": "03", "inicio": "0:08:40", "fim": "0:09:55", "titulo": "AINDA BEM QUE EU NÃO FALEI"},
+  {"id": "04", "inicio": "0:11:35", "fim": "0:13:00", "titulo": "O VÍDEO VAI TER 25 HORAS"}
+ ]
+}
