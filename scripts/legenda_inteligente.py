@@ -66,6 +66,9 @@ def transcrever_palavras(audio, lang, modelo, prompt):
 
 
 def separar_falantes(audio, n=0, limiar=0.6):
+    if n < 0:  # --falantes -1: pula a separação de vozes (o sherpa às vezes aborta em trechos curtos)
+        print("AVISO_SEM_DIARIZACAO pedido --falantes -1; tudo como um falante só")
+        return []
     if not (os.path.exists(SEG_MODEL) and os.path.exists(EMB_MODEL)):
         print("AVISO_SEM_DIARIZACAO modelos de voz ausentes; tudo como um falante só")
         return []
