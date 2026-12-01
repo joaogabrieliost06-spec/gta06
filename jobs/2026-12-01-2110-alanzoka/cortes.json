@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, cinco estrelas, pneu, fuga, helicóptero, polícia, banco, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:00", "fim": "0:02:30", "titulo": "CADÊ O JASON, MANO?"},
+  {"id": "02", "inicio": "0:03:10", "fim": "0:04:40", "titulo": "NÓS NÃO PRECISA DE PNEU"},
+  {"id": "03", "inicio": "0:07:00", "fim": "0:08:30", "titulo": "FUGA DE 5 ESTRELAS"},
+  {"id": "04", "inicio": "0:10:20", "fim": "0:11:40", "titulo": "VOCÊ VIU A FUGA QUE EU FIZ?"},
+  {"id": "05", "inicio": "0:14:40", "fim": "0:15:40", "titulo": "70 MIL NUM BANQUINHO"}
+ ]
+}
