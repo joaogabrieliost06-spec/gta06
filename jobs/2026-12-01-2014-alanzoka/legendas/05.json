@@ -1,0 +1,811 @@
+{
+ "segments": [
+  {
+   "start": 0.45,
+   "end": 1.87,
+   "text": "tênis cano baixo",
+   "words": [
+    {
+     "word": "tênis",
+     "start": 0.45,
+     "end": 0.95
+    },
+    {
+     "word": "cano",
+     "start": 0.95,
+     "end": 1.35
+    },
+    {
+     "word": "baixo",
+     "start": 1.35,
+     "end": 1.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.91,
+   "end": 2.58,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 1.91,
+     "end": 2.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.23,
+   "end": 11.93,
+   "text": "tá louca pra fazer",
+   "words": [
+    {
+     "word": "tá",
+     "start": 11.23,
+     "end": 11.35
+    },
+    {
+     "word": "louca",
+     "start": 11.35,
+     "end": 11.57
+    },
+    {
+     "word": "pra",
+     "start": 11.57,
+     "end": 11.69
+    },
+    {
+     "word": "fazer",
+     "start": 11.69,
+     "end": 11.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.97,
+   "end": 12.63,
+   "text": "minhas roupas, mano",
+   "words": [
+    {
+     "word": "minhas",
+     "start": 11.97,
+     "end": 12.19
+    },
+    {
+     "word": "roupas,",
+     "start": 12.19,
+     "end": 12.49
+    },
+    {
+     "word": "mano",
+     "start": 12.55,
+     "end": 12.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.67,
+   "end": 13.48,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 12.67,
+     "end": 13.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.13,
+   "end": 20.54,
+   "text": "esse tênis aqui ficou insano, tá?",
+   "words": [
+    {
+     "word": "esse",
+     "start": 19.13,
+     "end": 19.21
+    },
+    {
+     "word": "tênis",
+     "start": 19.21,
+     "end": 19.47
+    },
+    {
+     "word": "aqui",
+     "start": 19.47,
+     "end": 19.61
+    },
+    {
+     "word": "ficou",
+     "start": 19.61,
+     "end": 19.79
+    },
+    {
+     "word": "insano,",
+     "start": 19.79,
+     "end": 20.11
+    },
+    {
+     "word": "tá?",
+     "start": 20.21,
+     "end": 20.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.3,
+   "end": 25.47,
+   "text": "Ah, mas eu esqueço",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 24.3,
+     "end": 24.48
+    },
+    {
+     "word": "mas",
+     "start": 24.54,
+     "end": 24.62
+    },
+    {
+     "word": "eu",
+     "start": 24.62,
+     "end": 24.68
+    },
+    {
+     "word": "esqueço",
+     "start": 24.68,
+     "end": 25.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.61,
+   "end": 32.8,
+   "text": "eu tenho Cara",
+   "words": [
+    {
+     "word": "eu",
+     "start": 31.61,
+     "end": 31.83
+    },
+    {
+     "word": "tenho",
+     "start": 31.83,
+     "end": 32.13
+    },
+    {
+     "word": "Cara",
+     "start": 32.13,
+     "end": 32.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.03,
+   "end": 41.17,
+   "text": "tem umas roupas bonitas com o Jason",
+   "words": [
+    {
+     "word": "tem",
+     "start": 40.03,
+     "end": 40.13
+    },
+    {
+     "word": "umas",
+     "start": 40.13,
+     "end": 40.27
+    },
+    {
+     "word": "roupas",
+     "start": 40.27,
+     "end": 40.47
+    },
+    {
+     "word": "bonitas",
+     "start": 40.47,
+     "end": 40.81
+    },
+    {
+     "word": "com",
+     "start": 40.81,
+     "end": 40.95
+    },
+    {
+     "word": "o",
+     "start": 40.95,
+     "end": 41.03
+    },
+    {
+     "word": "Jason",
+     "start": 41.03,
+     "end": 41.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.21,
+   "end": 41.97,
+   "text": "já, mano, essa aqui",
+   "words": [
+    {
+     "word": "já,",
+     "start": 41.21,
+     "end": 41.49
+    },
+    {
+     "word": "mano,",
+     "start": 41.65,
+     "end": 41.71
+    },
+    {
+     "word": "essa",
+     "start": 41.79,
+     "end": 41.89
+    },
+    {
+     "word": "aqui",
+     "start": 41.89,
+     "end": 41.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.01,
+   "end": 43.05,
+   "text": "eu enjoei Gostou",
+   "words": [
+    {
+     "word": "eu",
+     "start": 42.01,
+     "end": 42.09
+    },
+    {
+     "word": "enjoei",
+     "start": 42.09,
+     "end": 42.53
+    },
+    {
+     "word": "Gostou",
+     "start": 42.53,
+     "end": 43.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.09,
+   "end": 44.11,
+   "text": "dessa? Aí, viu chat?",
+   "words": [
+    {
+     "word": "dessa?",
+     "start": 43.09,
+     "end": 43.31
+    },
+    {
+     "word": "Aí,",
+     "start": 43.51,
+     "end": 43.65
+    },
+    {
+     "word": "viu",
+     "start": 43.73,
+     "end": 43.83
+    },
+    {
+     "word": "chat?",
+     "start": 43.83,
+     "end": 44.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.15,
+   "end": 44.63,
+   "text": "Só vocês falam",
+   "words": [
+    {
+     "word": "Só",
+     "start": 44.15,
+     "end": 44.23
+    },
+    {
+     "word": "vocês",
+     "start": 44.23,
+     "end": 44.45
+    },
+    {
+     "word": "falam",
+     "start": 44.45,
+     "end": 44.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.67,
+   "end": 45.29,
+   "text": "que é feio, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 44.67,
+     "end": 44.77
+    },
+    {
+     "word": "é",
+     "start": 44.77,
+     "end": 44.87
+    },
+    {
+     "word": "feio,",
+     "start": 44.87,
+     "end": 45.09
+    },
+    {
+     "word": "mano",
+     "start": 45.17,
+     "end": 45.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.33,
+   "end": 45.93,
+   "text": "viu?",
+   "words": [
+    {
+     "word": "viu?",
+     "start": 45.33,
+     "end": 45.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.33,
+   "end": 48.99,
+   "text": "Maethe gostou",
+   "words": [
+    {
+     "word": "Maethe",
+     "start": 48.33,
+     "end": 48.65
+    },
+    {
+     "word": "gostou",
+     "start": 48.65,
+     "end": 48.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.03,
+   "end": 49.63,
+   "text": "dessa",
+   "words": [
+    {
+     "word": "dessa",
+     "start": 49.03,
+     "end": 49.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.88,
+   "end": 51.75,
+   "text": "essa é bonita",
+   "words": [
+    {
+     "word": "essa",
+     "start": 50.88,
+     "end": 51.08
+    },
+    {
+     "word": "é",
+     "start": 51.08,
+     "end": 51.2
+    },
+    {
+     "word": "bonita",
+     "start": 51.2,
+     "end": 51.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.53,
+   "end": 53.01,
+   "text": "Maethe gosta",
+   "words": [
+    {
+     "word": "Maethe",
+     "start": 52.53,
+     "end": 52.85
+    },
+    {
+     "word": "gosta",
+     "start": 52.85,
+     "end": 53.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.05,
+   "end": 53.63,
+   "text": "dos meus looks",
+   "words": [
+    {
+     "word": "dos",
+     "start": 53.05,
+     "end": 53.21
+    },
+    {
+     "word": "meus",
+     "start": 53.21,
+     "end": 53.37
+    },
+    {
+     "word": "looks",
+     "start": 53.37,
+     "end": 53.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.67,
+   "end": 54.94,
+   "text": "vocês ficam",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 53.67,
+     "end": 53.93
+    },
+    {
+     "word": "ficam",
+     "start": 53.93,
+     "end": 54.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.37,
+   "end": 61.86,
+   "text": "Eu fiz Maethe",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 60.37,
+     "end": 60.69
+    },
+    {
+     "word": "fiz",
+     "start": 60.69,
+     "end": 61.01
+    },
+    {
+     "word": "Maethe",
+     "start": 61.01,
+     "end": 61.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.26,
+   "end": 67.72,
+   "text": "gostou de todos",
+   "words": [
+    {
+     "word": "gostou",
+     "start": 67.26,
+     "end": 67.56
+    },
+    {
+     "word": "de",
+     "start": 67.56,
+     "end": 67.64
+    },
+    {
+     "word": "todos",
+     "start": 67.64,
+     "end": 67.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.76,
+   "end": 68.55,
+   "text": "os meus looks, tá",
+   "words": [
+    {
+     "word": "os",
+     "start": 67.76,
+     "end": 67.86
+    },
+    {
+     "word": "meus",
+     "start": 67.86,
+     "end": 68.0
+    },
+    {
+     "word": "looks,",
+     "start": 68.0,
+     "end": 68.36
+    },
+    {
+     "word": "tá",
+     "start": 68.5,
+     "end": 68.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.56,
+   "end": 69.16,
+   "text": "gente?",
+   "words": [
+    {
+     "word": "gente?",
+     "start": 68.56,
+     "end": 69.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.37,
+   "end": 70.31,
+   "text": "Só pra vocês pararem",
+   "words": [
+    {
+     "word": "Só",
+     "start": 69.37,
+     "end": 69.51
+    },
+    {
+     "word": "pra",
+     "start": 69.51,
+     "end": 69.61
+    },
+    {
+     "word": "vocês",
+     "start": 69.61,
+     "end": 69.83
+    },
+    {
+     "word": "pararem",
+     "start": 69.83,
+     "end": 70.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.35,
+   "end": 71.59,
+   "text": "de serem chatos Tá",
+   "words": [
+    {
+     "word": "de",
+     "start": 70.35,
+     "end": 70.45
+    },
+    {
+     "word": "serem",
+     "start": 70.45,
+     "end": 70.59
+    },
+    {
+     "word": "chatos",
+     "start": 70.59,
+     "end": 71.05
+    },
+    {
+     "word": "Tá",
+     "start": 71.45,
+     "end": 71.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.63,
+   "end": 72.39,
+   "text": "bom? Então baixa a bola",
+   "words": [
+    {
+     "word": "bom?",
+     "start": 71.63,
+     "end": 71.77
+    },
+    {
+     "word": "Então",
+     "start": 71.85,
+     "end": 71.99
+    },
+    {
+     "word": "baixa",
+     "start": 71.99,
+     "end": 72.21
+    },
+    {
+     "word": "a",
+     "start": 72.21,
+     "end": 72.29
+    },
+    {
+     "word": "bola",
+     "start": 72.29,
+     "end": 72.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.43,
+   "end": 73.26,
+   "text": "aí e cala a boca",
+   "words": [
+    {
+     "word": "aí",
+     "start": 72.43,
+     "end": 72.55
+    },
+    {
+     "word": "e",
+     "start": 72.55,
+     "end": 72.65
+    },
+    {
+     "word": "cala",
+     "start": 72.65,
+     "end": 72.7
+    },
+    {
+     "word": "a",
+     "start": 72.7,
+     "end": 72.81
+    },
+    {
+     "word": "boca",
+     "start": 72.81,
+     "end": 73.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.17,
+   "end": 80.46,
+   "text": "Essa é bonita, né?",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 79.17,
+     "end": 79.57
+    },
+    {
+     "word": "é",
+     "start": 79.57,
+     "end": 79.71
+    },
+    {
+     "word": "bonita,",
+     "start": 79.71,
+     "end": 80.05
+    },
+    {
+     "word": "né?",
+     "start": 80.15,
+     "end": 80.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.23,
+   "end": 81.68,
+   "text": "Muito louco, tem",
+   "words": [
+    {
+     "word": "Muito",
+     "start": 81.23,
+     "end": 81.43
+    },
+    {
+     "word": "louco,",
+     "start": 81.43,
+     "end": 81.59
+    },
+    {
+     "word": "tem",
+     "start": 81.63,
+     "end": 81.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.67,
+   "end": 82.6,
+   "text": "umas facas",
+   "words": [
+    {
+     "word": "umas",
+     "start": 81.67,
+     "end": 81.85
+    },
+    {
+     "word": "facas",
+     "start": 81.85,
+     "end": 82.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.39,
+   "end": 84.0,
+   "text": "pra ela",
+   "words": [
+    {
+     "word": "pra",
+     "start": 83.39,
+     "end": 83.55
+    },
+    {
+     "word": "ela",
+     "start": 83.55,
+     "end": 84.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 89.47,
+   "end": 90.22,
+   "text": "né, vou botar",
+   "words": [
+    {
+     "word": "né,",
+     "start": 89.47,
+     "end": 89.55
+    },
+    {
+     "word": "vou",
+     "start": 89.63,
+     "end": 89.69
+    },
+    {
+     "word": "botar",
+     "start": 89.69,
+     "end": 90.22
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

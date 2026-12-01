@@ -1,0 +1,811 @@
+{
+ "segments": [
+  {
+   "start": 6.06,
+   "end": 7.88,
+   "text": "Cara, eu achei",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 6.06,
+     "end": 6.46
+    },
+    {
+     "word": "eu",
+     "start": 6.68,
+     "end": 7.06
+    },
+    {
+     "word": "achei",
+     "start": 7.06,
+     "end": 7.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.92,
+   "end": 8.52,
+   "text": "chat",
+   "words": [
+    {
+     "word": "chat",
+     "start": 7.92,
+     "end": 8.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.42,
+   "end": 10.81,
+   "text": "eu achei Cê",
+   "words": [
+    {
+     "word": "eu",
+     "start": 9.42,
+     "end": 9.74
+    },
+    {
+     "word": "achei",
+     "start": 9.74,
+     "end": 10.08
+    },
+    {
+     "word": "Cê",
+     "start": 10.08,
+     "end": 10.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.56,
+   "end": 14.34,
+   "text": "é louco, esqueça",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.56,
+     "end": 13.72
+    },
+    {
+     "word": "louco,",
+     "start": 13.72,
+     "end": 14.0
+    },
+    {
+     "word": "esqueça",
+     "start": 14.1,
+     "end": 14.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.38,
+   "end": 14.98,
+   "text": "tudo",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 14.38,
+     "end": 14.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.35,
+   "end": 16.44,
+   "text": "esqueça tudo, mano",
+   "words": [
+    {
+     "word": "esqueça",
+     "start": 15.35,
+     "end": 15.63
+    },
+    {
+     "word": "tudo,",
+     "start": 15.63,
+     "end": 15.87
+    },
+    {
+     "word": "mano",
+     "start": 16.01,
+     "end": 16.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.49,
+   "end": 17.94,
+   "text": "esqueça tudo",
+   "words": [
+    {
+     "word": "esqueça",
+     "start": 16.49,
+     "end": 17.21
+    },
+    {
+     "word": "tudo",
+     "start": 17.21,
+     "end": 17.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.97,
+   "end": 20.32,
+   "text": "a oncinha chegou",
+   "words": [
+    {
+     "word": "a",
+     "start": 18.97,
+     "end": 19.11
+    },
+    {
+     "word": "oncinha",
+     "start": 19.11,
+     "end": 19.69
+    },
+    {
+     "word": "chegou",
+     "start": 19.69,
+     "end": 20.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.85,
+   "end": 24.61,
+   "text": "Absurdo, mano",
+   "words": [
+    {
+     "word": "Absurdo,",
+     "start": 23.85,
+     "end": 24.25
+    },
+    {
+     "word": "mano",
+     "start": 24.35,
+     "end": 24.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.65,
+   "end": 25.25,
+   "text": "absurdo",
+   "words": [
+    {
+     "word": "absurdo",
+     "start": 24.65,
+     "end": 25.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.29,
+   "end": 26.86,
+   "text": "absurdo, absurdo, eu",
+   "words": [
+    {
+     "word": "absurdo,",
+     "start": 25.29,
+     "end": 25.91
+    },
+    {
+     "word": "absurdo,",
+     "start": 25.93,
+     "end": 26.37
+    },
+    {
+     "word": "eu",
+     "start": 26.45,
+     "end": 26.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.61,
+   "end": 34.11,
+   "text": "tenho jaqueta",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 33.61,
+     "end": 33.75
+    },
+    {
+     "word": "jaqueta",
+     "start": 33.75,
+     "end": 34.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.15,
+   "end": 35.4,
+   "text": "de onça, mano Cara",
+   "words": [
+    {
+     "word": "de",
+     "start": 34.15,
+     "end": 34.31
+    },
+    {
+     "word": "onça,",
+     "start": 34.31,
+     "end": 34.63
+    },
+    {
+     "word": "mano",
+     "start": 34.69,
+     "end": 34.83
+    },
+    {
+     "word": "Cara",
+     "start": 34.83,
+     "end": 35.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.94,
+   "end": 44.5,
+   "text": "eu literalmente não",
+   "words": [
+    {
+     "word": "eu",
+     "start": 43.94,
+     "end": 44.02
+    },
+    {
+     "word": "literalmente",
+     "start": 44.02,
+     "end": 44.42
+    },
+    {
+     "word": "não",
+     "start": 44.42,
+     "end": 44.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.54,
+   "end": 45.62,
+   "text": "sei cadê as bagulhas",
+   "words": [
+    {
+     "word": "sei",
+     "start": 44.54,
+     "end": 44.7
+    },
+    {
+     "word": "cadê",
+     "start": 44.7,
+     "end": 44.96
+    },
+    {
+     "word": "as",
+     "start": 44.96,
+     "end": 45.24
+    },
+    {
+     "word": "bagulhas",
+     "start": 45.24,
+     "end": 45.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.66,
+   "end": 46.42,
+   "text": "de onça, mano, eu",
+   "words": [
+    {
+     "word": "de",
+     "start": 45.66,
+     "end": 45.78
+    },
+    {
+     "word": "onça,",
+     "start": 45.78,
+     "end": 46.04
+    },
+    {
+     "word": "mano,",
+     "start": 46.12,
+     "end": 46.26
+    },
+    {
+     "word": "eu",
+     "start": 46.36,
+     "end": 46.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.46,
+   "end": 47.95,
+   "text": "não sei onde foi parar Eu",
+   "words": [
+    {
+     "word": "não",
+     "start": 46.46,
+     "end": 46.5
+    },
+    {
+     "word": "sei",
+     "start": 46.5,
+     "end": 46.62
+    },
+    {
+     "word": "onde",
+     "start": 46.62,
+     "end": 46.8
+    },
+    {
+     "word": "foi",
+     "start": 46.8,
+     "end": 46.94
+    },
+    {
+     "word": "parar",
+     "start": 46.94,
+     "end": 47.22
+    },
+    {
+     "word": "Eu",
+     "start": 47.22,
+     "end": 47.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.55,
+   "end": 49.09,
+   "text": "juro que eu tenho",
+   "words": [
+    {
+     "word": "juro",
+     "start": 48.55,
+     "end": 48.79
+    },
+    {
+     "word": "que",
+     "start": 48.79,
+     "end": 48.89
+    },
+    {
+     "word": "eu",
+     "start": 48.89,
+     "end": 48.99
+    },
+    {
+     "word": "tenho",
+     "start": 48.99,
+     "end": 49.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.13,
+   "end": 50.07,
+   "text": "um monte, mas ela",
+   "words": [
+    {
+     "word": "um",
+     "start": 49.13,
+     "end": 49.31
+    },
+    {
+     "word": "monte,",
+     "start": 49.31,
+     "end": 49.61
+    },
+    {
+     "word": "mas",
+     "start": 49.75,
+     "end": 49.95
+    },
+    {
+     "word": "ela",
+     "start": 49.95,
+     "end": 50.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.11,
+   "end": 51.62,
+   "text": "simplesmente desapareceu Eu",
+   "words": [
+    {
+     "word": "simplesmente",
+     "start": 50.11,
+     "end": 50.31
+    },
+    {
+     "word": "desapareceu",
+     "start": 50.31,
+     "end": 51.09
+    },
+    {
+     "word": "Eu",
+     "start": 51.09,
+     "end": 51.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.63,
+   "end": 55.53,
+   "text": "não tenho as cabeças",
+   "words": [
+    {
+     "word": "não",
+     "start": 54.63,
+     "end": 54.77
+    },
+    {
+     "word": "tenho",
+     "start": 54.77,
+     "end": 55.01
+    },
+    {
+     "word": "as",
+     "start": 55.01,
+     "end": 55.21
+    },
+    {
+     "word": "cabeças",
+     "start": 55.21,
+     "end": 55.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.57,
+   "end": 57.0,
+   "text": "de onça, mano Mano",
+   "words": [
+    {
+     "word": "de",
+     "start": 55.57,
+     "end": 55.71
+    },
+    {
+     "word": "onça,",
+     "start": 55.71,
+     "end": 56.05
+    },
+    {
+     "word": "mano",
+     "start": 56.13,
+     "end": 56.37
+    },
+    {
+     "word": "Mano",
+     "start": 56.37,
+     "end": 57.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.57,
+   "end": 66.37,
+   "text": "perdi, chat",
+   "words": [
+    {
+     "word": "perdi,",
+     "start": 65.57,
+     "end": 66.01
+    },
+    {
+     "word": "chat",
+     "start": 66.15,
+     "end": 66.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.41,
+   "end": 67.31,
+   "text": "as cabeças de onça",
+   "words": [
+    {
+     "word": "as",
+     "start": 66.41,
+     "end": 66.51
+    },
+    {
+     "word": "cabeças",
+     "start": 66.51,
+     "end": 66.87
+    },
+    {
+     "word": "de",
+     "start": 66.87,
+     "end": 67.01
+    },
+    {
+     "word": "onça",
+     "start": 67.01,
+     "end": 67.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.35,
+   "end": 68.14,
+   "text": "mano Quero",
+   "words": [
+    {
+     "word": "mano",
+     "start": 67.35,
+     "end": 67.51
+    },
+    {
+     "word": "Quero",
+     "start": 67.51,
+     "end": 68.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.99,
+   "end": 79.12,
+   "text": "mais alegria",
+   "words": [
+    {
+     "word": "mais",
+     "start": 77.99,
+     "end": 78.21
+    },
+    {
+     "word": "alegria",
+     "start": 78.21,
+     "end": 79.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.35,
+   "end": 80.0,
+   "text": "Já",
+   "words": [
+    {
+     "word": "Já",
+     "start": 79.35,
+     "end": 80.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.0,
+   "end": 83.8,
+   "text": "bota esse no porta",
+   "words": [
+    {
+     "word": "bota",
+     "start": 83.0,
+     "end": 83.34
+    },
+    {
+     "word": "esse",
+     "start": 83.34,
+     "end": 83.48
+    },
+    {
+     "word": "no",
+     "start": 83.48,
+     "end": 83.6
+    },
+    {
+     "word": "porta",
+     "start": 83.6,
+     "end": 83.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.84,
+   "end": 84.66,
+   "text": "-malas aqui, esse acho que foi",
+   "words": [
+    {
+     "word": "-malas",
+     "start": 83.84,
+     "end": 84.12
+    },
+    {
+     "word": "aqui,",
+     "start": 84.12,
+     "end": 84.24
+    },
+    {
+     "word": "esse",
+     "start": 84.26,
+     "end": 84.38
+    },
+    {
+     "word": "acho",
+     "start": 84.38,
+     "end": 84.52
+    },
+    {
+     "word": "que",
+     "start": 84.52,
+     "end": 84.6
+    },
+    {
+     "word": "foi",
+     "start": 84.6,
+     "end": 84.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.7,
+   "end": 85.93,
+   "text": "o meu Magnum Opus",
+   "words": [
+    {
+     "word": "o",
+     "start": 84.7,
+     "end": 84.8
+    },
+    {
+     "word": "meu",
+     "start": 84.8,
+     "end": 84.86
+    },
+    {
+     "word": "Magnum",
+     "start": 84.86,
+     "end": 85.2
+    },
+    {
+     "word": "Opus",
+     "start": 85.2,
+     "end": 85.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.17,
+   "end": 86.9,
+   "text": "Melhor traje que eu",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 86.17,
+     "end": 86.49
+    },
+    {
+     "word": "traje",
+     "start": 86.49,
+     "end": 86.77
+    },
+    {
+     "word": "que",
+     "start": 86.77,
+     "end": 86.85
+    },
+    {
+     "word": "eu",
+     "start": 86.85,
+     "end": 86.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.91,
+   "end": 87.75,
+   "text": "fiz até agora Tá",
+   "words": [
+    {
+     "word": "fiz",
+     "start": 86.91,
+     "end": 87.05
+    },
+    {
+     "word": "até",
+     "start": 87.05,
+     "end": 87.21
+    },
+    {
+     "word": "agora",
+     "start": 87.21,
+     "end": 87.45
+    },
+    {
+     "word": "Tá",
+     "start": 87.45,
+     "end": 87.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.79,
+   "end": 88.77,
+   "text": "cansei de fazer roupa, mano, todo",
+   "words": [
+    {
+     "word": "cansei",
+     "start": 87.79,
+     "end": 87.93
+    },
+    {
+     "word": "de",
+     "start": 87.93,
+     "end": 88.01
+    },
+    {
+     "word": "fazer",
+     "start": 88.01,
+     "end": 88.17
+    },
+    {
+     "word": "roupa,",
+     "start": 88.17,
+     "end": 88.51
+    },
+    {
+     "word": "mano,",
+     "start": 88.51,
+     "end": 88.61
+    },
+    {
+     "word": "todo",
+     "start": 88.65,
+     "end": 88.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 88.81,
+   "end": 89.5,
+   "text": "respeito",
+   "words": [
+    {
+     "word": "respeito",
+     "start": 88.81,
+     "end": 89.5
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
