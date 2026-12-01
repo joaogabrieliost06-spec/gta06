@@ -1,0 +1,489 @@
+{
+ "segments": [
+  {
+   "start": 4.04,
+   "end": 4.96,
+   "text": "Mano, aqui é fuga",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 4.04,
+     "end": 4.32
+    },
+    {
+     "word": "aqui",
+     "start": 4.34,
+     "end": 4.5
+    },
+    {
+     "word": "é",
+     "start": 4.5,
+     "end": 4.56
+    },
+    {
+     "word": "fuga",
+     "start": 4.56,
+     "end": 4.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.0,
+   "end": 5.6,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 5.0,
+     "end": 5.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.56,
+   "end": 7.04,
+   "text": "nossa, não tenho",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 6.56,
+     "end": 6.82
+    },
+    {
+     "word": "não",
+     "start": 6.86,
+     "end": 6.96
+    },
+    {
+     "word": "tenho",
+     "start": 6.96,
+     "end": 7.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.08,
+   "end": 8.07,
+   "text": "cura, velho",
+   "words": [
+    {
+     "word": "cura,",
+     "start": 7.08,
+     "end": 7.5
+    },
+    {
+     "word": "velho",
+     "start": 7.56,
+     "end": 8.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.83,
+   "end": 15.17,
+   "text": "Eu não lembro por onde eu entrei, eu não lembro",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 13.83,
+     "end": 14.03
+    },
+    {
+     "word": "não",
+     "start": 14.03,
+     "end": 14.13
+    },
+    {
+     "word": "lembro",
+     "start": 14.13,
+     "end": 14.27
+    },
+    {
+     "word": "por",
+     "start": 14.27,
+     "end": 14.43
+    },
+    {
+     "word": "onde",
+     "start": 14.43,
+     "end": 14.51
+    },
+    {
+     "word": "eu",
+     "start": 14.51,
+     "end": 14.59
+    },
+    {
+     "word": "entrei,",
+     "start": 14.59,
+     "end": 14.93
+    },
+    {
+     "word": "eu",
+     "start": 14.95,
+     "end": 15.01
+    },
+    {
+     "word": "não",
+     "start": 15.01,
+     "end": 15.07
+    },
+    {
+     "word": "lembro",
+     "start": 15.07,
+     "end": 15.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.21,
+   "end": 16.24,
+   "text": "por onde eu entrei",
+   "words": [
+    {
+     "word": "por",
+     "start": 15.21,
+     "end": 15.35
+    },
+    {
+     "word": "onde",
+     "start": 15.35,
+     "end": 15.45
+    },
+    {
+     "word": "eu",
+     "start": 15.45,
+     "end": 15.53
+    },
+    {
+     "word": "entrei",
+     "start": 15.53,
+     "end": 16.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.41,
+   "end": 20.01,
+   "text": "Meu Deus, tem alguém",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 19.41,
+     "end": 19.69
+    },
+    {
+     "word": "Deus,",
+     "start": 19.69,
+     "end": 19.75
+    },
+    {
+     "word": "tem",
+     "start": 19.85,
+     "end": 19.91
+    },
+    {
+     "word": "alguém",
+     "start": 19.91,
+     "end": 20.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.05,
+   "end": 20.78,
+   "text": "metralhando",
+   "words": [
+    {
+     "word": "metralhando",
+     "start": 20.05,
+     "end": 20.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.99,
+   "end": 27.66,
+   "text": "Meu Deus",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 26.99,
+     "end": 27.27
+    },
+    {
+     "word": "Deus",
+     "start": 27.27,
+     "end": 27.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.04,
+   "end": 55.5,
+   "text": "mas já tem",
+   "words": [
+    {
+     "word": "mas",
+     "start": 55.04,
+     "end": 55.14
+    },
+    {
+     "word": "já",
+     "start": 55.14,
+     "end": 55.3
+    },
+    {
+     "word": "tem",
+     "start": 55.3,
+     "end": 55.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.54,
+   "end": 56.48,
+   "text": "a SWAT aqui",
+   "words": [
+    {
+     "word": "a",
+     "start": 55.54,
+     "end": 55.76
+    },
+    {
+     "word": "SWAT",
+     "start": 55.76,
+     "end": 56.24
+    },
+    {
+     "word": "aqui",
+     "start": 56.24,
+     "end": 56.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.52,
+   "end": 57.47,
+   "text": "que é isso?",
+   "words": [
+    {
+     "word": "que",
+     "start": 56.52,
+     "end": 56.66
+    },
+    {
+     "word": "é",
+     "start": 56.66,
+     "end": 56.92
+    },
+    {
+     "word": "isso?",
+     "start": 56.92,
+     "end": 57.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.21,
+   "end": 62.85,
+   "text": "Relaxa, eles não vão",
+   "words": [
+    {
+     "word": "Relaxa,",
+     "start": 62.21,
+     "end": 62.53
+    },
+    {
+     "word": "eles",
+     "start": 62.55,
+     "end": 62.61
+    },
+    {
+     "word": "não",
+     "start": 62.61,
+     "end": 62.75
+    },
+    {
+     "word": "vão",
+     "start": 62.75,
+     "end": 62.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.89,
+   "end": 63.69,
+   "text": "buscar nós, eles não",
+   "words": [
+    {
+     "word": "buscar",
+     "start": 62.89,
+     "end": 63.19
+    },
+    {
+     "word": "nós,",
+     "start": 63.19,
+     "end": 63.35
+    },
+    {
+     "word": "eles",
+     "start": 63.47,
+     "end": 63.59
+    },
+    {
+     "word": "não",
+     "start": 63.59,
+     "end": 63.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.73,
+   "end": 64.66,
+   "text": "buscam nós",
+   "words": [
+    {
+     "word": "buscam",
+     "start": 63.73,
+     "end": 64.11
+    },
+    {
+     "word": "nós",
+     "start": 64.11,
+     "end": 64.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.9,
+   "end": 65.44,
+   "text": "eles não buscam",
+   "words": [
+    {
+     "word": "eles",
+     "start": 64.9,
+     "end": 64.98
+    },
+    {
+     "word": "não",
+     "start": 64.98,
+     "end": 65.16
+    },
+    {
+     "word": "buscam",
+     "start": 65.16,
+     "end": 65.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.48,
+   "end": 66.24,
+   "text": "nós, nós já fugimos",
+   "words": [
+    {
+     "word": "nós,",
+     "start": 65.48,
+     "end": 65.7
+    },
+    {
+     "word": "nós",
+     "start": 65.72,
+     "end": 65.86
+    },
+    {
+     "word": "já",
+     "start": 65.86,
+     "end": 65.96
+    },
+    {
+     "word": "fugimos",
+     "start": 65.96,
+     "end": 66.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.28,
+   "end": 67.19,
+   "text": "de coisa pior",
+   "words": [
+    {
+     "word": "de",
+     "start": 66.28,
+     "end": 66.36
+    },
+    {
+     "word": "coisa",
+     "start": 66.36,
+     "end": 66.54
+    },
+    {
+     "word": "pior",
+     "start": 66.54,
+     "end": 67.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.32,
+   "end": 82.14,
+   "text": "Ah, helicóptero",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 81.32,
+     "end": 81.48
+    },
+    {
+     "word": "helicóptero",
+     "start": 81.6,
+     "end": 82.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.18,
+   "end": 83.33,
+   "text": "filha da puta",
+   "words": [
+    {
+     "word": "filha",
+     "start": 82.18,
+     "end": 82.36
+    },
+    {
+     "word": "da",
+     "start": 82.36,
+     "end": 82.48
+    },
+    {
+     "word": "puta",
+     "start": 82.48,
+     "end": 83.33
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
