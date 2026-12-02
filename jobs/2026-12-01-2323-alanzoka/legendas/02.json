@@ -1,0 +1,300 @@
+{
+ "segments": [
+  {
+   "start": 0.59,
+   "end": 1.29,
+   "text": "Como é que troca",
+   "words": [
+    {
+     "word": "Como",
+     "start": 0.59,
+     "end": 1.01
+    },
+    {
+     "word": "é",
+     "start": 1.01,
+     "end": 1.07
+    },
+    {
+     "word": "que",
+     "start": 1.07,
+     "end": 1.17
+    },
+    {
+     "word": "troca",
+     "start": 1.17,
+     "end": 1.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.33,
+   "end": 1.97,
+   "text": "de câmera nesse",
+   "words": [
+    {
+     "word": "de",
+     "start": 1.33,
+     "end": 1.47
+    },
+    {
+     "word": "câmera",
+     "start": 1.47,
+     "end": 1.79
+    },
+    {
+     "word": "nesse",
+     "start": 1.79,
+     "end": 1.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.01,
+   "end": 2.61,
+   "text": "jogo?",
+   "words": [
+    {
+     "word": "jogo?",
+     "start": 2.01,
+     "end": 2.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.45,
+   "end": 4.1,
+   "text": "Cara, às vezes",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 3.45,
+     "end": 3.87
+    },
+    {
+     "word": "às",
+     "start": 3.97,
+     "end": 4.05
+    },
+    {
+     "word": "vezes",
+     "start": 4.05,
+     "end": 4.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.11,
+   "end": 4.71,
+   "text": "o problema é",
+   "words": [
+    {
+     "word": "o",
+     "start": 4.11,
+     "end": 4.25
+    },
+    {
+     "word": "problema",
+     "start": 4.25,
+     "end": 4.57
+    },
+    {
+     "word": "é",
+     "start": 4.57,
+     "end": 4.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.75,
+   "end": 6.48,
+   "text": "esse, mano",
+   "words": [
+    {
+     "word": "esse,",
+     "start": 4.75,
+     "end": 5.83
+    },
+    {
+     "word": "mano",
+     "start": 5.85,
+     "end": 6.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.95,
+   "end": 12.08,
+   "text": "prefiro a câmera 3",
+   "words": [
+    {
+     "word": "prefiro",
+     "start": 6.95,
+     "end": 11.11
+    },
+    {
+     "word": "a",
+     "start": 11.11,
+     "end": 11.27
+    },
+    {
+     "word": "câmera",
+     "start": 11.27,
+     "end": 11.49
+    },
+    {
+     "word": "3",
+     "start": 11.49,
+     "end": 12.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.13,
+   "end": 13.37,
+   "text": "mas de longe, não a câmera",
+   "words": [
+    {
+     "word": "mas",
+     "start": 12.13,
+     "end": 12.19
+    },
+    {
+     "word": "de",
+     "start": 12.19,
+     "end": 12.31
+    },
+    {
+     "word": "longe,",
+     "start": 12.31,
+     "end": 12.67
+    },
+    {
+     "word": "não",
+     "start": 12.79,
+     "end": 12.85
+    },
+    {
+     "word": "a",
+     "start": 12.85,
+     "end": 12.97
+    },
+    {
+     "word": "câmera",
+     "start": 12.97,
+     "end": 13.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.41,
+   "end": 15.63,
+   "text": "mano Depois de",
+   "words": [
+    {
+     "word": "mano",
+     "start": 13.41,
+     "end": 13.53
+    },
+    {
+     "word": "Depois",
+     "start": 13.53,
+     "end": 13.85
+    },
+    {
+     "word": "de",
+     "start": 13.85,
+     "end": 15.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.67,
+   "end": 16.82,
+   "text": "100 horas de jogo",
+   "words": [
+    {
+     "word": "100",
+     "start": 15.67,
+     "end": 15.89
+    },
+    {
+     "word": "horas",
+     "start": 15.89,
+     "end": 16.19
+    },
+    {
+     "word": "de",
+     "start": 16.19,
+     "end": 16.37
+    },
+    {
+     "word": "jogo",
+     "start": 16.37,
+     "end": 16.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.53,
+   "end": 47.36,
+   "text": "Eu vi que tem",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 46.53,
+     "end": 46.85
+    },
+    {
+     "word": "vi",
+     "start": 46.85,
+     "end": 47.17
+    },
+    {
+     "word": "que",
+     "start": 47.17,
+     "end": 47.31
+    },
+    {
+     "word": "tem",
+     "start": 47.31,
+     "end": 47.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.37,
+   "end": 48.52,
+   "text": "tempo, pô, relaxa",
+   "words": [
+    {
+     "word": "tempo,",
+     "start": 47.37,
+     "end": 47.73
+    },
+    {
+     "word": "pô,",
+     "start": 47.89,
+     "end": 47.99
+    },
+    {
+     "word": "relaxa",
+     "start": 48.03,
+     "end": 48.52
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
