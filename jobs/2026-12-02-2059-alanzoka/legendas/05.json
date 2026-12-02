@@ -1,0 +1,889 @@
+{
+ "segments": [
+  {
+   "start": 2.83,
+   "end": 3.33,
+   "text": "Esse daqui ficou",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 2.83,
+     "end": 3.03
+    },
+    {
+     "word": "daqui",
+     "start": 3.03,
+     "end": 3.17
+    },
+    {
+     "word": "ficou",
+     "start": 3.17,
+     "end": 3.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.37,
+   "end": 4.05,
+   "text": "bonitinho, hein",
+   "words": [
+    {
+     "word": "bonitinho,",
+     "start": 3.37,
+     "end": 3.95
+    },
+    {
+     "word": "hein",
+     "start": 3.99,
+     "end": 4.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.09,
+   "end": 4.69,
+   "text": "meu",
+   "words": [
+    {
+     "word": "meu",
+     "start": 4.09,
+     "end": 4.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.24,
+   "end": 7.71,
+   "text": "esse aqui ficou bonitinho, meu",
+   "words": [
+    {
+     "word": "esse",
+     "start": 6.24,
+     "end": 6.38
+    },
+    {
+     "word": "aqui",
+     "start": 6.38,
+     "end": 6.46
+    },
+    {
+     "word": "ficou",
+     "start": 6.46,
+     "end": 6.66
+    },
+    {
+     "word": "bonitinho,",
+     "start": 6.66,
+     "end": 7.26
+    },
+    {
+     "word": "meu",
+     "start": 7.3,
+     "end": 7.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.35,
+   "end": 10.17,
+   "text": "esse aqui também",
+   "words": [
+    {
+     "word": "esse",
+     "start": 9.35,
+     "end": 9.51
+    },
+    {
+     "word": "aqui",
+     "start": 9.51,
+     "end": 9.67
+    },
+    {
+     "word": "também",
+     "start": 9.67,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.21,
+   "end": 11.48,
+   "text": "hein, esse branquinho",
+   "words": [
+    {
+     "word": "hein,",
+     "start": 10.21,
+     "end": 10.31
+    },
+    {
+     "word": "esse",
+     "start": 10.59,
+     "end": 10.67
+    },
+    {
+     "word": "branquinho",
+     "start": 10.67,
+     "end": 11.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.61,
+   "end": 13.69,
+   "text": "caramba, ficou style",
+   "words": [
+    {
+     "word": "caramba,",
+     "start": 12.61,
+     "end": 13.11
+    },
+    {
+     "word": "ficou",
+     "start": 13.23,
+     "end": 13.31
+    },
+    {
+     "word": "style",
+     "start": 13.31,
+     "end": 13.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.73,
+   "end": 14.63,
+   "text": "esse branquinho",
+   "words": [
+    {
+     "word": "esse",
+     "start": 13.73,
+     "end": 13.99
+    },
+    {
+     "word": "branquinho",
+     "start": 13.99,
+     "end": 14.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.67,
+   "end": 15.32,
+   "text": "mano, não?",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 14.67,
+     "end": 14.79
+    },
+    {
+     "word": "não?",
+     "start": 14.89,
+     "end": 15.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.5,
+   "end": 17.18,
+   "text": "Qual que tá melhor",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 16.5,
+     "end": 16.72
+    },
+    {
+     "word": "que",
+     "start": 16.72,
+     "end": 16.82
+    },
+    {
+     "word": "tá",
+     "start": 16.82,
+     "end": 16.88
+    },
+    {
+     "word": "melhor",
+     "start": 16.88,
+     "end": 17.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.22,
+   "end": 17.86,
+   "text": "o branquinho ou",
+   "words": [
+    {
+     "word": "o",
+     "start": 17.22,
+     "end": 17.3
+    },
+    {
+     "word": "branquinho",
+     "start": 17.3,
+     "end": 17.72
+    },
+    {
+     "word": "ou",
+     "start": 17.72,
+     "end": 17.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.9,
+   "end": 18.81,
+   "text": "o outro, mano?",
+   "words": [
+    {
+     "word": "o",
+     "start": 17.9,
+     "end": 18.06
+    },
+    {
+     "word": "outro,",
+     "start": 18.06,
+     "end": 18.3
+    },
+    {
+     "word": "mano?",
+     "start": 18.42,
+     "end": 18.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.14,
+   "end": 21.0,
+   "text": "Ah, gostei desse",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 20.14,
+     "end": 20.28
+    },
+    {
+     "word": "gostei",
+     "start": 20.36,
+     "end": 20.64
+    },
+    {
+     "word": "desse",
+     "start": 20.64,
+     "end": 21.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.04,
+   "end": 21.97,
+   "text": "velho, gostei desse",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 21.04,
+     "end": 21.1
+    },
+    {
+     "word": "gostei",
+     "start": 21.16,
+     "end": 21.42
+    },
+    {
+     "word": "desse",
+     "start": 21.42,
+     "end": 21.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.83,
+   "end": 32.45,
+   "text": "mas vamos bounce",
+   "words": [
+    {
+     "word": "mas",
+     "start": 31.83,
+     "end": 31.99
+    },
+    {
+     "word": "vamos",
+     "start": 31.99,
+     "end": 32.19
+    },
+    {
+     "word": "bounce",
+     "start": 32.19,
+     "end": 32.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.49,
+   "end": 33.46,
+   "text": "pra onde, mano?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 32.49,
+     "end": 32.71
+    },
+    {
+     "word": "onde,",
+     "start": 32.71,
+     "end": 32.99
+    },
+    {
+     "word": "mano?",
+     "start": 33.07,
+     "end": 33.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.14,
+   "end": 35.75,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 35.14,
+     "end": 35.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.03,
+   "end": 51.7,
+   "text": "na real",
+   "words": [
+    {
+     "word": "na",
+     "start": 51.03,
+     "end": 51.11
+    },
+    {
+     "word": "real",
+     "start": 51.11,
+     "end": 51.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.85,
+   "end": 55.63,
+   "text": "se eu botar",
+   "words": [
+    {
+     "word": "se",
+     "start": 54.85,
+     "end": 55.33
+    },
+    {
+     "word": "eu",
+     "start": 55.33,
+     "end": 55.41
+    },
+    {
+     "word": "botar",
+     "start": 55.41,
+     "end": 55.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.67,
+   "end": 56.59,
+   "text": "meu Jason de bomber",
+   "words": [
+    {
+     "word": "meu",
+     "start": 55.67,
+     "end": 55.81
+    },
+    {
+     "word": "Jason",
+     "start": 55.81,
+     "end": 56.11
+    },
+    {
+     "word": "de",
+     "start": 56.11,
+     "end": 56.29
+    },
+    {
+     "word": "bomber",
+     "start": 56.29,
+     "end": 56.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.63,
+   "end": 57.9,
+   "text": "também, velho",
+   "words": [
+    {
+     "word": "também,",
+     "start": 56.63,
+     "end": 57.03
+    },
+    {
+     "word": "velho",
+     "start": 57.31,
+     "end": 57.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.95,
+   "end": 58.41,
+   "text": "a gente vai ficar",
+   "words": [
+    {
+     "word": "a",
+     "start": 57.95,
+     "end": 58.03
+    },
+    {
+     "word": "gente",
+     "start": 58.03,
+     "end": 58.15
+    },
+    {
+     "word": "vai",
+     "start": 58.15,
+     "end": 58.27
+    },
+    {
+     "word": "ficar",
+     "start": 58.27,
+     "end": 58.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.45,
+   "end": 59.13,
+   "text": "no lookzinho",
+   "words": [
+    {
+     "word": "no",
+     "start": 58.45,
+     "end": 58.63
+    },
+    {
+     "word": "lookzinho",
+     "start": 58.63,
+     "end": 59.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.17,
+   "end": 60.4,
+   "text": "colegial, velho",
+   "words": [
+    {
+     "word": "colegial,",
+     "start": 59.17,
+     "end": 59.91
+    },
+    {
+     "word": "velho",
+     "start": 60.09,
+     "end": 60.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.53,
+   "end": 61.52,
+   "text": "insano, tá ligado?",
+   "words": [
+    {
+     "word": "insano,",
+     "start": 60.53,
+     "end": 60.79
+    },
+    {
+     "word": "tá",
+     "start": 60.91,
+     "end": 60.97
+    },
+    {
+     "word": "ligado?",
+     "start": 60.97,
+     "end": 61.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.35,
+   "end": 66.5,
+   "text": "Pensa tudo, mano",
+   "words": [
+    {
+     "word": "Pensa",
+     "start": 65.35,
+     "end": 65.69
+    },
+    {
+     "word": "tudo,",
+     "start": 65.69,
+     "end": 66.05
+    },
+    {
+     "word": "mano",
+     "start": 66.13,
+     "end": 66.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.02,
+   "end": 67.98,
+   "text": "pensa tudo Agora",
+   "words": [
+    {
+     "word": "pensa",
+     "start": 67.02,
+     "end": 67.46
+    },
+    {
+     "word": "tudo",
+     "start": 67.46,
+     "end": 67.8
+    },
+    {
+     "word": "Agora",
+     "start": 67.8,
+     "end": 67.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.02,
+   "end": 69.39,
+   "text": "nós estamos, pô",
+   "words": [
+    {
+     "word": "nós",
+     "start": 68.02,
+     "end": 68.26
+    },
+    {
+     "word": "estamos,",
+     "start": 68.26,
+     "end": 68.58
+    },
+    {
+     "word": "pô",
+     "start": 68.74,
+     "end": 69.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.19,
+   "end": 71.23,
+   "text": "no lookzinho Old",
+   "words": [
+    {
+     "word": "no",
+     "start": 70.19,
+     "end": 70.35
+    },
+    {
+     "word": "lookzinho",
+     "start": 70.35,
+     "end": 70.99
+    },
+    {
+     "word": "Old",
+     "start": 70.99,
+     "end": 71.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.27,
+   "end": 71.91,
+   "text": "school, velho",
+   "words": [
+    {
+     "word": "school,",
+     "start": 71.27,
+     "end": 71.61
+    },
+    {
+     "word": "velho",
+     "start": 71.77,
+     "end": 71.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.95,
+   "end": 73.24,
+   "text": "insane, tá ligado?",
+   "words": [
+    {
+     "word": "insane,",
+     "start": 71.95,
+     "end": 72.33
+    },
+    {
+     "word": "tá",
+     "start": 72.59,
+     "end": 72.64
+    },
+    {
+     "word": "ligado?",
+     "start": 72.64,
+     "end": 73.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.09,
+   "end": 74.61,
+   "text": "Ainda com o óculos",
+   "words": [
+    {
+     "word": "Ainda",
+     "start": 74.09,
+     "end": 74.37
+    },
+    {
+     "word": "com",
+     "start": 74.37,
+     "end": 74.51
+    },
+    {
+     "word": "o",
+     "start": 74.51,
+     "end": 74.56
+    },
+    {
+     "word": "óculos",
+     "start": 74.56,
+     "end": 74.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.65,
+   "end": 76.69,
+   "text": "de psicopata Tá ligado?",
+   "words": [
+    {
+     "word": "de",
+     "start": 74.65,
+     "end": 75.47
+    },
+    {
+     "word": "psicopata",
+     "start": 75.47,
+     "end": 76.11
+    },
+    {
+     "word": "Tá",
+     "start": 76.11,
+     "end": 76.27
+    },
+    {
+     "word": "ligado?",
+     "start": 76.27,
+     "end": 76.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.73,
+   "end": 77.66,
+   "text": "Mas eu",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 76.73,
+     "end": 76.91
+    },
+    {
+     "word": "eu",
+     "start": 76.91,
+     "end": 77.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.23,
+   "end": 79.77,
+   "text": "gosto desse óculos",
+   "words": [
+    {
+     "word": "gosto",
+     "start": 79.23,
+     "end": 79.45
+    },
+    {
+     "word": "desse",
+     "start": 79.45,
+     "end": 79.59
+    },
+    {
+     "word": "óculos",
+     "start": 79.59,
+     "end": 79.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.81,
+   "end": 81.48,
+   "text": "de psicopata Ó",
+   "words": [
+    {
+     "word": "de",
+     "start": 79.81,
+     "end": 79.91
+    },
+    {
+     "word": "psicopata",
+     "start": 79.91,
+     "end": 80.55
+    },
+    {
+     "word": "Ó",
+     "start": 80.55,
+     "end": 81.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.51,
+   "end": 86.15,
+   "text": "é o Rei Arranha",
+   "words": [
+    {
+     "word": "é",
+     "start": 85.51,
+     "end": 85.63
+    },
+    {
+     "word": "o",
+     "start": 85.63,
+     "end": 85.69
+    },
+    {
+     "word": "Rei",
+     "start": 85.69,
+     "end": 85.85
+    },
+    {
+     "word": "Arranha",
+     "start": 85.85,
+     "end": 86.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.19,
+   "end": 86.79,
+   "text": "do Baile, mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 86.19,
+     "end": 86.27
+    },
+    {
+     "word": "Baile,",
+     "start": 86.27,
+     "end": 86.61
+    },
+    {
+     "word": "mano",
+     "start": 86.73,
+     "end": 86.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.83,
+   "end": 88.72,
+   "text": "De 1989 É",
+   "words": [
+    {
+     "word": "De",
+     "start": 86.83,
+     "end": 87.01
+    },
+    {
+     "word": "1989",
+     "start": 87.01,
+     "end": 87.55
+    },
+    {
+     "word": "É",
+     "start": 87.55,
+     "end": 88.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 89.45,
+   "end": 90.08,
+   "text": "louco",
+   "words": [
+    {
+     "word": "louco",
+     "start": 89.45,
+     "end": 90.08
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
