@@ -1,0 +1,833 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.16,
+   "text": "Bora, bora, bora",
+   "words": [
+    {
+     "word": "Bora,",
+     "start": 0.2,
+     "end": 0.52
+    },
+    {
+     "word": "bora,",
+     "start": 0.66,
+     "end": 0.84
+    },
+    {
+     "word": "bora",
+     "start": 0.94,
+     "end": 1.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.2,
+   "end": 2.77,
+   "text": "conserta, 50 reais",
+   "words": [
+    {
+     "word": "conserta,",
+     "start": 1.2,
+     "end": 1.76
+    },
+    {
+     "word": "50",
+     "start": 1.82,
+     "end": 2.18
+    },
+    {
+     "word": "reais",
+     "start": 2.18,
+     "end": 2.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.12,
+   "end": 4.59,
+   "text": "eu vi o kit completo que tem",
+   "words": [
+    {
+     "word": "eu",
+     "start": 3.12,
+     "end": 3.14
+    },
+    {
+     "word": "vi",
+     "start": 3.14,
+     "end": 3.22
+    },
+    {
+     "word": "o",
+     "start": 3.22,
+     "end": 3.28
+    },
+    {
+     "word": "kit",
+     "start": 3.28,
+     "end": 3.44
+    },
+    {
+     "word": "completo",
+     "start": 3.44,
+     "end": 3.88
+    },
+    {
+     "word": "que",
+     "start": 3.88,
+     "end": 4.06
+    },
+    {
+     "word": "tem",
+     "start": 4.06,
+     "end": 4.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.46,
+   "end": 14.42,
+   "text": "Nossa, esse roxo tá",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 13.46,
+     "end": 13.82
+    },
+    {
+     "word": "esse",
+     "start": 14.0,
+     "end": 14.1
+    },
+    {
+     "word": "roxo",
+     "start": 14.1,
+     "end": 14.34
+    },
+    {
+     "word": "tá",
+     "start": 14.34,
+     "end": 14.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.46,
+   "end": 15.29,
+   "text": "insana, tá?",
+   "words": [
+    {
+     "word": "insana,",
+     "start": 14.46,
+     "end": 14.84
+    },
+    {
+     "word": "tá?",
+     "start": 14.9,
+     "end": 15.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.29,
+   "end": 19.25,
+   "text": "Cara, a Elite fica",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 18.29,
+     "end": 18.49
+    },
+    {
+     "word": "a",
+     "start": 18.57,
+     "end": 18.67
+    },
+    {
+     "word": "Elite",
+     "start": 18.67,
+     "end": 18.99
+    },
+    {
+     "word": "fica",
+     "start": 18.99,
+     "end": 19.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.29,
+   "end": 20.22,
+   "text": "melhor ainda, só",
+   "words": [
+    {
+     "word": "melhor",
+     "start": 19.29,
+     "end": 19.63
+    },
+    {
+     "word": "ainda,",
+     "start": 19.63,
+     "end": 20.03
+    },
+    {
+     "word": "só",
+     "start": 20.17,
+     "end": 20.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.25,
+   "end": 20.71,
+   "text": "que eu prefiro",
+   "words": [
+    {
+     "word": "que",
+     "start": 20.25,
+     "end": 20.35
+    },
+    {
+     "word": "eu",
+     "start": 20.35,
+     "end": 20.43
+    },
+    {
+     "word": "prefiro",
+     "start": 20.43,
+     "end": 20.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.75,
+   "end": 21.86,
+   "text": "o roxo. Eu",
+   "words": [
+    {
+     "word": "o",
+     "start": 20.75,
+     "end": 20.91
+    },
+    {
+     "word": "roxo.",
+     "start": 20.91,
+     "end": 21.29
+    },
+    {
+     "word": "Eu",
+     "start": 21.29,
+     "end": 21.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.25,
+   "end": 28.91,
+   "text": "acho o roxo mais",
+   "words": [
+    {
+     "word": "acho",
+     "start": 28.25,
+     "end": 28.41
+    },
+    {
+     "word": "o",
+     "start": 28.41,
+     "end": 28.53
+    },
+    {
+     "word": "roxo",
+     "start": 28.53,
+     "end": 28.73
+    },
+    {
+     "word": "mais",
+     "start": 28.73,
+     "end": 28.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.95,
+   "end": 29.77,
+   "text": "bonito, mas esse",
+   "words": [
+    {
+     "word": "bonito,",
+     "start": 28.95,
+     "end": 29.31
+    },
+    {
+     "word": "mas",
+     "start": 29.49,
+     "end": 29.63
+    },
+    {
+     "word": "esse",
+     "start": 29.63,
+     "end": 29.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.81,
+   "end": 30.88,
+   "text": "daqui é melhor, né?",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 29.81,
+     "end": 29.99
+    },
+    {
+     "word": "é",
+     "start": 29.99,
+     "end": 30.13
+    },
+    {
+     "word": "melhor,",
+     "start": 30.13,
+     "end": 30.45
+    },
+    {
+     "word": "né?",
+     "start": 30.53,
+     "end": 30.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.25,
+   "end": 34.78,
+   "text": "Nossa, o roxo tá",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 34.25,
+     "end": 34.43
+    },
+    {
+     "word": "o",
+     "start": 34.45,
+     "end": 34.53
+    },
+    {
+     "word": "roxo",
+     "start": 34.53,
+     "end": 34.73
+    },
+    {
+     "word": "tá",
+     "start": 34.73,
+     "end": 34.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.81,
+   "end": 35.51,
+   "text": "muito mais bonito",
+   "words": [
+    {
+     "word": "muito",
+     "start": 34.81,
+     "end": 35.01
+    },
+    {
+     "word": "mais",
+     "start": 35.01,
+     "end": 35.19
+    },
+    {
+     "word": "bonito",
+     "start": 35.19,
+     "end": 35.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.55,
+   "end": 36.54,
+   "text": "mano Só",
+   "words": [
+    {
+     "word": "mano",
+     "start": 35.55,
+     "end": 35.81
+    },
+    {
+     "word": "Só",
+     "start": 35.81,
+     "end": 36.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.47,
+   "end": 39.74,
+   "text": "que esse daqui tá 9.2. Calma",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.47,
+     "end": 37.55
+    },
+    {
+     "word": "esse",
+     "start": 37.55,
+     "end": 37.65
+    },
+    {
+     "word": "daqui",
+     "start": 37.65,
+     "end": 37.79
+    },
+    {
+     "word": "tá",
+     "start": 37.79,
+     "end": 37.89
+    },
+    {
+     "word": "9.2.",
+     "start": 37.89,
+     "end": 38.87
+    },
+    {
+     "word": "Calma",
+     "start": 38.87,
+     "end": 39.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.96,
+   "end": 51.64,
+   "text": "a gente vem aqui",
+   "words": [
+    {
+     "word": "a",
+     "start": 50.96,
+     "end": 51.06
+    },
+    {
+     "word": "gente",
+     "start": 51.06,
+     "end": 51.16
+    },
+    {
+     "word": "vem",
+     "start": 51.16,
+     "end": 51.36
+    },
+    {
+     "word": "aqui",
+     "start": 51.36,
+     "end": 51.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.68,
+   "end": 52.56,
+   "text": "e a gente só",
+   "words": [
+    {
+     "word": "e",
+     "start": 51.68,
+     "end": 52.0
+    },
+    {
+     "word": "a",
+     "start": 52.0,
+     "end": 52.12
+    },
+    {
+     "word": "gente",
+     "start": 52.12,
+     "end": 52.28
+    },
+    {
+     "word": "só",
+     "start": 52.28,
+     "end": 52.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.6,
+   "end": 53.16,
+   "text": "dá um grau",
+   "words": [
+    {
+     "word": "dá",
+     "start": 52.6,
+     "end": 52.88
+    },
+    {
+     "word": "um",
+     "start": 52.88,
+     "end": 53.0
+    },
+    {
+     "word": "grau",
+     "start": 53.0,
+     "end": 53.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.2,
+   "end": 53.92,
+   "text": "no motor aqui",
+   "words": [
+    {
+     "word": "no",
+     "start": 53.2,
+     "end": 53.3
+    },
+    {
+     "word": "motor",
+     "start": 53.3,
+     "end": 53.68
+    },
+    {
+     "word": "aqui",
+     "start": 53.68,
+     "end": 53.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.96,
+   "end": 55.22,
+   "text": "eu acho Aí, ó",
+   "words": [
+    {
+     "word": "eu",
+     "start": 53.96,
+     "end": 54.06
+    },
+    {
+     "word": "acho",
+     "start": 54.06,
+     "end": 54.3
+    },
+    {
+     "word": "Aí,",
+     "start": 54.3,
+     "end": 54.8
+    },
+    {
+     "word": "ó",
+     "start": 54.92,
+     "end": 55.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.14,
+   "end": 59.27,
+   "text": "mas não vale, né?",
+   "words": [
+    {
+     "word": "mas",
+     "start": 58.14,
+     "end": 58.38
+    },
+    {
+     "word": "não",
+     "start": 58.38,
+     "end": 58.5
+    },
+    {
+     "word": "vale,",
+     "start": 58.5,
+     "end": 58.86
+    },
+    {
+     "word": "né?",
+     "start": 58.94,
+     "end": 59.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.72,
+   "end": 65.22,
+   "text": "Não, eu não gostei",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 64.72,
+     "end": 64.82
+    },
+    {
+     "word": "eu",
+     "start": 64.82,
+     "end": 64.94
+    },
+    {
+     "word": "não",
+     "start": 64.94,
+     "end": 65.0
+    },
+    {
+     "word": "gostei",
+     "start": 65.0,
+     "end": 65.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.26,
+   "end": 65.8,
+   "text": "do aerofólio",
+   "words": [
+    {
+     "word": "do",
+     "start": 65.26,
+     "end": 65.36
+    },
+    {
+     "word": "aerofólio",
+     "start": 65.36,
+     "end": 65.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.84,
+   "end": 66.86,
+   "text": "do roxo, do azul",
+   "words": [
+    {
+     "word": "do",
+     "start": 65.84,
+     "end": 66.0
+    },
+    {
+     "word": "roxo,",
+     "start": 66.0,
+     "end": 66.32
+    },
+    {
+     "word": "do",
+     "start": 66.34,
+     "end": 66.58
+    },
+    {
+     "word": "azul",
+     "start": 66.58,
+     "end": 66.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.9,
+   "end": 67.88,
+   "text": "também, mano O aerofólio era",
+   "words": [
+    {
+     "word": "também,",
+     "start": 66.9,
+     "end": 67.18
+    },
+    {
+     "word": "mano",
+     "start": 67.28,
+     "end": 67.38
+    },
+    {
+     "word": "O",
+     "start": 67.38,
+     "end": 67.54
+    },
+    {
+     "word": "aerofólio",
+     "start": 67.54,
+     "end": 67.82
+    },
+    {
+     "word": "era",
+     "start": 67.82,
+     "end": 67.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.92,
+   "end": 68.62,
+   "text": "muito feio, dava",
+   "words": [
+    {
+     "word": "muito",
+     "start": 67.92,
+     "end": 68.14
+    },
+    {
+     "word": "feio,",
+     "start": 68.14,
+     "end": 68.5
+    },
+    {
+     "word": "dava",
+     "start": 68.56,
+     "end": 68.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.66,
+   "end": 69.69,
+   "text": "pra eu trocar, né?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 68.66,
+     "end": 68.8
+    },
+    {
+     "word": "eu",
+     "start": 68.8,
+     "end": 68.9
+    },
+    {
+     "word": "trocar,",
+     "start": 68.9,
+     "end": 69.26
+    },
+    {
+     "word": "né?",
+     "start": 69.34,
+     "end": 69.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.29,
+   "end": 74.9,
+   "text": "Caralho, tem",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 74.29,
+     "end": 74.83
+    },
+    {
+     "word": "tem",
+     "start": 74.85,
+     "end": 74.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.93,
+   "end": 75.87,
+   "text": "cromado, velho",
+   "words": [
+    {
+     "word": "cromado,",
+     "start": 74.93,
+     "end": 75.63
+    },
+    {
+     "word": "velho",
+     "start": 75.77,
+     "end": 75.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.91,
+   "end": 76.55,
+   "text": "sei lá que porra",
+   "words": [
+    {
+     "word": "sei",
+     "start": 75.91,
+     "end": 76.05
+    },
+    {
+     "word": "lá",
+     "start": 76.05,
+     "end": 76.21
+    },
+    {
+     "word": "que",
+     "start": 76.21,
+     "end": 76.29
+    },
+    {
+     "word": "porra",
+     "start": 76.29,
+     "end": 76.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.59,
+   "end": 77.19,
+   "text": "é essa",
+   "words": [
+    {
+     "word": "é",
+     "start": 76.59,
+     "end": 76.67
+    },
+    {
+     "word": "essa",
+     "start": 76.67,
+     "end": 77.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.93,
+   "end": 79.53,
+   "text": "Horroroso",
+   "words": [
+    {
+     "word": "Horroroso",
+     "start": 78.93,
+     "end": 79.53
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
