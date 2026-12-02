@@ -1,0 +1,385 @@
+{
+ "segments": [
+  {
+   "start": 1.8,
+   "end": 2.62,
+   "text": "Eu errei o caminho",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 1.8,
+     "end": 2.0
+    },
+    {
+     "word": "errei",
+     "start": 2.0,
+     "end": 2.14
+    },
+    {
+     "word": "o",
+     "start": 2.14,
+     "end": 2.2
+    },
+    {
+     "word": "caminho",
+     "start": 2.2,
+     "end": 2.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.66,
+   "end": 3.35,
+   "text": "a",
+   "words": [
+    {
+     "word": "a",
+     "start": 2.66,
+     "end": 3.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.91,
+   "end": 66.33,
+   "text": "câmera cinematográfica",
+   "words": [
+    {
+     "word": "câmera",
+     "start": 64.91,
+     "end": 65.17
+    },
+    {
+     "word": "cinematográfica",
+     "start": 65.17,
+     "end": 66.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.37,
+   "end": 67.37,
+   "text": "o piloto automático",
+   "words": [
+    {
+     "word": "o",
+     "start": 66.37,
+     "end": 66.59
+    },
+    {
+     "word": "piloto",
+     "start": 66.59,
+     "end": 66.89
+    },
+    {
+     "word": "automático",
+     "start": 66.89,
+     "end": 67.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.41,
+   "end": 69.08,
+   "text": "não ativou, velho",
+   "words": [
+    {
+     "word": "não",
+     "start": 67.41,
+     "end": 67.59
+    },
+    {
+     "word": "ativou,",
+     "start": 67.59,
+     "end": 68.35
+    },
+    {
+     "word": "velho",
+     "start": 68.45,
+     "end": 69.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.33,
+   "end": 73.07,
+   "text": "vocês riram?",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 72.33,
+     "end": 72.59
+    },
+    {
+     "word": "riram?",
+     "start": 72.59,
+     "end": 73.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.11,
+   "end": 74.16,
+   "text": "Eu fui botar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 73.11,
+     "end": 73.33
+    },
+    {
+     "word": "fui",
+     "start": 73.33,
+     "end": 73.49
+    },
+    {
+     "word": "botar",
+     "start": 73.49,
+     "end": 74.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.14,
+   "end": 75.92,
+   "text": "nossa, eles estão invadindo",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 75.14,
+     "end": 75.32
+    },
+    {
+     "word": "eles",
+     "start": 75.34,
+     "end": 75.54
+    },
+    {
+     "word": "estão",
+     "start": 75.54,
+     "end": 75.62
+    },
+    {
+     "word": "invadindo",
+     "start": 75.62,
+     "end": 75.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.96,
+   "end": 76.79,
+   "text": "a delegacia",
+   "words": [
+    {
+     "word": "a",
+     "start": 75.96,
+     "end": 76.06
+    },
+    {
+     "word": "delegacia",
+     "start": 76.06,
+     "end": 76.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.52,
+   "end": 82.06,
+   "text": "detalhe é o cara",
+   "words": [
+    {
+     "word": "detalhe",
+     "start": 81.52,
+     "end": 81.82
+    },
+    {
+     "word": "é",
+     "start": 81.82,
+     "end": 81.9
+    },
+    {
+     "word": "o",
+     "start": 81.9,
+     "end": 81.96
+    },
+    {
+     "word": "cara",
+     "start": 81.96,
+     "end": 82.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.1,
+   "end": 82.76,
+   "text": "ainda falou, né",
+   "words": [
+    {
+     "word": "ainda",
+     "start": 82.1,
+     "end": 82.26
+    },
+    {
+     "word": "falou,",
+     "start": 82.26,
+     "end": 82.64
+    },
+    {
+     "word": "né",
+     "start": 82.68,
+     "end": 82.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.8,
+   "end": 83.44,
+   "text": "que eles iam invadir",
+   "words": [
+    {
+     "word": "que",
+     "start": 82.8,
+     "end": 82.86
+    },
+    {
+     "word": "eles",
+     "start": 82.86,
+     "end": 83.0
+    },
+    {
+     "word": "iam",
+     "start": 83.0,
+     "end": 83.18
+    },
+    {
+     "word": "invadir",
+     "start": 83.18,
+     "end": 83.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.48,
+   "end": 84.57,
+   "text": "a delegacia, mano",
+   "words": [
+    {
+     "word": "a",
+     "start": 83.48,
+     "end": 83.58
+    },
+    {
+     "word": "delegacia,",
+     "start": 83.58,
+     "end": 84.08
+    },
+    {
+     "word": "mano",
+     "start": 84.1,
+     "end": 84.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.84,
+   "end": 86.58,
+   "text": "Eu não fui fazer",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 85.84,
+     "end": 86.12
+    },
+    {
+     "word": "não",
+     "start": 86.12,
+     "end": 86.22
+    },
+    {
+     "word": "fui",
+     "start": 86.22,
+     "end": 86.36
+    },
+    {
+     "word": "fazer",
+     "start": 86.36,
+     "end": 86.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.62,
+   "end": 87.21,
+   "text": "graça, cara, fui",
+   "words": [
+    {
+     "word": "graça,",
+     "start": 86.62,
+     "end": 86.88
+    },
+    {
+     "word": "cara,",
+     "start": 86.98,
+     "end": 87.04
+    },
+    {
+     "word": "fui",
+     "start": 87.16,
+     "end": 87.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.24,
+   "end": 87.86,
+   "text": "literalmente deixar",
+   "words": [
+    {
+     "word": "literalmente",
+     "start": 87.24,
+     "end": 87.68
+    },
+    {
+     "word": "deixar",
+     "start": 87.68,
+     "end": 87.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.9,
+   "end": 88.71,
+   "text": "mais clímax",
+   "words": [
+    {
+     "word": "mais",
+     "start": 87.9,
+     "end": 88.12
+    },
+    {
+     "word": "clímax",
+     "start": 88.12,
+     "end": 88.71
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
