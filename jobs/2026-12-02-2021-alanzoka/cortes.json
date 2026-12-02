@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Jason, meditação, ponto de meditação, torre, mina, Monte Calaga, Parque Nacional, helicóptero, marcador, Rockstar, Google, mapa, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:03:05", "fim": "0:04:35", "titulo": "QUEM INVENTOU ISSO DEVIA SER DEMITIDO"},
+  {"id": "02", "inicio": "0:05:20", "fim": "0:06:50", "titulo": "NÃO É NO TOPO, GENTE!"},
+  {"id": "03", "inicio": "0:07:43", "fim": "0:09:05", "titulo": "VOCÊS SÃO MUITO BURROS"},
+  {"id": "04", "inicio": "0:09:25", "fim": "0:10:40", "titulo": "FUI SCAMMADO PELO MAPA"},
+  {"id": "05", "inicio": "0:10:40", "fim": "0:12:00", "titulo": "MEU MARCADOR ESCONDIA A TORRE"}
+ ]
+}
