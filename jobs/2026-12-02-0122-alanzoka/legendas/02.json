@@ -1,0 +1,1493 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.41,
+   "text": "Onde que é o Canyon, velho?",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "que",
+     "start": 0.22,
+     "end": 0.3
+    },
+    {
+     "word": "é",
+     "start": 0.3,
+     "end": 0.36
+    },
+    {
+     "word": "o",
+     "start": 0.36,
+     "end": 0.46
+    },
+    {
+     "word": "Canyon,",
+     "start": 0.46,
+     "end": 0.74
+    },
+    {
+     "word": "velho?",
+     "start": 0.94,
+     "end": 1.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.47,
+   "end": 4.35,
+   "text": "Nem sei onde é a piroca",
+   "words": [
+    {
+     "word": "Nem",
+     "start": 3.47,
+     "end": 3.71
+    },
+    {
+     "word": "sei",
+     "start": 3.71,
+     "end": 3.83
+    },
+    {
+     "word": "onde",
+     "start": 3.83,
+     "end": 3.95
+    },
+    {
+     "word": "é",
+     "start": 3.95,
+     "end": 4.01
+    },
+    {
+     "word": "a",
+     "start": 4.01,
+     "end": 4.13
+    },
+    {
+     "word": "piroca",
+     "start": 4.13,
+     "end": 4.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.39,
+   "end": 5.05,
+   "text": "do Canyon, velho",
+   "words": [
+    {
+     "word": "do",
+     "start": 4.39,
+     "end": 4.51
+    },
+    {
+     "word": "Canyon,",
+     "start": 4.51,
+     "end": 4.81
+    },
+    {
+     "word": "velho",
+     "start": 4.95,
+     "end": 5.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.09,
+   "end": 5.69,
+   "text": "esquecei",
+   "words": [
+    {
+     "word": "esquecei",
+     "start": 5.09,
+     "end": 5.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.1,
+   "end": 7.68,
+   "text": "chat, mais GG",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 7.1,
+     "end": 7.26
+    },
+    {
+     "word": "mais",
+     "start": 7.38,
+     "end": 7.5
+    },
+    {
+     "word": "GG",
+     "start": 7.5,
+     "end": 7.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.72,
+   "end": 8.59,
+   "text": "por hoje, tá?",
+   "words": [
+    {
+     "word": "por",
+     "start": 7.72,
+     "end": 7.96
+    },
+    {
+     "word": "hoje,",
+     "start": 7.96,
+     "end": 8.16
+    },
+    {
+     "word": "tá?",
+     "start": 8.26,
+     "end": 8.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.65,
+   "end": 9.73,
+   "text": "GG por hoje",
+   "words": [
+    {
+     "word": "GG",
+     "start": 8.65,
+     "end": 9.01
+    },
+    {
+     "word": "por",
+     "start": 9.01,
+     "end": 9.27
+    },
+    {
+     "word": "hoje",
+     "start": 9.27,
+     "end": 9.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.77,
+   "end": 10.43,
+   "text": "o plano amanhã",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.77,
+     "end": 9.83
+    },
+    {
+     "word": "plano",
+     "start": 9.83,
+     "end": 10.05
+    },
+    {
+     "word": "amanhã",
+     "start": 10.05,
+     "end": 10.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.47,
+   "end": 11.29,
+   "text": "é talvez terminar",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.47,
+     "end": 10.65
+    },
+    {
+     "word": "talvez",
+     "start": 10.65,
+     "end": 10.95
+    },
+    {
+     "word": "terminar",
+     "start": 10.95,
+     "end": 11.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.33,
+   "end": 12.09,
+   "text": "as meditações",
+   "words": [
+    {
+     "word": "as",
+     "start": 11.33,
+     "end": 11.49
+    },
+    {
+     "word": "meditações",
+     "start": 11.49,
+     "end": 12.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.13,
+   "end": 12.71,
+   "text": "A gente já tem",
+   "words": [
+    {
+     "word": "A",
+     "start": 12.13,
+     "end": 12.33
+    },
+    {
+     "word": "gente",
+     "start": 12.33,
+     "end": 12.41
+    },
+    {
+     "word": "já",
+     "start": 12.41,
+     "end": 12.57
+    },
+    {
+     "word": "tem",
+     "start": 12.57,
+     "end": 12.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.75,
+   "end": 14.12,
+   "text": "o dinheiro que a gente precisa",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.75,
+     "end": 12.83
+    },
+    {
+     "word": "dinheiro",
+     "start": 12.83,
+     "end": 12.99
+    },
+    {
+     "word": "que",
+     "start": 12.99,
+     "end": 13.11
+    },
+    {
+     "word": "a",
+     "start": 13.11,
+     "end": 13.19
+    },
+    {
+     "word": "gente",
+     "start": 13.19,
+     "end": 13.29
+    },
+    {
+     "word": "precisa",
+     "start": 13.29,
+     "end": 14.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.02,
+   "end": 16.68,
+   "text": "a gente já tem",
+   "words": [
+    {
+     "word": "a",
+     "start": 16.02,
+     "end": 16.22
+    },
+    {
+     "word": "gente",
+     "start": 16.22,
+     "end": 16.34
+    },
+    {
+     "word": "já",
+     "start": 16.34,
+     "end": 16.52
+    },
+    {
+     "word": "tem",
+     "start": 16.52,
+     "end": 16.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.72,
+   "end": 17.99,
+   "text": "o dinheiro que a gente precisa, né?",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.72,
+     "end": 16.8
+    },
+    {
+     "word": "dinheiro",
+     "start": 16.8,
+     "end": 17.0
+    },
+    {
+     "word": "que",
+     "start": 17.0,
+     "end": 17.16
+    },
+    {
+     "word": "a",
+     "start": 17.16,
+     "end": 17.24
+    },
+    {
+     "word": "gente",
+     "start": 17.24,
+     "end": 17.34
+    },
+    {
+     "word": "precisa,",
+     "start": 17.34,
+     "end": 17.8
+    },
+    {
+     "word": "né?",
+     "start": 17.94,
+     "end": 17.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.0,
+   "end": 19.15,
+   "text": "Os 150 mil",
+   "words": [
+    {
+     "word": "Os",
+     "start": 18.0,
+     "end": 18.06
+    },
+    {
+     "word": "150",
+     "start": 18.06,
+     "end": 18.42
+    },
+    {
+     "word": "mil",
+     "start": 18.42,
+     "end": 19.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.88,
+   "end": 21.19,
+   "text": "99 %",
+   "words": [
+    {
+     "word": "99",
+     "start": 19.88,
+     "end": 20.42
+    },
+    {
+     "word": "%",
+     "start": 20.42,
+     "end": 21.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.46,
+   "end": 23.42,
+   "text": "Então, amanhã",
+   "words": [
+    {
+     "word": "Então,",
+     "start": 22.46,
+     "end": 22.86
+    },
+    {
+     "word": "amanhã",
+     "start": 22.86,
+     "end": 23.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.46,
+   "end": 24.79,
+   "text": "o plano é",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.46,
+     "end": 23.72
+    },
+    {
+     "word": "plano",
+     "start": 23.72,
+     "end": 24.1
+    },
+    {
+     "word": "é",
+     "start": 24.1,
+     "end": 24.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.42,
+   "end": 26.72,
+   "text": "melhorar, voltar",
+   "words": [
+    {
+     "word": "melhorar,",
+     "start": 25.42,
+     "end": 26.34
+    },
+    {
+     "word": "voltar",
+     "start": 26.46,
+     "end": 26.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.76,
+   "end": 27.78,
+   "text": "a ser profissional",
+   "words": [
+    {
+     "word": "a",
+     "start": 26.76,
+     "end": 26.94
+    },
+    {
+     "word": "ser",
+     "start": 26.94,
+     "end": 27.1
+    },
+    {
+     "word": "profissional",
+     "start": 27.1,
+     "end": 27.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.82,
+   "end": 28.82,
+   "text": "em vez de hostil",
+   "words": [
+    {
+     "word": "em",
+     "start": 27.82,
+     "end": 28.04
+    },
+    {
+     "word": "vez",
+     "start": 28.04,
+     "end": 28.16
+    },
+    {
+     "word": "de",
+     "start": 28.16,
+     "end": 28.34
+    },
+    {
+     "word": "hostil",
+     "start": 28.34,
+     "end": 28.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.86,
+   "end": 29.46,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 28.86,
+     "end": 29.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.53,
+   "end": 34.09,
+   "text": "Voltar a ser",
+   "words": [
+    {
+     "word": "Voltar",
+     "start": 33.53,
+     "end": 33.93
+    },
+    {
+     "word": "a",
+     "start": 33.93,
+     "end": 34.01
+    },
+    {
+     "word": "ser",
+     "start": 34.01,
+     "end": 34.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.13,
+   "end": 35.01,
+   "text": "profissional em vez",
+   "words": [
+    {
+     "word": "profissional",
+     "start": 34.13,
+     "end": 34.69
+    },
+    {
+     "word": "em",
+     "start": 34.69,
+     "end": 34.89
+    },
+    {
+     "word": "vez",
+     "start": 34.89,
+     "end": 35.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.05,
+   "end": 36.4,
+   "text": "de hostil",
+   "words": [
+    {
+     "word": "de",
+     "start": 35.05,
+     "end": 35.25
+    },
+    {
+     "word": "hostil",
+     "start": 35.25,
+     "end": 36.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.51,
+   "end": 39.42,
+   "text": "E talvez",
+   "words": [
+    {
+     "word": "E",
+     "start": 37.51,
+     "end": 38.17
+    },
+    {
+     "word": "talvez",
+     "start": 38.17,
+     "end": 39.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.56,
+   "end": 42.87,
+   "text": "fazer as",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 41.56,
+     "end": 42.1
+    },
+    {
+     "word": "as",
+     "start": 42.1,
+     "end": 42.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.95,
+   "end": 45.09,
+   "text": "meditações",
+   "words": [
+    {
+     "word": "meditações",
+     "start": 43.95,
+     "end": 45.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.13,
+   "end": 46.22,
+   "text": "que faltam",
+   "words": [
+    {
+     "word": "que",
+     "start": 45.13,
+     "end": 45.31
+    },
+    {
+     "word": "faltam",
+     "start": 45.31,
+     "end": 46.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.8,
+   "end": 50.4,
+   "text": "E",
+   "words": [
+    {
+     "word": "E",
+     "start": 49.8,
+     "end": 50.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.78,
+   "end": 51.38,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 50.78,
+     "end": 51.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.58,
+   "end": 52.81,
+   "text": "e zerar, né, pô?",
+   "words": [
+    {
+     "word": "e",
+     "start": 51.58,
+     "end": 51.74
+    },
+    {
+     "word": "zerar,",
+     "start": 51.74,
+     "end": 52.14
+    },
+    {
+     "word": "né,",
+     "start": 52.18,
+     "end": 52.26
+    },
+    {
+     "word": "pô?",
+     "start": 52.3,
+     "end": 52.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.36,
+   "end": 53.86,
+   "text": "Que isso, hein?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 53.36,
+     "end": 53.52
+    },
+    {
+     "word": "isso,",
+     "start": 53.52,
+     "end": 53.74
+    },
+    {
+     "word": "hein?",
+     "start": 53.78,
+     "end": 53.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.9,
+   "end": 54.71,
+   "text": "Tá no leite",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 53.9,
+     "end": 54.0
+    },
+    {
+     "word": "no",
+     "start": 54.0,
+     "end": 54.12
+    },
+    {
+     "word": "leite",
+     "start": 54.12,
+     "end": 54.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.24,
+   "end": 57.3,
+   "text": "Tamo no leite, né",
+   "words": [
+    {
+     "word": "Tamo",
+     "start": 56.24,
+     "end": 56.68
+    },
+    {
+     "word": "no",
+     "start": 56.68,
+     "end": 56.78
+    },
+    {
+     "word": "leite,",
+     "start": 56.78,
+     "end": 57.12
+    },
+    {
+     "word": "né",
+     "start": 57.16,
+     "end": 57.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.34,
+   "end": 58.06,
+   "text": "mano? Tamo no leite",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 57.34,
+     "end": 57.44
+    },
+    {
+     "word": "Tamo",
+     "start": 57.64,
+     "end": 57.82
+    },
+    {
+     "word": "no",
+     "start": 57.82,
+     "end": 57.94
+    },
+    {
+     "word": "leite",
+     "start": 57.94,
+     "end": 58.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.1,
+   "end": 58.85,
+   "text": "pro leite",
+   "words": [
+    {
+     "word": "pro",
+     "start": 58.1,
+     "end": 58.28
+    },
+    {
+     "word": "leite",
+     "start": 58.28,
+     "end": 58.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.94,
+   "end": 62.52,
+   "text": "é que horas?",
+   "words": [
+    {
+     "word": "é",
+     "start": 61.94,
+     "end": 62.04
+    },
+    {
+     "word": "que",
+     "start": 62.04,
+     "end": 62.2
+    },
+    {
+     "word": "horas?",
+     "start": 62.2,
+     "end": 62.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.56,
+   "end": 63.36,
+   "text": "Não sei, chat, eu",
+   "words": [
+    {
+     "word": "Não",
+     "start": 62.56,
+     "end": 62.7
+    },
+    {
+     "word": "sei,",
+     "start": 62.7,
+     "end": 62.92
+    },
+    {
+     "word": "chat,",
+     "start": 63.0,
+     "end": 63.2
+    },
+    {
+     "word": "eu",
+     "start": 63.26,
+     "end": 63.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.4,
+   "end": 63.92,
+   "text": "ia começar a live",
+   "words": [
+    {
+     "word": "ia",
+     "start": 63.4,
+     "end": 63.5
+    },
+    {
+     "word": "começar",
+     "start": 63.5,
+     "end": 63.74
+    },
+    {
+     "word": "a",
+     "start": 63.74,
+     "end": 63.84
+    },
+    {
+     "word": "live",
+     "start": 63.84,
+     "end": 63.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.96,
+   "end": 64.55,
+   "text": "mais cedo Mas eu",
+   "words": [
+    {
+     "word": "mais",
+     "start": 63.96,
+     "end": 64.16
+    },
+    {
+     "word": "cedo",
+     "start": 64.16,
+     "end": 64.34
+    },
+    {
+     "word": "Mas",
+     "start": 64.34,
+     "end": 64.5
+    },
+    {
+     "word": "eu",
+     "start": 64.5,
+     "end": 64.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.58,
+   "end": 65.34,
+   "text": "acho que não precisa",
+   "words": [
+    {
+     "word": "acho",
+     "start": 64.58,
+     "end": 64.64
+    },
+    {
+     "word": "que",
+     "start": 64.64,
+     "end": 64.74
+    },
+    {
+     "word": "não",
+     "start": 64.74,
+     "end": 64.84
+    },
+    {
+     "word": "precisa",
+     "start": 64.84,
+     "end": 65.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.38,
+   "end": 66.23,
+   "text": "Eu acho que",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 65.38,
+     "end": 65.92
+    },
+    {
+     "word": "acho",
+     "start": 66.01,
+     "end": 66.17
+    },
+    {
+     "word": "que",
+     "start": 66.17,
+     "end": 66.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.27,
+   "end": 67.64,
+   "text": "a gente zera, tipo",
+   "words": [
+    {
+     "word": "a",
+     "start": 66.27,
+     "end": 66.35
+    },
+    {
+     "word": "gente",
+     "start": 66.35,
+     "end": 66.43
+    },
+    {
+     "word": "zera,",
+     "start": 66.43,
+     "end": 66.85
+    },
+    {
+     "word": "tipo",
+     "start": 66.91,
+     "end": 67.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.88,
+   "end": 69.05,
+   "text": "rápido Tá",
+   "words": [
+    {
+     "word": "rápido",
+     "start": 67.88,
+     "end": 68.44
+    },
+    {
+     "word": "Tá",
+     "start": 68.44,
+     "end": 69.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.34,
+   "end": 73.14,
+   "text": "ligado? Eu tô começando",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 72.34,
+     "end": 72.58
+    },
+    {
+     "word": "Eu",
+     "start": 72.66,
+     "end": 72.72
+    },
+    {
+     "word": "tô",
+     "start": 72.72,
+     "end": 72.78
+    },
+    {
+     "word": "começando",
+     "start": 72.78,
+     "end": 73.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.18,
+   "end": 73.76,
+   "text": "a live mais cedo",
+   "words": [
+    {
+     "word": "a",
+     "start": 73.18,
+     "end": 73.26
+    },
+    {
+     "word": "live",
+     "start": 73.26,
+     "end": 73.4
+    },
+    {
+     "word": "mais",
+     "start": 73.4,
+     "end": 73.62
+    },
+    {
+     "word": "cedo",
+     "start": 73.62,
+     "end": 73.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.8,
+   "end": 74.66,
+   "text": "Já tem duas semanas",
+   "words": [
+    {
+     "word": "Já",
+     "start": 73.8,
+     "end": 73.96
+    },
+    {
+     "word": "tem",
+     "start": 73.96,
+     "end": 74.12
+    },
+    {
+     "word": "duas",
+     "start": 74.12,
+     "end": 74.34
+    },
+    {
+     "word": "semanas",
+     "start": 74.34,
+     "end": 74.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.7,
+   "end": 75.51,
+   "text": "que eu tô, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 74.7,
+     "end": 74.84
+    },
+    {
+     "word": "eu",
+     "start": 74.84,
+     "end": 74.92
+    },
+    {
+     "word": "tô,",
+     "start": 74.92,
+     "end": 75.02
+    },
+    {
+     "word": "mano",
+     "start": 75.14,
+     "end": 75.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.55,
+   "end": 76.53,
+   "text": "Primeira semana eu",
+   "words": [
+    {
+     "word": "Primeira",
+     "start": 75.55,
+     "end": 76.19
+    },
+    {
+     "word": "semana",
+     "start": 76.19,
+     "end": 76.45
+    },
+    {
+     "word": "eu",
+     "start": 76.45,
+     "end": 76.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.57,
+   "end": 77.11,
+   "text": "comecei a live tudo",
+   "words": [
+    {
+     "word": "comecei",
+     "start": 76.57,
+     "end": 76.83
+    },
+    {
+     "word": "a",
+     "start": 76.83,
+     "end": 76.88
+    },
+    {
+     "word": "live",
+     "start": 76.88,
+     "end": 76.97
+    },
+    {
+     "word": "tudo",
+     "start": 76.97,
+     "end": 77.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.15,
+   "end": 78.5,
+   "text": "de manhã Eu",
+   "words": [
+    {
+     "word": "de",
+     "start": 77.15,
+     "end": 77.29
+    },
+    {
+     "word": "manhã",
+     "start": 77.29,
+     "end": 77.71
+    },
+    {
+     "word": "Eu",
+     "start": 77.71,
+     "end": 78.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.61,
+   "end": 80.37,
+   "text": "tô, pô, tô indo",
+   "words": [
+    {
+     "word": "tô,",
+     "start": 79.61,
+     "end": 79.89
+    },
+    {
+     "word": "pô,",
+     "start": 79.91,
+     "end": 80.17
+    },
+    {
+     "word": "tô",
+     "start": 80.21,
+     "end": 80.29
+    },
+    {
+     "word": "indo",
+     "start": 80.29,
+     "end": 80.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.41,
+   "end": 81.33,
+   "text": "pra academia Não",
+   "words": [
+    {
+     "word": "pra",
+     "start": 80.41,
+     "end": 80.57
+    },
+    {
+     "word": "academia",
+     "start": 80.57,
+     "end": 81.05
+    },
+    {
+     "word": "Não",
+     "start": 81.05,
+     "end": 81.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.37,
+   "end": 81.89,
+   "text": "tô nem fazendo",
+   "words": [
+    {
+     "word": "tô",
+     "start": 81.37,
+     "end": 81.49
+    },
+    {
+     "word": "nem",
+     "start": 81.49,
+     "end": 81.61
+    },
+    {
+     "word": "fazendo",
+     "start": 81.61,
+     "end": 81.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.93,
+   "end": 83.13,
+   "text": "cardio, tá ligado?",
+   "words": [
+    {
+     "word": "cardio,",
+     "start": 81.93,
+     "end": 82.53
+    },
+    {
+     "word": "tá",
+     "start": 82.63,
+     "end": 82.79
+    },
+    {
+     "word": "ligado?",
+     "start": 82.79,
+     "end": 83.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.17,
+   "end": 84.25,
+   "text": "Tô esquipando cardio",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 83.17,
+     "end": 83.31
+    },
+    {
+     "word": "esquipando",
+     "start": 83.31,
+     "end": 83.81
+    },
+    {
+     "word": "cardio",
+     "start": 83.81,
+     "end": 84.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.29,
+   "end": 85.07,
+   "text": "pra começar a live",
+   "words": [
+    {
+     "word": "pra",
+     "start": 84.29,
+     "end": 84.49
+    },
+    {
+     "word": "começar",
+     "start": 84.49,
+     "end": 84.83
+    },
+    {
+     "word": "a",
+     "start": 84.83,
+     "end": 84.95
+    },
+    {
+     "word": "live",
+     "start": 84.95,
+     "end": 85.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.11,
+   "end": 86.1,
+   "text": "mais cedo",
+   "words": [
+    {
+     "word": "mais",
+     "start": 85.11,
+     "end": 85.35
+    },
+    {
+     "word": "cedo",
+     "start": 85.35,
+     "end": 86.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.61,
+   "end": 87.46,
+   "text": "Então",
+   "words": [
+    {
+     "word": "Então",
+     "start": 86.61,
+     "end": 87.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 88.34,
+   "end": 89.02,
+   "text": "quando eu acabar",
+   "words": [
+    {
+     "word": "quando",
+     "start": 88.34,
+     "end": 88.7
+    },
+    {
+     "word": "eu",
+     "start": 88.7,
+     "end": 88.8
+    },
+    {
+     "word": "acabar",
+     "start": 88.8,
+     "end": 89.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 89.06,
+   "end": 89.7,
+   "text": "esse jogo Eu vou",
+   "words": [
+    {
+     "word": "esse",
+     "start": 89.06,
+     "end": 89.26
+    },
+    {
+     "word": "jogo",
+     "start": 89.26,
+     "end": 89.52
+    },
+    {
+     "word": "Eu",
+     "start": 89.52,
+     "end": 89.64
+    },
+    {
+     "word": "vou",
+     "start": 89.64,
+     "end": 89.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 89.74,
+   "end": 90.34,
+   "text": "dar um",
+   "words": [
+    {
+     "word": "dar",
+     "start": 89.74,
+     "end": 89.86
+    },
+    {
+     "word": "um",
+     "start": 89.86,
+     "end": 90.34
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

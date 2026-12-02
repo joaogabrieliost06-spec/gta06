@@ -1,0 +1,473 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 7.61,
+   "text": "Agora é a vez",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 0.0,
+     "end": 7.41
+    },
+    {
+     "word": "é",
+     "start": 7.41,
+     "end": 7.47
+    },
+    {
+     "word": "a",
+     "start": 7.47,
+     "end": 7.53
+    },
+    {
+     "word": "vez",
+     "start": 7.53,
+     "end": 7.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.65,
+   "end": 8.25,
+   "text": "o Salsicha",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.65,
+     "end": 7.77
+    },
+    {
+     "word": "Salsicha",
+     "start": 7.77,
+     "end": 8.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.29,
+   "end": 9.06,
+   "text": "meditação",
+   "words": [
+    {
+     "word": "meditação",
+     "start": 8.29,
+     "end": 9.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.33,
+   "end": 10.37,
+   "text": "agora que eu vou fazer ele tá parecendo",
+   "words": [
+    {
+     "word": "agora",
+     "start": 9.33,
+     "end": 9.37
+    },
+    {
+     "word": "que",
+     "start": 9.37,
+     "end": 9.53
+    },
+    {
+     "word": "eu",
+     "start": 9.53,
+     "end": 9.61
+    },
+    {
+     "word": "vou",
+     "start": 9.61,
+     "end": 9.73
+    },
+    {
+     "word": "fazer",
+     "start": 9.73,
+     "end": 9.97
+    },
+    {
+     "word": "ele",
+     "start": 9.97,
+     "end": 10.09
+    },
+    {
+     "word": "tá",
+     "start": 10.09,
+     "end": 10.14
+    },
+    {
+     "word": "parecendo",
+     "start": 10.14,
+     "end": 10.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.41,
+   "end": 11.4,
+   "text": "o Salsicha, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 10.41,
+     "end": 10.57
+    },
+    {
+     "word": "Salsicha,",
+     "start": 10.57,
+     "end": 10.97
+    },
+    {
+     "word": "mano",
+     "start": 11.05,
+     "end": 11.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.67,
+   "end": 14.02,
+   "text": "filho, cadê você?",
+   "words": [
+    {
+     "word": "filho,",
+     "start": 12.67,
+     "end": 13.11
+    },
+    {
+     "word": "cadê",
+     "start": 13.23,
+     "end": 13.43
+    },
+    {
+     "word": "você?",
+     "start": 13.43,
+     "end": 14.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.25,
+   "end": 14.85,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 14.25,
+     "end": 14.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.47,
+   "end": 18.05,
+   "text": "pra que Salsicha?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 16.47,
+     "end": 16.65
+    },
+    {
+     "word": "que",
+     "start": 16.65,
+     "end": 16.93
+    },
+    {
+     "word": "Salsicha?",
+     "start": 16.93,
+     "end": 18.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.09,
+   "end": 18.69,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 18.09,
+     "end": 18.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.63,
+   "end": 22.27,
+   "text": "mas, pô, o Salsicha",
+   "words": [
+    {
+     "word": "mas,",
+     "start": 21.63,
+     "end": 21.69
+    },
+    {
+     "word": "pô,",
+     "start": 21.79,
+     "end": 21.87
+    },
+    {
+     "word": "o",
+     "start": 21.93,
+     "end": 21.98
+    },
+    {
+     "word": "Salsicha",
+     "start": 21.98,
+     "end": 22.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.31,
+   "end": 23.17,
+   "text": "se veste bem, pô",
+   "words": [
+    {
+     "word": "se",
+     "start": 22.31,
+     "end": 22.47
+    },
+    {
+     "word": "veste",
+     "start": 22.47,
+     "end": 22.71
+    },
+    {
+     "word": "bem,",
+     "start": 22.71,
+     "end": 22.97
+    },
+    {
+     "word": "pô",
+     "start": 23.11,
+     "end": 23.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.21,
+   "end": 24.19,
+   "text": "não tem o que falar, ele sabe",
+   "words": [
+    {
+     "word": "não",
+     "start": 23.21,
+     "end": 23.27
+    },
+    {
+     "word": "tem",
+     "start": 23.27,
+     "end": 23.39
+    },
+    {
+     "word": "o",
+     "start": 23.39,
+     "end": 23.44
+    },
+    {
+     "word": "que",
+     "start": 23.44,
+     "end": 23.49
+    },
+    {
+     "word": "falar,",
+     "start": 23.49,
+     "end": 23.69
+    },
+    {
+     "word": "ele",
+     "start": 23.81,
+     "end": 23.89
+    },
+    {
+     "word": "sabe",
+     "start": 23.89,
+     "end": 24.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.23,
+   "end": 25.31,
+   "text": "montar as cores",
+   "words": [
+    {
+     "word": "montar",
+     "start": 24.23,
+     "end": 24.95
+    },
+    {
+     "word": "as",
+     "start": 24.95,
+     "end": 25.07
+    },
+    {
+     "word": "cores",
+     "start": 25.07,
+     "end": 25.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.35,
+   "end": 25.87,
+   "text": "que ele usa",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.35,
+     "end": 25.59
+    },
+    {
+     "word": "ele",
+     "start": 25.59,
+     "end": 25.69
+    },
+    {
+     "word": "usa",
+     "start": 25.69,
+     "end": 25.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.91,
+   "end": 26.92,
+   "text": "no look dele, né?",
+   "words": [
+    {
+     "word": "no",
+     "start": 25.91,
+     "end": 26.05
+    },
+    {
+     "word": "look",
+     "start": 26.05,
+     "end": 26.31
+    },
+    {
+     "word": "dele,",
+     "start": 26.31,
+     "end": 26.51
+    },
+    {
+     "word": "né?",
+     "start": 26.59,
+     "end": 26.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.07,
+   "end": 41.75,
+   "text": "É o pior que eu me visse",
+   "words": [
+    {
+     "word": "É",
+     "start": 41.07,
+     "end": 41.15
+    },
+    {
+     "word": "o",
+     "start": 41.15,
+     "end": 41.21
+    },
+    {
+     "word": "pior",
+     "start": 41.21,
+     "end": 41.33
+    },
+    {
+     "word": "que",
+     "start": 41.33,
+     "end": 41.41
+    },
+    {
+     "word": "eu",
+     "start": 41.41,
+     "end": 41.49
+    },
+    {
+     "word": "me",
+     "start": 41.49,
+     "end": 41.57
+    },
+    {
+     "word": "visse",
+     "start": 41.57,
+     "end": 41.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.79,
+   "end": 42.39,
+   "text": "igual ao Salsicha",
+   "words": [
+    {
+     "word": "igual",
+     "start": 41.79,
+     "end": 41.93
+    },
+    {
+     "word": "ao",
+     "start": 41.93,
+     "end": 42.07
+    },
+    {
+     "word": "Salsicha",
+     "start": 42.07,
+     "end": 42.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.43,
+   "end": 43.58,
+   "text": "às vezes, mano Eu",
+   "words": [
+    {
+     "word": "às",
+     "start": 42.43,
+     "end": 42.59
+    },
+    {
+     "word": "vezes,",
+     "start": 42.59,
+     "end": 42.71
+    },
+    {
+     "word": "mano",
+     "start": 42.81,
+     "end": 42.93
+    },
+    {
+     "word": "Eu",
+     "start": 42.93,
+     "end": 43.58
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
