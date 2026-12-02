@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Spotify Wrapped, retrospectiva, Drake, Post Malone, NewJeans, BTS, Harry Styles, Bad Bunny, Casimiro, CazéTV, sub, monitor de tubo, CRT, YouTube, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:38", "fim": "0:01:40", "titulo": "MÚSICA DE QUEM FUMA CIGARRO"},
+  {"id": "02", "inicio": "0:04:58", "fim": "0:06:20", "titulo": "MINHA IDADE MUSICAL É 27"},
+  {"id": "03", "inicio": "0:13:54", "fim": "0:15:20", "titulo": "MINHA ERA DO MONITOR DE TUBO"},
+  {"id": "04", "inicio": "0:17:00", "fim": "0:17:58", "titulo": "O CASIMIRO NUNCA MAIS PAGOU MEU SUB"}
+ ]
+}
