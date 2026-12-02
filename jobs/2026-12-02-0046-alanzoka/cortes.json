@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, Cheetah, point of no return, notificações, cachorro, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:20", "fim": "0:02:50", "titulo": "JÁ TÁ EM 99%"},
+  {"id": "02", "inicio": "0:07:15", "fim": "0:08:45", "titulo": "GANHEI UM CHEETAH, ERA MEU SONHO"},
+  {"id": "03", "inicio": "0:08:45", "fim": "0:10:00", "titulo": "POINT OF NO RETURN OFICIAL"},
+  {"id": "04", "inicio": "0:11:50", "fim": "0:13:20", "titulo": "9 NOTIFICAÇÕES, VELHO"},
+  {"id": "05", "inicio": "0:13:25", "fim": "0:14:55", "titulo": "DECLARADOS MORTOS"}
+ ]
+}
