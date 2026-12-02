@@ -1,0 +1,181 @@
+{
+ "segments": [
+  {
+   "start": 42.55,
+   "end": 43.15,
+   "text": "Meu, os cara quase",
+   "words": [
+    {
+     "word": "Meu,",
+     "start": 42.55,
+     "end": 42.69
+    },
+    {
+     "word": "os",
+     "start": 42.73,
+     "end": 42.81
+    },
+    {
+     "word": "cara",
+     "start": 42.81,
+     "end": 42.91
+    },
+    {
+     "word": "quase",
+     "start": 42.91,
+     "end": 43.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.19,
+   "end": 43.84,
+   "text": "me viu",
+   "words": [
+    {
+     "word": "me",
+     "start": 43.19,
+     "end": 43.33
+    },
+    {
+     "word": "viu",
+     "start": 43.33,
+     "end": 43.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.11,
+   "end": 78.24,
+   "text": "Pô, cara",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 77.11,
+     "end": 77.51
+    },
+    {
+     "word": "cara",
+     "start": 77.67,
+     "end": 78.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.02,
+   "end": 80.86,
+   "text": "Esse helicóptero me",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 80.02,
+     "end": 80.22
+    },
+    {
+     "word": "helicóptero",
+     "start": 80.22,
+     "end": 80.78
+    },
+    {
+     "word": "me",
+     "start": 80.78,
+     "end": 80.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.9,
+   "end": 81.78,
+   "text": "fudeu, mano!",
+   "words": [
+    {
+     "word": "fudeu,",
+     "start": 80.9,
+     "end": 81.48
+    },
+    {
+     "word": "mano!",
+     "start": 81.5,
+     "end": 81.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.82,
+   "end": 82.54,
+   "text": "Você me atrapalhou",
+   "words": [
+    {
+     "word": "Você",
+     "start": 81.82,
+     "end": 81.92
+    },
+    {
+     "word": "me",
+     "start": 81.92,
+     "end": 82.06
+    },
+    {
+     "word": "atrapalhou",
+     "start": 82.06,
+     "end": 82.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.58,
+   "end": 83.1,
+   "text": "helicóptero",
+   "words": [
+    {
+     "word": "helicóptero",
+     "start": 82.58,
+     "end": 83.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.14,
+   "end": 84.13,
+   "text": "do caralho!",
+   "words": [
+    {
+     "word": "do",
+     "start": 83.14,
+     "end": 83.2
+    },
+    {
+     "word": "caralho!",
+     "start": 83.2,
+     "end": 84.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 89.12,
+   "end": 90.21,
+   "text": "Não, helicóptero?",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 89.12,
+     "end": 89.36
+    },
+    {
+     "word": "helicóptero?",
+     "start": 89.52,
+     "end": 90.21
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

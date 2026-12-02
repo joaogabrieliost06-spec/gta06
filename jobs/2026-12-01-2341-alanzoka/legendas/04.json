@@ -1,0 +1,717 @@
+{
+ "segments": [
+  {
+   "start": 1.65,
+   "end": 2.26,
+   "text": "Esse",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 1.65,
+     "end": 2.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.46,
+   "end": 5.06,
+   "text": "capítulo é só",
+   "words": [
+    {
+     "word": "capítulo",
+     "start": 4.46,
+     "end": 4.82
+    },
+    {
+     "word": "é",
+     "start": 4.82,
+     "end": 4.94
+    },
+    {
+     "word": "só",
+     "start": 4.94,
+     "end": 5.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.1,
+   "end": 5.66,
+   "text": "missão?",
+   "words": [
+    {
+     "word": "missão?",
+     "start": 5.1,
+     "end": 5.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.7,
+   "end": 6.5,
+   "text": "Não sei, mano",
+   "words": [
+    {
+     "word": "Não",
+     "start": 5.7,
+     "end": 5.78
+    },
+    {
+     "word": "sei,",
+     "start": 5.78,
+     "end": 6.1
+    },
+    {
+     "word": "mano",
+     "start": 6.22,
+     "end": 6.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.54,
+   "end": 7.16,
+   "text": "espero que não",
+   "words": [
+    {
+     "word": "espero",
+     "start": 6.54,
+     "end": 6.68
+    },
+    {
+     "word": "que",
+     "start": 6.68,
+     "end": 6.86
+    },
+    {
+     "word": "não",
+     "start": 6.86,
+     "end": 7.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.2,
+   "end": 8.7,
+   "text": "porque eu tenho que voltar a ser",
+   "words": [
+    {
+     "word": "porque",
+     "start": 7.2,
+     "end": 7.3
+    },
+    {
+     "word": "eu",
+     "start": 7.3,
+     "end": 7.38
+    },
+    {
+     "word": "tenho",
+     "start": 7.38,
+     "end": 7.54
+    },
+    {
+     "word": "que",
+     "start": 7.54,
+     "end": 7.66
+    },
+    {
+     "word": "voltar",
+     "start": 7.66,
+     "end": 8.24
+    },
+    {
+     "word": "a",
+     "start": 8.24,
+     "end": 8.44
+    },
+    {
+     "word": "ser",
+     "start": 8.44,
+     "end": 8.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.74,
+   "end": 10.35,
+   "text": "bonzinho",
+   "words": [
+    {
+     "word": "bonzinho",
+     "start": 8.74,
+     "end": 10.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.58,
+   "end": 11.14,
+   "text": "que o Steel não",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.58,
+     "end": 10.72
+    },
+    {
+     "word": "o",
+     "start": 10.72,
+     "end": 10.8
+    },
+    {
+     "word": "Steel",
+     "start": 10.8,
+     "end": 10.98
+    },
+    {
+     "word": "não",
+     "start": 10.98,
+     "end": 11.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.18,
+   "end": 11.89,
+   "text": "seja bonzinho, mas",
+   "words": [
+    {
+     "word": "seja",
+     "start": 11.18,
+     "end": 11.3
+    },
+    {
+     "word": "bonzinho,",
+     "start": 11.3,
+     "end": 11.76
+    },
+    {
+     "word": "mas",
+     "start": 11.84,
+     "end": 11.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.92,
+   "end": 12.42,
+   "text": "o Steel é mais",
+   "words": [
+    {
+     "word": "o",
+     "start": 11.92,
+     "end": 12.04
+    },
+    {
+     "word": "Steel",
+     "start": 12.04,
+     "end": 12.18
+    },
+    {
+     "word": "é",
+     "start": 12.18,
+     "end": 12.34
+    },
+    {
+     "word": "mais",
+     "start": 12.34,
+     "end": 12.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.46,
+   "end": 13.38,
+   "text": "ou menos bonzinho",
+   "words": [
+    {
+     "word": "ou",
+     "start": 12.46,
+     "end": 12.64
+    },
+    {
+     "word": "menos",
+     "start": 12.64,
+     "end": 12.84
+    },
+    {
+     "word": "bonzinho",
+     "start": 12.84,
+     "end": 13.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.42,
+   "end": 14.02,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 13.42,
+     "end": 14.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.37,
+   "end": 15.43,
+   "text": "Eu não sei em qual momento eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 14.37,
+     "end": 14.51
+    },
+    {
+     "word": "não",
+     "start": 14.51,
+     "end": 14.59
+    },
+    {
+     "word": "sei",
+     "start": 14.59,
+     "end": 14.73
+    },
+    {
+     "word": "em",
+     "start": 14.73,
+     "end": 14.79
+    },
+    {
+     "word": "qual",
+     "start": 14.79,
+     "end": 14.97
+    },
+    {
+     "word": "momento",
+     "start": 14.97,
+     "end": 15.29
+    },
+    {
+     "word": "eu",
+     "start": 15.29,
+     "end": 15.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.47,
+   "end": 16.92,
+   "text": "virei o Steel, pô",
+   "words": [
+    {
+     "word": "virei",
+     "start": 15.47,
+     "end": 15.67
+    },
+    {
+     "word": "o",
+     "start": 15.67,
+     "end": 15.72
+    },
+    {
+     "word": "Steel,",
+     "start": 15.72,
+     "end": 16.07
+    },
+    {
+     "word": "pô",
+     "start": 16.27,
+     "end": 16.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.96,
+   "end": 17.56,
+   "text": "tipo",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 16.96,
+     "end": 17.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.09,
+   "end": 30.42,
+   "text": "viajou ali, mano",
+   "words": [
+    {
+     "word": "viajou",
+     "start": 29.09,
+     "end": 29.61
+    },
+    {
+     "word": "ali,",
+     "start": 29.61,
+     "end": 29.87
+    },
+    {
+     "word": "mano",
+     "start": 29.87,
+     "end": 30.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.27,
+   "end": 53.88,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 53.27,
+     "end": 53.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.41,
+   "end": 55.97,
+   "text": "não entendi onde",
+   "words": [
+    {
+     "word": "não",
+     "start": 55.41,
+     "end": 55.51
+    },
+    {
+     "word": "entendi",
+     "start": 55.51,
+     "end": 55.79
+    },
+    {
+     "word": "onde",
+     "start": 55.79,
+     "end": 55.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.01,
+   "end": 56.89,
+   "text": "é o G -spot",
+   "words": [
+    {
+     "word": "é",
+     "start": 56.01,
+     "end": 56.17
+    },
+    {
+     "word": "o",
+     "start": 56.17,
+     "end": 56.25
+    },
+    {
+     "word": "G",
+     "start": 56.25,
+     "end": 56.39
+    },
+    {
+     "word": "-spot",
+     "start": 56.39,
+     "end": 56.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.93,
+   "end": 57.53,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 56.93,
+     "end": 57.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.69,
+   "end": 63.86,
+   "text": "É isso, ponto G?",
+   "words": [
+    {
+     "word": "É",
+     "start": 62.69,
+     "end": 62.85
+    },
+    {
+     "word": "isso,",
+     "start": 62.85,
+     "end": 63.07
+    },
+    {
+     "word": "ponto",
+     "start": 63.17,
+     "end": 63.35
+    },
+    {
+     "word": "G?",
+     "start": 63.35,
+     "end": 63.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.7,
+   "end": 66.34,
+   "text": "Mano, eu não entendi",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 65.7,
+     "end": 66.0
+    },
+    {
+     "word": "eu",
+     "start": 66.02,
+     "end": 66.08
+    },
+    {
+     "word": "não",
+     "start": 66.08,
+     "end": 66.16
+    },
+    {
+     "word": "entendi",
+     "start": 66.16,
+     "end": 66.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.38,
+   "end": 67.45,
+   "text": "onde é o G -spot",
+   "words": [
+    {
+     "word": "onde",
+     "start": 66.38,
+     "end": 66.54
+    },
+    {
+     "word": "é",
+     "start": 66.54,
+     "end": 66.6
+    },
+    {
+     "word": "o",
+     "start": 66.6,
+     "end": 66.66
+    },
+    {
+     "word": "G",
+     "start": 66.66,
+     "end": 66.74
+    },
+    {
+     "word": "-spot",
+     "start": 66.74,
+     "end": 67.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.71,
+   "end": 72.49,
+   "text": "Ué, deve ser ali",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 71.71,
+     "end": 71.89
+    },
+    {
+     "word": "deve",
+     "start": 71.99,
+     "end": 72.15
+    },
+    {
+     "word": "ser",
+     "start": 72.15,
+     "end": 72.31
+    },
+    {
+     "word": "ali",
+     "start": 72.31,
+     "end": 72.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.53,
+   "end": 73.37,
+   "text": "então mesmo, né?",
+   "words": [
+    {
+     "word": "então",
+     "start": 72.53,
+     "end": 72.75
+    },
+    {
+     "word": "mesmo,",
+     "start": 72.75,
+     "end": 73.01
+    },
+    {
+     "word": "né?",
+     "start": 73.07,
+     "end": 73.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.41,
+   "end": 73.99,
+   "text": "Deve ser aqui",
+   "words": [
+    {
+     "word": "Deve",
+     "start": 73.41,
+     "end": 73.73
+    },
+    {
+     "word": "ser",
+     "start": 73.73,
+     "end": 73.83
+    },
+    {
+     "word": "aqui",
+     "start": 73.83,
+     "end": 73.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.03,
+   "end": 74.59,
+   "text": "que tá",
+   "words": [
+    {
+     "word": "que",
+     "start": 74.03,
+     "end": 74.15
+    },
+    {
+     "word": "tá",
+     "start": 74.15,
+     "end": 74.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.63,
+   "end": 75.97,
+   "text": "o único",
+   "words": [
+    {
+     "word": "o",
+     "start": 74.63,
+     "end": 75.65
+    },
+    {
+     "word": "único",
+     "start": 75.89,
+     "end": 75.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.01,
+   "end": 76.68,
+   "text": "lugar que tá",
+   "words": [
+    {
+     "word": "lugar",
+     "start": 76.01,
+     "end": 76.23
+    },
+    {
+     "word": "que",
+     "start": 76.23,
+     "end": 76.37
+    },
+    {
+     "word": "tá",
+     "start": 76.37,
+     "end": 76.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.16,
+   "end": 78.66,
+   "text": "achei que ia fazer",
+   "words": [
+    {
+     "word": "achei",
+     "start": 78.16,
+     "end": 78.34
+    },
+    {
+     "word": "que",
+     "start": 78.34,
+     "end": 78.46
+    },
+    {
+     "word": "ia",
+     "start": 78.46,
+     "end": 78.51
+    },
+    {
+     "word": "fazer",
+     "start": 78.51,
+     "end": 78.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.7,
+   "end": 80.69,
+   "text": "pipipipipi",
+   "words": [
+    {
+     "word": "pipipipipi",
+     "start": 78.7,
+     "end": 80.69
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

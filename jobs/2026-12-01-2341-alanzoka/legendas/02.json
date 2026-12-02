@@ -1,0 +1,625 @@
+{
+ "segments": [
+  {
+   "start": 3.66,
+   "end": 4.58,
+   "text": "Ele é policial",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 3.66,
+     "end": 3.88
+    },
+    {
+     "word": "é",
+     "start": 3.88,
+     "end": 3.96
+    },
+    {
+     "word": "policial",
+     "start": 3.96,
+     "end": 4.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.62,
+   "end": 5.7,
+   "text": "é verdade, né cara",
+   "words": [
+    {
+     "word": "é",
+     "start": 4.62,
+     "end": 4.7
+    },
+    {
+     "word": "verdade,",
+     "start": 4.7,
+     "end": 5.22
+    },
+    {
+     "word": "né",
+     "start": 5.44,
+     "end": 5.5
+    },
+    {
+     "word": "cara",
+     "start": 5.5,
+     "end": 5.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.74,
+   "end": 6.22,
+   "text": "aqueles caras não",
+   "words": [
+    {
+     "word": "aqueles",
+     "start": 5.74,
+     "end": 5.94
+    },
+    {
+     "word": "caras",
+     "start": 5.94,
+     "end": 6.16
+    },
+    {
+     "word": "não",
+     "start": 6.16,
+     "end": 6.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.26,
+   "end": 7.16,
+   "text": "eram policial, eles",
+   "words": [
+    {
+     "word": "eram",
+     "start": 6.26,
+     "end": 6.36
+    },
+    {
+     "word": "policial,",
+     "start": 6.36,
+     "end": 6.9
+    },
+    {
+     "word": "eles",
+     "start": 7.02,
+     "end": 7.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.2,
+   "end": 7.8,
+   "text": "eram",
+   "words": [
+    {
+     "word": "eram",
+     "start": 7.2,
+     "end": 7.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.23,
+   "end": 17.32,
+   "text": "pessoas honestas, né",
+   "words": [
+    {
+     "word": "pessoas",
+     "start": 15.23,
+     "end": 16.39
+    },
+    {
+     "word": "honestas,",
+     "start": 16.39,
+     "end": 17.15
+    },
+    {
+     "word": "né",
+     "start": 17.27,
+     "end": 17.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.29,
+   "end": 17.82,
+   "text": "cara, não que",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 17.29,
+     "end": 17.61
+    },
+    {
+     "word": "não",
+     "start": 17.67,
+     "end": 17.77
+    },
+    {
+     "word": "que",
+     "start": 17.77,
+     "end": 17.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.85,
+   "end": 18.31,
+   "text": "eu não seja",
+   "words": [
+    {
+     "word": "eu",
+     "start": 17.85,
+     "end": 18.09
+    },
+    {
+     "word": "não",
+     "start": 18.09,
+     "end": 18.21
+    },
+    {
+     "word": "seja",
+     "start": 18.21,
+     "end": 18.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.35,
+   "end": 19.09,
+   "text": "honesto, né",
+   "words": [
+    {
+     "word": "honesto,",
+     "start": 18.35,
+     "end": 18.87
+    },
+    {
+     "word": "né",
+     "start": 18.91,
+     "end": 19.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.13,
+   "end": 21.09,
+   "text": "mas eles não estavam",
+   "words": [
+    {
+     "word": "mas",
+     "start": 19.13,
+     "end": 19.39
+    },
+    {
+     "word": "eles",
+     "start": 19.53,
+     "end": 20.43
+    },
+    {
+     "word": "não",
+     "start": 20.43,
+     "end": 20.97
+    },
+    {
+     "word": "estavam",
+     "start": 20.97,
+     "end": 21.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.13,
+   "end": 22.09,
+   "text": "armados, né, eles",
+   "words": [
+    {
+     "word": "armados,",
+     "start": 21.13,
+     "end": 21.73
+    },
+    {
+     "word": "né,",
+     "start": 21.87,
+     "end": 21.93
+    },
+    {
+     "word": "eles",
+     "start": 21.93,
+     "end": 22.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.13,
+   "end": 26.11,
+   "text": "não estavam armados",
+   "words": [
+    {
+     "word": "não",
+     "start": 22.13,
+     "end": 22.25
+    },
+    {
+     "word": "estavam",
+     "start": 22.25,
+     "end": 22.31
+    },
+    {
+     "word": "armados",
+     "start": 22.31,
+     "end": 26.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.15,
+   "end": 27.42,
+   "text": "né, daí, pô",
+   "words": [
+    {
+     "word": "né,",
+     "start": 26.15,
+     "end": 26.29
+    },
+    {
+     "word": "daí,",
+     "start": 26.63,
+     "end": 26.77
+    },
+    {
+     "word": "pô",
+     "start": 27.03,
+     "end": 27.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.91,
+   "end": 30.3,
+   "text": "o jogo acha que é demoninho",
+   "words": [
+    {
+     "word": "o",
+     "start": 27.91,
+     "end": 28.05
+    },
+    {
+     "word": "jogo",
+     "start": 28.05,
+     "end": 28.164
+    },
+    {
+     "word": "acha",
+     "start": 28.164,
+     "end": 28.279
+    },
+    {
+     "word": "que",
+     "start": 28.279,
+     "end": 28.37
+    },
+    {
+     "word": "é",
+     "start": 28.37,
+     "end": 29.53
+    },
+    {
+     "word": "demoninho",
+     "start": 29.53,
+     "end": 30.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.15,
+   "end": 32.73,
+   "text": "caso, esses daqui",
+   "words": [
+    {
+     "word": "caso,",
+     "start": 32.15,
+     "end": 32.35
+    },
+    {
+     "word": "esses",
+     "start": 32.49,
+     "end": 32.59
+    },
+    {
+     "word": "daqui",
+     "start": 32.59,
+     "end": 32.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.77,
+   "end": 33.68,
+   "text": "não são mesmo",
+   "words": [
+    {
+     "word": "não",
+     "start": 32.77,
+     "end": 32.95
+    },
+    {
+     "word": "são",
+     "start": 32.95,
+     "end": 33.13
+    },
+    {
+     "word": "mesmo",
+     "start": 33.13,
+     "end": 33.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.29,
+   "end": 37.29,
+   "text": "esses são honestos",
+   "words": [
+    {
+     "word": "esses",
+     "start": 35.29,
+     "end": 35.49
+    },
+    {
+     "word": "são",
+     "start": 35.49,
+     "end": 35.69
+    },
+    {
+     "word": "honestos",
+     "start": 35.69,
+     "end": 37.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.33,
+   "end": 37.83,
+   "text": "pô, eles só vieram",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 37.33,
+     "end": 37.41
+    },
+    {
+     "word": "eles",
+     "start": 37.47,
+     "end": 37.53
+    },
+    {
+     "word": "só",
+     "start": 37.53,
+     "end": 37.65
+    },
+    {
+     "word": "vieram",
+     "start": 37.65,
+     "end": 37.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.87,
+   "end": 38.59,
+   "text": "trazer o cachorro",
+   "words": [
+    {
+     "word": "trazer",
+     "start": 37.87,
+     "end": 38.05
+    },
+    {
+     "word": "o",
+     "start": 38.05,
+     "end": 38.17
+    },
+    {
+     "word": "cachorro",
+     "start": 38.17,
+     "end": 38.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.63,
+   "end": 39.11,
+   "text": "pra cheirar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 38.63,
+     "end": 38.83
+    },
+    {
+     "word": "cheirar",
+     "start": 38.83,
+     "end": 39.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.15,
+   "end": 40.1,
+   "text": "o bagulho, pô",
+   "words": [
+    {
+     "word": "o",
+     "start": 39.15,
+     "end": 39.21
+    },
+    {
+     "word": "bagulho,",
+     "start": 39.21,
+     "end": 39.51
+    },
+    {
+     "word": "pô",
+     "start": 39.65,
+     "end": 40.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.51,
+   "end": 41.8,
+   "text": "Não sou honesto?",
+   "words": [
+    {
+     "word": "Não",
+     "start": 40.51,
+     "end": 40.99
+    },
+    {
+     "word": "sou",
+     "start": 40.99,
+     "end": 41.21
+    },
+    {
+     "word": "honesto?",
+     "start": 41.21,
+     "end": 41.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.65,
+   "end": 46.09,
+   "text": "Se eu fosse",
+   "words": [
+    {
+     "word": "Se",
+     "start": 42.65,
+     "end": 43.13
+    },
+    {
+     "word": "eu",
+     "start": 43.13,
+     "end": 43.61
+    },
+    {
+     "word": "fosse",
+     "start": 43.98,
+     "end": 46.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.18,
+   "end": 51.32,
+   "text": "um cachorraço, onde",
+   "words": [
+    {
+     "word": "um",
+     "start": 50.18,
+     "end": 50.3
+    },
+    {
+     "word": "cachorraço,",
+     "start": 50.3,
+     "end": 51.2
+    },
+    {
+     "word": "onde",
+     "start": 51.24,
+     "end": 51.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.36,
+   "end": 52.06,
+   "text": "é que eu estaria",
+   "words": [
+    {
+     "word": "é",
+     "start": 51.36,
+     "end": 51.4
+    },
+    {
+     "word": "que",
+     "start": 51.4,
+     "end": 51.48
+    },
+    {
+     "word": "eu",
+     "start": 51.48,
+     "end": 51.56
+    },
+    {
+     "word": "estaria",
+     "start": 51.56,
+     "end": 52.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.1,
+   "end": 52.7,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 52.1,
+     "end": 52.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.26,
+   "end": 55.09,
+   "text": "Vem, filho!",
+   "words": [
+    {
+     "word": "Vem,",
+     "start": 54.26,
+     "end": 54.5
+    },
+    {
+     "word": "filho!",
+     "start": 54.58,
+     "end": 55.09
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
