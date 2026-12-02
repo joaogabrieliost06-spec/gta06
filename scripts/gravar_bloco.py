@@ -319,8 +319,8 @@ def main():
                             "--notes-file", pub if os.path.exists(pub) else "/dev/null"])
         if r.returncode != 0:
             subprocess.run(["gh", "release", "upload", job, *arqs, "--clobber"])
-        v = gh(f"repos/{REPO}/releases?per_page=30", "--jq",
-               f'.[]|select(.tag_name=="{job}")|select(.draft==false)|.assets[].name')
+        # a listagem /releases pode demorar a mostrar a Release nova (02/12): consulta direto pela tag
+        v = gh(f"repos/{REPO}/releases/tags/{job}", "--jq", 'select(.draft==false)|.assets[].name')
         if v.returncode == 0 and set(nomes) <= set(v.stdout.split()):
             break
         log(f"Release incompleta (tentativa {tentativa + 1}); tentando de novo em 30 s")
