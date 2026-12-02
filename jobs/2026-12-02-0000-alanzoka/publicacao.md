@@ -12,20 +12,14 @@
 - **Hashtags:** #alanzoka #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** tela de morte + texto "F"
 
-## 03: No doguinho não!
-- **Título:** "NO DOGUINHO NÃO!" 🐶 alanzoka no GTA 6
-- **Descrição:** Tiroteio com o cachorro no meio e o chat desesperado. Créditos: alanzoka – https://www.twitch.tv/alanzoka
-- **Hashtags:** #alanzoka #gta6 #gtavi #cortesdelive #shorts
-- **Thumbnail:** cachorro + texto "NÃO!"
-
 ## 04: Morrendo pra não matar
 - **Título:** "EU SÓ TÔ MORRENDO PORQUE NÃO QUERO MATAR NINGUÉM" 😤 alanzoka no GTA 6
 - **Descrição:** Sem nenhuma cura no inventário, o Alan entende por que está morrendo tanto. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** Alan nervoso + texto "SEM CURA"
 
-## 05: 15 FPS e 500 Hz
-- **Título:** "EU JOGO NA PLATAFORMA SUPERIOR: 15 FPS E 500 HZ" 🖥️ alanzoka
+## 05: 500 FPS e 500 Hz
+- **Título:** "EU JOGO NA PLATAFORMA SUPERIOR: 500 FPS E 500 HZ" 🖥️ alanzoka
 - **Descrição:** O Alan zoa a discussão de PC contra console no fim da missão. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #gta6 #gtavi #cortesdelive #shorts
-- **Thumbnail:** Alan rindo + texto "15 FPS"
+- **Thumbnail:** Alan rindo + texto "500 FPS"
