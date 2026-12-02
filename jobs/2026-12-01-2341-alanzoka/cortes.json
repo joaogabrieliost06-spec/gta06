@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, Vinny, Rocco, cachorro, helicóptero, policial, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:04:20", "fim": "0:05:35", "titulo": "EU ACHEI QUE TAVA SAFE"},
+  {"id": "02", "inicio": "0:08:50", "fim": "0:10:05", "titulo": "ELES NÃO ERAM POLICIAIS"},
+  {"id": "03", "inicio": "0:11:45", "fim": "0:13:15", "titulo": "HELICÓPTERO DO CARALHO"},
+  {"id": "04", "inicio": "0:18:25", "fim": "0:19:55", "titulo": "EU PRECISO VIRAR BONZINHO"}
+ ]
+}
