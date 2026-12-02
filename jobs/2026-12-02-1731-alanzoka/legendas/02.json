@@ -1,0 +1,839 @@
+{
+ "segments": [
+  {
+   "start": 1.42,
+   "end": 2.45,
+   "text": "Veja",
+   "words": [
+    {
+     "word": "Veja",
+     "start": 1.42,
+     "end": 2.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.11,
+   "end": 5.57,
+   "text": "de novo sua retrospectiva",
+   "words": [
+    {
+     "word": "de",
+     "start": 4.11,
+     "end": 4.23
+    },
+    {
+     "word": "novo",
+     "start": 4.23,
+     "end": 4.41
+    },
+    {
+     "word": "sua",
+     "start": 4.41,
+     "end": 4.65
+    },
+    {
+     "word": "retrospectiva",
+     "start": 4.65,
+     "end": 5.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.61,
+   "end": 6.73,
+   "text": "Pô, minha idade",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 5.61,
+     "end": 6.13
+    },
+    {
+     "word": "minha",
+     "start": 6.41,
+     "end": 6.53
+    },
+    {
+     "word": "idade",
+     "start": 6.53,
+     "end": 6.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.77,
+   "end": 7.71,
+   "text": "musical, chat",
+   "words": [
+    {
+     "word": "musical,",
+     "start": 6.77,
+     "end": 7.21
+    },
+    {
+     "word": "chat",
+     "start": 7.37,
+     "end": 7.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.75,
+   "end": 8.55,
+   "text": "minha idade musical",
+   "words": [
+    {
+     "word": "minha",
+     "start": 7.75,
+     "end": 7.85
+    },
+    {
+     "word": "idade",
+     "start": 7.85,
+     "end": 8.07
+    },
+    {
+     "word": "musical",
+     "start": 8.07,
+     "end": 8.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.59,
+   "end": 9.42,
+   "text": "Vocês",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 8.59,
+     "end": 9.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.77,
+   "end": 11.24,
+   "text": "querem saber minha idade musical?",
+   "words": [
+    {
+     "word": "querem",
+     "start": 9.77,
+     "end": 9.91
+    },
+    {
+     "word": "saber",
+     "start": 9.91,
+     "end": 10.15
+    },
+    {
+     "word": "minha",
+     "start": 10.15,
+     "end": 10.27
+    },
+    {
+     "word": "idade",
+     "start": 10.27,
+     "end": 10.51
+    },
+    {
+     "word": "musical?",
+     "start": 10.51,
+     "end": 11.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.43,
+   "end": 12.61,
+   "text": "27 anos, mano, viu?",
+   "words": [
+    {
+     "word": "27",
+     "start": 11.43,
+     "end": 11.83
+    },
+    {
+     "word": "anos,",
+     "start": 11.83,
+     "end": 12.27
+    },
+    {
+     "word": "mano,",
+     "start": 12.35,
+     "end": 12.45
+    },
+    {
+     "word": "viu?",
+     "start": 12.53,
+     "end": 12.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.65,
+   "end": 13.68,
+   "text": "Eu sou jovem, pô",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 12.65,
+     "end": 12.69
+    },
+    {
+     "word": "sou",
+     "start": 12.69,
+     "end": 12.79
+    },
+    {
+     "word": "jovem,",
+     "start": 12.79,
+     "end": 13.15
+    },
+    {
+     "word": "pô",
+     "start": 13.19,
+     "end": 13.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.95,
+   "end": 15.87,
+   "text": "Inclusive, ó",
+   "words": [
+    {
+     "word": "Inclusive,",
+     "start": 14.95,
+     "end": 15.69
+    },
+    {
+     "word": "ó",
+     "start": 15.81,
+     "end": 15.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.91,
+   "end": 17.1,
+   "text": "a música Ó",
+   "words": [
+    {
+     "word": "a",
+     "start": 15.91,
+     "end": 16.07
+    },
+    {
+     "word": "música",
+     "start": 16.07,
+     "end": 16.39
+    },
+    {
+     "word": "Ó",
+     "start": 16.39,
+     "end": 17.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.38,
+   "end": 18.94,
+   "text": "a música que",
+   "words": [
+    {
+     "word": "a",
+     "start": 18.38,
+     "end": 18.5
+    },
+    {
+     "word": "música",
+     "start": 18.5,
+     "end": 18.8
+    },
+    {
+     "word": "que",
+     "start": 18.8,
+     "end": 18.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.98,
+   "end": 19.78,
+   "text": "o Spotify botou",
+   "words": [
+    {
+     "word": "o",
+     "start": 18.98,
+     "end": 19.08
+    },
+    {
+     "word": "Spotify",
+     "start": 19.08,
+     "end": 19.36
+    },
+    {
+     "word": "botou",
+     "start": 19.36,
+     "end": 19.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.82,
+   "end": 20.28,
+   "text": "na minha idade",
+   "words": [
+    {
+     "word": "na",
+     "start": 19.82,
+     "end": 19.92
+    },
+    {
+     "word": "minha",
+     "start": 19.92,
+     "end": 20.06
+    },
+    {
+     "word": "idade",
+     "start": 20.06,
+     "end": 20.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.32,
+   "end": 20.8,
+   "text": "musical",
+   "words": [
+    {
+     "word": "musical",
+     "start": 20.32,
+     "end": 20.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.84,
+   "end": 21.81,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 20.84,
+     "end": 21.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.3,
+   "end": 28.36,
+   "text": "fala dele, pô, fala",
+   "words": [
+    {
+     "word": "fala",
+     "start": 27.3,
+     "end": 27.54
+    },
+    {
+     "word": "dele,",
+     "start": 27.54,
+     "end": 27.88
+    },
+    {
+     "word": "pô,",
+     "start": 27.96,
+     "end": 28.12
+    },
+    {
+     "word": "fala",
+     "start": 28.18,
+     "end": 28.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.4,
+   "end": 29.01,
+   "text": "dele",
+   "words": [
+    {
+     "word": "dele",
+     "start": 28.4,
+     "end": 29.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.49,
+   "end": 30.38,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 29.49,
+     "end": 30.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.59,
+   "end": 31.2,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 30.59,
+     "end": 31.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.17,
+   "end": 34.3,
+   "text": "27, mano, 27, tá?",
+   "words": [
+    {
+     "word": "27,",
+     "start": 32.17,
+     "end": 32.57
+    },
+    {
+     "word": "mano,",
+     "start": 32.95,
+     "end": 33.13
+    },
+    {
+     "word": "27,",
+     "start": 33.19,
+     "end": 33.61
+    },
+    {
+     "word": "tá?",
+     "start": 33.93,
+     "end": 34.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.31,
+   "end": 37.91,
+   "text": "O que mais tem de",
+   "words": [
+    {
+     "word": "O",
+     "start": 37.31,
+     "end": 37.39
+    },
+    {
+     "word": "que",
+     "start": 37.39,
+     "end": 37.45
+    },
+    {
+     "word": "mais",
+     "start": 37.45,
+     "end": 37.65
+    },
+    {
+     "word": "tem",
+     "start": 37.65,
+     "end": 37.83
+    },
+    {
+     "word": "de",
+     "start": 37.83,
+     "end": 37.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.95,
+   "end": 38.64,
+   "text": "bom, mano?",
+   "words": [
+    {
+     "word": "bom,",
+     "start": 37.95,
+     "end": 38.15
+    },
+    {
+     "word": "mano?",
+     "start": 38.21,
+     "end": 38.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.01,
+   "end": 47.64,
+   "text": "Outro eu",
+   "words": [
+    {
+     "word": "Outro",
+     "start": 47.01,
+     "end": 47.17
+    },
+    {
+     "word": "eu",
+     "start": 47.17,
+     "end": 47.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.54,
+   "end": 49.4,
+   "text": "Flashback, é isso",
+   "words": [
+    {
+     "word": "Flashback,",
+     "start": 48.54,
+     "end": 48.94
+    },
+    {
+     "word": "é",
+     "start": 49.22,
+     "end": 49.3
+    },
+    {
+     "word": "isso",
+     "start": 49.3,
+     "end": 49.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.44,
+   "end": 49.92,
+   "text": "que eu quero ver",
+   "words": [
+    {
+     "word": "que",
+     "start": 49.44,
+     "end": 49.52
+    },
+    {
+     "word": "eu",
+     "start": 49.52,
+     "end": 49.58
+    },
+    {
+     "word": "quero",
+     "start": 49.58,
+     "end": 49.74
+    },
+    {
+     "word": "ver",
+     "start": 49.74,
+     "end": 49.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.96,
+   "end": 50.56,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 49.96,
+     "end": 50.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.33,
+   "end": 53.41,
+   "text": "Meu flashback Cadê?",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 51.33,
+     "end": 51.79
+    },
+    {
+     "word": "flashback",
+     "start": 51.79,
+     "end": 52.67
+    },
+    {
+     "word": "Cadê?",
+     "start": 52.67,
+     "end": 53.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.45,
+   "end": 54.1,
+   "text": "2025",
+   "words": [
+    {
+     "word": "2025",
+     "start": 53.45,
+     "end": 54.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.61,
+   "end": 55.87,
+   "text": "Ah não, pô, 2025",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 54.61,
+     "end": 55.01
+    },
+    {
+     "word": "não,",
+     "start": 55.01,
+     "end": 55.17
+    },
+    {
+     "word": "pô,",
+     "start": 55.31,
+     "end": 55.36
+    },
+    {
+     "word": "2025",
+     "start": 55.45,
+     "end": 55.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.91,
+   "end": 57.21,
+   "text": "foi NewJeans. Não",
+   "words": [
+    {
+     "word": "foi",
+     "start": 55.91,
+     "end": 56.25
+    },
+    {
+     "word": "NewJeans.",
+     "start": 56.25,
+     "end": 56.73
+    },
+    {
+     "word": "Não",
+     "start": 56.73,
+     "end": 57.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.25,
+   "end": 58.25,
+   "text": "foi Bad Bunny não",
+   "words": [
+    {
+     "word": "foi",
+     "start": 57.25,
+     "end": 57.51
+    },
+    {
+     "word": "Bad",
+     "start": 57.51,
+     "end": 57.77
+    },
+    {
+     "word": "Bunny",
+     "start": 57.77,
+     "end": 58.09
+    },
+    {
+     "word": "não",
+     "start": 58.09,
+     "end": 58.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.29,
+   "end": 59.08,
+   "text": "Foi",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 58.29,
+     "end": 59.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.67,
+   "end": 63.01,
+   "text": "NewJeans. 2024",
+   "words": [
+    {
+     "word": "NewJeans.",
+     "start": 61.67,
+     "end": 62.15
+    },
+    {
+     "word": "2024",
+     "start": 62.15,
+     "end": 63.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.05,
+   "end": 64.53,
+   "text": "também foi NewJeans",
+   "words": [
+    {
+     "word": "também",
+     "start": 63.05,
+     "end": 63.73
+    },
+    {
+     "word": "foi",
+     "start": 63.73,
+     "end": 63.99
+    },
+    {
+     "word": "NewJeans",
+     "start": 63.99,
+     "end": 64.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.57,
+   "end": 65.5,
+   "text": "2018",
+   "words": [
+    {
+     "word": "2018",
+     "start": 64.57,
+     "end": 65.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.28,
+   "end": 76.7,
+   "text": "foi Post Malone",
+   "words": [
+    {
+     "word": "foi",
+     "start": 75.28,
+     "end": 75.9
+    },
+    {
+     "word": "Post",
+     "start": 75.9,
+     "end": 76.16
+    },
+    {
+     "word": "Malone",
+     "start": 76.16,
+     "end": 76.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.74,
+   "end": 78.38,
+   "text": "2019 foi Post",
+   "words": [
+    {
+     "word": "2019",
+     "start": 76.74,
+     "end": 77.6
+    },
+    {
+     "word": "foi",
+     "start": 77.6,
+     "end": 78.12
+    },
+    {
+     "word": "Post",
+     "start": 78.12,
+     "end": 78.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.42,
+   "end": 79.29,
+   "text": "Malone",
+   "words": [
+    {
+     "word": "Malone",
+     "start": 78.42,
+     "end": 79.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.34,
+   "end": 82.21,
+   "text": "2016 foi Drake",
+   "words": [
+    {
+     "word": "2016",
+     "start": 80.34,
+     "end": 81.4
+    },
+    {
+     "word": "foi",
+     "start": 81.4,
+     "end": 81.78
+    },
+    {
+     "word": "Drake",
+     "start": 81.78,
+     "end": 82.21
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
