@@ -1,0 +1,35 @@
+{
+ "segments": [
+  {
+   "start": 3.0,
+   "end": 3.6,
+   "text": "Sim",
+   "words": [
+    {
+     "word": "Sim",
+     "start": 3.0,
+     "end": 3.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.71,
+   "end": 5.5,
+   "text": "acho que",
+   "words": [
+    {
+     "word": "acho",
+     "start": 4.71,
+     "end": 4.93
+    },
+    {
+     "word": "que",
+     "start": 4.93,
+     "end": 5.5
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

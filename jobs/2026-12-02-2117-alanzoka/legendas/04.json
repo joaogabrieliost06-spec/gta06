@@ -1,0 +1,1188 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.44,
+   "text": "Então vou deixar esse mesmo, no fim",
+   "words": [
+    {
+     "word": "Então",
+     "start": 0.2,
+     "end": 0.38
+    },
+    {
+     "word": "vou",
+     "start": 0.38,
+     "end": 0.46
+    },
+    {
+     "word": "deixar",
+     "start": 0.46,
+     "end": 0.68
+    },
+    {
+     "word": "esse",
+     "start": 0.68,
+     "end": 0.86
+    },
+    {
+     "word": "mesmo,",
+     "start": 0.86,
+     "end": 1.08
+    },
+    {
+     "word": "no",
+     "start": 1.22,
+     "end": 1.34
+    },
+    {
+     "word": "fim",
+     "start": 1.34,
+     "end": 1.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.48,
+   "end": 2.16,
+   "text": "das contas é",
+   "words": [
+    {
+     "word": "das",
+     "start": 1.48,
+     "end": 1.62
+    },
+    {
+     "word": "contas",
+     "start": 1.62,
+     "end": 2.04
+    },
+    {
+     "word": "é",
+     "start": 2.04,
+     "end": 2.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.2,
+   "end": 3.09,
+   "text": "o que sobrou, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.2,
+     "end": 2.3
+    },
+    {
+     "word": "que",
+     "start": 2.3,
+     "end": 2.35
+    },
+    {
+     "word": "sobrou,",
+     "start": 2.35,
+     "end": 2.7
+    },
+    {
+     "word": "mano",
+     "start": 2.74,
+     "end": 3.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.82,
+   "end": 4.79,
+   "text": "Esse daqui eu já",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 3.82,
+     "end": 4.4
+    },
+    {
+     "word": "daqui",
+     "start": 4.4,
+     "end": 4.6
+    },
+    {
+     "word": "eu",
+     "start": 4.6,
+     "end": 4.74
+    },
+    {
+     "word": "já",
+     "start": 4.74,
+     "end": 4.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.8,
+   "end": 5.62,
+   "text": "usei muito, mano",
+   "words": [
+    {
+     "word": "usei",
+     "start": 4.8,
+     "end": 5.02
+    },
+    {
+     "word": "muito,",
+     "start": 5.02,
+     "end": 5.26
+    },
+    {
+     "word": "mano",
+     "start": 5.26,
+     "end": 5.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.66,
+   "end": 7.38,
+   "text": "esse daqui tá lindo",
+   "words": [
+    {
+     "word": "esse",
+     "start": 5.66,
+     "end": 5.76
+    },
+    {
+     "word": "daqui",
+     "start": 5.76,
+     "end": 6.0
+    },
+    {
+     "word": "tá",
+     "start": 6.0,
+     "end": 6.18
+    },
+    {
+     "word": "lindo",
+     "start": 6.18,
+     "end": 7.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.42,
+   "end": 8.41,
+   "text": "mano Esse daqui eu",
+   "words": [
+    {
+     "word": "mano",
+     "start": 7.42,
+     "end": 7.62
+    },
+    {
+     "word": "Esse",
+     "start": 7.62,
+     "end": 8.18
+    },
+    {
+     "word": "daqui",
+     "start": 8.18,
+     "end": 8.36
+    },
+    {
+     "word": "eu",
+     "start": 8.36,
+     "end": 8.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.44,
+   "end": 9.43,
+   "text": "gostei também, tá?",
+   "words": [
+    {
+     "word": "gostei",
+     "start": 8.44,
+     "end": 8.72
+    },
+    {
+     "word": "também,",
+     "start": 8.72,
+     "end": 8.96
+    },
+    {
+     "word": "tá?",
+     "start": 9.08,
+     "end": 9.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.52,
+   "end": 15.38,
+   "text": "Eu gostei desse",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 14.52,
+     "end": 14.74
+    },
+    {
+     "word": "gostei",
+     "start": 14.74,
+     "end": 15.08
+    },
+    {
+     "word": "desse",
+     "start": 15.08,
+     "end": 15.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.42,
+   "end": 16.27,
+   "text": "mano Só",
+   "words": [
+    {
+     "word": "mano",
+     "start": 15.42,
+     "end": 15.6
+    },
+    {
+     "word": "Só",
+     "start": 15.6,
+     "end": 16.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.64,
+   "end": 18.18,
+   "text": "que, mano, fora",
+   "words": [
+    {
+     "word": "que,",
+     "start": 17.64,
+     "end": 17.76
+    },
+    {
+     "word": "mano,",
+     "start": 17.82,
+     "end": 17.94
+    },
+    {
+     "word": "fora",
+     "start": 18.04,
+     "end": 18.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.22,
+   "end": 18.77,
+   "text": "que você bota, você",
+   "words": [
+    {
+     "word": "que",
+     "start": 18.22,
+     "end": 18.32
+    },
+    {
+     "word": "você",
+     "start": 18.32,
+     "end": 18.44
+    },
+    {
+     "word": "bota,",
+     "start": 18.44,
+     "end": 18.66
+    },
+    {
+     "word": "você",
+     "start": 18.72,
+     "end": 18.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.76,
+   "end": 19.44,
+   "text": "não consegue voltar",
+   "words": [
+    {
+     "word": "não",
+     "start": 18.76,
+     "end": 18.84
+    },
+    {
+     "word": "consegue",
+     "start": 18.84,
+     "end": 19.14
+    },
+    {
+     "word": "voltar",
+     "start": 19.14,
+     "end": 19.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.48,
+   "end": 20.36,
+   "text": "porque você tá, né?",
+   "words": [
+    {
+     "word": "porque",
+     "start": 19.48,
+     "end": 19.72
+    },
+    {
+     "word": "você",
+     "start": 19.72,
+     "end": 19.94
+    },
+    {
+     "word": "tá,",
+     "start": 19.94,
+     "end": 20.1
+    },
+    {
+     "word": "né?",
+     "start": 20.2,
+     "end": 20.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.4,
+   "end": 21.96,
+   "text": "Você tem que ir pra outro lugar",
+   "words": [
+    {
+     "word": "Você",
+     "start": 20.4,
+     "end": 20.42
+    },
+    {
+     "word": "tem",
+     "start": 20.42,
+     "end": 20.58
+    },
+    {
+     "word": "que",
+     "start": 20.58,
+     "end": 20.72
+    },
+    {
+     "word": "ir",
+     "start": 20.72,
+     "end": 20.82
+    },
+    {
+     "word": "pra",
+     "start": 20.82,
+     "end": 20.94
+    },
+    {
+     "word": "outro",
+     "start": 20.94,
+     "end": 21.4
+    },
+    {
+     "word": "lugar",
+     "start": 21.4,
+     "end": 21.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.0,
+   "end": 22.6,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 22.0,
+     "end": 22.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.18,
+   "end": 25.05,
+   "text": "Troca? Será?",
+   "words": [
+    {
+     "word": "Troca?",
+     "start": 24.18,
+     "end": 24.5
+    },
+    {
+     "word": "Será?",
+     "start": 24.58,
+     "end": 25.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.93,
+   "end": 29.51,
+   "text": "Coloquei Eu",
+   "words": [
+    {
+     "word": "Coloquei",
+     "start": 28.93,
+     "end": 29.25
+    },
+    {
+     "word": "Eu",
+     "start": 29.25,
+     "end": 29.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.55,
+   "end": 30.07,
+   "text": "coloquei, eu",
+   "words": [
+    {
+     "word": "coloquei,",
+     "start": 29.55,
+     "end": 29.93
+    },
+    {
+     "word": "eu",
+     "start": 29.93,
+     "end": 30.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.11,
+   "end": 30.71,
+   "text": "coloquei, eu",
+   "words": [
+    {
+     "word": "coloquei,",
+     "start": 30.11,
+     "end": 30.49
+    },
+    {
+     "word": "eu",
+     "start": 30.49,
+     "end": 30.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.75,
+   "end": 31.47,
+   "text": "coloquei Agora não",
+   "words": [
+    {
+     "word": "coloquei",
+     "start": 30.75,
+     "end": 31.11
+    },
+    {
+     "word": "Agora",
+     "start": 31.11,
+     "end": 31.37
+    },
+    {
+     "word": "não",
+     "start": 31.37,
+     "end": 31.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.51,
+   "end": 32.41,
+   "text": "tem o que fazer, agora não tem volta",
+   "words": [
+    {
+     "word": "tem",
+     "start": 31.51,
+     "end": 31.61
+    },
+    {
+     "word": "o",
+     "start": 31.61,
+     "end": 31.69
+    },
+    {
+     "word": "que",
+     "start": 31.69,
+     "end": 31.74
+    },
+    {
+     "word": "fazer,",
+     "start": 31.74,
+     "end": 31.87
+    },
+    {
+     "word": "agora",
+     "start": 31.95,
+     "end": 32.03
+    },
+    {
+     "word": "não",
+     "start": 32.03,
+     "end": 32.13
+    },
+    {
+     "word": "tem",
+     "start": 32.13,
+     "end": 32.23
+    },
+    {
+     "word": "volta",
+     "start": 32.23,
+     "end": 32.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.45,
+   "end": 33.05,
+   "text": "mais",
+   "words": [
+    {
+     "word": "mais",
+     "start": 32.45,
+     "end": 33.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.36,
+   "end": 38.06,
+   "text": "Meninas, qual make",
+   "words": [
+    {
+     "word": "Meninas,",
+     "start": 37.36,
+     "end": 37.68
+    },
+    {
+     "word": "qual",
+     "start": 37.76,
+     "end": 37.9
+    },
+    {
+     "word": "make",
+     "start": 37.9,
+     "end": 38.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.1,
+   "end": 39.23,
+   "text": "tá bonita, mano?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 38.1,
+     "end": 38.26
+    },
+    {
+     "word": "bonita,",
+     "start": 38.26,
+     "end": 38.68
+    },
+    {
+     "word": "mano?",
+     "start": 38.76,
+     "end": 39.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.9,
+   "end": 42.68,
+   "text": "Cara, eu vou",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 41.9,
+     "end": 42.12
+    },
+    {
+     "word": "eu",
+     "start": 42.38,
+     "end": 42.54
+    },
+    {
+     "word": "vou",
+     "start": 42.54,
+     "end": 42.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.72,
+   "end": 43.98,
+   "text": "a natural sutil",
+   "words": [
+    {
+     "word": "a",
+     "start": 42.72,
+     "end": 42.88
+    },
+    {
+     "word": "natural",
+     "start": 42.88,
+     "end": 43.44
+    },
+    {
+     "word": "sutil",
+     "start": 43.44,
+     "end": 43.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.02,
+   "end": 44.93,
+   "text": "mano A 3?",
+   "words": [
+    {
+     "word": "mano",
+     "start": 44.02,
+     "end": 44.14
+    },
+    {
+     "word": "A",
+     "start": 44.14,
+     "end": 44.3
+    },
+    {
+     "word": "3?",
+     "start": 44.3,
+     "end": 44.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.95,
+   "end": 50.55,
+   "text": "Tinha padrão",
+   "words": [
+    {
+     "word": "Tinha",
+     "start": 49.95,
+     "end": 50.27
+    },
+    {
+     "word": "padrão",
+     "start": 50.27,
+     "end": 50.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.59,
+   "end": 51.15,
+   "text": "de maquiagem?",
+   "words": [
+    {
+     "word": "de",
+     "start": 50.59,
+     "end": 50.69
+    },
+    {
+     "word": "maquiagem?",
+     "start": 50.69,
+     "end": 51.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.19,
+   "end": 52.86,
+   "text": "não, remover maquiagem Deixa",
+   "words": [
+    {
+     "word": "não,",
+     "start": 51.19,
+     "end": 51.27
+    },
+    {
+     "word": "remover",
+     "start": 51.35,
+     "end": 51.67
+    },
+    {
+     "word": "maquiagem",
+     "start": 51.67,
+     "end": 52.21
+    },
+    {
+     "word": "Deixa",
+     "start": 52.21,
+     "end": 52.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.47,
+   "end": 58.01,
+   "text": "eu ver, bebê, como",
+   "words": [
+    {
+     "word": "eu",
+     "start": 57.47,
+     "end": 57.51
+    },
+    {
+     "word": "ver,",
+     "start": 57.51,
+     "end": 57.61
+    },
+    {
+     "word": "bebê,",
+     "start": 57.71,
+     "end": 57.85
+    },
+    {
+     "word": "como",
+     "start": 57.89,
+     "end": 58.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.05,
+   "end": 59.3,
+   "text": "você ficou Ah",
+   "words": [
+    {
+     "word": "você",
+     "start": 58.05,
+     "end": 58.19
+    },
+    {
+     "word": "ficou",
+     "start": 58.19,
+     "end": 58.49
+    },
+    {
+     "word": "Ah",
+     "start": 58.49,
+     "end": 59.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.33,
+   "end": 61.48,
+   "text": "ficou bonita, pô",
+   "words": [
+    {
+     "word": "ficou",
+     "start": 60.33,
+     "end": 60.51
+    },
+    {
+     "word": "bonita,",
+     "start": 60.51,
+     "end": 60.97
+    },
+    {
+     "word": "pô",
+     "start": 61.01,
+     "end": 61.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.79,
+   "end": 69.51,
+   "text": "Foda essa roupa",
+   "words": [
+    {
+     "word": "Foda",
+     "start": 68.79,
+     "end": 69.01
+    },
+    {
+     "word": "essa",
+     "start": 69.01,
+     "end": 69.21
+    },
+    {
+     "word": "roupa",
+     "start": 69.21,
+     "end": 69.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.55,
+   "end": 70.44,
+   "text": "colegial",
+   "words": [
+    {
+     "word": "colegial",
+     "start": 69.55,
+     "end": 70.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.21,
+   "end": 72.35,
+   "text": "Não, não é colegial",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 71.21,
+     "end": 71.49
+    },
+    {
+     "word": "não",
+     "start": 71.51,
+     "end": 71.71
+    },
+    {
+     "word": "é",
+     "start": 71.71,
+     "end": 71.93
+    },
+    {
+     "word": "colegial",
+     "start": 71.93,
+     "end": 72.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.39,
+   "end": 72.99,
+   "text": "essa roupa, pô",
+   "words": [
+    {
+     "word": "essa",
+     "start": 72.39,
+     "end": 72.53
+    },
+    {
+     "word": "roupa,",
+     "start": 72.53,
+     "end": 72.85
+    },
+    {
+     "word": "pô",
+     "start": 72.91,
+     "end": 72.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.03,
+   "end": 73.57,
+   "text": "Eu tenho um monte",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 73.03,
+     "end": 73.15
+    },
+    {
+     "word": "tenho",
+     "start": 73.15,
+     "end": 73.33
+    },
+    {
+     "word": "um",
+     "start": 73.33,
+     "end": 73.47
+    },
+    {
+     "word": "monte",
+     "start": 73.47,
+     "end": 73.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.61,
+   "end": 74.69,
+   "text": "de bomber jacket dessa",
+   "words": [
+    {
+     "word": "de",
+     "start": 73.61,
+     "end": 73.73
+    },
+    {
+     "word": "bomber",
+     "start": 73.73,
+     "end": 73.97
+    },
+    {
+     "word": "jacket",
+     "start": 73.97,
+     "end": 74.33
+    },
+    {
+     "word": "dessa",
+     "start": 74.33,
+     "end": 74.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.73,
+   "end": 75.49,
+   "text": "É mó foda, mano",
+   "words": [
+    {
+     "word": "É",
+     "start": 74.73,
+     "end": 74.85
+    },
+    {
+     "word": "mó",
+     "start": 74.85,
+     "end": 74.95
+    },
+    {
+     "word": "foda,",
+     "start": 74.95,
+     "end": 75.29
+    },
+    {
+     "word": "mano",
+     "start": 75.37,
+     "end": 75.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.53,
+   "end": 76.56,
+   "text": "É mó estilo, velho",
+   "words": [
+    {
+     "word": "É",
+     "start": 75.53,
+     "end": 75.55
+    },
+    {
+     "word": "mó",
+     "start": 75.55,
+     "end": 75.6
+    },
+    {
+     "word": "estilo,",
+     "start": 75.6,
+     "end": 75.97
+    },
+    {
+     "word": "velho",
+     "start": 76.09,
+     "end": 76.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.99,
+   "end": 77.8,
+   "text": "Um monte, não. Acho que eu tenho",
+   "words": [
+    {
+     "word": "Um",
+     "start": 76.99,
+     "end": 77.21
+    },
+    {
+     "word": "monte,",
+     "start": 77.21,
+     "end": 77.41
+    },
+    {
+     "word": "não.",
+     "start": 77.49,
+     "end": 77.54
+    },
+    {
+     "word": "Acho",
+     "start": 77.57,
+     "end": 77.63
+    },
+    {
+     "word": "que",
+     "start": 77.63,
+     "end": 77.69
+    },
+    {
+     "word": "eu",
+     "start": 77.69,
+     "end": 77.75
+    },
+    {
+     "word": "tenho",
+     "start": 77.75,
+     "end": 77.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.83,
+   "end": 78.43,
+   "text": "três",
+   "words": [
+    {
+     "word": "três",
+     "start": 77.83,
+     "end": 78.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.47,
+   "end": 79.9,
+   "text": "É muito foda, cara",
+   "words": [
+    {
+     "word": "É",
+     "start": 78.47,
+     "end": 78.75
+    },
+    {
+     "word": "muito",
+     "start": 78.75,
+     "end": 79.03
+    },
+    {
+     "word": "foda,",
+     "start": 79.03,
+     "end": 79.41
+    },
+    {
+     "word": "cara",
+     "start": 79.55,
+     "end": 79.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.57,
+   "end": 85.29,
+   "text": "Tá explicado",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 84.57,
+     "end": 84.73
+    },
+    {
+     "word": "explicado",
+     "start": 84.73,
+     "end": 85.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.33,
+   "end": 86.29,
+   "text": "Tu se acha jovem?",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 85.33,
+     "end": 85.39
+    },
+    {
+     "word": "se",
+     "start": 85.39,
+     "end": 85.55
+    },
+    {
+     "word": "acha",
+     "start": 85.55,
+     "end": 85.75
+    },
+    {
+     "word": "jovem?",
+     "start": 85.75,
+     "end": 86.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 86.33,
+   "end": 87.18,
+   "text": "Ô, louco, pô",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 86.33,
+     "end": 86.45
+    },
+    {
+     "word": "louco,",
+     "start": 86.51,
+     "end": 86.71
+    },
+    {
+     "word": "pô",
+     "start": 86.79,
+     "end": 87.18
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
