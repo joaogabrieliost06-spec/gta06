@@ -1,0 +1,1090 @@
+{
+ "segments": [
+  {
+   "start": 4.66,
+   "end": 5.22,
+   "text": "Google, eu preciso",
+   "words": [
+    {
+     "word": "Google,",
+     "start": 4.66,
+     "end": 4.84
+    },
+    {
+     "word": "eu",
+     "start": 5.0,
+     "end": 5.1
+    },
+    {
+     "word": "preciso",
+     "start": 5.1,
+     "end": 5.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.26,
+   "end": 5.83,
+   "text": "de um mapa, eu",
+   "words": [
+    {
+     "word": "de",
+     "start": 5.26,
+     "end": 5.36
+    },
+    {
+     "word": "um",
+     "start": 5.36,
+     "end": 5.42
+    },
+    {
+     "word": "mapa,",
+     "start": 5.42,
+     "end": 5.7
+    },
+    {
+     "word": "eu",
+     "start": 5.78,
+     "end": 5.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.86,
+   "end": 6.61,
+   "text": "preciso de um mapa",
+   "words": [
+    {
+     "word": "preciso",
+     "start": 5.86,
+     "end": 5.96
+    },
+    {
+     "word": "de",
+     "start": 5.96,
+     "end": 6.04
+    },
+    {
+     "word": "um",
+     "start": 6.04,
+     "end": 6.12
+    },
+    {
+     "word": "mapa",
+     "start": 6.12,
+     "end": 6.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.95,
+   "end": 8.89,
+   "text": "achei um site",
+   "words": [
+    {
+     "word": "achei",
+     "start": 7.95,
+     "end": 8.55
+    },
+    {
+     "word": "um",
+     "start": 8.55,
+     "end": 8.67
+    },
+    {
+     "word": "site",
+     "start": 8.67,
+     "end": 8.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.93,
+   "end": 10.23,
+   "text": "de Paris vai, vai",
+   "words": [
+    {
+     "word": "de",
+     "start": 8.93,
+     "end": 9.07
+    },
+    {
+     "word": "Paris",
+     "start": 9.07,
+     "end": 9.49
+    },
+    {
+     "word": "vai,",
+     "start": 9.49,
+     "end": 10.07
+    },
+    {
+     "word": "vai",
+     "start": 10.15,
+     "end": 10.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.27,
+   "end": 11.14,
+   "text": "esse mesmo",
+   "words": [
+    {
+     "word": "esse",
+     "start": 10.27,
+     "end": 10.49
+    },
+    {
+     "word": "mesmo",
+     "start": 10.49,
+     "end": 11.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.95,
+   "end": 13.26,
+   "text": "é, vai",
+   "words": [
+    {
+     "word": "é,",
+     "start": 11.95,
+     "end": 12.49
+    },
+    {
+     "word": "vai",
+     "start": 12.71,
+     "end": 13.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.48,
+   "end": 14.45,
+   "text": "cadê",
+   "words": [
+    {
+     "word": "cadê",
+     "start": 13.48,
+     "end": 14.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.85,
+   "end": 16.41,
+   "text": "mano, mas eu preciso",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 15.85,
+     "end": 16.07
+    },
+    {
+     "word": "mas",
+     "start": 16.13,
+     "end": 16.19
+    },
+    {
+     "word": "eu",
+     "start": 16.19,
+     "end": 16.27
+    },
+    {
+     "word": "preciso",
+     "start": 16.27,
+     "end": 16.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.45,
+   "end": 17.05,
+   "text": "de um mapa não",
+   "words": [
+    {
+     "word": "de",
+     "start": 16.45,
+     "end": 16.57
+    },
+    {
+     "word": "um",
+     "start": 16.57,
+     "end": 16.65
+    },
+    {
+     "word": "mapa",
+     "start": 16.65,
+     "end": 16.91
+    },
+    {
+     "word": "não",
+     "start": 16.91,
+     "end": 17.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.09,
+   "end": 17.91,
+   "text": "quero saber escrito",
+   "words": [
+    {
+     "word": "quero",
+     "start": 17.09,
+     "end": 17.23
+    },
+    {
+     "word": "saber",
+     "start": 17.23,
+     "end": 17.51
+    },
+    {
+     "word": "escrito",
+     "start": 17.51,
+     "end": 17.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.95,
+   "end": 18.65,
+   "text": "escrito eu já sei",
+   "words": [
+    {
+     "word": "escrito",
+     "start": 17.95,
+     "end": 18.19
+    },
+    {
+     "word": "eu",
+     "start": 18.19,
+     "end": 18.35
+    },
+    {
+     "word": "já",
+     "start": 18.35,
+     "end": 18.45
+    },
+    {
+     "word": "sei",
+     "start": 18.45,
+     "end": 18.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.69,
+   "end": 19.29,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 18.69,
+     "end": 19.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.15,
+   "end": 23.17,
+   "text": "achei o mapa, achei",
+   "words": [
+    {
+     "word": "achei",
+     "start": 22.15,
+     "end": 22.51
+    },
+    {
+     "word": "o",
+     "start": 22.51,
+     "end": 22.65
+    },
+    {
+     "word": "mapa,",
+     "start": 22.65,
+     "end": 22.89
+    },
+    {
+     "word": "achei",
+     "start": 22.99,
+     "end": 23.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.21,
+   "end": 24.38,
+   "text": "o mapa calma",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.21,
+     "end": 23.31
+    },
+    {
+     "word": "mapa",
+     "start": 23.31,
+     "end": 23.57
+    },
+    {
+     "word": "calma",
+     "start": 23.57,
+     "end": 24.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.77,
+   "end": 25.98,
+   "text": "calma brasileirinho",
+   "words": [
+    {
+     "word": "calma",
+     "start": 24.77,
+     "end": 25.09
+    },
+    {
+     "word": "brasileirinho",
+     "start": 25.09,
+     "end": 25.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.02,
+   "end": 27.55,
+   "text": "calma brasileirinho",
+   "words": [
+    {
+     "word": "calma",
+     "start": 26.02,
+     "end": 26.62
+    },
+    {
+     "word": "brasileirinho",
+     "start": 26.62,
+     "end": 27.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.11,
+   "end": 29.39,
+   "text": "mano, nossa nossa",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 28.11,
+     "end": 28.33
+    },
+    {
+     "word": "nossa",
+     "start": 28.49,
+     "end": 28.83
+    },
+    {
+     "word": "nossa",
+     "start": 28.83,
+     "end": 29.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.43,
+   "end": 29.92,
+   "text": "não, aí eu fui",
+   "words": [
+    {
+     "word": "não,",
+     "start": 29.43,
+     "end": 29.47
+    },
+    {
+     "word": "aí",
+     "start": 29.63,
+     "end": 29.77
+    },
+    {
+     "word": "eu",
+     "start": 29.77,
+     "end": 29.87
+    },
+    {
+     "word": "fui",
+     "start": 29.87,
+     "end": 29.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.95,
+   "end": 31.32,
+   "text": "scammado, eu fui",
+   "words": [
+    {
+     "word": "scammado,",
+     "start": 29.95,
+     "end": 30.41
+    },
+    {
+     "word": "eu",
+     "start": 30.78,
+     "end": 31.2
+    },
+    {
+     "word": "fui",
+     "start": 31.2,
+     "end": 31.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.36,
+   "end": 32.24,
+   "text": "muito scammado",
+   "words": [
+    {
+     "word": "muito",
+     "start": 31.36,
+     "end": 31.7
+    },
+    {
+     "word": "scammado",
+     "start": 31.7,
+     "end": 32.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.28,
+   "end": 33.95,
+   "text": "chat, meu Deus eu",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 32.28,
+     "end": 32.5
+    },
+    {
+     "word": "meu",
+     "start": 32.8,
+     "end": 32.94
+    },
+    {
+     "word": "Deus",
+     "start": 32.94,
+     "end": 33.14
+    },
+    {
+     "word": "eu",
+     "start": 33.14,
+     "end": 33.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.04,
+   "end": 35.53,
+   "text": "fui scammado da",
+   "words": [
+    {
+     "word": "fui",
+     "start": 34.04,
+     "end": 34.16
+    },
+    {
+     "word": "scammado",
+     "start": 34.16,
+     "end": 34.82
+    },
+    {
+     "word": "da",
+     "start": 34.82,
+     "end": 35.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.87,
+   "end": 37.91,
+   "text": "forma mais absurda",
+   "words": [
+    {
+     "word": "forma",
+     "start": 36.87,
+     "end": 37.17
+    },
+    {
+     "word": "mais",
+     "start": 37.17,
+     "end": 37.39
+    },
+    {
+     "word": "absurda",
+     "start": 37.39,
+     "end": 37.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.95,
+   "end": 39.31,
+   "text": "que alguém é scammado no mundo",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.95,
+     "end": 38.07
+    },
+    {
+     "word": "alguém",
+     "start": 38.07,
+     "end": 38.25
+    },
+    {
+     "word": "é",
+     "start": 38.25,
+     "end": 38.33
+    },
+    {
+     "word": "scammado",
+     "start": 38.33,
+     "end": 38.83
+    },
+    {
+     "word": "no",
+     "start": 38.83,
+     "end": 39.03
+    },
+    {
+     "word": "mundo",
+     "start": 39.03,
+     "end": 39.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.35,
+   "end": 39.95,
+   "text": "talvez",
+   "words": [
+    {
+     "word": "talvez",
+     "start": 39.35,
+     "end": 39.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.37,
+   "end": 42.97,
+   "text": "tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 42.37,
+     "end": 42.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.93,
+   "end": 44.99,
+   "text": "nossa cara, não tá",
+   "words": [
+    {
+     "word": "nossa",
+     "start": 43.93,
+     "end": 44.45
+    },
+    {
+     "word": "cara,",
+     "start": 44.45,
+     "end": 44.75
+    },
+    {
+     "word": "não",
+     "start": 44.85,
+     "end": 44.93
+    },
+    {
+     "word": "tá",
+     "start": 44.93,
+     "end": 44.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.03,
+   "end": 46.19,
+   "text": "nem perto da onde",
+   "words": [
+    {
+     "word": "nem",
+     "start": 45.03,
+     "end": 45.21
+    },
+    {
+     "word": "perto",
+     "start": 45.21,
+     "end": 45.69
+    },
+    {
+     "word": "da",
+     "start": 45.69,
+     "end": 46.07
+    },
+    {
+     "word": "onde",
+     "start": 46.07,
+     "end": 46.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.23,
+   "end": 46.83,
+   "text": "eu estou",
+   "words": [
+    {
+     "word": "eu",
+     "start": 46.23,
+     "end": 46.33
+    },
+    {
+     "word": "estou",
+     "start": 46.33,
+     "end": 46.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.17,
+   "end": 47.89,
+   "text": "calma, deixa olhar",
+   "words": [
+    {
+     "word": "calma,",
+     "start": 47.17,
+     "end": 47.67
+    },
+    {
+     "word": "deixa",
+     "start": 47.71,
+     "end": 47.77
+    },
+    {
+     "word": "olhar",
+     "start": 47.77,
+     "end": 47.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.93,
+   "end": 48.54,
+   "text": "de novo",
+   "words": [
+    {
+     "word": "de",
+     "start": 47.93,
+     "end": 48.09
+    },
+    {
+     "word": "novo",
+     "start": 48.09,
+     "end": 48.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.31,
+   "end": 53.13,
+   "text": "Meu Deus Eu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 51.31,
+     "end": 51.63
+    },
+    {
+     "word": "Deus",
+     "start": 51.94,
+     "end": 52.26
+    },
+    {
+     "word": "Eu",
+     "start": 52.26,
+     "end": 53.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.41,
+   "end": 54.48,
+   "text": "fui muito scammado",
+   "words": [
+    {
+     "word": "fui",
+     "start": 53.41,
+     "end": 53.59
+    },
+    {
+     "word": "muito",
+     "start": 53.59,
+     "end": 53.89
+    },
+    {
+     "word": "scammado",
+     "start": 53.89,
+     "end": 54.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.52,
+   "end": 55.82,
+   "text": "Mano, nem tem torre",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 54.52,
+     "end": 55.1
+    },
+    {
+     "word": "nem",
+     "start": 55.1,
+     "end": 55.24
+    },
+    {
+     "word": "tem",
+     "start": 55.24,
+     "end": 55.46
+    },
+    {
+     "word": "torre",
+     "start": 55.46,
+     "end": 55.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.86,
+   "end": 56.45,
+   "text": "aí, calma, deixa eu",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 55.86,
+     "end": 55.96
+    },
+    {
+     "word": "calma,",
+     "start": 56.02,
+     "end": 56.26
+    },
+    {
+     "word": "deixa",
+     "start": 56.28,
+     "end": 56.4
+    },
+    {
+     "word": "eu",
+     "start": 56.4,
+     "end": 56.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.46,
+   "end": 57.06,
+   "text": "olhar",
+   "words": [
+    {
+     "word": "olhar",
+     "start": 56.46,
+     "end": 57.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.97,
+   "end": 61.22,
+   "text": "Mano, é aqui?",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 59.97,
+     "end": 60.29
+    },
+    {
+     "word": "é",
+     "start": 60.39,
+     "end": 60.51
+    },
+    {
+     "word": "aqui?",
+     "start": 60.51,
+     "end": 61.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.77,
+   "end": 63.23,
+   "text": "Onde tem torre aí",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 61.77,
+     "end": 62.09
+    },
+    {
+     "word": "tem",
+     "start": 62.09,
+     "end": 62.29
+    },
+    {
+     "word": "torre",
+     "start": 62.29,
+     "end": 62.85
+    },
+    {
+     "word": "aí",
+     "start": 62.85,
+     "end": 63.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.27,
+   "end": 63.87,
+   "text": "cara?",
+   "words": [
+    {
+     "word": "cara?",
+     "start": 63.27,
+     "end": 63.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.09,
+   "end": 65.04,
+   "text": "Calma, eu tô certo?",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 64.09,
+     "end": 64.23
+    },
+    {
+     "word": "eu",
+     "start": 64.23,
+     "end": 64.31
+    },
+    {
+     "word": "tô",
+     "start": 64.31,
+     "end": 64.41
+    },
+    {
+     "word": "certo?",
+     "start": 64.41,
+     "end": 65.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.56,
+   "end": 66.37,
+   "text": "Não, tô errado",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 65.56,
+     "end": 65.66
+    },
+    {
+     "word": "tô",
+     "start": 65.76,
+     "end": 65.82
+    },
+    {
+     "word": "errado",
+     "start": 65.82,
+     "end": 66.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.23,
+   "end": 68.15,
+   "text": "Calma, me perdi",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 67.23,
+     "end": 67.71
+    },
+    {
+     "word": "me",
+     "start": 67.71,
+     "end": 67.81
+    },
+    {
+     "word": "perdi",
+     "start": 67.81,
+     "end": 68.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.19,
+   "end": 68.75,
+   "text": "mano, eu não sei",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 68.19,
+     "end": 68.35
+    },
+    {
+     "word": "eu",
+     "start": 68.37,
+     "end": 68.49
+    },
+    {
+     "word": "não",
+     "start": 68.49,
+     "end": 68.57
+    },
+    {
+     "word": "sei",
+     "start": 68.57,
+     "end": 68.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.79,
+   "end": 69.25,
+   "text": "mano, nem olhando",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 68.79,
+     "end": 68.89
+    },
+    {
+     "word": "nem",
+     "start": 68.99,
+     "end": 69.05
+    },
+    {
+     "word": "olhando",
+     "start": 69.05,
+     "end": 69.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.29,
+   "end": 69.93,
+   "text": "no mapa eu consigo",
+   "words": [
+    {
+     "word": "no",
+     "start": 69.29,
+     "end": 69.41
+    },
+    {
+     "word": "mapa",
+     "start": 69.41,
+     "end": 69.55
+    },
+    {
+     "word": "eu",
+     "start": 69.55,
+     "end": 69.67
+    },
+    {
+     "word": "consigo",
+     "start": 69.67,
+     "end": 69.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.97,
+   "end": 70.66,
+   "text": "Só um minuto",
+   "words": [
+    {
+     "word": "Só",
+     "start": 69.97,
+     "end": 70.13
+    },
+    {
+     "word": "um",
+     "start": 70.13,
+     "end": 70.23
+    },
+    {
+     "word": "minuto",
+     "start": 70.23,
+     "end": 70.66
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
