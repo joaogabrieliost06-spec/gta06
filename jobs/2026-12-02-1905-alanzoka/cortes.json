@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, meditação, Canyon Manifest, trilho, rodovia, helicóptero, gaivota, morango, Cal, cadeira de praia, filho ausente, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:15", "fim": "0:02:42", "titulo": "A LIVE TÁ DROPANDO HOJE"},
+  {"id": "02", "inicio": "0:03:38", "fim": "0:04:30", "titulo": "ELE É UM FILHO AUSENTE"},
+  {"id": "03", "inicio": "0:07:30", "fim": "0:08:12", "titulo": "ATROPELEI UMA GAIVOTA"},
+  {"id": "04", "inicio": "0:10:45", "fim": "0:11:32", "titulo": "A CADEIRA DE PRAIA DO CAL"},
+  {"id": "05", "inicio": "0:12:36", "fim": "0:13:30", "titulo": "O MORANGO DO JOGO"}
+ ]
+}
