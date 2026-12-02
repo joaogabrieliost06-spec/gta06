@@ -1,0 +1,561 @@
+{
+ "segments": [
+  {
+   "start": 3.19,
+   "end": 4.17,
+   "text": "Deixar, eu mato essa",
+   "words": [
+    {
+     "word": "Deixar,",
+     "start": 3.19,
+     "end": 3.51
+    },
+    {
+     "word": "eu",
+     "start": 3.65,
+     "end": 3.81
+    },
+    {
+     "word": "mato",
+     "start": 3.81,
+     "end": 4.11
+    },
+    {
+     "word": "essa",
+     "start": 4.11,
+     "end": 4.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.21,
+   "end": 4.88,
+   "text": "bola aí",
+   "words": [
+    {
+     "word": "bola",
+     "start": 4.21,
+     "end": 4.43
+    },
+    {
+     "word": "aí",
+     "start": 4.43,
+     "end": 4.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.37,
+   "end": 8.63,
+   "text": "Encaçapa a bola 8",
+   "words": [
+    {
+     "word": "Encaçapa",
+     "start": 7.37,
+     "end": 8.09
+    },
+    {
+     "word": "a",
+     "start": 8.09,
+     "end": 8.15
+    },
+    {
+     "word": "bola",
+     "start": 8.15,
+     "end": 8.35
+    },
+    {
+     "word": "8",
+     "start": 8.35,
+     "end": 8.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.67,
+   "end": 10.32,
+   "text": "tranquilidade máxima",
+   "words": [
+    {
+     "word": "tranquilidade",
+     "start": 8.67,
+     "end": 9.37
+    },
+    {
+     "word": "máxima",
+     "start": 9.37,
+     "end": 10.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.97,
+   "end": 13.82,
+   "text": "Não, calma",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 12.97,
+     "end": 13.21
+    },
+    {
+     "word": "calma",
+     "start": 13.29,
+     "end": 13.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.02,
+   "end": 17.67,
+   "text": "Vai ser difícil",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 16.02,
+     "end": 16.6
+    },
+    {
+     "word": "ser",
+     "start": 16.91,
+     "end": 17.39
+    },
+    {
+     "word": "difícil",
+     "start": 17.39,
+     "end": 17.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.71,
+   "end": 18.55,
+   "text": "encaçapar a bola 8",
+   "words": [
+    {
+     "word": "encaçapar",
+     "start": 17.71,
+     "end": 18.13
+    },
+    {
+     "word": "a",
+     "start": 18.13,
+     "end": 18.27
+    },
+    {
+     "word": "bola",
+     "start": 18.27,
+     "end": 18.37
+    },
+    {
+     "word": "8",
+     "start": 18.37,
+     "end": 18.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.59,
+   "end": 19.15,
+   "text": "agora que eu paro",
+   "words": [
+    {
+     "word": "agora",
+     "start": 18.59,
+     "end": 18.79
+    },
+    {
+     "word": "que",
+     "start": 18.79,
+     "end": 18.97
+    },
+    {
+     "word": "eu",
+     "start": 18.97,
+     "end": 19.02
+    },
+    {
+     "word": "paro",
+     "start": 19.02,
+     "end": 19.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.19,
+   "end": 19.88,
+   "text": "pra pensar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 19.19,
+     "end": 19.27
+    },
+    {
+     "word": "pensar",
+     "start": 19.27,
+     "end": 19.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.94,
+   "end": 31.29,
+   "text": "Calma, cara Tô",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 29.94,
+     "end": 30.36
+    },
+    {
+     "word": "cara",
+     "start": 30.48,
+     "end": 30.66
+    },
+    {
+     "word": "Tô",
+     "start": 30.66,
+     "end": 31.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.15,
+   "end": 33.34,
+   "text": "pensando o",
+   "words": [
+    {
+     "word": "pensando",
+     "start": 32.15,
+     "end": 32.61
+    },
+    {
+     "word": "o",
+     "start": 32.61,
+     "end": 33.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.94,
+   "end": 34.46,
+   "text": "que eu vou fazer",
+   "words": [
+    {
+     "word": "que",
+     "start": 33.94,
+     "end": 33.96
+    },
+    {
+     "word": "eu",
+     "start": 33.96,
+     "end": 34.02
+    },
+    {
+     "word": "vou",
+     "start": 34.02,
+     "end": 34.1
+    },
+    {
+     "word": "fazer",
+     "start": 34.1,
+     "end": 34.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.5,
+   "end": 35.71,
+   "text": "Tá, tá, tá",
+   "words": [
+    {
+     "word": "Tá,",
+     "start": 34.5,
+     "end": 34.94
+    },
+    {
+     "word": "tá,",
+     "start": 35.06,
+     "end": 35.12
+    },
+    {
+     "word": "tá",
+     "start": 35.3,
+     "end": 35.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.86,
+   "end": 39.42,
+   "text": "Peguei, se liga",
+   "words": [
+    {
+     "word": "Peguei,",
+     "start": 37.86,
+     "end": 38.38
+    },
+    {
+     "word": "se",
+     "start": 38.67,
+     "end": 39.01
+    },
+    {
+     "word": "liga",
+     "start": 39.01,
+     "end": 39.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.41,
+   "end": 51.08,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 50.41,
+     "end": 51.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.85,
+   "end": 53.57,
+   "text": "não era uma tacada",
+   "words": [
+    {
+     "word": "não",
+     "start": 52.85,
+     "end": 52.99
+    },
+    {
+     "word": "era",
+     "start": 52.99,
+     "end": 53.15
+    },
+    {
+     "word": "uma",
+     "start": 53.15,
+     "end": 53.29
+    },
+    {
+     "word": "tacada",
+     "start": 53.29,
+     "end": 53.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.61,
+   "end": 54.32,
+   "text": "fácil",
+   "words": [
+    {
+     "word": "fácil",
+     "start": 53.61,
+     "end": 54.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.71,
+   "end": 68.59,
+   "text": "Não era uma tacada",
+   "words": [
+    {
+     "word": "Não",
+     "start": 67.71,
+     "end": 68.03
+    },
+    {
+     "word": "era",
+     "start": 68.03,
+     "end": 68.19
+    },
+    {
+     "word": "uma",
+     "start": 68.19,
+     "end": 68.31
+    },
+    {
+     "word": "tacada",
+     "start": 68.31,
+     "end": 68.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.63,
+   "end": 69.65,
+   "text": "fácil Ele explicou",
+   "words": [
+    {
+     "word": "fácil",
+     "start": 68.63,
+     "end": 69.01
+    },
+    {
+     "word": "Ele",
+     "start": 69.01,
+     "end": 69.23
+    },
+    {
+     "word": "explicou",
+     "start": 69.23,
+     "end": 69.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.69,
+   "end": 70.29,
+   "text": "ele falou pra bater",
+   "words": [
+    {
+     "word": "ele",
+     "start": 69.69,
+     "end": 69.75
+    },
+    {
+     "word": "falou",
+     "start": 69.75,
+     "end": 69.93
+    },
+    {
+     "word": "pra",
+     "start": 69.93,
+     "end": 70.07
+    },
+    {
+     "word": "bater",
+     "start": 70.07,
+     "end": 70.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.33,
+   "end": 71.41,
+   "text": "na lateral Pau, pau",
+   "words": [
+    {
+     "word": "na",
+     "start": 70.33,
+     "end": 70.45
+    },
+    {
+     "word": "lateral",
+     "start": 70.45,
+     "end": 70.85
+    },
+    {
+     "word": "Pau,",
+     "start": 70.85,
+     "end": 71.15
+    },
+    {
+     "word": "pau",
+     "start": 71.23,
+     "end": 71.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.45,
+   "end": 72.74,
+   "text": "pau, ué Foi",
+   "words": [
+    {
+     "word": "pau,",
+     "start": 71.45,
+     "end": 71.65
+    },
+    {
+     "word": "ué",
+     "start": 71.65,
+     "end": 72.11
+    },
+    {
+     "word": "Foi",
+     "start": 72.42,
+     "end": 72.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.78,
+   "end": 73.24,
+   "text": "o que eu fiz",
+   "words": [
+    {
+     "word": "o",
+     "start": 72.78,
+     "end": 72.82
+    },
+    {
+     "word": "que",
+     "start": 72.82,
+     "end": 72.88
+    },
+    {
+     "word": "eu",
+     "start": 72.88,
+     "end": 72.96
+    },
+    {
+     "word": "fiz",
+     "start": 72.96,
+     "end": 73.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.28,
+   "end": 74.03,
+   "text": "bati na lateral",
+   "words": [
+    {
+     "word": "bati",
+     "start": 73.28,
+     "end": 73.4
+    },
+    {
+     "word": "na",
+     "start": 73.4,
+     "end": 73.5
+    },
+    {
+     "word": "lateral",
+     "start": 73.5,
+     "end": 74.03
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
