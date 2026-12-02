@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Lucia, Jason, meditação, Canyon, trilho, rodovia, helicóptero, avião, guarda florestal, diário, torre, Moro, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:07", "fim": "0:03:35", "titulo": "DESISTI E ACHEI A MEDITAÇÃO"},
+  {"id": "02", "inicio": "0:05:00", "fim": "0:06:15", "titulo": "O JASON NÃO SABE MEDITAR"},
+  {"id": "03", "inicio": "0:13:40", "fim": "0:14:40", "titulo": "SÓ CABE UM NESSE AVIÃO"},
+  {"id": "04", "inicio": "0:17:14", "fim": "0:18:40", "titulo": "O DIÁRIO DO GUARDA FLORESTAL"}
+ ]
+}
