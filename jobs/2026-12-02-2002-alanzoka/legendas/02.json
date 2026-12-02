@@ -1,0 +1,433 @@
+{
+ "segments": [
+  {
+   "start": 1.26,
+   "end": 2.4,
+   "text": "Meu avião tá aqui",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 1.26,
+     "end": 1.78
+    },
+    {
+     "word": "avião",
+     "start": 1.78,
+     "end": 2.14
+    },
+    {
+     "word": "tá",
+     "start": 2.14,
+     "end": 2.26
+    },
+    {
+     "word": "aqui",
+     "start": 2.26,
+     "end": 2.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.44,
+   "end": 3.69,
+   "text": "ainda Nossa",
+   "words": [
+    {
+     "word": "ainda",
+     "start": 2.44,
+     "end": 2.76
+    },
+    {
+     "word": "Nossa",
+     "start": 2.76,
+     "end": 3.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.91,
+   "end": 5.81,
+   "text": "chat, que zica",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 4.91,
+     "end": 5.13
+    },
+    {
+     "word": "que",
+     "start": 5.27,
+     "end": 5.39
+    },
+    {
+     "word": "zica",
+     "start": 5.39,
+     "end": 5.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.85,
+   "end": 6.77,
+   "text": "que nós tem, cara",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.85,
+     "end": 5.99
+    },
+    {
+     "word": "nós",
+     "start": 5.99,
+     "end": 6.19
+    },
+    {
+     "word": "tem,",
+     "start": 6.19,
+     "end": 6.45
+    },
+    {
+     "word": "cara",
+     "start": 6.59,
+     "end": 6.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.81,
+   "end": 7.75,
+   "text": "Que zica que",
+   "words": [
+    {
+     "word": "Que",
+     "start": 6.81,
+     "end": 7.11
+    },
+    {
+     "word": "zica",
+     "start": 7.11,
+     "end": 7.65
+    },
+    {
+     "word": "que",
+     "start": 7.65,
+     "end": 7.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.79,
+   "end": 9.52,
+   "text": "nós tem, mano Tá",
+   "words": [
+    {
+     "word": "nós",
+     "start": 7.79,
+     "end": 7.95
+    },
+    {
+     "word": "tem,",
+     "start": 7.95,
+     "end": 8.21
+    },
+    {
+     "word": "mano",
+     "start": 8.27,
+     "end": 8.63
+    },
+    {
+     "word": "Tá",
+     "start": 8.63,
+     "end": 9.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.35,
+   "end": 12.77,
+   "text": "pô, dá uma tempestade aqui",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 11.35,
+     "end": 11.49
+    },
+    {
+     "word": "dá",
+     "start": 11.53,
+     "end": 11.58
+    },
+    {
+     "word": "uma",
+     "start": 11.58,
+     "end": 11.67
+    },
+    {
+     "word": "tempestade",
+     "start": 11.67,
+     "end": 12.61
+    },
+    {
+     "word": "aqui",
+     "start": 12.61,
+     "end": 12.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.81,
+   "end": 14.12,
+   "text": "em cima, velho",
+   "words": [
+    {
+     "word": "em",
+     "start": 12.81,
+     "end": 12.97
+    },
+    {
+     "word": "cima,",
+     "start": 12.97,
+     "end": 13.25
+    },
+    {
+     "word": "velho",
+     "start": 13.33,
+     "end": 14.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.85,
+   "end": 17.48,
+   "text": "Meu Deus Como",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 15.85,
+     "end": 16.13
+    },
+    {
+     "word": "Deus",
+     "start": 16.13,
+     "end": 16.53
+    },
+    {
+     "word": "Como",
+     "start": 16.53,
+     "end": 17.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.04,
+   "end": 19.68,
+   "text": "que eu vou enxergar",
+   "words": [
+    {
+     "word": "que",
+     "start": 19.04,
+     "end": 19.2
+    },
+    {
+     "word": "eu",
+     "start": 19.2,
+     "end": 19.25
+    },
+    {
+     "word": "vou",
+     "start": 19.25,
+     "end": 19.34
+    },
+    {
+     "word": "enxergar",
+     "start": 19.34,
+     "end": 19.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.72,
+   "end": 20.71,
+   "text": "alguma coisa?",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 19.72,
+     "end": 19.94
+    },
+    {
+     "word": "coisa?",
+     "start": 19.94,
+     "end": 20.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.97,
+   "end": 34.08,
+   "text": "Tá, aqui melhorou",
+   "words": [
+    {
+     "word": "Tá,",
+     "start": 32.97,
+     "end": 33.11
+    },
+    {
+     "word": "aqui",
+     "start": 33.23,
+     "end": 33.28
+    },
+    {
+     "word": "melhorou",
+     "start": 33.28,
+     "end": 34.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.44,
+   "end": 37.42,
+   "text": "Aqui definitivamente",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 36.44,
+     "end": 36.9
+    },
+    {
+     "word": "definitivamente",
+     "start": 36.9,
+     "end": 37.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.46,
+   "end": 38.81,
+   "text": "não é uma torre",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.46,
+     "end": 37.64
+    },
+    {
+     "word": "é",
+     "start": 37.64,
+     "end": 37.74
+    },
+    {
+     "word": "uma",
+     "start": 37.74,
+     "end": 37.88
+    },
+    {
+     "word": "torre",
+     "start": 37.88,
+     "end": 38.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.11,
+   "end": 54.76,
+   "text": "Oxi",
+   "words": [
+    {
+     "word": "Oxi",
+     "start": 54.11,
+     "end": 54.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.09,
+   "end": 58.87,
+   "text": "Que isso, mano?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 58.09,
+     "end": 58.37
+    },
+    {
+     "word": "isso,",
+     "start": 58.37,
+     "end": 58.69
+    },
+    {
+     "word": "mano?",
+     "start": 58.79,
+     "end": 58.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.91,
+   "end": 59.49,
+   "text": "Tem uma van muito",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 58.91,
+     "end": 58.99
+    },
+    {
+     "word": "uma",
+     "start": 58.99,
+     "end": 59.11
+    },
+    {
+     "word": "van",
+     "start": 59.11,
+     "end": 59.27
+    },
+    {
+     "word": "muito",
+     "start": 59.27,
+     "end": 59.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.53,
+   "end": 60.82,
+   "text": "louca aqui flutuando",
+   "words": [
+    {
+     "word": "louca",
+     "start": 59.53,
+     "end": 59.85
+    },
+    {
+     "word": "aqui",
+     "start": 59.85,
+     "end": 59.99
+    },
+    {
+     "word": "flutuando",
+     "start": 59.99,
+     "end": 60.82
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
