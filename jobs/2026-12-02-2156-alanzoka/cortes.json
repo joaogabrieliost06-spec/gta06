@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, GTA 6, Jason, Lucia, delegacia, câmera cinematográfica, piloto automático, Mendes, cachorro, PC, não letal, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:03:15", "fim": "0:04:45", "titulo": "EU SÓ QUERIA DEIXAR MAIS CLÍMAX"},
+  {"id": "02", "inicio": "0:09:40", "fim": "0:11:00", "titulo": "A CULPA NÃO É MINHA"},
+  {"id": "03", "inicio": "0:11:40", "fim": "0:12:35", "titulo": "NO PC VAI SER MUITO MELHOR"},
+  {"id": "04", "inicio": "0:14:15", "fim": "0:15:40", "titulo": "FIQUEI COM DÓ DO CACHORRO"},
+  {"id": "05", "inicio": "0:15:45", "fim": "0:16:50", "titulo": "ESSE CACHORRO SABE ONDE EU TÔ"}
+ ]
+}
