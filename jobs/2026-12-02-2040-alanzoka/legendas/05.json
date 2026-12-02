@@ -1,0 +1,497 @@
+{
+ "segments": [
+  {
+   "start": 2.59,
+   "end": 3.39,
+   "text": "Caralho, o Uberzão",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 2.59,
+     "end": 2.95
+    },
+    {
+     "word": "o",
+     "start": 3.03,
+     "end": 3.09
+    },
+    {
+     "word": "Uberzão",
+     "start": 3.09,
+     "end": 3.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.43,
+   "end": 4.31,
+   "text": "dropou nós aqui",
+   "words": [
+    {
+     "word": "dropou",
+     "start": 3.43,
+     "end": 3.73
+    },
+    {
+     "word": "nós",
+     "start": 3.73,
+     "end": 3.91
+    },
+    {
+     "word": "aqui",
+     "start": 3.91,
+     "end": 4.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.35,
+   "end": 5.28,
+   "text": "velho, que maravilha",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 4.35,
+     "end": 4.45
+    },
+    {
+     "word": "que",
+     "start": 4.49,
+     "end": 4.57
+    },
+    {
+     "word": "maravilha",
+     "start": 4.57,
+     "end": 5.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.72,
+   "end": 12.5,
+   "text": "meditar, é",
+   "words": [
+    {
+     "word": "meditar,",
+     "start": 10.72,
+     "end": 11.78
+    },
+    {
+     "word": "é",
+     "start": 12.22,
+     "end": 12.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.54,
+   "end": 13.69,
+   "text": "em conjunto mesmo",
+   "words": [
+    {
+     "word": "em",
+     "start": 12.54,
+     "end": 12.64
+    },
+    {
+     "word": "conjunto",
+     "start": 12.64,
+     "end": 12.98
+    },
+    {
+     "word": "mesmo",
+     "start": 12.98,
+     "end": 13.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.11,
+   "end": 19.73,
+   "text": "Mano, esse Uber",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 19.11,
+     "end": 19.47
+    },
+    {
+     "word": "esse",
+     "start": 19.53,
+     "end": 19.61
+    },
+    {
+     "word": "Uber",
+     "start": 19.61,
+     "end": 19.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.77,
+   "end": 20.56,
+   "text": "tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 19.77,
+     "end": 20.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.97,
+   "end": 22.95,
+   "text": "Ah, mano, não era em conjunto porra",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 21.97,
+     "end": 22.13
+    },
+    {
+     "word": "mano,",
+     "start": 22.17,
+     "end": 22.22
+    },
+    {
+     "word": "não",
+     "start": 22.25,
+     "end": 22.3
+    },
+    {
+     "word": "era",
+     "start": 22.3,
+     "end": 22.37
+    },
+    {
+     "word": "em",
+     "start": 22.37,
+     "end": 22.47
+    },
+    {
+     "word": "conjunto",
+     "start": 22.47,
+     "end": 22.73
+    },
+    {
+     "word": "porra",
+     "start": 22.73,
+     "end": 22.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.99,
+   "end": 24.04,
+   "text": "nenhuma, é?",
+   "words": [
+    {
+     "word": "nenhuma,",
+     "start": 22.99,
+     "end": 23.21
+    },
+    {
+     "word": "é?",
+     "start": 23.21,
+     "end": 24.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.47,
+   "end": 31.13,
+   "text": "Mano, eu não duvido",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 30.47,
+     "end": 30.75
+    },
+    {
+     "word": "eu",
+     "start": 30.77,
+     "end": 30.87
+    },
+    {
+     "word": "não",
+     "start": 30.87,
+     "end": 30.92
+    },
+    {
+     "word": "duvido",
+     "start": 30.92,
+     "end": 31.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.17,
+   "end": 32.09,
+   "text": "o Uber me atropelar",
+   "words": [
+    {
+     "word": "o",
+     "start": 31.17,
+     "end": 31.39
+    },
+    {
+     "word": "Uber",
+     "start": 31.39,
+     "end": 31.59
+    },
+    {
+     "word": "me",
+     "start": 31.59,
+     "end": 31.69
+    },
+    {
+     "word": "atropelar",
+     "start": 31.69,
+     "end": 32.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.13,
+   "end": 32.89,
+   "text": "enquanto eu medito",
+   "words": [
+    {
+     "word": "enquanto",
+     "start": 32.13,
+     "end": 32.29
+    },
+    {
+     "word": "eu",
+     "start": 32.29,
+     "end": 32.47
+    },
+    {
+     "word": "medito",
+     "start": 32.47,
+     "end": 32.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.93,
+   "end": 33.53,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 32.93,
+     "end": 33.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.03,
+   "end": 34.56,
+   "text": "Do jeito que eu",
+   "words": [
+    {
+     "word": "Do",
+     "start": 34.03,
+     "end": 34.21
+    },
+    {
+     "word": "jeito",
+     "start": 34.21,
+     "end": 34.39
+    },
+    {
+     "word": "que",
+     "start": 34.39,
+     "end": 34.51
+    },
+    {
+     "word": "eu",
+     "start": 34.51,
+     "end": 34.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.55,
+   "end": 35.4,
+   "text": "tenho sorte",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 34.55,
+     "end": 34.67
+    },
+    {
+     "word": "sorte",
+     "start": 34.67,
+     "end": 35.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.18,
+   "end": 37.96,
+   "text": "acabou o Uber",
+   "words": [
+    {
+     "word": "acabou",
+     "start": 37.18,
+     "end": 37.56
+    },
+    {
+     "word": "o",
+     "start": 37.56,
+     "end": 37.82
+    },
+    {
+     "word": "Uber",
+     "start": 37.82,
+     "end": 37.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.0,
+   "end": 39.33,
+   "text": "acabou o dono",
+   "words": [
+    {
+     "word": "acabou",
+     "start": 38.0,
+     "end": 38.4
+    },
+    {
+     "word": "o",
+     "start": 38.4,
+     "end": 38.58
+    },
+    {
+     "word": "dono",
+     "start": 38.58,
+     "end": 39.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.07,
+   "end": 57.67,
+   "text": "Por",
+   "words": [
+    {
+     "word": "Por",
+     "start": 57.07,
+     "end": 57.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.02,
+   "end": 60.94,
+   "text": "que eu precisava estar com os dois",
+   "words": [
+    {
+     "word": "que",
+     "start": 60.02,
+     "end": 60.08
+    },
+    {
+     "word": "eu",
+     "start": 60.08,
+     "end": 60.2
+    },
+    {
+     "word": "precisava",
+     "start": 60.2,
+     "end": 60.44
+    },
+    {
+     "word": "estar",
+     "start": 60.44,
+     "end": 60.56
+    },
+    {
+     "word": "com",
+     "start": 60.56,
+     "end": 60.68
+    },
+    {
+     "word": "os",
+     "start": 60.68,
+     "end": 60.82
+    },
+    {
+     "word": "dois",
+     "start": 60.82,
+     "end": 60.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.98,
+   "end": 61.43,
+   "text": "aqui, se não",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 60.98,
+     "end": 61.2
+    },
+    {
+     "word": "se",
+     "start": 61.3,
+     "end": 61.38
+    },
+    {
+     "word": "não",
+     "start": 61.38,
+     "end": 61.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.46,
+   "end": 62.33,
+   "text": "é em conjunto?",
+   "words": [
+    {
+     "word": "é",
+     "start": 61.46,
+     "end": 61.54
+    },
+    {
+     "word": "em",
+     "start": 61.54,
+     "end": 61.6
+    },
+    {
+     "word": "conjunto?",
+     "start": 61.6,
+     "end": 62.33
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

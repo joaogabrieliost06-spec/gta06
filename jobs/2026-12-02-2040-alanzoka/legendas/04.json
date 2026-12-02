@@ -1,0 +1,824 @@
+{
+ "segments": [
+  {
+   "start": 11.63,
+   "end": 12.33,
+   "text": "Eu vou dar load",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 11.63,
+     "end": 11.89
+    },
+    {
+     "word": "vou",
+     "start": 11.89,
+     "end": 11.97
+    },
+    {
+     "word": "dar",
+     "start": 11.97,
+     "end": 12.07
+    },
+    {
+     "word": "load",
+     "start": 12.07,
+     "end": 12.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.37,
+   "end": 13.83,
+   "text": "eu vou dar load, eu vou dar load",
+   "words": [
+    {
+     "word": "eu",
+     "start": 12.37,
+     "end": 12.45
+    },
+    {
+     "word": "vou",
+     "start": 12.45,
+     "end": 12.53
+    },
+    {
+     "word": "dar",
+     "start": 12.53,
+     "end": 12.65
+    },
+    {
+     "word": "load,",
+     "start": 12.65,
+     "end": 12.83
+    },
+    {
+     "word": "eu",
+     "start": 12.85,
+     "end": 12.99
+    },
+    {
+     "word": "vou",
+     "start": 12.99,
+     "end": 13.09
+    },
+    {
+     "word": "dar",
+     "start": 13.09,
+     "end": 13.19
+    },
+    {
+     "word": "load",
+     "start": 13.19,
+     "end": 13.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.87,
+   "end": 14.49,
+   "text": "Mano, tá tudo dando",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 13.87,
+     "end": 14.15
+    },
+    {
+     "word": "tá",
+     "start": 14.17,
+     "end": 14.22
+    },
+    {
+     "word": "tudo",
+     "start": 14.22,
+     "end": 14.39
+    },
+    {
+     "word": "dando",
+     "start": 14.39,
+     "end": 14.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.53,
+   "end": 15.71,
+   "text": "errado Tá tudo dando",
+   "words": [
+    {
+     "word": "errado",
+     "start": 14.53,
+     "end": 14.87
+    },
+    {
+     "word": "Tá",
+     "start": 14.87,
+     "end": 15.33
+    },
+    {
+     "word": "tudo",
+     "start": 15.41,
+     "end": 15.59
+    },
+    {
+     "word": "dando",
+     "start": 15.59,
+     "end": 15.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.75,
+   "end": 16.21,
+   "text": "errado, tá tudo",
+   "words": [
+    {
+     "word": "errado,",
+     "start": 15.75,
+     "end": 15.95
+    },
+    {
+     "word": "tá",
+     "start": 15.95,
+     "end": 16.11
+    },
+    {
+     "word": "tudo",
+     "start": 16.11,
+     "end": 16.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.25,
+   "end": 16.81,
+   "text": "dando errado, tá",
+   "words": [
+    {
+     "word": "dando",
+     "start": 16.25,
+     "end": 16.39
+    },
+    {
+     "word": "errado,",
+     "start": 16.39,
+     "end": 16.59
+    },
+    {
+     "word": "tá",
+     "start": 16.63,
+     "end": 16.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.85,
+   "end": 17.99,
+   "text": "tudo dando errado Pelo amor de Deus",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 16.85,
+     "end": 16.99
+    },
+    {
+     "word": "dando",
+     "start": 16.99,
+     "end": 17.13
+    },
+    {
+     "word": "errado",
+     "start": 17.13,
+     "end": 17.31
+    },
+    {
+     "word": "Pelo",
+     "start": 17.31,
+     "end": 17.57
+    },
+    {
+     "word": "amor",
+     "start": 17.57,
+     "end": 17.69
+    },
+    {
+     "word": "de",
+     "start": 17.69,
+     "end": 17.79
+    },
+    {
+     "word": "Deus",
+     "start": 17.79,
+     "end": 17.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.03,
+   "end": 19.03,
+   "text": "pelo amor de Deus",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 18.03,
+     "end": 18.45
+    },
+    {
+     "word": "amor",
+     "start": 18.67,
+     "end": 18.83
+    },
+    {
+     "word": "de",
+     "start": 18.83,
+     "end": 18.91
+    },
+    {
+     "word": "Deus",
+     "start": 18.91,
+     "end": 19.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.07,
+   "end": 19.81,
+   "text": "tá tudo dando errado",
+   "words": [
+    {
+     "word": "tá",
+     "start": 19.07,
+     "end": 19.17
+    },
+    {
+     "word": "tudo",
+     "start": 19.17,
+     "end": 19.39
+    },
+    {
+     "word": "dando",
+     "start": 19.39,
+     "end": 19.55
+    },
+    {
+     "word": "errado",
+     "start": 19.55,
+     "end": 19.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.85,
+   "end": 20.46,
+   "text": "Mano, o que eu",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 19.85,
+     "end": 20.19
+    },
+    {
+     "word": "o",
+     "start": 20.27,
+     "end": 20.33
+    },
+    {
+     "word": "que",
+     "start": 20.33,
+     "end": 20.41
+    },
+    {
+     "word": "eu",
+     "start": 20.41,
+     "end": 20.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.47,
+   "end": 21.13,
+   "text": "fiz pra merecer?",
+   "words": [
+    {
+     "word": "fiz",
+     "start": 20.47,
+     "end": 20.63
+    },
+    {
+     "word": "pra",
+     "start": 20.63,
+     "end": 20.75
+    },
+    {
+     "word": "merecer?",
+     "start": 20.75,
+     "end": 21.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.17,
+   "end": 21.99,
+   "text": "Calma, cadê o load?",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 21.17,
+     "end": 21.43
+    },
+    {
+     "word": "cadê",
+     "start": 21.51,
+     "end": 21.71
+    },
+    {
+     "word": "o",
+     "start": 21.71,
+     "end": 21.76
+    },
+    {
+     "word": "load?",
+     "start": 21.76,
+     "end": 21.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.03,
+   "end": 23.14,
+   "text": "Que hora salvou meu jogo?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 22.03,
+     "end": 22.09
+    },
+    {
+     "word": "hora",
+     "start": 22.09,
+     "end": 22.23
+    },
+    {
+     "word": "salvou",
+     "start": 22.23,
+     "end": 22.51
+    },
+    {
+     "word": "meu",
+     "start": 22.51,
+     "end": 22.61
+    },
+    {
+     "word": "jogo?",
+     "start": 22.61,
+     "end": 23.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.0,
+   "end": 24.6,
+   "text": "5h46",
+   "words": [
+    {
+     "word": "5h46",
+     "start": 24.0,
+     "end": 24.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.87,
+   "end": 28.66,
+   "text": "5h46, faz 1 minuto",
+   "words": [
+    {
+     "word": "5h46,",
+     "start": 26.87,
+     "end": 27.19
+    },
+    {
+     "word": "faz",
+     "start": 27.41,
+     "end": 27.65
+    },
+    {
+     "word": "1",
+     "start": 27.65,
+     "end": 27.87
+    },
+    {
+     "word": "minuto",
+     "start": 27.87,
+     "end": 28.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.58,
+   "end": 30.12,
+   "text": "Será que foi quando",
+   "words": [
+    {
+     "word": "Será",
+     "start": 29.58,
+     "end": 29.78
+    },
+    {
+     "word": "que",
+     "start": 29.78,
+     "end": 29.86
+    },
+    {
+     "word": "foi",
+     "start": 29.86,
+     "end": 29.98
+    },
+    {
+     "word": "quando",
+     "start": 29.98,
+     "end": 30.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.16,
+   "end": 30.8,
+   "text": "eu assassinei ela",
+   "words": [
+    {
+     "word": "eu",
+     "start": 30.16,
+     "end": 30.24
+    },
+    {
+     "word": "assassinei",
+     "start": 30.24,
+     "end": 30.66
+    },
+    {
+     "word": "ela",
+     "start": 30.66,
+     "end": 30.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.84,
+   "end": 31.87,
+   "text": "Que ficou assim?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 30.84,
+     "end": 30.96
+    },
+    {
+     "word": "ficou",
+     "start": 30.96,
+     "end": 31.26
+    },
+    {
+     "word": "assim?",
+     "start": 31.26,
+     "end": 31.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.19,
+   "end": 34.13,
+   "text": "Não, pessoal do YouTube Vou até",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 33.19,
+     "end": 33.33
+    },
+    {
+     "word": "pessoal",
+     "start": 33.39,
+     "end": 33.57
+    },
+    {
+     "word": "do",
+     "start": 33.57,
+     "end": 33.71
+    },
+    {
+     "word": "YouTube",
+     "start": 33.71,
+     "end": 33.89
+    },
+    {
+     "word": "Vou",
+     "start": 33.89,
+     "end": 34.05
+    },
+    {
+     "word": "até",
+     "start": 34.05,
+     "end": 34.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.17,
+   "end": 34.77,
+   "text": "ter que cortar esse",
+   "words": [
+    {
+     "word": "ter",
+     "start": 34.17,
+     "end": 34.33
+    },
+    {
+     "word": "que",
+     "start": 34.33,
+     "end": 34.41
+    },
+    {
+     "word": "cortar",
+     "start": 34.41,
+     "end": 34.61
+    },
+    {
+     "word": "esse",
+     "start": 34.61,
+     "end": 34.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.81,
+   "end": 35.41,
+   "text": "vídeo, eu acho, mano",
+   "words": [
+    {
+     "word": "vídeo,",
+     "start": 34.81,
+     "end": 35.05
+    },
+    {
+     "word": "eu",
+     "start": 35.09,
+     "end": 35.17
+    },
+    {
+     "word": "acho,",
+     "start": 35.17,
+     "end": 35.29
+    },
+    {
+     "word": "mano",
+     "start": 35.31,
+     "end": 35.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.45,
+   "end": 36.12,
+   "text": "Por",
+   "words": [
+    {
+     "word": "Por",
+     "start": 35.45,
+     "end": 36.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.06,
+   "end": 44.32,
+   "text": "que que tinha uma mina no topo",
+   "words": [
+    {
+     "word": "que",
+     "start": 43.06,
+     "end": 43.18
+    },
+    {
+     "word": "que",
+     "start": 43.18,
+     "end": 43.28
+    },
+    {
+     "word": "tinha",
+     "start": 43.28,
+     "end": 43.46
+    },
+    {
+     "word": "uma",
+     "start": 43.46,
+     "end": 43.6
+    },
+    {
+     "word": "mina",
+     "start": 43.6,
+     "end": 43.8
+    },
+    {
+     "word": "no",
+     "start": 43.8,
+     "end": 43.96
+    },
+    {
+     "word": "topo",
+     "start": 43.96,
+     "end": 44.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.36,
+   "end": 45.22,
+   "text": "do Monte Calaga?",
+   "words": [
+    {
+     "word": "do",
+     "start": 44.36,
+     "end": 44.4
+    },
+    {
+     "word": "Monte",
+     "start": 44.4,
+     "end": 44.6
+    },
+    {
+     "word": "Calaga?",
+     "start": 44.76,
+     "end": 45.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.26,
+   "end": 45.86,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 45.26,
+     "end": 45.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.33,
+   "end": 52.93,
+   "text": "que ela tá fazendo",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.33,
+     "end": 52.41
+    },
+    {
+     "word": "ela",
+     "start": 52.41,
+     "end": 52.53
+    },
+    {
+     "word": "tá",
+     "start": 52.53,
+     "end": 52.63
+    },
+    {
+     "word": "fazendo",
+     "start": 52.63,
+     "end": 52.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.97,
+   "end": 53.57,
+   "text": "lá?",
+   "words": [
+    {
+     "word": "lá?",
+     "start": 52.97,
+     "end": 53.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.5,
+   "end": 56.52,
+   "text": "Será que meu jogo salvou Com ela",
+   "words": [
+    {
+     "word": "Será",
+     "start": 55.5,
+     "end": 55.56
+    },
+    {
+     "word": "que",
+     "start": 55.56,
+     "end": 55.62
+    },
+    {
+     "word": "meu",
+     "start": 55.62,
+     "end": 55.74
+    },
+    {
+     "word": "jogo",
+     "start": 55.74,
+     "end": 55.9
+    },
+    {
+     "word": "salvou",
+     "start": 55.9,
+     "end": 56.3
+    },
+    {
+     "word": "Com",
+     "start": 56.3,
+     "end": 56.38
+    },
+    {
+     "word": "ela",
+     "start": 56.38,
+     "end": 56.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.56,
+   "end": 57.99,
+   "text": "atropelando ela?",
+   "words": [
+    {
+     "word": "atropelando",
+     "start": 56.56,
+     "end": 57.5
+    },
+    {
+     "word": "ela?",
+     "start": 57.5,
+     "end": 57.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.55,
+   "end": 68.6,
+   "text": "Calma, eu tô profissional",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 67.55,
+     "end": 67.79
+    },
+    {
+     "word": "eu",
+     "start": 67.85,
+     "end": 67.9
+    },
+    {
+     "word": "tô",
+     "start": 67.9,
+     "end": 67.95
+    },
+    {
+     "word": "profissional",
+     "start": 67.95,
+     "end": 68.6
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
