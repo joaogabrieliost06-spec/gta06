@@ -1,0 +1,639 @@
+{
+ "segments": [
+  {
+   "start": 0.07,
+   "end": 0.63,
+   "text": "que tá escrito ali?",
+   "words": [
+    {
+     "word": "que",
+     "start": 0.07,
+     "end": 0.17
+    },
+    {
+     "word": "tá",
+     "start": 0.17,
+     "end": 0.22
+    },
+    {
+     "word": "escrito",
+     "start": 0.22,
+     "end": 0.41
+    },
+    {
+     "word": "ali?",
+     "start": 0.41,
+     "end": 0.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.67,
+   "end": 1.23,
+   "text": "Vocês viram?",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 0.67,
+     "end": 0.77
+    },
+    {
+     "word": "viram?",
+     "start": 0.77,
+     "end": 1.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.27,
+   "end": 2.26,
+   "text": "Tá escrito alguma",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 1.27,
+     "end": 1.63
+    },
+    {
+     "word": "escrito",
+     "start": 1.94,
+     "end": 2.06
+    },
+    {
+     "word": "alguma",
+     "start": 2.06,
+     "end": 2.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.3,
+   "end": 3.05,
+   "text": "coisa ali?",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 2.3,
+     "end": 2.6
+    },
+    {
+     "word": "ali?",
+     "start": 2.6,
+     "end": 3.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.31,
+   "end": 12.05,
+   "text": "Rope for",
+   "words": [
+    {
+     "word": "Rope",
+     "start": 11.31,
+     "end": 11.67
+    },
+    {
+     "word": "for",
+     "start": 11.67,
+     "end": 12.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.09,
+   "end": 13.17,
+   "text": "Scorpus",
+   "words": [
+    {
+     "word": "Scorpus",
+     "start": 12.09,
+     "end": 13.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.21,
+   "end": 13.88,
+   "text": "Morreu",
+   "words": [
+    {
+     "word": "Morreu",
+     "start": 13.21,
+     "end": 13.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.5,
+   "end": 16.08,
+   "text": "O cara não usava",
+   "words": [
+    {
+     "word": "O",
+     "start": 15.5,
+     "end": 15.62
+    },
+    {
+     "word": "cara",
+     "start": 15.62,
+     "end": 15.74
+    },
+    {
+     "word": "não",
+     "start": 15.74,
+     "end": 15.86
+    },
+    {
+     "word": "usava",
+     "start": 15.86,
+     "end": 16.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.12,
+   "end": 17.2,
+   "text": "corda pra estalar",
+   "words": [
+    {
+     "word": "corda",
+     "start": 16.12,
+     "end": 16.52
+    },
+    {
+     "word": "pra",
+     "start": 16.52,
+     "end": 16.66
+    },
+    {
+     "word": "estalar",
+     "start": 16.66,
+     "end": 17.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.24,
+   "end": 17.94,
+   "text": "Estalar não",
+   "words": [
+    {
+     "word": "Estalar",
+     "start": 17.24,
+     "end": 17.7
+    },
+    {
+     "word": "não",
+     "start": 17.7,
+     "end": 17.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.98,
+   "end": 18.7,
+   "text": "pra escalar, então",
+   "words": [
+    {
+     "word": "pra",
+     "start": 17.98,
+     "end": 18.04
+    },
+    {
+     "word": "escalar,",
+     "start": 18.04,
+     "end": 18.54
+    },
+    {
+     "word": "então",
+     "start": 18.62,
+     "end": 18.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.74,
+   "end": 19.44,
+   "text": "acho que provavelmente",
+   "words": [
+    {
+     "word": "acho",
+     "start": 18.74,
+     "end": 18.88
+    },
+    {
+     "word": "que",
+     "start": 18.88,
+     "end": 18.98
+    },
+    {
+     "word": "provavelmente",
+     "start": 18.98,
+     "end": 19.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.48,
+   "end": 21.12,
+   "text": "ele caiu",
+   "words": [
+    {
+     "word": "ele",
+     "start": 19.48,
+     "end": 19.68
+    },
+    {
+     "word": "caiu",
+     "start": 20.05,
+     "end": 21.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.55,
+   "end": 22.41,
+   "text": "Deu um defunto ali",
+   "words": [
+    {
+     "word": "Deu",
+     "start": 21.55,
+     "end": 21.73
+    },
+    {
+     "word": "um",
+     "start": 21.73,
+     "end": 21.83
+    },
+    {
+     "word": "defunto",
+     "start": 21.83,
+     "end": 22.23
+    },
+    {
+     "word": "ali",
+     "start": 22.23,
+     "end": 22.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.45,
+   "end": 23.05,
+   "text": "eu acho",
+   "words": [
+    {
+     "word": "eu",
+     "start": 22.45,
+     "end": 22.53
+    },
+    {
+     "word": "acho",
+     "start": 22.53,
+     "end": 23.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.93,
+   "end": 43.38,
+   "text": "Mano, eu não",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 42.93,
+     "end": 43.23
+    },
+    {
+     "word": "eu",
+     "start": 43.27,
+     "end": 43.33
+    },
+    {
+     "word": "não",
+     "start": 43.33,
+     "end": 43.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.39,
+   "end": 43.99,
+   "text": "tô vendo nenhuma",
+   "words": [
+    {
+     "word": "tô",
+     "start": 43.39,
+     "end": 43.55
+    },
+    {
+     "word": "vendo",
+     "start": 43.55,
+     "end": 43.79
+    },
+    {
+     "word": "nenhuma",
+     "start": 43.79,
+     "end": 43.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.03,
+   "end": 45.43,
+   "text": "região de meditação",
+   "words": [
+    {
+     "word": "região",
+     "start": 44.03,
+     "end": 44.47
+    },
+    {
+     "word": "de",
+     "start": 44.47,
+     "end": 44.61
+    },
+    {
+     "word": "meditação",
+     "start": 44.61,
+     "end": 45.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.47,
+   "end": 46.07,
+   "text": "cara",
+   "words": [
+    {
+     "word": "cara",
+     "start": 45.47,
+     "end": 46.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.48,
+   "end": 54.04,
+   "text": "Opa!",
+   "words": [
+    {
+     "word": "Opa!",
+     "start": 53.48,
+     "end": 54.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.08,
+   "end": 54.69,
+   "text": "Opa!",
+   "words": [
+    {
+     "word": "Opa!",
+     "start": 54.08,
+     "end": 54.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.1,
+   "end": 57.7,
+   "text": "Yeah!",
+   "words": [
+    {
+     "word": "Yeah!",
+     "start": 57.1,
+     "end": 57.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.09,
+   "end": 63.79,
+   "text": "Falta uma, hein",
+   "words": [
+    {
+     "word": "Falta",
+     "start": 63.09,
+     "end": 63.41
+    },
+    {
+     "word": "uma,",
+     "start": 63.41,
+     "end": 63.65
+    },
+    {
+     "word": "hein",
+     "start": 63.73,
+     "end": 63.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.83,
+   "end": 64.68,
+   "text": "pra gente achar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 63.83,
+     "end": 63.87
+    },
+    {
+     "word": "gente",
+     "start": 63.87,
+     "end": 64.01
+    },
+    {
+     "word": "achar",
+     "start": 64.01,
+     "end": 64.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.86,
+   "end": 77.58,
+   "text": "Ah, na moral, agora eu perdi",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 75.86,
+     "end": 76.04
+    },
+    {
+     "word": "na",
+     "start": 76.46,
+     "end": 76.62
+    },
+    {
+     "word": "moral,",
+     "start": 76.62,
+     "end": 76.94
+    },
+    {
+     "word": "agora",
+     "start": 77.2,
+     "end": 77.3
+    },
+    {
+     "word": "eu",
+     "start": 77.3,
+     "end": 77.4
+    },
+    {
+     "word": "perdi",
+     "start": 77.4,
+     "end": 77.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.62,
+   "end": 78.52,
+   "text": "meu helicóptero, só",
+   "words": [
+    {
+     "word": "meu",
+     "start": 77.62,
+     "end": 77.74
+    },
+    {
+     "word": "helicóptero,",
+     "start": 77.74,
+     "end": 78.38
+    },
+    {
+     "word": "só",
+     "start": 78.44,
+     "end": 78.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.56,
+   "end": 80.03,
+   "text": "de sacanagem, velho",
+   "words": [
+    {
+     "word": "de",
+     "start": 78.56,
+     "end": 78.64
+    },
+    {
+     "word": "sacanagem,",
+     "start": 78.64,
+     "end": 79.32
+    },
+    {
+     "word": "velho",
+     "start": 79.48,
+     "end": 80.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.83,
+   "end": 82.67,
+   "text": "Ah, ele se bateu",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 81.83,
+     "end": 82.05
+    },
+    {
+     "word": "ele",
+     "start": 82.13,
+     "end": 82.19
+    },
+    {
+     "word": "se",
+     "start": 82.19,
+     "end": 82.31
+    },
+    {
+     "word": "bateu",
+     "start": 82.31,
+     "end": 82.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.71,
+   "end": 83.39,
+   "text": "na árvore enquanto",
+   "words": [
+    {
+     "word": "na",
+     "start": 82.71,
+     "end": 82.81
+    },
+    {
+     "word": "árvore",
+     "start": 82.81,
+     "end": 83.21
+    },
+    {
+     "word": "enquanto",
+     "start": 83.21,
+     "end": 83.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.43,
+   "end": 84.76,
+   "text": "eu pousava, mano",
+   "words": [
+    {
+     "word": "eu",
+     "start": 83.43,
+     "end": 83.61
+    },
+    {
+     "word": "pousava,",
+     "start": 83.61,
+     "end": 84.21
+    },
+    {
+     "word": "mano",
+     "start": 84.35,
+     "end": 84.76
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
