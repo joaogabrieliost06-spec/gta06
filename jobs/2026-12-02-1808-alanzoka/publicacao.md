@@ -12,17 +12,17 @@
 - **Hashtags:** #alanzoka #gta6 #gtavi #cortesdelive #shorts
 - **Thumbnail:** servo + texto "INDEPENDENTE"
 
-## 03: Vocês meteram em crack?
-- **Título:** "JASON, LUCIA, VOCÊS METERAM EM CRACK?" 😳 alanzoka no GTA 6
+## 03: Se meteram em encrenca?
+- **Título:** "JASON, LUCIA, SE METERAM EM ENCRENCA?" 😳 alanzoka no GTA 6
 - **Descrição:** Explorando um navio, o Alan acha cocaína pra todo lado. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #gta6 #gtavi #cortesdelive #shorts
-- **Thumbnail:** container + texto "CRACK?"
+- **Thumbnail:** container + texto "ENCRENCA?"
 
-## 04: Bem Jason, cara, é você!
-- **Título:** "TROQUEI PRA LUCIA E O JASON SE ESPATIFOU" 🪂 alanzoka no GTA 6
+## 04: Vem, Jason, cadê você?
+- **Título:** "SEM PARAQUEDAS? TROCA PRA LUCIA" 🪂 alanzoka no GTA 6
 - **Descrição:** Sem paraquedas, o Alan tem uma ideia genial pra descer do navio. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #gta6 #gtavi #cortesdelive #shorts
-- **Thumbnail:** Jason caindo + texto "É VOCÊ!"
+- **Thumbnail:** Jason caindo + texto "CADÊ VOCÊ?"
 
 ## 05: Nosso primeiro animal lendário
 - **Título:** "DESISTI E O ANIMAL LENDÁRIO APARECEU" 🦌✨ alanzoka no GTA 6
