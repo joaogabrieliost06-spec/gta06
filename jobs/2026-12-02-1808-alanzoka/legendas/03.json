@@ -1,0 +1,602 @@
+{
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 2.0,
+   "text": "Achei que era uma escada, mano",
+   "words": [
+    {
+     "word": "Achei",
+     "start": 1.0,
+     "end": 1.18
+    },
+    {
+     "word": "que",
+     "start": 1.18,
+     "end": 1.23
+    },
+    {
+     "word": "era",
+     "start": 1.23,
+     "end": 1.28
+    },
+    {
+     "word": "uma",
+     "start": 1.28,
+     "end": 1.38
+    },
+    {
+     "word": "escada,",
+     "start": 1.38,
+     "end": 1.8
+    },
+    {
+     "word": "mano",
+     "start": 1.88,
+     "end": 2.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.04,
+   "end": 3.25,
+   "text": "Ele é um container",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 2.04,
+     "end": 2.14
+    },
+    {
+     "word": "é",
+     "start": 2.14,
+     "end": 2.28
+    },
+    {
+     "word": "um",
+     "start": 2.28,
+     "end": 2.42
+    },
+    {
+     "word": "container",
+     "start": 2.42,
+     "end": 3.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.03,
+   "end": 4.76,
+   "text": "Todo fodido",
+   "words": [
+    {
+     "word": "Todo",
+     "start": 4.03,
+     "end": 4.17
+    },
+    {
+     "word": "fodido",
+     "start": 4.17,
+     "end": 4.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.51,
+   "end": 8.85,
+   "text": "Legal, Alan. No último",
+   "words": [
+    {
+     "word": "Legal,",
+     "start": 7.51,
+     "end": 7.67
+    },
+    {
+     "word": "Alan.",
+     "start": 7.79,
+     "end": 7.85
+    },
+    {
+     "word": "No",
+     "start": 7.91,
+     "end": 8.01
+    },
+    {
+     "word": "último",
+     "start": 8.01,
+     "end": 8.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.89,
+   "end": 10.24,
+   "text": "Quando você tá zerando o jogo",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 8.89,
+     "end": 8.93
+    },
+    {
+     "word": "você",
+     "start": 8.93,
+     "end": 9.11
+    },
+    {
+     "word": "tá",
+     "start": 9.11,
+     "end": 9.16
+    },
+    {
+     "word": "zerando",
+     "start": 9.16,
+     "end": 9.55
+    },
+    {
+     "word": "o",
+     "start": 9.55,
+     "end": 9.71
+    },
+    {
+     "word": "jogo",
+     "start": 9.71,
+     "end": 10.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.83,
+   "end": 11.51,
+   "text": "você inventa",
+   "words": [
+    {
+     "word": "você",
+     "start": 10.83,
+     "end": 11.19
+    },
+    {
+     "word": "inventa",
+     "start": 11.19,
+     "end": 11.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.55,
+   "end": 12.63,
+   "text": "de explorar essas",
+   "words": [
+    {
+     "word": "de",
+     "start": 11.55,
+     "end": 11.69
+    },
+    {
+     "word": "explorar",
+     "start": 11.69,
+     "end": 12.31
+    },
+    {
+     "word": "essas",
+     "start": 12.31,
+     "end": 12.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.67,
+   "end": 13.45,
+   "text": "merda de lugar",
+   "words": [
+    {
+     "word": "merda",
+     "start": 12.67,
+     "end": 12.97
+    },
+    {
+     "word": "de",
+     "start": 12.97,
+     "end": 13.11
+    },
+    {
+     "word": "lugar",
+     "start": 13.11,
+     "end": 13.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.49,
+   "end": 14.39,
+   "text": "mano. Parabéns, velho",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 13.49,
+     "end": 13.59
+    },
+    {
+     "word": "Parabéns,",
+     "start": 13.81,
+     "end": 14.17
+    },
+    {
+     "word": "velho",
+     "start": 14.21,
+     "end": 14.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.43,
+   "end": 15.03,
+   "text": "Sem",
+   "words": [
+    {
+     "word": "Sem",
+     "start": 14.43,
+     "end": 15.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.76,
+   "end": 17.63,
+   "text": "útil mesmo",
+   "words": [
+    {
+     "word": "útil",
+     "start": 16.76,
+     "end": 17.04
+    },
+    {
+     "word": "mesmo",
+     "start": 17.04,
+     "end": 17.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.22,
+   "end": 22.88,
+   "text": "Nossa, um monte",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 22.22,
+     "end": 22.58
+    },
+    {
+     "word": "um",
+     "start": 22.66,
+     "end": 22.76
+    },
+    {
+     "word": "monte",
+     "start": 22.76,
+     "end": 22.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.92,
+   "end": 24.61,
+   "text": "de bagulho de cocaína, meu",
+   "words": [
+    {
+     "word": "de",
+     "start": 22.92,
+     "end": 23.14
+    },
+    {
+     "word": "bagulho",
+     "start": 23.14,
+     "end": 23.4
+    },
+    {
+     "word": "de",
+     "start": 23.4,
+     "end": 23.52
+    },
+    {
+     "word": "cocaína,",
+     "start": 23.52,
+     "end": 24.14
+    },
+    {
+     "word": "meu",
+     "start": 24.24,
+     "end": 24.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.64,
+   "end": 32.25,
+   "text": "Olha!",
+   "words": [
+    {
+     "word": "Olha!",
+     "start": 31.64,
+     "end": 32.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.92,
+   "end": 37.0,
+   "text": "Caralho... Jason, Lucia, cadê",
+   "words": [
+    {
+     "word": "Caralho...",
+     "start": 35.92,
+     "end": 36.28
+    },
+    {
+     "word": "Jason,",
+     "start": 36.28,
+     "end": 36.46
+    },
+    {
+     "word": "Lucia,",
+     "start": 36.6,
+     "end": 36.84
+    },
+    {
+     "word": "cadê",
+     "start": 36.9,
+     "end": 37.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.04,
+   "end": 37.6,
+   "text": "vocês, caralho?",
+   "words": [
+    {
+     "word": "vocês,",
+     "start": 37.04,
+     "end": 37.3
+    },
+    {
+     "word": "caralho?",
+     "start": 37.42,
+     "end": 37.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.64,
+   "end": 38.99,
+   "text": "Se meteram em encrenca?",
+   "words": [
+    {
+     "word": "Se",
+     "start": 37.64,
+     "end": 37.78
+    },
+    {
+     "word": "meteram",
+     "start": 37.78,
+     "end": 38.12
+    },
+    {
+     "word": "em",
+     "start": 38.12,
+     "end": 38.24
+    },
+    {
+     "word": "encrenca?",
+     "start": 38.24,
+     "end": 38.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.5,
+   "end": 40.64,
+   "text": "Aí, se sim, vocês",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 39.5,
+     "end": 39.82
+    },
+    {
+     "word": "se",
+     "start": 40.0,
+     "end": 40.18
+    },
+    {
+     "word": "sim,",
+     "start": 40.18,
+     "end": 40.42
+    },
+    {
+     "word": "vocês",
+     "start": 40.54,
+     "end": 40.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.68,
+   "end": 42.07,
+   "text": "têm que dar entrevista",
+   "words": [
+    {
+     "word": "têm",
+     "start": 40.68,
+     "end": 40.84
+    },
+    {
+     "word": "que",
+     "start": 40.84,
+     "end": 40.92
+    },
+    {
+     "word": "dar",
+     "start": 40.92,
+     "end": 41.06
+    },
+    {
+     "word": "entrevista",
+     "start": 41.06,
+     "end": 42.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.73,
+   "end": 43.41,
+   "text": "Nossa, tem muito",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 42.73,
+     "end": 42.87
+    },
+    {
+     "word": "tem",
+     "start": 42.93,
+     "end": 43.07
+    },
+    {
+     "word": "muito",
+     "start": 43.07,
+     "end": 43.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.45,
+   "end": 44.25,
+   "text": "bicho de cocaína",
+   "words": [
+    {
+     "word": "bicho",
+     "start": 43.45,
+     "end": 43.71
+    },
+    {
+     "word": "de",
+     "start": 43.71,
+     "end": 43.83
+    },
+    {
+     "word": "cocaína",
+     "start": 43.83,
+     "end": 44.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.29,
+   "end": 45.04,
+   "text": "aqui, velho",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 44.29,
+     "end": 44.49
+    },
+    {
+     "word": "velho",
+     "start": 44.59,
+     "end": 45.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.02,
+   "end": 51.63,
+   "text": "Para",
+   "words": [
+    {
+     "word": "Para",
+     "start": 51.02,
+     "end": 51.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.8,
+   "end": 53.3,
+   "text": "bebezinha",
+   "words": [
+    {
+     "word": "bebezinha",
+     "start": 52.8,
+     "end": 53.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.34,
+   "end": 53.82,
+   "text": "Espera onde você",
+   "words": [
+    {
+     "word": "Espera",
+     "start": 53.34,
+     "end": 53.54
+    },
+    {
+     "word": "onde",
+     "start": 53.54,
+     "end": 53.62
+    },
+    {
+     "word": "você",
+     "start": 53.62,
+     "end": 53.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.86,
+   "end": 54.73,
+   "text": "quiser, bebê",
+   "words": [
+    {
+     "word": "quiser,",
+     "start": 53.86,
+     "end": 54.16
+    },
+    {
+     "word": "bebê",
+     "start": 54.28,
+     "end": 54.73
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

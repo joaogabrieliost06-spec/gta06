@@ -1,0 +1,513 @@
+{
+ "segments": [
+  {
+   "start": 3.59,
+   "end": 4.98,
+   "text": "Olha o tanto de servo aqui",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 3.59,
+     "end": 3.81
+    },
+    {
+     "word": "o",
+     "start": 3.81,
+     "end": 3.87
+    },
+    {
+     "word": "tanto",
+     "start": 3.87,
+     "end": 3.95
+    },
+    {
+     "word": "de",
+     "start": 3.95,
+     "end": 4.21
+    },
+    {
+     "word": "servo",
+     "start": 4.21,
+     "end": 4.53
+    },
+    {
+     "word": "aqui",
+     "start": 4.53,
+     "end": 4.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.09,
+   "end": 15.97,
+   "text": "cara, se eu fosse",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 15.09,
+     "end": 15.49
+    },
+    {
+     "word": "se",
+     "start": 15.61,
+     "end": 15.66
+    },
+    {
+     "word": "eu",
+     "start": 15.66,
+     "end": 15.75
+    },
+    {
+     "word": "fosse",
+     "start": 15.75,
+     "end": 15.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.01,
+   "end": 17.17,
+   "text": "um servo lendário",
+   "words": [
+    {
+     "word": "um",
+     "start": 16.01,
+     "end": 16.13
+    },
+    {
+     "word": "servo",
+     "start": 16.13,
+     "end": 16.59
+    },
+    {
+     "word": "lendário",
+     "start": 16.59,
+     "end": 17.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.21,
+   "end": 17.89,
+   "text": "eu seria bem",
+   "words": [
+    {
+     "word": "eu",
+     "start": 17.21,
+     "end": 17.37
+    },
+    {
+     "word": "seria",
+     "start": 17.37,
+     "end": 17.73
+    },
+    {
+     "word": "bem",
+     "start": 17.73,
+     "end": 17.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.93,
+   "end": 18.53,
+   "text": "diferente",
+   "words": [
+    {
+     "word": "diferente",
+     "start": 17.93,
+     "end": 18.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.8,
+   "end": 38.76,
+   "text": "de noite é foda",
+   "words": [
+    {
+     "word": "de",
+     "start": 37.8,
+     "end": 38.04
+    },
+    {
+     "word": "noite",
+     "start": 38.04,
+     "end": 38.3
+    },
+    {
+     "word": "é",
+     "start": 38.3,
+     "end": 38.5
+    },
+    {
+     "word": "foda",
+     "start": 38.5,
+     "end": 38.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.8,
+   "end": 39.6,
+   "text": "não tô enxergando",
+   "words": [
+    {
+     "word": "não",
+     "start": 38.8,
+     "end": 38.84
+    },
+    {
+     "word": "tô",
+     "start": 38.84,
+     "end": 38.92
+    },
+    {
+     "word": "enxergando",
+     "start": 38.92,
+     "end": 39.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.64,
+   "end": 40.24,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 39.64,
+     "end": 40.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.64,
+   "end": 42.39,
+   "text": "cadê ele?",
+   "words": [
+    {
+     "word": "cadê",
+     "start": 41.64,
+     "end": 41.92
+    },
+    {
+     "word": "ele?",
+     "start": 41.92,
+     "end": 42.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.99,
+   "end": 58.2,
+   "text": "É ele, é ele!",
+   "words": [
+    {
+     "word": "É",
+     "start": 56.99,
+     "end": 57.21
+    },
+    {
+     "word": "ele,",
+     "start": 57.21,
+     "end": 57.47
+    },
+    {
+     "word": "é",
+     "start": 57.55,
+     "end": 57.65
+    },
+    {
+     "word": "ele!",
+     "start": 57.65,
+     "end": 58.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.49,
+   "end": 59.03,
+   "text": "Olha como ele",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 58.49,
+     "end": 58.79
+    },
+    {
+     "word": "como",
+     "start": 58.79,
+     "end": 58.95
+    },
+    {
+     "word": "ele",
+     "start": 58.95,
+     "end": 59.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.07,
+   "end": 59.74,
+   "text": "é lindo!",
+   "words": [
+    {
+     "word": "é",
+     "start": 59.07,
+     "end": 59.15
+    },
+    {
+     "word": "lindo!",
+     "start": 59.15,
+     "end": 59.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.58,
+   "end": 65.67,
+   "text": "Onde que era?",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 64.58,
+     "end": 65.02
+    },
+    {
+     "word": "que",
+     "start": 65.02,
+     "end": 65.14
+    },
+    {
+     "word": "era?",
+     "start": 65.14,
+     "end": 65.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.39,
+   "end": 67.27,
+   "text": "Ah lá, cara",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 66.39,
+     "end": 66.55
+    },
+    {
+     "word": "lá,",
+     "start": 66.55,
+     "end": 66.77
+    },
+    {
+     "word": "cara",
+     "start": 66.95,
+     "end": 67.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.31,
+   "end": 68.23,
+   "text": "é exatamente onde eu",
+   "words": [
+    {
+     "word": "é",
+     "start": 67.31,
+     "end": 67.39
+    },
+    {
+     "word": "exatamente",
+     "start": 67.39,
+     "end": 67.81
+    },
+    {
+     "word": "onde",
+     "start": 67.81,
+     "end": 68.11
+    },
+    {
+     "word": "eu",
+     "start": 68.11,
+     "end": 68.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.27,
+   "end": 68.87,
+   "text": "tava",
+   "words": [
+    {
+     "word": "tava",
+     "start": 68.27,
+     "end": 68.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.69,
+   "end": 76.33,
+   "text": "meu Deus, chat",
+   "words": [
+    {
+     "word": "meu",
+     "start": 75.69,
+     "end": 75.83
+    },
+    {
+     "word": "Deus,",
+     "start": 75.83,
+     "end": 76.01
+    },
+    {
+     "word": "chat",
+     "start": 76.19,
+     "end": 76.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.37,
+   "end": 78.16,
+   "text": "achei o lendário",
+   "words": [
+    {
+     "word": "achei",
+     "start": 76.37,
+     "end": 76.67
+    },
+    {
+     "word": "o",
+     "start": 76.67,
+     "end": 77.31
+    },
+    {
+     "word": "lendário",
+     "start": 77.31,
+     "end": 78.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.27,
+   "end": 80.9,
+   "text": "muito foda",
+   "words": [
+    {
+     "word": "muito",
+     "start": 79.27,
+     "end": 79.95
+    },
+    {
+     "word": "foda",
+     "start": 79.95,
+     "end": 80.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.74,
+   "end": 82.26,
+   "text": "nosso primeiro",
+   "words": [
+    {
+     "word": "nosso",
+     "start": 81.74,
+     "end": 81.96
+    },
+    {
+     "word": "primeiro",
+     "start": 81.96,
+     "end": 82.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.3,
+   "end": 83.49,
+   "text": "animal lendário",
+   "words": [
+    {
+     "word": "animal",
+     "start": 82.3,
+     "end": 82.58
+    },
+    {
+     "word": "lendário",
+     "start": 82.58,
+     "end": 83.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.24,
+   "end": 85.8,
+   "text": "nossa, agora eu",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 85.24,
+     "end": 85.58
+    },
+    {
+     "word": "agora",
+     "start": 85.66,
+     "end": 85.74
+    },
+    {
+     "word": "eu",
+     "start": 85.74,
+     "end": 85.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.84,
+   "end": 86.83,
+   "text": "quero caçar todos",
+   "words": [
+    {
+     "word": "quero",
+     "start": 85.84,
+     "end": 85.96
+    },
+    {
+     "word": "caçar",
+     "start": 85.96,
+     "end": 86.22
+    },
+    {
+     "word": "todos",
+     "start": 86.22,
+     "end": 86.83
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

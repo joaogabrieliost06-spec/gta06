@@ -1,0 +1,600 @@
+{
+ "segments": [
+  {
+   "start": 13.41,
+   "end": 14.37,
+   "text": "E o vento",
+   "words": [
+    {
+     "word": "E",
+     "start": 13.41,
+     "end": 13.71
+    },
+    {
+     "word": "o",
+     "start": 13.71,
+     "end": 14.01
+    },
+    {
+     "word": "vento",
+     "start": 14.01,
+     "end": 14.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.41,
+   "end": 15.15,
+   "text": "Meu Deus, eu esqueci",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 14.41,
+     "end": 14.61
+    },
+    {
+     "word": "Deus,",
+     "start": 14.61,
+     "end": 14.77
+    },
+    {
+     "word": "eu",
+     "start": 14.85,
+     "end": 14.9
+    },
+    {
+     "word": "esqueci",
+     "start": 14.9,
+     "end": 15.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.19,
+   "end": 15.79,
+   "text": "do vento!",
+   "words": [
+    {
+     "word": "do",
+     "start": 15.19,
+     "end": 15.29
+    },
+    {
+     "word": "vento!",
+     "start": 15.29,
+     "end": 15.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.83,
+   "end": 16.38,
+   "text": "Não, o vento acho",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 15.83,
+     "end": 15.97
+    },
+    {
+     "word": "o",
+     "start": 16.09,
+     "end": 16.15
+    },
+    {
+     "word": "vento",
+     "start": 16.15,
+     "end": 16.33
+    },
+    {
+     "word": "acho",
+     "start": 16.33,
+     "end": 16.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.41,
+   "end": 17.74,
+   "text": "que eu vou estar nerfado, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.41,
+     "end": 16.51
+    },
+    {
+     "word": "eu",
+     "start": 16.51,
+     "end": 16.59
+    },
+    {
+     "word": "vou",
+     "start": 16.59,
+     "end": 16.64
+    },
+    {
+     "word": "estar",
+     "start": 16.64,
+     "end": 16.71
+    },
+    {
+     "word": "nerfado,",
+     "start": 16.71,
+     "end": 17.21
+    },
+    {
+     "word": "mano",
+     "start": 17.33,
+     "end": 17.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.63,
+   "end": 38.72,
+   "text": "Eu nem vi que foi",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 37.63,
+     "end": 37.93
+    },
+    {
+     "word": "nem",
+     "start": 37.93,
+     "end": 38.23
+    },
+    {
+     "word": "vi",
+     "start": 38.23,
+     "end": 38.53
+    },
+    {
+     "word": "que",
+     "start": 38.53,
+     "end": 38.67
+    },
+    {
+     "word": "foi",
+     "start": 38.67,
+     "end": 38.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.69,
+   "end": 39.32,
+   "text": "um bicho",
+   "words": [
+    {
+     "word": "um",
+     "start": 38.69,
+     "end": 38.91
+    },
+    {
+     "word": "bicho",
+     "start": 38.91,
+     "end": 39.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.95,
+   "end": 57.55,
+   "text": "Pô, ali tem",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 56.95,
+     "end": 57.27
+    },
+    {
+     "word": "ali",
+     "start": 57.35,
+     "end": 57.45
+    },
+    {
+     "word": "tem",
+     "start": 57.45,
+     "end": 57.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.59,
+   "end": 58.49,
+   "text": "um barco afogado Não",
+   "words": [
+    {
+     "word": "um",
+     "start": 57.59,
+     "end": 57.71
+    },
+    {
+     "word": "barco",
+     "start": 57.71,
+     "end": 57.89
+    },
+    {
+     "word": "afogado",
+     "start": 57.89,
+     "end": 58.39
+    },
+    {
+     "word": "Não",
+     "start": 58.39,
+     "end": 58.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.53,
+   "end": 59.41,
+   "text": "tem como vocês falarem que aquilo",
+   "words": [
+    {
+     "word": "tem",
+     "start": 58.53,
+     "end": 58.67
+    },
+    {
+     "word": "como",
+     "start": 58.67,
+     "end": 58.81
+    },
+    {
+     "word": "vocês",
+     "start": 58.81,
+     "end": 58.97
+    },
+    {
+     "word": "falarem",
+     "start": 58.97,
+     "end": 59.17
+    },
+    {
+     "word": "que",
+     "start": 59.17,
+     "end": 59.27
+    },
+    {
+     "word": "aquilo",
+     "start": 59.27,
+     "end": 59.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.45,
+   "end": 60.24,
+   "text": "não é um barco",
+   "words": [
+    {
+     "word": "não",
+     "start": 59.45,
+     "end": 59.55
+    },
+    {
+     "word": "é",
+     "start": 59.55,
+     "end": 59.6
+    },
+    {
+     "word": "um",
+     "start": 59.6,
+     "end": 59.67
+    },
+    {
+     "word": "barco",
+     "start": 59.67,
+     "end": 60.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.26,
+   "end": 65.42,
+   "text": "Gente, eu acho que eu nunca vou",
+   "words": [
+    {
+     "word": "Gente,",
+     "start": 64.26,
+     "end": 64.72
+    },
+    {
+     "word": "eu",
+     "start": 64.88,
+     "end": 64.96
+    },
+    {
+     "word": "acho",
+     "start": 64.96,
+     "end": 65.04
+    },
+    {
+     "word": "que",
+     "start": 65.04,
+     "end": 65.12
+    },
+    {
+     "word": "eu",
+     "start": 65.12,
+     "end": 65.18
+    },
+    {
+     "word": "nunca",
+     "start": 65.18,
+     "end": 65.3
+    },
+    {
+     "word": "vou",
+     "start": 65.3,
+     "end": 65.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.46,
+   "end": 66.52,
+   "text": "achar a porra",
+   "words": [
+    {
+     "word": "achar",
+     "start": 65.46,
+     "end": 65.92
+    },
+    {
+     "word": "a",
+     "start": 65.92,
+     "end": 66.4
+    },
+    {
+     "word": "porra",
+     "start": 66.4,
+     "end": 66.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.56,
+   "end": 67.2,
+   "text": "do servo, mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 66.56,
+     "end": 66.64
+    },
+    {
+     "word": "servo,",
+     "start": 66.64,
+     "end": 67.1
+    },
+    {
+     "word": "mano",
+     "start": 67.1,
+     "end": 67.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.24,
+   "end": 68.45,
+   "text": "De verdade As",
+   "words": [
+    {
+     "word": "De",
+     "start": 67.24,
+     "end": 67.4
+    },
+    {
+     "word": "verdade",
+     "start": 67.4,
+     "end": 67.7
+    },
+    {
+     "word": "As",
+     "start": 67.7,
+     "end": 68.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.06,
+   "end": 72.8,
+   "text": "dicas do cara são",
+   "words": [
+    {
+     "word": "dicas",
+     "start": 72.06,
+     "end": 72.36
+    },
+    {
+     "word": "do",
+     "start": 72.36,
+     "end": 72.5
+    },
+    {
+     "word": "cara",
+     "start": 72.5,
+     "end": 72.68
+    },
+    {
+     "word": "são",
+     "start": 72.68,
+     "end": 72.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.84,
+   "end": 73.77,
+   "text": "muito ruins",
+   "words": [
+    {
+     "word": "muito",
+     "start": 72.84,
+     "end": 73.1
+    },
+    {
+     "word": "ruins",
+     "start": 73.1,
+     "end": 73.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.0,
+   "end": 78.36,
+   "text": "Eu tô a nordeste",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 77.0,
+     "end": 77.32
+    },
+    {
+     "word": "tô",
+     "start": 77.32,
+     "end": 77.56
+    },
+    {
+     "word": "a",
+     "start": 77.56,
+     "end": 77.7
+    },
+    {
+     "word": "nordeste",
+     "start": 77.7,
+     "end": 78.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.4,
+   "end": 78.94,
+   "text": "não tô?",
+   "words": [
+    {
+     "word": "não",
+     "start": 78.4,
+     "end": 78.52
+    },
+    {
+     "word": "tô?",
+     "start": 78.52,
+     "end": 78.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.98,
+   "end": 79.84,
+   "text": "Eu tô a nordeste",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 78.98,
+     "end": 79.18
+    },
+    {
+     "word": "tô",
+     "start": 79.18,
+     "end": 79.34
+    },
+    {
+     "word": "a",
+     "start": 79.34,
+     "end": 79.46
+    },
+    {
+     "word": "nordeste",
+     "start": 79.46,
+     "end": 79.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.88,
+   "end": 80.96,
+   "text": "de Grayson. Não é possível que",
+   "words": [
+    {
+     "word": "de",
+     "start": 79.88,
+     "end": 80.0
+    },
+    {
+     "word": "Grayson.",
+     "start": 80.0,
+     "end": 80.46
+    },
+    {
+     "word": "Não",
+     "start": 80.46,
+     "end": 80.6
+    },
+    {
+     "word": "é",
+     "start": 80.6,
+     "end": 80.68
+    },
+    {
+     "word": "possível",
+     "start": 80.68,
+     "end": 80.88
+    },
+    {
+     "word": "que",
+     "start": 80.88,
+     "end": 80.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.0,
+   "end": 82.11,
+   "text": "é mais nordeste",
+   "words": [
+    {
+     "word": "é",
+     "start": 81.0,
+     "end": 81.06
+    },
+    {
+     "word": "mais",
+     "start": 81.06,
+     "end": 81.28
+    },
+    {
+     "word": "nordeste",
+     "start": 81.28,
+     "end": 82.11
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
