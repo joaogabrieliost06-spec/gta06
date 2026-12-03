@@ -1,0 +1,868 @@
+{
+ "segments": [
+  {
+   "start": 1.8,
+   "end": 2.82,
+   "text": "Deu cheque",
+   "words": [
+    {
+     "word": "Deu",
+     "start": 1.8,
+     "end": 2.5
+    },
+    {
+     "word": "cheque",
+     "start": 2.5,
+     "end": 2.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.86,
+   "end": 3.96,
+   "text": "na coitadolândia?",
+   "words": [
+    {
+     "word": "na",
+     "start": 2.86,
+     "end": 3.0
+    },
+    {
+     "word": "coitadolândia?",
+     "start": 3.0,
+     "end": 3.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.0,
+   "end": 4.93,
+   "text": "O que significa",
+   "words": [
+    {
+     "word": "O",
+     "start": 4.0,
+     "end": 4.14
+    },
+    {
+     "word": "que",
+     "start": 4.14,
+     "end": 4.26
+    },
+    {
+     "word": "significa",
+     "start": 4.26,
+     "end": 4.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.98,
+   "end": 5.58,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 4.98,
+     "end": 5.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.5,
+   "end": 7.3,
+   "text": "Não entendi essa",
+   "words": [
+    {
+     "word": "Não",
+     "start": 6.5,
+     "end": 6.74
+    },
+    {
+     "word": "entendi",
+     "start": 6.74,
+     "end": 7.16
+    },
+    {
+     "word": "essa",
+     "start": 7.16,
+     "end": 7.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.34,
+   "end": 8.19,
+   "text": "frase, cara",
+   "words": [
+    {
+     "word": "frase,",
+     "start": 7.34,
+     "end": 7.68
+    },
+    {
+     "word": "cara",
+     "start": 7.8,
+     "end": 8.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.11,
+   "end": 10.93,
+   "text": "Quanto tempo",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 10.11,
+     "end": 10.69
+    },
+    {
+     "word": "tempo",
+     "start": 10.69,
+     "end": 10.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.97,
+   "end": 11.83,
+   "text": "de jogo",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.97,
+     "end": 11.17
+    },
+    {
+     "word": "jogo",
+     "start": 11.17,
+     "end": 11.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.87,
+   "end": 12.54,
+   "text": "hoje?",
+   "words": [
+    {
+     "word": "hoje?",
+     "start": 11.87,
+     "end": 12.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.19,
+   "end": 14.87,
+   "text": "Irmão, zerar daqui",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 14.19,
+     "end": 14.47
+    },
+    {
+     "word": "zerar",
+     "start": 14.57,
+     "end": 14.77
+    },
+    {
+     "word": "daqui",
+     "start": 14.77,
+     "end": 14.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.91,
+   "end": 15.61,
+   "text": "uns 3 dias só",
+   "words": [
+    {
+     "word": "uns",
+     "start": 14.91,
+     "end": 15.07
+    },
+    {
+     "word": "3",
+     "start": 15.07,
+     "end": 15.27
+    },
+    {
+     "word": "dias",
+     "start": 15.27,
+     "end": 15.47
+    },
+    {
+     "word": "só",
+     "start": 15.47,
+     "end": 15.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.65,
+   "end": 16.27,
+   "text": "esse jogo, mano",
+   "words": [
+    {
+     "word": "esse",
+     "start": 15.65,
+     "end": 15.81
+    },
+    {
+     "word": "jogo,",
+     "start": 15.81,
+     "end": 16.09
+    },
+    {
+     "word": "mano",
+     "start": 16.15,
+     "end": 16.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.31,
+   "end": 18.06,
+   "text": "É foda, pior",
+   "words": [
+    {
+     "word": "É",
+     "start": 16.31,
+     "end": 16.73
+    },
+    {
+     "word": "foda,",
+     "start": 17.01,
+     "end": 17.41
+    },
+    {
+     "word": "pior",
+     "start": 17.45,
+     "end": 18.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.79,
+   "end": 19.63,
+   "text": "que eu tô louco pra jogar",
+   "words": [
+    {
+     "word": "que",
+     "start": 18.79,
+     "end": 18.89
+    },
+    {
+     "word": "eu",
+     "start": 18.89,
+     "end": 19.01
+    },
+    {
+     "word": "tô",
+     "start": 19.01,
+     "end": 19.09
+    },
+    {
+     "word": "louco",
+     "start": 19.09,
+     "end": 19.33
+    },
+    {
+     "word": "pra",
+     "start": 19.33,
+     "end": 19.45
+    },
+    {
+     "word": "jogar",
+     "start": 19.45,
+     "end": 19.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.67,
+   "end": 21.17,
+   "text": "um joguinho amanhã",
+   "words": [
+    {
+     "word": "um",
+     "start": 19.67,
+     "end": 19.89
+    },
+    {
+     "word": "joguinho",
+     "start": 19.89,
+     "end": 20.33
+    },
+    {
+     "word": "amanhã",
+     "start": 20.33,
+     "end": 21.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.21,
+   "end": 21.81,
+   "text": "eu vou jogar um joguinho",
+   "words": [
+    {
+     "word": "eu",
+     "start": 21.21,
+     "end": 21.27
+    },
+    {
+     "word": "vou",
+     "start": 21.27,
+     "end": 21.33
+    },
+    {
+     "word": "jogar",
+     "start": 21.33,
+     "end": 21.57
+    },
+    {
+     "word": "um",
+     "start": 21.57,
+     "end": 21.65
+    },
+    {
+     "word": "joguinho",
+     "start": 21.65,
+     "end": 21.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.85,
+   "end": 23.08,
+   "text": "diferente, né?",
+   "words": [
+    {
+     "word": "diferente,",
+     "start": 21.85,
+     "end": 22.27
+    },
+    {
+     "word": "né?",
+     "start": 22.67,
+     "end": 23.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.32,
+   "end": 28.98,
+   "text": "Podia jogar dois",
+   "words": [
+    {
+     "word": "Podia",
+     "start": 28.32,
+     "end": 28.5
+    },
+    {
+     "word": "jogar",
+     "start": 28.5,
+     "end": 28.8
+    },
+    {
+     "word": "dois",
+     "start": 28.8,
+     "end": 28.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.02,
+   "end": 29.74,
+   "text": "joguinhos amanhã",
+   "words": [
+    {
+     "word": "joguinhos",
+     "start": 29.02,
+     "end": 29.3
+    },
+    {
+     "word": "amanhã",
+     "start": 29.3,
+     "end": 29.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.78,
+   "end": 30.69,
+   "text": "daí eu volto",
+   "words": [
+    {
+     "word": "daí",
+     "start": 29.78,
+     "end": 29.88
+    },
+    {
+     "word": "eu",
+     "start": 29.88,
+     "end": 30.02
+    },
+    {
+     "word": "volto",
+     "start": 30.02,
+     "end": 30.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.72,
+   "end": 33.16,
+   "text": "eu volto na second",
+   "words": [
+    {
+     "word": "eu",
+     "start": 31.72,
+     "end": 32.12
+    },
+    {
+     "word": "volto",
+     "start": 32.12,
+     "end": 32.38
+    },
+    {
+     "word": "na",
+     "start": 32.38,
+     "end": 32.54
+    },
+    {
+     "word": "second",
+     "start": 32.54,
+     "end": 33.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.2,
+   "end": 34.03,
+   "text": "mano Aí",
+   "words": [
+    {
+     "word": "mano",
+     "start": 33.2,
+     "end": 33.4
+    },
+    {
+     "word": "Aí",
+     "start": 33.4,
+     "end": 34.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.37,
+   "end": 36.82,
+   "text": "na second, mano",
+   "words": [
+    {
+     "word": "na",
+     "start": 35.37,
+     "end": 35.51
+    },
+    {
+     "word": "second,",
+     "start": 35.51,
+     "end": 36.07
+    },
+    {
+     "word": "mano",
+     "start": 36.35,
+     "end": 36.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.1,
+   "end": 39.19,
+   "text": "eu tô aí, né?",
+   "words": [
+    {
+     "word": "eu",
+     "start": 38.1,
+     "end": 38.34
+    },
+    {
+     "word": "tô",
+     "start": 38.34,
+     "end": 38.54
+    },
+    {
+     "word": "aí,",
+     "start": 38.54,
+     "end": 38.78
+    },
+    {
+     "word": "né?",
+     "start": 38.82,
+     "end": 39.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.71,
+   "end": 43.41,
+   "text": "É, mas eu podia",
+   "words": [
+    {
+     "word": "É,",
+     "start": 42.71,
+     "end": 42.85
+    },
+    {
+     "word": "mas",
+     "start": 42.97,
+     "end": 43.09
+    },
+    {
+     "word": "eu",
+     "start": 43.09,
+     "end": 43.21
+    },
+    {
+     "word": "podia",
+     "start": 43.21,
+     "end": 43.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.45,
+   "end": 44.65,
+   "text": "jogar algum jogo aí",
+   "words": [
+    {
+     "word": "jogar",
+     "start": 43.45,
+     "end": 43.71
+    },
+    {
+     "word": "algum",
+     "start": 43.71,
+     "end": 43.97
+    },
+    {
+     "word": "jogo",
+     "start": 43.97,
+     "end": 44.33
+    },
+    {
+     "word": "aí",
+     "start": 44.33,
+     "end": 44.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.69,
+   "end": 45.77,
+   "text": "né? Com os amigos",
+   "words": [
+    {
+     "word": "né?",
+     "start": 44.69,
+     "end": 44.79
+    },
+    {
+     "word": "Com",
+     "start": 44.85,
+     "end": 45.01
+    },
+    {
+     "word": "os",
+     "start": 45.01,
+     "end": 45.19
+    },
+    {
+     "word": "amigos",
+     "start": 45.19,
+     "end": 45.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.81,
+   "end": 46.62,
+   "text": "se tiver",
+   "words": [
+    {
+     "word": "se",
+     "start": 45.81,
+     "end": 45.97
+    },
+    {
+     "word": "tiver",
+     "start": 45.97,
+     "end": 46.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.55,
+   "end": 48.42,
+   "text": "não sei qual",
+   "words": [
+    {
+     "word": "não",
+     "start": 47.55,
+     "end": 47.65
+    },
+    {
+     "word": "sei",
+     "start": 47.65,
+     "end": 47.81
+    },
+    {
+     "word": "qual",
+     "start": 47.81,
+     "end": 48.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.56,
+   "end": 57.12,
+   "text": "Amanhã é o dia",
+   "words": [
+    {
+     "word": "Amanhã",
+     "start": 56.56,
+     "end": 56.92
+    },
+    {
+     "word": "é",
+     "start": 56.92,
+     "end": 57.02
+    },
+    {
+     "word": "o",
+     "start": 57.02,
+     "end": 57.07
+    },
+    {
+     "word": "dia",
+     "start": 57.07,
+     "end": 57.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.1,
+   "end": 58.05,
+   "text": "do mistério",
+   "words": [
+    {
+     "word": "do",
+     "start": 57.1,
+     "end": 57.24
+    },
+    {
+     "word": "mistério",
+     "start": 57.24,
+     "end": 58.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.32,
+   "end": 59.16,
+   "text": "Amanhã é o dia",
+   "words": [
+    {
+     "word": "Amanhã",
+     "start": 58.32,
+     "end": 58.68
+    },
+    {
+     "word": "é",
+     "start": 58.68,
+     "end": 58.86
+    },
+    {
+     "word": "o",
+     "start": 58.86,
+     "end": 59.02
+    },
+    {
+     "word": "dia",
+     "start": 59.02,
+     "end": 59.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.2,
+   "end": 60.18,
+   "text": "do mistério, mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 59.2,
+     "end": 59.34
+    },
+    {
+     "word": "mistério,",
+     "start": 59.34,
+     "end": 59.88
+    },
+    {
+     "word": "mano",
+     "start": 59.92,
+     "end": 60.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.22,
+   "end": 60.89,
+   "text": "Quer",
+   "words": [
+    {
+     "word": "Quer",
+     "start": 60.22,
+     "end": 60.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.39,
+   "end": 62.45,
+   "text": "dizer, amanhã o mistério vai ser",
+   "words": [
+    {
+     "word": "dizer,",
+     "start": 61.39,
+     "end": 61.51
+    },
+    {
+     "word": "amanhã",
+     "start": 61.61,
+     "end": 61.77
+    },
+    {
+     "word": "o",
+     "start": 61.77,
+     "end": 61.85
+    },
+    {
+     "word": "mistério",
+     "start": 61.85,
+     "end": 62.23
+    },
+    {
+     "word": "vai",
+     "start": 62.23,
+     "end": 62.35
+    },
+    {
+     "word": "ser",
+     "start": 62.35,
+     "end": 62.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.49,
+   "end": 63.48,
+   "text": "revelado, né",
+   "words": [
+    {
+     "word": "revelado,",
+     "start": 62.49,
+     "end": 63.07
+    },
+    {
+     "word": "né",
+     "start": 63.09,
+     "end": 63.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.74,
+   "end": 68.93,
+   "text": "Amanhã vou jogar",
+   "words": [
+    {
+     "word": "Amanhã",
+     "start": 67.74,
+     "end": 68.1
+    },
+    {
+     "word": "vou",
+     "start": 68.25,
+     "end": 68.61
+    },
+    {
+     "word": "jogar",
+     "start": 68.61,
+     "end": 68.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.97,
+   "end": 69.82,
+   "text": "um jogo",
+   "words": [
+    {
+     "word": "um",
+     "start": 68.97,
+     "end": 69.17
+    },
+    {
+     "word": "jogo",
+     "start": 69.17,
+     "end": 69.82
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
