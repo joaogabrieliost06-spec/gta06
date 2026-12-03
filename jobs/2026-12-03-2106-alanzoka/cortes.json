@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, marreta, Hammerites, Cutty, Bloco 4, alarme, São Miguel, Açores, zona leste, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:08", "fim": "0:02:58", "titulo": "TOMEI DUAS MARRETADAS DO TIOZÃO"},
+  {"id": "02", "inicio": "0:03:42", "fim": "0:04:48", "titulo": "NUNCA VI UM CARA ASSIM"},
+  {"id": "03", "inicio": "0:05:00", "fim": "0:05:36", "titulo": "TOMA DUAS, TOMA TRÊS"},
+  {"id": "04", "inicio": "0:14:10", "fim": "0:15:20", "titulo": "EU QUERO O ALARME!"},
+  {"id": "05", "inicio": "0:18:26", "fim": "0:19:20", "titulo": "LIBERTEI TODO MUNDO"}
+ ]
+}
