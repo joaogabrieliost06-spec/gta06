@@ -1,0 +1,721 @@
+{
+ "segments": [
+  {
+   "start": 1.81,
+   "end": 2.56,
+   "text": "mapa, tá?",
+   "words": [
+    {
+     "word": "mapa,",
+     "start": 1.81,
+     "end": 2.03
+    },
+    {
+     "word": "tá?",
+     "start": 2.25,
+     "end": 2.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.28,
+   "end": 5.86,
+   "text": "Não é",
+   "words": [
+    {
+     "word": "Não",
+     "start": 5.28,
+     "end": 5.54
+    },
+    {
+     "word": "é",
+     "start": 5.54,
+     "end": 5.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.9,
+   "end": 6.72,
+   "text": "Não aparece coisa",
+   "words": [
+    {
+     "word": "Não",
+     "start": 5.9,
+     "end": 5.94
+    },
+    {
+     "word": "aparece",
+     "start": 5.94,
+     "end": 6.34
+    },
+    {
+     "word": "coisa",
+     "start": 6.34,
+     "end": 6.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.76,
+   "end": 7.4,
+   "text": "assim, não, mano",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 6.76,
+     "end": 6.98
+    },
+    {
+     "word": "não,",
+     "start": 7.08,
+     "end": 7.18
+    },
+    {
+     "word": "mano",
+     "start": 7.26,
+     "end": 7.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.44,
+   "end": 8.54,
+   "text": "A bota as anotações",
+   "words": [
+    {
+     "word": "A",
+     "start": 7.44,
+     "end": 7.56
+    },
+    {
+     "word": "bota",
+     "start": 7.56,
+     "end": 7.82
+    },
+    {
+     "word": "as",
+     "start": 7.82,
+     "end": 7.94
+    },
+    {
+     "word": "anotações",
+     "start": 7.94,
+     "end": 8.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.58,
+   "end": 9.18,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 8.58,
+     "end": 9.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.91,
+   "end": 12.63,
+   "text": "Esse jogo não tem",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 11.91,
+     "end": 12.27
+    },
+    {
+     "word": "jogo",
+     "start": 12.27,
+     "end": 12.39
+    },
+    {
+     "word": "não",
+     "start": 12.39,
+     "end": 12.53
+    },
+    {
+     "word": "tem",
+     "start": 12.53,
+     "end": 12.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.67,
+   "end": 13.25,
+   "text": "legenda também?",
+   "words": [
+    {
+     "word": "legenda",
+     "start": 12.67,
+     "end": 13.05
+    },
+    {
+     "word": "também?",
+     "start": 13.05,
+     "end": 13.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.29,
+   "end": 13.83,
+   "text": "Não é possível",
+   "words": [
+    {
+     "word": "Não",
+     "start": 13.29,
+     "end": 13.37
+    },
+    {
+     "word": "é",
+     "start": 13.37,
+     "end": 13.43
+    },
+    {
+     "word": "possível",
+     "start": 13.43,
+     "end": 13.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.87,
+   "end": 14.42,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 13.87,
+     "end": 14.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.46,
+   "end": 15.12,
+   "text": "Porque o original",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 14.46,
+     "end": 14.82
+    },
+    {
+     "word": "o",
+     "start": 14.82,
+     "end": 14.9
+    },
+    {
+     "word": "original",
+     "start": 14.9,
+     "end": 15.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.16,
+   "end": 16.22,
+   "text": "não tem legenda. Eu achei que esse",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.16,
+     "end": 15.3
+    },
+    {
+     "word": "tem",
+     "start": 15.3,
+     "end": 15.44
+    },
+    {
+     "word": "legenda.",
+     "start": 15.44,
+     "end": 15.76
+    },
+    {
+     "word": "Eu",
+     "start": 15.8,
+     "end": 15.86
+    },
+    {
+     "word": "achei",
+     "start": 15.86,
+     "end": 16.0
+    },
+    {
+     "word": "que",
+     "start": 16.0,
+     "end": 16.14
+    },
+    {
+     "word": "esse",
+     "start": 16.14,
+     "end": 16.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.26,
+   "end": 16.78,
+   "text": "fosse ter",
+   "words": [
+    {
+     "word": "fosse",
+     "start": 16.26,
+     "end": 16.46
+    },
+    {
+     "word": "ter",
+     "start": 16.46,
+     "end": 16.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.82,
+   "end": 17.28,
+   "text": "Não é possível",
+   "words": [
+    {
+     "word": "Não",
+     "start": 16.82,
+     "end": 16.94
+    },
+    {
+     "word": "é",
+     "start": 16.94,
+     "end": 17.0
+    },
+    {
+     "word": "possível",
+     "start": 17.0,
+     "end": 17.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.32,
+   "end": 18.29,
+   "text": "que não tem legenda",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.32,
+     "end": 17.46
+    },
+    {
+     "word": "não",
+     "start": 17.46,
+     "end": 17.56
+    },
+    {
+     "word": "tem",
+     "start": 17.56,
+     "end": 17.66
+    },
+    {
+     "word": "legenda",
+     "start": 17.66,
+     "end": 18.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.64,
+   "end": 21.92,
+   "text": "Chat. Aqui esqueça tudo",
+   "words": [
+    {
+     "word": "Chat.",
+     "start": 20.64,
+     "end": 21.0
+    },
+    {
+     "word": "Aqui",
+     "start": 21.12,
+     "end": 21.32
+    },
+    {
+     "word": "esqueça",
+     "start": 21.32,
+     "end": 21.64
+    },
+    {
+     "word": "tudo",
+     "start": 21.64,
+     "end": 21.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.96,
+   "end": 22.56,
+   "text": "então",
+   "words": [
+    {
+     "word": "então",
+     "start": 21.96,
+     "end": 22.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.83,
+   "end": 25.59,
+   "text": "Ativar legenda",
+   "words": [
+    {
+     "word": "Ativar",
+     "start": 24.83,
+     "end": 25.19
+    },
+    {
+     "word": "legenda",
+     "start": 25.19,
+     "end": 25.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.63,
+   "end": 26.13,
+   "text": "Calma!",
+   "words": [
+    {
+     "word": "Calma!",
+     "start": 25.63,
+     "end": 26.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.17,
+   "end": 26.96,
+   "text": "Calma! Tem!",
+   "words": [
+    {
+     "word": "Calma!",
+     "start": 26.17,
+     "end": 26.45
+    },
+    {
+     "word": "Tem!",
+     "start": 26.59,
+     "end": 26.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.61,
+   "end": 28.35,
+   "text": "Relaxa, relaxa",
+   "words": [
+    {
+     "word": "Relaxa,",
+     "start": 27.61,
+     "end": 27.97
+    },
+    {
+     "word": "relaxa",
+     "start": 27.97,
+     "end": 28.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.39,
+   "end": 29.17,
+   "text": "Legenda oculta",
+   "words": [
+    {
+     "word": "Legenda",
+     "start": 28.39,
+     "end": 28.75
+    },
+    {
+     "word": "oculta",
+     "start": 28.75,
+     "end": 29.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.21,
+   "end": 29.81,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 29.21,
+     "end": 29.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.42,
+   "end": 31.1,
+   "text": "Legenda da fala",
+   "words": [
+    {
+     "word": "Legenda",
+     "start": 30.42,
+     "end": 30.78
+    },
+    {
+     "word": "da",
+     "start": 30.78,
+     "end": 30.94
+    },
+    {
+     "word": "fala",
+     "start": 30.94,
+     "end": 31.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.14,
+   "end": 32.18,
+   "text": "do inimigo também",
+   "words": [
+    {
+     "word": "do",
+     "start": 31.14,
+     "end": 31.3
+    },
+    {
+     "word": "inimigo",
+     "start": 31.3,
+     "end": 31.72
+    },
+    {
+     "word": "também",
+     "start": 31.72,
+     "end": 32.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.22,
+   "end": 32.94,
+   "text": "De monólogo",
+   "words": [
+    {
+     "word": "De",
+     "start": 32.22,
+     "end": 32.34
+    },
+    {
+     "word": "monólogo",
+     "start": 32.34,
+     "end": 32.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.98,
+   "end": 34.11,
+   "text": "Eu gosto de monólogo",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 32.98,
+     "end": 33.06
+    },
+    {
+     "word": "gosto",
+     "start": 33.06,
+     "end": 33.24
+    },
+    {
+     "word": "de",
+     "start": 33.24,
+     "end": 33.34
+    },
+    {
+     "word": "monólogo",
+     "start": 33.34,
+     "end": 34.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.56,
+   "end": 36.41,
+   "text": "Meu Deus!",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 35.56,
+     "end": 35.92
+    },
+    {
+     "word": "Deus!",
+     "start": 35.92,
+     "end": 36.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.9,
+   "end": 65.9,
+   "text": "Bom chat, jogo",
+   "words": [
+    {
+     "word": "Bom",
+     "start": 64.9,
+     "end": 65.42
+    },
+    {
+     "word": "chat,",
+     "start": 65.42,
+     "end": 65.68
+    },
+    {
+     "word": "jogo",
+     "start": 65.84,
+     "end": 65.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.94,
+   "end": 66.48,
+   "text": "de stealth vocês",
+   "words": [
+    {
+     "word": "de",
+     "start": 65.94,
+     "end": 66.1
+    },
+    {
+     "word": "stealth",
+     "start": 66.1,
+     "end": 66.32
+    },
+    {
+     "word": "vocês",
+     "start": 66.32,
+     "end": 66.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.52,
+   "end": 66.97,
+   "text": "sabem que é",
+   "words": [
+    {
+     "word": "sabem",
+     "start": 66.52,
+     "end": 66.78
+    },
+    {
+     "word": "que",
+     "start": 66.78,
+     "end": 66.92
+    },
+    {
+     "word": "é",
+     "start": 66.92,
+     "end": 66.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.96,
+   "end": 67.74,
+   "text": "minha especialidade",
+   "words": [
+    {
+     "word": "minha",
+     "start": 66.96,
+     "end": 67.04
+    },
+    {
+     "word": "especialidade",
+     "start": 67.04,
+     "end": 67.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.78,
+   "end": 69.15,
+   "text": "né, então vai",
+   "words": [
+    {
+     "word": "né,",
+     "start": 67.78,
+     "end": 67.9
+    },
+    {
+     "word": "então",
+     "start": 68.08,
+     "end": 68.3
+    },
+    {
+     "word": "vai",
+     "start": 68.3,
+     "end": 69.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.69,
+   "end": 70.7,
+   "text": "ser assim",
+   "words": [
+    {
+     "word": "ser",
+     "start": 69.69,
+     "end": 69.89
+    },
+    {
+     "word": "assim",
+     "start": 69.89,
+     "end": 70.7
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
