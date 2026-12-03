@@ -1,0 +1,1529 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "text": "Ó",
+   "words": [
+    {
+     "word": "Ó",
+     "start": 0.0,
+     "end": 0.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.47,
+   "end": 5.48,
+   "text": "tem vento?",
+   "words": [
+    {
+     "word": "tem",
+     "start": 4.47,
+     "end": 4.67
+    },
+    {
+     "word": "vento?",
+     "start": 4.67,
+     "end": 5.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.53,
+   "end": 5.99,
+   "text": "Lógico que tem",
+   "words": [
+    {
+     "word": "Lógico",
+     "start": 5.53,
+     "end": 5.81
+    },
+    {
+     "word": "que",
+     "start": 5.81,
+     "end": 5.93
+    },
+    {
+     "word": "tem",
+     "start": 5.93,
+     "end": 5.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.03,
+   "end": 6.51,
+   "text": "vento, esse daqui",
+   "words": [
+    {
+     "word": "vento,",
+     "start": 6.03,
+     "end": 6.27
+    },
+    {
+     "word": "esse",
+     "start": 6.31,
+     "end": 6.41
+    },
+    {
+     "word": "daqui",
+     "start": 6.41,
+     "end": 6.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.55,
+   "end": 7.17,
+   "text": "não é o remaster",
+   "words": [
+    {
+     "word": "não",
+     "start": 6.55,
+     "end": 6.65
+    },
+    {
+     "word": "é",
+     "start": 6.65,
+     "end": 6.71
+    },
+    {
+     "word": "o",
+     "start": 6.71,
+     "end": 6.77
+    },
+    {
+     "word": "remaster",
+     "start": 6.77,
+     "end": 7.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.21,
+   "end": 8.66,
+   "text": "esse daqui é o original, pô, meti",
+   "words": [
+    {
+     "word": "esse",
+     "start": 7.21,
+     "end": 7.25
+    },
+    {
+     "word": "daqui",
+     "start": 7.25,
+     "end": 7.37
+    },
+    {
+     "word": "é",
+     "start": 7.37,
+     "end": 7.42
+    },
+    {
+     "word": "o",
+     "start": 7.42,
+     "end": 7.49
+    },
+    {
+     "word": "original,",
+     "start": 7.49,
+     "end": 7.81
+    },
+    {
+     "word": "pô,",
+     "start": 8.01,
+     "end": 8.11
+    },
+    {
+     "word": "meti",
+     "start": 8.42,
+     "end": 8.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.7,
+   "end": 9.34,
+   "text": "o louco pra vocês",
+   "words": [
+    {
+     "word": "o",
+     "start": 8.7,
+     "end": 8.74
+    },
+    {
+     "word": "louco",
+     "start": 8.74,
+     "end": 8.98
+    },
+    {
+     "word": "pra",
+     "start": 8.98,
+     "end": 9.12
+    },
+    {
+     "word": "vocês",
+     "start": 9.12,
+     "end": 9.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.38,
+   "end": 10.18,
+   "text": "esse daqui é o de 2015",
+   "words": [
+    {
+     "word": "esse",
+     "start": 9.38,
+     "end": 9.5
+    },
+    {
+     "word": "daqui",
+     "start": 9.5,
+     "end": 9.58
+    },
+    {
+     "word": "é",
+     "start": 9.58,
+     "end": 9.64
+    },
+    {
+     "word": "o",
+     "start": 9.64,
+     "end": 9.7
+    },
+    {
+     "word": "de",
+     "start": 9.7,
+     "end": 9.78
+    },
+    {
+     "word": "2015",
+     "start": 9.78,
+     "end": 10.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.22,
+   "end": 11.38,
+   "text": "que eu instalei, eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.22,
+     "end": 10.5
+    },
+    {
+     "word": "eu",
+     "start": 10.5,
+     "end": 10.56
+    },
+    {
+     "word": "instalei,",
+     "start": 10.56,
+     "end": 10.96
+    },
+    {
+     "word": "eu",
+     "start": 11.26,
+     "end": 11.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.42,
+   "end": 12.68,
+   "text": "voltei pro de 2015",
+   "words": [
+    {
+     "word": "voltei",
+     "start": 11.42,
+     "end": 11.8
+    },
+    {
+     "word": "pro",
+     "start": 11.8,
+     "end": 11.92
+    },
+    {
+     "word": "de",
+     "start": 11.92,
+     "end": 12.02
+    },
+    {
+     "word": "2015",
+     "start": 12.02,
+     "end": 12.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.72,
+   "end": 13.32,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 12.72,
+     "end": 13.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.26,
+   "end": 14.76,
+   "text": "esse daqui nem",
+   "words": [
+    {
+     "word": "esse",
+     "start": 14.26,
+     "end": 14.46
+    },
+    {
+     "word": "daqui",
+     "start": 14.46,
+     "end": 14.66
+    },
+    {
+     "word": "nem",
+     "start": 14.66,
+     "end": 14.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.8,
+   "end": 15.5,
+   "text": "é o remaster, pô",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.8,
+     "end": 14.88
+    },
+    {
+     "word": "o",
+     "start": 14.88,
+     "end": 14.93
+    },
+    {
+     "word": "remaster,",
+     "start": 14.93,
+     "end": 15.28
+    },
+    {
+     "word": "pô",
+     "start": 15.42,
+     "end": 15.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.54,
+   "end": 16.04,
+   "text": "tem Ray Tracing",
+   "words": [
+    {
+     "word": "tem",
+     "start": 15.54,
+     "end": 15.64
+    },
+    {
+     "word": "Ray",
+     "start": 15.64,
+     "end": 15.78
+    },
+    {
+     "word": "Tracing",
+     "start": 15.78,
+     "end": 16.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.08,
+   "end": 17.19,
+   "text": "porra nenhuma, mano",
+   "words": [
+    {
+     "word": "porra",
+     "start": 16.08,
+     "end": 16.38
+    },
+    {
+     "word": "nenhuma,",
+     "start": 16.38,
+     "end": 16.62
+    },
+    {
+     "word": "mano",
+     "start": 16.86,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.08,
+   "end": 18.9,
+   "text": "esse daqui é do jeito que ele",
+   "words": [
+    {
+     "word": "esse",
+     "start": 18.08,
+     "end": 18.16
+    },
+    {
+     "word": "daqui",
+     "start": 18.16,
+     "end": 18.32
+    },
+    {
+     "word": "é",
+     "start": 18.32,
+     "end": 18.44
+    },
+    {
+     "word": "do",
+     "start": 18.44,
+     "end": 18.54
+    },
+    {
+     "word": "jeito",
+     "start": 18.54,
+     "end": 18.74
+    },
+    {
+     "word": "que",
+     "start": 18.74,
+     "end": 18.84
+    },
+    {
+     "word": "ele",
+     "start": 18.84,
+     "end": 18.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.94,
+   "end": 20.13,
+   "text": "lançou em 2015",
+   "words": [
+    {
+     "word": "lançou",
+     "start": 18.94,
+     "end": 19.34
+    },
+    {
+     "word": "em",
+     "start": 19.34,
+     "end": 19.4
+    },
+    {
+     "word": "2015",
+     "start": 19.4,
+     "end": 20.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.17,
+   "end": 23.13,
+   "text": "Irmão, cara, é",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 22.17,
+     "end": 22.57
+    },
+    {
+     "word": "cara,",
+     "start": 22.75,
+     "end": 22.93
+    },
+    {
+     "word": "é",
+     "start": 23.07,
+     "end": 23.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.17,
+   "end": 23.97,
+   "text": "que, mano acho",
+   "words": [
+    {
+     "word": "que,",
+     "start": 23.17,
+     "end": 23.31
+    },
+    {
+     "word": "mano",
+     "start": 23.37,
+     "end": 23.51
+    },
+    {
+     "word": "acho",
+     "start": 23.79,
+     "end": 23.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.01,
+   "end": 25.27,
+   "text": "o 2015 mais bonito",
+   "words": [
+    {
+     "word": "o",
+     "start": 24.01,
+     "end": 24.13
+    },
+    {
+     "word": "2015",
+     "start": 24.13,
+     "end": 24.57
+    },
+    {
+     "word": "mais",
+     "start": 24.57,
+     "end": 24.91
+    },
+    {
+     "word": "bonito",
+     "start": 24.91,
+     "end": 25.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.31,
+   "end": 26.37,
+   "text": "cara O outro ficou",
+   "words": [
+    {
+     "word": "cara",
+     "start": 25.31,
+     "end": 25.57
+    },
+    {
+     "word": "O",
+     "start": 25.57,
+     "end": 26.03
+    },
+    {
+     "word": "outro",
+     "start": 26.03,
+     "end": 26.21
+    },
+    {
+     "word": "ficou",
+     "start": 26.21,
+     "end": 26.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.41,
+   "end": 27.03,
+   "text": "muito realista",
+   "words": [
+    {
+     "word": "muito",
+     "start": 26.41,
+     "end": 26.61
+    },
+    {
+     "word": "realista",
+     "start": 26.61,
+     "end": 27.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.07,
+   "end": 27.81,
+   "text": "perdeu as cores",
+   "words": [
+    {
+     "word": "perdeu",
+     "start": 27.07,
+     "end": 27.41
+    },
+    {
+     "word": "as",
+     "start": 27.41,
+     "end": 27.55
+    },
+    {
+     "word": "cores",
+     "start": 27.55,
+     "end": 27.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.85,
+   "end": 29.25,
+   "text": "mano O de 2015",
+   "words": [
+    {
+     "word": "mano",
+     "start": 27.85,
+     "end": 28.07
+    },
+    {
+     "word": "O",
+     "start": 28.07,
+     "end": 28.43
+    },
+    {
+     "word": "de",
+     "start": 28.43,
+     "end": 28.51
+    },
+    {
+     "word": "2015",
+     "start": 28.51,
+     "end": 29.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.29,
+   "end": 30.37,
+   "text": "ele é todo coloridão",
+   "words": [
+    {
+     "word": "ele",
+     "start": 29.29,
+     "end": 29.49
+    },
+    {
+     "word": "é",
+     "start": 29.49,
+     "end": 29.59
+    },
+    {
+     "word": "todo",
+     "start": 29.59,
+     "end": 29.77
+    },
+    {
+     "word": "coloridão",
+     "start": 29.77,
+     "end": 30.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.41,
+   "end": 31.49,
+   "text": "Parece uma pintura",
+   "words": [
+    {
+     "word": "Parece",
+     "start": 30.41,
+     "end": 30.65
+    },
+    {
+     "word": "uma",
+     "start": 30.65,
+     "end": 30.81
+    },
+    {
+     "word": "pintura",
+     "start": 30.81,
+     "end": 31.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.53,
+   "end": 32.18,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 31.53,
+     "end": 31.57
+    },
+    {
+     "word": "ligado?",
+     "start": 31.57,
+     "end": 32.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.35,
+   "end": 33.77,
+   "text": "O atual, com os gráficos",
+   "words": [
+    {
+     "word": "O",
+     "start": 32.35,
+     "end": 32.71
+    },
+    {
+     "word": "atual,",
+     "start": 32.71,
+     "end": 33.11
+    },
+    {
+     "word": "com",
+     "start": 33.29,
+     "end": 33.37
+    },
+    {
+     "word": "os",
+     "start": 33.37,
+     "end": 33.47
+    },
+    {
+     "word": "gráficos",
+     "start": 33.47,
+     "end": 33.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.81,
+   "end": 34.79,
+   "text": "realistas De Ray",
+   "words": [
+    {
+     "word": "realistas",
+     "start": 33.81,
+     "end": 34.33
+    },
+    {
+     "word": "De",
+     "start": 34.33,
+     "end": 34.53
+    },
+    {
+     "word": "Ray",
+     "start": 34.53,
+     "end": 34.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.83,
+   "end": 35.59,
+   "text": "Tracing, ele fica",
+   "words": [
+    {
+     "word": "Tracing,",
+     "start": 34.83,
+     "end": 35.23
+    },
+    {
+     "word": "ele",
+     "start": 35.25,
+     "end": 35.41
+    },
+    {
+     "word": "fica",
+     "start": 35.41,
+     "end": 35.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.63,
+   "end": 36.97,
+   "text": "sem cor, parece Ele",
+   "words": [
+    {
+     "word": "sem",
+     "start": 35.63,
+     "end": 35.85
+    },
+    {
+     "word": "cor,",
+     "start": 35.85,
+     "end": 36.15
+    },
+    {
+     "word": "parece",
+     "start": 36.19,
+     "end": 36.59
+    },
+    {
+     "word": "Ele",
+     "start": 36.59,
+     "end": 36.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.01,
+   "end": 37.95,
+   "text": "fica muito realista",
+   "words": [
+    {
+     "word": "fica",
+     "start": 37.01,
+     "end": 37.25
+    },
+    {
+     "word": "muito",
+     "start": 37.25,
+     "end": 37.43
+    },
+    {
+     "word": "realista",
+     "start": 37.43,
+     "end": 37.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.99,
+   "end": 38.55,
+   "text": "não sei explicar",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.99,
+     "end": 38.11
+    },
+    {
+     "word": "sei",
+     "start": 38.11,
+     "end": 38.21
+    },
+    {
+     "word": "explicar",
+     "start": 38.21,
+     "end": 38.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.59,
+   "end": 41.06,
+   "text": "É lindo, mas Mas",
+   "words": [
+    {
+     "word": "É",
+     "start": 38.59,
+     "end": 39.15
+    },
+    {
+     "word": "lindo,",
+     "start": 39.43,
+     "end": 39.81
+    },
+    {
+     "word": "mas",
+     "start": 39.91,
+     "end": 40.17
+    },
+    {
+     "word": "Mas",
+     "start": 40.17,
+     "end": 41.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.44,
+   "end": 42.3,
+   "text": "eu acho que o original tem",
+   "words": [
+    {
+     "word": "eu",
+     "start": 41.44,
+     "end": 41.58
+    },
+    {
+     "word": "acho",
+     "start": 41.58,
+     "end": 41.7
+    },
+    {
+     "word": "que",
+     "start": 41.7,
+     "end": 41.8
+    },
+    {
+     "word": "o",
+     "start": 41.8,
+     "end": 41.85
+    },
+    {
+     "word": "original",
+     "start": 41.85,
+     "end": 42.14
+    },
+    {
+     "word": "tem",
+     "start": 42.14,
+     "end": 42.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.34,
+   "end": 43.55,
+   "text": "um charme, velho",
+   "words": [
+    {
+     "word": "um",
+     "start": 42.34,
+     "end": 42.46
+    },
+    {
+     "word": "charme,",
+     "start": 42.46,
+     "end": 42.92
+    },
+    {
+     "word": "velho",
+     "start": 42.98,
+     "end": 43.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.72,
+   "end": 45.44,
+   "text": "Apesar que esse é",
+   "words": [
+    {
+     "word": "Apesar",
+     "start": 44.72,
+     "end": 45.14
+    },
+    {
+     "word": "que",
+     "start": 45.14,
+     "end": 45.24
+    },
+    {
+     "word": "esse",
+     "start": 45.24,
+     "end": 45.39
+    },
+    {
+     "word": "é",
+     "start": 45.39,
+     "end": 45.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.32,
+   "end": 45.94,
+   "text": "o original, não",
+   "words": [
+    {
+     "word": "o",
+     "start": 45.32,
+     "end": 45.4
+    },
+    {
+     "word": "original,",
+     "start": 45.4,
+     "end": 45.74
+    },
+    {
+     "word": "não",
+     "start": 45.86,
+     "end": 45.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.98,
+   "end": 47.22,
+   "text": "é o remaster, não",
+   "words": [
+    {
+     "word": "é",
+     "start": 45.98,
+     "end": 46.08
+    },
+    {
+     "word": "o",
+     "start": 46.08,
+     "end": 46.52
+    },
+    {
+     "word": "remaster,",
+     "start": 46.52,
+     "end": 47.0
+    },
+    {
+     "word": "não",
+     "start": 47.1,
+     "end": 47.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.26,
+   "end": 47.99,
+   "text": "Por",
+   "words": [
+    {
+     "word": "Por",
+     "start": 47.26,
+     "end": 47.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.6,
+   "end": 53.35,
+   "text": "isso",
+   "words": [
+    {
+     "word": "isso",
+     "start": 52.6,
+     "end": 53.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.0,
+   "end": 56.76,
+   "text": "que tem vento, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 56.0,
+     "end": 56.1
+    },
+    {
+     "word": "tem",
+     "start": 56.1,
+     "end": 56.24
+    },
+    {
+     "word": "vento,",
+     "start": 56.24,
+     "end": 56.66
+    },
+    {
+     "word": "mano",
+     "start": 56.66,
+     "end": 56.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.8,
+   "end": 57.47,
+   "text": "Só",
+   "words": [
+    {
+     "word": "Só",
+     "start": 56.8,
+     "end": 57.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.89,
+   "end": 60.43,
+   "text": "desligar o Ray",
+   "words": [
+    {
+     "word": "desligar",
+     "start": 59.89,
+     "end": 60.21
+    },
+    {
+     "word": "o",
+     "start": 60.21,
+     "end": 60.29
+    },
+    {
+     "word": "Ray",
+     "start": 60.29,
+     "end": 60.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.47,
+   "end": 61.39,
+   "text": "Tracing Cara, eu",
+   "words": [
+    {
+     "word": "Tracing",
+     "start": 60.47,
+     "end": 60.91
+    },
+    {
+     "word": "Cara,",
+     "start": 60.91,
+     "end": 61.19
+    },
+    {
+     "word": "eu",
+     "start": 61.31,
+     "end": 61.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.43,
+   "end": 62.47,
+   "text": "nunca pensei nisso",
+   "words": [
+    {
+     "word": "nunca",
+     "start": 61.43,
+     "end": 61.93
+    },
+    {
+     "word": "pensei",
+     "start": 61.93,
+     "end": 62.27
+    },
+    {
+     "word": "nisso",
+     "start": 62.27,
+     "end": 62.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.51,
+   "end": 63.88,
+   "text": "mano Verdade",
+   "words": [
+    {
+     "word": "mano",
+     "start": 62.51,
+     "end": 62.79
+    },
+    {
+     "word": "Verdade",
+     "start": 62.91,
+     "end": 63.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.56,
+   "end": 65.24,
+   "text": "não tô nem zoando",
+   "words": [
+    {
+     "word": "não",
+     "start": 64.56,
+     "end": 64.66
+    },
+    {
+     "word": "tô",
+     "start": 64.66,
+     "end": 64.76
+    },
+    {
+     "word": "nem",
+     "start": 64.76,
+     "end": 64.88
+    },
+    {
+     "word": "zoando",
+     "start": 64.88,
+     "end": 65.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.28,
+   "end": 65.92,
+   "text": "tô falando super",
+   "words": [
+    {
+     "word": "tô",
+     "start": 65.28,
+     "end": 65.38
+    },
+    {
+     "word": "falando",
+     "start": 65.38,
+     "end": 65.68
+    },
+    {
+     "word": "super",
+     "start": 65.68,
+     "end": 65.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.96,
+   "end": 66.97,
+   "text": "sério, bizarro mesmo",
+   "words": [
+    {
+     "word": "sério,",
+     "start": 65.96,
+     "end": 66.24
+    },
+    {
+     "word": "bizarro",
+     "start": 66.28,
+     "end": 66.58
+    },
+    {
+     "word": "mesmo",
+     "start": 66.58,
+     "end": 66.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.57,
+   "end": 69.81,
+   "text": "Você agora me pegou",
+   "words": [
+    {
+     "word": "Você",
+     "start": 68.57,
+     "end": 69.09
+    },
+    {
+     "word": "agora",
+     "start": 69.09,
+     "end": 69.35
+    },
+    {
+     "word": "me",
+     "start": 69.35,
+     "end": 69.53
+    },
+    {
+     "word": "pegou",
+     "start": 69.53,
+     "end": 69.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.85,
+   "end": 71.35,
+   "text": "assim De uma forma que eu nunca",
+   "words": [
+    {
+     "word": "assim",
+     "start": 69.85,
+     "end": 70.01
+    },
+    {
+     "word": "De",
+     "start": 70.01,
+     "end": 70.51
+    },
+    {
+     "word": "uma",
+     "start": 70.59,
+     "end": 70.67
+    },
+    {
+     "word": "forma",
+     "start": 70.67,
+     "end": 70.91
+    },
+    {
+     "word": "que",
+     "start": 70.91,
+     "end": 71.05
+    },
+    {
+     "word": "eu",
+     "start": 71.05,
+     "end": 71.17
+    },
+    {
+     "word": "nunca",
+     "start": 71.17,
+     "end": 71.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.39,
+   "end": 71.99,
+   "text": "imaginei que alguém",
+   "words": [
+    {
+     "word": "imaginei",
+     "start": 71.39,
+     "end": 71.81
+    },
+    {
+     "word": "que",
+     "start": 71.81,
+     "end": 71.89
+    },
+    {
+     "word": "alguém",
+     "start": 71.89,
+     "end": 71.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.03,
+   "end": 72.82,
+   "text": "me pegaria",
+   "words": [
+    {
+     "word": "me",
+     "start": 72.03,
+     "end": 72.15
+    },
+    {
+     "word": "pegaria",
+     "start": 72.15,
+     "end": 72.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.84,
+   "end": 74.39,
+   "text": "Assustador eu não",
+   "words": [
+    {
+     "word": "Assustador",
+     "start": 73.84,
+     "end": 74.2
+    },
+    {
+     "word": "eu",
+     "start": 74.2,
+     "end": 74.34
+    },
+    {
+     "word": "não",
+     "start": 74.34,
+     "end": 74.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.42,
+   "end": 75.75,
+   "text": "ter pensado nisso Eu",
+   "words": [
+    {
+     "word": "ter",
+     "start": 74.42,
+     "end": 74.52
+    },
+    {
+     "word": "pensado",
+     "start": 74.52,
+     "end": 74.86
+    },
+    {
+     "word": "nisso",
+     "start": 74.86,
+     "end": 75.1
+    },
+    {
+     "word": "Eu",
+     "start": 75.1,
+     "end": 75.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.93,
+   "end": 78.13,
+   "text": "não tô sendo irônico, eu realmente nunca",
+   "words": [
+    {
+     "word": "não",
+     "start": 76.93,
+     "end": 77.03
+    },
+    {
+     "word": "tô",
+     "start": 77.03,
+     "end": 77.13
+    },
+    {
+     "word": "sendo",
+     "start": 77.13,
+     "end": 77.33
+    },
+    {
+     "word": "irônico,",
+     "start": 77.33,
+     "end": 77.67
+    },
+    {
+     "word": "eu",
+     "start": 77.71,
+     "end": 77.77
+    },
+    {
+     "word": "realmente",
+     "start": 77.77,
+     "end": 77.99
+    },
+    {
+     "word": "nunca",
+     "start": 77.99,
+     "end": 78.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.17,
+   "end": 78.67,
+   "text": "pensei nisso",
+   "words": [
+    {
+     "word": "pensei",
+     "start": 78.17,
+     "end": 78.53
+    },
+    {
+     "word": "nisso",
+     "start": 78.53,
+     "end": 78.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.71,
+   "end": 79.44,
+   "text": "Mas agora eu vou",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 78.71,
+     "end": 79.07
+    },
+    {
+     "word": "agora",
+     "start": 79.07,
+     "end": 79.25
+    },
+    {
+     "word": "eu",
+     "start": 79.25,
+     "end": 79.39
+    },
+    {
+     "word": "vou",
+     "start": 79.39,
+     "end": 79.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.45,
+   "end": 80.74,
+   "text": "ficar com o de 2015 mesmo",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 79.45,
+     "end": 79.61
+    },
+    {
+     "word": "com",
+     "start": 79.61,
+     "end": 79.71
+    },
+    {
+     "word": "o",
+     "start": 79.71,
+     "end": 79.76
+    },
+    {
+     "word": "de",
+     "start": 79.76,
+     "end": 79.81
+    },
+    {
+     "word": "2015",
+     "start": 79.81,
+     "end": 80.23
+    },
+    {
+     "word": "mesmo",
+     "start": 80.23,
+     "end": 80.74
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

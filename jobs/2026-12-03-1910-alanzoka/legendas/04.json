@@ -1,0 +1,730 @@
+{
+ "segments": [
+  {
+   "start": 4.94,
+   "end": 5.64,
+   "text": "Você já encontrou",
+   "words": [
+    {
+     "word": "Você",
+     "start": 4.94,
+     "end": 5.14
+    },
+    {
+     "word": "já",
+     "start": 5.14,
+     "end": 5.24
+    },
+    {
+     "word": "encontrou",
+     "start": 5.24,
+     "end": 5.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.68,
+   "end": 6.18,
+   "text": "alguém que você",
+   "words": [
+    {
+     "word": "alguém",
+     "start": 5.68,
+     "end": 5.86
+    },
+    {
+     "word": "que",
+     "start": 5.86,
+     "end": 5.98
+    },
+    {
+     "word": "você",
+     "start": 5.98,
+     "end": 6.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.22,
+   "end": 7.31,
+   "text": "é ídolo ou fã?",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.22,
+     "end": 6.4
+    },
+    {
+     "word": "ídolo",
+     "start": 6.4,
+     "end": 6.6
+    },
+    {
+     "word": "ou",
+     "start": 6.6,
+     "end": 6.86
+    },
+    {
+     "word": "fã?",
+     "start": 6.86,
+     "end": 7.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.35,
+   "end": 8.31,
+   "text": "Sim, mano, toda vez",
+   "words": [
+    {
+     "word": "Sim,",
+     "start": 7.35,
+     "end": 7.65
+    },
+    {
+     "word": "mano,",
+     "start": 7.79,
+     "end": 7.95
+    },
+    {
+     "word": "toda",
+     "start": 8.05,
+     "end": 8.19
+    },
+    {
+     "word": "vez",
+     "start": 8.19,
+     "end": 8.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.35,
+   "end": 9.16,
+   "text": "que eu vou no banheiro que eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.35,
+     "end": 8.45
+    },
+    {
+     "word": "eu",
+     "start": 8.45,
+     "end": 8.5
+    },
+    {
+     "word": "vou",
+     "start": 8.5,
+     "end": 8.57
+    },
+    {
+     "word": "no",
+     "start": 8.57,
+     "end": 8.67
+    },
+    {
+     "word": "banheiro",
+     "start": 8.67,
+     "end": 9.01
+    },
+    {
+     "word": "que",
+     "start": 9.01,
+     "end": 9.11
+    },
+    {
+     "word": "eu",
+     "start": 9.11,
+     "end": 9.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.17,
+   "end": 9.87,
+   "text": "me olho no espelho",
+   "words": [
+    {
+     "word": "me",
+     "start": 9.17,
+     "end": 9.25
+    },
+    {
+     "word": "olho",
+     "start": 9.25,
+     "end": 9.35
+    },
+    {
+     "word": "no",
+     "start": 9.35,
+     "end": 9.45
+    },
+    {
+     "word": "espelho",
+     "start": 9.45,
+     "end": 9.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.91,
+   "end": 15.279,
+   "text": "eu encontro meu ídolo",
+   "words": [
+    {
+     "word": "eu",
+     "start": 9.91,
+     "end": 10.05
+    },
+    {
+     "word": "encontro",
+     "start": 10.05,
+     "end": 10.33
+    },
+    {
+     "word": "meu",
+     "start": 10.33,
+     "end": 12.326
+    },
+    {
+     "word": "ídolo",
+     "start": 12.326,
+     "end": 15.279
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.319,
+   "end": 20.06,
+   "text": "Caralho!",
+   "words": [
+    {
+     "word": "Caralho!",
+     "start": 15.319,
+     "end": 20.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.95,
+   "end": 22.69,
+   "text": "Cara, nunca joguei",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 21.95,
+     "end": 22.21
+    },
+    {
+     "word": "nunca",
+     "start": 22.31,
+     "end": 22.41
+    },
+    {
+     "word": "joguei",
+     "start": 22.41,
+     "end": 22.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.73,
+   "end": 23.6,
+   "text": "de andarilho, tá?",
+   "words": [
+    {
+     "word": "de",
+     "start": 22.73,
+     "end": 22.79
+    },
+    {
+     "word": "andarilho,",
+     "start": 22.79,
+     "end": 23.25
+    },
+    {
+     "word": "tá?",
+     "start": 23.27,
+     "end": 23.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.85,
+   "end": 29.18,
+   "text": "Primeira vez Tem",
+   "words": [
+    {
+     "word": "Primeira",
+     "start": 27.85,
+     "end": 28.21
+    },
+    {
+     "word": "vez",
+     "start": 28.21,
+     "end": 28.49
+    },
+    {
+     "word": "Tem",
+     "start": 28.49,
+     "end": 29.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.09,
+   "end": 44.73,
+   "text": "como roubar banco",
+   "words": [
+    {
+     "word": "como",
+     "start": 44.09,
+     "end": 44.29
+    },
+    {
+     "word": "roubar",
+     "start": 44.29,
+     "end": 44.55
+    },
+    {
+     "word": "banco",
+     "start": 44.55,
+     "end": 44.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.77,
+   "end": 46.16,
+   "text": "e sair com a bebezinha aí?",
+   "words": [
+    {
+     "word": "e",
+     "start": 44.77,
+     "end": 44.91
+    },
+    {
+     "word": "sair",
+     "start": 44.91,
+     "end": 44.97
+    },
+    {
+     "word": "com",
+     "start": 44.97,
+     "end": 45.09
+    },
+    {
+     "word": "a",
+     "start": 45.09,
+     "end": 45.17
+    },
+    {
+     "word": "bebezinha",
+     "start": 45.17,
+     "end": 45.65
+    },
+    {
+     "word": "aí?",
+     "start": 45.65,
+     "end": 46.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.44,
+   "end": 47.24,
+   "text": "Irmão, eu vou até",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 46.44,
+     "end": 46.78
+    },
+    {
+     "word": "eu",
+     "start": 46.96,
+     "end": 47.02
+    },
+    {
+     "word": "vou",
+     "start": 47.02,
+     "end": 47.14
+    },
+    {
+     "word": "até",
+     "start": 47.14,
+     "end": 47.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.28,
+   "end": 48.56,
+   "text": "abrir meu Play 5",
+   "words": [
+    {
+     "word": "abrir",
+     "start": 47.28,
+     "end": 47.58
+    },
+    {
+     "word": "meu",
+     "start": 47.58,
+     "end": 47.84
+    },
+    {
+     "word": "Play",
+     "start": 47.84,
+     "end": 48.22
+    },
+    {
+     "word": "5",
+     "start": 48.22,
+     "end": 48.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.6,
+   "end": 49.74,
+   "text": "que eu vou baixar",
+   "words": [
+    {
+     "word": "que",
+     "start": 48.6,
+     "end": 48.78
+    },
+    {
+     "word": "eu",
+     "start": 48.78,
+     "end": 48.88
+    },
+    {
+     "word": "vou",
+     "start": 48.88,
+     "end": 49.24
+    },
+    {
+     "word": "baixar",
+     "start": 49.24,
+     "end": 49.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.78,
+   "end": 50.36,
+   "text": "GTA de novo",
+   "words": [
+    {
+     "word": "GTA",
+     "start": 49.78,
+     "end": 50.02
+    },
+    {
+     "word": "de",
+     "start": 50.02,
+     "end": 50.26
+    },
+    {
+     "word": "novo",
+     "start": 50.26,
+     "end": 50.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.4,
+   "end": 51.28,
+   "text": "na minha conta agora",
+   "words": [
+    {
+     "word": "na",
+     "start": 50.4,
+     "end": 50.52
+    },
+    {
+     "word": "minha",
+     "start": 50.52,
+     "end": 50.68
+    },
+    {
+     "word": "conta",
+     "start": 50.68,
+     "end": 51.02
+    },
+    {
+     "word": "agora",
+     "start": 51.02,
+     "end": 51.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.32,
+   "end": 52.57,
+   "text": "Eu zerei o jogo",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 51.32,
+     "end": 51.78
+    },
+    {
+     "word": "zerei",
+     "start": 52.15,
+     "end": 52.37
+    },
+    {
+     "word": "o",
+     "start": 52.37,
+     "end": 52.47
+    },
+    {
+     "word": "jogo",
+     "start": 52.47,
+     "end": 52.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.61,
+   "end": 53.93,
+   "text": "na minha conta da Nova Zelândia",
+   "words": [
+    {
+     "word": "na",
+     "start": 52.61,
+     "end": 52.73
+    },
+    {
+     "word": "minha",
+     "start": 52.73,
+     "end": 52.83
+    },
+    {
+     "word": "conta",
+     "start": 52.83,
+     "end": 53.07
+    },
+    {
+     "word": "da",
+     "start": 53.07,
+     "end": 53.21
+    },
+    {
+     "word": "Nova",
+     "start": 53.21,
+     "end": 53.41
+    },
+    {
+     "word": "Zelândia",
+     "start": 53.41,
+     "end": 53.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.97,
+   "end": 54.61,
+   "text": "né? Agora eu vou ter",
+   "words": [
+    {
+     "word": "né?",
+     "start": 53.97,
+     "end": 54.05
+    },
+    {
+     "word": "Agora",
+     "start": 54.17,
+     "end": 54.35
+    },
+    {
+     "word": "eu",
+     "start": 54.35,
+     "end": 54.47
+    },
+    {
+     "word": "vou",
+     "start": 54.47,
+     "end": 54.55
+    },
+    {
+     "word": "ter",
+     "start": 54.55,
+     "end": 54.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.65,
+   "end": 55.45,
+   "text": "que baixar a versão",
+   "words": [
+    {
+     "word": "que",
+     "start": 54.65,
+     "end": 54.75
+    },
+    {
+     "word": "baixar",
+     "start": 54.75,
+     "end": 55.13
+    },
+    {
+     "word": "a",
+     "start": 55.13,
+     "end": 55.23
+    },
+    {
+     "word": "versão",
+     "start": 55.23,
+     "end": 55.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.49,
+   "end": 56.92,
+   "text": "americana pra",
+   "words": [
+    {
+     "word": "americana",
+     "start": 55.49,
+     "end": 56.15
+    },
+    {
+     "word": "pra",
+     "start": 56.15,
+     "end": 56.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.33,
+   "end": 57.88,
+   "text": "jogar ele na",
+   "words": [
+    {
+     "word": "jogar",
+     "start": 57.33,
+     "end": 57.71
+    },
+    {
+     "word": "ele",
+     "start": 57.71,
+     "end": 57.83
+    },
+    {
+     "word": "na",
+     "start": 57.83,
+     "end": 57.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.89,
+   "end": 58.59,
+   "text": "minha conta agora",
+   "words": [
+    {
+     "word": "minha",
+     "start": 57.89,
+     "end": 58.01
+    },
+    {
+     "word": "conta",
+     "start": 58.01,
+     "end": 58.37
+    },
+    {
+     "word": "agora",
+     "start": 58.37,
+     "end": 58.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.63,
+   "end": 59.09,
+   "text": "vou ter que jogar",
+   "words": [
+    {
+     "word": "vou",
+     "start": 58.63,
+     "end": 58.75
+    },
+    {
+     "word": "ter",
+     "start": 58.75,
+     "end": 58.89
+    },
+    {
+     "word": "que",
+     "start": 58.89,
+     "end": 58.95
+    },
+    {
+     "word": "jogar",
+     "start": 58.95,
+     "end": 59.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.13,
+   "end": 60.16,
+   "text": "na minha conta agora",
+   "words": [
+    {
+     "word": "na",
+     "start": 59.13,
+     "end": 59.23
+    },
+    {
+     "word": "minha",
+     "start": 59.23,
+     "end": 59.37
+    },
+    {
+     "word": "conta",
+     "start": 59.37,
+     "end": 59.69
+    },
+    {
+     "word": "agora",
+     "start": 59.69,
+     "end": 60.16
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
