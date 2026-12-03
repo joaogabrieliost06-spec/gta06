@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, quicksave, Alt+S, poção de cura, flecha de água benta, Hammerites, Cutty, mansão, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:00", "fim": "0:00:45", "titulo": "ERRO MEU, ESQUECI DE SALVAR"},
+  {"id": "02", "inicio": "0:07:38", "fim": "0:08:48", "titulo": "ACHEI O BOTÃO DE SALVAR"},
+  {"id": "03", "inicio": "0:09:20", "fim": "0:10:22", "titulo": "NÃO QUESTIONE MEUS MÉTODOS"},
+  {"id": "04", "inicio": "0:18:40", "fim": "0:20:00", "titulo": "NOSSO MOMENTO DE BRILHAR"}
+ ]
+}
