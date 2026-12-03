@@ -1,0 +1,519 @@
+{
+ "segments": [
+  {
+   "start": 5.71,
+   "end": 6.23,
+   "text": "Meu Deus, eu não",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 5.71,
+     "end": 5.91
+    },
+    {
+     "word": "Deus,",
+     "start": 5.91,
+     "end": 6.01
+    },
+    {
+     "word": "eu",
+     "start": 6.13,
+     "end": 6.18
+    },
+    {
+     "word": "não",
+     "start": 6.18,
+     "end": 6.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.19,
+   "end": 6.79,
+   "text": "devia ter acordado",
+   "words": [
+    {
+     "word": "devia",
+     "start": 6.19,
+     "end": 6.35
+    },
+    {
+     "word": "ter",
+     "start": 6.35,
+     "end": 6.49
+    },
+    {
+     "word": "acordado",
+     "start": 6.49,
+     "end": 6.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.83,
+   "end": 7.58,
+   "text": "ele, eu acho",
+   "words": [
+    {
+     "word": "ele,",
+     "start": 6.83,
+     "end": 7.03
+    },
+    {
+     "word": "eu",
+     "start": 7.03,
+     "end": 7.13
+    },
+    {
+     "word": "acho",
+     "start": 7.13,
+     "end": 7.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.27,
+   "end": 10.3,
+   "text": "Errei?",
+   "words": [
+    {
+     "word": "Errei?",
+     "start": 9.27,
+     "end": 10.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.68,
+   "end": 15.33,
+   "text": "Ué",
+   "words": [
+    {
+     "word": "Ué",
+     "start": 14.68,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.73,
+   "end": 18.33,
+   "text": "ué",
+   "words": [
+    {
+     "word": "ué",
+     "start": 17.73,
+     "end": 18.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.59,
+   "end": 22.73,
+   "text": "mano, ele é insano",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 21.59,
+     "end": 21.77
+    },
+    {
+     "word": "ele",
+     "start": 22.05,
+     "end": 22.25
+    },
+    {
+     "word": "é",
+     "start": 22.25,
+     "end": 22.37
+    },
+    {
+     "word": "insano",
+     "start": 22.37,
+     "end": 22.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.77,
+   "end": 23.5,
+   "text": "Pô",
+   "words": [
+    {
+     "word": "Pô",
+     "start": 22.77,
+     "end": 23.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.74,
+   "end": 35.28,
+   "text": "acho que tá aí",
+   "words": [
+    {
+     "word": "acho",
+     "start": 34.74,
+     "end": 34.78
+    },
+    {
+     "word": "que",
+     "start": 34.78,
+     "end": 34.88
+    },
+    {
+     "word": "tá",
+     "start": 34.88,
+     "end": 35.02
+    },
+    {
+     "word": "aí",
+     "start": 35.02,
+     "end": 35.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.32,
+   "end": 36.05,
+   "text": "hein Aqui",
+   "words": [
+    {
+     "word": "hein",
+     "start": 35.32,
+     "end": 35.46
+    },
+    {
+     "word": "Aqui",
+     "start": 35.46,
+     "end": 36.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.87,
+   "end": 43.25,
+   "text": "água benta, flecha",
+   "words": [
+    {
+     "word": "água",
+     "start": 41.87,
+     "end": 42.11
+    },
+    {
+     "word": "benta,",
+     "start": 42.11,
+     "end": 42.67
+    },
+    {
+     "word": "flecha",
+     "start": 42.79,
+     "end": 43.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.29,
+   "end": 44.13,
+   "text": "de água benta",
+   "words": [
+    {
+     "word": "de",
+     "start": 43.29,
+     "end": 43.41
+    },
+    {
+     "word": "água",
+     "start": 43.41,
+     "end": 43.59
+    },
+    {
+     "word": "benta",
+     "start": 43.59,
+     "end": 44.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.17,
+   "end": 45.37,
+   "text": "Meu Deus, é nosso",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 44.17,
+     "end": 44.71
+    },
+    {
+     "word": "Deus,",
+     "start": 44.99,
+     "end": 45.13
+    },
+    {
+     "word": "é",
+     "start": 45.21,
+     "end": 45.26
+    },
+    {
+     "word": "nosso",
+     "start": 45.26,
+     "end": 45.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.41,
+   "end": 46.33,
+   "text": "momento de brilhar",
+   "words": [
+    {
+     "word": "momento",
+     "start": 45.41,
+     "end": 45.75
+    },
+    {
+     "word": "de",
+     "start": 45.75,
+     "end": 45.93
+    },
+    {
+     "word": "brilhar",
+     "start": 45.93,
+     "end": 46.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.37,
+   "end": 46.97,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 46.37,
+     "end": 46.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.58,
+   "end": 61.47,
+   "text": "Nice, água benta",
+   "words": [
+    {
+     "word": "Nice,",
+     "start": 59.58,
+     "end": 60.0
+    },
+    {
+     "word": "água",
+     "start": 60.24,
+     "end": 60.52
+    },
+    {
+     "word": "benta",
+     "start": 60.52,
+     "end": 61.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.77,
+   "end": 64.42,
+   "text": "Nice",
+   "words": [
+    {
+     "word": "Nice",
+     "start": 63.77,
+     "end": 64.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.57,
+   "end": 69.17,
+   "text": "Acabou minhas",
+   "words": [
+    {
+     "word": "Acabou",
+     "start": 68.57,
+     "end": 68.97
+    },
+    {
+     "word": "minhas",
+     "start": 68.97,
+     "end": 69.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.21,
+   "end": 69.71,
+   "text": "flechas de água",
+   "words": [
+    {
+     "word": "flechas",
+     "start": 69.21,
+     "end": 69.51
+    },
+    {
+     "word": "de",
+     "start": 69.51,
+     "end": 69.63
+    },
+    {
+     "word": "água",
+     "start": 69.63,
+     "end": 69.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.75,
+   "end": 71.55,
+   "text": "benta, mano. Fato",
+   "words": [
+    {
+     "word": "benta,",
+     "start": 69.75,
+     "end": 70.11
+    },
+    {
+     "word": "mano.",
+     "start": 70.13,
+     "end": 70.31
+    },
+    {
+     "word": "Fato",
+     "start": 70.75,
+     "end": 71.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.59,
+   "end": 72.19,
+   "text": "nice",
+   "words": [
+    {
+     "word": "nice",
+     "start": 71.59,
+     "end": 72.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.16,
+   "end": 74.37,
+   "text": "tudo bem Tô",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 73.16,
+     "end": 73.58
+    },
+    {
+     "word": "bem",
+     "start": 73.58,
+     "end": 73.74
+    },
+    {
+     "word": "Tô",
+     "start": 73.74,
+     "end": 74.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.78,
+   "end": 75.85,
+   "text": "louco, pô",
+   "words": [
+    {
+     "word": "louco,",
+     "start": 74.78,
+     "end": 75.12
+    },
+    {
+     "word": "pô",
+     "start": 75.12,
+     "end": 75.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.84,
+   "end": 79.32,
+   "text": "foda que acabou",
+   "words": [
+    {
+     "word": "foda",
+     "start": 78.84,
+     "end": 78.96
+    },
+    {
+     "word": "que",
+     "start": 78.96,
+     "end": 79.06
+    },
+    {
+     "word": "acabou",
+     "start": 79.06,
+     "end": 79.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.36,
+   "end": 80.23,
+   "text": "minha flecha de água",
+   "words": [
+    {
+     "word": "minha",
+     "start": 79.36,
+     "end": 79.52
+    },
+    {
+     "word": "flecha",
+     "start": 79.52,
+     "end": 79.76
+    },
+    {
+     "word": "de",
+     "start": 79.76,
+     "end": 79.86
+    },
+    {
+     "word": "água",
+     "start": 79.86,
+     "end": 80.23
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

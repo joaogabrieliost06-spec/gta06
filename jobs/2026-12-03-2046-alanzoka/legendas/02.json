@@ -1,0 +1,1024 @@
+{
+ "segments": [
+  {
+   "start": 4.43,
+   "end": 5.17,
+   "text": "pô, qual que é o botão",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 4.43,
+     "end": 4.51
+    },
+    {
+     "word": "qual",
+     "start": 4.57,
+     "end": 4.73
+    },
+    {
+     "word": "que",
+     "start": 4.73,
+     "end": 4.79
+    },
+    {
+     "word": "é",
+     "start": 4.79,
+     "end": 4.85
+    },
+    {
+     "word": "o",
+     "start": 4.85,
+     "end": 4.91
+    },
+    {
+     "word": "botão",
+     "start": 4.91,
+     "end": 5.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.21,
+   "end": 6.29,
+   "text": "de quicksave, mano?",
+   "words": [
+    {
+     "word": "de",
+     "start": 5.21,
+     "end": 5.33
+    },
+    {
+     "word": "quicksave,",
+     "start": 5.33,
+     "end": 5.95
+    },
+    {
+     "word": "mano?",
+     "start": 6.11,
+     "end": 6.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.33,
+   "end": 7.13,
+   "text": "Existe um botão",
+   "words": [
+    {
+     "word": "Existe",
+     "start": 6.33,
+     "end": 6.77
+    },
+    {
+     "word": "um",
+     "start": 6.77,
+     "end": 6.89
+    },
+    {
+     "word": "botão",
+     "start": 6.89,
+     "end": 7.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.17,
+   "end": 8.88,
+   "text": "de quicksave Andar",
+   "words": [
+    {
+     "word": "de",
+     "start": 7.17,
+     "end": 7.29
+    },
+    {
+     "word": "quicksave",
+     "start": 7.29,
+     "end": 7.89
+    },
+    {
+     "word": "Andar",
+     "start": 7.89,
+     "end": 8.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.77,
+   "end": 11.79,
+   "text": "pra frente, mover",
+   "words": [
+    {
+     "word": "pra",
+     "start": 10.77,
+     "end": 10.95
+    },
+    {
+     "word": "frente,",
+     "start": 10.95,
+     "end": 11.39
+    },
+    {
+     "word": "mover",
+     "start": 11.51,
+     "end": 11.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.83,
+   "end": 12.77,
+   "text": "pra trás, virar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 11.83,
+     "end": 12.07
+    },
+    {
+     "word": "trás,",
+     "start": 12.07,
+     "end": 12.47
+    },
+    {
+     "word": "virar",
+     "start": 12.63,
+     "end": 12.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.81,
+   "end": 13.64,
+   "text": "pra direita, esquerda, olhar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 12.81,
+     "end": 12.89
+    },
+    {
+     "word": "direita,",
+     "start": 12.89,
+     "end": 13.19
+    },
+    {
+     "word": "esquerda,",
+     "start": 13.27,
+     "end": 13.55
+    },
+    {
+     "word": "olhar",
+     "start": 13.59,
+     "end": 13.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.67,
+   "end": 14.73,
+   "text": "pra baixo, inclinar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 13.67,
+     "end": 13.83
+    },
+    {
+     "word": "baixo,",
+     "start": 13.83,
+     "end": 14.17
+    },
+    {
+     "word": "inclinar",
+     "start": 14.33,
+     "end": 14.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.77,
+   "end": 15.89,
+   "text": "agachar, ficar",
+   "words": [
+    {
+     "word": "agachar,",
+     "start": 14.77,
+     "end": 15.27
+    },
+    {
+     "word": "ficar",
+     "start": 15.57,
+     "end": 15.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.93,
+   "end": 17.04,
+   "text": "agachado",
+   "words": [
+    {
+     "word": "agachado",
+     "start": 15.93,
+     "end": 17.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.79,
+   "end": 19.83,
+   "text": "pular, usar arma",
+   "words": [
+    {
+     "word": "pular,",
+     "start": 18.79,
+     "end": 19.03
+    },
+    {
+     "word": "usar",
+     "start": 19.15,
+     "end": 19.33
+    },
+    {
+     "word": "arma",
+     "start": 19.33,
+     "end": 19.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.87,
+   "end": 21.16,
+   "text": "bloquear É",
+   "words": [
+    {
+     "word": "bloquear",
+     "start": 19.87,
+     "end": 20.55
+    },
+    {
+     "word": "É",
+     "start": 20.55,
+     "end": 21.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.34,
+   "end": 23.99,
+   "text": "X1, X2, não entendi",
+   "words": [
+    {
+     "word": "X1,",
+     "start": 22.34,
+     "end": 22.74
+    },
+    {
+     "word": "X2,",
+     "start": 22.8,
+     "end": 23.2
+    },
+    {
+     "word": "não",
+     "start": 23.28,
+     "end": 23.34
+    },
+    {
+     "word": "entendi",
+     "start": 23.34,
+     "end": 23.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.67,
+   "end": 29.27,
+   "text": "Andar, deslocamento",
+   "words": [
+    {
+     "word": "Andar,",
+     "start": 27.67,
+     "end": 28.51
+    },
+    {
+     "word": "deslocamento",
+     "start": 28.79,
+     "end": 29.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.31,
+   "end": 30.71,
+   "text": "lateral, deixar item",
+   "words": [
+    {
+     "word": "lateral,",
+     "start": 29.31,
+     "end": 29.79
+    },
+    {
+     "word": "deixar",
+     "start": 30.09,
+     "end": 30.45
+    },
+    {
+     "word": "item",
+     "start": 30.45,
+     "end": 30.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.75,
+   "end": 31.42,
+   "text": "R",
+   "words": [
+    {
+     "word": "R",
+     "start": 30.75,
+     "end": 31.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.95,
+   "end": 33.6,
+   "text": "próximo item, tab",
+   "words": [
+    {
+     "word": "próximo",
+     "start": 31.95,
+     "end": 32.31
+    },
+    {
+     "word": "item,",
+     "start": 32.31,
+     "end": 32.77
+    },
+    {
+     "word": "tab",
+     "start": 33.05,
+     "end": 33.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.65,
+   "end": 35.79,
+   "text": "ou scroll do mouse",
+   "words": [
+    {
+     "word": "ou",
+     "start": 34.65,
+     "end": 34.81
+    },
+    {
+     "word": "scroll",
+     "start": 34.81,
+     "end": 35.09
+    },
+    {
+     "word": "do",
+     "start": 35.09,
+     "end": 35.23
+    },
+    {
+     "word": "mouse",
+     "start": 35.23,
+     "end": 35.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.83,
+   "end": 36.74,
+   "text": "item anterior",
+   "words": [
+    {
+     "word": "item",
+     "start": 35.83,
+     "end": 35.99
+    },
+    {
+     "word": "anterior",
+     "start": 35.99,
+     "end": 36.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.47,
+   "end": 38.46,
+   "text": "guardar item",
+   "words": [
+    {
+     "word": "guardar",
+     "start": 37.47,
+     "end": 37.91
+    },
+    {
+     "word": "item",
+     "start": 37.91,
+     "end": 38.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.66,
+   "end": 40.38,
+   "text": "próxima arma",
+   "words": [
+    {
+     "word": "próxima",
+     "start": 39.66,
+     "end": 39.94
+    },
+    {
+     "word": "arma",
+     "start": 39.94,
+     "end": 40.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.42,
+   "end": 41.28,
+   "text": "guardar arma, roda",
+   "words": [
+    {
+     "word": "guardar",
+     "start": 40.42,
+     "end": 40.8
+    },
+    {
+     "word": "arma,",
+     "start": 40.8,
+     "end": 41.04
+    },
+    {
+     "word": "roda",
+     "start": 41.16,
+     "end": 41.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.32,
+   "end": 42.51,
+   "text": "de ação de armas",
+   "words": [
+    {
+     "word": "de",
+     "start": 41.32,
+     "end": 41.46
+    },
+    {
+     "word": "ação",
+     "start": 41.46,
+     "end": 41.7
+    },
+    {
+     "word": "de",
+     "start": 41.7,
+     "end": 41.86
+    },
+    {
+     "word": "armas",
+     "start": 41.86,
+     "end": 42.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.9,
+   "end": 43.85,
+   "text": "ferramentas existem",
+   "words": [
+    {
+     "word": "ferramentas",
+     "start": 42.9,
+     "end": 43.3
+    },
+    {
+     "word": "existem",
+     "start": 43.3,
+     "end": 43.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.72,
+   "end": 45.46,
+   "text": "flecha de musgo",
+   "words": [
+    {
+     "word": "flecha",
+     "start": 44.72,
+     "end": 44.92
+    },
+    {
+     "word": "de",
+     "start": 44.92,
+     "end": 45.08
+    },
+    {
+     "word": "musgo",
+     "start": 45.08,
+     "end": 45.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.5,
+   "end": 46.56,
+   "text": "flecha de gás, poção",
+   "words": [
+    {
+     "word": "flecha",
+     "start": 45.5,
+     "end": 45.86
+    },
+    {
+     "word": "de",
+     "start": 45.86,
+     "end": 46.0
+    },
+    {
+     "word": "gás,",
+     "start": 46.0,
+     "end": 46.28
+    },
+    {
+     "word": "poção",
+     "start": 46.38,
+     "end": 46.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.6,
+   "end": 47.58,
+   "text": "de cura, mina ver",
+   "words": [
+    {
+     "word": "de",
+     "start": 46.6,
+     "end": 46.74
+    },
+    {
+     "word": "cura,",
+     "start": 46.74,
+     "end": 47.12
+    },
+    {
+     "word": "mina",
+     "start": 47.24,
+     "end": 47.4
+    },
+    {
+     "word": "ver",
+     "start": 47.4,
+     "end": 47.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.62,
+   "end": 49.19,
+   "text": "mapa, ver objetivos",
+   "words": [
+    {
+     "word": "mapa,",
+     "start": 47.62,
+     "end": 47.92
+    },
+    {
+     "word": "ver",
+     "start": 48.02,
+     "end": 48.16
+    },
+    {
+     "word": "objetivos",
+     "start": 48.16,
+     "end": 49.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.99,
+   "end": 50.95,
+   "text": "salvamento rápido",
+   "words": [
+    {
+     "word": "salvamento",
+     "start": 49.99,
+     "end": 50.39
+    },
+    {
+     "word": "rápido",
+     "start": 50.39,
+     "end": 50.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.99,
+   "end": 52.45,
+   "text": "puta, tinha, mano: Alt",
+   "words": [
+    {
+     "word": "puta,",
+     "start": 50.99,
+     "end": 51.23
+    },
+    {
+     "word": "tinha,",
+     "start": 51.23,
+     "end": 51.57
+    },
+    {
+     "word": "mano:",
+     "start": 51.73,
+     "end": 51.93
+    },
+    {
+     "word": "Alt",
+     "start": 51.93,
+     "end": 52.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.49,
+   "end": 53.5,
+   "text": "+S",
+   "words": [
+    {
+     "word": "+S",
+     "start": 52.49,
+     "end": 53.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.31,
+   "end": 56.77,
+   "text": "porra, eu não tinha",
+   "words": [
+    {
+     "word": "porra,",
+     "start": 55.31,
+     "end": 55.71
+    },
+    {
+     "word": "eu",
+     "start": 56.15,
+     "end": 56.55
+    },
+    {
+     "word": "não",
+     "start": 56.55,
+     "end": 56.65
+    },
+    {
+     "word": "tinha",
+     "start": 56.65,
+     "end": 56.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.81,
+   "end": 57.41,
+   "text": "visto da primeira",
+   "words": [
+    {
+     "word": "visto",
+     "start": 56.81,
+     "end": 57.09
+    },
+    {
+     "word": "da",
+     "start": 57.09,
+     "end": 57.23
+    },
+    {
+     "word": "primeira",
+     "start": 57.23,
+     "end": 57.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.45,
+   "end": 58.01,
+   "text": "vez, mano",
+   "words": [
+    {
+     "word": "vez,",
+     "start": 57.45,
+     "end": 57.83
+    },
+    {
+     "word": "mano",
+     "start": 57.91,
+     "end": 58.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.05,
+   "end": 58.8,
+   "text": "que loucura",
+   "words": [
+    {
+     "word": "que",
+     "start": 58.05,
+     "end": 58.13
+    },
+    {
+     "word": "loucura",
+     "start": 58.13,
+     "end": 58.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.15,
+   "end": 60.07,
+   "text": "nossa, a gente",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 59.15,
+     "end": 59.85
+    },
+    {
+     "word": "a",
+     "start": 59.97,
+     "end": 60.02
+    },
+    {
+     "word": "gente",
+     "start": 60.02,
+     "end": 60.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.09,
+   "end": 61.44,
+   "text": "perdeu tempo de jogo",
+   "words": [
+    {
+     "word": "perdeu",
+     "start": 60.09,
+     "end": 60.43
+    },
+    {
+     "word": "tempo",
+     "start": 60.43,
+     "end": 60.67
+    },
+    {
+     "word": "de",
+     "start": 60.67,
+     "end": 60.87
+    },
+    {
+     "word": "jogo",
+     "start": 60.87,
+     "end": 61.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.48,
+   "end": 62.73,
+   "text": "à toa",
+   "words": [
+    {
+     "word": "à",
+     "start": 61.48,
+     "end": 62.06
+    },
+    {
+     "word": "toa",
+     "start": 62.06,
+     "end": 62.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.13,
+   "end": 63.72,
+   "text": "só porque eu não",
+   "words": [
+    {
+     "word": "só",
+     "start": 63.13,
+     "end": 63.37
+    },
+    {
+     "word": "porque",
+     "start": 63.37,
+     "end": 63.57
+    },
+    {
+     "word": "eu",
+     "start": 63.57,
+     "end": 63.67
+    },
+    {
+     "word": "não",
+     "start": 63.67,
+     "end": 63.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.75,
+   "end": 64.33,
+   "text": "vi que era alt",
+   "words": [
+    {
+     "word": "vi",
+     "start": 63.75,
+     "end": 63.87
+    },
+    {
+     "word": "que",
+     "start": 63.87,
+     "end": 63.97
+    },
+    {
+     "word": "era",
+     "start": 63.97,
+     "end": 64.09
+    },
+    {
+     "word": "alt",
+     "start": 64.09,
+     "end": 64.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.37,
+   "end": 65.45,
+   "text": "+S, meu Deus",
+   "words": [
+    {
+     "word": "+S,",
+     "start": 64.37,
+     "end": 64.75
+    },
+    {
+     "word": "meu",
+     "start": 65.07,
+     "end": 65.21
+    },
+    {
+     "word": "Deus",
+     "start": 65.21,
+     "end": 65.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.49,
+   "end": 65.99,
+   "text": "mas os caras",
+   "words": [
+    {
+     "word": "mas",
+     "start": 65.49,
+     "end": 65.59
+    },
+    {
+     "word": "os",
+     "start": 65.59,
+     "end": 65.75
+    },
+    {
+     "word": "caras",
+     "start": 65.75,
+     "end": 65.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.03,
+   "end": 67.54,
+   "text": "que botão, hein",
+   "words": [
+    {
+     "word": "que",
+     "start": 66.03,
+     "end": 66.47
+    },
+    {
+     "word": "botão,",
+     "start": 66.91,
+     "end": 67.41
+    },
+    {
+     "word": "hein",
+     "start": 67.49,
+     "end": 67.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.55,
+   "end": 68.19,
+   "text": "que os caras deram",
+   "words": [
+    {
+     "word": "que",
+     "start": 67.55,
+     "end": 67.63
+    },
+    {
+     "word": "os",
+     "start": 67.63,
+     "end": 67.73
+    },
+    {
+     "word": "caras",
+     "start": 67.73,
+     "end": 67.97
+    },
+    {
+     "word": "deram",
+     "start": 67.97,
+     "end": 68.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.23,
+   "end": 68.88,
+   "text": "aqui pra",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 68.23,
+     "end": 68.41
+    },
+    {
+     "word": "pra",
+     "start": 68.41,
+     "end": 68.88
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

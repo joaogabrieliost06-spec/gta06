@@ -1,0 +1,534 @@
+{
+ "segments": [
+  {
+   "start": 2.67,
+   "end": 3.43,
+   "text": "tem que segurar X",
+   "words": [
+    {
+     "word": "tem",
+     "start": 2.67,
+     "end": 2.77
+    },
+    {
+     "word": "que",
+     "start": 2.77,
+     "end": 2.87
+    },
+    {
+     "word": "segurar",
+     "start": 2.87,
+     "end": 3.17
+    },
+    {
+     "word": "X",
+     "start": 3.17,
+     "end": 3.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.47,
+   "end": 5.7,
+   "text": "e puxar poção, mano",
+   "words": [
+    {
+     "word": "e",
+     "start": 3.47,
+     "end": 4.21
+    },
+    {
+     "word": "puxar",
+     "start": 4.27,
+     "end": 4.63
+    },
+    {
+     "word": "poção,",
+     "start": 4.63,
+     "end": 5.13
+    },
+    {
+     "word": "mano",
+     "start": 5.31,
+     "end": 5.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.81,
+   "end": 6.67,
+   "text": "X, era só apertar",
+   "words": [
+    {
+     "word": "X,",
+     "start": 5.81,
+     "end": 6.01
+    },
+    {
+     "word": "era",
+     "start": 6.13,
+     "end": 6.19
+    },
+    {
+     "word": "só",
+     "start": 6.19,
+     "end": 6.35
+    },
+    {
+     "word": "apertar",
+     "start": 6.35,
+     "end": 6.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.71,
+   "end": 8.26,
+   "text": "X que eu me curava, velho",
+   "words": [
+    {
+     "word": "X",
+     "start": 6.71,
+     "end": 6.87
+    },
+    {
+     "word": "que",
+     "start": 6.87,
+     "end": 7.01
+    },
+    {
+     "word": "eu",
+     "start": 7.01,
+     "end": 7.09
+    },
+    {
+     "word": "me",
+     "start": 7.09,
+     "end": 7.17
+    },
+    {
+     "word": "curava,",
+     "start": 7.17,
+     "end": 7.59
+    },
+    {
+     "word": "velho",
+     "start": 7.71,
+     "end": 8.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.45,
+   "end": 8.91,
+   "text": "Tá ligado?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 8.45,
+     "end": 8.55
+    },
+    {
+     "word": "ligado?",
+     "start": 8.55,
+     "end": 8.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.95,
+   "end": 9.92,
+   "text": "X, X",
+   "words": [
+    {
+     "word": "X,",
+     "start": 8.95,
+     "end": 9.11
+    },
+    {
+     "word": "X",
+     "start": 9.45,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.28,
+   "end": 13.53,
+   "text": "Porra, chat, mano",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 12.28,
+     "end": 12.64
+    },
+    {
+     "word": "chat,",
+     "start": 12.68,
+     "end": 12.84
+    },
+    {
+     "word": "mano",
+     "start": 13.18,
+     "end": 13.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.41,
+   "end": 16.65,
+   "text": "Erro meu, cara. Erro meu",
+   "words": [
+    {
+     "word": "Erro",
+     "start": 15.41,
+     "end": 15.73
+    },
+    {
+     "word": "meu,",
+     "start": 15.73,
+     "end": 15.95
+    },
+    {
+     "word": "cara.",
+     "start": 16.11,
+     "end": 16.21
+    },
+    {
+     "word": "Erro",
+     "start": 16.27,
+     "end": 16.47
+    },
+    {
+     "word": "meu",
+     "start": 16.47,
+     "end": 16.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.69,
+   "end": 17.63,
+   "text": "Eu esqueci de salvar, pô",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 16.69,
+     "end": 16.71
+    },
+    {
+     "word": "esqueci",
+     "start": 16.71,
+     "end": 16.99
+    },
+    {
+     "word": "de",
+     "start": 16.99,
+     "end": 17.05
+    },
+    {
+     "word": "salvar,",
+     "start": 17.05,
+     "end": 17.33
+    },
+    {
+     "word": "pô",
+     "start": 17.51,
+     "end": 17.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.67,
+   "end": 18.78,
+   "text": "Eu literalmente esqueci",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 17.67,
+     "end": 17.73
+    },
+    {
+     "word": "literalmente",
+     "start": 17.73,
+     "end": 18.07
+    },
+    {
+     "word": "esqueci",
+     "start": 18.07,
+     "end": 18.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.87,
+   "end": 21.07,
+   "text": "A gente tá acostumado hoje",
+   "words": [
+    {
+     "word": "A",
+     "start": 19.87,
+     "end": 20.09
+    },
+    {
+     "word": "gente",
+     "start": 20.09,
+     "end": 20.19
+    },
+    {
+     "word": "tá",
+     "start": 20.19,
+     "end": 20.31
+    },
+    {
+     "word": "acostumado",
+     "start": 20.31,
+     "end": 20.93
+    },
+    {
+     "word": "hoje",
+     "start": 20.93,
+     "end": 21.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.11,
+   "end": 22.51,
+   "text": "em dia com os jogos dando tudo",
+   "words": [
+    {
+     "word": "em",
+     "start": 21.11,
+     "end": 21.21
+    },
+    {
+     "word": "dia",
+     "start": 21.21,
+     "end": 21.35
+    },
+    {
+     "word": "com",
+     "start": 21.35,
+     "end": 21.49
+    },
+    {
+     "word": "os",
+     "start": 21.49,
+     "end": 21.61
+    },
+    {
+     "word": "jogos",
+     "start": 21.61,
+     "end": 21.99
+    },
+    {
+     "word": "dando",
+     "start": 21.99,
+     "end": 22.27
+    },
+    {
+     "word": "tudo",
+     "start": 22.27,
+     "end": 22.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.55,
+   "end": 23.78,
+   "text": "nas nossas mãos",
+   "words": [
+    {
+     "word": "nas",
+     "start": 22.55,
+     "end": 22.73
+    },
+    {
+     "word": "nossas",
+     "start": 22.73,
+     "end": 23.01
+    },
+    {
+     "word": "mãos",
+     "start": 23.01,
+     "end": 23.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.58,
+   "end": 36.04,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 35.58,
+     "end": 36.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.08,
+   "end": 37.02,
+   "text": "Mas naquela época",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 36.08,
+     "end": 36.34
+    },
+    {
+     "word": "naquela",
+     "start": 36.34,
+     "end": 36.76
+    },
+    {
+     "word": "época",
+     "start": 36.76,
+     "end": 37.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.06,
+   "end": 37.76,
+   "text": "não davam tudo",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.06,
+     "end": 37.24
+    },
+    {
+     "word": "davam",
+     "start": 37.24,
+     "end": 37.64
+    },
+    {
+     "word": "tudo",
+     "start": 37.64,
+     "end": 37.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.8,
+   "end": 38.8,
+   "text": "nas nossas mãos",
+   "words": [
+    {
+     "word": "nas",
+     "start": 37.8,
+     "end": 38.0
+    },
+    {
+     "word": "nossas",
+     "start": 38.0,
+     "end": 38.28
+    },
+    {
+     "word": "mãos",
+     "start": 38.28,
+     "end": 38.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.84,
+   "end": 39.44,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 38.84,
+     "end": 39.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.9,
+   "end": 42.8,
+   "text": "Bom, pelo menos agora eu já sei",
+   "words": [
+    {
+     "word": "Bom,",
+     "start": 41.9,
+     "end": 42.08
+    },
+    {
+     "word": "pelo",
+     "start": 42.16,
+     "end": 42.26
+    },
+    {
+     "word": "menos",
+     "start": 42.26,
+     "end": 42.4
+    },
+    {
+     "word": "agora",
+     "start": 42.4,
+     "end": 42.58
+    },
+    {
+     "word": "eu",
+     "start": 42.58,
+     "end": 42.66
+    },
+    {
+     "word": "já",
+     "start": 42.66,
+     "end": 42.74
+    },
+    {
+     "word": "sei",
+     "start": 42.74,
+     "end": 42.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.84,
+   "end": 43.79,
+   "text": "o caminho, velho",
+   "words": [
+    {
+     "word": "o",
+     "start": 42.84,
+     "end": 42.9
+    },
+    {
+     "word": "caminho,",
+     "start": 42.9,
+     "end": 43.24
+    },
+    {
+     "word": "velho",
+     "start": 43.36,
+     "end": 43.79
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
