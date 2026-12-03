@@ -48,8 +48,8 @@
   },
   {
    "start": 3.5,
-   "end": 8.829,
-   "text": "pelo amor de Deus, carim morta",
+   "end": 4.15,
+   "text": "pelo amor de Deus",
    "words": [
     {
      "word": "pelo",
@@ -67,36 +67,59 @@
      "end": 3.84
     },
     {
-     "word": "Deus,",
+     "word": "Deus",
      "start": 3.84,
-     "end": 3.9
-    },
-    {
-     "word": "carim",
-     "start": 3.96,
-     "end": 6.226
-    },
-    {
-     "word": "morta",
-     "start": 6.226,
-     "end": 8.829
+     "end": 4.15
     }
    ],
    "pos": 0.76
   },
   {
-   "start": 8.869,
-   "end": 13.36,
-   "text": "carim morta",
+   "start": 11.96,
+   "end": 12.64,
+   "text": "cara é imortal",
    "words": [
     {
-     "word": "carim",
-     "start": 8.869,
-     "end": 11.134
+     "word": "cara",
+     "start": 11.96,
+     "end": 12.08
     },
     {
-     "word": "morta",
-     "start": 11.134,
+     "word": "é",
+     "start": 12.08,
+     "end": 12.16
+    },
+    {
+     "word": "imortal",
+     "start": 12.16,
+     "end": 12.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.68,
+   "end": 13.36,
+   "text": "o cara é imortal",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.68,
+     "end": 12.8
+    },
+    {
+     "word": "cara",
+     "start": 12.8,
+     "end": 12.9
+    },
+    {
+     "word": "é",
+     "start": 12.9,
+     "end": 12.98
+    },
+    {
+     "word": "imortal",
+     "start": 12.98,
      "end": 13.36
     }
    ],
