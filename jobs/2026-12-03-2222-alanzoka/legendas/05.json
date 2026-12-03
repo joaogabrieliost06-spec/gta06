@@ -1,0 +1,681 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 1.52,
+   "text": "Maybe, maybe, maybe",
+   "words": [
+    {
+     "word": "Maybe,",
+     "start": 0.01,
+     "end": 0.37
+    },
+    {
+     "word": "maybe,",
+     "start": 0.57,
+     "end": 0.87
+    },
+    {
+     "word": "maybe",
+     "start": 0.99,
+     "end": 1.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.95,
+   "end": 5.71,
+   "text": "yes, yes, yes",
+   "words": [
+    {
+     "word": "yes,",
+     "start": 2.95,
+     "end": 3.53
+    },
+    {
+     "word": "yes,",
+     "start": 3.85,
+     "end": 4.65
+    },
+    {
+     "word": "yes",
+     "start": 5.05,
+     "end": 5.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.75,
+   "end": 6.74,
+   "text": "adivinha",
+   "words": [
+    {
+     "word": "adivinha",
+     "start": 5.75,
+     "end": 6.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.33,
+   "end": 9.11,
+   "text": "quem não tem gazua",
+   "words": [
+    {
+     "word": "quem",
+     "start": 8.33,
+     "end": 8.43
+    },
+    {
+     "word": "não",
+     "start": 8.43,
+     "end": 8.57
+    },
+    {
+     "word": "tem",
+     "start": 8.57,
+     "end": 8.71
+    },
+    {
+     "word": "gazua",
+     "start": 8.71,
+     "end": 9.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.15,
+   "end": 9.65,
+   "text": "porque é burro",
+   "words": [
+    {
+     "word": "porque",
+     "start": 9.15,
+     "end": 9.25
+    },
+    {
+     "word": "é",
+     "start": 9.25,
+     "end": 9.35
+    },
+    {
+     "word": "burro",
+     "start": 9.35,
+     "end": 9.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.69,
+   "end": 10.63,
+   "text": "esqueceu de pegar",
+   "words": [
+    {
+     "word": "esqueceu",
+     "start": 9.69,
+     "end": 9.99
+    },
+    {
+     "word": "de",
+     "start": 9.99,
+     "end": 10.07
+    },
+    {
+     "word": "pegar",
+     "start": 10.07,
+     "end": 10.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.67,
+   "end": 11.27,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 10.67,
+     "end": 11.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.19,
+   "end": 15.2,
+   "text": "tenho sim, pô",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 14.19,
+     "end": 14.37
+    },
+    {
+     "word": "sim,",
+     "start": 14.37,
+     "end": 14.63
+    },
+    {
+     "word": "pô",
+     "start": 14.75,
+     "end": 15.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.58,
+   "end": 30.18,
+   "text": "nice",
+   "words": [
+    {
+     "word": "nice",
+     "start": 29.58,
+     "end": 30.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.2,
+   "end": 34.86,
+   "text": "gente precisa de mil",
+   "words": [
+    {
+     "word": "gente",
+     "start": 34.2,
+     "end": 34.34
+    },
+    {
+     "word": "precisa",
+     "start": 34.34,
+     "end": 34.52
+    },
+    {
+     "word": "de",
+     "start": 34.52,
+     "end": 34.66
+    },
+    {
+     "word": "mil",
+     "start": 34.66,
+     "end": 34.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.9,
+   "end": 35.72,
+   "text": "reais em barras",
+   "words": [
+    {
+     "word": "reais",
+     "start": 34.9,
+     "end": 35.24
+    },
+    {
+     "word": "em",
+     "start": 35.24,
+     "end": 35.52
+    },
+    {
+     "word": "barras",
+     "start": 35.52,
+     "end": 35.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.76,
+   "end": 36.6,
+   "text": "de ouro e",
+   "words": [
+    {
+     "word": "de",
+     "start": 35.76,
+     "end": 35.9
+    },
+    {
+     "word": "ouro",
+     "start": 35.9,
+     "end": 36.16
+    },
+    {
+     "word": "e",
+     "start": 36.16,
+     "end": 36.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.64,
+   "end": 37.88,
+   "text": "a gente precisa roubar o Ramirez",
+   "words": [
+    {
+     "word": "a",
+     "start": 36.64,
+     "end": 36.72
+    },
+    {
+     "word": "gente",
+     "start": 36.72,
+     "end": 36.8
+    },
+    {
+     "word": "precisa",
+     "start": 36.8,
+     "end": 37.0
+    },
+    {
+     "word": "roubar",
+     "start": 37.0,
+     "end": 37.28
+    },
+    {
+     "word": "o",
+     "start": 37.28,
+     "end": 37.4
+    },
+    {
+     "word": "Ramirez",
+     "start": 37.4,
+     "end": 37.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.92,
+   "end": 38.52,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 37.92,
+     "end": 38.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.18,
+   "end": 43.28,
+   "text": "sua obesidade logo",
+   "words": [
+    {
+     "word": "sua",
+     "start": 42.18,
+     "end": 42.36
+    },
+    {
+     "word": "obesidade",
+     "start": 42.36,
+     "end": 43.04
+    },
+    {
+     "word": "logo",
+     "start": 43.04,
+     "end": 43.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.32,
+   "end": 44.29,
+   "text": "voltará",
+   "words": [
+    {
+     "word": "voltará",
+     "start": 43.32,
+     "end": 44.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.99,
+   "end": 46.07,
+   "text": "o cara aí do meu chat falando",
+   "words": [
+    {
+     "word": "o",
+     "start": 44.99,
+     "end": 45.09
+    },
+    {
+     "word": "cara",
+     "start": 45.09,
+     "end": 45.21
+    },
+    {
+     "word": "aí",
+     "start": 45.21,
+     "end": 45.31
+    },
+    {
+     "word": "do",
+     "start": 45.31,
+     "end": 45.37
+    },
+    {
+     "word": "meu",
+     "start": 45.37,
+     "end": 45.49
+    },
+    {
+     "word": "chat",
+     "start": 45.49,
+     "end": 45.83
+    },
+    {
+     "word": "falando",
+     "start": 45.83,
+     "end": 46.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.11,
+   "end": 46.74,
+   "text": "comigo",
+   "words": [
+    {
+     "word": "comigo",
+     "start": 46.11,
+     "end": 46.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.51,
+   "end": 51.86,
+   "text": "ah, ele tá no porão, tá",
+   "words": [
+    {
+     "word": "ah,",
+     "start": 50.51,
+     "end": 50.61
+    },
+    {
+     "word": "ele",
+     "start": 50.65,
+     "end": 50.75
+    },
+    {
+     "word": "tá",
+     "start": 50.75,
+     "end": 50.83
+    },
+    {
+     "word": "no",
+     "start": 50.83,
+     "end": 50.97
+    },
+    {
+     "word": "porão,",
+     "start": 50.97,
+     "end": 51.37
+    },
+    {
+     "word": "tá",
+     "start": 51.51,
+     "end": 51.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.53,
+   "end": 53.49,
+   "text": "ele tá no porão",
+   "words": [
+    {
+     "word": "ele",
+     "start": 52.53,
+     "end": 52.87
+    },
+    {
+     "word": "tá",
+     "start": 52.87,
+     "end": 52.97
+    },
+    {
+     "word": "no",
+     "start": 52.97,
+     "end": 53.09
+    },
+    {
+     "word": "porão",
+     "start": 53.09,
+     "end": 53.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.53,
+   "end": 54.21,
+   "text": "ele tá no porão",
+   "words": [
+    {
+     "word": "ele",
+     "start": 53.53,
+     "end": 53.69
+    },
+    {
+     "word": "tá",
+     "start": 53.69,
+     "end": 53.79
+    },
+    {
+     "word": "no",
+     "start": 53.79,
+     "end": 53.89
+    },
+    {
+     "word": "porão",
+     "start": 53.89,
+     "end": 54.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.25,
+   "end": 54.85,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 54.25,
+     "end": 54.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.18,
+   "end": 56.26,
+   "text": "gente precisa ir pro porão, velho",
+   "words": [
+    {
+     "word": "gente",
+     "start": 55.18,
+     "end": 55.28
+    },
+    {
+     "word": "precisa",
+     "start": 55.28,
+     "end": 55.42
+    },
+    {
+     "word": "ir",
+     "start": 55.42,
+     "end": 55.48
+    },
+    {
+     "word": "pro",
+     "start": 55.48,
+     "end": 55.56
+    },
+    {
+     "word": "porão,",
+     "start": 55.56,
+     "end": 55.94
+    },
+    {
+     "word": "velho",
+     "start": 56.06,
+     "end": 56.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.3,
+   "end": 56.9,
+   "text": "então",
+   "words": [
+    {
+     "word": "então",
+     "start": 56.3,
+     "end": 56.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.76,
+   "end": 59.3,
+   "text": "a gente vai precisar",
+   "words": [
+    {
+     "word": "a",
+     "start": 58.76,
+     "end": 58.92
+    },
+    {
+     "word": "gente",
+     "start": 58.92,
+     "end": 58.98
+    },
+    {
+     "word": "vai",
+     "start": 58.98,
+     "end": 59.12
+    },
+    {
+     "word": "precisar",
+     "start": 59.12,
+     "end": 59.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.34,
+   "end": 59.86,
+   "text": "de mais dinheiro",
+   "words": [
+    {
+     "word": "de",
+     "start": 59.34,
+     "end": 59.38
+    },
+    {
+     "word": "mais",
+     "start": 59.38,
+     "end": 59.54
+    },
+    {
+     "word": "dinheiro",
+     "start": 59.54,
+     "end": 59.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.9,
+   "end": 60.68,
+   "text": "também, então é bom",
+   "words": [
+    {
+     "word": "também,",
+     "start": 59.9,
+     "end": 60.22
+    },
+    {
+     "word": "então",
+     "start": 60.38,
+     "end": 60.46
+    },
+    {
+     "word": "é",
+     "start": 60.46,
+     "end": 60.58
+    },
+    {
+     "word": "bom",
+     "start": 60.58,
+     "end": 60.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.72,
+   "end": 61.42,
+   "text": "dar uma explorada",
+   "words": [
+    {
+     "word": "dar",
+     "start": 60.72,
+     "end": 60.86
+    },
+    {
+     "word": "uma",
+     "start": 60.86,
+     "end": 60.96
+    },
+    {
+     "word": "explorada",
+     "start": 60.96,
+     "end": 61.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.46,
+   "end": 62.12,
+   "text": "aqui, né",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 61.46,
+     "end": 61.72
+    },
+    {
+     "word": "né",
+     "start": 61.82,
+     "end": 62.12
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
