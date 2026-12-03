@@ -1,0 +1,598 @@
+{
+ "segments": [
+  {
+   "start": 3.65,
+   "end": 4.65,
+   "text": "tá, fizemos tudo",
+   "words": [
+    {
+     "word": "tá,",
+     "start": 3.65,
+     "end": 4.05
+    },
+    {
+     "word": "fizemos",
+     "start": 4.21,
+     "end": 4.51
+    },
+    {
+     "word": "tudo",
+     "start": 4.51,
+     "end": 4.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.69,
+   "end": 5.71,
+   "text": "isso e no fim das contas não",
+   "words": [
+    {
+     "word": "isso",
+     "start": 4.69,
+     "end": 4.87
+    },
+    {
+     "word": "e",
+     "start": 4.87,
+     "end": 4.99
+    },
+    {
+     "word": "no",
+     "start": 4.99,
+     "end": 5.04
+    },
+    {
+     "word": "fim",
+     "start": 5.04,
+     "end": 5.13
+    },
+    {
+     "word": "das",
+     "start": 5.13,
+     "end": 5.29
+    },
+    {
+     "word": "contas",
+     "start": 5.29,
+     "end": 5.61
+    },
+    {
+     "word": "não",
+     "start": 5.61,
+     "end": 5.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.75,
+   "end": 6.89,
+   "text": "atingimos nada, né",
+   "words": [
+    {
+     "word": "atingimos",
+     "start": 5.75,
+     "end": 6.39
+    },
+    {
+     "word": "nada,",
+     "start": 6.39,
+     "end": 6.73
+    },
+    {
+     "word": "né",
+     "start": 6.75,
+     "end": 6.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.93,
+   "end": 7.8,
+   "text": "nosso objetivo",
+   "words": [
+    {
+     "word": "nosso",
+     "start": 6.93,
+     "end": 7.09
+    },
+    {
+     "word": "objetivo",
+     "start": 7.09,
+     "end": 7.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.62,
+   "end": 12.7,
+   "text": "não sabemos onde",
+   "words": [
+    {
+     "word": "não",
+     "start": 11.62,
+     "end": 11.98
+    },
+    {
+     "word": "sabemos",
+     "start": 11.98,
+     "end": 12.42
+    },
+    {
+     "word": "onde",
+     "start": 12.42,
+     "end": 12.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.74,
+   "end": 13.97,
+   "text": "está os guardas",
+   "words": [
+    {
+     "word": "está",
+     "start": 12.74,
+     "end": 12.96
+    },
+    {
+     "word": "os",
+     "start": 12.96,
+     "end": 13.14
+    },
+    {
+     "word": "guardas",
+     "start": 13.14,
+     "end": 13.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.85,
+   "end": 16.59,
+   "text": "não sabemos onde",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.85,
+     "end": 16.03
+    },
+    {
+     "word": "sabemos",
+     "start": 16.03,
+     "end": 16.37
+    },
+    {
+     "word": "onde",
+     "start": 16.37,
+     "end": 16.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.63,
+   "end": 17.8,
+   "text": "está o vaso",
+   "words": [
+    {
+     "word": "está",
+     "start": 16.63,
+     "end": 16.81
+    },
+    {
+     "word": "o",
+     "start": 16.81,
+     "end": 16.93
+    },
+    {
+     "word": "vaso",
+     "start": 16.93,
+     "end": 17.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.21,
+   "end": 22.13,
+   "text": "mas esse cara aí",
+   "words": [
+    {
+     "word": "mas",
+     "start": 21.21,
+     "end": 21.45
+    },
+    {
+     "word": "esse",
+     "start": 21.45,
+     "end": 21.83
+    },
+    {
+     "word": "cara",
+     "start": 21.83,
+     "end": 22.07
+    },
+    {
+     "word": "aí",
+     "start": 22.07,
+     "end": 22.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.17,
+   "end": 22.87,
+   "text": "que tá dormindo",
+   "words": [
+    {
+     "word": "que",
+     "start": 22.17,
+     "end": 22.25
+    },
+    {
+     "word": "tá",
+     "start": 22.25,
+     "end": 22.31
+    },
+    {
+     "word": "dormindo",
+     "start": 22.31,
+     "end": 22.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.91,
+   "end": 24.11,
+   "text": "mano, só pra ele não acordar, ele",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 22.91,
+     "end": 22.97
+    },
+    {
+     "word": "só",
+     "start": 23.07,
+     "end": 23.17
+    },
+    {
+     "word": "pra",
+     "start": 23.17,
+     "end": 23.29
+    },
+    {
+     "word": "ele",
+     "start": 23.29,
+     "end": 23.35
+    },
+    {
+     "word": "não",
+     "start": 23.35,
+     "end": 23.43
+    },
+    {
+     "word": "acordar,",
+     "start": 23.43,
+     "end": 23.99
+    },
+    {
+     "word": "ele",
+     "start": 24.01,
+     "end": 24.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.15,
+   "end": 24.75,
+   "text": "ia encher o",
+   "words": [
+    {
+     "word": "ia",
+     "start": 24.15,
+     "end": 24.33
+    },
+    {
+     "word": "encher",
+     "start": 24.33,
+     "end": 24.47
+    },
+    {
+     "word": "o",
+     "start": 24.47,
+     "end": 24.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.79,
+   "end": 25.66,
+   "text": "meu saco",
+   "words": [
+    {
+     "word": "meu",
+     "start": 24.79,
+     "end": 24.93
+    },
+    {
+     "word": "saco",
+     "start": 24.93,
+     "end": 25.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.78,
+   "end": 41.95,
+   "text": "o tempo todo",
+   "words": [
+    {
+     "word": "o",
+     "start": 30.78,
+     "end": 30.92
+    },
+    {
+     "word": "tempo",
+     "start": 30.92,
+     "end": 31.08
+    },
+    {
+     "word": "todo",
+     "start": 31.08,
+     "end": 41.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.99,
+   "end": 42.49,
+   "text": "melhor deixar ele",
+   "words": [
+    {
+     "word": "melhor",
+     "start": 41.99,
+     "end": 42.17
+    },
+    {
+     "word": "deixar",
+     "start": 42.17,
+     "end": 42.39
+    },
+    {
+     "word": "ele",
+     "start": 42.39,
+     "end": 42.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.53,
+   "end": 43.7,
+   "text": "dormindo, né, agora",
+   "words": [
+    {
+     "word": "dormindo,",
+     "start": 42.53,
+     "end": 42.97
+    },
+    {
+     "word": "né,",
+     "start": 43.09,
+     "end": 43.14
+    },
+    {
+     "word": "agora",
+     "start": 43.29,
+     "end": 43.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.48,
+   "end": 57.96,
+   "text": "cara, é o único",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 57.48,
+     "end": 57.66
+    },
+    {
+     "word": "é",
+     "start": 57.76,
+     "end": 57.81
+    },
+    {
+     "word": "o",
+     "start": 57.81,
+     "end": 57.86
+    },
+    {
+     "word": "único",
+     "start": 57.86,
+     "end": 57.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.0,
+   "end": 58.84,
+   "text": "lugar que eu tenho pra ir",
+   "words": [
+    {
+     "word": "lugar",
+     "start": 58.0,
+     "end": 58.22
+    },
+    {
+     "word": "que",
+     "start": 58.22,
+     "end": 58.34
+    },
+    {
+     "word": "eu",
+     "start": 58.34,
+     "end": 58.39
+    },
+    {
+     "word": "tenho",
+     "start": 58.39,
+     "end": 58.48
+    },
+    {
+     "word": "pra",
+     "start": 58.48,
+     "end": 58.66
+    },
+    {
+     "word": "ir",
+     "start": 58.66,
+     "end": 58.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.88,
+   "end": 59.46,
+   "text": "o elevadorzinho",
+   "words": [
+    {
+     "word": "o",
+     "start": 58.88,
+     "end": 58.9
+    },
+    {
+     "word": "elevadorzinho",
+     "start": 58.9,
+     "end": 59.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.5,
+   "end": 60.4,
+   "text": "de comida, velho",
+   "words": [
+    {
+     "word": "de",
+     "start": 59.5,
+     "end": 59.64
+    },
+    {
+     "word": "comida,",
+     "start": 59.64,
+     "end": 60.06
+    },
+    {
+     "word": "velho",
+     "start": 60.24,
+     "end": 60.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.44,
+   "end": 61.69,
+   "text": "é aqui que eu vou, dropei",
+   "words": [
+    {
+     "word": "é",
+     "start": 60.44,
+     "end": 60.52
+    },
+    {
+     "word": "aqui",
+     "start": 60.52,
+     "end": 60.7
+    },
+    {
+     "word": "que",
+     "start": 60.7,
+     "end": 60.8
+    },
+    {
+     "word": "eu",
+     "start": 60.8,
+     "end": 60.9
+    },
+    {
+     "word": "vou,",
+     "start": 60.9,
+     "end": 61.04
+    },
+    {
+     "word": "dropei",
+     "start": 61.16,
+     "end": 61.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.13,
+   "end": 67.19,
+   "text": "às vezes a burrice",
+   "words": [
+    {
+     "word": "às",
+     "start": 66.13,
+     "end": 66.33
+    },
+    {
+     "word": "vezes",
+     "start": 66.33,
+     "end": 66.57
+    },
+    {
+     "word": "a",
+     "start": 66.57,
+     "end": 66.75
+    },
+    {
+     "word": "burrice",
+     "start": 66.75,
+     "end": 67.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.23,
+   "end": 68.54,
+   "text": "predomina, né",
+   "words": [
+    {
+     "word": "predomina,",
+     "start": 67.23,
+     "end": 68.11
+    },
+    {
+     "word": "né",
+     "start": 68.23,
+     "end": 68.54
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
