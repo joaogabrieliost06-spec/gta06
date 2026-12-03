@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Deadlock, build, farm, aura, Bode, Vindicta, carry, parry, nextstage, Thief, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:28", "fim": "0:02:32", "titulo": "BUILD FEITA POR CRIANÇA DE 8 ANOS"},
+  {"id": "02", "inicio": "0:06:15", "fim": "0:07:00", "titulo": "GANHEI UM BUFF, QUE BUFF É ESSE?"},
+  {"id": "03", "inicio": "0:11:30", "fim": "0:12:56", "titulo": "O BODE NÃO MORRE"},
+  {"id": "04", "inicio": "0:15:35", "fim": "0:16:58", "titulo": "LANÇOU O THIEF!"}
+ ]
+}
