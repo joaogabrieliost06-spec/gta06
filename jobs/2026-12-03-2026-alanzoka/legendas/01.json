@@ -1,0 +1,644 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "text": "padrão",
+   "words": [
+    {
+     "word": "padrão",
+     "start": 0.0,
+     "end": 0.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.88,
+   "end": 1.73,
+   "text": "vamos ver o mapa",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 0.88,
+     "end": 0.96
+    },
+    {
+     "word": "ver",
+     "start": 0.96,
+     "end": 1.1
+    },
+    {
+     "word": "o",
+     "start": 1.1,
+     "end": 1.2
+    },
+    {
+     "word": "mapa",
+     "start": 1.2,
+     "end": 1.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.38,
+   "end": 2.98,
+   "text": "ó, a entrada",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 2.38,
+     "end": 2.46
+    },
+    {
+     "word": "a",
+     "start": 2.58,
+     "end": 2.72
+    },
+    {
+     "word": "entrada",
+     "start": 2.72,
+     "end": 2.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.02,
+   "end": 3.94,
+   "text": "da mansão, chat",
+   "words": [
+    {
+     "word": "da",
+     "start": 3.02,
+     "end": 3.24
+    },
+    {
+     "word": "mansão,",
+     "start": 3.24,
+     "end": 3.6
+    },
+    {
+     "word": "chat",
+     "start": 3.68,
+     "end": 3.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.98,
+   "end": 5.2,
+   "text": "aqui a gente planeja, aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 3.98,
+     "end": 4.14
+    },
+    {
+     "word": "a",
+     "start": 4.14,
+     "end": 4.28
+    },
+    {
+     "word": "gente",
+     "start": 4.28,
+     "end": 4.36
+    },
+    {
+     "word": "planeja,",
+     "start": 4.36,
+     "end": 4.98
+    },
+    {
+     "word": "aqui",
+     "start": 5.08,
+     "end": 5.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.24,
+   "end": 6.0,
+   "text": "a gente planeja",
+   "words": [
+    {
+     "word": "a",
+     "start": 5.24,
+     "end": 5.34
+    },
+    {
+     "word": "gente",
+     "start": 5.34,
+     "end": 5.44
+    },
+    {
+     "word": "planeja",
+     "start": 5.44,
+     "end": 6.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.04,
+   "end": 7.42,
+   "text": "então vamos fazer o planejamento",
+   "words": [
+    {
+     "word": "então",
+     "start": 6.04,
+     "end": 6.12
+    },
+    {
+     "word": "vamos",
+     "start": 6.12,
+     "end": 6.28
+    },
+    {
+     "word": "fazer",
+     "start": 6.28,
+     "end": 6.5
+    },
+    {
+     "word": "o",
+     "start": 6.5,
+     "end": 6.58
+    },
+    {
+     "word": "planejamento",
+     "start": 6.58,
+     "end": 7.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.46,
+   "end": 8.57,
+   "text": "vamos fazer o planejamento",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 7.46,
+     "end": 7.58
+    },
+    {
+     "word": "fazer",
+     "start": 7.58,
+     "end": 7.7
+    },
+    {
+     "word": "o",
+     "start": 7.7,
+     "end": 7.8
+    },
+    {
+     "word": "planejamento",
+     "start": 7.8,
+     "end": 8.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.08,
+   "end": 9.78,
+   "text": "ó, o seguinte",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 9.08,
+     "end": 9.24
+    },
+    {
+     "word": "o",
+     "start": 9.34,
+     "end": 9.42
+    },
+    {
+     "word": "seguinte",
+     "start": 9.42,
+     "end": 9.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.82,
+   "end": 10.57,
+   "text": "a gente vai, ó",
+   "words": [
+    {
+     "word": "a",
+     "start": 9.82,
+     "end": 9.9
+    },
+    {
+     "word": "gente",
+     "start": 9.9,
+     "end": 9.96
+    },
+    {
+     "word": "vai,",
+     "start": 9.96,
+     "end": 10.16
+    },
+    {
+     "word": "ó",
+     "start": 10.26,
+     "end": 10.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.96,
+   "end": 11.9,
+   "text": "vamos roubar esse",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 10.96,
+     "end": 11.2
+    },
+    {
+     "word": "roubar",
+     "start": 11.2,
+     "end": 11.7
+    },
+    {
+     "word": "esse",
+     "start": 11.7,
+     "end": 11.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.94,
+   "end": 13.15,
+   "text": "guarda pra",
+   "words": [
+    {
+     "word": "guarda",
+     "start": 11.94,
+     "end": 12.48
+    },
+    {
+     "word": "pra",
+     "start": 12.48,
+     "end": 13.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.08,
+   "end": 15.25,
+   "text": "pegar a chave",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 14.08,
+     "end": 14.38
+    },
+    {
+     "word": "a",
+     "start": 14.38,
+     "end": 14.6
+    },
+    {
+     "word": "chave",
+     "start": 14.6,
+     "end": 15.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.66,
+   "end": 16.73,
+   "text": "aí a",
+   "words": [
+    {
+     "word": "aí",
+     "start": 15.66,
+     "end": 15.9
+    },
+    {
+     "word": "a",
+     "start": 15.9,
+     "end": 16.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.3,
+   "end": 19.42,
+   "text": "gente vai invadir",
+   "words": [
+    {
+     "word": "gente",
+     "start": 17.3,
+     "end": 17.44
+    },
+    {
+     "word": "vai",
+     "start": 17.44,
+     "end": 17.8
+    },
+    {
+     "word": "invadir",
+     "start": 18.11,
+     "end": 19.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.82,
+   "end": 20.79,
+   "text": "invadir",
+   "words": [
+    {
+     "word": "invadir",
+     "start": 19.82,
+     "end": 20.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.2,
+   "end": 22.11,
+   "text": "poços",
+   "words": [
+    {
+     "word": "poços",
+     "start": 21.2,
+     "end": 22.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.3,
+   "end": 23.9,
+   "text": "aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 23.3,
+     "end": 23.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.6,
+   "end": 31.64,
+   "text": "aí vamos subir",
+   "words": [
+    {
+     "word": "aí",
+     "start": 30.6,
+     "end": 30.98
+    },
+    {
+     "word": "vamos",
+     "start": 30.98,
+     "end": 31.28
+    },
+    {
+     "word": "subir",
+     "start": 31.28,
+     "end": 31.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.68,
+   "end": 33.63,
+   "text": "na mansão e roubar",
+   "words": [
+    {
+     "word": "na",
+     "start": 31.68,
+     "end": 31.82
+    },
+    {
+     "word": "mansão",
+     "start": 31.82,
+     "end": 32.42
+    },
+    {
+     "word": "e",
+     "start": 32.42,
+     "end": 32.96
+    },
+    {
+     "word": "roubar",
+     "start": 33.17,
+     "end": 33.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.67,
+   "end": 34.32,
+   "text": "o",
+   "words": [
+    {
+     "word": "o",
+     "start": 33.67,
+     "end": 34.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.82,
+   "end": 35.42,
+   "text": "cetro",
+   "words": [
+    {
+     "word": "cetro",
+     "start": 34.82,
+     "end": 35.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.21,
+   "end": 37.01,
+   "text": "esse é nosso plano",
+   "words": [
+    {
+     "word": "esse",
+     "start": 36.21,
+     "end": 36.39
+    },
+    {
+     "word": "é",
+     "start": 36.39,
+     "end": 36.45
+    },
+    {
+     "word": "nosso",
+     "start": 36.45,
+     "end": 36.59
+    },
+    {
+     "word": "plano",
+     "start": 36.59,
+     "end": 37.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.05,
+   "end": 37.74,
+   "text": "tá, por enquanto",
+   "words": [
+    {
+     "word": "tá,",
+     "start": 37.05,
+     "end": 37.09
+    },
+    {
+     "word": "por",
+     "start": 37.19,
+     "end": 37.25
+    },
+    {
+     "word": "enquanto",
+     "start": 37.25,
+     "end": 37.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.7,
+   "end": 41.72,
+   "text": "aqui o cetro vai",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 39.7,
+     "end": 40.14
+    },
+    {
+     "word": "o",
+     "start": 40.14,
+     "end": 40.76
+    },
+    {
+     "word": "cetro",
+     "start": 40.88,
+     "end": 41.36
+    },
+    {
+     "word": "vai",
+     "start": 41.36,
+     "end": 41.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.76,
+   "end": 42.43,
+   "text": "estar",
+   "words": [
+    {
+     "word": "estar",
+     "start": 41.76,
+     "end": 42.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.77,
+   "end": 43.53,
+   "text": "aqui no meio, mano",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 42.77,
+     "end": 42.95
+    },
+    {
+     "word": "no",
+     "start": 42.95,
+     "end": 43.05
+    },
+    {
+     "word": "meio,",
+     "start": 43.05,
+     "end": 43.23
+    },
+    {
+     "word": "mano",
+     "start": 43.37,
+     "end": 43.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.57,
+   "end": 44.69,
+   "text": "certeza, certeza",
+   "words": [
+    {
+     "word": "certeza,",
+     "start": 43.57,
+     "end": 43.85
+    },
+    {
+     "word": "certeza",
+     "start": 44.13,
+     "end": 44.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.73,
+   "end": 45.36,
+   "text": "certeza",
+   "words": [
+    {
+     "word": "certeza",
+     "start": 44.73,
+     "end": 45.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.03,
+   "end": 47.63,
+   "text": "bora!",
+   "words": [
+    {
+     "word": "bora!",
+     "start": 47.03,
+     "end": 47.63
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
