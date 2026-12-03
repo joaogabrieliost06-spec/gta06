@@ -1,0 +1,433 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.64,
+   "text": "Eu ganhei um buff",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "ganhei",
+     "start": 0.14,
+     "end": 0.3
+    },
+    {
+     "word": "um",
+     "start": 0.3,
+     "end": 0.38
+    },
+    {
+     "word": "buff",
+     "start": 0.38,
+     "end": 0.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.68,
+   "end": 1.51,
+   "text": "eu tô maluco?",
+   "words": [
+    {
+     "word": "eu",
+     "start": 0.68,
+     "end": 0.76
+    },
+    {
+     "word": "tô",
+     "start": 0.76,
+     "end": 0.82
+    },
+    {
+     "word": "maluco?",
+     "start": 0.82,
+     "end": 1.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.34,
+   "end": 3.12,
+   "text": "Cara, tô maluco",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 2.34,
+     "end": 2.64
+    },
+    {
+     "word": "tô",
+     "start": 2.72,
+     "end": 2.78
+    },
+    {
+     "word": "maluco",
+     "start": 2.78,
+     "end": 3.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.16,
+   "end": 3.7,
+   "text": "acho que foi sorte",
+   "words": [
+    {
+     "word": "acho",
+     "start": 3.16,
+     "end": 3.24
+    },
+    {
+     "word": "que",
+     "start": 3.24,
+     "end": 3.3
+    },
+    {
+     "word": "foi",
+     "start": 3.3,
+     "end": 3.38
+    },
+    {
+     "word": "sorte",
+     "start": 3.38,
+     "end": 3.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.74,
+   "end": 4.47,
+   "text": "E",
+   "words": [
+    {
+     "word": "E",
+     "start": 3.74,
+     "end": 4.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.79,
+   "end": 8.29,
+   "text": "quando eu quicasse",
+   "words": [
+    {
+     "word": "quando",
+     "start": 7.79,
+     "end": 7.97
+    },
+    {
+     "word": "eu",
+     "start": 7.97,
+     "end": 8.05
+    },
+    {
+     "word": "quicasse",
+     "start": 8.05,
+     "end": 8.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.33,
+   "end": 9.03,
+   "text": "na parede, ganhava",
+   "words": [
+    {
+     "word": "na",
+     "start": 8.33,
+     "end": 8.45
+    },
+    {
+     "word": "parede,",
+     "start": 8.45,
+     "end": 8.81
+    },
+    {
+     "word": "ganhava",
+     "start": 8.85,
+     "end": 9.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.07,
+   "end": 9.98,
+   "text": "um buff, mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 9.07,
+     "end": 9.19
+    },
+    {
+     "word": "buff,",
+     "start": 9.19,
+     "end": 9.53
+    },
+    {
+     "word": "mano",
+     "start": 9.55,
+     "end": 9.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.81,
+   "end": 11.85,
+   "text": "Aí, ganhei um buff",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 10.81,
+     "end": 11.17
+    },
+    {
+     "word": "ganhei",
+     "start": 11.33,
+     "end": 11.49
+    },
+    {
+     "word": "um",
+     "start": 11.49,
+     "end": 11.57
+    },
+    {
+     "word": "buff",
+     "start": 11.57,
+     "end": 11.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.89,
+   "end": 12.86,
+   "text": "que buff é esse?",
+   "words": [
+    {
+     "word": "que",
+     "start": 11.89,
+     "end": 12.01
+    },
+    {
+     "word": "buff",
+     "start": 12.01,
+     "end": 12.23
+    },
+    {
+     "word": "é",
+     "start": 12.23,
+     "end": 12.37
+    },
+    {
+     "word": "esse?",
+     "start": 12.37,
+     "end": 12.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.77,
+   "end": 23.31,
+   "text": "Mano, morri",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 22.77,
+     "end": 23.13
+    },
+    {
+     "word": "morri",
+     "start": 23.19,
+     "end": 23.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.35,
+   "end": 24.43,
+   "text": "pra cachorrinha au",
+   "words": [
+    {
+     "word": "pra",
+     "start": 23.35,
+     "end": 23.49
+    },
+    {
+     "word": "cachorrinha",
+     "start": 23.49,
+     "end": 24.17
+    },
+    {
+     "word": "au",
+     "start": 24.17,
+     "end": 24.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.47,
+   "end": 25.07,
+   "text": "au",
+   "words": [
+    {
+     "word": "au",
+     "start": 24.47,
+     "end": 25.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.23,
+   "end": 28.41,
+   "text": "um bom nick no ou, tá?",
+   "words": [
+    {
+     "word": "um",
+     "start": 27.23,
+     "end": 27.27
+    },
+    {
+     "word": "bom",
+     "start": 27.27,
+     "end": 27.41
+    },
+    {
+     "word": "nick",
+     "start": 27.41,
+     "end": 27.67
+    },
+    {
+     "word": "no",
+     "start": 27.67,
+     "end": 27.85
+    },
+    {
+     "word": "ou,",
+     "start": 27.85,
+     "end": 27.97
+    },
+    {
+     "word": "tá?",
+     "start": 28.11,
+     "end": 28.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.61,
+   "end": 29.86,
+   "text": "Cachorrinha au au",
+   "words": [
+    {
+     "word": "Cachorrinha",
+     "start": 28.61,
+     "end": 28.91
+    },
+    {
+     "word": "au",
+     "start": 28.91,
+     "end": 29.21
+    },
+    {
+     "word": "au",
+     "start": 29.21,
+     "end": 29.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.2,
+   "end": 31.98,
+   "text": "Nossa, acho que eu vou",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 31.2,
+     "end": 31.64
+    },
+    {
+     "word": "acho",
+     "start": 31.76,
+     "end": 31.81
+    },
+    {
+     "word": "que",
+     "start": 31.81,
+     "end": 31.86
+    },
+    {
+     "word": "eu",
+     "start": 31.86,
+     "end": 31.92
+    },
+    {
+     "word": "vou",
+     "start": 31.92,
+     "end": 31.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.02,
+   "end": 32.95,
+   "text": "roubar, velho",
+   "words": [
+    {
+     "word": "roubar,",
+     "start": 32.02,
+     "end": 32.36
+    },
+    {
+     "word": "velho",
+     "start": 32.42,
+     "end": 32.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.61,
+   "end": 39.5,
+   "text": "vou roubar, mano",
+   "words": [
+    {
+     "word": "vou",
+     "start": 38.61,
+     "end": 38.77
+    },
+    {
+     "word": "roubar,",
+     "start": 38.77,
+     "end": 39.07
+    },
+    {
+     "word": "mano",
+     "start": 39.13,
+     "end": 39.5
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
