@@ -1,0 +1,1306 @@
+{
+ "segments": [
+  {
+   "start": 0.62,
+   "end": 1.36,
+   "text": "Minha opinião",
+   "words": [
+    {
+     "word": "Minha",
+     "start": 0.62,
+     "end": 0.92
+    },
+    {
+     "word": "opinião",
+     "start": 0.92,
+     "end": 1.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.4,
+   "end": 2.68,
+   "text": "é importante pra comunidade?",
+   "words": [
+    {
+     "word": "é",
+     "start": 1.4,
+     "end": 1.5
+    },
+    {
+     "word": "importante",
+     "start": 1.5,
+     "end": 1.88
+    },
+    {
+     "word": "pra",
+     "start": 1.88,
+     "end": 2.06
+    },
+    {
+     "word": "comunidade?",
+     "start": 2.06,
+     "end": 2.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.72,
+   "end": 3.44,
+   "text": "Ninguém liga, cara",
+   "words": [
+    {
+     "word": "Ninguém",
+     "start": 2.72,
+     "end": 2.96
+    },
+    {
+     "word": "liga,",
+     "start": 2.96,
+     "end": 3.24
+    },
+    {
+     "word": "cara",
+     "start": 3.3,
+     "end": 3.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.48,
+   "end": 4.06,
+   "text": "pra minha opinião",
+   "words": [
+    {
+     "word": "pra",
+     "start": 3.48,
+     "end": 3.54
+    },
+    {
+     "word": "minha",
+     "start": 3.54,
+     "end": 3.68
+    },
+    {
+     "word": "opinião",
+     "start": 3.68,
+     "end": 4.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.1,
+   "end": 4.87,
+   "text": "isso que é foda",
+   "words": [
+    {
+     "word": "isso",
+     "start": 4.1,
+     "end": 4.16
+    },
+    {
+     "word": "que",
+     "start": 4.16,
+     "end": 4.21
+    },
+    {
+     "word": "é",
+     "start": 4.21,
+     "end": 4.32
+    },
+    {
+     "word": "foda",
+     "start": 4.32,
+     "end": 4.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.27,
+   "end": 8.46,
+   "text": "não, isso que é bom na real",
+   "words": [
+    {
+     "word": "não,",
+     "start": 7.27,
+     "end": 7.43
+    },
+    {
+     "word": "isso",
+     "start": 7.47,
+     "end": 7.53
+    },
+    {
+     "word": "que",
+     "start": 7.53,
+     "end": 7.61
+    },
+    {
+     "word": "é",
+     "start": 7.61,
+     "end": 7.69
+    },
+    {
+     "word": "bom",
+     "start": 7.69,
+     "end": 7.87
+    },
+    {
+     "word": "na",
+     "start": 7.87,
+     "end": 7.99
+    },
+    {
+     "word": "real",
+     "start": 7.99,
+     "end": 8.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.53,
+   "end": 9.67,
+   "text": "eu gosto que ninguém",
+   "words": [
+    {
+     "word": "eu",
+     "start": 8.53,
+     "end": 8.67
+    },
+    {
+     "word": "gosto",
+     "start": 8.67,
+     "end": 8.97
+    },
+    {
+     "word": "que",
+     "start": 8.97,
+     "end": 9.31
+    },
+    {
+     "word": "ninguém",
+     "start": 9.49,
+     "end": 9.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.71,
+   "end": 10.84,
+   "text": "ligue pra minha opinião",
+   "words": [
+    {
+     "word": "ligue",
+     "start": 9.71,
+     "end": 9.95
+    },
+    {
+     "word": "pra",
+     "start": 9.95,
+     "end": 10.09
+    },
+    {
+     "word": "minha",
+     "start": 10.09,
+     "end": 10.21
+    },
+    {
+     "word": "opinião",
+     "start": 10.21,
+     "end": 10.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.7,
+   "end": 12.56,
+   "text": "né, eu gosto",
+   "words": [
+    {
+     "word": "né,",
+     "start": 11.7,
+     "end": 11.88
+    },
+    {
+     "word": "eu",
+     "start": 12.16,
+     "end": 12.38
+    },
+    {
+     "word": "gosto",
+     "start": 12.38,
+     "end": 12.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.6,
+   "end": 13.14,
+   "text": "que ninguém ligue",
+   "words": [
+    {
+     "word": "que",
+     "start": 12.6,
+     "end": 12.72
+    },
+    {
+     "word": "ninguém",
+     "start": 12.72,
+     "end": 12.92
+    },
+    {
+     "word": "ligue",
+     "start": 12.92,
+     "end": 13.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.18,
+   "end": 13.82,
+   "text": "pra minha opinião",
+   "words": [
+    {
+     "word": "pra",
+     "start": 13.18,
+     "end": 13.3
+    },
+    {
+     "word": "minha",
+     "start": 13.3,
+     "end": 13.42
+    },
+    {
+     "word": "opinião",
+     "start": 13.42,
+     "end": 13.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.86,
+   "end": 14.46,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 13.86,
+     "end": 14.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.09,
+   "end": 19.53,
+   "text": "vamos votar no Game",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 18.09,
+     "end": 18.39
+    },
+    {
+     "word": "votar",
+     "start": 18.39,
+     "end": 19.01
+    },
+    {
+     "word": "no",
+     "start": 19.01,
+     "end": 19.27
+    },
+    {
+     "word": "Game",
+     "start": 19.27,
+     "end": 19.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.57,
+   "end": 20.7,
+   "text": "Awards",
+   "words": [
+    {
+     "word": "Awards",
+     "start": 19.57,
+     "end": 20.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.35,
+   "end": 22.45,
+   "text": "tá, bora votar",
+   "words": [
+    {
+     "word": "tá,",
+     "start": 21.35,
+     "end": 21.51
+    },
+    {
+     "word": "bora",
+     "start": 21.79,
+     "end": 22.07
+    },
+    {
+     "word": "votar",
+     "start": 22.07,
+     "end": 22.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.49,
+   "end": 23.91,
+   "text": "no Game Awards, são",
+   "words": [
+    {
+     "word": "no",
+     "start": 22.49,
+     "end": 22.65
+    },
+    {
+     "word": "Game",
+     "start": 22.65,
+     "end": 23.03
+    },
+    {
+     "word": "Awards,",
+     "start": 23.03,
+     "end": 23.67
+    },
+    {
+     "word": "são",
+     "start": 23.79,
+     "end": 23.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.95,
+   "end": 25.74,
+   "text": "30 categorias",
+   "words": [
+    {
+     "word": "30",
+     "start": 23.95,
+     "end": 24.69
+    },
+    {
+     "word": "categorias",
+     "start": 24.69,
+     "end": 25.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.59,
+   "end": 27.33,
+   "text": "eu não vou votar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 26.59,
+     "end": 26.93
+    },
+    {
+     "word": "não",
+     "start": 26.93,
+     "end": 27.03
+    },
+    {
+     "word": "vou",
+     "start": 27.03,
+     "end": 27.15
+    },
+    {
+     "word": "votar",
+     "start": 27.15,
+     "end": 27.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.37,
+   "end": 28.35,
+   "text": "no Game of the Year primeiro",
+   "words": [
+    {
+     "word": "no",
+     "start": 27.37,
+     "end": 27.45
+    },
+    {
+     "word": "Game",
+     "start": 27.45,
+     "end": 27.59
+    },
+    {
+     "word": "of",
+     "start": 27.59,
+     "end": 27.75
+    },
+    {
+     "word": "the",
+     "start": 27.75,
+     "end": 27.81
+    },
+    {
+     "word": "Year",
+     "start": 27.81,
+     "end": 27.89
+    },
+    {
+     "word": "primeiro",
+     "start": 27.89,
+     "end": 28.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.39,
+   "end": 28.85,
+   "text": "né, eu vou votar",
+   "words": [
+    {
+     "word": "né,",
+     "start": 28.39,
+     "end": 28.43
+    },
+    {
+     "word": "eu",
+     "start": 28.47,
+     "end": 28.53
+    },
+    {
+     "word": "vou",
+     "start": 28.53,
+     "end": 28.61
+    },
+    {
+     "word": "votar",
+     "start": 28.61,
+     "end": 28.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.89,
+   "end": 29.55,
+   "text": "a segunda, então",
+   "words": [
+    {
+     "word": "a",
+     "start": 28.89,
+     "end": 29.05
+    },
+    {
+     "word": "segunda,",
+     "start": 29.05,
+     "end": 29.33
+    },
+    {
+     "word": "então",
+     "start": 29.49,
+     "end": 29.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.59,
+   "end": 30.58,
+   "text": "vamos pra próxima",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 29.59,
+     "end": 29.75
+    },
+    {
+     "word": "pra",
+     "start": 29.75,
+     "end": 29.89
+    },
+    {
+     "word": "próxima",
+     "start": 29.89,
+     "end": 30.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.11,
+   "end": 32.16,
+   "text": "Melhor direção?",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 31.11,
+     "end": 31.51
+    },
+    {
+     "word": "direção?",
+     "start": 31.51,
+     "end": 32.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.09,
+   "end": 35.11,
+   "text": "Não, vamos pra próxima também",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 34.09,
+     "end": 34.29
+    },
+    {
+     "word": "vamos",
+     "start": 34.35,
+     "end": 34.45
+    },
+    {
+     "word": "pra",
+     "start": 34.45,
+     "end": 34.57
+    },
+    {
+     "word": "próxima",
+     "start": 34.57,
+     "end": 34.87
+    },
+    {
+     "word": "também",
+     "start": 34.87,
+     "end": 35.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.15,
+   "end": 36.5,
+   "text": "Melhor narrativa?",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 35.15,
+     "end": 35.55
+    },
+    {
+     "word": "narrativa?",
+     "start": 35.55,
+     "end": 36.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.74,
+   "end": 40.22,
+   "text": "Cara, melhor",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 39.74,
+     "end": 40.0
+    },
+    {
+     "word": "melhor",
+     "start": 40.08,
+     "end": 40.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.26,
+   "end": 41.27,
+   "text": "narrativa?",
+   "words": [
+    {
+     "word": "narrativa?",
+     "start": 40.26,
+     "end": 41.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.44,
+   "end": 42.85,
+   "text": "Não, vamos pra próxima também",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 41.44,
+     "end": 41.74
+    },
+    {
+     "word": "vamos",
+     "start": 41.8,
+     "end": 41.9
+    },
+    {
+     "word": "pra",
+     "start": 41.9,
+     "end": 42.02
+    },
+    {
+     "word": "próxima",
+     "start": 42.02,
+     "end": 42.32
+    },
+    {
+     "word": "também",
+     "start": 42.32,
+     "end": 42.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.42,
+   "end": 44.26,
+   "text": "Melhor direção",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 43.42,
+     "end": 43.86
+    },
+    {
+     "word": "direção",
+     "start": 43.86,
+     "end": 44.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.3,
+   "end": 45.69,
+   "text": "de arte Zelda",
+   "words": [
+    {
+     "word": "de",
+     "start": 44.3,
+     "end": 44.5
+    },
+    {
+     "word": "arte",
+     "start": 44.5,
+     "end": 44.88
+    },
+    {
+     "word": "Zelda",
+     "start": 44.88,
+     "end": 45.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.73,
+   "end": 46.82,
+   "text": "de arte, Zelda Ocarina of Time",
+   "words": [
+    {
+     "word": "de",
+     "start": 45.73,
+     "end": 45.793
+    },
+    {
+     "word": "arte,",
+     "start": 45.793,
+     "end": 45.918
+    },
+    {
+     "word": "Zelda",
+     "start": 45.918,
+     "end": 46.043
+    },
+    {
+     "word": "Ocarina",
+     "start": 46.043,
+     "end": 46.21
+    },
+    {
+     "word": "of",
+     "start": 46.21,
+     "end": 46.33
+    },
+    {
+     "word": "Time",
+     "start": 46.33,
+     "end": 46.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.21,
+   "end": 52.43,
+   "text": "Melhor música, Zelda",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 51.21,
+     "end": 51.65
+    },
+    {
+     "word": "música,",
+     "start": 51.65,
+     "end": 52.09
+    },
+    {
+     "word": "Zelda",
+     "start": 52.15,
+     "end": 52.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.47,
+   "end": 53.26,
+   "text": "Melhor música, Zelda Ocarina of Time",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 52.47,
+     "end": 52.513
+    },
+    {
+     "word": "música,",
+     "start": 52.513,
+     "end": 52.563
+    },
+    {
+     "word": "Zelda",
+     "start": 52.563,
+     "end": 52.613
+    },
+    {
+     "word": "Ocarina",
+     "start": 52.613,
+     "end": 52.663
+    },
+    {
+     "word": "of",
+     "start": 52.663,
+     "end": 52.77
+    },
+    {
+     "word": "Time",
+     "start": 52.77,
+     "end": 53.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.54,
+   "end": 58.55,
+   "text": "Melhor áudio",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 56.54,
+     "end": 57.32
+    },
+    {
+     "word": "áudio",
+     "start": 57.32,
+     "end": 58.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.21,
+   "end": 59.9,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 59.21,
+     "end": 59.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.3,
+   "end": 63.92,
+   "text": "vou dar pro Resident",
+   "words": [
+    {
+     "word": "vou",
+     "start": 63.3,
+     "end": 63.4
+    },
+    {
+     "word": "dar",
+     "start": 63.4,
+     "end": 63.54
+    },
+    {
+     "word": "pro",
+     "start": 63.54,
+     "end": 63.72
+    },
+    {
+     "word": "Resident",
+     "start": 63.72,
+     "end": 63.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.96,
+   "end": 65.36,
+   "text": "Evil O áudio",
+   "words": [
+    {
+     "word": "Evil",
+     "start": 63.96,
+     "end": 64.4
+    },
+    {
+     "word": "O",
+     "start": 64.4,
+     "end": 64.88
+    },
+    {
+     "word": "áudio",
+     "start": 64.96,
+     "end": 65.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.4,
+   "end": 66.12,
+   "text": "nem lembro do áudio",
+   "words": [
+    {
+     "word": "nem",
+     "start": 65.4,
+     "end": 65.6
+    },
+    {
+     "word": "lembro",
+     "start": 65.6,
+     "end": 65.84
+    },
+    {
+     "word": "do",
+     "start": 65.84,
+     "end": 65.96
+    },
+    {
+     "word": "áudio",
+     "start": 65.96,
+     "end": 66.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.16,
+   "end": 66.64,
+   "text": "do jogo, mas deve",
+   "words": [
+    {
+     "word": "do",
+     "start": 66.16,
+     "end": 66.26
+    },
+    {
+     "word": "jogo,",
+     "start": 66.26,
+     "end": 66.44
+    },
+    {
+     "word": "mas",
+     "start": 66.48,
+     "end": 66.56
+    },
+    {
+     "word": "deve",
+     "start": 66.56,
+     "end": 66.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.68,
+   "end": 67.72,
+   "text": "ser bom Melhor",
+   "words": [
+    {
+     "word": "ser",
+     "start": 66.68,
+     "end": 66.8
+    },
+    {
+     "word": "bom",
+     "start": 66.8,
+     "end": 67.0
+    },
+    {
+     "word": "Melhor",
+     "start": 67.0,
+     "end": 67.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.76,
+   "end": 69.15,
+   "text": "performance Ah",
+   "words": [
+    {
+     "word": "performance",
+     "start": 67.76,
+     "end": 68.5
+    },
+    {
+     "word": "Ah",
+     "start": 68.5,
+     "end": 69.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.34,
+   "end": 71.51,
+   "text": "lógico que eu vou",
+   "words": [
+    {
+     "word": "lógico",
+     "start": 70.34,
+     "end": 70.98
+    },
+    {
+     "word": "que",
+     "start": 70.98,
+     "end": 71.14
+    },
+    {
+     "word": "eu",
+     "start": 71.14,
+     "end": 71.24
+    },
+    {
+     "word": "vou",
+     "start": 71.24,
+     "end": 71.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.55,
+   "end": 72.38,
+   "text": "Na",
+   "words": [
+    {
+     "word": "Na",
+     "start": 71.55,
+     "end": 72.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.73,
+   "end": 75.01,
+   "text": "Lucia Caminos Games",
+   "words": [
+    {
+     "word": "Lucia",
+     "start": 72.73,
+     "end": 73.67
+    },
+    {
+     "word": "Caminos",
+     "start": 73.67,
+     "end": 74.29
+    },
+    {
+     "word": "Games",
+     "start": 74.29,
+     "end": 75.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.05,
+   "end": 76.68,
+   "text": "for Impact Cara",
+   "words": [
+    {
+     "word": "for",
+     "start": 75.05,
+     "end": 75.37
+    },
+    {
+     "word": "Impact",
+     "start": 75.37,
+     "end": 75.79
+    },
+    {
+     "word": "Cara",
+     "start": 75.79,
+     "end": 76.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.62,
+   "end": 83.48,
+   "text": "eu vou de Kern",
+   "words": [
+    {
+     "word": "eu",
+     "start": 82.62,
+     "end": 82.78
+    },
+    {
+     "word": "vou",
+     "start": 82.78,
+     "end": 82.9
+    },
+    {
+     "word": "de",
+     "start": 82.9,
+     "end": 83.04
+    },
+    {
+     "word": "Kern",
+     "start": 83.04,
+     "end": 83.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.52,
+   "end": 84.08,
+   "text": "velho Eu vou",
+   "words": [
+    {
+     "word": "velho",
+     "start": 83.52,
+     "end": 83.8
+    },
+    {
+     "word": "Eu",
+     "start": 83.8,
+     "end": 84.02
+    },
+    {
+     "word": "vou",
+     "start": 84.02,
+     "end": 84.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.12,
+   "end": 84.88,
+   "text": "de Kern aqui, não",
+   "words": [
+    {
+     "word": "de",
+     "start": 84.12,
+     "end": 84.22
+    },
+    {
+     "word": "Kern",
+     "start": 84.22,
+     "end": 84.5
+    },
+    {
+     "word": "aqui,",
+     "start": 84.5,
+     "end": 84.7
+    },
+    {
+     "word": "não",
+     "start": 84.72,
+     "end": 84.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.92,
+   "end": 85.7,
+   "text": "Big Walker não teve",
+   "words": [
+    {
+     "word": "Big",
+     "start": 84.92,
+     "end": 85.04
+    },
+    {
+     "word": "Walker",
+     "start": 85.04,
+     "end": 85.32
+    },
+    {
+     "word": "não",
+     "start": 85.32,
+     "end": 85.52
+    },
+    {
+     "word": "teve",
+     "start": 85.52,
+     "end": 85.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.74,
+   "end": 86.56,
+   "text": "nenhum impacto Não",
+   "words": [
+    {
+     "word": "nenhum",
+     "start": 85.74,
+     "end": 85.9
+    },
+    {
+     "word": "impacto",
+     "start": 85.9,
+     "end": 86.28
+    },
+    {
+     "word": "Não",
+     "start": 86.28,
+     "end": 86.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.6,
+   "end": 87.06,
+   "text": "velho, nem lembro",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 86.6,
+     "end": 86.7
+    },
+    {
+     "word": "nem",
+     "start": 86.72,
+     "end": 86.86
+    },
+    {
+     "word": "lembro",
+     "start": 86.86,
+     "end": 87.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 87.1,
+   "end": 88.01,
+   "text": "se esse jogo direito",
+   "words": [
+    {
+     "word": "se",
+     "start": 87.1,
+     "end": 87.22
+    },
+    {
+     "word": "esse",
+     "start": 87.22,
+     "end": 87.32
+    },
+    {
+     "word": "jogo",
+     "start": 87.32,
+     "end": 87.48
+    },
+    {
+     "word": "direito",
+     "start": 87.48,
+     "end": 88.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 89.25,
+   "end": 89.77,
+   "text": "acessibilidade, vou",
+   "words": [
+    {
+     "word": "acessibilidade,",
+     "start": 89.25,
+     "end": 89.55
+    },
+    {
+     "word": "vou",
+     "start": 89.69,
+     "end": 89.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 89.81,
+   "end": 90.41,
+   "text": "ver",
+   "words": [
+    {
+     "word": "ver",
+     "start": 89.81,
+     "end": 90.41
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
