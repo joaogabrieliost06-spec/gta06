@@ -1,0 +1,1367 @@
+{
+ "segments": [
+  {
+   "start": 2.35,
+   "end": 3.69,
+   "text": "Cara, amanhã, chat",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 2.35,
+     "end": 2.67
+    },
+    {
+     "word": "amanhã,",
+     "start": 2.79,
+     "end": 3.19
+    },
+    {
+     "word": "chat",
+     "start": 3.31,
+     "end": 3.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.73,
+   "end": 4.42,
+   "text": "tamo aí",
+   "words": [
+    {
+     "word": "tamo",
+     "start": 3.73,
+     "end": 3.99
+    },
+    {
+     "word": "aí",
+     "start": 3.99,
+     "end": 4.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.21,
+   "end": 6.3,
+   "text": "amanhã tamo aí",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 5.21,
+     "end": 5.51
+    },
+    {
+     "word": "tamo",
+     "start": 5.51,
+     "end": 5.81
+    },
+    {
+     "word": "aí",
+     "start": 5.81,
+     "end": 6.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.72,
+   "end": 10.33,
+   "text": "amanhã",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 7.72,
+     "end": 10.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.3,
+   "end": 13.96,
+   "text": "lança Thief",
+   "words": [
+    {
+     "word": "lança",
+     "start": 13.3,
+     "end": 13.62
+    },
+    {
+     "word": "Thief",
+     "start": 13.62,
+     "end": 13.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.0,
+   "end": 15.04,
+   "text": "Remastered e eu",
+   "words": [
+    {
+     "word": "Remastered",
+     "start": 14.0,
+     "end": 14.7
+    },
+    {
+     "word": "e",
+     "start": 14.7,
+     "end": 14.96
+    },
+    {
+     "word": "eu",
+     "start": 14.96,
+     "end": 15.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.08,
+   "end": 16.26,
+   "text": "estou louco pra jogar, então",
+   "words": [
+    {
+     "word": "estou",
+     "start": 15.08,
+     "end": 15.3
+    },
+    {
+     "word": "louco",
+     "start": 15.3,
+     "end": 15.56
+    },
+    {
+     "word": "pra",
+     "start": 15.56,
+     "end": 15.68
+    },
+    {
+     "word": "jogar,",
+     "start": 15.68,
+     "end": 15.94
+    },
+    {
+     "word": "então",
+     "start": 16.12,
+     "end": 16.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.3,
+   "end": 16.78,
+   "text": "pra você que",
+   "words": [
+    {
+     "word": "pra",
+     "start": 16.3,
+     "end": 16.46
+    },
+    {
+     "word": "você",
+     "start": 16.46,
+     "end": 16.7
+    },
+    {
+     "word": "que",
+     "start": 16.7,
+     "end": 16.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.82,
+   "end": 17.72,
+   "text": "é novo nessa live",
+   "words": [
+    {
+     "word": "é",
+     "start": 16.82,
+     "end": 16.88
+    },
+    {
+     "word": "novo",
+     "start": 16.88,
+     "end": 17.06
+    },
+    {
+     "word": "nessa",
+     "start": 17.06,
+     "end": 17.26
+    },
+    {
+     "word": "live",
+     "start": 17.26,
+     "end": 17.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.76,
+   "end": 18.56,
+   "text": "e só gosta",
+   "words": [
+    {
+     "word": "e",
+     "start": 17.76,
+     "end": 18.2
+    },
+    {
+     "word": "só",
+     "start": 18.2,
+     "end": 18.34
+    },
+    {
+     "word": "gosta",
+     "start": 18.34,
+     "end": 18.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.6,
+   "end": 19.29,
+   "text": "de GTA",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.6,
+     "end": 18.72
+    },
+    {
+     "word": "GTA",
+     "start": 18.72,
+     "end": 19.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.76,
+   "end": 21.0,
+   "text": "cara, peço desculpa",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 19.76,
+     "end": 20.0
+    },
+    {
+     "word": "peço",
+     "start": 20.32,
+     "end": 20.56
+    },
+    {
+     "word": "desculpa",
+     "start": 20.56,
+     "end": 21.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.04,
+   "end": 21.65,
+   "text": "amanhã a gente vai jogar",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 21.04,
+     "end": 21.26
+    },
+    {
+     "word": "a",
+     "start": 21.26,
+     "end": 21.4
+    },
+    {
+     "word": "gente",
+     "start": 21.4,
+     "end": 21.55
+    },
+    {
+     "word": "vai",
+     "start": 21.55,
+     "end": 21.6
+    },
+    {
+     "word": "jogar",
+     "start": 21.6,
+     "end": 21.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.66,
+   "end": 22.48,
+   "text": "jogo velho, que",
+   "words": [
+    {
+     "word": "jogo",
+     "start": 21.66,
+     "end": 21.86
+    },
+    {
+     "word": "velho,",
+     "start": 21.86,
+     "end": 22.32
+    },
+    {
+     "word": "que",
+     "start": 22.42,
+     "end": 22.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.52,
+   "end": 23.34,
+   "text": "é o que a gente joga aqui",
+   "words": [
+    {
+     "word": "é",
+     "start": 22.52,
+     "end": 22.6
+    },
+    {
+     "word": "o",
+     "start": 22.6,
+     "end": 22.66
+    },
+    {
+     "word": "que",
+     "start": 22.66,
+     "end": 22.74
+    },
+    {
+     "word": "a",
+     "start": 22.74,
+     "end": 22.86
+    },
+    {
+     "word": "gente",
+     "start": 22.86,
+     "end": 22.94
+    },
+    {
+     "word": "joga",
+     "start": 22.94,
+     "end": 23.2
+    },
+    {
+     "word": "aqui",
+     "start": 23.2,
+     "end": 23.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.38,
+   "end": 24.13,
+   "text": "a joga tudo",
+   "words": [
+    {
+     "word": "a",
+     "start": 23.38,
+     "end": 23.42
+    },
+    {
+     "word": "joga",
+     "start": 23.42,
+     "end": 23.62
+    },
+    {
+     "word": "tudo",
+     "start": 23.62,
+     "end": 24.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.94,
+   "end": 25.76,
+   "text": "joga tudo, pô, jogo",
+   "words": [
+    {
+     "word": "joga",
+     "start": 24.94,
+     "end": 25.2
+    },
+    {
+     "word": "tudo,",
+     "start": 25.2,
+     "end": 25.44
+    },
+    {
+     "word": "pô,",
+     "start": 25.58,
+     "end": 25.63
+    },
+    {
+     "word": "jogo",
+     "start": 25.64,
+     "end": 25.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.8,
+   "end": 27.01,
+   "text": "velho, jogo novo",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 25.8,
+     "end": 26.12
+    },
+    {
+     "word": "jogo",
+     "start": 26.2,
+     "end": 26.3
+    },
+    {
+     "word": "novo",
+     "start": 26.3,
+     "end": 27.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.95,
+   "end": 28.49,
+   "text": "teoricamente jogo",
+   "words": [
+    {
+     "word": "teoricamente",
+     "start": 27.95,
+     "end": 28.25
+    },
+    {
+     "word": "jogo",
+     "start": 28.25,
+     "end": 28.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.53,
+   "end": 29.67,
+   "text": "não é velho, porque ele vai lançar",
+   "words": [
+    {
+     "word": "não",
+     "start": 28.53,
+     "end": 28.67
+    },
+    {
+     "word": "é",
+     "start": 28.67,
+     "end": 28.73
+    },
+    {
+     "word": "velho,",
+     "start": 28.73,
+     "end": 29.03
+    },
+    {
+     "word": "porque",
+     "start": 29.15,
+     "end": 29.23
+    },
+    {
+     "word": "ele",
+     "start": 29.23,
+     "end": 29.35
+    },
+    {
+     "word": "vai",
+     "start": 29.35,
+     "end": 29.45
+    },
+    {
+     "word": "lançar",
+     "start": 29.45,
+     "end": 29.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.71,
+   "end": 30.82,
+   "text": "amanhã, pense nisso",
+   "words": [
+    {
+     "word": "amanhã,",
+     "start": 29.71,
+     "end": 29.97
+    },
+    {
+     "word": "pense",
+     "start": 30.05,
+     "end": 30.25
+    },
+    {
+     "word": "nisso",
+     "start": 30.25,
+     "end": 30.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.39,
+   "end": 33.41,
+   "text": "né, se você parar",
+   "words": [
+    {
+     "word": "né,",
+     "start": 32.39,
+     "end": 32.55
+    },
+    {
+     "word": "se",
+     "start": 32.99,
+     "end": 33.13
+    },
+    {
+     "word": "você",
+     "start": 33.13,
+     "end": 33.25
+    },
+    {
+     "word": "parar",
+     "start": 33.25,
+     "end": 33.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.45,
+   "end": 34.15,
+   "text": "pra pensar, ele não",
+   "words": [
+    {
+     "word": "pra",
+     "start": 33.45,
+     "end": 33.59
+    },
+    {
+     "word": "pensar,",
+     "start": 33.59,
+     "end": 33.93
+    },
+    {
+     "word": "ele",
+     "start": 33.97,
+     "end": 34.09
+    },
+    {
+     "word": "não",
+     "start": 34.09,
+     "end": 34.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.19,
+   "end": 34.72,
+   "text": "é velho se ele",
+   "words": [
+    {
+     "word": "é",
+     "start": 34.19,
+     "end": 34.27
+    },
+    {
+     "word": "velho",
+     "start": 34.27,
+     "end": 34.53
+    },
+    {
+     "word": "se",
+     "start": 34.53,
+     "end": 34.67
+    },
+    {
+     "word": "ele",
+     "start": 34.67,
+     "end": 34.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.75,
+   "end": 35.54,
+   "text": "lançar amanhã",
+   "words": [
+    {
+     "word": "lançar",
+     "start": 34.75,
+     "end": 34.99
+    },
+    {
+     "word": "amanhã",
+     "start": 34.99,
+     "end": 35.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.97,
+   "end": 37.57,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 36.97,
+     "end": 37.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.55,
+   "end": 39.7,
+   "text": "ele é novo, pô",
+   "words": [
+    {
+     "word": "ele",
+     "start": 38.55,
+     "end": 38.77
+    },
+    {
+     "word": "é",
+     "start": 38.77,
+     "end": 38.85
+    },
+    {
+     "word": "novo,",
+     "start": 38.85,
+     "end": 39.15
+    },
+    {
+     "word": "pô",
+     "start": 39.31,
+     "end": 39.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.43,
+   "end": 41.03,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 40.43,
+     "end": 41.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.04,
+   "end": 42.68,
+   "text": "ah, no Game Awards",
+   "words": [
+    {
+     "word": "ah,",
+     "start": 42.04,
+     "end": 42.16
+    },
+    {
+     "word": "no",
+     "start": 42.2,
+     "end": 42.26
+    },
+    {
+     "word": "Game",
+     "start": 42.26,
+     "end": 42.42
+    },
+    {
+     "word": "Awards",
+     "start": 42.42,
+     "end": 42.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.72,
+   "end": 43.92,
+   "text": "eu volto amanhã, pô",
+   "words": [
+    {
+     "word": "eu",
+     "start": 42.72,
+     "end": 42.84
+    },
+    {
+     "word": "volto",
+     "start": 42.84,
+     "end": 43.08
+    },
+    {
+     "word": "amanhã,",
+     "start": 43.08,
+     "end": 43.4
+    },
+    {
+     "word": "pô",
+     "start": 43.54,
+     "end": 43.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.96,
+   "end": 44.8,
+   "text": "é, nossa, né, mano",
+   "words": [
+    {
+     "word": "é,",
+     "start": 43.96,
+     "end": 44.1
+    },
+    {
+     "word": "nossa,",
+     "start": 44.36,
+     "end": 44.41
+    },
+    {
+     "word": "né,",
+     "start": 44.54,
+     "end": 44.6
+    },
+    {
+     "word": "mano",
+     "start": 44.68,
+     "end": 44.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.84,
+   "end": 45.48,
+   "text": "Cara, eu preciso",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 44.84,
+     "end": 45.08
+    },
+    {
+     "word": "eu",
+     "start": 45.26,
+     "end": 45.36
+    },
+    {
+     "word": "preciso",
+     "start": 45.36,
+     "end": 45.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.52,
+   "end": 46.6,
+   "text": "voltar a usar Steam",
+   "words": [
+    {
+     "word": "voltar",
+     "start": 45.52,
+     "end": 45.88
+    },
+    {
+     "word": "a",
+     "start": 45.88,
+     "end": 45.98
+    },
+    {
+     "word": "usar",
+     "start": 45.98,
+     "end": 46.12
+    },
+    {
+     "word": "Steam",
+     "start": 46.12,
+     "end": 46.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.64,
+   "end": 48.03,
+   "text": "Gabe Newell, tô",
+   "words": [
+    {
+     "word": "Gabe",
+     "start": 46.64,
+     "end": 47.44
+    },
+    {
+     "word": "Newell,",
+     "start": 47.44,
+     "end": 47.8
+    },
+    {
+     "word": "tô",
+     "start": 47.98,
+     "end": 48.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.06,
+   "end": 49.39,
+   "text": "de volta Tô",
+   "words": [
+    {
+     "word": "de",
+     "start": 48.06,
+     "end": 48.24
+    },
+    {
+     "word": "volta",
+     "start": 48.24,
+     "end": 48.64
+    },
+    {
+     "word": "Tô",
+     "start": 48.64,
+     "end": 49.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.43,
+   "end": 50.14,
+   "text": "de volta, cara, esse",
+   "words": [
+    {
+     "word": "de",
+     "start": 49.43,
+     "end": 49.51
+    },
+    {
+     "word": "volta,",
+     "start": 49.51,
+     "end": 49.81
+    },
+    {
+     "word": "cara,",
+     "start": 49.89,
+     "end": 50.01
+    },
+    {
+     "word": "esse",
+     "start": 50.09,
+     "end": 50.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.17,
+   "end": 50.97,
+   "text": "jogo me engoliu",
+   "words": [
+    {
+     "word": "jogo",
+     "start": 50.17,
+     "end": 50.33
+    },
+    {
+     "word": "me",
+     "start": 50.33,
+     "end": 50.49
+    },
+    {
+     "word": "engoliu",
+     "start": 50.49,
+     "end": 50.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.01,
+   "end": 51.97,
+   "text": "O chat, eu acordava",
+   "words": [
+    {
+     "word": "O",
+     "start": 51.01,
+     "end": 51.11
+    },
+    {
+     "word": "chat,",
+     "start": 51.11,
+     "end": 51.29
+    },
+    {
+     "word": "eu",
+     "start": 51.35,
+     "end": 51.49
+    },
+    {
+     "word": "acordava",
+     "start": 51.49,
+     "end": 51.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.01,
+   "end": 52.85,
+   "text": "pensando nessa porra",
+   "words": [
+    {
+     "word": "pensando",
+     "start": 52.01,
+     "end": 52.31
+    },
+    {
+     "word": "nessa",
+     "start": 52.31,
+     "end": 52.55
+    },
+    {
+     "word": "porra",
+     "start": 52.55,
+     "end": 52.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.89,
+   "end": 54.29,
+   "text": "Eu ia dormir pensando nessa merda",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 52.89,
+     "end": 52.99
+    },
+    {
+     "word": "ia",
+     "start": 52.99,
+     "end": 53.09
+    },
+    {
+     "word": "dormir",
+     "start": 53.09,
+     "end": 53.37
+    },
+    {
+     "word": "pensando",
+     "start": 53.37,
+     "end": 53.69
+    },
+    {
+     "word": "nessa",
+     "start": 53.69,
+     "end": 53.91
+    },
+    {
+     "word": "merda",
+     "start": 53.91,
+     "end": 54.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.33,
+   "end": 55.6,
+   "text": "Esse jogo me",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 54.33,
+     "end": 54.93
+    },
+    {
+     "word": "jogo",
+     "start": 55.02,
+     "end": 55.2
+    },
+    {
+     "word": "me",
+     "start": 55.2,
+     "end": 55.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.64,
+   "end": 56.33,
+   "text": "engoliu",
+   "words": [
+    {
+     "word": "engoliu",
+     "start": 55.64,
+     "end": 56.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.14,
+   "end": 57.65,
+   "text": "tô feliz que eu",
+   "words": [
+    {
+     "word": "tô",
+     "start": 57.14,
+     "end": 57.26
+    },
+    {
+     "word": "feliz",
+     "start": 57.26,
+     "end": 57.5
+    },
+    {
+     "word": "que",
+     "start": 57.5,
+     "end": 57.6
+    },
+    {
+     "word": "eu",
+     "start": 57.6,
+     "end": 57.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.64,
+   "end": 58.56,
+   "text": "acabei Porque ele",
+   "words": [
+    {
+     "word": "acabei",
+     "start": 57.64,
+     "end": 57.96
+    },
+    {
+     "word": "Porque",
+     "start": 57.96,
+     "end": 58.48
+    },
+    {
+     "word": "ele",
+     "start": 58.48,
+     "end": 58.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.6,
+   "end": 59.4,
+   "text": "estava me engolindo",
+   "words": [
+    {
+     "word": "estava",
+     "start": 58.6,
+     "end": 58.74
+    },
+    {
+     "word": "me",
+     "start": 58.74,
+     "end": 58.94
+    },
+    {
+     "word": "engolindo",
+     "start": 58.94,
+     "end": 59.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.44,
+   "end": 60.02,
+   "text": "Eu não conseguia",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 59.44,
+     "end": 59.7
+    },
+    {
+     "word": "não",
+     "start": 59.7,
+     "end": 59.8
+    },
+    {
+     "word": "conseguia",
+     "start": 59.8,
+     "end": 60.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.06,
+   "end": 61.08,
+   "text": "mais viver a vida",
+   "words": [
+    {
+     "word": "mais",
+     "start": 60.06,
+     "end": 60.2
+    },
+    {
+     "word": "viver",
+     "start": 60.2,
+     "end": 60.5
+    },
+    {
+     "word": "a",
+     "start": 60.5,
+     "end": 60.84
+    },
+    {
+     "word": "vida",
+     "start": 60.84,
+     "end": 61.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.12,
+   "end": 61.81,
+   "text": "Tá?",
+   "words": [
+    {
+     "word": "Tá?",
+     "start": 61.12,
+     "end": 61.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.76,
+   "end": 63.75,
+   "text": "Pelo amor de Deus",
+   "words": [
+    {
+     "word": "Pelo",
+     "start": 62.76,
+     "end": 62.98
+    },
+    {
+     "word": "amor",
+     "start": 62.98,
+     "end": 63.2
+    },
+    {
+     "word": "de",
+     "start": 63.2,
+     "end": 63.32
+    },
+    {
+     "word": "Deus",
+     "start": 63.32,
+     "end": 63.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.79,
+   "end": 64.74,
+   "text": "que jogo bom, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 63.79,
+     "end": 63.95
+    },
+    {
+     "word": "jogo",
+     "start": 63.95,
+     "end": 64.11
+    },
+    {
+     "word": "bom,",
+     "start": 64.11,
+     "end": 64.35
+    },
+    {
+     "word": "mano",
+     "start": 64.39,
+     "end": 64.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.18,
+   "end": 66.48,
+   "text": "Nossa Senhora, mano",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 65.18,
+     "end": 65.8
+    },
+    {
+     "word": "Senhora,",
+     "start": 65.8,
+     "end": 66.2
+    },
+    {
+     "word": "mano",
+     "start": 66.26,
+     "end": 66.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.52,
+   "end": 67.24,
+   "text": "e eu engoli ele",
+   "words": [
+    {
+     "word": "e",
+     "start": 66.52,
+     "end": 66.62
+    },
+    {
+     "word": "eu",
+     "start": 66.62,
+     "end": 66.72
+    },
+    {
+     "word": "engoli",
+     "start": 66.72,
+     "end": 67.02
+    },
+    {
+     "word": "ele",
+     "start": 67.02,
+     "end": 67.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.28,
+   "end": 68.43,
+   "text": "É, eu engulo tudo",
+   "words": [
+    {
+     "word": "É,",
+     "start": 67.28,
+     "end": 67.5
+    },
+    {
+     "word": "eu",
+     "start": 67.54,
+     "end": 67.59
+    },
+    {
+     "word": "engulo",
+     "start": 67.59,
+     "end": 67.86
+    },
+    {
+     "word": "tudo",
+     "start": 67.86,
+     "end": 68.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.44,
+   "end": 71.28,
+   "text": "Nossa Senhora",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 70.44,
+     "end": 70.88
+    },
+    {
+     "word": "Senhora",
+     "start": 70.88,
+     "end": 71.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.32,
+   "end": 72.69,
+   "text": "engoli Que",
+   "words": [
+    {
+     "word": "engoli",
+     "start": 71.32,
+     "end": 72.04
+    },
+    {
+     "word": "Que",
+     "start": 72.04,
+     "end": 72.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.71,
+   "end": 74.58,
+   "text": "loucura, mano",
+   "words": [
+    {
+     "word": "loucura,",
+     "start": 73.71,
+     "end": 74.17
+    },
+    {
+     "word": "mano",
+     "start": 74.19,
+     "end": 74.58
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
