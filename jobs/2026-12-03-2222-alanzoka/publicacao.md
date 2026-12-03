@@ -12,11 +12,11 @@
 - **Hashtags:** #alanzoka #thief #thiefremastered #cortesdelive #shorts
 - **Thumbnail:** Alan na porta trancada + texto "ME TRANQUEI"
 
-## 03: Salve Mingota
-- **Título:** "SALVE MINGOTA!" 👋 alanzoka
+## 03: Salve Minguado
+- **Título:** "SALVE MINGUADO!" 👋 alanzoka
 - **Descrição:** O Alan lembra de um viewer antigo que vivia na live e de quando imitava ele. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #thief #cortesdelive #shorts
-- **Thumbnail:** Alan rindo + texto "MINGOTA"
+- **Thumbnail:** Alan rindo + texto "MINGUADO"
 
 ## 04: Eu jurava que tinha salvado
 - **Título:** "FALA SÉRIO, EU JURAVA QUE TINHA SALVADO" 😭 alanzoka no Thief
