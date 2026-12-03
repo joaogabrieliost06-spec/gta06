@@ -1,0 +1,1297 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.43,
+   "text": "Bom, eu vou pular",
+   "words": [
+    {
+     "word": "Bom,",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "eu",
+     "start": 0.4,
+     "end": 0.76
+    },
+    {
+     "word": "vou",
+     "start": 0.76,
+     "end": 0.92
+    },
+    {
+     "word": "pular",
+     "start": 0.92,
+     "end": 1.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.65,
+   "end": 2.44,
+   "text": "eu vou pular",
+   "words": [
+    {
+     "word": "eu",
+     "start": 1.65,
+     "end": 1.83
+    },
+    {
+     "word": "vou",
+     "start": 1.83,
+     "end": 1.99
+    },
+    {
+     "word": "pular",
+     "start": 1.99,
+     "end": 2.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.71,
+   "end": 3.56,
+   "text": "a gente viu",
+   "words": [
+    {
+     "word": "a",
+     "start": 2.71,
+     "end": 2.89
+    },
+    {
+     "word": "gente",
+     "start": 2.89,
+     "end": 3.01
+    },
+    {
+     "word": "viu",
+     "start": 3.01,
+     "end": 3.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.79,
+   "end": 6.11,
+   "text": "mano, já falei pra caralho, velho",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 4.79,
+     "end": 4.91
+    },
+    {
+     "word": "já",
+     "start": 4.95,
+     "end": 5.05
+    },
+    {
+     "word": "falei",
+     "start": 5.05,
+     "end": 5.27
+    },
+    {
+     "word": "pra",
+     "start": 5.27,
+     "end": 5.43
+    },
+    {
+     "word": "caralho,",
+     "start": 5.43,
+     "end": 5.91
+    },
+    {
+     "word": "velho",
+     "start": 6.01,
+     "end": 6.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.15,
+   "end": 7.13,
+   "text": "nem sei o que falar mais",
+   "words": [
+    {
+     "word": "nem",
+     "start": 6.15,
+     "end": 6.27
+    },
+    {
+     "word": "sei",
+     "start": 6.27,
+     "end": 6.43
+    },
+    {
+     "word": "o",
+     "start": 6.43,
+     "end": 6.53
+    },
+    {
+     "word": "que",
+     "start": 6.53,
+     "end": 6.58
+    },
+    {
+     "word": "falar",
+     "start": 6.58,
+     "end": 6.73
+    },
+    {
+     "word": "mais",
+     "start": 6.73,
+     "end": 7.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.17,
+   "end": 8.27,
+   "text": "mano, tá, já gastei",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 7.17,
+     "end": 7.31
+    },
+    {
+     "word": "tá,",
+     "start": 7.61,
+     "end": 7.71
+    },
+    {
+     "word": "já",
+     "start": 7.75,
+     "end": 7.89
+    },
+    {
+     "word": "gastei",
+     "start": 7.89,
+     "end": 8.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.31,
+   "end": 9.23,
+   "text": "todo o meu vocabulário",
+   "words": [
+    {
+     "word": "todo",
+     "start": 8.31,
+     "end": 8.45
+    },
+    {
+     "word": "o",
+     "start": 8.45,
+     "end": 8.53
+    },
+    {
+     "word": "meu",
+     "start": 8.53,
+     "end": 8.61
+    },
+    {
+     "word": "vocabulário",
+     "start": 8.61,
+     "end": 9.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.27,
+   "end": 9.95,
+   "text": "acho que eu falei tudo o que eu",
+   "words": [
+    {
+     "word": "acho",
+     "start": 9.27,
+     "end": 9.35
+    },
+    {
+     "word": "que",
+     "start": 9.35,
+     "end": 9.4
+    },
+    {
+     "word": "eu",
+     "start": 9.4,
+     "end": 9.45
+    },
+    {
+     "word": "falei",
+     "start": 9.45,
+     "end": 9.61
+    },
+    {
+     "word": "tudo",
+     "start": 9.61,
+     "end": 9.77
+    },
+    {
+     "word": "o",
+     "start": 9.77,
+     "end": 9.85
+    },
+    {
+     "word": "que",
+     "start": 9.85,
+     "end": 9.9
+    },
+    {
+     "word": "eu",
+     "start": 9.9,
+     "end": 9.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.93,
+   "end": 10.51,
+   "text": "queria falar",
+   "words": [
+    {
+     "word": "queria",
+     "start": 9.93,
+     "end": 10.05
+    },
+    {
+     "word": "falar",
+     "start": 10.05,
+     "end": 10.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.55,
+   "end": 11.46,
+   "text": "provavelmente eu não",
+   "words": [
+    {
+     "word": "provavelmente",
+     "start": 10.55,
+     "end": 11.21
+    },
+    {
+     "word": "eu",
+     "start": 11.21,
+     "end": 11.41
+    },
+    {
+     "word": "não",
+     "start": 11.41,
+     "end": 11.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.49,
+   "end": 12.37,
+   "text": "falei tudo o que eu queria falar",
+   "words": [
+    {
+     "word": "falei",
+     "start": 11.49,
+     "end": 11.69
+    },
+    {
+     "word": "tudo",
+     "start": 11.69,
+     "end": 11.83
+    },
+    {
+     "word": "o",
+     "start": 11.83,
+     "end": 11.89
+    },
+    {
+     "word": "que",
+     "start": 11.89,
+     "end": 11.94
+    },
+    {
+     "word": "eu",
+     "start": 11.94,
+     "end": 11.99
+    },
+    {
+     "word": "queria",
+     "start": 11.99,
+     "end": 12.13
+    },
+    {
+     "word": "falar",
+     "start": 12.13,
+     "end": 12.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.41,
+   "end": 13.01,
+   "text": "porque amanhã",
+   "words": [
+    {
+     "word": "porque",
+     "start": 12.41,
+     "end": 12.51
+    },
+    {
+     "word": "amanhã",
+     "start": 12.51,
+     "end": 13.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.05,
+   "end": 14.03,
+   "text": "no momento que eu estiver tomando",
+   "words": [
+    {
+     "word": "no",
+     "start": 13.05,
+     "end": 13.13
+    },
+    {
+     "word": "momento",
+     "start": 13.13,
+     "end": 13.33
+    },
+    {
+     "word": "que",
+     "start": 13.33,
+     "end": 13.43
+    },
+    {
+     "word": "eu",
+     "start": 13.43,
+     "end": 13.49
+    },
+    {
+     "word": "estiver",
+     "start": 13.49,
+     "end": 13.63
+    },
+    {
+     "word": "tomando",
+     "start": 13.63,
+     "end": 14.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.07,
+   "end": 14.91,
+   "text": "um banho pra começar",
+   "words": [
+    {
+     "word": "um",
+     "start": 14.07,
+     "end": 14.25
+    },
+    {
+     "word": "banho",
+     "start": 14.25,
+     "end": 14.51
+    },
+    {
+     "word": "pra",
+     "start": 14.51,
+     "end": 14.63
+    },
+    {
+     "word": "começar",
+     "start": 14.63,
+     "end": 14.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.95,
+   "end": 15.54,
+   "text": "a live, eu vou",
+   "words": [
+    {
+     "word": "a",
+     "start": 14.95,
+     "end": 15.11
+    },
+    {
+     "word": "live,",
+     "start": 15.11,
+     "end": 15.33
+    },
+    {
+     "word": "eu",
+     "start": 15.37,
+     "end": 15.49
+    },
+    {
+     "word": "vou",
+     "start": 15.49,
+     "end": 15.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.57,
+   "end": 16.62,
+   "text": "pensar, caralho",
+   "words": [
+    {
+     "word": "pensar,",
+     "start": 15.57,
+     "end": 15.85
+    },
+    {
+     "word": "caralho",
+     "start": 15.93,
+     "end": 16.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.75,
+   "end": 17.35,
+   "text": "devia ter falado",
+   "words": [
+    {
+     "word": "devia",
+     "start": 16.75,
+     "end": 16.95
+    },
+    {
+     "word": "ter",
+     "start": 16.95,
+     "end": 17.05
+    },
+    {
+     "word": "falado",
+     "start": 17.05,
+     "end": 17.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.39,
+   "end": 18.23,
+   "text": "isso lá depois",
+   "words": [
+    {
+     "word": "isso",
+     "start": 17.39,
+     "end": 17.69
+    },
+    {
+     "word": "lá",
+     "start": 17.69,
+     "end": 17.85
+    },
+    {
+     "word": "depois",
+     "start": 17.85,
+     "end": 18.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.27,
+   "end": 19.92,
+   "text": "de zerar o jogo",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.27,
+     "end": 18.85
+    },
+    {
+     "word": "zerar",
+     "start": 19.12,
+     "end": 19.58
+    },
+    {
+     "word": "o",
+     "start": 19.58,
+     "end": 19.68
+    },
+    {
+     "word": "jogo",
+     "start": 19.68,
+     "end": 19.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.96,
+   "end": 20.93,
+   "text": "esqueci, mano",
+   "words": [
+    {
+     "word": "esqueci,",
+     "start": 19.96,
+     "end": 20.44
+    },
+    {
+     "word": "mano",
+     "start": 20.52,
+     "end": 20.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.16,
+   "end": 22.03,
+   "text": "é sempre assim",
+   "words": [
+    {
+     "word": "é",
+     "start": 21.16,
+     "end": 21.3
+    },
+    {
+     "word": "sempre",
+     "start": 21.3,
+     "end": 21.5
+    },
+    {
+     "word": "assim",
+     "start": 21.5,
+     "end": 22.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.39,
+   "end": 23.93,
+   "text": "cara, aqui não tem",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 23.39,
+     "end": 23.57
+    },
+    {
+     "word": "aqui",
+     "start": 23.61,
+     "end": 23.71
+    },
+    {
+     "word": "não",
+     "start": 23.71,
+     "end": 23.81
+    },
+    {
+     "word": "tem",
+     "start": 23.81,
+     "end": 23.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.97,
+   "end": 24.97,
+   "text": "script, né, a live",
+   "words": [
+    {
+     "word": "script,",
+     "start": 23.97,
+     "end": 24.41
+    },
+    {
+     "word": "né,",
+     "start": 24.53,
+     "end": 24.61
+    },
+    {
+     "word": "a",
+     "start": 24.67,
+     "end": 24.75
+    },
+    {
+     "word": "live",
+     "start": 24.75,
+     "end": 24.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.01,
+   "end": 25.49,
+   "text": "a live fala",
+   "words": [
+    {
+     "word": "a",
+     "start": 25.01,
+     "end": 25.09
+    },
+    {
+     "word": "live",
+     "start": 25.09,
+     "end": 25.29
+    },
+    {
+     "word": "fala",
+     "start": 25.29,
+     "end": 25.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.53,
+   "end": 26.53,
+   "text": "o que aparece na minha cabeça",
+   "words": [
+    {
+     "word": "o",
+     "start": 25.53,
+     "end": 25.61
+    },
+    {
+     "word": "que",
+     "start": 25.61,
+     "end": 25.66
+    },
+    {
+     "word": "aparece",
+     "start": 25.66,
+     "end": 25.89
+    },
+    {
+     "word": "na",
+     "start": 25.89,
+     "end": 25.99
+    },
+    {
+     "word": "minha",
+     "start": 25.99,
+     "end": 26.09
+    },
+    {
+     "word": "cabeça",
+     "start": 26.09,
+     "end": 26.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.57,
+   "end": 27.53,
+   "text": "e às vezes quando eu tô tomando banho",
+   "words": [
+    {
+     "word": "e",
+     "start": 26.57,
+     "end": 26.59
+    },
+    {
+     "word": "às",
+     "start": 26.59,
+     "end": 26.69
+    },
+    {
+     "word": "vezes",
+     "start": 26.69,
+     "end": 26.77
+    },
+    {
+     "word": "quando",
+     "start": 26.77,
+     "end": 26.93
+    },
+    {
+     "word": "eu",
+     "start": 26.93,
+     "end": 26.99
+    },
+    {
+     "word": "tô",
+     "start": 26.99,
+     "end": 27.07
+    },
+    {
+     "word": "tomando",
+     "start": 27.07,
+     "end": 27.35
+    },
+    {
+     "word": "banho",
+     "start": 27.35,
+     "end": 27.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.57,
+   "end": 28.43,
+   "text": "que eu pense, puta",
+   "words": [
+    {
+     "word": "que",
+     "start": 27.57,
+     "end": 27.65
+    },
+    {
+     "word": "eu",
+     "start": 27.65,
+     "end": 27.73
+    },
+    {
+     "word": "pense,",
+     "start": 27.73,
+     "end": 27.97
+    },
+    {
+     "word": "puta",
+     "start": 28.23,
+     "end": 28.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.47,
+   "end": 29.03,
+   "text": "merda, devia ter",
+   "words": [
+    {
+     "word": "merda,",
+     "start": 28.47,
+     "end": 28.81
+    },
+    {
+     "word": "devia",
+     "start": 28.89,
+     "end": 28.97
+    },
+    {
+     "word": "ter",
+     "start": 28.97,
+     "end": 29.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.07,
+   "end": 29.9,
+   "text": "falado isso",
+   "words": [
+    {
+     "word": "falado",
+     "start": 29.07,
+     "end": 29.43
+    },
+    {
+     "word": "isso",
+     "start": 29.43,
+     "end": 29.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.2,
+   "end": 31.16,
+   "text": "daí eu esqueço, né",
+   "words": [
+    {
+     "word": "daí",
+     "start": 30.2,
+     "end": 30.4
+    },
+    {
+     "word": "eu",
+     "start": 30.4,
+     "end": 30.5
+    },
+    {
+     "word": "esqueço,",
+     "start": 30.5,
+     "end": 30.94
+    },
+    {
+     "word": "né",
+     "start": 31.04,
+     "end": 31.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.2,
+   "end": 31.8,
+   "text": "então",
+   "words": [
+    {
+     "word": "então",
+     "start": 31.2,
+     "end": 31.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.93,
+   "end": 32.81,
+   "text": "fazer o que, né",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 31.93,
+     "end": 32.19
+    },
+    {
+     "word": "o",
+     "start": 32.19,
+     "end": 32.29
+    },
+    {
+     "word": "que,",
+     "start": 32.29,
+     "end": 32.43
+    },
+    {
+     "word": "né",
+     "start": 32.51,
+     "end": 32.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.44,
+   "end": 39.2,
+   "text": "sei mais o falar",
+   "words": [
+    {
+     "word": "sei",
+     "start": 38.44,
+     "end": 38.64
+    },
+    {
+     "word": "mais",
+     "start": 38.64,
+     "end": 38.84
+    },
+    {
+     "word": "o",
+     "start": 38.84,
+     "end": 38.96
+    },
+    {
+     "word": "falar",
+     "start": 38.96,
+     "end": 39.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.24,
+   "end": 40.43,
+   "text": "mano, acho que eu falei tudo, né",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 39.24,
+     "end": 39.36
+    },
+    {
+     "word": "acho",
+     "start": 39.38,
+     "end": 39.48
+    },
+    {
+     "word": "que",
+     "start": 39.48,
+     "end": 39.54
+    },
+    {
+     "word": "eu",
+     "start": 39.54,
+     "end": 39.59
+    },
+    {
+     "word": "falei",
+     "start": 39.59,
+     "end": 39.76
+    },
+    {
+     "word": "tudo,",
+     "start": 39.76,
+     "end": 40.02
+    },
+    {
+     "word": "né",
+     "start": 40.08,
+     "end": 40.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.73,
+   "end": 43.75,
+   "text": "Bom, GG, vou pular",
+   "words": [
+    {
+     "word": "Bom,",
+     "start": 41.73,
+     "end": 42.21
+    },
+    {
+     "word": "GG,",
+     "start": 42.54,
+     "end": 42.84
+    },
+    {
+     "word": "vou",
+     "start": 43.1,
+     "end": 43.3
+    },
+    {
+     "word": "pular",
+     "start": 43.3,
+     "end": 43.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.71,
+   "end": 45.72,
+   "text": "Opa",
+   "words": [
+    {
+     "word": "Opa",
+     "start": 44.71,
+     "end": 45.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.53,
+   "end": 47.35,
+   "text": "os créditos, hein",
+   "words": [
+    {
+     "word": "os",
+     "start": 46.53,
+     "end": 46.73
+    },
+    {
+     "word": "créditos,",
+     "start": 46.73,
+     "end": 47.19
+    },
+    {
+     "word": "hein",
+     "start": 47.23,
+     "end": 47.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.39,
+   "end": 48.14,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 47.39,
+     "end": 48.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.57,
+   "end": 49.13,
+   "text": "meu óculos tá muito",
+   "words": [
+    {
+     "word": "meu",
+     "start": 48.57,
+     "end": 48.63
+    },
+    {
+     "word": "óculos",
+     "start": 48.63,
+     "end": 48.83
+    },
+    {
+     "word": "tá",
+     "start": 48.83,
+     "end": 48.95
+    },
+    {
+     "word": "muito",
+     "start": 48.95,
+     "end": 49.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.17,
+   "end": 50.54,
+   "text": "embaçado Eu não",
+   "words": [
+    {
+     "word": "embaçado",
+     "start": 49.17,
+     "end": 49.69
+    },
+    {
+     "word": "Eu",
+     "start": 49.69,
+     "end": 50.11
+    },
+    {
+     "word": "não",
+     "start": 50.11,
+     "end": 50.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.89,
+   "end": 52.04,
+   "text": "preciso",
+   "words": [
+    {
+     "word": "preciso",
+     "start": 50.89,
+     "end": 52.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.63,
+   "end": 56.43,
+   "text": "de óculos Eu uso",
+   "words": [
+    {
+     "word": "de",
+     "start": 53.63,
+     "end": 55.21
+    },
+    {
+     "word": "óculos",
+     "start": 55.55,
+     "end": 55.91
+    },
+    {
+     "word": "Eu",
+     "start": 55.91,
+     "end": 56.27
+    },
+    {
+     "word": "uso",
+     "start": 56.27,
+     "end": 56.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.47,
+   "end": 56.97,
+   "text": "só porque eu fico",
+   "words": [
+    {
+     "word": "só",
+     "start": 56.47,
+     "end": 56.65
+    },
+    {
+     "word": "porque",
+     "start": 56.65,
+     "end": 56.79
+    },
+    {
+     "word": "eu",
+     "start": 56.79,
+     "end": 56.85
+    },
+    {
+     "word": "fico",
+     "start": 56.85,
+     "end": 56.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.01,
+   "end": 57.64,
+   "text": "linda",
+   "words": [
+    {
+     "word": "linda",
+     "start": 57.01,
+     "end": 57.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.01,
+   "end": 73.66,
+   "text": "Baixou",
+   "words": [
+    {
+     "word": "Baixou",
+     "start": 73.01,
+     "end": 73.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.07,
+   "end": 74.8,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 74.07,
+     "end": 74.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.15,
+   "end": 78.14,
+   "text": "que",
+   "words": [
+    {
+     "word": "que",
+     "start": 75.15,
+     "end": 78.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.08,
+   "end": 79.79,
+   "text": "que tem?",
+   "words": [
+    {
+     "word": "que",
+     "start": 79.08,
+     "end": 79.2
+    },
+    {
+     "word": "tem?",
+     "start": 79.2,
+     "end": 79.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.51,
+   "end": 84.55,
+   "text": "O que que tem?",
+   "words": [
+    {
+     "word": "O",
+     "start": 83.51,
+     "end": 83.81
+    },
+    {
+     "word": "que",
+     "start": 83.81,
+     "end": 83.93
+    },
+    {
+     "word": "que",
+     "start": 83.93,
+     "end": 84.07
+    },
+    {
+     "word": "tem?",
+     "start": 84.07,
+     "end": 84.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.59,
+   "end": 85.09,
+   "text": "Vai ter o GTA",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 84.59,
+     "end": 84.73
+    },
+    {
+     "word": "ter",
+     "start": 84.73,
+     "end": 84.85
+    },
+    {
+     "word": "o",
+     "start": 84.85,
+     "end": 84.93
+    },
+    {
+     "word": "GTA",
+     "start": 84.93,
+     "end": 85.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.13,
+   "end": 85.76,
+   "text": "2?",
+   "words": [
+    {
+     "word": "2?",
+     "start": 85.13,
+     "end": 85.76
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
