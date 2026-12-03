@@ -1,0 +1,451 @@
+{
+ "segments": [
+  {
+   "start": 4.78,
+   "end": 5.64,
+   "text": "Boa, levamos",
+   "words": [
+    {
+     "word": "Boa,",
+     "start": 4.78,
+     "end": 5.32
+    },
+    {
+     "word": "levamos",
+     "start": 5.38,
+     "end": 5.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.68,
+   "end": 6.74,
+   "text": "o nosso, pô, levamos",
+   "words": [
+    {
+     "word": "o",
+     "start": 5.68,
+     "end": 5.82
+    },
+    {
+     "word": "nosso,",
+     "start": 5.82,
+     "end": 6.14
+    },
+    {
+     "word": "pô,",
+     "start": 6.3,
+     "end": 6.44
+    },
+    {
+     "word": "levamos",
+     "start": 6.5,
+     "end": 6.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.78,
+   "end": 7.68,
+   "text": "o nosso, vambora",
+   "words": [
+    {
+     "word": "o",
+     "start": 6.78,
+     "end": 6.9
+    },
+    {
+     "word": "nosso,",
+     "start": 6.9,
+     "end": 7.18
+    },
+    {
+     "word": "vambora",
+     "start": 7.3,
+     "end": 7.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.72,
+   "end": 8.89,
+   "text": "leva o outro também",
+   "words": [
+    {
+     "word": "leva",
+     "start": 7.72,
+     "end": 7.98
+    },
+    {
+     "word": "o",
+     "start": 7.98,
+     "end": 8.1
+    },
+    {
+     "word": "outro",
+     "start": 8.1,
+     "end": 8.3
+    },
+    {
+     "word": "também",
+     "start": 8.3,
+     "end": 8.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.29,
+   "end": 10.7,
+   "text": "vambora, vambora",
+   "words": [
+    {
+     "word": "vambora,",
+     "start": 9.29,
+     "end": 9.97
+    },
+    {
+     "word": "vambora",
+     "start": 10.07,
+     "end": 10.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.74,
+   "end": 11.91,
+   "text": "esqueça tudo",
+   "words": [
+    {
+     "word": "esqueça",
+     "start": 10.74,
+     "end": 11.22
+    },
+    {
+     "word": "tudo",
+     "start": 11.22,
+     "end": 11.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.43,
+   "end": 13.37,
+   "text": "esqueça tudo, é tudo",
+   "words": [
+    {
+     "word": "esqueça",
+     "start": 12.43,
+     "end": 12.85
+    },
+    {
+     "word": "tudo,",
+     "start": 12.85,
+     "end": 13.09
+    },
+    {
+     "word": "é",
+     "start": 13.17,
+     "end": 13.25
+    },
+    {
+     "word": "tudo",
+     "start": 13.25,
+     "end": 13.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.41,
+   "end": 14.6,
+   "text": "nosso, nada deles",
+   "words": [
+    {
+     "word": "nosso,",
+     "start": 13.41,
+     "end": 13.69
+    },
+    {
+     "word": "nada",
+     "start": 13.77,
+     "end": 13.93
+    },
+    {
+     "word": "deles",
+     "start": 13.93,
+     "end": 14.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.27,
+   "end": 17.23,
+   "text": "os caras começaram",
+   "words": [
+    {
+     "word": "os",
+     "start": 16.27,
+     "end": 16.43
+    },
+    {
+     "word": "caras",
+     "start": 16.43,
+     "end": 16.75
+    },
+    {
+     "word": "começaram",
+     "start": 16.75,
+     "end": 17.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.27,
+   "end": 18.03,
+   "text": "a sair na mão",
+   "words": [
+    {
+     "word": "a",
+     "start": 17.27,
+     "end": 17.35
+    },
+    {
+     "word": "sair",
+     "start": 17.35,
+     "end": 17.67
+    },
+    {
+     "word": "na",
+     "start": 17.67,
+     "end": 17.83
+    },
+    {
+     "word": "mão",
+     "start": 17.83,
+     "end": 18.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.07,
+   "end": 18.68,
+   "text": "ali, pô, você",
+   "words": [
+    {
+     "word": "ali,",
+     "start": 18.07,
+     "end": 18.31
+    },
+    {
+     "word": "pô,",
+     "start": 18.45,
+     "end": 18.61
+    },
+    {
+     "word": "você",
+     "start": 18.63,
+     "end": 18.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.71,
+   "end": 20.34,
+   "text": "é louco, que",
+   "words": [
+    {
+     "word": "é",
+     "start": 18.71,
+     "end": 18.83
+    },
+    {
+     "word": "louco,",
+     "start": 18.83,
+     "end": 19.09
+    },
+    {
+     "word": "que",
+     "start": 19.13,
+     "end": 20.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.38,
+   "end": 21.12,
+   "text": "maravilha",
+   "words": [
+    {
+     "word": "maravilha",
+     "start": 20.38,
+     "end": 21.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.16,
+   "end": 22.17,
+   "text": "que maravilha",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.16,
+     "end": 21.26
+    },
+    {
+     "word": "maravilha",
+     "start": 21.26,
+     "end": 22.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.81,
+   "end": 27.13,
+   "text": "gostei, gostei",
+   "words": [
+    {
+     "word": "gostei,",
+     "start": 25.81,
+     "end": 26.61
+    },
+    {
+     "word": "gostei",
+     "start": 26.67,
+     "end": 27.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.17,
+   "end": 28.05,
+   "text": "gostei do meu parça",
+   "words": [
+    {
+     "word": "gostei",
+     "start": 27.17,
+     "end": 27.53
+    },
+    {
+     "word": "do",
+     "start": 27.53,
+     "end": 27.59
+    },
+    {
+     "word": "meu",
+     "start": 27.59,
+     "end": 27.69
+    },
+    {
+     "word": "parça",
+     "start": 27.69,
+     "end": 28.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.09,
+   "end": 29.46,
+   "text": "também que veio",
+   "words": [
+    {
+     "word": "também",
+     "start": 28.09,
+     "end": 28.33
+    },
+    {
+     "word": "que",
+     "start": 28.33,
+     "end": 28.59
+    },
+    {
+     "word": "veio",
+     "start": 28.59,
+     "end": 29.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.75,
+   "end": 31.38,
+   "text": "forte aqui, né Qual",
+   "words": [
+    {
+     "word": "forte",
+     "start": 29.75,
+     "end": 30.21
+    },
+    {
+     "word": "aqui,",
+     "start": 30.21,
+     "end": 30.51
+    },
+    {
+     "word": "né",
+     "start": 30.59,
+     "end": 30.67
+    },
+    {
+     "word": "Qual",
+     "start": 30.67,
+     "end": 31.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.56,
+   "end": 32.55,
+   "text": "que é o botão que compra?",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.56,
+     "end": 31.68
+    },
+    {
+     "word": "é",
+     "start": 31.68,
+     "end": 31.73
+    },
+    {
+     "word": "o",
+     "start": 31.73,
+     "end": 31.78
+    },
+    {
+     "word": "botão",
+     "start": 31.78,
+     "end": 31.94
+    },
+    {
+     "word": "que",
+     "start": 31.94,
+     "end": 32.08
+    },
+    {
+     "word": "compra?",
+     "start": 32.08,
+     "end": 32.55
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
