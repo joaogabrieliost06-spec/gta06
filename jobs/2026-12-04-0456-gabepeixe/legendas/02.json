@@ -1,0 +1,919 @@
+{
+ "segments": [
+  {
+   "start": 0.58,
+   "end": 1.06,
+   "text": "Quanto custa",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 0.58,
+     "end": 0.7
+    },
+    {
+     "word": "custa",
+     "start": 0.7,
+     "end": 1.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.1,
+   "end": 2.69,
+   "text": "no Brasil? 300 e poucos reais",
+   "words": [
+    {
+     "word": "no",
+     "start": 1.1,
+     "end": 1.16
+    },
+    {
+     "word": "Brasil?",
+     "start": 1.16,
+     "end": 1.42
+    },
+    {
+     "word": "300",
+     "start": 1.54,
+     "end": 1.76
+    },
+    {
+     "word": "e",
+     "start": 1.76,
+     "end": 2.02
+    },
+    {
+     "word": "poucos",
+     "start": 2.02,
+     "end": 2.24
+    },
+    {
+     "word": "reais",
+     "start": 2.24,
+     "end": 2.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.13,
+   "end": 4.75,
+   "text": "fez a conversão",
+   "words": [
+    {
+     "word": "fez",
+     "start": 4.13,
+     "end": 4.31
+    },
+    {
+     "word": "a",
+     "start": 4.31,
+     "end": 4.39
+    },
+    {
+     "word": "conversão",
+     "start": 4.39,
+     "end": 4.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.79,
+   "end": 5.39,
+   "text": "ao vivo aqui Não",
+   "words": [
+    {
+     "word": "ao",
+     "start": 4.79,
+     "end": 4.93
+    },
+    {
+     "word": "vivo",
+     "start": 4.93,
+     "end": 5.07
+    },
+    {
+     "word": "aqui",
+     "start": 5.07,
+     "end": 5.25
+    },
+    {
+     "word": "Não",
+     "start": 5.25,
+     "end": 5.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.43,
+   "end": 5.89,
+   "text": "eu não quero não",
+   "words": [
+    {
+     "word": "eu",
+     "start": 5.43,
+     "end": 5.57
+    },
+    {
+     "word": "não",
+     "start": 5.57,
+     "end": 5.69
+    },
+    {
+     "word": "quero",
+     "start": 5.69,
+     "end": 5.79
+    },
+    {
+     "word": "não",
+     "start": 5.79,
+     "end": 5.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.93,
+   "end": 6.75,
+   "text": "tomar água, não",
+   "words": [
+    {
+     "word": "tomar",
+     "start": 5.93,
+     "end": 6.11
+    },
+    {
+     "word": "água,",
+     "start": 6.11,
+     "end": 6.41
+    },
+    {
+     "word": "não",
+     "start": 6.41,
+     "end": 6.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.79,
+   "end": 7.39,
+   "text": "quero não",
+   "words": [
+    {
+     "word": "quero",
+     "start": 6.79,
+     "end": 6.85
+    },
+    {
+     "word": "não",
+     "start": 6.85,
+     "end": 7.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.55,
+   "end": 8.29,
+   "text": "Não, só tô falando",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 7.55,
+     "end": 7.83
+    },
+    {
+     "word": "só",
+     "start": 7.89,
+     "end": 7.97
+    },
+    {
+     "word": "tô",
+     "start": 7.97,
+     "end": 8.07
+    },
+    {
+     "word": "falando",
+     "start": 8.07,
+     "end": 8.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.33,
+   "end": 8.89,
+   "text": "que tá diferente",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.33,
+     "end": 8.45
+    },
+    {
+     "word": "tá",
+     "start": 8.45,
+     "end": 8.55
+    },
+    {
+     "word": "diferente",
+     "start": 8.55,
+     "end": 8.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.93,
+   "end": 10.67,
+   "text": "legal, legal Mas não tem como eu levar",
+   "words": [
+    {
+     "word": "legal,",
+     "start": 8.93,
+     "end": 9.21
+    },
+    {
+     "word": "legal",
+     "start": 9.47,
+     "end": 9.75
+    },
+    {
+     "word": "Mas",
+     "start": 9.75,
+     "end": 10.19
+    },
+    {
+     "word": "não",
+     "start": 10.19,
+     "end": 10.27
+    },
+    {
+     "word": "tem",
+     "start": 10.27,
+     "end": 10.37
+    },
+    {
+     "word": "como",
+     "start": 10.37,
+     "end": 10.49
+    },
+    {
+     "word": "eu",
+     "start": 10.49,
+     "end": 10.59
+    },
+    {
+     "word": "levar",
+     "start": 10.59,
+     "end": 10.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.71,
+   "end": 11.56,
+   "text": "isso pro Brasil",
+   "words": [
+    {
+     "word": "isso",
+     "start": 10.71,
+     "end": 10.83
+    },
+    {
+     "word": "pro",
+     "start": 10.83,
+     "end": 10.93
+    },
+    {
+     "word": "Brasil",
+     "start": 10.93,
+     "end": 11.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.79,
+   "end": 12.45,
+   "text": "Tem até um kit",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 11.79,
+     "end": 12.07
+    },
+    {
+     "word": "até",
+     "start": 12.07,
+     "end": 12.21
+    },
+    {
+     "word": "um",
+     "start": 12.21,
+     "end": 12.31
+    },
+    {
+     "word": "kit",
+     "start": 12.31,
+     "end": 12.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.49,
+   "end": 13.6,
+   "text": "bonitão aqui, ó",
+   "words": [
+    {
+     "word": "bonitão",
+     "start": 12.49,
+     "end": 12.93
+    },
+    {
+     "word": "aqui,",
+     "start": 12.93,
+     "end": 13.17
+    },
+    {
+     "word": "ó",
+     "start": 13.23,
+     "end": 13.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.79,
+   "end": 16.72,
+   "text": "O ruim é",
+   "words": [
+    {
+     "word": "O",
+     "start": 13.79,
+     "end": 14.07
+    },
+    {
+     "word": "ruim",
+     "start": 14.07,
+     "end": 14.25
+    },
+    {
+     "word": "é",
+     "start": 14.37,
+     "end": 16.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.79,
+   "end": 17.81,
+   "text": "Não, dá pra gente",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 16.79,
+     "end": 17.07
+    },
+    {
+     "word": "dá",
+     "start": 17.19,
+     "end": 17.31
+    },
+    {
+     "word": "pra",
+     "start": 17.31,
+     "end": 17.45
+    },
+    {
+     "word": "gente",
+     "start": 17.45,
+     "end": 17.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.85,
+   "end": 18.34,
+   "text": "Fala que a gente",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 17.85,
+     "end": 18.13
+    },
+    {
+     "word": "que",
+     "start": 18.13,
+     "end": 18.21
+    },
+    {
+     "word": "a",
+     "start": 18.21,
+     "end": 18.29
+    },
+    {
+     "word": "gente",
+     "start": 18.29,
+     "end": 18.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.31,
+   "end": 18.89,
+   "text": "volta no último dia",
+   "words": [
+    {
+     "word": "volta",
+     "start": 18.31,
+     "end": 18.49
+    },
+    {
+     "word": "no",
+     "start": 18.49,
+     "end": 18.61
+    },
+    {
+     "word": "último",
+     "start": 18.61,
+     "end": 18.75
+    },
+    {
+     "word": "dia",
+     "start": 18.75,
+     "end": 18.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.93,
+   "end": 19.53,
+   "text": "de viagem",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.93,
+     "end": 19.03
+    },
+    {
+     "word": "viagem",
+     "start": 19.03,
+     "end": 19.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.89,
+   "end": 20.47,
+   "text": "A gente não vai",
+   "words": [
+    {
+     "word": "A",
+     "start": 19.89,
+     "end": 20.17
+    },
+    {
+     "word": "gente",
+     "start": 20.17,
+     "end": 20.29
+    },
+    {
+     "word": "não",
+     "start": 20.29,
+     "end": 20.41
+    },
+    {
+     "word": "vai",
+     "start": 20.41,
+     "end": 20.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.51,
+   "end": 21.29,
+   "text": "voltar, mas fala",
+   "words": [
+    {
+     "word": "voltar,",
+     "start": 20.51,
+     "end": 20.79
+    },
+    {
+     "word": "mas",
+     "start": 20.91,
+     "end": 21.09
+    },
+    {
+     "word": "fala",
+     "start": 21.09,
+     "end": 21.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.33,
+   "end": 22.5,
+   "text": "que a gente vai voltar no último dia",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.33,
+     "end": 21.47
+    },
+    {
+     "word": "a",
+     "start": 21.47,
+     "end": 21.52
+    },
+    {
+     "word": "gente",
+     "start": 21.52,
+     "end": 21.57
+    },
+    {
+     "word": "vai",
+     "start": 21.57,
+     "end": 21.63
+    },
+    {
+     "word": "voltar",
+     "start": 21.63,
+     "end": 21.81
+    },
+    {
+     "word": "no",
+     "start": 21.81,
+     "end": 21.91
+    },
+    {
+     "word": "último",
+     "start": 21.91,
+     "end": 22.05
+    },
+    {
+     "word": "dia",
+     "start": 22.05,
+     "end": 22.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.43,
+   "end": 27.33,
+   "text": "A gente queria falar",
+   "words": [
+    {
+     "word": "A",
+     "start": 26.43,
+     "end": 26.71
+    },
+    {
+     "word": "gente",
+     "start": 26.71,
+     "end": 26.99
+    },
+    {
+     "word": "queria",
+     "start": 26.99,
+     "end": 27.21
+    },
+    {
+     "word": "falar",
+     "start": 27.21,
+     "end": 27.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.37,
+   "end": 28.32,
+   "text": "em japonês, né?",
+   "words": [
+    {
+     "word": "em",
+     "start": 27.37,
+     "end": 27.49
+    },
+    {
+     "word": "japonês,",
+     "start": 27.49,
+     "end": 27.97
+    },
+    {
+     "word": "né?",
+     "start": 27.97,
+     "end": 28.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.27,
+   "end": 30.17,
+   "text": "É, não vou voltar",
+   "words": [
+    {
+     "word": "É,",
+     "start": 29.27,
+     "end": 29.55
+    },
+    {
+     "word": "não",
+     "start": 29.61,
+     "end": 29.67
+    },
+    {
+     "word": "vou",
+     "start": 29.67,
+     "end": 29.81
+    },
+    {
+     "word": "voltar",
+     "start": 29.81,
+     "end": 30.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.21,
+   "end": 31.07,
+   "text": "igual a mãe, na volta a gente",
+   "words": [
+    {
+     "word": "igual",
+     "start": 30.21,
+     "end": 30.31
+    },
+    {
+     "word": "a",
+     "start": 30.31,
+     "end": 30.47
+    },
+    {
+     "word": "mãe,",
+     "start": 30.47,
+     "end": 30.53
+    },
+    {
+     "word": "na",
+     "start": 30.61,
+     "end": 30.69
+    },
+    {
+     "word": "volta",
+     "start": 30.69,
+     "end": 30.89
+    },
+    {
+     "word": "a",
+     "start": 30.89,
+     "end": 30.99
+    },
+    {
+     "word": "gente",
+     "start": 30.99,
+     "end": 31.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.11,
+   "end": 32.12,
+   "text": "compra, tá ligado?",
+   "words": [
+    {
+     "word": "compra,",
+     "start": 31.11,
+     "end": 31.47
+    },
+    {
+     "word": "tá",
+     "start": 31.59,
+     "end": 31.64
+    },
+    {
+     "word": "ligado?",
+     "start": 31.64,
+     "end": 32.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.73,
+   "end": 35.36,
+   "text": "Diga aí",
+   "words": [
+    {
+     "word": "Diga",
+     "start": 34.73,
+     "end": 34.97
+    },
+    {
+     "word": "aí",
+     "start": 34.97,
+     "end": 35.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.51,
+   "end": 36.35,
+   "text": "E esse negocinho",
+   "words": [
+    {
+     "word": "E",
+     "start": 35.51,
+     "end": 35.75
+    },
+    {
+     "word": "esse",
+     "start": 35.75,
+     "end": 35.95
+    },
+    {
+     "word": "negocinho",
+     "start": 35.95,
+     "end": 36.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.39,
+   "end": 36.99,
+   "text": "aqui?",
+   "words": [
+    {
+     "word": "aqui?",
+     "start": 36.39,
+     "end": 36.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.06,
+   "end": 38.62,
+   "text": "Não, não, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 38.06,
+     "end": 38.18
+    },
+    {
+     "word": "não,",
+     "start": 38.26,
+     "end": 38.36
+    },
+    {
+     "word": "não",
+     "start": 38.4,
+     "end": 38.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.66,
+   "end": 39.16,
+   "text": "O que ele vai",
+   "words": [
+    {
+     "word": "O",
+     "start": 38.66,
+     "end": 38.9
+    },
+    {
+     "word": "que",
+     "start": 38.9,
+     "end": 38.98
+    },
+    {
+     "word": "ele",
+     "start": 38.98,
+     "end": 39.1
+    },
+    {
+     "word": "vai",
+     "start": 39.1,
+     "end": 39.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.2,
+   "end": 39.94,
+   "text": "falando? Beer?",
+   "words": [
+    {
+     "word": "falando?",
+     "start": 39.2,
+     "end": 39.42
+    },
+    {
+     "word": "Beer?",
+     "start": 39.58,
+     "end": 39.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.98,
+   "end": 40.67,
+   "text": "Aí, Cerveja e",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 39.98,
+     "end": 40.08
+    },
+    {
+     "word": "Cerveja",
+     "start": 40.38,
+     "end": 40.62
+    },
+    {
+     "word": "e",
+     "start": 40.62,
+     "end": 40.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.7,
+   "end": 41.33,
+   "text": "o caralho",
+   "words": [
+    {
+     "word": "o",
+     "start": 40.7,
+     "end": 40.74
+    },
+    {
+     "word": "caralho",
+     "start": 40.74,
+     "end": 41.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.74,
+   "end": 42.45,
+   "text": "O que é isso aqui?",
+   "words": [
+    {
+     "word": "O",
+     "start": 41.74,
+     "end": 41.86
+    },
+    {
+     "word": "que",
+     "start": 41.86,
+     "end": 41.91
+    },
+    {
+     "word": "é",
+     "start": 41.91,
+     "end": 41.98
+    },
+    {
+     "word": "isso",
+     "start": 41.98,
+     "end": 42.08
+    },
+    {
+     "word": "aqui?",
+     "start": 42.08,
+     "end": 42.45
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

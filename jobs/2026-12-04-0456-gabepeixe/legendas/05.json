@@ -1,0 +1,969 @@
+{
+ "segments": [
+  {
+   "start": 0.78,
+   "end": 1.42,
+   "text": "Cara, será que vai",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 0.78,
+     "end": 1.06
+    },
+    {
+     "word": "será",
+     "start": 1.16,
+     "end": 1.26
+    },
+    {
+     "word": "que",
+     "start": 1.26,
+     "end": 1.36
+    },
+    {
+     "word": "vai",
+     "start": 1.36,
+     "end": 1.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.46,
+   "end": 2.0,
+   "text": "ser maneirinho isso",
+   "words": [
+    {
+     "word": "ser",
+     "start": 1.46,
+     "end": 1.56
+    },
+    {
+     "word": "maneirinho",
+     "start": 1.56,
+     "end": 1.94
+    },
+    {
+     "word": "isso",
+     "start": 1.94,
+     "end": 2.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.04,
+   "end": 3.14,
+   "text": "aqui, galera? Porra, vai ser muito",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 2.04,
+     "end": 2.18
+    },
+    {
+     "word": "galera?",
+     "start": 2.22,
+     "end": 2.38
+    },
+    {
+     "word": "Porra,",
+     "start": 2.5,
+     "end": 2.66
+    },
+    {
+     "word": "vai",
+     "start": 2.68,
+     "end": 2.78
+    },
+    {
+     "word": "ser",
+     "start": 2.78,
+     "end": 2.94
+    },
+    {
+     "word": "muito",
+     "start": 2.94,
+     "end": 3.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.18,
+   "end": 4.3,
+   "text": "pica. Lutaria",
+   "words": [
+    {
+     "word": "pica.",
+     "start": 3.18,
+     "end": 3.52
+    },
+    {
+     "word": "Lutaria",
+     "start": 3.78,
+     "end": 4.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.34,
+   "end": 5.16,
+   "text": "sumô, quanto lutador?",
+   "words": [
+    {
+     "word": "sumô,",
+     "start": 4.34,
+     "end": 4.54
+    },
+    {
+     "word": "quanto",
+     "start": 4.62,
+     "end": 4.72
+    },
+    {
+     "word": "lutador?",
+     "start": 4.72,
+     "end": 5.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.2,
+   "end": 5.8,
+   "text": "Olha",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 5.2,
+     "end": 5.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.43,
+   "end": 6.93,
+   "text": "Lutaria Mas",
+   "words": [
+    {
+     "word": "Lutaria",
+     "start": 6.43,
+     "end": 6.75
+    },
+    {
+     "word": "Mas",
+     "start": 6.75,
+     "end": 6.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.97,
+   "end": 7.69,
+   "text": "lutaria também, não",
+   "words": [
+    {
+     "word": "lutaria",
+     "start": 6.97,
+     "end": 7.29
+    },
+    {
+     "word": "também,",
+     "start": 7.29,
+     "end": 7.51
+    },
+    {
+     "word": "não",
+     "start": 7.61,
+     "end": 7.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.73,
+   "end": 8.76,
+   "text": "botaria a tanguinha?",
+   "words": [
+    {
+     "word": "botaria",
+     "start": 7.73,
+     "end": 8.09
+    },
+    {
+     "word": "a",
+     "start": 8.09,
+     "end": 8.21
+    },
+    {
+     "word": "tanguinha?",
+     "start": 8.21,
+     "end": 8.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.84,
+   "end": 9.79,
+   "text": "Não Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 8.84,
+     "end": 9.16
+    },
+    {
+     "word": "Não",
+     "start": 9.16,
+     "end": 9.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.62,
+   "end": 11.65,
+   "text": "não botaria a tanguinha ali",
+   "words": [
+    {
+     "word": "não",
+     "start": 10.62,
+     "end": 10.7
+    },
+    {
+     "word": "botaria",
+     "start": 10.7,
+     "end": 10.96
+    },
+    {
+     "word": "a",
+     "start": 10.96,
+     "end": 11.08
+    },
+    {
+     "word": "tanguinha",
+     "start": 11.08,
+     "end": 11.24
+    },
+    {
+     "word": "ali",
+     "start": 11.24,
+     "end": 11.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.88,
+   "end": 12.74,
+   "text": "fudendo botaria fácil, tá",
+   "words": [
+    {
+     "word": "fudendo",
+     "start": 11.88,
+     "end": 11.94
+    },
+    {
+     "word": "botaria",
+     "start": 11.96,
+     "end": 12.24
+    },
+    {
+     "word": "fácil,",
+     "start": 12.24,
+     "end": 12.6
+    },
+    {
+     "word": "tá",
+     "start": 12.68,
+     "end": 12.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.78,
+   "end": 14.57,
+   "text": "aqui Mas, porra",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 12.78,
+     "end": 12.92
+    },
+    {
+     "word": "Mas,",
+     "start": 12.92,
+     "end": 13.5
+    },
+    {
+     "word": "porra",
+     "start": 13.88,
+     "end": 14.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.0,
+   "end": 16.01,
+   "text": "cadê? Deixa eu ver",
+   "words": [
+    {
+     "word": "cadê?",
+     "start": 15.0,
+     "end": 15.26
+    },
+    {
+     "word": "Deixa",
+     "start": 15.46,
+     "end": 15.52
+    },
+    {
+     "word": "eu",
+     "start": 15.52,
+     "end": 15.6
+    },
+    {
+     "word": "ver",
+     "start": 15.6,
+     "end": 16.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.08,
+   "end": 18.31,
+   "text": "Shinjuku Sumo Club",
+   "words": [
+    {
+     "word": "Shinjuku",
+     "start": 17.08,
+     "end": 17.4
+    },
+    {
+     "word": "Sumo",
+     "start": 17.4,
+     "end": 17.72
+    },
+    {
+     "word": "Club",
+     "start": 17.72,
+     "end": 18.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.01,
+   "end": 20.25,
+   "text": "Ah, Shinjuku Sumo",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 19.01,
+     "end": 19.33
+    },
+    {
+     "word": "Shinjuku",
+     "start": 19.39,
+     "end": 19.83
+    },
+    {
+     "word": "Sumo",
+     "start": 19.83,
+     "end": 20.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.29,
+   "end": 21.18,
+   "text": "Club, aqui, galera",
+   "words": [
+    {
+     "word": "Club,",
+     "start": 20.29,
+     "end": 20.49
+    },
+    {
+     "word": "aqui,",
+     "start": 20.59,
+     "end": 20.67
+    },
+    {
+     "word": "galera",
+     "start": 20.73,
+     "end": 21.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.37,
+   "end": 22.09,
+   "text": "A gente vai nesse",
+   "words": [
+    {
+     "word": "A",
+     "start": 21.37,
+     "end": 21.69
+    },
+    {
+     "word": "gente",
+     "start": 21.69,
+     "end": 21.79
+    },
+    {
+     "word": "vai",
+     "start": 21.79,
+     "end": 21.91
+    },
+    {
+     "word": "nesse",
+     "start": 21.91,
+     "end": 22.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.13,
+   "end": 22.59,
+   "text": "lugar aqui",
+   "words": [
+    {
+     "word": "lugar",
+     "start": 22.13,
+     "end": 22.39
+    },
+    {
+     "word": "aqui",
+     "start": 22.39,
+     "end": 22.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.63,
+   "end": 23.6,
+   "text": "ó, Shinjuku",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 22.63,
+     "end": 22.81
+    },
+    {
+     "word": "Shinjuku",
+     "start": 22.81,
+     "end": 23.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.49,
+   "end": 26.06,
+   "text": "Sumo Club Os caras vão",
+   "words": [
+    {
+     "word": "Sumo",
+     "start": 24.49,
+     "end": 24.85
+    },
+    {
+     "word": "Club",
+     "start": 24.85,
+     "end": 25.11
+    },
+    {
+     "word": "Os",
+     "start": 25.11,
+     "end": 25.67
+    },
+    {
+     "word": "caras",
+     "start": 25.82,
+     "end": 25.98
+    },
+    {
+     "word": "vão",
+     "start": 25.98,
+     "end": 26.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.1,
+   "end": 27.16,
+   "text": "lutar lá na sua frente",
+   "words": [
+    {
+     "word": "lutar",
+     "start": 26.1,
+     "end": 26.4
+    },
+    {
+     "word": "lá",
+     "start": 26.4,
+     "end": 26.56
+    },
+    {
+     "word": "na",
+     "start": 26.56,
+     "end": 26.72
+    },
+    {
+     "word": "sua",
+     "start": 26.72,
+     "end": 26.82
+    },
+    {
+     "word": "frente",
+     "start": 26.82,
+     "end": 27.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.2,
+   "end": 28.04,
+   "text": "E é tipo",
+   "words": [
+    {
+     "word": "E",
+     "start": 27.2,
+     "end": 27.74
+    },
+    {
+     "word": "é",
+     "start": 27.74,
+     "end": 27.9
+    },
+    {
+     "word": "tipo",
+     "start": 27.9,
+     "end": 28.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.08,
+   "end": 28.88,
+   "text": "um restaurante? É tipo",
+   "words": [
+    {
+     "word": "um",
+     "start": 28.08,
+     "end": 28.18
+    },
+    {
+     "word": "restaurante?",
+     "start": 28.18,
+     "end": 28.62
+    },
+    {
+     "word": "É",
+     "start": 28.68,
+     "end": 28.76
+    },
+    {
+     "word": "tipo",
+     "start": 28.76,
+     "end": 28.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.92,
+   "end": 29.76,
+   "text": "um restaurante, você fica sentado",
+   "words": [
+    {
+     "word": "um",
+     "start": 28.92,
+     "end": 29.0
+    },
+    {
+     "word": "restaurante,",
+     "start": 29.0,
+     "end": 29.26
+    },
+    {
+     "word": "você",
+     "start": 29.3,
+     "end": 29.35
+    },
+    {
+     "word": "fica",
+     "start": 29.35,
+     "end": 29.44
+    },
+    {
+     "word": "sentado",
+     "start": 29.44,
+     "end": 29.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.8,
+   "end": 30.8,
+   "text": "lá, comendo E",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 29.8,
+     "end": 29.94
+    },
+    {
+     "word": "comendo",
+     "start": 30.1,
+     "end": 30.42
+    },
+    {
+     "word": "E",
+     "start": 30.42,
+     "end": 30.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.84,
+   "end": 31.46,
+   "text": "os caras lutando",
+   "words": [
+    {
+     "word": "os",
+     "start": 30.84,
+     "end": 30.96
+    },
+    {
+     "word": "caras",
+     "start": 30.96,
+     "end": 31.14
+    },
+    {
+     "word": "lutando",
+     "start": 31.14,
+     "end": 31.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.5,
+   "end": 32.29,
+   "text": "Legal",
+   "words": [
+    {
+     "word": "Legal",
+     "start": 31.5,
+     "end": 32.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.76,
+   "end": 33.71,
+   "text": "Achamos o conteúdo",
+   "words": [
+    {
+     "word": "Achamos",
+     "start": 32.76,
+     "end": 33.12
+    },
+    {
+     "word": "o",
+     "start": 33.12,
+     "end": 33.22
+    },
+    {
+     "word": "conteúdo",
+     "start": 33.22,
+     "end": 33.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.2,
+   "end": 34.9,
+   "text": "Será que pode ir",
+   "words": [
+    {
+     "word": "Será",
+     "start": 34.2,
+     "end": 34.56
+    },
+    {
+     "word": "que",
+     "start": 34.56,
+     "end": 34.66
+    },
+    {
+     "word": "pode",
+     "start": 34.66,
+     "end": 34.82
+    },
+    {
+     "word": "ir",
+     "start": 34.82,
+     "end": 34.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.94,
+   "end": 35.68,
+   "text": "gravar, fazer live?",
+   "words": [
+    {
+     "word": "gravar,",
+     "start": 34.94,
+     "end": 35.22
+    },
+    {
+     "word": "fazer",
+     "start": 35.3,
+     "end": 35.44
+    },
+    {
+     "word": "live?",
+     "start": 35.44,
+     "end": 35.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.72,
+   "end": 37.02,
+   "text": "Eu acho que sim, mano",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 35.72,
+     "end": 35.86
+    },
+    {
+     "word": "acho",
+     "start": 35.86,
+     "end": 36.48
+    },
+    {
+     "word": "que",
+     "start": 36.48,
+     "end": 36.58
+    },
+    {
+     "word": "sim,",
+     "start": 36.58,
+     "end": 36.76
+    },
+    {
+     "word": "mano",
+     "start": 36.86,
+     "end": 37.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.06,
+   "end": 37.56,
+   "text": "Porque os caras",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 37.06,
+     "end": 37.1
+    },
+    {
+     "word": "os",
+     "start": 37.1,
+     "end": 37.24
+    },
+    {
+     "word": "caras",
+     "start": 37.24,
+     "end": 37.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.6,
+   "end": 38.46,
+   "text": "poxa, mais gente",
+   "words": [
+    {
+     "word": "poxa,",
+     "start": 37.6,
+     "end": 37.94
+    },
+    {
+     "word": "mais",
+     "start": 37.94,
+     "end": 38.16
+    },
+    {
+     "word": "gente",
+     "start": 38.16,
+     "end": 38.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.5,
+   "end": 39.1,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 38.5,
+     "end": 39.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.7,
+   "end": 40.64,
+   "text": "É isso, amigão",
+   "words": [
+    {
+     "word": "É",
+     "start": 39.7,
+     "end": 39.88
+    },
+    {
+     "word": "isso,",
+     "start": 39.88,
+     "end": 40.06
+    },
+    {
+     "word": "amigão",
+     "start": 40.14,
+     "end": 40.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.68,
+   "end": 41.29,
+   "text": "Legal",
+   "words": [
+    {
+     "word": "Legal",
+     "start": 40.68,
+     "end": 41.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.34,
+   "end": 42.48,
+   "text": "Mas vamos fazer isso aí",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 41.34,
+     "end": 41.46
+    },
+    {
+     "word": "vamos",
+     "start": 41.46,
+     "end": 41.62
+    },
+    {
+     "word": "fazer",
+     "start": 41.62,
+     "end": 41.94
+    },
+    {
+     "word": "isso",
+     "start": 41.94,
+     "end": 42.14
+    },
+    {
+     "word": "aí",
+     "start": 42.14,
+     "end": 42.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.52,
+   "end": 43.22,
+   "text": "Esse aí dá pra gente fazer",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 42.52,
+     "end": 42.72
+    },
+    {
+     "word": "aí",
+     "start": 42.72,
+     "end": 42.78
+    },
+    {
+     "word": "dá",
+     "start": 42.78,
+     "end": 42.86
+    },
+    {
+     "word": "pra",
+     "start": 42.86,
+     "end": 42.96
+    },
+    {
+     "word": "gente",
+     "start": 42.96,
+     "end": 43.06
+    },
+    {
+     "word": "fazer",
+     "start": 43.06,
+     "end": 43.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.26,
+   "end": 43.86,
+   "text": "amanhã",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 43.26,
+     "end": 43.86
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
