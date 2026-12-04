@@ -1,12 +1,34 @@
 {
- "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
  "vocabulario": "Gabepeixe, Gabe, Japão, Brabox, Estagiário, Nissan 350Z, Honda Beat, Silvia S15, Evo 9, Trueno, AE86, Skyline R33, R34, NSX, RX-7, Chaser, drift, ienes, LivePix, chat, galera",
  "idioma": "pt",
  "cortes": [
-  {"id": "01", "inicio": "0:00:56", "fim": "0:01:38", "titulo": "NO JAPÃO O 350Z É CARRO DE MULHER"},
-  {"id": "02", "inicio": "0:02:02", "fim": "0:03:00", "titulo": "UM HONDA QUE NINGUÉM TEM NO BRASIL"},
-  {"id": "03", "inicio": "0:04:54", "fim": "0:05:36", "titulo": "TEM UM MALUCO COM APLICATIVO NA MINHA LIVE"},
-  {"id": "04", "inicio": "0:08:24", "fim": "0:09:20", "titulo": "TRAGO ESSE R33 E VENDO POR 1 MILHÃO"},
-  {"id": "05", "inicio": "0:12:38", "fim": "0:13:08", "titulo": "R$ 1,4 MILHÃO NUM CARRO"}
+  {
+   "id": "01",
+   "inicio": "0:00:56",
+   "fim": "0:01:38",
+   "titulo": "NO JAPÃO O 350Z É CARRO DE MULHER"
+  },
+  {
+   "id": "02",
+   "inicio": "0:02:02",
+   "fim": "0:03:00",
+   "titulo": "UM HONDA QUE NINGUÉM TEM NO BRASIL"
+  },
+  {
+   "id": "03",
+   "inicio": "0:04:54",
+   "fim": "0:05:36",
+   "titulo": "TEM UM MALUCO COM APLICATIVO NA MINHA LIVE"
+  },
+  {
+   "id": "04",
+   "inicio": "0:08:24",
+   "fim": "0:09:20",
+   "titulo": "TRAGO ESSE R33 E VENDO POR 1 MILHÃO"
+  }
  ]
 }

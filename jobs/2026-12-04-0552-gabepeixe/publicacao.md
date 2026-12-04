@@ -23,9 +23,3 @@
 - **Descrição:** Navegando em site de carro japonês, o Gabe acha um Skyline R33 e faz as contas da revenda. Créditos: Gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #skyline #cortesdelive #shorts
 - **Thumbnail:** Skyline R33 + texto "1 MILHÃO"
-
-## 05: R$ 1,4 milhão num carro
-- **Título:** "22 MILHÕES DE IENES NUM CARRO?!" 😱 Gabepeixe no Japão
-- **Descrição:** A conversão de ienes pra reais assusta todo mundo na hora de ver o preço dos carros. Créditos: Gabepeixe – https://kick.com/gabepeixe
-- **Hashtags:** #gabepeixe #japao #carros #cortesdelive #shorts
-- **Thumbnail:** Gabe chocado + texto "R$ 1,4 MILHÃO"
