@@ -1,0 +1,729 @@
+{
+ "segments": [
+  {
+   "start": 2.45,
+   "end": 3.13,
+   "text": "Nossa senhora",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 2.45,
+     "end": 2.77
+    },
+    {
+     "word": "senhora",
+     "start": 2.77,
+     "end": 3.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.17,
+   "end": 4.38,
+   "text": "que tesão, velho",
+   "words": [
+    {
+     "word": "que",
+     "start": 3.17,
+     "end": 3.25
+    },
+    {
+     "word": "tesão,",
+     "start": 3.25,
+     "end": 3.67
+    },
+    {
+     "word": "velho",
+     "start": 3.73,
+     "end": 4.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.34,
+   "end": 10.14,
+   "text": "Relaxa, deixa esse",
+   "words": [
+    {
+     "word": "Relaxa,",
+     "start": 9.34,
+     "end": 9.88
+    },
+    {
+     "word": "deixa",
+     "start": 9.9,
+     "end": 10.02
+    },
+    {
+     "word": "esse",
+     "start": 10.02,
+     "end": 10.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.18,
+   "end": 10.94,
+   "text": "cara, não faz nada",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 10.18,
+     "end": 10.36
+    },
+    {
+     "word": "não",
+     "start": 10.42,
+     "end": 10.48
+    },
+    {
+     "word": "faz",
+     "start": 10.48,
+     "end": 10.7
+    },
+    {
+     "word": "nada",
+     "start": 10.7,
+     "end": 10.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.98,
+   "end": 11.89,
+   "text": "aí ó, faz nada",
+   "words": [
+    {
+     "word": "aí",
+     "start": 10.98,
+     "end": 11.12
+    },
+    {
+     "word": "ó,",
+     "start": 11.12,
+     "end": 11.2
+    },
+    {
+     "word": "faz",
+     "start": 11.2,
+     "end": 11.42
+    },
+    {
+     "word": "nada",
+     "start": 11.42,
+     "end": 11.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.26,
+   "end": 16.08,
+   "text": "Mano, olha que gol",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 15.26,
+     "end": 15.58
+    },
+    {
+     "word": "olha",
+     "start": 15.72,
+     "end": 15.82
+    },
+    {
+     "word": "que",
+     "start": 15.82,
+     "end": 15.96
+    },
+    {
+     "word": "gol",
+     "start": 15.96,
+     "end": 16.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.12,
+   "end": 16.74,
+   "text": "ridículo, velho",
+   "words": [
+    {
+     "word": "ridículo,",
+     "start": 16.12,
+     "end": 16.52
+    },
+    {
+     "word": "velho",
+     "start": 16.64,
+     "end": 16.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.78,
+   "end": 17.248,
+   "text": "a bola bate",
+   "words": [
+    {
+     "word": "a",
+     "start": 16.78,
+     "end": 16.86
+    },
+    {
+     "word": "bola",
+     "start": 16.86,
+     "end": 17.0
+    },
+    {
+     "word": "bate",
+     "start": 17.0,
+     "end": 17.248
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.288,
+   "end": 18.12,
+   "text": "em um, bate em outro",
+   "words": [
+    {
+     "word": "em",
+     "start": 17.288,
+     "end": 17.46
+    },
+    {
+     "word": "um,",
+     "start": 17.46,
+     "end": 17.56
+    },
+    {
+     "word": "bate",
+     "start": 17.66,
+     "end": 17.86
+    },
+    {
+     "word": "em",
+     "start": 17.86,
+     "end": 17.98
+    },
+    {
+     "word": "outro",
+     "start": 17.98,
+     "end": 18.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.16,
+   "end": 19.18,
+   "text": "foi gol, mano Nossa",
+   "words": [
+    {
+     "word": "foi",
+     "start": 18.16,
+     "end": 18.38
+    },
+    {
+     "word": "gol,",
+     "start": 18.38,
+     "end": 18.56
+    },
+    {
+     "word": "mano",
+     "start": 18.66,
+     "end": 18.82
+    },
+    {
+     "word": "Nossa",
+     "start": 18.82,
+     "end": 19.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.22,
+   "end": 20.24,
+   "text": "não, fala sério",
+   "words": [
+    {
+     "word": "não,",
+     "start": 19.22,
+     "end": 19.34
+    },
+    {
+     "word": "fala",
+     "start": 19.6,
+     "end": 19.84
+    },
+    {
+     "word": "sério",
+     "start": 19.84,
+     "end": 20.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.28,
+   "end": 20.96,
+   "text": "fala sério, fala",
+   "words": [
+    {
+     "word": "fala",
+     "start": 20.28,
+     "end": 20.44
+    },
+    {
+     "word": "sério,",
+     "start": 20.44,
+     "end": 20.78
+    },
+    {
+     "word": "fala",
+     "start": 20.78,
+     "end": 20.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.0,
+   "end": 21.6,
+   "text": "sério",
+   "words": [
+    {
+     "word": "sério",
+     "start": 21.0,
+     "end": 21.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.45,
+   "end": 23.57,
+   "text": "Eu não entreguei",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 22.45,
+     "end": 22.83
+    },
+    {
+     "word": "não",
+     "start": 22.83,
+     "end": 22.95
+    },
+    {
+     "word": "entreguei",
+     "start": 22.95,
+     "end": 23.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.61,
+   "end": 25.05,
+   "text": "cara, eu fui, pô",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 23.61,
+     "end": 23.83
+    },
+    {
+     "word": "eu",
+     "start": 23.97,
+     "end": 24.11
+    },
+    {
+     "word": "fui,",
+     "start": 24.11,
+     "end": 24.45
+    },
+    {
+     "word": "pô",
+     "start": 24.57,
+     "end": 25.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.09,
+   "end": 26.21,
+   "text": "eu fui pro bloco",
+   "words": [
+    {
+     "word": "eu",
+     "start": 25.09,
+     "end": 25.21
+    },
+    {
+     "word": "fui",
+     "start": 25.21,
+     "end": 25.41
+    },
+    {
+     "word": "pro",
+     "start": 25.41,
+     "end": 25.59
+    },
+    {
+     "word": "bloco",
+     "start": 25.59,
+     "end": 26.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.25,
+   "end": 27.05,
+   "text": "a bola bateu",
+   "words": [
+    {
+     "word": "a",
+     "start": 26.25,
+     "end": 26.39
+    },
+    {
+     "word": "bola",
+     "start": 26.39,
+     "end": 26.61
+    },
+    {
+     "word": "bateu",
+     "start": 26.61,
+     "end": 27.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.09,
+   "end": 27.89,
+   "text": "e entrou, velho, vou",
+   "words": [
+    {
+     "word": "e",
+     "start": 27.09,
+     "end": 27.19
+    },
+    {
+     "word": "entrou,",
+     "start": 27.19,
+     "end": 27.59
+    },
+    {
+     "word": "velho,",
+     "start": 27.63,
+     "end": 27.77
+    },
+    {
+     "word": "vou",
+     "start": 27.83,
+     "end": 27.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.93,
+   "end": 28.59,
+   "text": "fazer o que?",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 27.93,
+     "end": 28.11
+    },
+    {
+     "word": "o",
+     "start": 28.11,
+     "end": 28.25
+    },
+    {
+     "word": "que?",
+     "start": 28.25,
+     "end": 28.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.63,
+   "end": 29.23,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 28.63,
+     "end": 29.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.24,
+   "end": 31.74,
+   "text": "mano, meu parceiro",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 31.24,
+     "end": 31.26
+    },
+    {
+     "word": "meu",
+     "start": 31.32,
+     "end": 31.42
+    },
+    {
+     "word": "parceiro",
+     "start": 31.42,
+     "end": 31.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.78,
+   "end": 32.44,
+   "text": "errou cinco open",
+   "words": [
+    {
+     "word": "errou",
+     "start": 31.78,
+     "end": 32.06
+    },
+    {
+     "word": "cinco",
+     "start": 32.06,
+     "end": 32.22
+    },
+    {
+     "word": "open",
+     "start": 32.22,
+     "end": 32.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.48,
+   "end": 33.25,
+   "text": "net, gente, me",
+   "words": [
+    {
+     "word": "net,",
+     "start": 32.48,
+     "end": 32.72
+    },
+    {
+     "word": "gente,",
+     "start": 32.84,
+     "end": 33.02
+    },
+    {
+     "word": "me",
+     "start": 33.2,
+     "end": 33.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.28,
+   "end": 34.0,
+   "text": "desculpa, não tem",
+   "words": [
+    {
+     "word": "desculpa,",
+     "start": 33.28,
+     "end": 33.7
+    },
+    {
+     "word": "não",
+     "start": 33.78,
+     "end": 33.88
+    },
+    {
+     "word": "tem",
+     "start": 33.88,
+     "end": 34.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.04,
+   "end": 35.02,
+   "text": "como ganhar quando",
+   "words": [
+    {
+     "word": "como",
+     "start": 34.04,
+     "end": 34.24
+    },
+    {
+     "word": "ganhar",
+     "start": 34.24,
+     "end": 34.5
+    },
+    {
+     "word": "quando",
+     "start": 34.5,
+     "end": 35.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.06,
+   "end": 35.77,
+   "text": "Irmão",
+   "words": [
+    {
+     "word": "Irmão",
+     "start": 35.06,
+     "end": 35.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.48,
+   "end": 38.22,
+   "text": "não tem como ganhar, não adianta",
+   "words": [
+    {
+     "word": "não",
+     "start": 36.48,
+     "end": 36.64
+    },
+    {
+     "word": "tem",
+     "start": 36.64,
+     "end": 36.74
+    },
+    {
+     "word": "como",
+     "start": 36.74,
+     "end": 36.94
+    },
+    {
+     "word": "ganhar,",
+     "start": 36.94,
+     "end": 37.16
+    },
+    {
+     "word": "não",
+     "start": 37.26,
+     "end": 37.32
+    },
+    {
+     "word": "adianta",
+     "start": 37.32,
+     "end": 38.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.26,
+   "end": 39.08,
+   "text": "só não tomar gol",
+   "words": [
+    {
+     "word": "só",
+     "start": 38.26,
+     "end": 38.44
+    },
+    {
+     "word": "não",
+     "start": 38.44,
+     "end": 38.64
+    },
+    {
+     "word": "tomar",
+     "start": 38.64,
+     "end": 38.9
+    },
+    {
+     "word": "gol",
+     "start": 38.9,
+     "end": 39.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.12,
+   "end": 40.25,
+   "text": "tem que fazer, pô",
+   "words": [
+    {
+     "word": "tem",
+     "start": 39.12,
+     "end": 39.22
+    },
+    {
+     "word": "que",
+     "start": 39.22,
+     "end": 39.32
+    },
+    {
+     "word": "fazer,",
+     "start": 39.32,
+     "end": 39.62
+    },
+    {
+     "word": "pô",
+     "start": 39.74,
+     "end": 40.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.4,
+   "end": 41.43,
+   "text": "tem que fazer, mano",
+   "words": [
+    {
+     "word": "tem",
+     "start": 40.4,
+     "end": 40.58
+    },
+    {
+     "word": "que",
+     "start": 40.58,
+     "end": 40.7
+    },
+    {
+     "word": "fazer,",
+     "start": 40.7,
+     "end": 40.96
+    },
+    {
+     "word": "mano",
+     "start": 41.04,
+     "end": 41.43
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
