@@ -1,0 +1,904 @@
+{
+ "segments": [
+  {
+   "start": 1.7,
+   "end": 2.99,
+   "text": "Seja bem-vindo",
+   "words": [
+    {
+     "word": "Seja",
+     "start": 1.7,
+     "end": 2.047
+    },
+    {
+     "word": "bem-vindo",
+     "start": 2.047,
+     "end": 2.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.47,
+   "end": 6.86,
+   "text": "gente tem que imprimir ticket",
+   "words": [
+    {
+     "word": "gente",
+     "start": 5.47,
+     "end": 5.57
+    },
+    {
+     "word": "tem",
+     "start": 5.57,
+     "end": 5.71
+    },
+    {
+     "word": "que",
+     "start": 5.71,
+     "end": 5.83
+    },
+    {
+     "word": "imprimir",
+     "start": 5.83,
+     "end": 6.37
+    },
+    {
+     "word": "ticket",
+     "start": 6.37,
+     "end": 6.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.02,
+   "end": 12.16,
+   "text": "senhora veio ver",
+   "words": [
+    {
+     "word": "senhora",
+     "start": 11.02,
+     "end": 11.38
+    },
+    {
+     "word": "veio",
+     "start": 11.38,
+     "end": 11.58
+    },
+    {
+     "word": "ver",
+     "start": 11.58,
+     "end": 12.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.2,
+   "end": 12.84,
+   "text": "os amigos",
+   "words": [
+    {
+     "word": "os",
+     "start": 12.2,
+     "end": 12.36
+    },
+    {
+     "word": "amigos",
+     "start": 12.36,
+     "end": 12.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.88,
+   "end": 14.18,
+   "text": "de infância. Bem",
+   "words": [
+    {
+     "word": "de",
+     "start": 12.88,
+     "end": 13.0
+    },
+    {
+     "word": "infância.",
+     "start": 13.0,
+     "end": 13.4
+    },
+    {
+     "word": "Bem",
+     "start": 13.4,
+     "end": 14.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.22,
+   "end": 14.97,
+   "text": "-vinda, senhora",
+   "words": [
+    {
+     "word": "-vinda,",
+     "start": 14.22,
+     "end": 14.42
+    },
+    {
+     "word": "senhora",
+     "start": 14.5,
+     "end": 14.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.84,
+   "end": 17.02,
+   "text": "Não fica no caminho",
+   "words": [
+    {
+     "word": "Não",
+     "start": 15.84,
+     "end": 16.28
+    },
+    {
+     "word": "fica",
+     "start": 16.28,
+     "end": 16.72
+    },
+    {
+     "word": "no",
+     "start": 16.72,
+     "end": 16.82
+    },
+    {
+     "word": "caminho",
+     "start": 16.82,
+     "end": 17.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.06,
+   "end": 17.58,
+   "text": "dela, você sabe",
+   "words": [
+    {
+     "word": "dela,",
+     "start": 17.06,
+     "end": 17.28
+    },
+    {
+     "word": "você",
+     "start": 17.3,
+     "end": 17.48
+    },
+    {
+     "word": "sabe",
+     "start": 17.48,
+     "end": 17.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.62,
+   "end": 18.38,
+   "text": "que ela não posta",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.62,
+     "end": 17.72
+    },
+    {
+     "word": "ela",
+     "start": 17.72,
+     "end": 17.8
+    },
+    {
+     "word": "não",
+     "start": 17.8,
+     "end": 18.02
+    },
+    {
+     "word": "posta",
+     "start": 18.02,
+     "end": 18.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.42,
+   "end": 19.72,
+   "text": "Oito horas, quantos",
+   "words": [
+    {
+     "word": "Oito",
+     "start": 18.42,
+     "end": 18.84
+    },
+    {
+     "word": "horas,",
+     "start": 18.84,
+     "end": 19.28
+    },
+    {
+     "word": "quantos",
+     "start": 19.46,
+     "end": 19.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.76,
+   "end": 20.59,
+   "text": "anos ela tem?",
+   "words": [
+    {
+     "word": "anos",
+     "start": 19.76,
+     "end": 19.9
+    },
+    {
+     "word": "ela",
+     "start": 19.9,
+     "end": 20.06
+    },
+    {
+     "word": "tem?",
+     "start": 20.06,
+     "end": 20.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.8,
+   "end": 22.49,
+   "text": "Pergunta",
+   "words": [
+    {
+     "word": "Pergunta",
+     "start": 21.8,
+     "end": 22.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.67,
+   "end": 24.43,
+   "text": "Sênior, né?",
+   "words": [
+    {
+     "word": "Sênior,",
+     "start": 23.67,
+     "end": 24.11
+    },
+    {
+     "word": "né?",
+     "start": 24.23,
+     "end": 24.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.47,
+   "end": 25.16,
+   "text": "Adulta?",
+   "words": [
+    {
+     "word": "Adulta?",
+     "start": 24.47,
+     "end": 25.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.29,
+   "end": 26.53,
+   "text": "É adulta, é adulta",
+   "words": [
+    {
+     "word": "É",
+     "start": 25.29,
+     "end": 25.53
+    },
+    {
+     "word": "adulta,",
+     "start": 25.53,
+     "end": 25.99
+    },
+    {
+     "word": "é",
+     "start": 25.99,
+     "end": 26.07
+    },
+    {
+     "word": "adulta",
+     "start": 26.07,
+     "end": 26.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.57,
+   "end": 27.45,
+   "text": "é sênior, é sênior",
+   "words": [
+    {
+     "word": "é",
+     "start": 26.57,
+     "end": 26.67
+    },
+    {
+     "word": "sênior,",
+     "start": 26.67,
+     "end": 27.03
+    },
+    {
+     "word": "é",
+     "start": 27.07,
+     "end": 27.19
+    },
+    {
+     "word": "sênior",
+     "start": 27.19,
+     "end": 27.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.49,
+   "end": 28.74,
+   "text": "Ué, ué",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 27.49,
+     "end": 28.19
+    },
+    {
+     "word": "ué",
+     "start": 28.21,
+     "end": 28.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.71,
+   "end": 30.7,
+   "text": "Calma aí, pessoal Eu",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 29.71,
+     "end": 30.15
+    },
+    {
+     "word": "aí,",
+     "start": 30.15,
+     "end": 30.35
+    },
+    {
+     "word": "pessoal",
+     "start": 30.35,
+     "end": 30.65
+    },
+    {
+     "word": "Eu",
+     "start": 30.65,
+     "end": 30.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.69,
+   "end": 31.97,
+   "text": "tropecei, desculpa",
+   "words": [
+    {
+     "word": "tropecei,",
+     "start": 30.69,
+     "end": 31.43
+    },
+    {
+     "word": "desculpa",
+     "start": 31.43,
+     "end": 31.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.01,
+   "end": 32.71,
+   "text": "dona Ela",
+   "words": [
+    {
+     "word": "dona",
+     "start": 32.01,
+     "end": 32.19
+    },
+    {
+     "word": "Ela",
+     "start": 32.19,
+     "end": 32.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.75,
+   "end": 33.44,
+   "text": "expulsou o nosso",
+   "words": [
+    {
+     "word": "expulsou",
+     "start": 32.75,
+     "end": 33.27
+    },
+    {
+     "word": "o",
+     "start": 33.27,
+     "end": 33.39
+    },
+    {
+     "word": "nosso",
+     "start": 33.39,
+     "end": 33.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.47,
+   "end": 34.82,
+   "text": "cliente, mano!",
+   "words": [
+    {
+     "word": "cliente,",
+     "start": 33.47,
+     "end": 34.27
+    },
+    {
+     "word": "mano!",
+     "start": 34.31,
+     "end": 34.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.79,
+   "end": 37.06,
+   "text": "Expulsou dois já",
+   "words": [
+    {
+     "word": "Expulsou",
+     "start": 35.79,
+     "end": 36.23
+    },
+    {
+     "word": "dois",
+     "start": 36.23,
+     "end": 36.49
+    },
+    {
+     "word": "já",
+     "start": 36.49,
+     "end": 37.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.15,
+   "end": 37.75,
+   "text": "pô!",
+   "words": [
+    {
+     "word": "pô!",
+     "start": 37.15,
+     "end": 37.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.71,
+   "end": 40.4,
+   "text": "Pelo amor de Deus!",
+   "words": [
+    {
+     "word": "Pelo",
+     "start": 38.71,
+     "end": 39.15
+    },
+    {
+     "word": "amor",
+     "start": 39.15,
+     "end": 39.47
+    },
+    {
+     "word": "de",
+     "start": 39.47,
+     "end": 39.77
+    },
+    {
+     "word": "Deus!",
+     "start": 39.77,
+     "end": 40.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.36,
+   "end": 43.56,
+   "text": "Ô, Dylan, fica",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 42.36,
+     "end": 42.8
+    },
+    {
+     "word": "Dylan,",
+     "start": 43.14,
+     "end": 43.28
+    },
+    {
+     "word": "fica",
+     "start": 43.48,
+     "end": 43.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.6,
+   "end": 44.46,
+   "text": "tranquilo, foi só",
+   "words": [
+    {
+     "word": "tranquilo,",
+     "start": 43.6,
+     "end": 44.16
+    },
+    {
+     "word": "foi",
+     "start": 44.22,
+     "end": 44.36
+    },
+    {
+     "word": "só",
+     "start": 44.36,
+     "end": 44.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.5,
+   "end": 45.61,
+   "text": "um acidente ali, tá?",
+   "words": [
+    {
+     "word": "um",
+     "start": 44.5,
+     "end": 44.6
+    },
+    {
+     "word": "acidente",
+     "start": 44.6,
+     "end": 44.98
+    },
+    {
+     "word": "ali,",
+     "start": 44.98,
+     "end": 45.22
+    },
+    {
+     "word": "tá?",
+     "start": 45.28,
+     "end": 45.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.1,
+   "end": 47.76,
+   "text": "Caramba, os caras",
+   "words": [
+    {
+     "word": "Caramba,",
+     "start": 47.1,
+     "end": 47.54
+    },
+    {
+     "word": "os",
+     "start": 47.58,
+     "end": 47.63
+    },
+    {
+     "word": "caras",
+     "start": 47.63,
+     "end": 47.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.8,
+   "end": 48.6,
+   "text": "vão ficar seis horas",
+   "words": [
+    {
+     "word": "vão",
+     "start": 47.8,
+     "end": 47.86
+    },
+    {
+     "word": "ficar",
+     "start": 47.86,
+     "end": 48.06
+    },
+    {
+     "word": "seis",
+     "start": 48.06,
+     "end": 48.34
+    },
+    {
+     "word": "horas",
+     "start": 48.34,
+     "end": 48.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.64,
+   "end": 49.58,
+   "text": "nesse parque, mano?",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 48.64,
+     "end": 48.84
+    },
+    {
+     "word": "parque,",
+     "start": 48.84,
+     "end": 49.36
+    },
+    {
+     "word": "mano?",
+     "start": 49.42,
+     "end": 49.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.62,
+   "end": 50.32,
+   "text": "fugindo de alguém",
+   "words": [
+    {
+     "word": "fugindo",
+     "start": 49.62,
+     "end": 50.0
+    },
+    {
+     "word": "de",
+     "start": 50.0,
+     "end": 50.1
+    },
+    {
+     "word": "alguém",
+     "start": 50.1,
+     "end": 50.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.36,
+   "end": 50.96,
+   "text": "porque não tem nada",
+   "words": [
+    {
+     "word": "porque",
+     "start": 50.36,
+     "end": 50.46
+    },
+    {
+     "word": "não",
+     "start": 50.46,
+     "end": 50.6
+    },
+    {
+     "word": "tem",
+     "start": 50.6,
+     "end": 50.72
+    },
+    {
+     "word": "nada",
+     "start": 50.72,
+     "end": 50.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.0,
+   "end": 51.6,
+   "text": "pra ver",
+   "words": [
+    {
+     "word": "pra",
+     "start": 51.0,
+     "end": 51.1
+    },
+    {
+     "word": "ver",
+     "start": 51.1,
+     "end": 51.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.18,
+   "end": 54.46,
+   "text": "temos a Rosalinda",
+   "words": [
+    {
+     "word": "temos",
+     "start": 53.18,
+     "end": 53.62
+    },
+    {
+     "word": "a",
+     "start": 53.62,
+     "end": 53.74
+    },
+    {
+     "word": "Rosalinda",
+     "start": 53.74,
+     "end": 54.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.5,
+   "end": 55.34,
+   "text": "temos o Reginaldo",
+   "words": [
+    {
+     "word": "temos",
+     "start": 54.5,
+     "end": 54.62
+    },
+    {
+     "word": "o",
+     "start": 54.62,
+     "end": 54.78
+    },
+    {
+     "word": "Reginaldo",
+     "start": 54.78,
+     "end": 55.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.38,
+   "end": 56.21,
+   "text": "temos também",
+   "words": [
+    {
+     "word": "temos",
+     "start": 55.38,
+     "end": 55.48
+    },
+    {
+     "word": "também",
+     "start": 55.48,
+     "end": 56.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.4,
+   "end": 57.47,
+   "text": "feliz, tá feliz",
+   "words": [
+    {
+     "word": "feliz,",
+     "start": 56.4,
+     "end": 56.76
+    },
+    {
+     "word": "tá",
+     "start": 56.88,
+     "end": 56.93
+    },
+    {
+     "word": "feliz",
+     "start": 56.93,
+     "end": 57.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.52,
+   "end": 58.6,
+   "text": "Aqui temos o Esquiro",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 57.52,
+     "end": 57.78
+    },
+    {
+     "word": "temos",
+     "start": 57.78,
+     "end": 57.98
+    },
+    {
+     "word": "o",
+     "start": 57.98,
+     "end": 58.1
+    },
+    {
+     "word": "Esquiro",
+     "start": 58.1,
+     "end": 58.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.64,
+   "end": 60.01,
+   "text": "do Curtino, mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 58.64,
+     "end": 58.84
+    },
+    {
+     "word": "Curtino,",
+     "start": 58.84,
+     "end": 59.44
+    },
+    {
+     "word": "mano",
+     "start": 59.46,
+     "end": 60.01
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
