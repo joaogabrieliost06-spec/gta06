@@ -1,0 +1,862 @@
+{
+ "segments": [
+  {
+   "start": 1.48,
+   "end": 2.85,
+   "text": "Nossa, tá preso, eu",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 1.48,
+     "end": 1.8
+    },
+    {
+     "word": "tá",
+     "start": 2.16,
+     "end": 2.22
+    },
+    {
+     "word": "preso,",
+     "start": 2.22,
+     "end": 2.76
+    },
+    {
+     "word": "eu",
+     "start": 2.8,
+     "end": 2.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.88,
+   "end": 3.36,
+   "text": "tô preso, eu vou",
+   "words": [
+    {
+     "word": "tô",
+     "start": 2.88,
+     "end": 2.94
+    },
+    {
+     "word": "preso,",
+     "start": 2.94,
+     "end": 3.2
+    },
+    {
+     "word": "eu",
+     "start": 3.24,
+     "end": 3.3
+    },
+    {
+     "word": "vou",
+     "start": 3.3,
+     "end": 3.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.4,
+   "end": 4.0,
+   "text": "morrer",
+   "words": [
+    {
+     "word": "morrer",
+     "start": 3.4,
+     "end": 4.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.13,
+   "end": 6.1,
+   "text": "Deus, meu",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 5.13,
+     "end": 5.35
+    },
+    {
+     "word": "meu",
+     "start": 5.51,
+     "end": 6.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.89,
+   "end": 8.18,
+   "text": "Deus, por favor, por",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 6.89,
+     "end": 7.01
+    },
+    {
+     "word": "por",
+     "start": 7.11,
+     "end": 7.17
+    },
+    {
+     "word": "favor,",
+     "start": 7.17,
+     "end": 7.53
+    },
+    {
+     "word": "por",
+     "start": 7.53,
+     "end": 8.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.91,
+   "end": 9.42,
+   "text": "favor Mano, eu",
+   "words": [
+    {
+     "word": "favor",
+     "start": 8.91,
+     "end": 9.17
+    },
+    {
+     "word": "Mano,",
+     "start": 9.17,
+     "end": 9.29
+    },
+    {
+     "word": "eu",
+     "start": 9.37,
+     "end": 9.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.39,
+   "end": 9.93,
+   "text": "tô correndo pra",
+   "words": [
+    {
+     "word": "tô",
+     "start": 9.39,
+     "end": 9.45
+    },
+    {
+     "word": "correndo",
+     "start": 9.45,
+     "end": 9.81
+    },
+    {
+     "word": "pra",
+     "start": 9.81,
+     "end": 9.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.97,
+   "end": 11.15,
+   "text": "um lugar de ascensão, hein",
+   "words": [
+    {
+     "word": "um",
+     "start": 9.97,
+     "end": 10.07
+    },
+    {
+     "word": "lugar",
+     "start": 10.07,
+     "end": 10.25
+    },
+    {
+     "word": "de",
+     "start": 10.25,
+     "end": 10.41
+    },
+    {
+     "word": "ascensão,",
+     "start": 10.41,
+     "end": 10.91
+    },
+    {
+     "word": "hein",
+     "start": 10.99,
+     "end": 11.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.19,
+   "end": 12.23,
+   "text": "favor, por favor",
+   "words": [
+    {
+     "word": "favor,",
+     "start": 11.19,
+     "end": 11.61
+    },
+    {
+     "word": "por",
+     "start": 11.65,
+     "end": 12.13
+    },
+    {
+     "word": "favor",
+     "start": 12.13,
+     "end": 12.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.27,
+   "end": 12.83,
+   "text": "por favor, favor",
+   "words": [
+    {
+     "word": "por",
+     "start": 12.27,
+     "end": 12.45
+    },
+    {
+     "word": "favor,",
+     "start": 12.45,
+     "end": 12.61
+    },
+    {
+     "word": "favor",
+     "start": 12.61,
+     "end": 12.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.87,
+   "end": 13.64,
+   "text": "por favor",
+   "words": [
+    {
+     "word": "por",
+     "start": 12.87,
+     "end": 13.01
+    },
+    {
+     "word": "favor",
+     "start": 13.01,
+     "end": 13.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.86,
+   "end": 14.81,
+   "text": "por favor",
+   "words": [
+    {
+     "word": "por",
+     "start": 13.86,
+     "end": 13.98
+    },
+    {
+     "word": "favor",
+     "start": 13.98,
+     "end": 14.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.61,
+   "end": 16.97,
+   "text": "por favor",
+   "words": [
+    {
+     "word": "por",
+     "start": 15.61,
+     "end": 16.81
+    },
+    {
+     "word": "favor",
+     "start": 16.81,
+     "end": 16.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.01,
+   "end": 17.61,
+   "text": "Ai",
+   "words": [
+    {
+     "word": "Ai",
+     "start": 17.01,
+     "end": 17.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.79,
+   "end": 18.83,
+   "text": "cara, acho que a foi pra",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 17.79,
+     "end": 17.95
+    },
+    {
+     "word": "acho",
+     "start": 18.05,
+     "end": 18.25
+    },
+    {
+     "word": "que",
+     "start": 18.25,
+     "end": 18.39
+    },
+    {
+     "word": "a",
+     "start": 18.39,
+     "end": 18.47
+    },
+    {
+     "word": "foi",
+     "start": 18.47,
+     "end": 18.73
+    },
+    {
+     "word": "pra",
+     "start": 18.73,
+     "end": 18.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.87,
+   "end": 20.51,
+   "text": "um lugar diferente, né Eu com funk, eu",
+   "words": [
+    {
+     "word": "um",
+     "start": 18.87,
+     "end": 18.97
+    },
+    {
+     "word": "lugar",
+     "start": 18.97,
+     "end": 19.19
+    },
+    {
+     "word": "diferente,",
+     "start": 19.19,
+     "end": 19.61
+    },
+    {
+     "word": "né",
+     "start": 19.97,
+     "end": 20.05
+    },
+    {
+     "word": "Eu",
+     "start": 20.05,
+     "end": 20.1
+    },
+    {
+     "word": "com",
+     "start": 20.1,
+     "end": 20.15
+    },
+    {
+     "word": "funk,",
+     "start": 20.15,
+     "end": 20.39
+    },
+    {
+     "word": "eu",
+     "start": 20.45,
+     "end": 20.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.55,
+   "end": 21.34,
+   "text": "tô com funk",
+   "words": [
+    {
+     "word": "tô",
+     "start": 20.55,
+     "end": 20.63
+    },
+    {
+     "word": "com",
+     "start": 20.63,
+     "end": 20.75
+    },
+    {
+     "word": "funk",
+     "start": 20.75,
+     "end": 21.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.63,
+   "end": 24.23,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 23.63,
+     "end": 24.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.07,
+   "end": 26.77,
+   "text": "vocês tão vindo aqui",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 26.07,
+     "end": 26.17
+    },
+    {
+     "word": "tão",
+     "start": 26.17,
+     "end": 26.33
+    },
+    {
+     "word": "vindo",
+     "start": 26.33,
+     "end": 26.59
+    },
+    {
+     "word": "aqui",
+     "start": 26.59,
+     "end": 26.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.81,
+   "end": 27.29,
+   "text": "também, beleza",
+   "words": [
+    {
+     "word": "também,",
+     "start": 26.81,
+     "end": 27.07
+    },
+    {
+     "word": "beleza",
+     "start": 27.15,
+     "end": 27.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.33,
+   "end": 28.34,
+   "text": "Ah, tamo sim",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 27.33,
+     "end": 27.79
+    },
+    {
+     "word": "tamo",
+     "start": 27.79,
+     "end": 27.93
+    },
+    {
+     "word": "sim",
+     "start": 27.93,
+     "end": 28.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.59,
+   "end": 29.39,
+   "text": "Tem um player aí",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 28.59,
+     "end": 28.91
+    },
+    {
+     "word": "um",
+     "start": 28.91,
+     "end": 29.01
+    },
+    {
+     "word": "player",
+     "start": 29.01,
+     "end": 29.15
+    },
+    {
+     "word": "aí",
+     "start": 29.15,
+     "end": 29.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.43,
+   "end": 30.03,
+   "text": "cuidado",
+   "words": [
+    {
+     "word": "cuidado",
+     "start": 29.43,
+     "end": 30.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.3,
+   "end": 31.1,
+   "text": "É player mesmo",
+   "words": [
+    {
+     "word": "É",
+     "start": 30.3,
+     "end": 30.62
+    },
+    {
+     "word": "player",
+     "start": 30.62,
+     "end": 30.86
+    },
+    {
+     "word": "mesmo",
+     "start": 30.86,
+     "end": 31.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.14,
+   "end": 31.96,
+   "text": "e ele tá AFK",
+   "words": [
+    {
+     "word": "e",
+     "start": 31.14,
+     "end": 31.3
+    },
+    {
+     "word": "ele",
+     "start": 31.3,
+     "end": 31.38
+    },
+    {
+     "word": "tá",
+     "start": 31.38,
+     "end": 31.5
+    },
+    {
+     "word": "AFK",
+     "start": 31.5,
+     "end": 31.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.0,
+   "end": 33.13,
+   "text": "pega ele Tá",
+   "words": [
+    {
+     "word": "pega",
+     "start": 32.0,
+     "end": 32.28
+    },
+    {
+     "word": "ele",
+     "start": 32.28,
+     "end": 32.48
+    },
+    {
+     "word": "Tá",
+     "start": 32.59,
+     "end": 33.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.17,
+   "end": 33.82,
+   "text": "AFK?",
+   "words": [
+    {
+     "word": "AFK?",
+     "start": 33.17,
+     "end": 33.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.57,
+   "end": 35.96,
+   "text": "Tá sim É",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 34.57,
+     "end": 34.89
+    },
+    {
+     "word": "sim",
+     "start": 34.89,
+     "end": 35.17
+    },
+    {
+     "word": "É",
+     "start": 35.17,
+     "end": 35.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.36,
+   "end": 38.5,
+   "text": "não vai dar pra fazer mais nada",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.36,
+     "end": 37.4
+    },
+    {
+     "word": "vai",
+     "start": 37.4,
+     "end": 37.56
+    },
+    {
+     "word": "dar",
+     "start": 37.56,
+     "end": 37.66
+    },
+    {
+     "word": "pra",
+     "start": 37.66,
+     "end": 37.8
+    },
+    {
+     "word": "fazer",
+     "start": 37.8,
+     "end": 38.16
+    },
+    {
+     "word": "mais",
+     "start": 38.16,
+     "end": 38.34
+    },
+    {
+     "word": "nada",
+     "start": 38.34,
+     "end": 38.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.54,
+   "end": 39.4,
+   "text": "Ó, tem um Chashur",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 38.54,
+     "end": 38.72
+    },
+    {
+     "word": "tem",
+     "start": 38.78,
+     "end": 38.9
+    },
+    {
+     "word": "um",
+     "start": 38.9,
+     "end": 39.0
+    },
+    {
+     "word": "Chashur",
+     "start": 39.0,
+     "end": 39.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.44,
+   "end": 40.04,
+   "text": "aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 39.44,
+     "end": 40.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.1,
+   "end": 41.68,
+   "text": "Tem mais player",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 41.1,
+     "end": 41.44
+    },
+    {
+     "word": "mais",
+     "start": 41.44,
+     "end": 41.58
+    },
+    {
+     "word": "player",
+     "start": 41.58,
+     "end": 41.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.72,
+   "end": 42.28,
+   "text": "aqui, mais player",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 41.72,
+     "end": 41.98
+    },
+    {
+     "word": "mais",
+     "start": 41.98,
+     "end": 42.12
+    },
+    {
+     "word": "player",
+     "start": 42.12,
+     "end": 42.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.32,
+   "end": 42.78,
+   "text": "aqui, mais player",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 42.32,
+     "end": 42.5
+    },
+    {
+     "word": "mais",
+     "start": 42.5,
+     "end": 42.66
+    },
+    {
+     "word": "player",
+     "start": 42.66,
+     "end": 42.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.82,
+   "end": 44.37,
+   "text": "aqui, é, é, eu",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 42.82,
+     "end": 43.28
+    },
+    {
+     "word": "é,",
+     "start": 43.28,
+     "end": 43.64
+    },
+    {
+     "word": "é,",
+     "start": 43.76,
+     "end": 43.94
+    },
+    {
+     "word": "eu",
+     "start": 44.32,
+     "end": 44.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.34,
+   "end": 45.36,
+   "text": "não tenho cura, tá?",
+   "words": [
+    {
+     "word": "não",
+     "start": 44.34,
+     "end": 44.48
+    },
+    {
+     "word": "tenho",
+     "start": 44.48,
+     "end": 44.6
+    },
+    {
+     "word": "cura,",
+     "start": 44.6,
+     "end": 45.0
+    },
+    {
+     "word": "tá?",
+     "start": 45.06,
+     "end": 45.36
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

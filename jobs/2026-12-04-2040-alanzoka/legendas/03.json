@@ -1,0 +1,686 @@
+{
+ "segments": [
+  {
+   "start": 1.45,
+   "end": 2.79,
+   "text": "Nossa, mas demora",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 1.45,
+     "end": 2.11
+    },
+    {
+     "word": "mas",
+     "start": 2.29,
+     "end": 2.34
+    },
+    {
+     "word": "demora",
+     "start": 2.34,
+     "end": 2.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.83,
+   "end": 3.71,
+   "text": "pra pegar quest",
+   "words": [
+    {
+     "word": "pra",
+     "start": 2.83,
+     "end": 2.99
+    },
+    {
+     "word": "pegar",
+     "start": 2.99,
+     "end": 3.43
+    },
+    {
+     "word": "quest",
+     "start": 3.43,
+     "end": 3.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.75,
+   "end": 4.94,
+   "text": "hein, demora, demora",
+   "words": [
+    {
+     "word": "hein,",
+     "start": 3.75,
+     "end": 3.89
+    },
+    {
+     "word": "demora,",
+     "start": 3.97,
+     "end": 4.31
+    },
+    {
+     "word": "demora",
+     "start": 4.35,
+     "end": 4.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.92,
+   "end": 10.46,
+   "text": "Irmão, mesmo",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 9.92,
+     "end": 10.28
+    },
+    {
+     "word": "mesmo",
+     "start": 10.34,
+     "end": 10.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.5,
+   "end": 11.18,
+   "text": "transformado",
+   "words": [
+    {
+     "word": "transformado",
+     "start": 10.5,
+     "end": 11.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.22,
+   "end": 13.15,
+   "text": "o bicho me dá dano pra caramba",
+   "words": [
+    {
+     "word": "o",
+     "start": 11.22,
+     "end": 11.38
+    },
+    {
+     "word": "bicho",
+     "start": 11.38,
+     "end": 11.48
+    },
+    {
+     "word": "me",
+     "start": 11.48,
+     "end": 11.62
+    },
+    {
+     "word": "dá",
+     "start": 11.62,
+     "end": 11.72
+    },
+    {
+     "word": "dano",
+     "start": 11.72,
+     "end": 11.98
+    },
+    {
+     "word": "pra",
+     "start": 11.98,
+     "end": 12.1
+    },
+    {
+     "word": "caramba",
+     "start": 12.1,
+     "end": 13.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.37,
+   "end": 17.31,
+   "text": "Ó, ainda tem",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 16.37,
+     "end": 16.77
+    },
+    {
+     "word": "ainda",
+     "start": 16.93,
+     "end": 17.17
+    },
+    {
+     "word": "tem",
+     "start": 17.17,
+     "end": 17.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.35,
+   "end": 18.03,
+   "text": "um set completo",
+   "words": [
+    {
+     "word": "um",
+     "start": 17.35,
+     "end": 17.55
+    },
+    {
+     "word": "set",
+     "start": 17.55,
+     "end": 17.75
+    },
+    {
+     "word": "completo",
+     "start": 17.75,
+     "end": 18.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.07,
+   "end": 18.67,
+   "text": "de Dala, foi",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.07,
+     "end": 18.33
+    },
+    {
+     "word": "Dala,",
+     "start": 18.33,
+     "end": 18.47
+    },
+    {
+     "word": "foi",
+     "start": 18.57,
+     "end": 18.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.71,
+   "end": 19.49,
+   "text": "pra cima o bagulho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 18.71,
+     "end": 18.83
+    },
+    {
+     "word": "cima",
+     "start": 18.83,
+     "end": 19.11
+    },
+    {
+     "word": "o",
+     "start": 19.11,
+     "end": 19.23
+    },
+    {
+     "word": "bagulho",
+     "start": 19.23,
+     "end": 19.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.53,
+   "end": 20.52,
+   "text": "mano Aí?",
+   "words": [
+    {
+     "word": "mano",
+     "start": 19.53,
+     "end": 19.65
+    },
+    {
+     "word": "Aí?",
+     "start": 19.65,
+     "end": 20.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.42,
+   "end": 24.16,
+   "text": "Ah é, tá tudo",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 23.42,
+     "end": 23.76
+    },
+    {
+     "word": "é,",
+     "start": 23.76,
+     "end": 23.88
+    },
+    {
+     "word": "tá",
+     "start": 23.96,
+     "end": 24.04
+    },
+    {
+     "word": "tudo",
+     "start": 24.04,
+     "end": 24.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.2,
+   "end": 24.92,
+   "text": "aqui o set completo",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 24.2,
+     "end": 24.38
+    },
+    {
+     "word": "o",
+     "start": 24.38,
+     "end": 24.5
+    },
+    {
+     "word": "set",
+     "start": 24.5,
+     "end": 24.68
+    },
+    {
+     "word": "completo",
+     "start": 24.68,
+     "end": 24.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.96,
+   "end": 26.21,
+   "text": "de Dala, pega aí",
+   "words": [
+    {
+     "word": "de",
+     "start": 24.96,
+     "end": 25.14
+    },
+    {
+     "word": "Dala,",
+     "start": 25.14,
+     "end": 25.4
+    },
+    {
+     "word": "pega",
+     "start": 25.54,
+     "end": 25.72
+    },
+    {
+     "word": "aí",
+     "start": 25.72,
+     "end": 26.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.71,
+   "end": 28.27,
+   "text": "transforme Eu já",
+   "words": [
+    {
+     "word": "transforme",
+     "start": 26.71,
+     "end": 27.53
+    },
+    {
+     "word": "Eu",
+     "start": 27.87,
+     "end": 28.19
+    },
+    {
+     "word": "já",
+     "start": 28.19,
+     "end": 28.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.31,
+   "end": 28.99,
+   "text": "virei uma noiva",
+   "words": [
+    {
+     "word": "virei",
+     "start": 28.31,
+     "end": 28.61
+    },
+    {
+     "word": "uma",
+     "start": 28.61,
+     "end": 28.71
+    },
+    {
+     "word": "noiva",
+     "start": 28.71,
+     "end": 28.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.03,
+   "end": 30.35,
+   "text": "cadáver aqui Edani",
+   "words": [
+    {
+     "word": "cadáver",
+     "start": 29.03,
+     "end": 29.53
+    },
+    {
+     "word": "aqui",
+     "start": 29.53,
+     "end": 29.77
+    },
+    {
+     "word": "Edani",
+     "start": 29.77,
+     "end": 30.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.39,
+   "end": 31.31,
+   "text": "alguém tá Edani?",
+   "words": [
+    {
+     "word": "alguém",
+     "start": 30.39,
+     "end": 30.59
+    },
+    {
+     "word": "tá",
+     "start": 30.59,
+     "end": 30.75
+    },
+    {
+     "word": "Edani?",
+     "start": 30.75,
+     "end": 31.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.35,
+   "end": 32.64,
+   "text": "Eu, eu, eu",
+   "words": [
+    {
+     "word": "Eu,",
+     "start": 31.35,
+     "end": 31.59
+    },
+    {
+     "word": "eu,",
+     "start": 31.71,
+     "end": 31.91
+    },
+    {
+     "word": "eu",
+     "start": 32.03,
+     "end": 32.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.87,
+   "end": 33.89,
+   "text": "Aí ó, pega o bagulhinho aí",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 32.87,
+     "end": 33.03
+    },
+    {
+     "word": "ó,",
+     "start": 33.03,
+     "end": 33.11
+    },
+    {
+     "word": "pega",
+     "start": 33.17,
+     "end": 33.33
+    },
+    {
+     "word": "o",
+     "start": 33.33,
+     "end": 33.45
+    },
+    {
+     "word": "bagulhinho",
+     "start": 33.45,
+     "end": 33.79
+    },
+    {
+     "word": "aí",
+     "start": 33.79,
+     "end": 33.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.93,
+   "end": 34.93,
+   "text": "Maravilha, hein",
+   "words": [
+    {
+     "word": "Maravilha,",
+     "start": 33.93,
+     "end": 34.57
+    },
+    {
+     "word": "hein",
+     "start": 34.63,
+     "end": 34.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.97,
+   "end": 35.7,
+   "text": "valeu",
+   "words": [
+    {
+     "word": "valeu",
+     "start": 34.97,
+     "end": 35.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.17,
+   "end": 37.66,
+   "text": "nível 2 Nossa",
+   "words": [
+    {
+     "word": "nível",
+     "start": 36.17,
+     "end": 36.57
+    },
+    {
+     "word": "2",
+     "start": 36.57,
+     "end": 36.97
+    },
+    {
+     "word": "Nossa",
+     "start": 36.97,
+     "end": 37.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.28,
+   "end": 40.06,
+   "text": "eu sou tão burro",
+   "words": [
+    {
+     "word": "eu",
+     "start": 39.28,
+     "end": 39.42
+    },
+    {
+     "word": "sou",
+     "start": 39.42,
+     "end": 39.5
+    },
+    {
+     "word": "tão",
+     "start": 39.5,
+     "end": 39.7
+    },
+    {
+     "word": "burro",
+     "start": 39.7,
+     "end": 40.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.1,
+   "end": 41.47,
+   "text": "É verdade",
+   "words": [
+    {
+     "word": "É",
+     "start": 40.1,
+     "end": 40.72
+    },
+    {
+     "word": "verdade",
+     "start": 40.72,
+     "end": 41.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.98,
+   "end": 43.47,
+   "text": "É, tá",
+   "words": [
+    {
+     "word": "É,",
+     "start": 41.98,
+     "end": 42.56
+    },
+    {
+     "word": "tá",
+     "start": 42.62,
+     "end": 43.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.82,
+   "end": 46.05,
+   "text": "me transformei, hein",
+   "words": [
+    {
+     "word": "me",
+     "start": 44.82,
+     "end": 44.88
+    },
+    {
+     "word": "transformei,",
+     "start": 44.88,
+     "end": 45.48
+    },
+    {
+     "word": "hein",
+     "start": 45.48,
+     "end": 46.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.33,
+   "end": 47.33,
+   "text": "Ó, um Chashur aqui",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 46.33,
+     "end": 46.49
+    },
+    {
+     "word": "um",
+     "start": 46.59,
+     "end": 46.69
+    },
+    {
+     "word": "Chashur",
+     "start": 46.69,
+     "end": 47.15
+    },
+    {
+     "word": "aqui",
+     "start": 47.15,
+     "end": 47.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.37,
+   "end": 48.0,
+   "text": "hein Obrigado",
+   "words": [
+    {
+     "word": "hein",
+     "start": 47.37,
+     "end": 47.53
+    },
+    {
+     "word": "Obrigado",
+     "start": 47.53,
+     "end": 48.0
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
