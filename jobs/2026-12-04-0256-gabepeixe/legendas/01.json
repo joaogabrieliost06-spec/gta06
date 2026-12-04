@@ -1,0 +1,147 @@
+{
+ "segments": [
+  {
+   "start": 12.73,
+   "end": 14.09,
+   "text": "O céu é diferente",
+   "words": [
+    {
+     "word": "O",
+     "start": 12.73,
+     "end": 13.05
+    },
+    {
+     "word": "céu",
+     "start": 13.05,
+     "end": 13.27
+    },
+    {
+     "word": "é",
+     "start": 13.27,
+     "end": 13.41
+    },
+    {
+     "word": "diferente",
+     "start": 13.41,
+     "end": 14.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.13,
+   "end": 14.97,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 14.13,
+     "end": 14.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.01,
+   "end": 16.33,
+   "text": "O céu é diferente",
+   "words": [
+    {
+     "word": "O",
+     "start": 15.01,
+     "end": 15.33
+    },
+    {
+     "word": "céu",
+     "start": 15.33,
+     "end": 15.51
+    },
+    {
+     "word": "é",
+     "start": 15.51,
+     "end": 15.63
+    },
+    {
+     "word": "diferente",
+     "start": 15.63,
+     "end": 16.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.37,
+   "end": 17.09,
+   "text": "mano. O céu de São",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 16.37,
+     "end": 16.47
+    },
+    {
+     "word": "O",
+     "start": 16.71,
+     "end": 16.76
+    },
+    {
+     "word": "céu",
+     "start": 16.76,
+     "end": 16.85
+    },
+    {
+     "word": "de",
+     "start": 16.85,
+     "end": 16.99
+    },
+    {
+     "word": "São",
+     "start": 16.99,
+     "end": 17.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.13,
+   "end": 17.63,
+   "text": "Paulo não é assim",
+   "words": [
+    {
+     "word": "Paulo",
+     "start": 17.13,
+     "end": 17.33
+    },
+    {
+     "word": "não",
+     "start": 17.33,
+     "end": 17.45
+    },
+    {
+     "word": "é",
+     "start": 17.45,
+     "end": 17.51
+    },
+    {
+     "word": "assim",
+     "start": 17.51,
+     "end": 17.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.67,
+   "end": 18.27,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 17.67,
+     "end": 18.27
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
