@@ -1,0 +1,579 @@
+{
+ "segments": [
+  {
+   "start": 0.78,
+   "end": 2.24,
+   "text": "Ah, calma, calma",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 0.78,
+     "end": 1.08
+    },
+    {
+     "word": "calma,",
+     "start": 1.28,
+     "end": 1.68
+    },
+    {
+     "word": "calma",
+     "start": 1.82,
+     "end": 2.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.28,
+   "end": 2.76,
+   "text": "calma, vai fazer",
+   "words": [
+    {
+     "word": "calma,",
+     "start": 2.28,
+     "end": 2.48
+    },
+    {
+     "word": "vai",
+     "start": 2.5,
+     "end": 2.56
+    },
+    {
+     "word": "fazer",
+     "start": 2.56,
+     "end": 2.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.8,
+   "end": 3.4,
+   "text": "o que?",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.8,
+     "end": 2.94
+    },
+    {
+     "word": "que?",
+     "start": 2.94,
+     "end": 3.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.41,
+   "end": 7.15,
+   "text": "Relaxa, relaxa",
+   "words": [
+    {
+     "word": "Relaxa,",
+     "start": 6.41,
+     "end": 6.77
+    },
+    {
+     "word": "relaxa",
+     "start": 6.81,
+     "end": 7.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.19,
+   "end": 8.59,
+   "text": "tranquilidade máxima",
+   "words": [
+    {
+     "word": "tranquilidade",
+     "start": 7.19,
+     "end": 7.81
+    },
+    {
+     "word": "máxima",
+     "start": 7.81,
+     "end": 8.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.63,
+   "end": 9.23,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 8.63,
+     "end": 9.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.36,
+   "end": 15.98,
+   "text": "mas também eu sou",
+   "words": [
+    {
+     "word": "mas",
+     "start": 15.36,
+     "end": 15.46
+    },
+    {
+     "word": "também",
+     "start": 15.46,
+     "end": 15.7
+    },
+    {
+     "word": "eu",
+     "start": 15.7,
+     "end": 15.86
+    },
+    {
+     "word": "sou",
+     "start": 15.86,
+     "end": 15.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.02,
+   "end": 16.74,
+   "text": "o pior jogador",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.02,
+     "end": 16.2
+    },
+    {
+     "word": "pior",
+     "start": 16.2,
+     "end": 16.48
+    },
+    {
+     "word": "jogador",
+     "start": 16.48,
+     "end": 16.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.78,
+   "end": 17.52,
+   "text": "de Rocket League do Brasil",
+   "words": [
+    {
+     "word": "de",
+     "start": 16.78,
+     "end": 16.9
+    },
+    {
+     "word": "Rocket",
+     "start": 16.9,
+     "end": 17.02
+    },
+    {
+     "word": "League",
+     "start": 17.02,
+     "end": 17.18
+    },
+    {
+     "word": "do",
+     "start": 17.18,
+     "end": 17.3
+    },
+    {
+     "word": "Brasil",
+     "start": 17.3,
+     "end": 17.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.56,
+   "end": 18.24,
+   "text": "depois do Falco",
+   "words": [
+    {
+     "word": "depois",
+     "start": 17.56,
+     "end": 17.76
+    },
+    {
+     "word": "do",
+     "start": 17.76,
+     "end": 17.9
+    },
+    {
+     "word": "Falco",
+     "start": 17.9,
+     "end": 18.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.28,
+   "end": 20.01,
+   "text": "mano, não tem outra explicação, né?",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 18.28,
+     "end": 18.36
+    },
+    {
+     "word": "não",
+     "start": 18.46,
+     "end": 18.52
+    },
+    {
+     "word": "tem",
+     "start": 18.52,
+     "end": 18.64
+    },
+    {
+     "word": "outra",
+     "start": 18.64,
+     "end": 18.74
+    },
+    {
+     "word": "explicação,",
+     "start": 18.74,
+     "end": 19.14
+    },
+    {
+     "word": "né?",
+     "start": 19.14,
+     "end": 20.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.92,
+   "end": 30.7,
+   "text": "Ah, não faço esse",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 29.92,
+     "end": 30.18
+    },
+    {
+     "word": "não",
+     "start": 30.22,
+     "end": 30.32
+    },
+    {
+     "word": "faço",
+     "start": 30.32,
+     "end": 30.54
+    },
+    {
+     "word": "esse",
+     "start": 30.54,
+     "end": 30.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.74,
+   "end": 31.2,
+   "text": "gol com 10",
+   "words": [
+    {
+     "word": "gol",
+     "start": 30.74,
+     "end": 30.86
+    },
+    {
+     "word": "com",
+     "start": 30.86,
+     "end": 31.02
+    },
+    {
+     "word": "10",
+     "start": 31.02,
+     "end": 31.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.24,
+   "end": 32.65,
+   "text": "de boost, velho",
+   "words": [
+    {
+     "word": "de",
+     "start": 31.24,
+     "end": 31.38
+    },
+    {
+     "word": "boost,",
+     "start": 31.38,
+     "end": 31.68
+    },
+    {
+     "word": "velho",
+     "start": 31.78,
+     "end": 32.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.8,
+   "end": 37.47,
+   "text": "Porque eu acho",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 36.8,
+     "end": 37.3
+    },
+    {
+     "word": "eu",
+     "start": 37.3,
+     "end": 37.42
+    },
+    {
+     "word": "acho",
+     "start": 37.42,
+     "end": 37.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.44,
+   "end": 37.96,
+   "text": "que até dava",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.44,
+     "end": 37.52
+    },
+    {
+     "word": "até",
+     "start": 37.52,
+     "end": 37.74
+    },
+    {
+     "word": "dava",
+     "start": 37.74,
+     "end": 37.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.0,
+   "end": 38.83,
+   "text": "pra fazer",
+   "words": [
+    {
+     "word": "pra",
+     "start": 38.0,
+     "end": 38.16
+    },
+    {
+     "word": "fazer",
+     "start": 38.16,
+     "end": 38.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.37,
+   "end": 42.52,
+   "text": "nossa, que susto",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 41.37,
+     "end": 41.71
+    },
+    {
+     "word": "que",
+     "start": 41.85,
+     "end": 41.9
+    },
+    {
+     "word": "susto",
+     "start": 41.9,
+     "end": 42.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.72,
+   "end": 52.24,
+   "text": "cara, quase fiz",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 51.72,
+     "end": 51.9
+    },
+    {
+     "word": "quase",
+     "start": 51.96,
+     "end": 52.12
+    },
+    {
+     "word": "fiz",
+     "start": 52.12,
+     "end": 52.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.28,
+   "end": 53.49,
+   "text": "um pouco, velho",
+   "words": [
+    {
+     "word": "um",
+     "start": 52.28,
+     "end": 52.42
+    },
+    {
+     "word": "pouco,",
+     "start": 52.42,
+     "end": 52.76
+    },
+    {
+     "word": "velho",
+     "start": 52.82,
+     "end": 53.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.43,
+   "end": 59.97,
+   "text": "Nice, nice, vambora",
+   "words": [
+    {
+     "word": "Nice,",
+     "start": 58.43,
+     "end": 58.79
+    },
+    {
+     "word": "nice,",
+     "start": 58.79,
+     "end": 59.15
+    },
+    {
+     "word": "vambora",
+     "start": 59.57,
+     "end": 59.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.01,
+   "end": 60.69,
+   "text": "vambora, vambora",
+   "words": [
+    {
+     "word": "vambora,",
+     "start": 60.01,
+     "end": 60.29
+    },
+    {
+     "word": "vambora",
+     "start": 60.37,
+     "end": 60.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.73,
+   "end": 61.54,
+   "text": "tamo no jogo",
+   "words": [
+    {
+     "word": "tamo",
+     "start": 60.73,
+     "end": 60.93
+    },
+    {
+     "word": "no",
+     "start": 60.93,
+     "end": 61.03
+    },
+    {
+     "word": "jogo",
+     "start": 61.03,
+     "end": 61.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.79,
+   "end": 62.72,
+   "text": "tamo no jogo",
+   "words": [
+    {
+     "word": "tamo",
+     "start": 61.79,
+     "end": 62.15
+    },
+    {
+     "word": "no",
+     "start": 62.15,
+     "end": 62.25
+    },
+    {
+     "word": "jogo",
+     "start": 62.25,
+     "end": 62.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.57,
+   "end": 64.52,
+   "text": "tamo no jogo",
+   "words": [
+    {
+     "word": "tamo",
+     "start": 63.57,
+     "end": 63.93
+    },
+    {
+     "word": "no",
+     "start": 63.93,
+     "end": 64.01
+    },
+    {
+     "word": "jogo",
+     "start": 64.01,
+     "end": 64.52
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

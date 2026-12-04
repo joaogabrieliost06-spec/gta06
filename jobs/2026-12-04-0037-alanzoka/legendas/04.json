@@ -1,0 +1,593 @@
+{
+ "segments": [
+  {
+   "start": 3.53,
+   "end": 4.98,
+   "text": "Se o cara vai dar fake eu chuto",
+   "words": [
+    {
+     "word": "Se",
+     "start": 3.53,
+     "end": 3.63
+    },
+    {
+     "word": "o",
+     "start": 3.63,
+     "end": 3.68
+    },
+    {
+     "word": "cara",
+     "start": 3.68,
+     "end": 3.75
+    },
+    {
+     "word": "vai",
+     "start": 3.75,
+     "end": 3.89
+    },
+    {
+     "word": "dar",
+     "start": 3.89,
+     "end": 4.01
+    },
+    {
+     "word": "fake",
+     "start": 4.01,
+     "end": 4.23
+    },
+    {
+     "word": "eu",
+     "start": 4.23,
+     "end": 4.41
+    },
+    {
+     "word": "chuto",
+     "start": 4.41,
+     "end": 4.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.03,
+   "end": 6.48,
+   "text": "colado, pega nunca",
+   "words": [
+    {
+     "word": "colado,",
+     "start": 5.03,
+     "end": 5.43
+    },
+    {
+     "word": "pega",
+     "start": 5.57,
+     "end": 5.83
+    },
+    {
+     "word": "nunca",
+     "start": 5.83,
+     "end": 6.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.31,
+   "end": 8.52,
+   "text": "mas aqui",
+   "words": [
+    {
+     "word": "mas",
+     "start": 7.31,
+     "end": 7.61
+    },
+    {
+     "word": "aqui",
+     "start": 7.61,
+     "end": 8.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.49,
+   "end": 15.26,
+   "text": "rank GC1, né",
+   "words": [
+    {
+     "word": "rank",
+     "start": 12.49,
+     "end": 12.81
+    },
+    {
+     "word": "GC1,",
+     "start": 13.21,
+     "end": 14.77
+    },
+    {
+     "word": "né",
+     "start": 14.89,
+     "end": 15.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.73,
+   "end": 17.19,
+   "text": "é o rank que eu aposentado me",
+   "words": [
+    {
+     "word": "é",
+     "start": 15.73,
+     "end": 15.85
+    },
+    {
+     "word": "o",
+     "start": 15.85,
+     "end": 15.93
+    },
+    {
+     "word": "rank",
+     "start": 15.93,
+     "end": 16.15
+    },
+    {
+     "word": "que",
+     "start": 16.15,
+     "end": 16.35
+    },
+    {
+     "word": "eu",
+     "start": 16.35,
+     "end": 16.45
+    },
+    {
+     "word": "aposentado",
+     "start": 16.45,
+     "end": 17.09
+    },
+    {
+     "word": "me",
+     "start": 17.09,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.23,
+   "end": 17.86,
+   "text": "mantenho, se eu",
+   "words": [
+    {
+     "word": "mantenho,",
+     "start": 17.23,
+     "end": 17.69
+    },
+    {
+     "word": "se",
+     "start": 17.71,
+     "end": 17.81
+    },
+    {
+     "word": "eu",
+     "start": 17.81,
+     "end": 17.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.87,
+   "end": 18.41,
+   "text": "jogasse todo dia",
+   "words": [
+    {
+     "word": "jogasse",
+     "start": 17.87,
+     "end": 18.09
+    },
+    {
+     "word": "todo",
+     "start": 18.09,
+     "end": 18.25
+    },
+    {
+     "word": "dia",
+     "start": 18.25,
+     "end": 18.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.45,
+   "end": 20.02,
+   "text": "tava GC3 ali já",
+   "words": [
+    {
+     "word": "tava",
+     "start": 18.45,
+     "end": 18.63
+    },
+    {
+     "word": "GC3",
+     "start": 18.63,
+     "end": 19.25
+    },
+    {
+     "word": "ali",
+     "start": 19.25,
+     "end": 19.55
+    },
+    {
+     "word": "já",
+     "start": 19.55,
+     "end": 20.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.21,
+   "end": 22.01,
+   "text": "mas aposentado",
+   "words": [
+    {
+     "word": "mas",
+     "start": 21.21,
+     "end": 21.37
+    },
+    {
+     "word": "aposentado",
+     "start": 21.37,
+     "end": 22.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.05,
+   "end": 22.55,
+   "text": "o único que eu",
+   "words": [
+    {
+     "word": "o",
+     "start": 22.05,
+     "end": 22.17
+    },
+    {
+     "word": "único",
+     "start": 22.17,
+     "end": 22.27
+    },
+    {
+     "word": "que",
+     "start": 22.27,
+     "end": 22.49
+    },
+    {
+     "word": "eu",
+     "start": 22.49,
+     "end": 22.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.59,
+   "end": 23.69,
+   "text": "fico é GC1, né",
+   "words": [
+    {
+     "word": "fico",
+     "start": 22.59,
+     "end": 22.83
+    },
+    {
+     "word": "é",
+     "start": 22.83,
+     "end": 22.93
+    },
+    {
+     "word": "GC1,",
+     "start": 22.93,
+     "end": 23.45
+    },
+    {
+     "word": "né",
+     "start": 23.51,
+     "end": 23.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.73,
+   "end": 24.23,
+   "text": "velho, tem muito",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 23.73,
+     "end": 23.89
+    },
+    {
+     "word": "tem",
+     "start": 23.93,
+     "end": 24.07
+    },
+    {
+     "word": "muito",
+     "start": 24.07,
+     "end": 24.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.27,
+   "end": 25.12,
+   "text": "que fazer, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 24.27,
+     "end": 24.35
+    },
+    {
+     "word": "fazer,",
+     "start": 24.35,
+     "end": 24.65
+    },
+    {
+     "word": "mano",
+     "start": 24.77,
+     "end": 25.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.94,
+   "end": 35.75,
+   "text": "Eita",
+   "words": [
+    {
+     "word": "Eita",
+     "start": 34.94,
+     "end": 35.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.24,
+   "end": 37.05,
+   "text": "caralho, mano",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 36.24,
+     "end": 36.62
+    },
+    {
+     "word": "mano",
+     "start": 36.7,
+     "end": 37.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.45,
+   "end": 38.97,
+   "text": "eu ia entrar na mente desse cara",
+   "words": [
+    {
+     "word": "eu",
+     "start": 37.45,
+     "end": 37.65
+    },
+    {
+     "word": "ia",
+     "start": 37.65,
+     "end": 37.73
+    },
+    {
+     "word": "entrar",
+     "start": 37.73,
+     "end": 37.93
+    },
+    {
+     "word": "na",
+     "start": 37.93,
+     "end": 38.07
+    },
+    {
+     "word": "mente",
+     "start": 38.07,
+     "end": 38.29
+    },
+    {
+     "word": "desse",
+     "start": 38.29,
+     "end": 38.53
+    },
+    {
+     "word": "cara",
+     "start": 38.53,
+     "end": 38.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.01,
+   "end": 39.61,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 39.01,
+     "end": 39.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.76,
+   "end": 41.36,
+   "text": "pá",
+   "words": [
+    {
+     "word": "pá",
+     "start": 40.76,
+     "end": 41.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.43,
+   "end": 43.12,
+   "text": "tá fora",
+   "words": [
+    {
+     "word": "tá",
+     "start": 42.43,
+     "end": 42.57
+    },
+    {
+     "word": "fora",
+     "start": 42.57,
+     "end": 43.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.05,
+   "end": 54.11,
+   "text": "8x2, Nextage",
+   "words": [
+    {
+     "word": "8x2,",
+     "start": 52.05,
+     "end": 53.43
+    },
+    {
+     "word": "Nextage",
+     "start": 53.75,
+     "end": 54.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.15,
+   "end": 55.33,
+   "text": "meteu mil pontos, 6",
+   "words": [
+    {
+     "word": "meteu",
+     "start": 54.15,
+     "end": 54.51
+    },
+    {
+     "word": "mil",
+     "start": 54.51,
+     "end": 54.65
+    },
+    {
+     "word": "pontos,",
+     "start": 54.65,
+     "end": 55.03
+    },
+    {
+     "word": "6",
+     "start": 55.23,
+     "end": 55.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.37,
+   "end": 56.73,
+   "text": "gols, fora o show, porque o show eu",
+   "words": [
+    {
+     "word": "gols,",
+     "start": 55.37,
+     "end": 55.83
+    },
+    {
+     "word": "fora",
+     "start": 55.95,
+     "end": 56.07
+    },
+    {
+     "word": "o",
+     "start": 56.07,
+     "end": 56.19
+    },
+    {
+     "word": "show,",
+     "start": 56.19,
+     "end": 56.31
+    },
+    {
+     "word": "porque",
+     "start": 56.41,
+     "end": 56.46
+    },
+    {
+     "word": "o",
+     "start": 56.46,
+     "end": 56.55
+    },
+    {
+     "word": "show",
+     "start": 56.55,
+     "end": 56.65
+    },
+    {
+     "word": "eu",
+     "start": 56.65,
+     "end": 56.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.77,
+   "end": 57.8,
+   "text": "deixo a parte, né",
+   "words": [
+    {
+     "word": "deixo",
+     "start": 56.77,
+     "end": 56.93
+    },
+    {
+     "word": "a",
+     "start": 56.93,
+     "end": 57.03
+    },
+    {
+     "word": "parte,",
+     "start": 57.03,
+     "end": 57.39
+    },
+    {
+     "word": "né",
+     "start": 57.47,
+     "end": 57.8
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
