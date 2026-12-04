@@ -1,0 +1,561 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.95,
+   "text": "Tá, eu fechei",
+   "words": [
+    {
+     "word": "Tá,",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "eu",
+     "start": 0.26,
+     "end": 0.32
+    },
+    {
+     "word": "fechei",
+     "start": 0.32,
+     "end": 0.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.36,
+   "end": 1.96,
+   "text": "obrigado",
+   "words": [
+    {
+     "word": "obrigado",
+     "start": 1.36,
+     "end": 1.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.12,
+   "end": 3.53,
+   "text": "Fechei, eu fechei",
+   "words": [
+    {
+     "word": "Fechei,",
+     "start": 2.12,
+     "end": 2.48
+    },
+    {
+     "word": "eu",
+     "start": 2.48,
+     "end": 2.58
+    },
+    {
+     "word": "fechei",
+     "start": 2.58,
+     "end": 3.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.84,
+   "end": 4.49,
+   "text": "Ah, mano, eu acho",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 3.84,
+     "end": 4.12
+    },
+    {
+     "word": "mano,",
+     "start": 4.22,
+     "end": 4.3
+    },
+    {
+     "word": "eu",
+     "start": 4.34,
+     "end": 4.44
+    },
+    {
+     "word": "acho",
+     "start": 4.44,
+     "end": 4.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.5,
+   "end": 5.14,
+   "text": "que uns meio milhão",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.5,
+     "end": 4.6
+    },
+    {
+     "word": "uns",
+     "start": 4.6,
+     "end": 4.72
+    },
+    {
+     "word": "meio",
+     "start": 4.72,
+     "end": 4.86
+    },
+    {
+     "word": "milhão",
+     "start": 4.86,
+     "end": 5.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.18,
+   "end": 6.21,
+   "text": "Ha, que?",
+   "words": [
+    {
+     "word": "Ha,",
+     "start": 5.18,
+     "end": 5.7
+    },
+    {
+     "word": "que?",
+     "start": 5.82,
+     "end": 6.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.74,
+   "end": 8.14,
+   "text": "Tô zoando, viajando",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 6.74,
+     "end": 7.1
+    },
+    {
+     "word": "zoando,",
+     "start": 7.1,
+     "end": 7.46
+    },
+    {
+     "word": "viajando",
+     "start": 7.64,
+     "end": 8.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.18,
+   "end": 8.69,
+   "text": "já que gastou meio",
+   "words": [
+    {
+     "word": "já",
+     "start": 8.18,
+     "end": 8.2
+    },
+    {
+     "word": "que",
+     "start": 8.32,
+     "end": 8.38
+    },
+    {
+     "word": "gastou",
+     "start": 8.38,
+     "end": 8.64
+    },
+    {
+     "word": "meio",
+     "start": 8.64,
+     "end": 8.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.72,
+   "end": 9.3,
+   "text": "milhão no Tô",
+   "words": [
+    {
+     "word": "milhão",
+     "start": 8.72,
+     "end": 9.04
+    },
+    {
+     "word": "no",
+     "start": 9.04,
+     "end": 9.16
+    },
+    {
+     "word": "Tô",
+     "start": 9.16,
+     "end": 9.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.34,
+   "end": 10.33,
+   "text": "zoando, velho",
+   "words": [
+    {
+     "word": "zoando,",
+     "start": 9.34,
+     "end": 9.7
+    },
+    {
+     "word": "velho",
+     "start": 9.8,
+     "end": 10.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.04,
+   "end": 11.86,
+   "text": "Moleque, cruzamento",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 11.04,
+     "end": 11.4
+    },
+    {
+     "word": "cruzamento",
+     "start": 11.4,
+     "end": 11.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.9,
+   "end": 12.66,
+   "text": "é pra esquerda aqui",
+   "words": [
+    {
+     "word": "é",
+     "start": 11.9,
+     "end": 12.04
+    },
+    {
+     "word": "pra",
+     "start": 12.04,
+     "end": 12.16
+    },
+    {
+     "word": "esquerda",
+     "start": 12.16,
+     "end": 12.56
+    },
+    {
+     "word": "aqui",
+     "start": 12.56,
+     "end": 12.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.7,
+   "end": 13.3,
+   "text": "não?",
+   "words": [
+    {
+     "word": "não?",
+     "start": 12.7,
+     "end": 13.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.89,
+   "end": 25.65,
+   "text": "Moleque, os caras",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 24.89,
+     "end": 25.25
+    },
+    {
+     "word": "os",
+     "start": 25.35,
+     "end": 25.51
+    },
+    {
+     "word": "caras",
+     "start": 25.51,
+     "end": 25.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.69,
+   "end": 26.95,
+   "text": "acham que vou pagar",
+   "words": [
+    {
+     "word": "acham",
+     "start": 25.69,
+     "end": 26.47
+    },
+    {
+     "word": "que",
+     "start": 26.47,
+     "end": 26.67
+    },
+    {
+     "word": "vou",
+     "start": 26.67,
+     "end": 26.77
+    },
+    {
+     "word": "pagar",
+     "start": 26.77,
+     "end": 26.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.99,
+   "end": 27.92,
+   "text": "meio milhão no carro, tá",
+   "words": [
+    {
+     "word": "meio",
+     "start": 26.99,
+     "end": 27.19
+    },
+    {
+     "word": "milhão",
+     "start": 27.19,
+     "end": 27.47
+    },
+    {
+     "word": "no",
+     "start": 27.47,
+     "end": 27.59
+    },
+    {
+     "word": "carro,",
+     "start": 27.59,
+     "end": 27.81
+    },
+    {
+     "word": "tá",
+     "start": 27.87,
+     "end": 27.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.93,
+   "end": 29.39,
+   "text": "de brincadeira Meio",
+   "words": [
+    {
+     "word": "de",
+     "start": 27.93,
+     "end": 28.03
+    },
+    {
+     "word": "brincadeira",
+     "start": 28.03,
+     "end": 28.61
+    },
+    {
+     "word": "Meio",
+     "start": 28.61,
+     "end": 29.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.43,
+   "end": 29.95,
+   "text": "milhão, mano",
+   "words": [
+    {
+     "word": "milhão,",
+     "start": 29.43,
+     "end": 29.67
+    },
+    {
+     "word": "mano",
+     "start": 29.79,
+     "end": 29.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.99,
+   "end": 31.32,
+   "text": "pô Aí",
+   "words": [
+    {
+     "word": "pô",
+     "start": 29.99,
+     "end": 30.55
+    },
+    {
+     "word": "Aí",
+     "start": 30.55,
+     "end": 31.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.3,
+   "end": 33.35,
+   "text": "eu trago um R34",
+   "words": [
+    {
+     "word": "eu",
+     "start": 32.3,
+     "end": 32.4
+    },
+    {
+     "word": "trago",
+     "start": 32.4,
+     "end": 32.6
+    },
+    {
+     "word": "um",
+     "start": 32.6,
+     "end": 32.74
+    },
+    {
+     "word": "R34",
+     "start": 32.74,
+     "end": 33.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.61,
+   "end": 35.45,
+   "text": "Que isso, o maluco",
+   "words": [
+    {
+     "word": "Que",
+     "start": 34.61,
+     "end": 34.75
+    },
+    {
+     "word": "isso,",
+     "start": 34.75,
+     "end": 35.11
+    },
+    {
+     "word": "o",
+     "start": 35.21,
+     "end": 35.31
+    },
+    {
+     "word": "maluco",
+     "start": 35.31,
+     "end": 35.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.49,
+   "end": 36.27,
+   "text": "passou de bicicleta",
+   "words": [
+    {
+     "word": "passou",
+     "start": 35.49,
+     "end": 35.67
+    },
+    {
+     "word": "de",
+     "start": 35.67,
+     "end": 35.77
+    },
+    {
+     "word": "bicicleta",
+     "start": 35.77,
+     "end": 36.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.31,
+   "end": 36.77,
+   "text": "aqui de um jeito",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 36.31,
+     "end": 36.41
+    },
+    {
+     "word": "de",
+     "start": 36.41,
+     "end": 36.53
+    },
+    {
+     "word": "um",
+     "start": 36.53,
+     "end": 36.65
+    },
+    {
+     "word": "jeito",
+     "start": 36.65,
+     "end": 36.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.81,
+   "end": 37.74,
+   "text": "que quase foi",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.81,
+     "end": 36.97
+    },
+    {
+     "word": "quase",
+     "start": 36.97,
+     "end": 37.25
+    },
+    {
+     "word": "foi",
+     "start": 37.25,
+     "end": 37.74
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

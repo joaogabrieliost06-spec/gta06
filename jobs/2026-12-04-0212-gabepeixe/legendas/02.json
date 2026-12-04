@@ -1,0 +1,487 @@
+{
+ "segments": [
+  {
+   "start": 2.15,
+   "end": 3.36,
+   "text": "Melhor uva do mundo",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 2.15,
+     "end": 2.51
+    },
+    {
+     "word": "uva",
+     "start": 2.51,
+     "end": 2.69
+    },
+    {
+     "word": "do",
+     "start": 2.69,
+     "end": 2.81
+    },
+    {
+     "word": "mundo",
+     "start": 2.81,
+     "end": 3.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.43,
+   "end": 11.04,
+   "text": "panqueca",
+   "words": [
+    {
+     "word": "panqueca",
+     "start": 10.43,
+     "end": 11.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.43,
+   "end": 11.97,
+   "text": "Isso aí é",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 11.43,
+     "end": 11.79
+    },
+    {
+     "word": "aí",
+     "start": 11.79,
+     "end": 11.87
+    },
+    {
+     "word": "é",
+     "start": 11.87,
+     "end": 11.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.01,
+   "end": 13.28,
+   "text": "de ficção, né?",
+   "words": [
+    {
+     "word": "de",
+     "start": 12.01,
+     "end": 12.09
+    },
+    {
+     "word": "ficção,",
+     "start": 12.09,
+     "end": 12.89
+    },
+    {
+     "word": "né?",
+     "start": 12.93,
+     "end": 13.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.41,
+   "end": 14.31,
+   "text": "Isso é artificial, né",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 13.41,
+     "end": 13.49
+    },
+    {
+     "word": "é",
+     "start": 13.49,
+     "end": 13.57
+    },
+    {
+     "word": "artificial,",
+     "start": 13.57,
+     "end": 14.07
+    },
+    {
+     "word": "né",
+     "start": 14.23,
+     "end": 14.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.35,
+   "end": 15.74,
+   "text": "velho? pra ver que é",
+   "words": [
+    {
+     "word": "velho?",
+     "start": 14.35,
+     "end": 14.59
+    },
+    {
+     "word": "pra",
+     "start": 14.59,
+     "end": 14.67
+    },
+    {
+     "word": "ver",
+     "start": 14.67,
+     "end": 14.99
+    },
+    {
+     "word": "que",
+     "start": 14.99,
+     "end": 15.17
+    },
+    {
+     "word": "é",
+     "start": 15.17,
+     "end": 15.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.34,
+   "end": 17.12,
+   "text": "Pô, aí tu também",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 16.34,
+     "end": 16.78
+    },
+    {
+     "word": "aí",
+     "start": 16.82,
+     "end": 16.87
+    },
+    {
+     "word": "tu",
+     "start": 16.87,
+     "end": 16.98
+    },
+    {
+     "word": "também",
+     "start": 16.98,
+     "end": 17.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.16,
+   "end": 18.62,
+   "text": "tá... É demais, né",
+   "words": [
+    {
+     "word": "tá...",
+     "start": 17.16,
+     "end": 17.44
+    },
+    {
+     "word": "É",
+     "start": 17.49,
+     "end": 17.87
+    },
+    {
+     "word": "demais,",
+     "start": 17.87,
+     "end": 18.17
+    },
+    {
+     "word": "né",
+     "start": 18.29,
+     "end": 18.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.81,
+   "end": 19.39,
+   "text": "estagiário?",
+   "words": [
+    {
+     "word": "estagiário?",
+     "start": 18.81,
+     "end": 19.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.43,
+   "end": 20.39,
+   "text": "chegar vai estar",
+   "words": [
+    {
+     "word": "chegar",
+     "start": 19.43,
+     "end": 20.15
+    },
+    {
+     "word": "vai",
+     "start": 20.15,
+     "end": 20.33
+    },
+    {
+     "word": "estar",
+     "start": 20.33,
+     "end": 20.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.43,
+   "end": 21.8,
+   "text": "exatamente assim Os",
+   "words": [
+    {
+     "word": "exatamente",
+     "start": 20.43,
+     "end": 20.85
+    },
+    {
+     "word": "assim",
+     "start": 20.85,
+     "end": 21.17
+    },
+    {
+     "word": "Os",
+     "start": 21.17,
+     "end": 21.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.4,
+   "end": 22.86,
+   "text": "caras",
+   "words": [
+    {
+     "word": "caras",
+     "start": 22.4,
+     "end": 22.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.9,
+   "end": 24.02,
+   "text": "É fiel Não",
+   "words": [
+    {
+     "word": "É",
+     "start": 22.9,
+     "end": 22.96
+    },
+    {
+     "word": "fiel",
+     "start": 22.96,
+     "end": 23.34
+    },
+    {
+     "word": "Não",
+     "start": 23.34,
+     "end": 24.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.06,
+   "end": 24.62,
+   "text": "é igual, tipo",
+   "words": [
+    {
+     "word": "é",
+     "start": 24.06,
+     "end": 24.14
+    },
+    {
+     "word": "igual,",
+     "start": 24.14,
+     "end": 24.28
+    },
+    {
+     "word": "tipo",
+     "start": 24.36,
+     "end": 24.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.66,
+   "end": 25.6,
+   "text": "propaganda do Big",
+   "words": [
+    {
+     "word": "propaganda",
+     "start": 24.66,
+     "end": 25.34
+    },
+    {
+     "word": "do",
+     "start": 25.34,
+     "end": 25.48
+    },
+    {
+     "word": "Big",
+     "start": 25.48,
+     "end": 25.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.64,
+   "end": 26.68,
+   "text": "Mac é gigantesca Aí",
+   "words": [
+    {
+     "word": "Mac",
+     "start": 25.64,
+     "end": 25.9
+    },
+    {
+     "word": "é",
+     "start": 25.9,
+     "end": 26.02
+    },
+    {
+     "word": "gigantesca",
+     "start": 26.02,
+     "end": 26.58
+    },
+    {
+     "word": "Aí",
+     "start": 26.58,
+     "end": 26.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.72,
+   "end": 27.32,
+   "text": "chega pra você",
+   "words": [
+    {
+     "word": "chega",
+     "start": 26.72,
+     "end": 26.9
+    },
+    {
+     "word": "pra",
+     "start": 26.9,
+     "end": 27.04
+    },
+    {
+     "word": "você",
+     "start": 27.04,
+     "end": 27.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.36,
+   "end": 28.55,
+   "text": "o negócio tá",
+   "words": [
+    {
+     "word": "o",
+     "start": 27.36,
+     "end": 27.44
+    },
+    {
+     "word": "negócio",
+     "start": 27.44,
+     "end": 27.64
+    },
+    {
+     "word": "tá",
+     "start": 27.64,
+     "end": 28.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.59,
+   "end": 29.7,
+   "text": "Entendi, faz sentido",
+   "words": [
+    {
+     "word": "Entendi,",
+     "start": 28.59,
+     "end": 28.89
+    },
+    {
+     "word": "faz",
+     "start": 29.03,
+     "end": 29.13
+    },
+    {
+     "word": "sentido",
+     "start": 29.13,
+     "end": 29.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.51,
+   "end": 33.35,
+   "text": "Faz sentido essa",
+   "words": [
+    {
+     "word": "Faz",
+     "start": 32.51,
+     "end": 32.87
+    },
+    {
+     "word": "sentido",
+     "start": 32.87,
+     "end": 33.21
+    },
+    {
+     "word": "essa",
+     "start": 33.21,
+     "end": 33.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.39,
+   "end": 34.08,
+   "text": "parada aí",
+   "words": [
+    {
+     "word": "parada",
+     "start": 33.39,
+     "end": 33.69
+    },
+    {
+     "word": "aí",
+     "start": 33.69,
+     "end": 34.08
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
