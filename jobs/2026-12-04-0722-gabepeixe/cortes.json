@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Shibuya, Estagiário, Brabox, iPhone, Pokémon, Pikachu, carta, booster box, Beyblade, Adidas, King's League, ienes, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:01:33",
+   "fim": "0:02:35",
+   "titulo": "O CELULAR DO ESTAGIÁRIO É PIRATA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:07:37",
+   "fim": "0:08:44",
+   "titulo": "COLEÇÃO DE CARTAS POKÉMON NO JAPÃO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:34",
+   "fim": "0:11:40",
+   "titulo": "NO BRASIL ESSA CAIXA VALE 3 MIL"
+  },
+  {
+   "id": "04",
+   "inicio": "0:13:28",
+   "fim": "0:14:32",
+   "titulo": "FUI HUMILHADO NO JAPÃO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:03",
+   "fim": "0:17:55",
+   "titulo": "NÃO VENDI MINHA CARTA"
+  }
+ ]
+}
