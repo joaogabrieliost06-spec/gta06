@@ -1,0 +1,1333 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 1.15,
+   "text": "Mano do céu",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 0.01,
+     "end": 0.51
+    },
+    {
+     "word": "do",
+     "start": 0.51,
+     "end": 0.71
+    },
+    {
+     "word": "céu",
+     "start": 0.71,
+     "end": 1.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.19,
+   "end": 1.85,
+   "text": "que carro bonito",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.19,
+     "end": 1.25
+    },
+    {
+     "word": "carro",
+     "start": 1.25,
+     "end": 1.51
+    },
+    {
+     "word": "bonito",
+     "start": 1.51,
+     "end": 1.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.89,
+   "end": 2.83,
+   "text": "do cara você",
+   "words": [
+    {
+     "word": "do",
+     "start": 1.89,
+     "end": 2.07
+    },
+    {
+     "word": "cara",
+     "start": 2.07,
+     "end": 2.29
+    },
+    {
+     "word": "você",
+     "start": 2.57,
+     "end": 2.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.87,
+   "end": 4.0,
+   "text": "é patrão, viado",
+   "words": [
+    {
+     "word": "é",
+     "start": 2.87,
+     "end": 3.01
+    },
+    {
+     "word": "patrão,",
+     "start": 3.01,
+     "end": 3.41
+    },
+    {
+     "word": "viado",
+     "start": 3.51,
+     "end": 4.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.46,
+   "end": 8.34,
+   "text": "4 milhões de",
+   "words": [
+    {
+     "word": "4",
+     "start": 6.46,
+     "end": 7.1
+    },
+    {
+     "word": "milhões",
+     "start": 7.1,
+     "end": 7.7
+    },
+    {
+     "word": "de",
+     "start": 7.7,
+     "end": 8.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.38,
+   "end": 9.2,
+   "text": "Nossa, 4 milhões",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 8.38,
+     "end": 8.68
+    },
+    {
+     "word": "4",
+     "start": 8.84,
+     "end": 8.96
+    },
+    {
+     "word": "milhões",
+     "start": 8.96,
+     "end": 9.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.24,
+   "end": 10.08,
+   "text": "dá uns cento",
+   "words": [
+    {
+     "word": "dá",
+     "start": 9.24,
+     "end": 9.44
+    },
+    {
+     "word": "uns",
+     "start": 9.44,
+     "end": 9.72
+    },
+    {
+     "word": "cento",
+     "start": 9.72,
+     "end": 10.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.12,
+   "end": 10.92,
+   "text": "e poucos mil reais",
+   "words": [
+    {
+     "word": "e",
+     "start": 10.12,
+     "end": 10.22
+    },
+    {
+     "word": "poucos",
+     "start": 10.22,
+     "end": 10.48
+    },
+    {
+     "word": "mil",
+     "start": 10.48,
+     "end": 10.62
+    },
+    {
+     "word": "reais",
+     "start": 10.62,
+     "end": 10.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.96,
+   "end": 11.71,
+   "text": "Aí",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 10.96,
+     "end": 11.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.89,
+   "end": 12.77,
+   "text": "é meio milhão que tu vai gastar",
+   "words": [
+    {
+     "word": "é",
+     "start": 11.89,
+     "end": 11.95
+    },
+    {
+     "word": "meio",
+     "start": 11.95,
+     "end": 12.07
+    },
+    {
+     "word": "milhão",
+     "start": 12.07,
+     "end": 12.31
+    },
+    {
+     "word": "que",
+     "start": 12.31,
+     "end": 12.43
+    },
+    {
+     "word": "tu",
+     "start": 12.43,
+     "end": 12.49
+    },
+    {
+     "word": "vai",
+     "start": 12.49,
+     "end": 12.59
+    },
+    {
+     "word": "gastar",
+     "start": 12.59,
+     "end": 12.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.81,
+   "end": 13.41,
+   "text": "pra trazer o carro",
+   "words": [
+    {
+     "word": "pra",
+     "start": 12.81,
+     "end": 12.95
+    },
+    {
+     "word": "trazer",
+     "start": 12.95,
+     "end": 13.13
+    },
+    {
+     "word": "o",
+     "start": 13.13,
+     "end": 13.25
+    },
+    {
+     "word": "carro",
+     "start": 13.25,
+     "end": 13.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.45,
+   "end": 14.29,
+   "text": "Não é?",
+   "words": [
+    {
+     "word": "Não",
+     "start": 13.45,
+     "end": 13.89
+    },
+    {
+     "word": "é?",
+     "start": 14.01,
+     "end": 14.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.33,
+   "end": 15.05,
+   "text": "Também eu vou",
+   "words": [
+    {
+     "word": "Também",
+     "start": 14.33,
+     "end": 14.55
+    },
+    {
+     "word": "eu",
+     "start": 14.55,
+     "end": 14.65
+    },
+    {
+     "word": "vou",
+     "start": 14.65,
+     "end": 15.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.09,
+   "end": 16.32,
+   "text": "Nossa senhora, é",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 15.09,
+     "end": 15.75
+    },
+    {
+     "word": "senhora,",
+     "start": 15.75,
+     "end": 16.17
+    },
+    {
+     "word": "é",
+     "start": 16.27,
+     "end": 16.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.29,
+   "end": 17.15,
+   "text": "o carro, viado Não",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.29,
+     "end": 16.39
+    },
+    {
+     "word": "carro,",
+     "start": 16.39,
+     "end": 16.71
+    },
+    {
+     "word": "viado",
+     "start": 16.85,
+     "end": 17.03
+    },
+    {
+     "word": "Não",
+     "start": 17.03,
+     "end": 17.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.19,
+   "end": 17.71,
+   "text": "é um carro",
+   "words": [
+    {
+     "word": "é",
+     "start": 17.19,
+     "end": 17.29
+    },
+    {
+     "word": "um",
+     "start": 17.29,
+     "end": 17.43
+    },
+    {
+     "word": "carro",
+     "start": 17.43,
+     "end": 17.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.75,
+   "end": 18.64,
+   "text": "é o carro",
+   "words": [
+    {
+     "word": "é",
+     "start": 17.75,
+     "end": 17.81
+    },
+    {
+     "word": "o",
+     "start": 17.81,
+     "end": 18.01
+    },
+    {
+     "word": "carro",
+     "start": 18.01,
+     "end": 18.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.89,
+   "end": 19.59,
+   "text": "Eu vou te falar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 18.89,
+     "end": 19.25
+    },
+    {
+     "word": "vou",
+     "start": 19.25,
+     "end": 19.33
+    },
+    {
+     "word": "te",
+     "start": 19.33,
+     "end": 19.39
+    },
+    {
+     "word": "falar",
+     "start": 19.39,
+     "end": 19.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.63,
+   "end": 20.17,
+   "text": "se eu trouxer",
+   "words": [
+    {
+     "word": "se",
+     "start": 19.63,
+     "end": 19.79
+    },
+    {
+     "word": "eu",
+     "start": 19.79,
+     "end": 19.91
+    },
+    {
+     "word": "trouxer",
+     "start": 19.91,
+     "end": 20.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.21,
+   "end": 20.67,
+   "text": "um carro desse",
+   "words": [
+    {
+     "word": "um",
+     "start": 20.21,
+     "end": 20.33
+    },
+    {
+     "word": "carro",
+     "start": 20.33,
+     "end": 20.51
+    },
+    {
+     "word": "desse",
+     "start": 20.51,
+     "end": 20.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.71,
+   "end": 21.91,
+   "text": "gastando meio milhão, mexendo nele",
+   "words": [
+    {
+     "word": "gastando",
+     "start": 20.71,
+     "end": 21.03
+    },
+    {
+     "word": "meio",
+     "start": 21.03,
+     "end": 21.13
+    },
+    {
+     "word": "milhão,",
+     "start": 21.13,
+     "end": 21.37
+    },
+    {
+     "word": "mexendo",
+     "start": 21.41,
+     "end": 21.73
+    },
+    {
+     "word": "nele",
+     "start": 21.73,
+     "end": 21.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.95,
+   "end": 22.67,
+   "text": "Eu vendo por mais",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 21.95,
+     "end": 22.19
+    },
+    {
+     "word": "vendo",
+     "start": 22.19,
+     "end": 22.37
+    },
+    {
+     "word": "por",
+     "start": 22.37,
+     "end": 22.55
+    },
+    {
+     "word": "mais",
+     "start": 22.55,
+     "end": 22.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.71,
+   "end": 23.32,
+   "text": "de um milhão",
+   "words": [
+    {
+     "word": "de",
+     "start": 22.71,
+     "end": 22.81
+    },
+    {
+     "word": "um",
+     "start": 22.81,
+     "end": 22.86
+    },
+    {
+     "word": "milhão",
+     "start": 22.86,
+     "end": 23.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.83,
+   "end": 25.11,
+   "text": "Eu juro pra tu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 23.83,
+     "end": 24.55
+    },
+    {
+     "word": "juro",
+     "start": 24.55,
+     "end": 24.89
+    },
+    {
+     "word": "pra",
+     "start": 24.89,
+     "end": 25.01
+    },
+    {
+     "word": "tu",
+     "start": 25.01,
+     "end": 25.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.15,
+   "end": 26.09,
+   "text": "que eu acho gente pra comprar o carro",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.15,
+     "end": 25.25
+    },
+    {
+     "word": "eu",
+     "start": 25.25,
+     "end": 25.35
+    },
+    {
+     "word": "acho",
+     "start": 25.35,
+     "end": 25.45
+    },
+    {
+     "word": "gente",
+     "start": 25.45,
+     "end": 25.59
+    },
+    {
+     "word": "pra",
+     "start": 25.59,
+     "end": 25.73
+    },
+    {
+     "word": "comprar",
+     "start": 25.73,
+     "end": 25.91
+    },
+    {
+     "word": "o",
+     "start": 25.91,
+     "end": 25.99
+    },
+    {
+     "word": "carro",
+     "start": 25.99,
+     "end": 26.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.13,
+   "end": 27.15,
+   "text": "por mais de um milhão Um R33",
+   "words": [
+    {
+     "word": "por",
+     "start": 26.13,
+     "end": 26.23
+    },
+    {
+     "word": "mais",
+     "start": 26.23,
+     "end": 26.37
+    },
+    {
+     "word": "de",
+     "start": 26.37,
+     "end": 26.43
+    },
+    {
+     "word": "um",
+     "start": 26.43,
+     "end": 26.49
+    },
+    {
+     "word": "milhão",
+     "start": 26.49,
+     "end": 26.67
+    },
+    {
+     "word": "Um",
+     "start": 26.67,
+     "end": 26.85
+    },
+    {
+     "word": "R33",
+     "start": 26.85,
+     "end": 27.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.19,
+   "end": 28.41,
+   "text": "desse, eu vou ser",
+   "words": [
+    {
+     "word": "desse,",
+     "start": 27.19,
+     "end": 27.57
+    },
+    {
+     "word": "eu",
+     "start": 27.63,
+     "end": 27.71
+    },
+    {
+     "word": "vou",
+     "start": 27.71,
+     "end": 27.85
+    },
+    {
+     "word": "ser",
+     "start": 27.85,
+     "end": 28.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.45,
+   "end": 29.19,
+   "text": "Eu sou maluco",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 28.45,
+     "end": 28.57
+    },
+    {
+     "word": "sou",
+     "start": 28.57,
+     "end": 28.91
+    },
+    {
+     "word": "maluco",
+     "start": 28.91,
+     "end": 29.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.23,
+   "end": 29.69,
+   "text": "pra dizer",
+   "words": [
+    {
+     "word": "pra",
+     "start": 29.23,
+     "end": 29.33
+    },
+    {
+     "word": "dizer",
+     "start": 29.33,
+     "end": 29.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.73,
+   "end": 30.41,
+   "text": "mas quantas pessoas",
+   "words": [
+    {
+     "word": "mas",
+     "start": 29.73,
+     "end": 29.91
+    },
+    {
+     "word": "quantas",
+     "start": 29.91,
+     "end": 30.25
+    },
+    {
+     "word": "pessoas",
+     "start": 30.25,
+     "end": 30.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.45,
+   "end": 31.41,
+   "text": "tem R33 no Brasil",
+   "words": [
+    {
+     "word": "tem",
+     "start": 30.45,
+     "end": 30.59
+    },
+    {
+     "word": "R33",
+     "start": 30.59,
+     "end": 30.89
+    },
+    {
+     "word": "no",
+     "start": 30.89,
+     "end": 31.11
+    },
+    {
+     "word": "Brasil",
+     "start": 31.11,
+     "end": 31.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.45,
+   "end": 32.05,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 31.45,
+     "end": 32.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.45,
+   "end": 34.91,
+   "text": "Mas eu acho que é a demanda",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 33.45,
+     "end": 33.61
+    },
+    {
+     "word": "eu",
+     "start": 33.61,
+     "end": 33.73
+    },
+    {
+     "word": "acho",
+     "start": 33.73,
+     "end": 33.81
+    },
+    {
+     "word": "que",
+     "start": 33.81,
+     "end": 33.91
+    },
+    {
+     "word": "é",
+     "start": 33.91,
+     "end": 34.19
+    },
+    {
+     "word": "a",
+     "start": 34.19,
+     "end": 34.31
+    },
+    {
+     "word": "demanda",
+     "start": 34.31,
+     "end": 34.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.95,
+   "end": 35.93,
+   "text": "o tempo pra chegar",
+   "words": [
+    {
+     "word": "o",
+     "start": 34.95,
+     "end": 35.03
+    },
+    {
+     "word": "tempo",
+     "start": 35.03,
+     "end": 35.25
+    },
+    {
+     "word": "pra",
+     "start": 35.25,
+     "end": 35.41
+    },
+    {
+     "word": "chegar",
+     "start": 35.41,
+     "end": 35.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.97,
+   "end": 36.73,
+   "text": "é mexer",
+   "words": [
+    {
+     "word": "é",
+     "start": 35.97,
+     "end": 36.03
+    },
+    {
+     "word": "mexer",
+     "start": 36.03,
+     "end": 36.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.77,
+   "end": 37.45,
+   "text": "Eu vendo esse carro",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 36.77,
+     "end": 37.07
+    },
+    {
+     "word": "vendo",
+     "start": 37.07,
+     "end": 37.23
+    },
+    {
+     "word": "esse",
+     "start": 37.23,
+     "end": 37.35
+    },
+    {
+     "word": "carro",
+     "start": 37.35,
+     "end": 37.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.49,
+   "end": 38.1,
+   "text": "mais de milhão, eu",
+   "words": [
+    {
+     "word": "mais",
+     "start": 37.49,
+     "end": 37.75
+    },
+    {
+     "word": "de",
+     "start": 37.75,
+     "end": 37.85
+    },
+    {
+     "word": "milhão,",
+     "start": 37.85,
+     "end": 37.99
+    },
+    {
+     "word": "eu",
+     "start": 38.05,
+     "end": 38.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.07,
+   "end": 39.13,
+   "text": "tenho certeza, mano",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 38.07,
+     "end": 38.15
+    },
+    {
+     "word": "certeza,",
+     "start": 38.15,
+     "end": 38.69
+    },
+    {
+     "word": "mano",
+     "start": 38.81,
+     "end": 39.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.17,
+   "end": 40.53,
+   "text": "E eu vou vender pro maluco famosão",
+   "words": [
+    {
+     "word": "E",
+     "start": 39.17,
+     "end": 39.27
+    },
+    {
+     "word": "eu",
+     "start": 39.27,
+     "end": 39.35
+    },
+    {
+     "word": "vou",
+     "start": 39.35,
+     "end": 39.43
+    },
+    {
+     "word": "vender",
+     "start": 39.43,
+     "end": 39.57
+    },
+    {
+     "word": "pro",
+     "start": 39.57,
+     "end": 39.71
+    },
+    {
+     "word": "maluco",
+     "start": 39.71,
+     "end": 40.03
+    },
+    {
+     "word": "famosão",
+     "start": 40.03,
+     "end": 40.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.57,
+   "end": 41.17,
+   "text": "ainda",
+   "words": [
+    {
+     "word": "ainda",
+     "start": 40.57,
+     "end": 41.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.69,
+   "end": 44.45,
+   "text": "Tipo, é um carro",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 43.69,
+     "end": 44.01
+    },
+    {
+     "word": "é",
+     "start": 44.11,
+     "end": 44.23
+    },
+    {
+     "word": "um",
+     "start": 44.23,
+     "end": 44.31
+    },
+    {
+     "word": "carro",
+     "start": 44.31,
+     "end": 44.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.49,
+   "end": 45.05,
+   "text": "que não tem",
+   "words": [
+    {
+     "word": "que",
+     "start": 44.49,
+     "end": 44.61
+    },
+    {
+     "word": "não",
+     "start": 44.61,
+     "end": 44.75
+    },
+    {
+     "word": "tem",
+     "start": 44.75,
+     "end": 45.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.09,
+   "end": 46.25,
+   "text": "o R33, viado",
+   "words": [
+    {
+     "word": "o",
+     "start": 45.09,
+     "end": 45.17
+    },
+    {
+     "word": "R33,",
+     "start": 45.17,
+     "end": 45.77
+    },
+    {
+     "word": "viado",
+     "start": 46.01,
+     "end": 46.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.29,
+   "end": 47.32,
+   "text": "Não é o R34",
+   "words": [
+    {
+     "word": "Não",
+     "start": 46.29,
+     "end": 46.39
+    },
+    {
+     "word": "é",
+     "start": 46.39,
+     "end": 46.51
+    },
+    {
+     "word": "o",
+     "start": 46.51,
+     "end": 46.61
+    },
+    {
+     "word": "R34",
+     "start": 46.61,
+     "end": 47.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.43,
+   "end": 48.51,
+   "text": "não é o R32",
+   "words": [
+    {
+     "word": "não",
+     "start": 47.43,
+     "end": 47.61
+    },
+    {
+     "word": "é",
+     "start": 47.61,
+     "end": 47.73
+    },
+    {
+     "word": "o",
+     "start": 47.73,
+     "end": 47.85
+    },
+    {
+     "word": "R32",
+     "start": 47.85,
+     "end": 48.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.55,
+   "end": 49.27,
+   "text": "R32 fica até mais",
+   "words": [
+    {
+     "word": "R32",
+     "start": 48.55,
+     "end": 48.85
+    },
+    {
+     "word": "fica",
+     "start": 48.85,
+     "end": 49.07
+    },
+    {
+     "word": "até",
+     "start": 49.07,
+     "end": 49.17
+    },
+    {
+     "word": "mais",
+     "start": 49.17,
+     "end": 49.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.31,
+   "end": 49.92,
+   "text": "barato",
+   "words": [
+    {
+     "word": "barato",
+     "start": 49.31,
+     "end": 49.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.16,
+   "end": 52.84,
+   "text": "Irmão, não",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 52.16,
+     "end": 52.48
+    },
+    {
+     "word": "não",
+     "start": 52.7,
+     "end": 52.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.88,
+   "end": 53.5,
+   "text": "é encontrar",
+   "words": [
+    {
+     "word": "é",
+     "start": 52.88,
+     "end": 53.0
+    },
+    {
+     "word": "encontrar",
+     "start": 53.0,
+     "end": 53.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.54,
+   "end": 54.3,
+   "text": "A gente compra kit",
+   "words": [
+    {
+     "word": "A",
+     "start": 53.54,
+     "end": 53.58
+    },
+    {
+     "word": "gente",
+     "start": 53.58,
+     "end": 53.68
+    },
+    {
+     "word": "compra",
+     "start": 53.68,
+     "end": 53.98
+    },
+    {
+     "word": "kit",
+     "start": 53.98,
+     "end": 54.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.34,
+   "end": 54.82,
+   "text": "e",
+   "words": [
+    {
+     "word": "e",
+     "start": 54.34,
+     "end": 54.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.86,
+   "end": 55.56,
+   "text": "Porra, essas paradas",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 54.86,
+     "end": 55.18
+    },
+    {
+     "word": "essas",
+     "start": 55.18,
+     "end": 55.3
+    },
+    {
+     "word": "paradas",
+     "start": 55.3,
+     "end": 55.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.6,
+   "end": 56.23,
+   "text": "todas",
+   "words": [
+    {
+     "word": "todas",
+     "start": 55.6,
+     "end": 56.23
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
