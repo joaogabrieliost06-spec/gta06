@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Shinkansen, onsen, casa de banho, tatuagem, sovaco, virilha, Starbucks, Edion, Yamada Denki, Nissan 350Z, drift, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:46", "fim": "0:03:23", "titulo": "NÃO POSSO ENTRAR, TENHO TATUAGEM"},
+  {"id": "02", "inicio": "0:03:23", "fim": "0:04:16", "titulo": "ONSEN É TODO MUNDO PELADO"},
+  {"id": "03", "inicio": "0:04:17", "fim": "0:05:00", "titulo": "CHEIRA O MEU SOVACO"},
+  {"id": "04", "inicio": "0:05:12", "fim": "0:05:46", "titulo": "10 HORAS DE LIVE E O SOL JÁ SE PÔS"},
+  {"id": "05", "inicio": "0:08:56", "fim": "0:09:30", "titulo": "NÃO VAI TER CASA DE BANHO"}
+ ]
+}
