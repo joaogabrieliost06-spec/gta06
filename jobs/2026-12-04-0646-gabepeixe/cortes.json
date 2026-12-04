@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Shibuya, Brabox, Estagiário, Pokémon, Pikachu, Drew, Adidas, wagyu, McDonald's, ienes, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:02:24",
+   "fim": "0:02:53",
+   "titulo": "O HAMBÚRGUER DE WAGYU"
+  },
+  {
+   "id": "02",
+   "inicio": "0:07:21",
+   "fim": "0:07:52",
+   "titulo": "CHEIRO DE ESGOTO EM TÓQUIO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:14:13",
+   "fim": "0:15:10",
+   "titulo": "ADIDAS PERSONALIZADA NO JAPÃO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:18:18",
+   "fim": "0:18:57",
+   "titulo": "NO JAPÃO TODO MUNDO USA MOEDA"
+  }
+ ]
+}
