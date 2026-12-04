@@ -1,0 +1,684 @@
+{
+ "segments": [
+  {
+   "start": 0.23,
+   "end": 1.28,
+   "text": "Garoto novo ainda",
+   "words": [
+    {
+     "word": "Garoto",
+     "start": 0.23,
+     "end": 0.59
+    },
+    {
+     "word": "novo",
+     "start": 0.59,
+     "end": 0.79
+    },
+    {
+     "word": "ainda",
+     "start": 0.79,
+     "end": 1.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.53,
+   "end": 2.97,
+   "text": "ele abriu mais tarde, por exemplo",
+   "words": [
+    {
+     "word": "ele",
+     "start": 1.53,
+     "end": 1.65
+    },
+    {
+     "word": "abriu",
+     "start": 1.65,
+     "end": 1.87
+    },
+    {
+     "word": "mais",
+     "start": 1.87,
+     "end": 1.99
+    },
+    {
+     "word": "tarde,",
+     "start": 1.99,
+     "end": 2.33
+    },
+    {
+     "word": "por",
+     "start": 2.61,
+     "end": 2.69
+    },
+    {
+     "word": "exemplo",
+     "start": 2.69,
+     "end": 2.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.01,
+   "end": 4.05,
+   "text": "tô quase 9 horas",
+   "words": [
+    {
+     "word": "tô",
+     "start": 3.01,
+     "end": 3.19
+    },
+    {
+     "word": "quase",
+     "start": 3.19,
+     "end": 3.71
+    },
+    {
+     "word": "9",
+     "start": 3.71,
+     "end": 3.87
+    },
+    {
+     "word": "horas",
+     "start": 3.87,
+     "end": 4.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.09,
+   "end": 4.7,
+   "text": "já em live",
+   "words": [
+    {
+     "word": "já",
+     "start": 4.09,
+     "end": 4.23
+    },
+    {
+     "word": "em",
+     "start": 4.23,
+     "end": 4.31
+    },
+    {
+     "word": "live",
+     "start": 4.31,
+     "end": 4.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.82,
+   "end": 7.42,
+   "text": "vou te falar",
+   "words": [
+    {
+     "word": "vou",
+     "start": 6.82,
+     "end": 6.92
+    },
+    {
+     "word": "te",
+     "start": 6.92,
+     "end": 6.98
+    },
+    {
+     "word": "falar",
+     "start": 6.98,
+     "end": 7.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.13,
+   "end": 8.91,
+   "text": "se ele falar que vai roubar",
+   "words": [
+    {
+     "word": "se",
+     "start": 8.13,
+     "end": 8.25
+    },
+    {
+     "word": "ele",
+     "start": 8.25,
+     "end": 8.33
+    },
+    {
+     "word": "falar",
+     "start": 8.33,
+     "end": 8.51
+    },
+    {
+     "word": "que",
+     "start": 8.51,
+     "end": 8.63
+    },
+    {
+     "word": "vai",
+     "start": 8.63,
+     "end": 8.71
+    },
+    {
+     "word": "roubar",
+     "start": 8.71,
+     "end": 8.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.95,
+   "end": 9.48,
+   "text": "depois do jogo, eu",
+   "words": [
+    {
+     "word": "depois",
+     "start": 8.95,
+     "end": 9.17
+    },
+    {
+     "word": "do",
+     "start": 9.17,
+     "end": 9.25
+    },
+    {
+     "word": "jogo,",
+     "start": 9.25,
+     "end": 9.39
+    },
+    {
+     "word": "eu",
+     "start": 9.43,
+     "end": 9.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.51,
+   "end": 10.21,
+   "text": "tô junto Eu",
+   "words": [
+    {
+     "word": "tô",
+     "start": 9.51,
+     "end": 9.57
+    },
+    {
+     "word": "junto",
+     "start": 9.57,
+     "end": 9.73
+    },
+    {
+     "word": "Eu",
+     "start": 9.73,
+     "end": 10.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.25,
+   "end": 11.14,
+   "text": "vou, caralho",
+   "words": [
+    {
+     "word": "vou,",
+     "start": 10.25,
+     "end": 10.45
+    },
+    {
+     "word": "caralho",
+     "start": 10.55,
+     "end": 11.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.26,
+   "end": 11.84,
+   "text": "tô junto contigo",
+   "words": [
+    {
+     "word": "tô",
+     "start": 11.26,
+     "end": 11.34
+    },
+    {
+     "word": "junto",
+     "start": 11.34,
+     "end": 11.48
+    },
+    {
+     "word": "contigo",
+     "start": 11.48,
+     "end": 11.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.88,
+   "end": 12.93,
+   "text": "cara Cara, Japão",
+   "words": [
+    {
+     "word": "cara",
+     "start": 11.88,
+     "end": 12.08
+    },
+    {
+     "word": "Cara,",
+     "start": 12.08,
+     "end": 12.6
+    },
+    {
+     "word": "Japão",
+     "start": 12.71,
+     "end": 12.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.97,
+   "end": 13.73,
+   "text": "a tá vivendo aqui essa experiência",
+   "words": [
+    {
+     "word": "a",
+     "start": 12.97,
+     "end": 13.09
+    },
+    {
+     "word": "tá",
+     "start": 13.09,
+     "end": 13.17
+    },
+    {
+     "word": "vivendo",
+     "start": 13.17,
+     "end": 13.35
+    },
+    {
+     "word": "aqui",
+     "start": 13.35,
+     "end": 13.45
+    },
+    {
+     "word": "essa",
+     "start": 13.45,
+     "end": 13.53
+    },
+    {
+     "word": "experiência",
+     "start": 13.53,
+     "end": 13.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.77,
+   "end": 14.91,
+   "text": "aqui, curtir a vera",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 13.77,
+     "end": 13.99
+    },
+    {
+     "word": "curtir",
+     "start": 14.05,
+     "end": 14.49
+    },
+    {
+     "word": "a",
+     "start": 14.49,
+     "end": 14.75
+    },
+    {
+     "word": "vera",
+     "start": 14.75,
+     "end": 14.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.95,
+   "end": 15.77,
+   "text": "E a gente vai",
+   "words": [
+    {
+     "word": "E",
+     "start": 14.95,
+     "end": 15.47
+    },
+    {
+     "word": "a",
+     "start": 15.47,
+     "end": 15.65
+    },
+    {
+     "word": "gente",
+     "start": 15.65,
+     "end": 15.71
+    },
+    {
+     "word": "vai",
+     "start": 15.71,
+     "end": 15.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.81,
+   "end": 16.71,
+   "text": "descansar hoje cedo",
+   "words": [
+    {
+     "word": "descansar",
+     "start": 15.81,
+     "end": 16.17
+    },
+    {
+     "word": "hoje",
+     "start": 16.17,
+     "end": 16.37
+    },
+    {
+     "word": "cedo",
+     "start": 16.37,
+     "end": 16.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.75,
+   "end": 17.77,
+   "text": "cara A gente tá indo embora 2",
+   "words": [
+    {
+     "word": "cara",
+     "start": 16.75,
+     "end": 16.89
+    },
+    {
+     "word": "A",
+     "start": 16.89,
+     "end": 17.21
+    },
+    {
+     "word": "gente",
+     "start": 17.21,
+     "end": 17.27
+    },
+    {
+     "word": "tá",
+     "start": 17.27,
+     "end": 17.35
+    },
+    {
+     "word": "indo",
+     "start": 17.35,
+     "end": 17.43
+    },
+    {
+     "word": "embora",
+     "start": 17.43,
+     "end": 17.63
+    },
+    {
+     "word": "2",
+     "start": 17.63,
+     "end": 17.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.81,
+   "end": 18.71,
+   "text": "da manhã, tá indo 8 e meia",
+   "words": [
+    {
+     "word": "da",
+     "start": 17.81,
+     "end": 17.89
+    },
+    {
+     "word": "manhã,",
+     "start": 17.89,
+     "end": 18.19
+    },
+    {
+     "word": "tá",
+     "start": 18.29,
+     "end": 18.35
+    },
+    {
+     "word": "indo",
+     "start": 18.35,
+     "end": 18.41
+    },
+    {
+     "word": "8",
+     "start": 18.41,
+     "end": 18.57
+    },
+    {
+     "word": "e",
+     "start": 18.57,
+     "end": 18.63
+    },
+    {
+     "word": "meia",
+     "start": 18.63,
+     "end": 18.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.75,
+   "end": 19.72,
+   "text": "da noite Da",
+   "words": [
+    {
+     "word": "da",
+     "start": 18.75,
+     "end": 18.81
+    },
+    {
+     "word": "noite",
+     "start": 18.81,
+     "end": 19.03
+    },
+    {
+     "word": "Da",
+     "start": 19.03,
+     "end": 19.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.58,
+   "end": 21.11,
+   "text": "11 da noite, vai",
+   "words": [
+    {
+     "word": "11",
+     "start": 20.58,
+     "end": 20.78
+    },
+    {
+     "word": "da",
+     "start": 20.78,
+     "end": 20.86
+    },
+    {
+     "word": "noite,",
+     "start": 20.86,
+     "end": 20.98
+    },
+    {
+     "word": "vai",
+     "start": 21.06,
+     "end": 21.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.1,
+   "end": 21.7,
+   "text": "dormir",
+   "words": [
+    {
+     "word": "dormir",
+     "start": 21.1,
+     "end": 21.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.99,
+   "end": 22.95,
+   "text": "acorda 6 da manhã",
+   "words": [
+    {
+     "word": "acorda",
+     "start": 21.99,
+     "end": 22.33
+    },
+    {
+     "word": "6",
+     "start": 22.33,
+     "end": 22.55
+    },
+    {
+     "word": "da",
+     "start": 22.55,
+     "end": 22.67
+    },
+    {
+     "word": "manhã",
+     "start": 22.67,
+     "end": 22.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.99,
+   "end": 23.83,
+   "text": "pô, 5 da manhã",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 22.99,
+     "end": 23.09
+    },
+    {
+     "word": "5",
+     "start": 23.11,
+     "end": 23.23
+    },
+    {
+     "word": "da",
+     "start": 23.23,
+     "end": 23.35
+    },
+    {
+     "word": "manhã",
+     "start": 23.35,
+     "end": 23.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.87,
+   "end": 24.66,
+   "text": "Ou da 10 da noite, vai",
+   "words": [
+    {
+     "word": "Ou",
+     "start": 23.87,
+     "end": 24.09
+    },
+    {
+     "word": "da",
+     "start": 24.09,
+     "end": 24.17
+    },
+    {
+     "word": "10",
+     "start": 24.17,
+     "end": 24.33
+    },
+    {
+     "word": "da",
+     "start": 24.33,
+     "end": 24.38
+    },
+    {
+     "word": "noite,",
+     "start": 24.38,
+     "end": 24.53
+    },
+    {
+     "word": "vai",
+     "start": 24.61,
+     "end": 24.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.65,
+   "end": 25.25,
+   "text": "dormir",
+   "words": [
+    {
+     "word": "dormir",
+     "start": 24.65,
+     "end": 25.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.57,
+   "end": 26.22,
+   "text": "de boa",
+   "words": [
+    {
+     "word": "de",
+     "start": 25.57,
+     "end": 25.79
+    },
+    {
+     "word": "boa",
+     "start": 25.79,
+     "end": 26.22
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
