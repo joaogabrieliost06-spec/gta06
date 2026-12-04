@@ -1,0 +1,1660 @@
+{
+ "segments": [
+  {
+   "start": 1.39,
+   "end": 2.69,
+   "text": "Chegando nesse horário aqui é só",
+   "words": [
+    {
+     "word": "Chegando",
+     "start": 1.39,
+     "end": 1.59
+    },
+    {
+     "word": "nesse",
+     "start": 1.59,
+     "end": 1.71
+    },
+    {
+     "word": "horário",
+     "start": 1.71,
+     "end": 1.97
+    },
+    {
+     "word": "aqui",
+     "start": 1.97,
+     "end": 2.15
+    },
+    {
+     "word": "é",
+     "start": 2.15,
+     "end": 2.25
+    },
+    {
+     "word": "só",
+     "start": 2.25,
+     "end": 2.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.73,
+   "end": 3.66,
+   "text": "né? Mas, mano, eu",
+   "words": [
+    {
+     "word": "né?",
+     "start": 2.73,
+     "end": 2.91
+    },
+    {
+     "word": "Mas,",
+     "start": 3.15,
+     "end": 3.37
+    },
+    {
+     "word": "mano,",
+     "start": 3.43,
+     "end": 3.53
+    },
+    {
+     "word": "eu",
+     "start": 3.61,
+     "end": 3.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.69,
+   "end": 4.33,
+   "text": "tô feliz porque",
+   "words": [
+    {
+     "word": "tô",
+     "start": 3.69,
+     "end": 3.75
+    },
+    {
+     "word": "feliz",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "word": "porque",
+     "start": 4.09,
+     "end": 4.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.37,
+   "end": 5.17,
+   "text": "o feedback, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 4.37,
+     "end": 4.53
+    },
+    {
+     "word": "feedback,",
+     "start": 4.53,
+     "end": 4.91
+    },
+    {
+     "word": "mano",
+     "start": 5.07,
+     "end": 5.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.21,
+   "end": 5.91,
+   "text": "vocês estão apoiando",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 5.21,
+     "end": 5.41
+    },
+    {
+     "word": "estão",
+     "start": 5.41,
+     "end": 5.57
+    },
+    {
+     "word": "apoiando",
+     "start": 5.57,
+     "end": 5.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.95,
+   "end": 6.59,
+   "text": "a live aqui",
+   "words": [
+    {
+     "word": "a",
+     "start": 5.95,
+     "end": 6.29
+    },
+    {
+     "word": "live",
+     "start": 6.29,
+     "end": 6.47
+    },
+    {
+     "word": "aqui",
+     "start": 6.47,
+     "end": 6.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.63,
+   "end": 7.23,
+   "text": "no Japão, mano",
+   "words": [
+    {
+     "word": "no",
+     "start": 6.63,
+     "end": 6.73
+    },
+    {
+     "word": "Japão,",
+     "start": 6.73,
+     "end": 7.07
+    },
+    {
+     "word": "mano",
+     "start": 7.15,
+     "end": 7.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.27,
+   "end": 8.03,
+   "text": "E isso que é top pra gente",
+   "words": [
+    {
+     "word": "E",
+     "start": 7.27,
+     "end": 7.39
+    },
+    {
+     "word": "isso",
+     "start": 7.39,
+     "end": 7.49
+    },
+    {
+     "word": "que",
+     "start": 7.49,
+     "end": 7.57
+    },
+    {
+     "word": "é",
+     "start": 7.57,
+     "end": 7.65
+    },
+    {
+     "word": "top",
+     "start": 7.65,
+     "end": 7.81
+    },
+    {
+     "word": "pra",
+     "start": 7.81,
+     "end": 7.95
+    },
+    {
+     "word": "gente",
+     "start": 7.95,
+     "end": 8.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.07,
+   "end": 8.53,
+   "text": "continuar fazendo",
+   "words": [
+    {
+     "word": "continuar",
+     "start": 8.07,
+     "end": 8.33
+    },
+    {
+     "word": "fazendo",
+     "start": 8.33,
+     "end": 8.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.57,
+   "end": 9.6,
+   "text": "IRL, tá ligado?",
+   "words": [
+    {
+     "word": "IRL,",
+     "start": 8.57,
+     "end": 8.95
+    },
+    {
+     "word": "tá",
+     "start": 9.05,
+     "end": 9.1
+    },
+    {
+     "word": "ligado?",
+     "start": 9.1,
+     "end": 9.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.84,
+   "end": 10.84,
+   "text": "É a galera chegar",
+   "words": [
+    {
+     "word": "É",
+     "start": 9.84,
+     "end": 10.1
+    },
+    {
+     "word": "a",
+     "start": 10.1,
+     "end": 10.18
+    },
+    {
+     "word": "galera",
+     "start": 10.18,
+     "end": 10.36
+    },
+    {
+     "word": "chegar",
+     "start": 10.36,
+     "end": 10.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.88,
+   "end": 11.52,
+   "text": "mano, ficou muito",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 10.88,
+     "end": 10.96
+    },
+    {
+     "word": "ficou",
+     "start": 11.1,
+     "end": 11.32
+    },
+    {
+     "word": "muito",
+     "start": 11.32,
+     "end": 11.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.56,
+   "end": 12.04,
+   "text": "tempo com mais",
+   "words": [
+    {
+     "word": "tempo",
+     "start": 11.56,
+     "end": 11.8
+    },
+    {
+     "word": "com",
+     "start": 11.8,
+     "end": 11.92
+    },
+    {
+     "word": "mais",
+     "start": 11.92,
+     "end": 12.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.08,
+   "end": 12.64,
+   "text": "de 10 mil pessoas",
+   "words": [
+    {
+     "word": "de",
+     "start": 12.08,
+     "end": 12.18
+    },
+    {
+     "word": "10",
+     "start": 12.18,
+     "end": 12.3
+    },
+    {
+     "word": "mil",
+     "start": 12.3,
+     "end": 12.42
+    },
+    {
+     "word": "pessoas",
+     "start": 12.42,
+     "end": 12.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.68,
+   "end": 13.41,
+   "text": "na live",
+   "words": [
+    {
+     "word": "na",
+     "start": 12.68,
+     "end": 12.84
+    },
+    {
+     "word": "live",
+     "start": 12.84,
+     "end": 13.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.5,
+   "end": 14.26,
+   "text": "Isso são números",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 13.5,
+     "end": 13.78
+    },
+    {
+     "word": "são",
+     "start": 13.78,
+     "end": 14.02
+    },
+    {
+     "word": "números",
+     "start": 14.02,
+     "end": 14.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.3,
+   "end": 15.29,
+   "text": "absurdos",
+   "words": [
+    {
+     "word": "absurdos",
+     "start": 14.3,
+     "end": 15.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.69,
+   "end": 16.29,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 15.69,
+     "end": 15.83
+    },
+    {
+     "word": "ligado?",
+     "start": 15.83,
+     "end": 16.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.33,
+   "end": 16.99,
+   "text": "E isso é muito",
+   "words": [
+    {
+     "word": "E",
+     "start": 16.33,
+     "end": 16.65
+    },
+    {
+     "word": "isso",
+     "start": 16.65,
+     "end": 16.75
+    },
+    {
+     "word": "é",
+     "start": 16.75,
+     "end": 16.83
+    },
+    {
+     "word": "muito",
+     "start": 16.83,
+     "end": 16.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.03,
+   "end": 17.91,
+   "text": "bom, mano. A gente vai fazendo",
+   "words": [
+    {
+     "word": "bom,",
+     "start": 17.03,
+     "end": 17.23
+    },
+    {
+     "word": "mano.",
+     "start": 17.29,
+     "end": 17.37
+    },
+    {
+     "word": "A",
+     "start": 17.45,
+     "end": 17.5
+    },
+    {
+     "word": "gente",
+     "start": 17.5,
+     "end": 17.57
+    },
+    {
+     "word": "vai",
+     "start": 17.57,
+     "end": 17.69
+    },
+    {
+     "word": "fazendo",
+     "start": 17.69,
+     "end": 17.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.95,
+   "end": 18.61,
+   "text": "conteúdo, vai",
+   "words": [
+    {
+     "word": "conteúdo,",
+     "start": 17.95,
+     "end": 18.33
+    },
+    {
+     "word": "vai",
+     "start": 18.55,
+     "end": 18.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.65,
+   "end": 19.76,
+   "text": "andando, vai explorando",
+   "words": [
+    {
+     "word": "andando,",
+     "start": 18.65,
+     "end": 18.91
+    },
+    {
+     "word": "vai",
+     "start": 18.97,
+     "end": 19.03
+    },
+    {
+     "word": "explorando",
+     "start": 19.03,
+     "end": 19.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.91,
+   "end": 20.93,
+   "text": "Aí amanhã eu quero fazer o bagulho",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 19.91,
+     "end": 20.05
+    },
+    {
+     "word": "amanhã",
+     "start": 20.05,
+     "end": 20.35
+    },
+    {
+     "word": "eu",
+     "start": 20.35,
+     "end": 20.47
+    },
+    {
+     "word": "quero",
+     "start": 20.47,
+     "end": 20.55
+    },
+    {
+     "word": "fazer",
+     "start": 20.55,
+     "end": 20.73
+    },
+    {
+     "word": "o",
+     "start": 20.73,
+     "end": 20.81
+    },
+    {
+     "word": "bagulho",
+     "start": 20.81,
+     "end": 20.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.97,
+   "end": 22.57,
+   "text": "do sumô e quero",
+   "words": [
+    {
+     "word": "do",
+     "start": 20.97,
+     "end": 21.13
+    },
+    {
+     "word": "sumô",
+     "start": 21.13,
+     "end": 21.53
+    },
+    {
+     "word": "e",
+     "start": 21.53,
+     "end": 22.03
+    },
+    {
+     "word": "quero",
+     "start": 22.37,
+     "end": 22.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.61,
+   "end": 23.29,
+   "text": "fazer o bagulho",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 22.61,
+     "end": 22.91
+    },
+    {
+     "word": "o",
+     "start": 22.91,
+     "end": 23.03
+    },
+    {
+     "word": "bagulho",
+     "start": 23.03,
+     "end": 23.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.33,
+   "end": 24.46,
+   "text": "do",
+   "words": [
+    {
+     "word": "do",
+     "start": 23.33,
+     "end": 24.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.36,
+   "end": 25.96,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 25.36,
+     "end": 25.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.48,
+   "end": 27.74,
+   "text": "planejar uma outra",
+   "words": [
+    {
+     "word": "planejar",
+     "start": 26.48,
+     "end": 27.56
+    },
+    {
+     "word": "uma",
+     "start": 27.56,
+     "end": 27.64
+    },
+    {
+     "word": "outra",
+     "start": 27.64,
+     "end": 27.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.78,
+   "end": 28.89,
+   "text": "coisa que vocês vão saber amanhã",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 27.78,
+     "end": 27.94
+    },
+    {
+     "word": "que",
+     "start": 27.94,
+     "end": 28.02
+    },
+    {
+     "word": "vocês",
+     "start": 28.02,
+     "end": 28.12
+    },
+    {
+     "word": "vão",
+     "start": 28.12,
+     "end": 28.18
+    },
+    {
+     "word": "saber",
+     "start": 28.18,
+     "end": 28.4
+    },
+    {
+     "word": "amanhã",
+     "start": 28.4,
+     "end": 28.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.67,
+   "end": 30.59,
+   "text": "Enfim, mano, eu",
+   "words": [
+    {
+     "word": "Enfim,",
+     "start": 29.67,
+     "end": 29.99
+    },
+    {
+     "word": "mano,",
+     "start": 30.21,
+     "end": 30.33
+    },
+    {
+     "word": "eu",
+     "start": 30.47,
+     "end": 30.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.63,
+   "end": 31.33,
+   "text": "gosto muito de fazer",
+   "words": [
+    {
+     "word": "gosto",
+     "start": 30.63,
+     "end": 30.93
+    },
+    {
+     "word": "muito",
+     "start": 30.93,
+     "end": 31.13
+    },
+    {
+     "word": "de",
+     "start": 31.13,
+     "end": 31.21
+    },
+    {
+     "word": "fazer",
+     "start": 31.21,
+     "end": 31.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.37,
+   "end": 31.87,
+   "text": "IRL assim",
+   "words": [
+    {
+     "word": "IRL",
+     "start": 31.37,
+     "end": 31.67
+    },
+    {
+     "word": "assim",
+     "start": 31.67,
+     "end": 31.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.91,
+   "end": 32.96,
+   "text": "Pra mim, IRL não",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 31.91,
+     "end": 32.35
+    },
+    {
+     "word": "mim,",
+     "start": 32.35,
+     "end": 32.49
+    },
+    {
+     "word": "IRL",
+     "start": 32.53,
+     "end": 32.85
+    },
+    {
+     "word": "não",
+     "start": 32.91,
+     "end": 32.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.99,
+   "end": 33.57,
+   "text": "é só você ficar",
+   "words": [
+    {
+     "word": "é",
+     "start": 32.99,
+     "end": 33.09
+    },
+    {
+     "word": "só",
+     "start": 33.09,
+     "end": 33.21
+    },
+    {
+     "word": "você",
+     "start": 33.21,
+     "end": 33.39
+    },
+    {
+     "word": "ficar",
+     "start": 33.39,
+     "end": 33.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.61,
+   "end": 34.87,
+   "text": "se exibindo, rebolando",
+   "words": [
+    {
+     "word": "se",
+     "start": 33.61,
+     "end": 33.767
+    },
+    {
+     "word": "exibindo,",
+     "start": 33.767,
+     "end": 34.29
+    },
+    {
+     "word": "rebolando",
+     "start": 34.29,
+     "end": 34.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.91,
+   "end": 35.37,
+   "text": "no meio da rua",
+   "words": [
+    {
+     "word": "no",
+     "start": 34.91,
+     "end": 34.99
+    },
+    {
+     "word": "meio",
+     "start": 34.99,
+     "end": 35.07
+    },
+    {
+     "word": "da",
+     "start": 35.07,
+     "end": 35.21
+    },
+    {
+     "word": "rua",
+     "start": 35.21,
+     "end": 35.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.41,
+   "end": 36.39,
+   "text": "Acontecendo pra mim",
+   "words": [
+    {
+     "word": "Acontecendo",
+     "start": 35.41,
+     "end": 36.13
+    },
+    {
+     "word": "pra",
+     "start": 36.13,
+     "end": 36.25
+    },
+    {
+     "word": "mim",
+     "start": 36.25,
+     "end": 36.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.43,
+   "end": 37.69,
+   "text": "mano, Japão Você",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 36.43,
+     "end": 36.81
+    },
+    {
+     "word": "Japão",
+     "start": 36.89,
+     "end": 37.35
+    },
+    {
+     "word": "Você",
+     "start": 37.35,
+     "end": 37.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.73,
+   "end": 38.97,
+   "text": "olhar, visitar, ver",
+   "words": [
+    {
+     "word": "olhar,",
+     "start": 37.73,
+     "end": 38.09
+    },
+    {
+     "word": "visitar,",
+     "start": 38.21,
+     "end": 38.77
+    },
+    {
+     "word": "ver",
+     "start": 38.83,
+     "end": 38.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.01,
+   "end": 40.06,
+   "text": "preço, andar",
+   "words": [
+    {
+     "word": "preço,",
+     "start": 39.01,
+     "end": 39.41
+    },
+    {
+     "word": "andar",
+     "start": 39.51,
+     "end": 40.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.57,
+   "end": 41.25,
+   "text": "Conhecer, resenhar",
+   "words": [
+    {
+     "word": "Conhecer,",
+     "start": 40.57,
+     "end": 40.93
+    },
+    {
+     "word": "resenhar",
+     "start": 40.93,
+     "end": 41.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.29,
+   "end": 42.15,
+   "text": "Trocar ideia",
+   "words": [
+    {
+     "word": "Trocar",
+     "start": 41.29,
+     "end": 41.97
+    },
+    {
+     "word": "ideia",
+     "start": 41.97,
+     "end": 42.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.19,
+   "end": 43.23,
+   "text": "com alguém, se for possível",
+   "words": [
+    {
+     "word": "com",
+     "start": 42.19,
+     "end": 42.37
+    },
+    {
+     "word": "alguém,",
+     "start": 42.37,
+     "end": 42.57
+    },
+    {
+     "word": "se",
+     "start": 42.59,
+     "end": 42.71
+    },
+    {
+     "word": "for",
+     "start": 42.71,
+     "end": 42.81
+    },
+    {
+     "word": "possível",
+     "start": 42.81,
+     "end": 43.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.27,
+   "end": 44.03,
+   "text": "Minha primeira",
+   "words": [
+    {
+     "word": "Minha",
+     "start": 43.27,
+     "end": 43.81
+    },
+    {
+     "word": "primeira",
+     "start": 43.81,
+     "end": 44.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.07,
+   "end": 44.89,
+   "text": "experiência de hoje",
+   "words": [
+    {
+     "word": "experiência",
+     "start": 44.07,
+     "end": 44.51
+    },
+    {
+     "word": "de",
+     "start": 44.51,
+     "end": 44.71
+    },
+    {
+     "word": "hoje",
+     "start": 44.71,
+     "end": 44.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.93,
+   "end": 46.53,
+   "text": "aqui no Japão Cada",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 44.93,
+     "end": 45.13
+    },
+    {
+     "word": "no",
+     "start": 45.13,
+     "end": 45.37
+    },
+    {
+     "word": "Japão",
+     "start": 45.37,
+     "end": 46.37
+    },
+    {
+     "word": "Cada",
+     "start": 46.37,
+     "end": 46.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.57,
+   "end": 47.11,
+   "text": "um tem um jeitinho",
+   "words": [
+    {
+     "word": "um",
+     "start": 46.57,
+     "end": 46.69
+    },
+    {
+     "word": "tem",
+     "start": 46.69,
+     "end": 46.81
+    },
+    {
+     "word": "um",
+     "start": 46.81,
+     "end": 46.87
+    },
+    {
+     "word": "jeitinho",
+     "start": 46.87,
+     "end": 47.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.15,
+   "end": 47.63,
+   "text": "de fazer, tá",
+   "words": [
+    {
+     "word": "de",
+     "start": 47.15,
+     "end": 47.23
+    },
+    {
+     "word": "fazer,",
+     "start": 47.23,
+     "end": 47.47
+    },
+    {
+     "word": "tá",
+     "start": 47.57,
+     "end": 47.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.67,
+   "end": 48.91,
+   "text": "rapaziada Eu gosto de fazer assim",
+   "words": [
+    {
+     "word": "rapaziada",
+     "start": 47.67,
+     "end": 48.05
+    },
+    {
+     "word": "Eu",
+     "start": 48.05,
+     "end": 48.27
+    },
+    {
+     "word": "gosto",
+     "start": 48.27,
+     "end": 48.49
+    },
+    {
+     "word": "de",
+     "start": 48.49,
+     "end": 48.57
+    },
+    {
+     "word": "fazer",
+     "start": 48.57,
+     "end": 48.69
+    },
+    {
+     "word": "assim",
+     "start": 48.69,
+     "end": 48.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.95,
+   "end": 49.79,
+   "text": "meu público me apoia",
+   "words": [
+    {
+     "word": "meu",
+     "start": 48.95,
+     "end": 49.07
+    },
+    {
+     "word": "público",
+     "start": 49.07,
+     "end": 49.39
+    },
+    {
+     "word": "me",
+     "start": 49.39,
+     "end": 49.57
+    },
+    {
+     "word": "apoia",
+     "start": 49.57,
+     "end": 49.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.83,
+   "end": 50.35,
+   "text": "com isso Sempre me",
+   "words": [
+    {
+     "word": "com",
+     "start": 49.83,
+     "end": 49.97
+    },
+    {
+     "word": "isso",
+     "start": 49.97,
+     "end": 50.07
+    },
+    {
+     "word": "Sempre",
+     "start": 50.07,
+     "end": 50.25
+    },
+    {
+     "word": "me",
+     "start": 50.25,
+     "end": 50.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.39,
+   "end": 51.02,
+   "text": "apoiou",
+   "words": [
+    {
+     "word": "apoiou",
+     "start": 50.39,
+     "end": 51.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.43,
+   "end": 52.89,
+   "text": "Feedback aqui",
+   "words": [
+    {
+     "word": "Feedback",
+     "start": 52.43,
+     "end": 52.79
+    },
+    {
+     "word": "aqui",
+     "start": 52.79,
+     "end": 52.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.93,
+   "end": 53.49,
+   "text": "pra mim, Japão",
+   "words": [
+    {
+     "word": "pra",
+     "start": 52.93,
+     "end": 53.07
+    },
+    {
+     "word": "mim,",
+     "start": 53.07,
+     "end": 53.17
+    },
+    {
+     "word": "Japão",
+     "start": 53.27,
+     "end": 53.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.53,
+   "end": 54.13,
+   "text": "maravilhosamente",
+   "words": [
+    {
+     "word": "maravilhosamente",
+     "start": 53.53,
+     "end": 54.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.17,
+   "end": 55.11,
+   "text": "incrível As pessoas",
+   "words": [
+    {
+     "word": "incrível",
+     "start": 54.17,
+     "end": 54.63
+    },
+    {
+     "word": "As",
+     "start": 54.63,
+     "end": 54.89
+    },
+    {
+     "word": "pessoas",
+     "start": 54.89,
+     "end": 55.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.15,
+   "end": 56.01,
+   "text": "são receptivas",
+   "words": [
+    {
+     "word": "são",
+     "start": 55.15,
+     "end": 55.33
+    },
+    {
+     "word": "receptivas",
+     "start": 55.33,
+     "end": 56.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.05,
+   "end": 56.89,
+   "text": "Mas ao mesmo tempo",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 56.05,
+     "end": 56.53
+    },
+    {
+     "word": "ao",
+     "start": 56.53,
+     "end": 56.61
+    },
+    {
+     "word": "mesmo",
+     "start": 56.61,
+     "end": 56.73
+    },
+    {
+     "word": "tempo",
+     "start": 56.73,
+     "end": 56.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.93,
+   "end": 58.01,
+   "text": "elas são reservadas",
+   "words": [
+    {
+     "word": "elas",
+     "start": 56.93,
+     "end": 57.13
+    },
+    {
+     "word": "são",
+     "start": 57.13,
+     "end": 57.29
+    },
+    {
+     "word": "reservadas",
+     "start": 57.29,
+     "end": 58.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.05,
+   "end": 59.06,
+   "text": "Então aqui não",
+   "words": [
+    {
+     "word": "Então",
+     "start": 58.05,
+     "end": 58.71
+    },
+    {
+     "word": "aqui",
+     "start": 58.76,
+     "end": 58.96
+    },
+    {
+     "word": "não",
+     "start": 58.96,
+     "end": 59.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.1,
+   "end": 60.26,
+   "text": "é um lugar que às vezes a gente consegue",
+   "words": [
+    {
+     "word": "é",
+     "start": 59.1,
+     "end": 59.2
+    },
+    {
+     "word": "um",
+     "start": 59.2,
+     "end": 59.26
+    },
+    {
+     "word": "lugar",
+     "start": 59.26,
+     "end": 59.5
+    },
+    {
+     "word": "que",
+     "start": 59.5,
+     "end": 59.66
+    },
+    {
+     "word": "às",
+     "start": 59.66,
+     "end": 59.78
+    },
+    {
+     "word": "vezes",
+     "start": 59.78,
+     "end": 59.86
+    },
+    {
+     "word": "a",
+     "start": 59.86,
+     "end": 59.96
+    },
+    {
+     "word": "gente",
+     "start": 59.96,
+     "end": 60.02
+    },
+    {
+     "word": "consegue",
+     "start": 60.02,
+     "end": 60.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.3,
+   "end": 60.86,
+   "text": "Botar a câmera",
+   "words": [
+    {
+     "word": "Botar",
+     "start": 60.3,
+     "end": 60.56
+    },
+    {
+     "word": "a",
+     "start": 60.56,
+     "end": 60.7
+    },
+    {
+     "word": "câmera",
+     "start": 60.7,
+     "end": 60.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.9,
+   "end": 61.56,
+   "text": "na frente de alguém",
+   "words": [
+    {
+     "word": "na",
+     "start": 60.9,
+     "end": 61.04
+    },
+    {
+     "word": "frente",
+     "start": 61.04,
+     "end": 61.22
+    },
+    {
+     "word": "de",
+     "start": 61.22,
+     "end": 61.36
+    },
+    {
+     "word": "alguém",
+     "start": 61.36,
+     "end": 61.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.6,
+   "end": 62.88,
+   "text": "e fazer",
+   "words": [
+    {
+     "word": "e",
+     "start": 61.6,
+     "end": 62.72
+    },
+    {
+     "word": "fazer",
+     "start": 62.78,
+     "end": 62.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.92,
+   "end": 63.86,
+   "text": "uma parada Por exemplo, a única",
+   "words": [
+    {
+     "word": "uma",
+     "start": 62.92,
+     "end": 63.04
+    },
+    {
+     "word": "parada",
+     "start": 63.04,
+     "end": 63.32
+    },
+    {
+     "word": "Por",
+     "start": 63.32,
+     "end": 63.46
+    },
+    {
+     "word": "exemplo,",
+     "start": 63.46,
+     "end": 63.64
+    },
+    {
+     "word": "a",
+     "start": 63.68,
+     "end": 63.78
+    },
+    {
+     "word": "única",
+     "start": 63.78,
+     "end": 63.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.9,
+   "end": 64.45,
+   "text": "pessoa que a gente",
+   "words": [
+    {
+     "word": "pessoa",
+     "start": 63.9,
+     "end": 64.2
+    },
+    {
+     "word": "que",
+     "start": 64.2,
+     "end": 64.32
+    },
+    {
+     "word": "a",
+     "start": 64.32,
+     "end": 64.4
+    },
+    {
+     "word": "gente",
+     "start": 64.4,
+     "end": 64.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.46,
+   "end": 65.06,
+   "text": "foi",
+   "words": [
+    {
+     "word": "foi",
+     "start": 64.46,
+     "end": 65.06
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
