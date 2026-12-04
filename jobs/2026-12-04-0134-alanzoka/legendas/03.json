@@ -1,0 +1,1129 @@
+{
+ "segments": [
+  {
+   "start": 2.79,
+   "end": 4.26,
+   "text": "Boa, Falco, boa",
+   "words": [
+    {
+     "word": "Boa,",
+     "start": 2.79,
+     "end": 3.17
+    },
+    {
+     "word": "Falco,",
+     "start": 3.21,
+     "end": 3.49
+    },
+    {
+     "word": "boa",
+     "start": 3.53,
+     "end": 4.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.83,
+   "end": 6.36,
+   "text": "boa, me banca mais",
+   "words": [
+    {
+     "word": "boa,",
+     "start": 4.83,
+     "end": 4.93
+    },
+    {
+     "word": "me",
+     "start": 5.33,
+     "end": 5.45
+    },
+    {
+     "word": "banca",
+     "start": 5.45,
+     "end": 5.73
+    },
+    {
+     "word": "mais",
+     "start": 5.73,
+     "end": 6.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.69,
+   "end": 8.22,
+   "text": "sai da bola, cara",
+   "words": [
+    {
+     "word": "sai",
+     "start": 6.69,
+     "end": 7.09
+    },
+    {
+     "word": "da",
+     "start": 7.09,
+     "end": 7.25
+    },
+    {
+     "word": "bola,",
+     "start": 7.25,
+     "end": 7.59
+    },
+    {
+     "word": "cara",
+     "start": 7.77,
+     "end": 8.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.82,
+   "end": 9.54,
+   "text": "você sabe que o Rocket League",
+   "words": [
+    {
+     "word": "você",
+     "start": 8.82,
+     "end": 8.92
+    },
+    {
+     "word": "sabe",
+     "start": 8.92,
+     "end": 9.06
+    },
+    {
+     "word": "que",
+     "start": 9.06,
+     "end": 9.18
+    },
+    {
+     "word": "o",
+     "start": 9.18,
+     "end": 9.23
+    },
+    {
+     "word": "Rocket",
+     "start": 9.23,
+     "end": 9.42
+    },
+    {
+     "word": "League",
+     "start": 9.42,
+     "end": 9.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.58,
+   "end": 10.54,
+   "text": "um vai na bola",
+   "words": [
+    {
+     "word": "um",
+     "start": 9.58,
+     "end": 9.78
+    },
+    {
+     "word": "vai",
+     "start": 9.78,
+     "end": 9.92
+    },
+    {
+     "word": "na",
+     "start": 9.92,
+     "end": 10.04
+    },
+    {
+     "word": "bola",
+     "start": 10.04,
+     "end": 10.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.58,
+   "end": 11.16,
+   "text": "o outro faz",
+   "words": [
+    {
+     "word": "o",
+     "start": 10.58,
+     "end": 10.7
+    },
+    {
+     "word": "outro",
+     "start": 10.7,
+     "end": 10.92
+    },
+    {
+     "word": "faz",
+     "start": 10.92,
+     "end": 11.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.2,
+   "end": 12.19,
+   "text": "a rotação",
+   "words": [
+    {
+     "word": "a",
+     "start": 11.2,
+     "end": 11.3
+    },
+    {
+     "word": "rotação",
+     "start": 11.3,
+     "end": 12.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.42,
+   "end": 13.98,
+   "text": "eu ia na bola",
+   "words": [
+    {
+     "word": "eu",
+     "start": 12.42,
+     "end": 13.16
+    },
+    {
+     "word": "ia",
+     "start": 13.16,
+     "end": 13.32
+    },
+    {
+     "word": "na",
+     "start": 13.32,
+     "end": 13.46
+    },
+    {
+     "word": "bola",
+     "start": 13.46,
+     "end": 13.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.02,
+   "end": 14.48,
+   "text": "mano, você não",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 14.02,
+     "end": 14.18
+    },
+    {
+     "word": "você",
+     "start": 14.3,
+     "end": 14.38
+    },
+    {
+     "word": "não",
+     "start": 14.38,
+     "end": 14.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.52,
+   "end": 15.78,
+   "text": "tinha boost, cara",
+   "words": [
+    {
+     "word": "tinha",
+     "start": 14.52,
+     "end": 14.68
+    },
+    {
+     "word": "boost,",
+     "start": 14.68,
+     "end": 15.12
+    },
+    {
+     "word": "cara",
+     "start": 15.44,
+     "end": 15.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.82,
+   "end": 16.64,
+   "text": "normal, faz normal",
+   "words": [
+    {
+     "word": "normal,",
+     "start": 15.82,
+     "end": 16.04
+    },
+    {
+     "word": "faz",
+     "start": 16.14,
+     "end": 16.24
+    },
+    {
+     "word": "normal",
+     "start": 16.24,
+     "end": 16.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.68,
+   "end": 17.38,
+   "text": "tô com mil pontos",
+   "words": [
+    {
+     "word": "tô",
+     "start": 16.68,
+     "end": 16.8
+    },
+    {
+     "word": "com",
+     "start": 16.8,
+     "end": 16.92
+    },
+    {
+     "word": "mil",
+     "start": 16.92,
+     "end": 17.04
+    },
+    {
+     "word": "pontos",
+     "start": 17.04,
+     "end": 17.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.42,
+   "end": 18.38,
+   "text": "né, ele vai fazer",
+   "words": [
+    {
+     "word": "né,",
+     "start": 17.42,
+     "end": 17.56
+    },
+    {
+     "word": "ele",
+     "start": 17.96,
+     "end": 18.06
+    },
+    {
+     "word": "vai",
+     "start": 18.06,
+     "end": 18.18
+    },
+    {
+     "word": "fazer",
+     "start": 18.18,
+     "end": 18.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.42,
+   "end": 19.25,
+   "text": "direitinho",
+   "words": [
+    {
+     "word": "direitinho",
+     "start": 18.42,
+     "end": 19.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.39,
+   "end": 21.16,
+   "text": "tomando",
+   "words": [
+    {
+     "word": "tomando",
+     "start": 20.39,
+     "end": 21.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.89,
+   "end": 32.69,
+   "text": "sabe que a gente vai tomar esse",
+   "words": [
+    {
+     "word": "sabe",
+     "start": 31.89,
+     "end": 31.99
+    },
+    {
+     "word": "que",
+     "start": 31.99,
+     "end": 32.11
+    },
+    {
+     "word": "a",
+     "start": 32.11,
+     "end": 32.19
+    },
+    {
+     "word": "gente",
+     "start": 32.19,
+     "end": 32.24
+    },
+    {
+     "word": "vai",
+     "start": 32.24,
+     "end": 32.29
+    },
+    {
+     "word": "tomar",
+     "start": 32.29,
+     "end": 32.51
+    },
+    {
+     "word": "esse",
+     "start": 32.51,
+     "end": 32.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.73,
+   "end": 33.71,
+   "text": "gol, tipo, não vai",
+   "words": [
+    {
+     "word": "gol,",
+     "start": 32.73,
+     "end": 32.89
+    },
+    {
+     "word": "tipo,",
+     "start": 32.99,
+     "end": 33.05
+    },
+    {
+     "word": "não",
+     "start": 33.27,
+     "end": 33.39
+    },
+    {
+     "word": "vai",
+     "start": 33.39,
+     "end": 33.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.75,
+   "end": 34.89,
+   "text": "não vai, não vai",
+   "words": [
+    {
+     "word": "não",
+     "start": 33.75,
+     "end": 34.25
+    },
+    {
+     "word": "vai,",
+     "start": 34.25,
+     "end": 34.53
+    },
+    {
+     "word": "não",
+     "start": 34.61,
+     "end": 34.67
+    },
+    {
+     "word": "vai",
+     "start": 34.67,
+     "end": 34.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.93,
+   "end": 35.63,
+   "text": "vai, só você não",
+   "words": [
+    {
+     "word": "vai,",
+     "start": 34.93,
+     "end": 35.13
+    },
+    {
+     "word": "só",
+     "start": 35.25,
+     "end": 35.39
+    },
+    {
+     "word": "você",
+     "start": 35.39,
+     "end": 35.57
+    },
+    {
+     "word": "não",
+     "start": 35.57,
+     "end": 35.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.67,
+   "end": 37.1,
+   "text": "ser horroroso, aí",
+   "words": [
+    {
+     "word": "ser",
+     "start": 35.67,
+     "end": 35.81
+    },
+    {
+     "word": "horroroso,",
+     "start": 35.81,
+     "end": 36.41
+    },
+    {
+     "word": "aí",
+     "start": 36.73,
+     "end": 37.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.38,
+   "end": 38.57,
+   "text": "faz o tempo no Firewall",
+   "words": [
+    {
+     "word": "faz",
+     "start": 37.38,
+     "end": 37.5
+    },
+    {
+     "word": "o",
+     "start": 37.5,
+     "end": 37.58
+    },
+    {
+     "word": "tempo",
+     "start": 37.58,
+     "end": 37.76
+    },
+    {
+     "word": "no",
+     "start": 37.76,
+     "end": 37.94
+    },
+    {
+     "word": "Firewall",
+     "start": 37.94,
+     "end": 38.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.85,
+   "end": 39.9,
+   "text": "Fiz aqui",
+   "words": [
+    {
+     "word": "Fiz",
+     "start": 38.85,
+     "end": 39.47
+    },
+    {
+     "word": "aqui",
+     "start": 39.47,
+     "end": 39.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.17,
+   "end": 40.77,
+   "text": "vou botar o cara",
+   "words": [
+    {
+     "word": "vou",
+     "start": 40.17,
+     "end": 40.37
+    },
+    {
+     "word": "botar",
+     "start": 40.37,
+     "end": 40.63
+    },
+    {
+     "word": "o",
+     "start": 40.63,
+     "end": 40.69
+    },
+    {
+     "word": "cara",
+     "start": 40.69,
+     "end": 40.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.81,
+   "end": 41.41,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 40.81,
+     "end": 41.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.56,
+   "end": 42.07,
+   "text": "meu Deus, a gente",
+   "words": [
+    {
+     "word": "meu",
+     "start": 41.56,
+     "end": 41.74
+    },
+    {
+     "word": "Deus,",
+     "start": 41.74,
+     "end": 41.86
+    },
+    {
+     "word": "a",
+     "start": 41.94,
+     "end": 42.02
+    },
+    {
+     "word": "gente",
+     "start": 42.02,
+     "end": 42.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.1,
+   "end": 43.21,
+   "text": "mandou muito, velho",
+   "words": [
+    {
+     "word": "mandou",
+     "start": 42.1,
+     "end": 42.36
+    },
+    {
+     "word": "muito,",
+     "start": 42.36,
+     "end": 42.64
+    },
+    {
+     "word": "velho",
+     "start": 42.7,
+     "end": 43.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.08,
+   "end": 44.92,
+   "text": "relaxa, vou voltar",
+   "words": [
+    {
+     "word": "relaxa,",
+     "start": 44.08,
+     "end": 44.5
+    },
+    {
+     "word": "vou",
+     "start": 44.56,
+     "end": 44.64
+    },
+    {
+     "word": "voltar",
+     "start": 44.64,
+     "end": 44.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.96,
+   "end": 45.48,
+   "text": "tudo, vou voltar",
+   "words": [
+    {
+     "word": "tudo,",
+     "start": 44.96,
+     "end": 45.14
+    },
+    {
+     "word": "vou",
+     "start": 45.28,
+     "end": 45.36
+    },
+    {
+     "word": "voltar",
+     "start": 45.36,
+     "end": 45.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.52,
+   "end": 47.03,
+   "text": "tudo, não, deu fake",
+   "words": [
+    {
+     "word": "tudo,",
+     "start": 45.52,
+     "end": 45.78
+    },
+    {
+     "word": "não,",
+     "start": 46.16,
+     "end": 46.22
+    },
+    {
+     "word": "deu",
+     "start": 46.3,
+     "end": 46.42
+    },
+    {
+     "word": "fake",
+     "start": 46.42,
+     "end": 47.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.4,
+   "end": 48.16,
+   "text": "Não vai botar",
+   "words": [
+    {
+     "word": "Não",
+     "start": 47.4,
+     "end": 47.72
+    },
+    {
+     "word": "vai",
+     "start": 47.72,
+     "end": 47.88
+    },
+    {
+     "word": "botar",
+     "start": 47.88,
+     "end": 48.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.2,
+   "end": 48.75,
+   "text": "no teu c**, não",
+   "words": [
+    {
+     "word": "no",
+     "start": 48.2,
+     "end": 48.28
+    },
+    {
+     "word": "teu",
+     "start": 48.28,
+     "end": 48.4
+    },
+    {
+     "word": "c**,",
+     "start": 48.4,
+     "end": 48.64
+    },
+    {
+     "word": "não",
+     "start": 48.7,
+     "end": 48.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.78,
+   "end": 49.49,
+   "text": "botou",
+   "words": [
+    {
+     "word": "botou",
+     "start": 48.78,
+     "end": 49.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.34,
+   "end": 53.65,
+   "text": "botou",
+   "words": [
+    {
+     "word": "botou",
+     "start": 50.34,
+     "end": 53.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.83,
+   "end": 59.54,
+   "text": "Cara, dava pra você",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 58.83,
+     "end": 59.15
+    },
+    {
+     "word": "dava",
+     "start": 59.31,
+     "end": 59.37
+    },
+    {
+     "word": "pra",
+     "start": 59.37,
+     "end": 59.49
+    },
+    {
+     "word": "você",
+     "start": 59.49,
+     "end": 59.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.53,
+   "end": 60.15,
+   "text": "ter pegado se você",
+   "words": [
+    {
+     "word": "ter",
+     "start": 59.53,
+     "end": 59.67
+    },
+    {
+     "word": "pegado",
+     "start": 59.67,
+     "end": 59.99
+    },
+    {
+     "word": "se",
+     "start": 59.99,
+     "end": 60.09
+    },
+    {
+     "word": "você",
+     "start": 60.09,
+     "end": 60.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.19,
+   "end": 60.95,
+   "text": "não fosse horroroso",
+   "words": [
+    {
+     "word": "não",
+     "start": 60.19,
+     "end": 60.21
+    },
+    {
+     "word": "fosse",
+     "start": 60.21,
+     "end": 60.43
+    },
+    {
+     "word": "horroroso",
+     "start": 60.43,
+     "end": 60.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.99,
+   "end": 62.06,
+   "text": "mano. Meu Deus, cara",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 60.99,
+     "end": 61.09
+    },
+    {
+     "word": "Meu",
+     "start": 61.25,
+     "end": 61.33
+    },
+    {
+     "word": "Deus,",
+     "start": 61.33,
+     "end": 61.49
+    },
+    {
+     "word": "cara",
+     "start": 61.69,
+     "end": 62.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.29,
+   "end": 63.31,
+   "text": "Você tá na casa dos 20 anos",
+   "words": [
+    {
+     "word": "Você",
+     "start": 62.29,
+     "end": 62.45
+    },
+    {
+     "word": "tá",
+     "start": 62.45,
+     "end": 62.5
+    },
+    {
+     "word": "na",
+     "start": 62.5,
+     "end": 62.59
+    },
+    {
+     "word": "casa",
+     "start": 62.59,
+     "end": 62.77
+    },
+    {
+     "word": "dos",
+     "start": 62.77,
+     "end": 62.93
+    },
+    {
+     "word": "20",
+     "start": 62.93,
+     "end": 63.19
+    },
+    {
+     "word": "anos",
+     "start": 63.19,
+     "end": 63.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.35,
+   "end": 64.44,
+   "text": "e tem esse reflexo?",
+   "words": [
+    {
+     "word": "e",
+     "start": 63.35,
+     "end": 63.43
+    },
+    {
+     "word": "tem",
+     "start": 63.43,
+     "end": 63.51
+    },
+    {
+     "word": "esse",
+     "start": 63.51,
+     "end": 63.65
+    },
+    {
+     "word": "reflexo?",
+     "start": 63.65,
+     "end": 64.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.24,
+   "end": 67.41,
+   "text": "Desculpa aí, 41",
+   "words": [
+    {
+     "word": "Desculpa",
+     "start": 66.24,
+     "end": 66.56
+    },
+    {
+     "word": "aí,",
+     "start": 66.56,
+     "end": 66.72
+    },
+    {
+     "word": "41",
+     "start": 66.84,
+     "end": 67.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.86,
+   "end": 75.52,
+   "text": "O cara me bampou",
+   "words": [
+    {
+     "word": "O",
+     "start": 74.86,
+     "end": 75.0
+    },
+    {
+     "word": "cara",
+     "start": 75.0,
+     "end": 75.05
+    },
+    {
+     "word": "me",
+     "start": 75.05,
+     "end": 75.16
+    },
+    {
+     "word": "bampou",
+     "start": 75.16,
+     "end": 75.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.56,
+   "end": 76.39,
+   "text": "tô zerado",
+   "words": [
+    {
+     "word": "tô",
+     "start": 75.56,
+     "end": 75.62
+    },
+    {
+     "word": "zerado",
+     "start": 75.62,
+     "end": 76.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.09,
+   "end": 77.77,
+   "text": "Fudeu, fudeu",
+   "words": [
+    {
+     "word": "Fudeu,",
+     "start": 77.09,
+     "end": 77.41
+    },
+    {
+     "word": "fudeu",
+     "start": 77.41,
+     "end": 77.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.81,
+   "end": 78.93,
+   "text": "Perdi toda a confiança que eu",
+   "words": [
+    {
+     "word": "Perdi",
+     "start": 77.81,
+     "end": 78.05
+    },
+    {
+     "word": "toda",
+     "start": 78.05,
+     "end": 78.17
+    },
+    {
+     "word": "a",
+     "start": 78.17,
+     "end": 78.33
+    },
+    {
+     "word": "confiança",
+     "start": 78.33,
+     "end": 78.75
+    },
+    {
+     "word": "que",
+     "start": 78.75,
+     "end": 78.87
+    },
+    {
+     "word": "eu",
+     "start": 78.87,
+     "end": 78.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.97,
+   "end": 79.57,
+   "text": "tive",
+   "words": [
+    {
+     "word": "tive",
+     "start": 78.97,
+     "end": 79.57
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
