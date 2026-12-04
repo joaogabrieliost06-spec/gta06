@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Falco, Rocket League, open net, fominha, rabiscar, rotação, boost, Cristiano Ronaldo, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:50", "fim": "0:01:35", "titulo": "O CARA É FOMINHA"},
+  {"id": "02", "inicio": "0:05:35", "fim": "0:06:25", "titulo": "O CARA RABISCOU NÓS"},
+  {"id": "03", "inicio": "0:10:30", "fim": "0:11:50", "titulo": "BOA, FALCO, BOA!"},
+  {"id": "04", "inicio": "0:12:25", "fim": "0:13:40", "titulo": "ESQUECI QUE SOU HORRÍVEL"},
+  {"id": "05", "inicio": "0:14:00", "fim": "0:14:40", "titulo": "O CARA FAZENDO GOLPÃO"}
+ ]
+}
