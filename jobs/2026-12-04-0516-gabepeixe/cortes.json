@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Shibuya, Shibuya Sky, Shibuya Crossing, Mount Fuji, Osaka, Veneza, Yuri, Estagiário, jet lag, trem-bala, pizza, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:34", "fim": "0:02:15", "titulo": "NÃO VOU NEM FECHAR A LIVE"},
+  {"id": "02", "inicio": "0:02:22", "fim": "0:03:15", "titulo": "ESCURECE ÀS 4 DA TARDE NO JAPÃO"},
+  {"id": "03", "inicio": "0:08:46", "fim": "0:09:55", "titulo": "COMER PIZZA NO TREM DÁ DEPORTAÇÃO?"},
+  {"id": "04", "inicio": "0:10:14", "fim": "0:11:20", "titulo": "PRIMEIRO DIA DE JET LAG"},
+  {"id": "05", "inicio": "0:17:24", "fim": "0:17:58", "titulo": "CHEGARAM OS INGRESSOS"}
+ ]
+}
