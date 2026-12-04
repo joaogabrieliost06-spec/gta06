@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Brabox, Estagiário, Tio Berg, pizza, queijo, calabresa, sumô, IRL, VOD, Insta, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:03:22",
+   "fim": "0:04:06",
+   "titulo": "PIZZA SEM QUEIJO NO JAPÃO?"
+  },
+  {
+   "id": "02",
+   "inicio": "0:08:18",
+   "fim": "0:09:19",
+   "titulo": "NÃO VOU NO JOGO, TÔ PODRE"
+  },
+  {
+   "id": "03",
+   "inicio": "0:09:30",
+   "fim": "0:10:35",
+   "titulo": "PRA MIM IRL É ISSO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:11:10",
+   "fim": "0:12:05",
+   "titulo": "TCHAU, OBRIGADO PELO DIA"
+  }
+ ]
+}
