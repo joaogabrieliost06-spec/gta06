@@ -1,0 +1,356 @@
+{
+ "segments": [
+  {
+   "start": 0.66,
+   "end": 1.72,
+   "text": "o cara me arregaçou",
+   "words": [
+    {
+     "word": "o",
+     "start": 0.66,
+     "end": 0.72
+    },
+    {
+     "word": "cara",
+     "start": 0.72,
+     "end": 0.8
+    },
+    {
+     "word": "me",
+     "start": 0.8,
+     "end": 0.94
+    },
+    {
+     "word": "arregaçou",
+     "start": 0.94,
+     "end": 1.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.76,
+   "end": 2.36,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 1.76,
+     "end": 2.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.55,
+   "end": 9.61,
+   "text": "Alan, me encontrei com você hoje",
+   "words": [
+    {
+     "word": "Alan,",
+     "start": 8.55,
+     "end": 8.57
+    },
+    {
+     "word": "me",
+     "start": 8.57,
+     "end": 8.65
+    },
+    {
+     "word": "encontrei",
+     "start": 8.65,
+     "end": 9.01
+    },
+    {
+     "word": "com",
+     "start": 9.01,
+     "end": 9.15
+    },
+    {
+     "word": "você",
+     "start": 9.15,
+     "end": 9.43
+    },
+    {
+     "word": "hoje",
+     "start": 9.43,
+     "end": 9.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.65,
+   "end": 10.37,
+   "text": "Tô muito feliz",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 9.65,
+     "end": 9.85
+    },
+    {
+     "word": "muito",
+     "start": 9.85,
+     "end": 10.03
+    },
+    {
+     "word": "feliz",
+     "start": 10.03,
+     "end": 10.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.41,
+   "end": 11.21,
+   "text": "que encostei na mão",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.41,
+     "end": 10.57
+    },
+    {
+     "word": "encostei",
+     "start": 10.57,
+     "end": 11.01
+    },
+    {
+     "word": "na",
+     "start": 11.01,
+     "end": 11.11
+    },
+    {
+     "word": "mão",
+     "start": 11.11,
+     "end": 11.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.25,
+   "end": 12.31,
+   "text": "do meu ídolo Aonde",
+   "words": [
+    {
+     "word": "do",
+     "start": 11.25,
+     "end": 11.35
+    },
+    {
+     "word": "meu",
+     "start": 11.35,
+     "end": 11.51
+    },
+    {
+     "word": "ídolo",
+     "start": 11.51,
+     "end": 11.91
+    },
+    {
+     "word": "Aonde",
+     "start": 11.91,
+     "end": 12.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.35,
+   "end": 12.97,
+   "text": "você me encontrou",
+   "words": [
+    {
+     "word": "você",
+     "start": 12.35,
+     "end": 12.51
+    },
+    {
+     "word": "me",
+     "start": 12.51,
+     "end": 12.61
+    },
+    {
+     "word": "encontrou",
+     "start": 12.61,
+     "end": 12.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.01,
+   "end": 13.7,
+   "text": "hoje, mano?",
+   "words": [
+    {
+     "word": "hoje,",
+     "start": 13.01,
+     "end": 13.21
+    },
+    {
+     "word": "mano?",
+     "start": 13.25,
+     "end": 13.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.55,
+   "end": 16.16,
+   "text": "Encontrou?",
+   "words": [
+    {
+     "word": "Encontrou?",
+     "start": 15.55,
+     "end": 16.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.6,
+   "end": 27.77,
+   "text": "Na balada?",
+   "words": [
+    {
+     "word": "Na",
+     "start": 26.6,
+     "end": 26.9
+    },
+    {
+     "word": "balada?",
+     "start": 26.9,
+     "end": 27.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.85,
+   "end": 33.59,
+   "text": "Vou dar load, mano",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 32.85,
+     "end": 33.03
+    },
+    {
+     "word": "dar",
+     "start": 33.03,
+     "end": 33.21
+    },
+    {
+     "word": "load,",
+     "start": 33.21,
+     "end": 33.43
+    },
+    {
+     "word": "mano",
+     "start": 33.49,
+     "end": 33.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.63,
+   "end": 35.17,
+   "text": "que eu tomei uma sabugada forte",
+   "words": [
+    {
+     "word": "que",
+     "start": 33.63,
+     "end": 33.71
+    },
+    {
+     "word": "eu",
+     "start": 33.71,
+     "end": 33.77
+    },
+    {
+     "word": "tomei",
+     "start": 33.77,
+     "end": 34.01
+    },
+    {
+     "word": "uma",
+     "start": 34.01,
+     "end": 34.06
+    },
+    {
+     "word": "sabugada",
+     "start": 34.06,
+     "end": 34.63
+    },
+    {
+     "word": "forte",
+     "start": 34.63,
+     "end": 35.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.21,
+   "end": 36.28,
+   "text": "do cara, velho, que",
+   "words": [
+    {
+     "word": "do",
+     "start": 35.21,
+     "end": 35.31
+    },
+    {
+     "word": "cara,",
+     "start": 35.31,
+     "end": 35.57
+    },
+    {
+     "word": "velho,",
+     "start": 35.61,
+     "end": 35.89
+    },
+    {
+     "word": "que",
+     "start": 35.89,
+     "end": 36.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.24,
+   "end": 41.29,
+   "text": "tá vindo daqui, né",
+   "words": [
+    {
+     "word": "tá",
+     "start": 40.24,
+     "end": 40.34
+    },
+    {
+     "word": "vindo",
+     "start": 40.34,
+     "end": 40.56
+    },
+    {
+     "word": "daqui,",
+     "start": 40.56,
+     "end": 40.84
+    },
+    {
+     "word": "né",
+     "start": 40.98,
+     "end": 41.29
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
