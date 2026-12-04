@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Falco, Rocket League, open net, fake, bicicleta, rabiscar, passe, gol, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:45", "fim": "0:03:05", "titulo": "DÁ PRA VIRAR!"},
+  {"id": "02", "inicio": "0:08:35", "fim": "0:09:35", "titulo": "PEGA ESSA BOMBA AQUI"},
+  {"id": "03", "inicio": "0:11:40", "fim": "0:12:25", "titulo": "VAI RABISCAR QUEM?"},
+  {"id": "04", "inicio": "0:13:35", "fim": "0:14:25", "titulo": "QUE PASSE HORROROSO"},
+  {"id": "05", "inicio": "0:16:45", "fim": "0:17:45", "titulo": "FALCO, VOCÊ ME ATRAPALHA"}
+ ]
+}
