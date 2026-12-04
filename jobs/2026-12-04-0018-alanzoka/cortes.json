@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Donald, Ruben, cofre, sala das bandeiras, flecha de fogo, mina, Lord Randall, safira, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:04", "fim": "0:01:42", "titulo": "O CARA PISOU NA MINA 3 VEZES"},
+  {"id": "02", "inicio": "0:06:40", "fim": "0:07:40", "titulo": "É A IDADE OU A MEMÓRIA?"},
+  {"id": "03", "inicio": "0:12:45", "fim": "0:13:30", "titulo": "A SALA DAS BANDEIRAS"},
+  {"id": "04", "inicio": "0:16:25", "fim": "0:17:12", "titulo": "TINHA QUE CORTAR AS BANDEIRAS"},
+  {"id": "05", "inicio": "0:17:12", "fim": "0:18:00", "titulo": "MISSÃO DE 3 HORAS, ACABOU"}
+ ]
+}
