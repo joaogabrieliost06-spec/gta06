@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Cap, Edu, Galagol, Sangra, Very Safe Dino Park, Dino, dinossauro, Triceratops, Raptor, melancia, cinto de segurança, LED, CEO da Twitch, GG, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:30", "fim": "0:01:55", "titulo": "A LÓGICA DO CINTO DE SEGURANÇA"},
+  {"id": "02", "inicio": "0:06:03", "fim": "0:06:50", "titulo": "O MINI DINOSSAURO NEM PRECISA COMER"},
+  {"id": "03", "inicio": "0:13:29", "fim": "0:14:18", "titulo": "ACERTEI O CLIENTE COM UMA MELANCIA"},
+  {"id": "04", "inicio": "0:15:10", "fim": "0:15:59", "titulo": "ELE SAIU DA JAULA"},
+  {"id": "05", "inicio": "0:19:07", "fim": "0:20:00", "titulo": "GG, ZERAMOS O JOGO"}
+ ]
+}
