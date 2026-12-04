@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Mac, Yuri, FC Tokyo, água mineral, pedra, morango, wagyu, baiacu, Harry Potter, sumô, mochi, ienes, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:03:36", "fim": "0:04:36", "titulo": "ÁGUA COM GOSTO DE PEDRA"},
+  {"id": "02", "inicio": "0:05:00", "fim": "0:05:45", "titulo": "FALA QUE A GENTE VOLTA NO ÚLTIMO DIA"},
+  {"id": "03", "inicio": "0:06:40", "fim": "0:07:45", "titulo": "MORANGO ALBINO"},
+  {"id": "04", "inicio": "0:10:15", "fim": "0:11:00", "titulo": "BAIACU NÃO É VENENOSO?"},
+  {"id": "05", "inicio": "0:15:41", "fim": "0:16:25", "titulo": "RESTAURANTE COM LUTA DE SUMÔ"}
+ ]
+}
