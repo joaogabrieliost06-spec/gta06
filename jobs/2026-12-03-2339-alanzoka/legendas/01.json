@@ -1,0 +1,432 @@
+{
+ "segments": [
+  {
+   "start": 1.1,
+   "end": 2.16,
+   "text": "Me encontrou, pode",
+   "words": [
+    {
+     "word": "Me",
+     "start": 1.1,
+     "end": 1.32
+    },
+    {
+     "word": "encontrou,",
+     "start": 1.32,
+     "end": 1.72
+    },
+    {
+     "word": "pode",
+     "start": 1.78,
+     "end": 2.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.2,
+   "end": 3.99,
+   "text": "ser Tô",
+   "words": [
+    {
+     "word": "ser",
+     "start": 2.2,
+     "end": 3.34
+    },
+    {
+     "word": "Tô",
+     "start": 3.34,
+     "end": 3.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.52,
+   "end": 6.16,
+   "text": "preguiça de ler",
+   "words": [
+    {
+     "word": "preguiça",
+     "start": 5.52,
+     "end": 5.86
+    },
+    {
+     "word": "de",
+     "start": 5.86,
+     "end": 5.94
+    },
+    {
+     "word": "ler",
+     "start": 5.94,
+     "end": 6.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.2,
+   "end": 7.4,
+   "text": "mano, hoje eu tô naqueles dias",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 6.2,
+     "end": 6.3
+    },
+    {
+     "word": "hoje",
+     "start": 6.4,
+     "end": 6.48
+    },
+    {
+     "word": "eu",
+     "start": 6.48,
+     "end": 6.54
+    },
+    {
+     "word": "tô",
+     "start": 6.54,
+     "end": 6.66
+    },
+    {
+     "word": "naqueles",
+     "start": 6.66,
+     "end": 7.3
+    },
+    {
+     "word": "dias",
+     "start": 7.3,
+     "end": 7.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.44,
+   "end": 7.92,
+   "text": "que eu dormi mal",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.44,
+     "end": 7.58
+    },
+    {
+     "word": "eu",
+     "start": 7.58,
+     "end": 7.63
+    },
+    {
+     "word": "dormi",
+     "start": 7.63,
+     "end": 7.84
+    },
+    {
+     "word": "mal",
+     "start": 7.84,
+     "end": 7.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.96,
+   "end": 9.25,
+   "text": "pra caralho, velho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 7.96,
+     "end": 8.14
+    },
+    {
+     "word": "caralho,",
+     "start": 8.14,
+     "end": 8.62
+    },
+    {
+     "word": "velho",
+     "start": 8.62,
+     "end": 9.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.29,
+   "end": 10.21,
+   "text": "É tipo 90 %",
+   "words": [
+    {
+     "word": "É",
+     "start": 9.29,
+     "end": 9.47
+    },
+    {
+     "word": "tipo",
+     "start": 9.47,
+     "end": 9.63
+    },
+    {
+     "word": "90",
+     "start": 9.63,
+     "end": 9.95
+    },
+    {
+     "word": "%",
+     "start": 9.95,
+     "end": 10.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.25,
+   "end": 10.83,
+   "text": "dos meus dias",
+   "words": [
+    {
+     "word": "dos",
+     "start": 10.25,
+     "end": 10.43
+    },
+    {
+     "word": "meus",
+     "start": 10.43,
+     "end": 10.59
+    },
+    {
+     "word": "dias",
+     "start": 10.59,
+     "end": 10.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.87,
+   "end": 11.68,
+   "text": "Acordei",
+   "words": [
+    {
+     "word": "Acordei",
+     "start": 10.87,
+     "end": 11.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.76,
+   "end": 14.97,
+   "text": "muito cedo, velho",
+   "words": [
+    {
+     "word": "muito",
+     "start": 13.76,
+     "end": 13.94
+    },
+    {
+     "word": "cedo,",
+     "start": 13.94,
+     "end": 14.38
+    },
+    {
+     "word": "velho",
+     "start": 14.46,
+     "end": 14.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.82,
+   "end": 22.02,
+   "text": "Acordei 7 da manhã",
+   "words": [
+    {
+     "word": "Acordei",
+     "start": 20.82,
+     "end": 21.22
+    },
+    {
+     "word": "7",
+     "start": 21.22,
+     "end": 21.48
+    },
+    {
+     "word": "da",
+     "start": 21.48,
+     "end": 21.64
+    },
+    {
+     "word": "manhã",
+     "start": 21.64,
+     "end": 22.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.06,
+   "end": 22.72,
+   "text": "sei lá que horas",
+   "words": [
+    {
+     "word": "sei",
+     "start": 22.06,
+     "end": 22.26
+    },
+    {
+     "word": "lá",
+     "start": 22.26,
+     "end": 22.4
+    },
+    {
+     "word": "que",
+     "start": 22.4,
+     "end": 22.56
+    },
+    {
+     "word": "horas",
+     "start": 22.56,
+     "end": 22.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.76,
+   "end": 23.88,
+   "text": "eu nem olhei no relógio com medo",
+   "words": [
+    {
+     "word": "eu",
+     "start": 22.76,
+     "end": 22.82
+    },
+    {
+     "word": "nem",
+     "start": 22.82,
+     "end": 22.9
+    },
+    {
+     "word": "olhei",
+     "start": 22.9,
+     "end": 23.1
+    },
+    {
+     "word": "no",
+     "start": 23.1,
+     "end": 23.2
+    },
+    {
+     "word": "relógio",
+     "start": 23.2,
+     "end": 23.54
+    },
+    {
+     "word": "com",
+     "start": 23.54,
+     "end": 23.7
+    },
+    {
+     "word": "medo",
+     "start": 23.7,
+     "end": 23.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.92,
+   "end": 25.67,
+   "text": "mas acho que era antes das 8, velho",
+   "words": [
+    {
+     "word": "mas",
+     "start": 23.92,
+     "end": 24.0
+    },
+    {
+     "word": "acho",
+     "start": 24.0,
+     "end": 24.16
+    },
+    {
+     "word": "que",
+     "start": 24.16,
+     "end": 24.24
+    },
+    {
+     "word": "era",
+     "start": 24.24,
+     "end": 24.32
+    },
+    {
+     "word": "antes",
+     "start": 24.32,
+     "end": 24.48
+    },
+    {
+     "word": "das",
+     "start": 24.48,
+     "end": 24.72
+    },
+    {
+     "word": "8,",
+     "start": 24.72,
+     "end": 24.94
+    },
+    {
+     "word": "velho",
+     "start": 25.04,
+     "end": 25.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.52,
+   "end": 28.7,
+   "text": "Acordei 7 da manhã",
+   "words": [
+    {
+     "word": "Acordei",
+     "start": 27.52,
+     "end": 27.82
+    },
+    {
+     "word": "7",
+     "start": 27.82,
+     "end": 28.04
+    },
+    {
+     "word": "da",
+     "start": 28.04,
+     "end": 28.2
+    },
+    {
+     "word": "manhã",
+     "start": 28.2,
+     "end": 28.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.74,
+   "end": 29.34,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 28.74,
+     "end": 29.34
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

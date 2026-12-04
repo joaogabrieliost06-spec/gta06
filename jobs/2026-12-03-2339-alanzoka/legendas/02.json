@@ -1,0 +1,858 @@
+{
+ "segments": [
+  {
+   "start": 3.37,
+   "end": 4.1,
+   "text": "Meu Deus, como eu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 3.37,
+     "end": 3.61
+    },
+    {
+     "word": "Deus,",
+     "start": 3.61,
+     "end": 3.79
+    },
+    {
+     "word": "como",
+     "start": 3.91,
+     "end": 4.05
+    },
+    {
+     "word": "eu",
+     "start": 4.05,
+     "end": 4.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.13,
+   "end": 4.89,
+   "text": "queria ter comentado",
+   "words": [
+    {
+     "word": "queria",
+     "start": 4.13,
+     "end": 4.29
+    },
+    {
+     "word": "ter",
+     "start": 4.29,
+     "end": 4.45
+    },
+    {
+     "word": "comentado",
+     "start": 4.45,
+     "end": 4.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.93,
+   "end": 5.49,
+   "text": "nesse chat",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 4.93,
+     "end": 5.19
+    },
+    {
+     "word": "chat",
+     "start": 5.19,
+     "end": 5.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.53,
+   "end": 6.74,
+   "text": "na gameplay do GTA",
+   "words": [
+    {
+     "word": "na",
+     "start": 5.53,
+     "end": 5.71
+    },
+    {
+     "word": "gameplay",
+     "start": 5.71,
+     "end": 5.97
+    },
+    {
+     "word": "do",
+     "start": 5.97,
+     "end": 6.23
+    },
+    {
+     "word": "GTA",
+     "start": 6.23,
+     "end": 6.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.07,
+   "end": 8.06,
+   "text": "não queria não, mano",
+   "words": [
+    {
+     "word": "não",
+     "start": 7.07,
+     "end": 7.17
+    },
+    {
+     "word": "queria",
+     "start": 7.17,
+     "end": 7.37
+    },
+    {
+     "word": "não,",
+     "start": 7.37,
+     "end": 7.57
+    },
+    {
+     "word": "mano",
+     "start": 7.65,
+     "end": 8.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.27,
+   "end": 10.13,
+   "text": "Eu ia querer ficar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 9.27,
+     "end": 9.63
+    },
+    {
+     "word": "ia",
+     "start": 9.63,
+     "end": 9.69
+    },
+    {
+     "word": "querer",
+     "start": 9.69,
+     "end": 9.95
+    },
+    {
+     "word": "ficar",
+     "start": 9.95,
+     "end": 10.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.17,
+   "end": 10.99,
+   "text": "falando Nossa, você",
+   "words": [
+    {
+     "word": "falando",
+     "start": 10.17,
+     "end": 10.51
+    },
+    {
+     "word": "Nossa,",
+     "start": 10.51,
+     "end": 10.77
+    },
+    {
+     "word": "você",
+     "start": 10.93,
+     "end": 10.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.03,
+   "end": 12.26,
+   "text": "viu o easter egg?",
+   "words": [
+    {
+     "word": "viu",
+     "start": 11.03,
+     "end": 11.27
+    },
+    {
+     "word": "o",
+     "start": 11.27,
+     "end": 11.45
+    },
+    {
+     "word": "easter",
+     "start": 11.45,
+     "end": 11.73
+    },
+    {
+     "word": "egg?",
+     "start": 11.73,
+     "end": 12.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.12,
+   "end": 14.71,
+   "text": "É, melhor não comentar não, velho",
+   "words": [
+    {
+     "word": "É,",
+     "start": 13.12,
+     "end": 13.24
+    },
+    {
+     "word": "melhor",
+     "start": 13.24,
+     "end": 13.4
+    },
+    {
+     "word": "não",
+     "start": 13.4,
+     "end": 13.52
+    },
+    {
+     "word": "comentar",
+     "start": 13.52,
+     "end": 13.94
+    },
+    {
+     "word": "não,",
+     "start": 13.94,
+     "end": 14.1
+    },
+    {
+     "word": "velho",
+     "start": 14.18,
+     "end": 14.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.54,
+   "end": 19.34,
+   "text": "Né, não queria",
+   "words": [
+    {
+     "word": "Né,",
+     "start": 18.54,
+     "end": 18.9
+    },
+    {
+     "word": "não",
+     "start": 19.0,
+     "end": 19.1
+    },
+    {
+     "word": "queria",
+     "start": 19.1,
+     "end": 19.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.38,
+   "end": 20.57,
+   "text": "spoiler não, mano",
+   "words": [
+    {
+     "word": "spoiler",
+     "start": 19.38,
+     "end": 19.88
+    },
+    {
+     "word": "não,",
+     "start": 19.88,
+     "end": 20.14
+    },
+    {
+     "word": "mano",
+     "start": 20.22,
+     "end": 20.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.61,
+   "end": 21.49,
+   "text": "Viu que o Franklin",
+   "words": [
+    {
+     "word": "Viu",
+     "start": 20.61,
+     "end": 20.95
+    },
+    {
+     "word": "que",
+     "start": 20.95,
+     "end": 21.05
+    },
+    {
+     "word": "o",
+     "start": 21.05,
+     "end": 21.17
+    },
+    {
+     "word": "Franklin",
+     "start": 21.17,
+     "end": 21.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.53,
+   "end": 22.56,
+   "text": "morre no final?",
+   "words": [
+    {
+     "word": "morre",
+     "start": 21.53,
+     "end": 21.87
+    },
+    {
+     "word": "no",
+     "start": 21.87,
+     "end": 21.97
+    },
+    {
+     "word": "final?",
+     "start": 21.97,
+     "end": 22.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.69,
+   "end": 23.42,
+   "text": "Não, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 22.69,
+     "end": 22.89
+    },
+    {
+     "word": "não",
+     "start": 22.99,
+     "end": 23.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.02,
+   "end": 24.7,
+   "text": "Melhor não ter",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 24.02,
+     "end": 24.52
+    },
+    {
+     "word": "não",
+     "start": 24.52,
+     "end": 24.62
+    },
+    {
+     "word": "ter",
+     "start": 24.62,
+     "end": 24.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.74,
+   "end": 25.99,
+   "text": "comentado não, velho",
+   "words": [
+    {
+     "word": "comentado",
+     "start": 24.74,
+     "end": 25.28
+    },
+    {
+     "word": "não,",
+     "start": 25.28,
+     "end": 25.46
+    },
+    {
+     "word": "velho",
+     "start": 25.5,
+     "end": 25.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.46,
+   "end": 28.18,
+   "text": "Eu não ia fazer",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 27.46,
+     "end": 27.72
+    },
+    {
+     "word": "não",
+     "start": 27.72,
+     "end": 27.8
+    },
+    {
+     "word": "ia",
+     "start": 27.8,
+     "end": 27.92
+    },
+    {
+     "word": "fazer",
+     "start": 27.92,
+     "end": 28.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.22,
+   "end": 28.94,
+   "text": "isso, cara Ah",
+   "words": [
+    {
+     "word": "isso,",
+     "start": 28.22,
+     "end": 28.54
+    },
+    {
+     "word": "cara",
+     "start": 28.62,
+     "end": 28.76
+    },
+    {
+     "word": "Ah",
+     "start": 28.76,
+     "end": 28.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.98,
+   "end": 30.06,
+   "text": "desculpa então, mano Então podia ter",
+   "words": [
+    {
+     "word": "desculpa",
+     "start": 28.98,
+     "end": 29.32
+    },
+    {
+     "word": "então,",
+     "start": 29.32,
+     "end": 29.54
+    },
+    {
+     "word": "mano",
+     "start": 29.6,
+     "end": 29.68
+    },
+    {
+     "word": "Então",
+     "start": 29.68,
+     "end": 29.78
+    },
+    {
+     "word": "podia",
+     "start": 29.78,
+     "end": 29.98
+    },
+    {
+     "word": "ter",
+     "start": 29.98,
+     "end": 30.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.1,
+   "end": 30.9,
+   "text": "comentado sim, cara",
+   "words": [
+    {
+     "word": "comentado",
+     "start": 30.1,
+     "end": 30.52
+    },
+    {
+     "word": "sim,",
+     "start": 30.52,
+     "end": 30.72
+    },
+    {
+     "word": "cara",
+     "start": 30.8,
+     "end": 30.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.94,
+   "end": 31.74,
+   "text": "Eu achei que você ia falar essas",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 30.94,
+     "end": 31.06
+    },
+    {
+     "word": "achei",
+     "start": 31.06,
+     "end": 31.22
+    },
+    {
+     "word": "que",
+     "start": 31.22,
+     "end": 31.32
+    },
+    {
+     "word": "você",
+     "start": 31.32,
+     "end": 31.4
+    },
+    {
+     "word": "ia",
+     "start": 31.4,
+     "end": 31.48
+    },
+    {
+     "word": "falar",
+     "start": 31.48,
+     "end": 31.64
+    },
+    {
+     "word": "essas",
+     "start": 31.64,
+     "end": 31.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.78,
+   "end": 32.64,
+   "text": "coisas Foi mal, mano",
+   "words": [
+    {
+     "word": "coisas",
+     "start": 31.78,
+     "end": 32.1
+    },
+    {
+     "word": "Foi",
+     "start": 32.1,
+     "end": 32.28
+    },
+    {
+     "word": "mal,",
+     "start": 32.28,
+     "end": 32.48
+    },
+    {
+     "word": "mano",
+     "start": 32.56,
+     "end": 32.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.68,
+   "end": 33.47,
+   "text": "Viajei",
+   "words": [
+    {
+     "word": "Viajei",
+     "start": 32.68,
+     "end": 33.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.35,
+   "end": 36.17,
+   "text": "Então podia sim",
+   "words": [
+    {
+     "word": "Então",
+     "start": 35.35,
+     "end": 35.59
+    },
+    {
+     "word": "podia",
+     "start": 35.59,
+     "end": 35.83
+    },
+    {
+     "word": "sim",
+     "start": 35.83,
+     "end": 36.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.21,
+   "end": 37.47,
+   "text": "mano Foi mal",
+   "words": [
+    {
+     "word": "mano",
+     "start": 36.21,
+     "end": 36.47
+    },
+    {
+     "word": "Foi",
+     "start": 36.47,
+     "end": 36.87
+    },
+    {
+     "word": "mal",
+     "start": 37.27,
+     "end": 37.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.51,
+   "end": 38.39,
+   "text": "É que eu achei",
+   "words": [
+    {
+     "word": "É",
+     "start": 37.51,
+     "end": 37.97
+    },
+    {
+     "word": "que",
+     "start": 38.09,
+     "end": 38.17
+    },
+    {
+     "word": "eu",
+     "start": 38.17,
+     "end": 38.25
+    },
+    {
+     "word": "achei",
+     "start": 38.25,
+     "end": 38.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.43,
+   "end": 39.77,
+   "text": "que você queria comentar coisa ruim",
+   "words": [
+    {
+     "word": "que",
+     "start": 38.43,
+     "end": 38.55
+    },
+    {
+     "word": "você",
+     "start": 38.55,
+     "end": 38.63
+    },
+    {
+     "word": "queria",
+     "start": 38.63,
+     "end": 38.81
+    },
+    {
+     "word": "comentar",
+     "start": 38.81,
+     "end": 39.19
+    },
+    {
+     "word": "coisa",
+     "start": 39.19,
+     "end": 39.45
+    },
+    {
+     "word": "ruim",
+     "start": 39.45,
+     "end": 39.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.81,
+   "end": 40.93,
+   "text": "né Não sabia",
+   "words": [
+    {
+     "word": "né",
+     "start": 39.81,
+     "end": 39.91
+    },
+    {
+     "word": "Não",
+     "start": 39.91,
+     "end": 40.35
+    },
+    {
+     "word": "sabia",
+     "start": 40.75,
+     "end": 40.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.97,
+   "end": 42.09,
+   "text": "que você queria comentar coisa boa",
+   "words": [
+    {
+     "word": "que",
+     "start": 40.97,
+     "end": 41.05
+    },
+    {
+     "word": "você",
+     "start": 41.05,
+     "end": 41.11
+    },
+    {
+     "word": "queria",
+     "start": 41.11,
+     "end": 41.25
+    },
+    {
+     "word": "comentar",
+     "start": 41.25,
+     "end": 41.55
+    },
+    {
+     "word": "coisa",
+     "start": 41.55,
+     "end": 41.75
+    },
+    {
+     "word": "boa",
+     "start": 41.75,
+     "end": 42.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.13,
+   "end": 42.82,
+   "text": "velho Então",
+   "words": [
+    {
+     "word": "velho",
+     "start": 42.13,
+     "end": 42.31
+    },
+    {
+     "word": "Então",
+     "start": 42.31,
+     "end": 42.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.83,
+   "end": 46.71,
+   "text": "mudou, então mudou",
+   "words": [
+    {
+     "word": "mudou,",
+     "start": 45.83,
+     "end": 46.21
+    },
+    {
+     "word": "então",
+     "start": 46.33,
+     "end": 46.43
+    },
+    {
+     "word": "mudou",
+     "start": 46.43,
+     "end": 46.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.75,
+   "end": 47.37,
+   "text": "Agora pode ter",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 46.75,
+     "end": 46.97
+    },
+    {
+     "word": "pode",
+     "start": 46.97,
+     "end": 47.27
+    },
+    {
+     "word": "ter",
+     "start": 47.27,
+     "end": 47.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.41,
+   "end": 48.34,
+   "text": "comentado sim",
+   "words": [
+    {
+     "word": "comentado",
+     "start": 47.41,
+     "end": 47.87
+    },
+    {
+     "word": "sim",
+     "start": 47.87,
+     "end": 48.34
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
