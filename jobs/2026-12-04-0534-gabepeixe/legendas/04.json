@@ -1,0 +1,551 @@
+{
+ "segments": [
+  {
+   "start": 0.23,
+   "end": 1.09,
+   "text": "Passou 10 horas",
+   "words": [
+    {
+     "word": "Passou",
+     "start": 0.23,
+     "end": 0.59
+    },
+    {
+     "word": "10",
+     "start": 0.59,
+     "end": 0.81
+    },
+    {
+     "word": "horas",
+     "start": 0.81,
+     "end": 1.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.13,
+   "end": 2.15,
+   "text": "de live, o sol",
+   "words": [
+    {
+     "word": "de",
+     "start": 1.13,
+     "end": 1.27
+    },
+    {
+     "word": "live,",
+     "start": 1.27,
+     "end": 1.57
+    },
+    {
+     "word": "o",
+     "start": 1.89,
+     "end": 2.03
+    },
+    {
+     "word": "sol",
+     "start": 2.03,
+     "end": 2.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.19,
+   "end": 3.21,
+   "text": "já tá se pondo",
+   "words": [
+    {
+     "word": "já",
+     "start": 2.19,
+     "end": 2.37
+    },
+    {
+     "word": "tá",
+     "start": 2.37,
+     "end": 2.51
+    },
+    {
+     "word": "se",
+     "start": 2.51,
+     "end": 2.69
+    },
+    {
+     "word": "pondo",
+     "start": 2.69,
+     "end": 3.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.25,
+   "end": 4.03,
+   "text": "muito estranho",
+   "words": [
+    {
+     "word": "muito",
+     "start": 3.25,
+     "end": 3.59
+    },
+    {
+     "word": "estranho",
+     "start": 3.59,
+     "end": 4.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.07,
+   "end": 4.72,
+   "text": "e foda",
+   "words": [
+    {
+     "word": "e",
+     "start": 4.07,
+     "end": 4.21
+    },
+    {
+     "word": "foda",
+     "start": 4.21,
+     "end": 4.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.33,
+   "end": 7.15,
+   "text": "isso é solstício",
+   "words": [
+    {
+     "word": "isso",
+     "start": 6.33,
+     "end": 6.57
+    },
+    {
+     "word": "é",
+     "start": 6.57,
+     "end": 6.67
+    },
+    {
+     "word": "solstício",
+     "start": 6.67,
+     "end": 7.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.19,
+   "end": 7.67,
+   "text": "de inverno",
+   "words": [
+    {
+     "word": "de",
+     "start": 7.19,
+     "end": 7.35
+    },
+    {
+     "word": "inverno",
+     "start": 7.35,
+     "end": 7.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.71,
+   "end": 8.99,
+   "text": "que chama, a rotação",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.71,
+     "end": 7.83
+    },
+    {
+     "word": "chama,",
+     "start": 7.83,
+     "end": 8.13
+    },
+    {
+     "word": "a",
+     "start": 8.49,
+     "end": 8.55
+    },
+    {
+     "word": "rotação",
+     "start": 8.55,
+     "end": 8.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.03,
+   "end": 9.79,
+   "text": "da terra, a gente",
+   "words": [
+    {
+     "word": "da",
+     "start": 9.03,
+     "end": 9.17
+    },
+    {
+     "word": "terra,",
+     "start": 9.17,
+     "end": 9.43
+    },
+    {
+     "word": "a",
+     "start": 9.69,
+     "end": 9.74
+    },
+    {
+     "word": "gente",
+     "start": 9.74,
+     "end": 9.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.83,
+   "end": 10.9,
+   "text": "tá no Japão",
+   "words": [
+    {
+     "word": "tá",
+     "start": 9.83,
+     "end": 9.95
+    },
+    {
+     "word": "no",
+     "start": 9.95,
+     "end": 10.07
+    },
+    {
+     "word": "Japão",
+     "start": 10.07,
+     "end": 10.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.39,
+   "end": 12.31,
+   "text": "blá, blá, blá, aí",
+   "words": [
+    {
+     "word": "blá,",
+     "start": 11.39,
+     "end": 11.63
+    },
+    {
+     "word": "blá,",
+     "start": 11.67,
+     "end": 11.75
+    },
+    {
+     "word": "blá,",
+     "start": 11.77,
+     "end": 12.05
+    },
+    {
+     "word": "aí",
+     "start": 12.15,
+     "end": 12.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.35,
+   "end": 13.46,
+   "text": "vocês estudaram, né",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 12.35,
+     "end": 12.57
+    },
+    {
+     "word": "estudaram,",
+     "start": 12.57,
+     "end": 13.07
+    },
+    {
+     "word": "né",
+     "start": 13.13,
+     "end": 13.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.44,
+   "end": 16.34,
+   "text": "o tempo é mais",
+   "words": [
+    {
+     "word": "o",
+     "start": 14.44,
+     "end": 15.06
+    },
+    {
+     "word": "tempo",
+     "start": 15.06,
+     "end": 15.66
+    },
+    {
+     "word": "é",
+     "start": 15.66,
+     "end": 16.18
+    },
+    {
+     "word": "mais",
+     "start": 16.18,
+     "end": 16.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.38,
+   "end": 16.98,
+   "text": "curto",
+   "words": [
+    {
+     "word": "curto",
+     "start": 16.38,
+     "end": 16.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.59,
+   "end": 20.19,
+   "text": "entendeu",
+   "words": [
+    {
+     "word": "entendeu",
+     "start": 19.59,
+     "end": 20.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.57,
+   "end": 22.15,
+   "text": "mas é estranho",
+   "words": [
+    {
+     "word": "mas",
+     "start": 21.57,
+     "end": 21.73
+    },
+    {
+     "word": "é",
+     "start": 21.73,
+     "end": 21.85
+    },
+    {
+     "word": "estranho",
+     "start": 21.85,
+     "end": 22.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.19,
+   "end": 22.97,
+   "text": "mesmo, é esquisito",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 22.19,
+     "end": 22.37
+    },
+    {
+     "word": "é",
+     "start": 22.55,
+     "end": 22.61
+    },
+    {
+     "word": "esquisito",
+     "start": 22.61,
+     "end": 22.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.01,
+   "end": 23.53,
+   "text": "esse carro ali, qual",
+   "words": [
+    {
+     "word": "esse",
+     "start": 23.01,
+     "end": 23.05
+    },
+    {
+     "word": "carro",
+     "start": 23.05,
+     "end": 23.25
+    },
+    {
+     "word": "ali,",
+     "start": 23.25,
+     "end": 23.41
+    },
+    {
+     "word": "qual",
+     "start": 23.47,
+     "end": 23.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.57,
+   "end": 24.33,
+   "text": "é aquele carro ali?",
+   "words": [
+    {
+     "word": "é",
+     "start": 23.57,
+     "end": 23.63
+    },
+    {
+     "word": "aquele",
+     "start": 23.63,
+     "end": 23.79
+    },
+    {
+     "word": "carro",
+     "start": 23.79,
+     "end": 24.03
+    },
+    {
+     "word": "ali?",
+     "start": 24.03,
+     "end": 24.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.37,
+   "end": 25.34,
+   "text": "É a Mercedes",
+   "words": [
+    {
+     "word": "É",
+     "start": 24.37,
+     "end": 24.51
+    },
+    {
+     "word": "a",
+     "start": 24.51,
+     "end": 24.61
+    },
+    {
+     "word": "Mercedes",
+     "start": 24.61,
+     "end": 25.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.1,
+   "end": 26.87,
+   "text": "explica, tá?",
+   "words": [
+    {
+     "word": "explica,",
+     "start": 26.1,
+     "end": 26.46
+    },
+    {
+     "word": "tá?",
+     "start": 26.56,
+     "end": 26.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.18,
+   "end": 28.94,
+   "text": "Moleque, o Starbucks",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 28.18,
+     "end": 28.34
+    },
+    {
+     "word": "o",
+     "start": 28.5,
+     "end": 28.55
+    },
+    {
+     "word": "Starbucks",
+     "start": 28.55,
+     "end": 28.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.98,
+   "end": 31.16,
+   "text": "daqui é bizarramente",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 28.98,
+     "end": 30.08
+    },
+    {
+     "word": "é",
+     "start": 30.08,
+     "end": 30.4
+    },
+    {
+     "word": "bizarramente",
+     "start": 30.4,
+     "end": 31.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.2,
+   "end": 32.19,
+   "text": "diferente, tá",
+   "words": [
+    {
+     "word": "diferente,",
+     "start": 31.2,
+     "end": 31.62
+    },
+    {
+     "word": "tá",
+     "start": 31.82,
+     "end": 32.19
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
