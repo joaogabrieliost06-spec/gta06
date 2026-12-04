@@ -1,0 +1,855 @@
+{
+ "segments": [
+  {
+   "start": 0.68,
+   "end": 1.14,
+   "text": "Por que todo mundo",
+   "words": [
+    {
+     "word": "Por",
+     "start": 0.68,
+     "end": 0.84
+    },
+    {
+     "word": "que",
+     "start": 0.84,
+     "end": 0.89
+    },
+    {
+     "word": "todo",
+     "start": 0.89,
+     "end": 1.04
+    },
+    {
+     "word": "mundo",
+     "start": 1.04,
+     "end": 1.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.18,
+   "end": 1.73,
+   "text": "tá rico e",
+   "words": [
+    {
+     "word": "tá",
+     "start": 1.18,
+     "end": 1.34
+    },
+    {
+     "word": "rico",
+     "start": 1.34,
+     "end": 1.68
+    },
+    {
+     "word": "e",
+     "start": 1.68,
+     "end": 1.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.76,
+   "end": 3.01,
+   "text": "o Alan é miserável?",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.76,
+     "end": 1.9
+    },
+    {
+     "word": "Alan",
+     "start": 1.9,
+     "end": 2.02
+    },
+    {
+     "word": "é",
+     "start": 2.02,
+     "end": 2.14
+    },
+    {
+     "word": "miserável?",
+     "start": 2.14,
+     "end": 3.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.3,
+   "end": 4.34,
+   "text": "Ô, louco, da hora",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 3.3,
+     "end": 3.6
+    },
+    {
+     "word": "louco,",
+     "start": 3.66,
+     "end": 3.88
+    },
+    {
+     "word": "da",
+     "start": 3.96,
+     "end": 4.16
+    },
+    {
+     "word": "hora",
+     "start": 4.16,
+     "end": 4.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.38,
+   "end": 6.03,
+   "text": "essa última foi da hora Quero",
+   "words": [
+    {
+     "word": "essa",
+     "start": 4.38,
+     "end": 4.48
+    },
+    {
+     "word": "última",
+     "start": 4.48,
+     "end": 4.66
+    },
+    {
+     "word": "foi",
+     "start": 4.66,
+     "end": 4.84
+    },
+    {
+     "word": "da",
+     "start": 4.84,
+     "end": 4.98
+    },
+    {
+     "word": "hora",
+     "start": 4.98,
+     "end": 5.22
+    },
+    {
+     "word": "Quero",
+     "start": 5.22,
+     "end": 6.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.53,
+   "end": 8.35,
+   "text": "saber se já posso",
+   "words": [
+    {
+     "word": "saber",
+     "start": 7.53,
+     "end": 7.73
+    },
+    {
+     "word": "se",
+     "start": 7.73,
+     "end": 7.83
+    },
+    {
+     "word": "já",
+     "start": 7.83,
+     "end": 7.91
+    },
+    {
+     "word": "posso",
+     "start": 7.91,
+     "end": 8.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.39,
+   "end": 9.72,
+   "text": "comprar o nome lixo",
+   "words": [
+    {
+     "word": "comprar",
+     "start": 8.39,
+     "end": 8.71
+    },
+    {
+     "word": "o",
+     "start": 8.71,
+     "end": 8.81
+    },
+    {
+     "word": "nome",
+     "start": 8.81,
+     "end": 9.01
+    },
+    {
+     "word": "lixo",
+     "start": 9.01,
+     "end": 9.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.03,
+   "end": 10.64,
+   "text": "Pronto, vou ser",
+   "words": [
+    {
+     "word": "Pronto,",
+     "start": 10.03,
+     "end": 10.35
+    },
+    {
+     "word": "vou",
+     "start": 10.43,
+     "end": 10.59
+    },
+    {
+     "word": "ser",
+     "start": 10.59,
+     "end": 10.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.67,
+   "end": 11.98,
+   "text": "a égua, serve?",
+   "words": [
+    {
+     "word": "a",
+     "start": 10.67,
+     "end": 10.85
+    },
+    {
+     "word": "égua,",
+     "start": 10.85,
+     "end": 11.15
+    },
+    {
+     "word": "serve?",
+     "start": 11.33,
+     "end": 11.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.44,
+   "end": 15.26,
+   "text": "Ah, mano, o funk",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 14.44,
+     "end": 14.76
+    },
+    {
+     "word": "mano,",
+     "start": 14.88,
+     "end": 14.96
+    },
+    {
+     "word": "o",
+     "start": 15.06,
+     "end": 15.18
+    },
+    {
+     "word": "funk",
+     "start": 15.18,
+     "end": 15.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.3,
+   "end": 16.18,
+   "text": "já é a égua",
+   "words": [
+    {
+     "word": "já",
+     "start": 15.3,
+     "end": 15.52
+    },
+    {
+     "word": "é",
+     "start": 15.52,
+     "end": 15.72
+    },
+    {
+     "word": "a",
+     "start": 15.72,
+     "end": 15.92
+    },
+    {
+     "word": "égua",
+     "start": 15.92,
+     "end": 16.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.22,
+   "end": 16.78,
+   "text": "vou ter que trocar",
+   "words": [
+    {
+     "word": "vou",
+     "start": 16.22,
+     "end": 16.38
+    },
+    {
+     "word": "ter",
+     "start": 16.38,
+     "end": 16.52
+    },
+    {
+     "word": "que",
+     "start": 16.52,
+     "end": 16.58
+    },
+    {
+     "word": "trocar",
+     "start": 16.58,
+     "end": 16.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.82,
+   "end": 17.64,
+   "text": "a égua, então, vou",
+   "words": [
+    {
+     "word": "a",
+     "start": 16.82,
+     "end": 17.04
+    },
+    {
+     "word": "égua,",
+     "start": 17.04,
+     "end": 17.12
+    },
+    {
+     "word": "então,",
+     "start": 17.18,
+     "end": 17.42
+    },
+    {
+     "word": "vou",
+     "start": 17.48,
+     "end": 17.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.68,
+   "end": 18.64,
+   "text": "ter que ser o",
+   "words": [
+    {
+     "word": "ter",
+     "start": 17.68,
+     "end": 17.84
+    },
+    {
+     "word": "que",
+     "start": 17.84,
+     "end": 17.94
+    },
+    {
+     "word": "ser",
+     "start": 17.94,
+     "end": 18.14
+    },
+    {
+     "word": "o",
+     "start": 18.14,
+     "end": 18.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.68,
+   "end": 19.5,
+   "text": "Quem que não é ninguém?",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 18.68,
+     "end": 18.82
+    },
+    {
+     "word": "que",
+     "start": 18.82,
+     "end": 18.96
+    },
+    {
+     "word": "não",
+     "start": 18.96,
+     "end": 19.08
+    },
+    {
+     "word": "é",
+     "start": 19.08,
+     "end": 19.14
+    },
+    {
+     "word": "ninguém?",
+     "start": 19.14,
+     "end": 19.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.54,
+   "end": 20.67,
+   "text": "Volta aqui, peraí",
+   "words": [
+    {
+     "word": "Volta",
+     "start": 19.54,
+     "end": 19.76
+    },
+    {
+     "word": "aqui,",
+     "start": 19.76,
+     "end": 20.0
+    },
+    {
+     "word": "peraí",
+     "start": 20.1,
+     "end": 20.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.71,
+   "end": 24.45,
+   "text": "Lixo Bruxa Ah",
+   "words": [
+    {
+     "word": "Lixo",
+     "start": 22.71,
+     "end": 23.35
+    },
+    {
+     "word": "Bruxa",
+     "start": 23.35,
+     "end": 23.75
+    },
+    {
+     "word": "Ah",
+     "start": 24.11,
+     "end": 24.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.49,
+   "end": 25.93,
+   "text": "o Edu já é esse, mano, então",
+   "words": [
+    {
+     "word": "o",
+     "start": 24.49,
+     "end": 24.57
+    },
+    {
+     "word": "Edu",
+     "start": 24.57,
+     "end": 24.69
+    },
+    {
+     "word": "já",
+     "start": 24.69,
+     "end": 24.91
+    },
+    {
+     "word": "é",
+     "start": 24.91,
+     "end": 25.15
+    },
+    {
+     "word": "esse,",
+     "start": 25.15,
+     "end": 25.53
+    },
+    {
+     "word": "mano,",
+     "start": 25.59,
+     "end": 25.71
+    },
+    {
+     "word": "então",
+     "start": 25.83,
+     "end": 25.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.97,
+   "end": 26.63,
+   "text": "eu vou ser quem?",
+   "words": [
+    {
+     "word": "eu",
+     "start": 25.97,
+     "end": 26.11
+    },
+    {
+     "word": "vou",
+     "start": 26.11,
+     "end": 26.21
+    },
+    {
+     "word": "ser",
+     "start": 26.21,
+     "end": 26.31
+    },
+    {
+     "word": "quem?",
+     "start": 26.31,
+     "end": 26.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.67,
+   "end": 27.37,
+   "text": "Eu vou ser então",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 26.67,
+     "end": 26.71
+    },
+    {
+     "word": "vou",
+     "start": 26.71,
+     "end": 26.91
+    },
+    {
+     "word": "ser",
+     "start": 26.91,
+     "end": 27.05
+    },
+    {
+     "word": "então",
+     "start": 27.05,
+     "end": 27.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.41,
+   "end": 28.33,
+   "text": "ela Pronto, Lixo",
+   "words": [
+    {
+     "word": "ela",
+     "start": 27.41,
+     "end": 27.75
+    },
+    {
+     "word": "Pronto,",
+     "start": 27.75,
+     "end": 28.09
+    },
+    {
+     "word": "Lixo",
+     "start": 28.13,
+     "end": 28.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.37,
+   "end": 29.83,
+   "text": "Bruxa Pronto, tá",
+   "words": [
+    {
+     "word": "Bruxa",
+     "start": 28.37,
+     "end": 28.87
+    },
+    {
+     "word": "Pronto,",
+     "start": 28.87,
+     "end": 29.29
+    },
+    {
+     "word": "tá",
+     "start": 29.71,
+     "end": 29.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.87,
+   "end": 31.82,
+   "text": "Agora sim E",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 29.87,
+     "end": 30.51
+    },
+    {
+     "word": "sim",
+     "start": 30.73,
+     "end": 31.05
+    },
+    {
+     "word": "E",
+     "start": 31.05,
+     "end": 31.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.32,
+   "end": 32.99,
+   "text": "aí?",
+   "words": [
+    {
+     "word": "aí?",
+     "start": 32.32,
+     "end": 32.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.8,
+   "end": 35.44,
+   "text": "Agora sim, mano",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 34.8,
+     "end": 34.96
+    },
+    {
+     "word": "sim,",
+     "start": 34.96,
+     "end": 35.24
+    },
+    {
+     "word": "mano",
+     "start": 35.34,
+     "end": 35.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.48,
+   "end": 36.16,
+   "text": "esse daí é o mesmo que você",
+   "words": [
+    {
+     "word": "esse",
+     "start": 35.48,
+     "end": 35.56
+    },
+    {
+     "word": "daí",
+     "start": 35.56,
+     "end": 35.64
+    },
+    {
+     "word": "é",
+     "start": 35.64,
+     "end": 35.72
+    },
+    {
+     "word": "o",
+     "start": 35.72,
+     "end": 35.77
+    },
+    {
+     "word": "mesmo",
+     "start": 35.77,
+     "end": 35.88
+    },
+    {
+     "word": "que",
+     "start": 35.88,
+     "end": 36.0
+    },
+    {
+     "word": "você",
+     "start": 36.0,
+     "end": 36.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.2,
+   "end": 37.19,
+   "text": "e Edu jogaram?",
+   "words": [
+    {
+     "word": "e",
+     "start": 36.2,
+     "end": 36.3
+    },
+    {
+     "word": "Edu",
+     "start": 36.3,
+     "end": 36.46
+    },
+    {
+     "word": "jogaram?",
+     "start": 36.46,
+     "end": 37.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.3,
+   "end": 37.76,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 37.3,
+     "end": 37.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.8,
+   "end": 38.88,
+   "text": "Daí liberou o lixo",
+   "words": [
+    {
+     "word": "Daí",
+     "start": 37.8,
+     "end": 38.26
+    },
+    {
+     "word": "liberou",
+     "start": 38.26,
+     "end": 38.5
+    },
+    {
+     "word": "o",
+     "start": 38.5,
+     "end": 38.64
+    },
+    {
+     "word": "lixo",
+     "start": 38.64,
+     "end": 38.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.92,
+   "end": 39.92,
+   "text": "só que agora lançou",
+   "words": [
+    {
+     "word": "só",
+     "start": 38.92,
+     "end": 39.16
+    },
+    {
+     "word": "que",
+     "start": 39.16,
+     "end": 39.24
+    },
+    {
+     "word": "agora",
+     "start": 39.24,
+     "end": 39.4
+    },
+    {
+     "word": "lançou",
+     "start": 39.4,
+     "end": 39.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.96,
+   "end": 40.46,
+   "text": "né, a gente jogou",
+   "words": [
+    {
+     "word": "né,",
+     "start": 39.96,
+     "end": 40.04
+    },
+    {
+     "word": "a",
+     "start": 40.04,
+     "end": 40.09
+    },
+    {
+     "word": "gente",
+     "start": 40.09,
+     "end": 40.14
+    },
+    {
+     "word": "jogou",
+     "start": 40.14,
+     "end": 40.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.5,
+   "end": 41.1,
+   "text": "a beta",
+   "words": [
+    {
+     "word": "a",
+     "start": 40.5,
+     "end": 40.6
+    },
+    {
+     "word": "beta",
+     "start": 40.6,
+     "end": 41.1
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

@@ -1,0 +1,994 @@
+{
+ "segments": [
+  {
+   "start": 0.43,
+   "end": 1.09,
+   "text": "Nossa, os caras já",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 0.43,
+     "end": 0.69
+    },
+    {
+     "word": "os",
+     "start": 0.77,
+     "end": 0.85
+    },
+    {
+     "word": "caras",
+     "start": 0.85,
+     "end": 1.03
+    },
+    {
+     "word": "já",
+     "start": 1.03,
+     "end": 1.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.13,
+   "end": 1.77,
+   "text": "vai tá lá pronto",
+   "words": [
+    {
+     "word": "vai",
+     "start": 1.13,
+     "end": 1.23
+    },
+    {
+     "word": "tá",
+     "start": 1.23,
+     "end": 1.37
+    },
+    {
+     "word": "lá",
+     "start": 1.37,
+     "end": 1.49
+    },
+    {
+     "word": "pronto",
+     "start": 1.49,
+     "end": 1.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.81,
+   "end": 2.29,
+   "text": "pra arregaçar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 1.81,
+     "end": 1.93
+    },
+    {
+     "word": "arregaçar",
+     "start": 1.93,
+     "end": 2.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.33,
+   "end": 2.8,
+   "text": "nós, isso que",
+   "words": [
+    {
+     "word": "nós,",
+     "start": 2.33,
+     "end": 2.55
+    },
+    {
+     "word": "isso",
+     "start": 2.63,
+     "end": 2.75
+    },
+    {
+     "word": "que",
+     "start": 2.75,
+     "end": 2.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.83,
+   "end": 3.68,
+   "text": "é fogo",
+   "words": [
+    {
+     "word": "é",
+     "start": 2.83,
+     "end": 2.93
+    },
+    {
+     "word": "fogo",
+     "start": 2.93,
+     "end": 3.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.76,
+   "end": 5.68,
+   "text": "aqui, tá aqui, tá aqui, é player",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 4.76,
+     "end": 4.92
+    },
+    {
+     "word": "tá",
+     "start": 4.98,
+     "end": 5.03
+    },
+    {
+     "word": "aqui,",
+     "start": 5.03,
+     "end": 5.16
+    },
+    {
+     "word": "tá",
+     "start": 5.22,
+     "end": 5.28
+    },
+    {
+     "word": "aqui,",
+     "start": 5.28,
+     "end": 5.4
+    },
+    {
+     "word": "é",
+     "start": 5.46,
+     "end": 5.51
+    },
+    {
+     "word": "player",
+     "start": 5.51,
+     "end": 5.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.72,
+   "end": 6.79,
+   "text": "é player, é player",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.72,
+     "end": 5.82
+    },
+    {
+     "word": "player,",
+     "start": 5.82,
+     "end": 6.26
+    },
+    {
+     "word": "é",
+     "start": 6.3,
+     "end": 6.4
+    },
+    {
+     "word": "player",
+     "start": 6.4,
+     "end": 6.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.66,
+   "end": 14.47,
+   "text": "Meu Deus",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 13.66,
+     "end": 13.94
+    },
+    {
+     "word": "Deus",
+     "start": 13.94,
+     "end": 14.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.24,
+   "end": 18.18,
+   "text": "Boa parede, boa",
+   "words": [
+    {
+     "word": "Boa",
+     "start": 17.24,
+     "end": 17.52
+    },
+    {
+     "word": "parede,",
+     "start": 17.52,
+     "end": 17.8
+    },
+    {
+     "word": "boa",
+     "start": 17.9,
+     "end": 18.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.22,
+   "end": 18.92,
+   "text": "boa, foi, um foi",
+   "words": [
+    {
+     "word": "boa,",
+     "start": 18.22,
+     "end": 18.26
+    },
+    {
+     "word": "foi,",
+     "start": 18.42,
+     "end": 18.62
+    },
+    {
+     "word": "um",
+     "start": 18.7,
+     "end": 18.78
+    },
+    {
+     "word": "foi",
+     "start": 18.78,
+     "end": 18.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.96,
+   "end": 19.61,
+   "text": "um foi",
+   "words": [
+    {
+     "word": "um",
+     "start": 18.96,
+     "end": 19.04
+    },
+    {
+     "word": "foi",
+     "start": 19.04,
+     "end": 19.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.9,
+   "end": 20.7,
+   "text": "Ó, cara atrás, cara",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 19.9,
+     "end": 20.18
+    },
+    {
+     "word": "cara",
+     "start": 20.3,
+     "end": 20.42
+    },
+    {
+     "word": "atrás,",
+     "start": 20.42,
+     "end": 20.58
+    },
+    {
+     "word": "cara",
+     "start": 20.64,
+     "end": 20.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.74,
+   "end": 21.34,
+   "text": "atrás",
+   "words": [
+    {
+     "word": "atrás",
+     "start": 20.74,
+     "end": 21.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.71,
+   "end": 26.78,
+   "text": "a Mortis daí também",
+   "words": [
+    {
+     "word": "a",
+     "start": 25.71,
+     "end": 25.83
+    },
+    {
+     "word": "Mortis",
+     "start": 25.83,
+     "end": 26.11
+    },
+    {
+     "word": "daí",
+     "start": 26.11,
+     "end": 26.23
+    },
+    {
+     "word": "também",
+     "start": 26.23,
+     "end": 26.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.49,
+   "end": 28.11,
+   "text": "Boa, boa, só faz",
+   "words": [
+    {
+     "word": "Boa,",
+     "start": 27.49,
+     "end": 27.77
+    },
+    {
+     "word": "boa,",
+     "start": 27.83,
+     "end": 27.88
+    },
+    {
+     "word": "só",
+     "start": 27.95,
+     "end": 28.01
+    },
+    {
+     "word": "faz",
+     "start": 28.01,
+     "end": 28.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.15,
+   "end": 29.24,
+   "text": "mais um, mais um",
+   "words": [
+    {
+     "word": "mais",
+     "start": 28.15,
+     "end": 28.57
+    },
+    {
+     "word": "um,",
+     "start": 28.57,
+     "end": 28.67
+    },
+    {
+     "word": "mais",
+     "start": 28.69,
+     "end": 28.81
+    },
+    {
+     "word": "um",
+     "start": 28.81,
+     "end": 29.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.65,
+   "end": 31.15,
+   "text": "Boa, o cara",
+   "words": [
+    {
+     "word": "Boa,",
+     "start": 30.65,
+     "end": 30.93
+    },
+    {
+     "word": "o",
+     "start": 31.01,
+     "end": 31.09
+    },
+    {
+     "word": "cara",
+     "start": 31.09,
+     "end": 31.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.19,
+   "end": 31.93,
+   "text": "levantou, o cara voltou",
+   "words": [
+    {
+     "word": "levantou,",
+     "start": 31.19,
+     "end": 31.53
+    },
+    {
+     "word": "o",
+     "start": 31.59,
+     "end": 31.65
+    },
+    {
+     "word": "cara",
+     "start": 31.65,
+     "end": 31.7
+    },
+    {
+     "word": "voltou",
+     "start": 31.7,
+     "end": 31.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.97,
+   "end": 33.1,
+   "text": "o cara voltou, o cara voltou",
+   "words": [
+    {
+     "word": "o",
+     "start": 31.97,
+     "end": 32.03
+    },
+    {
+     "word": "cara",
+     "start": 32.03,
+     "end": 32.09
+    },
+    {
+     "word": "voltou,",
+     "start": 32.09,
+     "end": 32.37
+    },
+    {
+     "word": "o",
+     "start": 32.37,
+     "end": 32.45
+    },
+    {
+     "word": "cara",
+     "start": 32.45,
+     "end": 32.5
+    },
+    {
+     "word": "voltou",
+     "start": 32.5,
+     "end": 33.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.6,
+   "end": 35.35,
+   "text": "Boa, boa, boa, Eu",
+   "words": [
+    {
+     "word": "Boa,",
+     "start": 33.6,
+     "end": 34.16
+    },
+    {
+     "word": "boa,",
+     "start": 34.26,
+     "end": 34.44
+    },
+    {
+     "word": "boa,",
+     "start": 34.56,
+     "end": 34.64
+    },
+    {
+     "word": "Eu",
+     "start": 34.84,
+     "end": 35.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.39,
+   "end": 36.23,
+   "text": "nem usei meu V",
+   "words": [
+    {
+     "word": "nem",
+     "start": 35.39,
+     "end": 35.53
+    },
+    {
+     "word": "usei",
+     "start": 35.53,
+     "end": 35.75
+    },
+    {
+     "word": "meu",
+     "start": 35.75,
+     "end": 35.89
+    },
+    {
+     "word": "V",
+     "start": 35.89,
+     "end": 36.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.27,
+   "end": 37.42,
+   "text": "mano Eu nem usei",
+   "words": [
+    {
+     "word": "mano",
+     "start": 36.27,
+     "end": 36.41
+    },
+    {
+     "word": "Eu",
+     "start": 36.41,
+     "end": 36.83
+    },
+    {
+     "word": "nem",
+     "start": 37.1,
+     "end": 37.22
+    },
+    {
+     "word": "usei",
+     "start": 37.22,
+     "end": 37.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.46,
+   "end": 38.89,
+   "text": "meu V, esqueci",
+   "words": [
+    {
+     "word": "meu",
+     "start": 37.46,
+     "end": 37.6
+    },
+    {
+     "word": "V,",
+     "start": 37.6,
+     "end": 37.84
+    },
+    {
+     "word": "esqueci",
+     "start": 38.02,
+     "end": 38.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.71,
+   "end": 41.85,
+   "text": "Quem botou a parede?",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 40.71,
+     "end": 41.13
+    },
+    {
+     "word": "botou",
+     "start": 41.13,
+     "end": 41.41
+    },
+    {
+     "word": "a",
+     "start": 41.41,
+     "end": 41.53
+    },
+    {
+     "word": "parede?",
+     "start": 41.53,
+     "end": 41.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.89,
+   "end": 42.88,
+   "text": "Foi você, Edu?",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 41.89,
+     "end": 41.99
+    },
+    {
+     "word": "você,",
+     "start": 41.99,
+     "end": 42.35
+    },
+    {
+     "word": "Edu?",
+     "start": 42.55,
+     "end": 42.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.78,
+   "end": 44.7,
+   "text": "Mano, essa parede",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 43.78,
+     "end": 44.06
+    },
+    {
+     "word": "essa",
+     "start": 44.14,
+     "end": 44.26
+    },
+    {
+     "word": "parede",
+     "start": 44.26,
+     "end": 44.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.74,
+   "end": 45.96,
+   "text": "ganhou o jogo, pô",
+   "words": [
+    {
+     "word": "ganhou",
+     "start": 44.74,
+     "end": 45.18
+    },
+    {
+     "word": "o",
+     "start": 45.18,
+     "end": 45.32
+    },
+    {
+     "word": "jogo,",
+     "start": 45.32,
+     "end": 45.58
+    },
+    {
+     "word": "pô",
+     "start": 45.62,
+     "end": 45.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.0,
+   "end": 47.33,
+   "text": "Que loucura",
+   "words": [
+    {
+     "word": "Que",
+     "start": 46.0,
+     "end": 46.54
+    },
+    {
+     "word": "loucura",
+     "start": 46.54,
+     "end": 47.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.44,
+   "end": 55.8,
+   "text": "Aêêêêê!",
+   "words": [
+    {
+     "word": "Aêêêêê!",
+     "start": 54.44,
+     "end": 55.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.84,
+   "end": 56.5,
+   "text": "Essa parede foi",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 55.84,
+     "end": 56.02
+    },
+    {
+     "word": "parede",
+     "start": 56.02,
+     "end": 56.38
+    },
+    {
+     "word": "foi",
+     "start": 56.38,
+     "end": 56.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.54,
+   "end": 57.08,
+   "text": "bizarra. parede foi muito",
+   "words": [
+    {
+     "word": "bizarra.",
+     "start": 56.54,
+     "end": 56.86
+    },
+    {
+     "word": "parede",
+     "start": 56.86,
+     "end": 56.91
+    },
+    {
+     "word": "foi",
+     "start": 56.91,
+     "end": 56.96
+    },
+    {
+     "word": "muito",
+     "start": 56.96,
+     "end": 57.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.12,
+   "end": 57.98,
+   "text": "boa, Foi muito boa",
+   "words": [
+    {
+     "word": "boa,",
+     "start": 57.12,
+     "end": 57.38
+    },
+    {
+     "word": "Foi",
+     "start": 57.44,
+     "end": 57.52
+    },
+    {
+     "word": "muito",
+     "start": 57.52,
+     "end": 57.8
+    },
+    {
+     "word": "boa",
+     "start": 57.8,
+     "end": 57.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.02,
+   "end": 58.62,
+   "text": "mesmo",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 58.02,
+     "end": 58.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.88,
+   "end": 60.45,
+   "text": "Foi muito boa mesmo",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 58.88,
+     "end": 59.3
+    },
+    {
+     "word": "muito",
+     "start": 59.67,
+     "end": 59.91
+    },
+    {
+     "word": "boa",
+     "start": 59.91,
+     "end": 60.11
+    },
+    {
+     "word": "mesmo",
+     "start": 60.11,
+     "end": 60.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.49,
+   "end": 61.09,
+   "text": "hora",
+   "words": [
+    {
+     "word": "hora",
+     "start": 60.49,
+     "end": 61.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.25,
+   "end": 62.43,
+   "text": "O Edu só apertou",
+   "words": [
+    {
+     "word": "O",
+     "start": 61.25,
+     "end": 61.67
+    },
+    {
+     "word": "Edu",
+     "start": 61.67,
+     "end": 61.85
+    },
+    {
+     "word": "só",
+     "start": 61.85,
+     "end": 62.15
+    },
+    {
+     "word": "apertou",
+     "start": 62.15,
+     "end": 62.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.47,
+   "end": 63.07,
+   "text": "um monte de botão",
+   "words": [
+    {
+     "word": "um",
+     "start": 62.47,
+     "end": 62.55
+    },
+    {
+     "word": "monte",
+     "start": 62.55,
+     "end": 62.69
+    },
+    {
+     "word": "de",
+     "start": 62.69,
+     "end": 62.81
+    },
+    {
+     "word": "botão",
+     "start": 62.81,
+     "end": 63.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.11,
+   "end": 63.93,
+   "text": "assim e fez surgir",
+   "words": [
+    {
+     "word": "assim",
+     "start": 63.11,
+     "end": 63.37
+    },
+    {
+     "word": "e",
+     "start": 63.37,
+     "end": 63.51
+    },
+    {
+     "word": "fez",
+     "start": 63.51,
+     "end": 63.61
+    },
+    {
+     "word": "surgir",
+     "start": 63.61,
+     "end": 63.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.97,
+   "end": 64.91,
+   "text": "a parede no melhor",
+   "words": [
+    {
+     "word": "a",
+     "start": 63.97,
+     "end": 64.15
+    },
+    {
+     "word": "parede",
+     "start": 64.15,
+     "end": 64.43
+    },
+    {
+     "word": "no",
+     "start": 64.43,
+     "end": 64.63
+    },
+    {
+     "word": "melhor",
+     "start": 64.63,
+     "end": 64.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.95,
+   "end": 66.08,
+   "text": "momento possível",
+   "words": [
+    {
+     "word": "momento",
+     "start": 64.95,
+     "end": 65.31
+    },
+    {
+     "word": "possível",
+     "start": 65.31,
+     "end": 66.08
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
