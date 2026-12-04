@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Shibuya, Brabox, Estagiário, CCXP, BGS, Resident Evil, FC Tokyo, lua de mel, funk, metal, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:20", "fim": "0:01:55", "titulo": "O CÉU DO JAPÃO É DIFERENTE"},
+  {"id": "02", "inicio": "0:03:00", "fim": "0:03:40", "titulo": "ESTAMOS NO FUTURO"},
+  {"id": "03", "inicio": "0:05:45", "fim": "0:06:47", "titulo": "LUA DE MEL SOZINHO NO JAPÃO"},
+  {"id": "04", "inicio": "0:07:04", "fim": "0:08:00", "titulo": "EXPOSIÇÃO DE RESIDENT EVIL EM TÓQUIO"},
+  {"id": "05", "inicio": "0:08:15", "fim": "0:08:45", "titulo": "SÓ NÃO ESCUTO METAL"}
+ ]
+}
