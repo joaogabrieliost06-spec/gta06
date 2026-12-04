@@ -1,0 +1,800 @@
+{
+ "segments": [
+  {
+   "start": 2.41,
+   "end": 3.61,
+   "text": "Tá aqui, chat, eu ia",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 2.41,
+     "end": 2.77
+    },
+    {
+     "word": "aqui,",
+     "start": 2.77,
+     "end": 2.91
+    },
+    {
+     "word": "chat,",
+     "start": 3.05,
+     "end": 3.31
+    },
+    {
+     "word": "eu",
+     "start": 3.31,
+     "end": 3.53
+    },
+    {
+     "word": "ia",
+     "start": 3.53,
+     "end": 3.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.65,
+   "end": 4.27,
+   "text": "pedir pro Edu fazer",
+   "words": [
+    {
+     "word": "pedir",
+     "start": 3.65,
+     "end": 3.79
+    },
+    {
+     "word": "pro",
+     "start": 3.79,
+     "end": 3.93
+    },
+    {
+     "word": "Edu",
+     "start": 3.93,
+     "end": 4.05
+    },
+    {
+     "word": "fazer",
+     "start": 4.05,
+     "end": 4.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.31,
+   "end": 5.64,
+   "text": "a intro, mas fiquei com vergonha, mano",
+   "words": [
+    {
+     "word": "a",
+     "start": 4.31,
+     "end": 4.41
+    },
+    {
+     "word": "intro,",
+     "start": 4.41,
+     "end": 4.51
+    },
+    {
+     "word": "mas",
+     "start": 4.51,
+     "end": 4.61
+    },
+    {
+     "word": "fiquei",
+     "start": 4.61,
+     "end": 4.75
+    },
+    {
+     "word": "com",
+     "start": 4.75,
+     "end": 4.85
+    },
+    {
+     "word": "vergonha,",
+     "start": 4.85,
+     "end": 5.25
+    },
+    {
+     "word": "mano",
+     "start": 5.25,
+     "end": 5.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.99,
+   "end": 6.87,
+   "text": "Ele fez da última",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 5.99,
+     "end": 6.45
+    },
+    {
+     "word": "fez",
+     "start": 6.45,
+     "end": 6.67
+    },
+    {
+     "word": "da",
+     "start": 6.67,
+     "end": 6.77
+    },
+    {
+     "word": "última",
+     "start": 6.77,
+     "end": 6.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.91,
+   "end": 7.71,
+   "text": "vez, eu acho, né",
+   "words": [
+    {
+     "word": "vez,",
+     "start": 6.91,
+     "end": 7.23
+    },
+    {
+     "word": "eu",
+     "start": 7.31,
+     "end": 7.39
+    },
+    {
+     "word": "acho,",
+     "start": 7.39,
+     "end": 7.59
+    },
+    {
+     "word": "né",
+     "start": 7.61,
+     "end": 7.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.75,
+   "end": 8.42,
+   "text": "Foi",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 7.75,
+     "end": 8.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.77,
+   "end": 9.84,
+   "text": "muito bom, velho",
+   "words": [
+    {
+     "word": "muito",
+     "start": 8.77,
+     "end": 8.95
+    },
+    {
+     "word": "bom,",
+     "start": 8.95,
+     "end": 9.21
+    },
+    {
+     "word": "velho",
+     "start": 9.23,
+     "end": 9.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.46,
+   "end": 12.38,
+   "text": "Fazer o cara fazer",
+   "words": [
+    {
+     "word": "Fazer",
+     "start": 11.46,
+     "end": 12.04
+    },
+    {
+     "word": "o",
+     "start": 12.04,
+     "end": 12.09
+    },
+    {
+     "word": "cara",
+     "start": 12.09,
+     "end": 12.18
+    },
+    {
+     "word": "fazer",
+     "start": 12.18,
+     "end": 12.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.42,
+   "end": 13.08,
+   "text": "meu trabalho não",
+   "words": [
+    {
+     "word": "meu",
+     "start": 12.42,
+     "end": 12.58
+    },
+    {
+     "word": "trabalho",
+     "start": 12.58,
+     "end": 12.94
+    },
+    {
+     "word": "não",
+     "start": 12.94,
+     "end": 13.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.12,
+   "end": 13.99,
+   "text": "dá, né, pô",
+   "words": [
+    {
+     "word": "dá,",
+     "start": 13.12,
+     "end": 13.28
+    },
+    {
+     "word": "né,",
+     "start": 13.34,
+     "end": 13.46
+    },
+    {
+     "word": "pô",
+     "start": 13.46,
+     "end": 13.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.06,
+   "end": 18.06,
+   "text": "Deixa eu fazer o meu próprio",
+   "words": [
+    {
+     "word": "Deixa",
+     "start": 17.06,
+     "end": 17.38
+    },
+    {
+     "word": "eu",
+     "start": 17.38,
+     "end": 17.48
+    },
+    {
+     "word": "fazer",
+     "start": 17.48,
+     "end": 17.68
+    },
+    {
+     "word": "o",
+     "start": 17.68,
+     "end": 17.78
+    },
+    {
+     "word": "meu",
+     "start": 17.78,
+     "end": 17.88
+    },
+    {
+     "word": "próprio",
+     "start": 17.88,
+     "end": 18.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.1,
+   "end": 18.99,
+   "text": "trabalho, né",
+   "words": [
+    {
+     "word": "trabalho,",
+     "start": 18.1,
+     "end": 18.54
+    },
+    {
+     "word": "né",
+     "start": 18.56,
+     "end": 18.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.3,
+   "end": 20.46,
+   "text": "Pede pro Funk fazer",
+   "words": [
+    {
+     "word": "Pede",
+     "start": 19.3,
+     "end": 19.74
+    },
+    {
+     "word": "pro",
+     "start": 19.74,
+     "end": 19.92
+    },
+    {
+     "word": "Funk",
+     "start": 19.92,
+     "end": 20.18
+    },
+    {
+     "word": "fazer",
+     "start": 20.18,
+     "end": 20.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.5,
+   "end": 21.1,
+   "text": "a intro do Edu",
+   "words": [
+    {
+     "word": "a",
+     "start": 20.5,
+     "end": 20.6
+    },
+    {
+     "word": "intro",
+     "start": 20.6,
+     "end": 20.74
+    },
+    {
+     "word": "do",
+     "start": 20.74,
+     "end": 20.86
+    },
+    {
+     "word": "Edu",
+     "start": 20.86,
+     "end": 21.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.14,
+   "end": 21.87,
+   "text": "Funk",
+   "words": [
+    {
+     "word": "Funk",
+     "start": 21.14,
+     "end": 21.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.59,
+   "end": 24.8,
+   "text": "tá mutado, pô",
+   "words": [
+    {
+     "word": "tá",
+     "start": 23.59,
+     "end": 23.73
+    },
+    {
+     "word": "mutado,",
+     "start": 23.73,
+     "end": 24.19
+    },
+    {
+     "word": "pô",
+     "start": 24.21,
+     "end": 24.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.07,
+   "end": 28.66,
+   "text": "Funk tá mutado Ah",
+   "words": [
+    {
+     "word": "Funk",
+     "start": 27.07,
+     "end": 27.29
+    },
+    {
+     "word": "tá",
+     "start": 27.29,
+     "end": 27.43
+    },
+    {
+     "word": "mutado",
+     "start": 27.43,
+     "end": 27.95
+    },
+    {
+     "word": "Ah",
+     "start": 27.95,
+     "end": 28.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.24,
+   "end": 35.88,
+   "text": "não vou pedir não",
+   "words": [
+    {
+     "word": "não",
+     "start": 35.24,
+     "end": 35.36
+    },
+    {
+     "word": "vou",
+     "start": 35.36,
+     "end": 35.46
+    },
+    {
+     "word": "pedir",
+     "start": 35.46,
+     "end": 35.68
+    },
+    {
+     "word": "não",
+     "start": 35.68,
+     "end": 35.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.92,
+   "end": 36.64,
+   "text": "chat Tenho vergonha",
+   "words": [
+    {
+     "word": "chat",
+     "start": 35.92,
+     "end": 36.02
+    },
+    {
+     "word": "Tenho",
+     "start": 36.02,
+     "end": 36.26
+    },
+    {
+     "word": "vergonha",
+     "start": 36.26,
+     "end": 36.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.68,
+   "end": 37.39,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 36.68,
+     "end": 37.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.38,
+   "end": 39.06,
+   "text": "Vou pedir não, mano",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 38.38,
+     "end": 38.54
+    },
+    {
+     "word": "pedir",
+     "start": 38.54,
+     "end": 38.76
+    },
+    {
+     "word": "não,",
+     "start": 38.76,
+     "end": 38.92
+    },
+    {
+     "word": "mano",
+     "start": 39.0,
+     "end": 39.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.1,
+   "end": 40.14,
+   "text": "Vou começar agora já",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 39.1,
+     "end": 39.22
+    },
+    {
+     "word": "começar",
+     "start": 39.22,
+     "end": 39.5
+    },
+    {
+     "word": "agora",
+     "start": 39.5,
+     "end": 39.86
+    },
+    {
+     "word": "já",
+     "start": 39.86,
+     "end": 40.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.18,
+   "end": 41.68,
+   "text": "Já vou puxar eles",
+   "words": [
+    {
+     "word": "Já",
+     "start": 40.18,
+     "end": 40.62
+    },
+    {
+     "word": "vou",
+     "start": 41.02,
+     "end": 41.14
+    },
+    {
+     "word": "puxar",
+     "start": 41.14,
+     "end": 41.52
+    },
+    {
+     "word": "eles",
+     "start": 41.52,
+     "end": 41.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.72,
+   "end": 42.44,
+   "text": "aqui Falar, opa",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 41.72,
+     "end": 41.92
+    },
+    {
+     "word": "Falar,",
+     "start": 41.92,
+     "end": 42.1
+    },
+    {
+     "word": "opa",
+     "start": 42.26,
+     "end": 42.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.48,
+   "end": 43.17,
+   "text": "tô pronto",
+   "words": [
+    {
+     "word": "tô",
+     "start": 42.48,
+     "end": 42.52
+    },
+    {
+     "word": "pronto",
+     "start": 42.52,
+     "end": 43.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.21,
+   "end": 44.3,
+   "text": "Vambora, mano",
+   "words": [
+    {
+     "word": "Vambora,",
+     "start": 43.21,
+     "end": 43.83
+    },
+    {
+     "word": "mano",
+     "start": 43.83,
+     "end": 44.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.19,
+   "end": 46.7,
+   "text": "Tenho vergonha, mano",
+   "words": [
+    {
+     "word": "Tenho",
+     "start": 45.19,
+     "end": 45.75
+    },
+    {
+     "word": "vergonha,",
+     "start": 45.75,
+     "end": 46.21
+    },
+    {
+     "word": "mano",
+     "start": 46.21,
+     "end": 46.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.74,
+   "end": 47.52,
+   "text": "Tenho vergonha",
+   "words": [
+    {
+     "word": "Tenho",
+     "start": 46.74,
+     "end": 47.06
+    },
+    {
+     "word": "vergonha",
+     "start": 47.06,
+     "end": 47.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.56,
+   "end": 48.43,
+   "text": "velho Caralho, mano",
+   "words": [
+    {
+     "word": "velho",
+     "start": 47.56,
+     "end": 47.9
+    },
+    {
+     "word": "Caralho,",
+     "start": 47.9,
+     "end": 48.28
+    },
+    {
+     "word": "mano",
+     "start": 48.38,
+     "end": 48.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.46,
+   "end": 49.02,
+   "text": "O Edu é muito",
+   "words": [
+    {
+     "word": "O",
+     "start": 48.46,
+     "end": 48.72
+    },
+    {
+     "word": "Edu",
+     "start": 48.72,
+     "end": 48.82
+    },
+    {
+     "word": "é",
+     "start": 48.82,
+     "end": 48.88
+    },
+    {
+     "word": "muito",
+     "start": 48.88,
+     "end": 49.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.06,
+   "end": 49.8,
+   "text": "mais bonito que eu",
+   "words": [
+    {
+     "word": "mais",
+     "start": 49.06,
+     "end": 49.22
+    },
+    {
+     "word": "bonito",
+     "start": 49.22,
+     "end": 49.5
+    },
+    {
+     "word": "que",
+     "start": 49.5,
+     "end": 49.68
+    },
+    {
+     "word": "eu",
+     "start": 49.68,
+     "end": 49.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.84,
+   "end": 50.78,
+   "text": "Que saco isso?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 49.84,
+     "end": 49.98
+    },
+    {
+     "word": "saco",
+     "start": 49.98,
+     "end": 50.48
+    },
+    {
+     "word": "isso?",
+     "start": 50.48,
+     "end": 50.78
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
