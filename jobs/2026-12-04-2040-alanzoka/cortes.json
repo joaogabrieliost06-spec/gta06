@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Arkheron, Edu, Funky, Dala, Edani, Chashur, Leodin, santuário, destruidor, AFK, banir, noiva cadáver, bot, player, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:58", "fim": "0:03:44", "titulo": "ENTREI E NÃO SEI SAIR"},
+  {"id": "02", "inicio": "0:09:56", "fim": "0:10:42", "titulo": "TÔ PRESO, VOU MORRER"},
+  {"id": "03", "inicio": "0:12:11", "fim": "0:13:00", "titulo": "VIREI UMA NOIVA CADÁVER"},
+  {"id": "04", "inicio": "0:15:32", "fim": "0:16:49", "titulo": "BANI UM E O CARA VOLTOU"}
+ ]
+}
