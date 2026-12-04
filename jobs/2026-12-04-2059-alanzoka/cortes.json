@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Arkheron, Edu, Funky, Dala, Edani, Leodin, Chashur, Pináculo, Ascensão, Mortal Kombat, lixo, lobby, bot, player, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:26", "fim": "0:01:25", "titulo": "NEM CLICARAM!"},
+  {"id": "02", "inicio": "0:01:27", "fim": "0:02:23", "titulo": "NA MALDADE PURA"},
+  {"id": "03", "inicio": "0:07:43", "fim": "0:08:50", "titulo": "O MAIS NOVO DO LOBBY TEM QUASE 40"},
+  {"id": "04", "inicio": "0:12:32", "fim": "0:13:15", "titulo": "MATEI OS TRÊS"}
+ ]
+}
