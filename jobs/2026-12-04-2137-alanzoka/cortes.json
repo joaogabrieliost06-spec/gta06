@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Cap, Edu, Galago, Galagol, Funky, sushi, temaki, pudim, Very Safe Dino Park, Dino, Comic Con, playtest, GTA 6, mago, rei, marreta, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:38", "fim": "0:02:37", "titulo": "ELE NÃO COME NADA QUE É VERDE"},
+  {"id": "02", "inicio": "0:03:11", "fim": "0:04:28", "titulo": "O MELHOR PUDIM DO MUNDO"},
+  {"id": "03", "inicio": "0:07:36", "fim": "0:08:43", "titulo": "O JOGO DO DINO SEM O DINO"},
+  {"id": "04", "inicio": "0:14:25", "fim": "0:15:33", "titulo": "O CAP TÁ IGUAL NA VIDA REAL"},
+  {"id": "05", "inicio": "0:17:02", "fim": "0:17:57", "titulo": "PRECISO DE UM DETOX DE GTA 6"}
+ ]
+}
