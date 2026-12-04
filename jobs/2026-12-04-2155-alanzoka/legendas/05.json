@@ -1,0 +1,1472 @@
+{
+ "segments": [
+  {
+   "start": 0.87,
+   "end": 1.51,
+   "text": "A gente tem que construir",
+   "words": [
+    {
+     "word": "A",
+     "start": 0.87,
+     "end": 1.07
+    },
+    {
+     "word": "gente",
+     "start": 1.07,
+     "end": 1.13
+    },
+    {
+     "word": "tem",
+     "start": 1.13,
+     "end": 1.25
+    },
+    {
+     "word": "que",
+     "start": 1.25,
+     "end": 1.33
+    },
+    {
+     "word": "construir",
+     "start": 1.33,
+     "end": 1.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.55,
+   "end": 2.32,
+   "text": "um banco",
+   "words": [
+    {
+     "word": "um",
+     "start": 1.55,
+     "end": 1.67
+    },
+    {
+     "word": "banco",
+     "start": 1.67,
+     "end": 2.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.95,
+   "end": 6.29,
+   "text": "que construir banheiro também, pô",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.95,
+     "end": 5.07
+    },
+    {
+     "word": "construir",
+     "start": 5.07,
+     "end": 5.27
+    },
+    {
+     "word": "banheiro",
+     "start": 5.27,
+     "end": 5.63
+    },
+    {
+     "word": "também,",
+     "start": 5.63,
+     "end": 5.87
+    },
+    {
+     "word": "pô",
+     "start": 5.99,
+     "end": 6.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.33,
+   "end": 7.37,
+   "text": "tem que comprar",
+   "words": [
+    {
+     "word": "tem",
+     "start": 6.33,
+     "end": 6.47
+    },
+    {
+     "word": "que",
+     "start": 6.47,
+     "end": 6.59
+    },
+    {
+     "word": "comprar",
+     "start": 6.59,
+     "end": 7.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.41,
+   "end": 8.27,
+   "text": "é, toaletes",
+   "words": [
+    {
+     "word": "é,",
+     "start": 7.41,
+     "end": 7.55
+    },
+    {
+     "word": "toaletes",
+     "start": 7.73,
+     "end": 8.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.31,
+   "end": 9.31,
+   "text": "toaletes Meu Deus",
+   "words": [
+    {
+     "word": "toaletes",
+     "start": 8.31,
+     "end": 8.79
+    },
+    {
+     "word": "Meu",
+     "start": 8.79,
+     "end": 9.23
+    },
+    {
+     "word": "Deus",
+     "start": 9.23,
+     "end": 9.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.35,
+   "end": 10.47,
+   "text": "eu botei um banco sem querer aqui",
+   "words": [
+    {
+     "word": "eu",
+     "start": 9.35,
+     "end": 9.39
+    },
+    {
+     "word": "botei",
+     "start": 9.39,
+     "end": 9.57
+    },
+    {
+     "word": "um",
+     "start": 9.57,
+     "end": 9.62
+    },
+    {
+     "word": "banco",
+     "start": 9.62,
+     "end": 9.79
+    },
+    {
+     "word": "sem",
+     "start": 9.79,
+     "end": 9.97
+    },
+    {
+     "word": "querer",
+     "start": 9.97,
+     "end": 10.17
+    },
+    {
+     "word": "aqui",
+     "start": 10.17,
+     "end": 10.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.51,
+   "end": 11.44,
+   "text": "mano, como é que tira?",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 10.51,
+     "end": 10.59
+    },
+    {
+     "word": "como",
+     "start": 10.69,
+     "end": 10.77
+    },
+    {
+     "word": "é",
+     "start": 10.77,
+     "end": 10.82
+    },
+    {
+     "word": "que",
+     "start": 10.82,
+     "end": 10.91
+    },
+    {
+     "word": "tira?",
+     "start": 10.91,
+     "end": 11.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.54,
+   "end": 12.99,
+   "text": "Quanto é que",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 12.54,
+     "end": 12.86
+    },
+    {
+     "word": "é",
+     "start": 12.86,
+     "end": 12.94
+    },
+    {
+     "word": "que",
+     "start": 12.94,
+     "end": 12.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.0,
+   "end": 13.83,
+   "text": "é um toalete?",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.0,
+     "end": 13.02
+    },
+    {
+     "word": "um",
+     "start": 13.02,
+     "end": 13.12
+    },
+    {
+     "word": "toalete?",
+     "start": 13.12,
+     "end": 13.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.02,
+   "end": 14.91,
+   "text": "120 mil",
+   "words": [
+    {
+     "word": "120",
+     "start": 14.02,
+     "end": 14.34
+    },
+    {
+     "word": "mil",
+     "start": 14.34,
+     "end": 14.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.14,
+   "end": 15.79,
+   "text": "vou",
+   "words": [
+    {
+     "word": "vou",
+     "start": 15.14,
+     "end": 15.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.39,
+   "end": 18.11,
+   "text": "Como é que remove",
+   "words": [
+    {
+     "word": "Como",
+     "start": 17.39,
+     "end": 17.71
+    },
+    {
+     "word": "é",
+     "start": 17.71,
+     "end": 17.83
+    },
+    {
+     "word": "que",
+     "start": 17.83,
+     "end": 17.89
+    },
+    {
+     "word": "remove",
+     "start": 17.89,
+     "end": 18.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.15,
+   "end": 19.02,
+   "text": "o banco?",
+   "words": [
+    {
+     "word": "o",
+     "start": 18.15,
+     "end": 18.43
+    },
+    {
+     "word": "banco?",
+     "start": 18.43,
+     "end": 19.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.49,
+   "end": 20.09,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 19.49,
+     "end": 20.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.79,
+   "end": 21.67,
+   "text": "gente já não tem um banheiro?",
+   "words": [
+    {
+     "word": "gente",
+     "start": 20.79,
+     "end": 20.85
+    },
+    {
+     "word": "já",
+     "start": 20.85,
+     "end": 20.95
+    },
+    {
+     "word": "não",
+     "start": 20.95,
+     "end": 21.01
+    },
+    {
+     "word": "tem",
+     "start": 21.01,
+     "end": 21.11
+    },
+    {
+     "word": "um",
+     "start": 21.11,
+     "end": 21.19
+    },
+    {
+     "word": "banheiro?",
+     "start": 21.19,
+     "end": 21.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.71,
+   "end": 22.92,
+   "text": "Cadê o banheiro que ela comprou?",
+   "words": [
+    {
+     "word": "Cadê",
+     "start": 21.71,
+     "end": 21.97
+    },
+    {
+     "word": "o",
+     "start": 21.97,
+     "end": 22.03
+    },
+    {
+     "word": "banheiro",
+     "start": 22.03,
+     "end": 22.15
+    },
+    {
+     "word": "que",
+     "start": 22.15,
+     "end": 22.23
+    },
+    {
+     "word": "ela",
+     "start": 22.23,
+     "end": 22.33
+    },
+    {
+     "word": "comprou?",
+     "start": 22.33,
+     "end": 22.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.58,
+   "end": 24.46,
+   "text": "Eu botei um banheiro, eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 23.58,
+     "end": 23.78
+    },
+    {
+     "word": "botei",
+     "start": 23.78,
+     "end": 24.04
+    },
+    {
+     "word": "um",
+     "start": 24.04,
+     "end": 24.14
+    },
+    {
+     "word": "banheiro,",
+     "start": 24.14,
+     "end": 24.36
+    },
+    {
+     "word": "eu",
+     "start": 24.38,
+     "end": 24.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.5,
+   "end": 24.96,
+   "text": "botei um",
+   "words": [
+    {
+     "word": "botei",
+     "start": 24.5,
+     "end": 24.82
+    },
+    {
+     "word": "um",
+     "start": 24.82,
+     "end": 24.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.0,
+   "end": 25.48,
+   "text": "Ah, eu vou comprar",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 25.0,
+     "end": 25.14
+    },
+    {
+     "word": "eu",
+     "start": 25.2,
+     "end": 25.26
+    },
+    {
+     "word": "vou",
+     "start": 25.26,
+     "end": 25.34
+    },
+    {
+     "word": "comprar",
+     "start": 25.34,
+     "end": 25.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.52,
+   "end": 26.14,
+   "text": "alguma coisa também",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 25.52,
+     "end": 25.66
+    },
+    {
+     "word": "coisa",
+     "start": 25.66,
+     "end": 25.88
+    },
+    {
+     "word": "também",
+     "start": 25.88,
+     "end": 26.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.18,
+   "end": 26.96,
+   "text": "eu vou comprar alguma coisa Como",
+   "words": [
+    {
+     "word": "eu",
+     "start": 26.18,
+     "end": 26.28
+    },
+    {
+     "word": "vou",
+     "start": 26.28,
+     "end": 26.4
+    },
+    {
+     "word": "comprar",
+     "start": 26.4,
+     "end": 26.56
+    },
+    {
+     "word": "alguma",
+     "start": 26.56,
+     "end": 26.72
+    },
+    {
+     "word": "coisa",
+     "start": 26.72,
+     "end": 26.88
+    },
+    {
+     "word": "Como",
+     "start": 26.88,
+     "end": 26.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.0,
+   "end": 27.58,
+   "text": "é que cancela",
+   "words": [
+    {
+     "word": "é",
+     "start": 27.0,
+     "end": 27.1
+    },
+    {
+     "word": "que",
+     "start": 27.1,
+     "end": 27.18
+    },
+    {
+     "word": "cancela",
+     "start": 27.18,
+     "end": 27.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.62,
+   "end": 28.4,
+   "text": "o banco, mano?",
+   "words": [
+    {
+     "word": "o",
+     "start": 27.62,
+     "end": 27.7
+    },
+    {
+     "word": "banco,",
+     "start": 27.7,
+     "end": 28.02
+    },
+    {
+     "word": "mano?",
+     "start": 28.18,
+     "end": 28.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.44,
+   "end": 29.62,
+   "text": "Os devs não pensaram em cancelar",
+   "words": [
+    {
+     "word": "Os",
+     "start": 28.44,
+     "end": 28.52
+    },
+    {
+     "word": "devs",
+     "start": 28.52,
+     "end": 28.64
+    },
+    {
+     "word": "não",
+     "start": 28.64,
+     "end": 28.74
+    },
+    {
+     "word": "pensaram",
+     "start": 28.74,
+     "end": 29.14
+    },
+    {
+     "word": "em",
+     "start": 29.14,
+     "end": 29.28
+    },
+    {
+     "word": "cancelar",
+     "start": 29.28,
+     "end": 29.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.66,
+   "end": 30.51,
+   "text": "os itens",
+   "words": [
+    {
+     "word": "os",
+     "start": 29.66,
+     "end": 29.82
+    },
+    {
+     "word": "itens",
+     "start": 29.82,
+     "end": 30.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.49,
+   "end": 43.23,
+   "text": "botei sem querer",
+   "words": [
+    {
+     "word": "botei",
+     "start": 42.49,
+     "end": 42.87
+    },
+    {
+     "word": "sem",
+     "start": 42.87,
+     "end": 43.01
+    },
+    {
+     "word": "querer",
+     "start": 43.01,
+     "end": 43.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.27,
+   "end": 43.93,
+   "text": "não sei tirar",
+   "words": [
+    {
+     "word": "não",
+     "start": 43.27,
+     "end": 43.35
+    },
+    {
+     "word": "sei",
+     "start": 43.35,
+     "end": 43.49
+    },
+    {
+     "word": "tirar",
+     "start": 43.49,
+     "end": 43.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.97,
+   "end": 44.57,
+   "text": "cara",
+   "words": [
+    {
+     "word": "cara",
+     "start": 43.97,
+     "end": 44.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.14,
+   "end": 45.76,
+   "text": "Não, mano, eu vou",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 45.14,
+     "end": 45.38
+    },
+    {
+     "word": "mano,",
+     "start": 45.46,
+     "end": 45.54
+    },
+    {
+     "word": "eu",
+     "start": 45.62,
+     "end": 45.68
+    },
+    {
+     "word": "vou",
+     "start": 45.68,
+     "end": 45.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.8,
+   "end": 46.48,
+   "text": "ser da cabeça",
+   "words": [
+    {
+     "word": "ser",
+     "start": 45.8,
+     "end": 45.88
+    },
+    {
+     "word": "da",
+     "start": 45.88,
+     "end": 46.06
+    },
+    {
+     "word": "cabeça",
+     "start": 46.06,
+     "end": 46.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.52,
+   "end": 47.26,
+   "text": "velho, o banco pra olhar",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 46.52,
+     "end": 46.58
+    },
+    {
+     "word": "o",
+     "start": 46.6,
+     "end": 46.72
+    },
+    {
+     "word": "banco",
+     "start": 46.72,
+     "end": 46.92
+    },
+    {
+     "word": "pra",
+     "start": 46.92,
+     "end": 47.1
+    },
+    {
+     "word": "olhar",
+     "start": 47.1,
+     "end": 47.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.3,
+   "end": 49.11,
+   "text": "o dinossauro, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 47.3,
+     "end": 48.0
+    },
+    {
+     "word": "dinossauro,",
+     "start": 48.0,
+     "end": 48.68
+    },
+    {
+     "word": "mano",
+     "start": 48.74,
+     "end": 49.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.16,
+   "end": 51.86,
+   "text": "Para de bater",
+   "words": [
+    {
+     "word": "Para",
+     "start": 51.16,
+     "end": 51.54
+    },
+    {
+     "word": "de",
+     "start": 51.54,
+     "end": 51.68
+    },
+    {
+     "word": "bater",
+     "start": 51.68,
+     "end": 51.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.9,
+   "end": 52.44,
+   "text": "na grade",
+   "words": [
+    {
+     "word": "na",
+     "start": 51.9,
+     "end": 52.1
+    },
+    {
+     "word": "grade",
+     "start": 52.1,
+     "end": 52.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.48,
+   "end": 53.25,
+   "text": "seu animal!",
+   "words": [
+    {
+     "word": "seu",
+     "start": 52.48,
+     "end": 52.62
+    },
+    {
+     "word": "animal!",
+     "start": 52.62,
+     "end": 53.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.52,
+   "end": 54.42,
+   "text": "O animal tá batendo",
+   "words": [
+    {
+     "word": "O",
+     "start": 53.52,
+     "end": 53.58
+    },
+    {
+     "word": "animal",
+     "start": 53.58,
+     "end": 53.86
+    },
+    {
+     "word": "tá",
+     "start": 53.86,
+     "end": 54.06
+    },
+    {
+     "word": "batendo",
+     "start": 54.06,
+     "end": 54.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.46,
+   "end": 55.35,
+   "text": "na grade!",
+   "words": [
+    {
+     "word": "na",
+     "start": 54.46,
+     "end": 54.66
+    },
+    {
+     "word": "grade!",
+     "start": 54.66,
+     "end": 55.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.95,
+   "end": 57.2,
+   "text": "Para, seu animal!",
+   "words": [
+    {
+     "word": "Para,",
+     "start": 55.95,
+     "end": 56.33
+    },
+    {
+     "word": "seu",
+     "start": 56.51,
+     "end": 56.61
+    },
+    {
+     "word": "animal!",
+     "start": 56.61,
+     "end": 57.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.33,
+   "end": 57.99,
+   "text": "maluco, cara, tá",
+   "words": [
+    {
+     "word": "maluco,",
+     "start": 57.33,
+     "end": 57.71
+    },
+    {
+     "word": "cara,",
+     "start": 57.75,
+     "end": 57.85
+    },
+    {
+     "word": "tá",
+     "start": 57.93,
+     "end": 57.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.03,
+   "end": 58.88,
+   "text": "maluco o bichinho!",
+   "words": [
+    {
+     "word": "maluco",
+     "start": 58.03,
+     "end": 58.39
+    },
+    {
+     "word": "o",
+     "start": 58.39,
+     "end": 58.53
+    },
+    {
+     "word": "bichinho!",
+     "start": 58.53,
+     "end": 58.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.69,
+   "end": 60.55,
+   "text": "Ô, danificado, você",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 59.69,
+     "end": 60.07
+    },
+    {
+     "word": "danificado,",
+     "start": 60.07,
+     "end": 60.45
+    },
+    {
+     "word": "você",
+     "start": 60.47,
+     "end": 60.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.59,
+   "end": 62.11,
+   "text": "tá maluco? Corre mesmo, corre",
+   "words": [
+    {
+     "word": "tá",
+     "start": 60.59,
+     "end": 60.65
+    },
+    {
+     "word": "maluco?",
+     "start": 60.65,
+     "end": 61.07
+    },
+    {
+     "word": "Corre",
+     "start": 61.07,
+     "end": 61.71
+    },
+    {
+     "word": "mesmo,",
+     "start": 61.71,
+     "end": 61.93
+    },
+    {
+     "word": "corre",
+     "start": 62.03,
+     "end": 62.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.15,
+   "end": 62.75,
+   "text": "mesmo",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 62.15,
+     "end": 62.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.38,
+   "end": 64.12,
+   "text": "É, é?",
+   "words": [
+    {
+     "word": "É,",
+     "start": 63.38,
+     "end": 63.82
+    },
+    {
+     "word": "é?",
+     "start": 63.94,
+     "end": 64.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.16,
+   "end": 65.17,
+   "text": "Então toma aqui",
+   "words": [
+    {
+     "word": "Então",
+     "start": 64.16,
+     "end": 64.26
+    },
+    {
+     "word": "toma",
+     "start": 64.26,
+     "end": 64.7
+    },
+    {
+     "word": "aqui",
+     "start": 64.7,
+     "end": 65.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.67,
+   "end": 69.0,
+   "text": "Ah, peraí, pô",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 67.67,
+     "end": 68.11
+    },
+    {
+     "word": "peraí,",
+     "start": 68.11,
+     "end": 68.55
+    },
+    {
+     "word": "pô",
+     "start": 68.67,
+     "end": 69.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.01,
+   "end": 70.48,
+   "text": "Como é que",
+   "words": [
+    {
+     "word": "Como",
+     "start": 70.01,
+     "end": 70.33
+    },
+    {
+     "word": "é",
+     "start": 70.33,
+     "end": 70.43
+    },
+    {
+     "word": "que",
+     "start": 70.43,
+     "end": 70.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.47,
+   "end": 71.41,
+   "text": "jogar arma fora",
+   "words": [
+    {
+     "word": "jogar",
+     "start": 70.47,
+     "end": 70.69
+    },
+    {
+     "word": "arma",
+     "start": 70.69,
+     "end": 70.95
+    },
+    {
+     "word": "fora",
+     "start": 70.95,
+     "end": 71.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.45,
+   "end": 72.04,
+   "text": "mano? Essas armas vão",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 71.45,
+     "end": 71.53
+    },
+    {
+     "word": "Essas",
+     "start": 71.65,
+     "end": 71.87
+    },
+    {
+     "word": "armas",
+     "start": 71.87,
+     "end": 71.99
+    },
+    {
+     "word": "vão",
+     "start": 71.99,
+     "end": 72.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.07,
+   "end": 73.04,
+   "text": "ficar quicando",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 72.07,
+     "end": 72.19
+    },
+    {
+     "word": "quicando",
+     "start": 72.19,
+     "end": 73.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.98,
+   "end": 76.17,
+   "text": "Cadê a coisa?",
+   "words": [
+    {
+     "word": "Cadê",
+     "start": 74.98,
+     "end": 75.28
+    },
+    {
+     "word": "a",
+     "start": 75.28,
+     "end": 75.46
+    },
+    {
+     "word": "coisa?",
+     "start": 75.46,
+     "end": 76.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.57,
+   "end": 77.27,
+   "text": "Gente, o dev não",
+   "words": [
+    {
+     "word": "Gente,",
+     "start": 76.57,
+     "end": 76.83
+    },
+    {
+     "word": "o",
+     "start": 76.95,
+     "end": 77.0
+    },
+    {
+     "word": "dev",
+     "start": 77.0,
+     "end": 77.11
+    },
+    {
+     "word": "não",
+     "start": 77.11,
+     "end": 77.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.31,
+   "end": 78.2,
+   "text": "pensou nisso",
+   "words": [
+    {
+     "word": "pensou",
+     "start": 77.31,
+     "end": 77.67
+    },
+    {
+     "word": "nisso",
+     "start": 77.67,
+     "end": 78.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.67,
+   "end": 80.55,
+   "text": "Aqui, ó, saco",
+   "words": [
+    {
+     "word": "Aqui,",
+     "start": 79.67,
+     "end": 80.11
+    },
+    {
+     "word": "ó,",
+     "start": 80.23,
+     "end": 80.28
+    },
+    {
+     "word": "saco",
+     "start": 80.33,
+     "end": 80.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.59,
+   "end": 81.21,
+   "text": "de lixo tá aqui",
+   "words": [
+    {
+     "word": "de",
+     "start": 80.59,
+     "end": 80.67
+    },
+    {
+     "word": "lixo",
+     "start": 80.67,
+     "end": 80.91
+    },
+    {
+     "word": "tá",
+     "start": 80.91,
+     "end": 81.03
+    },
+    {
+     "word": "aqui",
+     "start": 81.03,
+     "end": 81.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.25,
+   "end": 82.19,
+   "text": "no lixo, Eu falei",
+   "words": [
+    {
+     "word": "no",
+     "start": 81.25,
+     "end": 81.37
+    },
+    {
+     "word": "lixo,",
+     "start": 81.37,
+     "end": 81.69
+    },
+    {
+     "word": "Eu",
+     "start": 81.69,
+     "end": 81.83
+    },
+    {
+     "word": "falei",
+     "start": 81.83,
+     "end": 82.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.23,
+   "end": 84.02,
+   "text": "umas 30 vezes, cara",
+   "words": [
+    {
+     "word": "umas",
+     "start": 82.23,
+     "end": 82.45
+    },
+    {
+     "word": "30",
+     "start": 82.45,
+     "end": 82.75
+    },
+    {
+     "word": "vezes,",
+     "start": 82.75,
+     "end": 83.27
+    },
+    {
+     "word": "cara",
+     "start": 83.49,
+     "end": 84.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.21,
+   "end": 85.93,
+   "text": "Meu Deus do",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 85.21,
+     "end": 85.65
+    },
+    {
+     "word": "Deus",
+     "start": 85.65,
+     "end": 85.83
+    },
+    {
+     "word": "do",
+     "start": 85.83,
+     "end": 85.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.97,
+   "end": 86.45,
+   "text": "céu",
+   "words": [
+    {
+     "word": "céu",
+     "start": 85.97,
+     "end": 86.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.49,
+   "end": 87.09,
+   "text": "Ai",
+   "words": [
+    {
+     "word": "Ai",
+     "start": 86.49,
+     "end": 87.09
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
