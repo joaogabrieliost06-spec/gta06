@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Cap, Edu, Funky, Galagol, Sangra, Dercy, Very Safe Dino Park, Dino, dinossauro, Triceratops, Sopranos, Twitch, CEO, cocô, marreta, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:03:33", "fim": "0:04:26", "titulo": "O EDU É BEM TREINADO"},
+  {"id": "02", "inicio": "0:13:09", "fim": "0:14:11", "titulo": "ME DERAM SPOILER DE SOPRANOS"},
+  {"id": "03", "inicio": "0:14:24", "fim": "0:15:19", "titulo": "ATÉ O DINO É INCOMPETENTE"},
+  {"id": "04", "inicio": "0:17:10", "fim": "0:18:30", "titulo": "SOLTARAM O DINOSSAURO DE NOVO"}
+ ]
+}
