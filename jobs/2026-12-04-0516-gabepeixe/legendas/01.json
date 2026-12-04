@@ -1,0 +1,928 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.74,
+   "text": "Tem nem perigo",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "nem",
+     "start": 0.14,
+     "end": 0.3
+    },
+    {
+     "word": "perigo",
+     "start": 0.3,
+     "end": 0.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.78,
+   "end": 1.32,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 0.78,
+     "end": 1.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.36,
+   "end": 2.16,
+   "text": "tá maluco, ele tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 1.36,
+     "end": 1.52
+    },
+    {
+     "word": "maluco,",
+     "start": 1.52,
+     "end": 1.88
+    },
+    {
+     "word": "ele",
+     "start": 1.88,
+     "end": 2.02
+    },
+    {
+     "word": "tá",
+     "start": 2.02,
+     "end": 2.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.2,
+   "end": 2.96,
+   "text": "viajando Tá",
+   "words": [
+    {
+     "word": "viajando",
+     "start": 2.2,
+     "end": 2.86
+    },
+    {
+     "word": "Tá",
+     "start": 2.86,
+     "end": 2.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.0,
+   "end": 3.79,
+   "text": "viajando",
+   "words": [
+    {
+     "word": "viajando",
+     "start": 3.0,
+     "end": 3.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.88,
+   "end": 5.71,
+   "text": "aqui é 24 horas, não vou",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 4.88,
+     "end": 4.94
+    },
+    {
+     "word": "é",
+     "start": 4.94,
+     "end": 5.02
+    },
+    {
+     "word": "24",
+     "start": 5.02,
+     "end": 5.34
+    },
+    {
+     "word": "horas,",
+     "start": 5.34,
+     "end": 5.58
+    },
+    {
+     "word": "não",
+     "start": 5.58,
+     "end": 5.66
+    },
+    {
+     "word": "vou",
+     "start": 5.66,
+     "end": 5.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.72,
+   "end": 6.3,
+   "text": "nem fechar a live",
+   "words": [
+    {
+     "word": "nem",
+     "start": 5.72,
+     "end": 5.82
+    },
+    {
+     "word": "fechar",
+     "start": 5.82,
+     "end": 6.06
+    },
+    {
+     "word": "a",
+     "start": 6.06,
+     "end": 6.14
+    },
+    {
+     "word": "live",
+     "start": 6.14,
+     "end": 6.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.34,
+   "end": 7.2,
+   "text": "Não, não tem como",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 6.34,
+     "end": 6.7
+    },
+    {
+     "word": "não",
+     "start": 6.82,
+     "end": 7.02
+    },
+    {
+     "word": "tem",
+     "start": 7.02,
+     "end": 7.1
+    },
+    {
+     "word": "como",
+     "start": 7.1,
+     "end": 7.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.24,
+   "end": 8.64,
+   "text": "fechar é 24 horas, irmão, não",
+   "words": [
+    {
+     "word": "fechar",
+     "start": 7.24,
+     "end": 7.4
+    },
+    {
+     "word": "é",
+     "start": 7.4,
+     "end": 7.52
+    },
+    {
+     "word": "24",
+     "start": 7.52,
+     "end": 7.7
+    },
+    {
+     "word": "horas,",
+     "start": 7.7,
+     "end": 8.12
+    },
+    {
+     "word": "irmão,",
+     "start": 8.26,
+     "end": 8.44
+    },
+    {
+     "word": "não",
+     "start": 8.44,
+     "end": 8.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.68,
+   "end": 9.24,
+   "text": "tem nem perigo",
+   "words": [
+    {
+     "word": "tem",
+     "start": 8.68,
+     "end": 8.82
+    },
+    {
+     "word": "nem",
+     "start": 8.82,
+     "end": 8.94
+    },
+    {
+     "word": "perigo",
+     "start": 8.94,
+     "end": 9.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.28,
+   "end": 10.26,
+   "text": "Não, de verdade Ah",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 9.28,
+     "end": 9.64
+    },
+    {
+     "word": "de",
+     "start": 9.72,
+     "end": 9.82
+    },
+    {
+     "word": "verdade",
+     "start": 9.82,
+     "end": 10.1
+    },
+    {
+     "word": "Ah",
+     "start": 10.1,
+     "end": 10.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.3,
+   "end": 11.24,
+   "text": "tô todo fudido mesmo",
+   "words": [
+    {
+     "word": "tô",
+     "start": 10.3,
+     "end": 10.38
+    },
+    {
+     "word": "todo",
+     "start": 10.38,
+     "end": 10.6
+    },
+    {
+     "word": "fudido",
+     "start": 10.6,
+     "end": 11.02
+    },
+    {
+     "word": "mesmo",
+     "start": 11.02,
+     "end": 11.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.28,
+   "end": 11.9,
+   "text": "Não fechar, não, não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 11.28,
+     "end": 11.46
+    },
+    {
+     "word": "fechar,",
+     "start": 11.46,
+     "end": 11.6
+    },
+    {
+     "word": "não,",
+     "start": 11.62,
+     "end": 11.76
+    },
+    {
+     "word": "não",
+     "start": 11.76,
+     "end": 11.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.94,
+   "end": 12.92,
+   "text": "vou fechar hotel",
+   "words": [
+    {
+     "word": "vou",
+     "start": 11.94,
+     "end": 12.08
+    },
+    {
+     "word": "fechar",
+     "start": 12.08,
+     "end": 12.3
+    },
+    {
+     "word": "hotel",
+     "start": 12.58,
+     "end": 12.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.96,
+   "end": 13.42,
+   "text": "do",
+   "words": [
+    {
+     "word": "do",
+     "start": 12.96,
+     "end": 13.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.46,
+   "end": 14.33,
+   "text": "Eu vou até",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 13.46,
+     "end": 13.76
+    },
+    {
+     "word": "vou",
+     "start": 13.76,
+     "end": 13.86
+    },
+    {
+     "word": "até",
+     "start": 13.86,
+     "end": 14.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.12,
+   "end": 15.75,
+   "text": "travar",
+   "words": [
+    {
+     "word": "travar",
+     "start": 15.12,
+     "end": 15.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.18,
+   "end": 16.84,
+   "text": "hotel do APA",
+   "words": [
+    {
+     "word": "hotel",
+     "start": 16.18,
+     "end": 16.36
+    },
+    {
+     "word": "do",
+     "start": 16.36,
+     "end": 16.52
+    },
+    {
+     "word": "APA",
+     "start": 16.52,
+     "end": 16.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.88,
+   "end": 17.84,
+   "text": "é 17 minutos",
+   "words": [
+    {
+     "word": "é",
+     "start": 16.88,
+     "end": 17.02
+    },
+    {
+     "word": "17",
+     "start": 17.02,
+     "end": 17.38
+    },
+    {
+     "word": "minutos",
+     "start": 17.38,
+     "end": 17.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.88,
+   "end": 19.52,
+   "text": "O hotel do estádio",
+   "words": [
+    {
+     "word": "O",
+     "start": 17.88,
+     "end": 18.36
+    },
+    {
+     "word": "hotel",
+     "start": 18.36,
+     "end": 18.86
+    },
+    {
+     "word": "do",
+     "start": 18.86,
+     "end": 19.24
+    },
+    {
+     "word": "estádio",
+     "start": 19.24,
+     "end": 19.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.56,
+   "end": 20.41,
+   "text": "é 17 minutos",
+   "words": [
+    {
+     "word": "é",
+     "start": 19.56,
+     "end": 19.68
+    },
+    {
+     "word": "17",
+     "start": 19.68,
+     "end": 19.94
+    },
+    {
+     "word": "minutos",
+     "start": 19.94,
+     "end": 20.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.82,
+   "end": 21.58,
+   "text": "É mesmo?",
+   "words": [
+    {
+     "word": "É",
+     "start": 20.82,
+     "end": 21.2
+    },
+    {
+     "word": "mesmo?",
+     "start": 21.2,
+     "end": 21.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.62,
+   "end": 22.91,
+   "text": "É, acho que é Ah",
+   "words": [
+    {
+     "word": "É,",
+     "start": 21.62,
+     "end": 21.7
+    },
+    {
+     "word": "acho",
+     "start": 21.76,
+     "end": 21.96
+    },
+    {
+     "word": "que",
+     "start": 21.96,
+     "end": 22.06
+    },
+    {
+     "word": "é",
+     "start": 22.06,
+     "end": 22.12
+    },
+    {
+     "word": "Ah",
+     "start": 22.12,
+     "end": 22.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.11,
+   "end": 24.15,
+   "text": "porra, aí já são",
+   "words": [
+    {
+     "word": "porra,",
+     "start": 23.11,
+     "end": 23.35
+    },
+    {
+     "word": "aí",
+     "start": 23.35,
+     "end": 23.59
+    },
+    {
+     "word": "já",
+     "start": 23.59,
+     "end": 23.77
+    },
+    {
+     "word": "são",
+     "start": 23.77,
+     "end": 24.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.19,
+   "end": 24.69,
+   "text": "Não, mas aí ele",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 24.19,
+     "end": 24.25
+    },
+    {
+     "word": "mas",
+     "start": 24.33,
+     "end": 24.43
+    },
+    {
+     "word": "aí",
+     "start": 24.43,
+     "end": 24.57
+    },
+    {
+     "word": "ele",
+     "start": 24.57,
+     "end": 24.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.73,
+   "end": 25.56,
+   "text": "vai querer",
+   "words": [
+    {
+     "word": "vai",
+     "start": 24.73,
+     "end": 24.85
+    },
+    {
+     "word": "querer",
+     "start": 24.85,
+     "end": 25.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.94,
+   "end": 26.96,
+   "text": "Ah, então",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 25.94,
+     "end": 26.44
+    },
+    {
+     "word": "então",
+     "start": 26.54,
+     "end": 26.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.0,
+   "end": 27.62,
+   "text": "Então acho que",
+   "words": [
+    {
+     "word": "Então",
+     "start": 27.0,
+     "end": 27.38
+    },
+    {
+     "word": "acho",
+     "start": 27.38,
+     "end": 27.56
+    },
+    {
+     "word": "que",
+     "start": 27.56,
+     "end": 27.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.66,
+   "end": 28.68,
+   "text": "a gente tá no meio termo",
+   "words": [
+    {
+     "word": "a",
+     "start": 27.66,
+     "end": 27.76
+    },
+    {
+     "word": "gente",
+     "start": 27.76,
+     "end": 27.82
+    },
+    {
+     "word": "tá",
+     "start": 27.82,
+     "end": 27.96
+    },
+    {
+     "word": "no",
+     "start": 27.96,
+     "end": 28.08
+    },
+    {
+     "word": "meio",
+     "start": 28.08,
+     "end": 28.24
+    },
+    {
+     "word": "termo",
+     "start": 28.24,
+     "end": 28.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.72,
+   "end": 30.26,
+   "text": "É, daqui pra voltar vai",
+   "words": [
+    {
+     "word": "É,",
+     "start": 28.72,
+     "end": 28.94
+    },
+    {
+     "word": "daqui",
+     "start": 29.14,
+     "end": 29.44
+    },
+    {
+     "word": "pra",
+     "start": 29.44,
+     "end": 29.66
+    },
+    {
+     "word": "voltar",
+     "start": 29.66,
+     "end": 30.04
+    },
+    {
+     "word": "vai",
+     "start": 30.04,
+     "end": 30.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.3,
+   "end": 31.2,
+   "text": "dar umas meia hora",
+   "words": [
+    {
+     "word": "dar",
+     "start": 30.3,
+     "end": 30.4
+    },
+    {
+     "word": "umas",
+     "start": 30.4,
+     "end": 30.6
+    },
+    {
+     "word": "meia",
+     "start": 30.6,
+     "end": 30.84
+    },
+    {
+     "word": "hora",
+     "start": 30.84,
+     "end": 31.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.24,
+   "end": 33.28,
+   "text": "para o hotel aí",
+   "words": [
+    {
+     "word": "para",
+     "start": 31.24,
+     "end": 31.26
+    },
+    {
+     "word": "o",
+     "start": 31.26,
+     "end": 32.28
+    },
+    {
+     "word": "hotel",
+     "start": 32.28,
+     "end": 32.86
+    },
+    {
+     "word": "aí",
+     "start": 32.86,
+     "end": 33.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.32,
+   "end": 33.82,
+   "text": "do hotel para",
+   "words": [
+    {
+     "word": "do",
+     "start": 33.32,
+     "end": 33.44
+    },
+    {
+     "word": "hotel",
+     "start": 33.44,
+     "end": 33.68
+    },
+    {
+     "word": "para",
+     "start": 33.68,
+     "end": 33.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.86,
+   "end": 35.58,
+   "text": "o estádio é agora",
+   "words": [
+    {
+     "word": "o",
+     "start": 33.86,
+     "end": 33.94
+    },
+    {
+     "word": "estádio",
+     "start": 33.94,
+     "end": 34.14
+    },
+    {
+     "word": "é",
+     "start": 34.14,
+     "end": 34.42
+    },
+    {
+     "word": "agora",
+     "start": 34.42,
+     "end": 35.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.62,
+   "end": 37.28,
+   "text": "que",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.62,
+     "end": 37.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.32,
+   "end": 39.04,
+   "text": "aumenta o trânsito",
+   "words": [
+    {
+     "word": "aumenta",
+     "start": 37.32,
+     "end": 38.64
+    },
+    {
+     "word": "o",
+     "start": 38.64,
+     "end": 38.7
+    },
+    {
+     "word": "trânsito",
+     "start": 38.7,
+     "end": 39.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.08,
+   "end": 39.8,
+   "text": "que 5 horas",
+   "words": [
+    {
+     "word": "que",
+     "start": 39.08,
+     "end": 39.22
+    },
+    {
+     "word": "5",
+     "start": 39.22,
+     "end": 39.54
+    },
+    {
+     "word": "horas",
+     "start": 39.54,
+     "end": 39.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.84,
+   "end": 40.49,
+   "text": "da tarde",
+   "words": [
+    {
+     "word": "da",
+     "start": 39.84,
+     "end": 39.98
+    },
+    {
+     "word": "tarde",
+     "start": 39.98,
+     "end": 40.49
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

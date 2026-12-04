@@ -1,0 +1,587 @@
+{
+ "segments": [
+  {
+   "start": 0.07,
+   "end": 1.67,
+   "text": "é outro Japão",
+   "words": [
+    {
+     "word": "é",
+     "start": 0.07,
+     "end": 0.33
+    },
+    {
+     "word": "outro",
+     "start": 0.33,
+     "end": 0.99
+    },
+    {
+     "word": "Japão",
+     "start": 0.99,
+     "end": 1.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.71,
+   "end": 2.97,
+   "text": "é diferente pra caramba, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 1.71,
+     "end": 1.83
+    },
+    {
+     "word": "diferente",
+     "start": 1.83,
+     "end": 2.19
+    },
+    {
+     "word": "pra",
+     "start": 2.19,
+     "end": 2.33
+    },
+    {
+     "word": "caramba,",
+     "start": 2.33,
+     "end": 2.65
+    },
+    {
+     "word": "mano",
+     "start": 2.69,
+     "end": 2.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.01,
+   "end": 4.77,
+   "text": "é tipo Veneza",
+   "words": [
+    {
+     "word": "é",
+     "start": 3.01,
+     "end": 4.03
+    },
+    {
+     "word": "tipo",
+     "start": 4.03,
+     "end": 4.23
+    },
+    {
+     "word": "Veneza",
+     "start": 4.23,
+     "end": 4.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.81,
+   "end": 5.93,
+   "text": "parece Veneza",
+   "words": [
+    {
+     "word": "parece",
+     "start": 4.81,
+     "end": 5.29
+    },
+    {
+     "word": "Veneza",
+     "start": 5.29,
+     "end": 5.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.97,
+   "end": 6.73,
+   "text": "assim, você olha assim, parece",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 5.97,
+     "end": 6.01
+    },
+    {
+     "word": "você",
+     "start": 6.13,
+     "end": 6.19
+    },
+    {
+     "word": "olha",
+     "start": 6.19,
+     "end": 6.33
+    },
+    {
+     "word": "assim,",
+     "start": 6.33,
+     "end": 6.51
+    },
+    {
+     "word": "parece",
+     "start": 6.65,
+     "end": 6.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.77,
+   "end": 7.45,
+   "text": "Veneza, porque tem",
+   "words": [
+    {
+     "word": "Veneza,",
+     "start": 6.77,
+     "end": 7.23
+    },
+    {
+     "word": "porque",
+     "start": 7.29,
+     "end": 7.37
+    },
+    {
+     "word": "tem",
+     "start": 7.37,
+     "end": 7.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.49,
+   "end": 8.17,
+   "text": "um rio que passa",
+   "words": [
+    {
+     "word": "um",
+     "start": 7.49,
+     "end": 7.63
+    },
+    {
+     "word": "rio",
+     "start": 7.63,
+     "end": 7.85
+    },
+    {
+     "word": "que",
+     "start": 7.85,
+     "end": 7.97
+    },
+    {
+     "word": "passa",
+     "start": 7.97,
+     "end": 8.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.21,
+   "end": 9.34,
+   "text": "assim na cidade",
+   "words": [
+    {
+     "word": "assim",
+     "start": 8.21,
+     "end": 8.37
+    },
+    {
+     "word": "na",
+     "start": 8.37,
+     "end": 8.49
+    },
+    {
+     "word": "cidade",
+     "start": 8.49,
+     "end": 9.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.72,
+   "end": 10.95,
+   "text": "aí tem as, tipo",
+   "words": [
+    {
+     "word": "aí",
+     "start": 9.72,
+     "end": 9.78
+    },
+    {
+     "word": "tem",
+     "start": 9.78,
+     "end": 9.96
+    },
+    {
+     "word": "as,",
+     "start": 9.96,
+     "end": 10.22
+    },
+    {
+     "word": "tipo",
+     "start": 10.34,
+     "end": 10.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.7,
+   "end": 12.48,
+   "text": "restaurantezinhos",
+   "words": [
+    {
+     "word": "restaurantezinhos",
+     "start": 11.7,
+     "end": 12.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.52,
+   "end": 13.42,
+   "text": "em volta do rio",
+   "words": [
+    {
+     "word": "em",
+     "start": 12.52,
+     "end": 12.66
+    },
+    {
+     "word": "volta",
+     "start": 12.66,
+     "end": 12.82
+    },
+    {
+     "word": "do",
+     "start": 12.82,
+     "end": 12.98
+    },
+    {
+     "word": "rio",
+     "start": 12.98,
+     "end": 13.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.46,
+   "end": 15.33,
+   "text": "a Ferrarizona",
+   "words": [
+    {
+     "word": "a",
+     "start": 13.46,
+     "end": 14.26
+    },
+    {
+     "word": "Ferrarizona",
+     "start": 14.67,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.37,
+   "end": 17.82,
+   "text": "caralho, viado",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 15.37,
+     "end": 16.89
+    },
+    {
+     "word": "viado",
+     "start": 17.11,
+     "end": 17.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.3,
+   "end": 21.36,
+   "text": "olha só, chegou",
+   "words": [
+    {
+     "word": "olha",
+     "start": 18.3,
+     "end": 19.8
+    },
+    {
+     "word": "só,",
+     "start": 19.8,
+     "end": 20.24
+    },
+    {
+     "word": "chegou",
+     "start": 20.44,
+     "end": 21.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.4,
+   "end": 22.16,
+   "text": "aqui os ingressos",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 21.4,
+     "end": 21.62
+    },
+    {
+     "word": "os",
+     "start": 21.62,
+     "end": 21.78
+    },
+    {
+     "word": "ingressos",
+     "start": 21.78,
+     "end": 22.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.2,
+   "end": 22.83,
+   "text": "hein, meus amigos",
+   "words": [
+    {
+     "word": "hein,",
+     "start": 22.2,
+     "end": 22.22
+    },
+    {
+     "word": "meus",
+     "start": 22.28,
+     "end": 22.36
+    },
+    {
+     "word": "amigos",
+     "start": 22.36,
+     "end": 22.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.22,
+   "end": 25.03,
+   "text": "que isso",
+   "words": [
+    {
+     "word": "que",
+     "start": 24.22,
+     "end": 24.42
+    },
+    {
+     "word": "isso",
+     "start": 24.42,
+     "end": 25.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.46,
+   "end": 26.56,
+   "text": "mano, é mais de graça, assim",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 25.46,
+     "end": 25.48
+    },
+    {
+     "word": "é",
+     "start": 25.6,
+     "end": 25.65
+    },
+    {
+     "word": "mais",
+     "start": 25.65,
+     "end": 25.74
+    },
+    {
+     "word": "de",
+     "start": 25.74,
+     "end": 25.92
+    },
+    {
+     "word": "graça,",
+     "start": 25.92,
+     "end": 26.22
+    },
+    {
+     "word": "assim",
+     "start": 26.34,
+     "end": 26.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.6,
+   "end": 27.2,
+   "text": "esse aí",
+   "words": [
+    {
+     "word": "esse",
+     "start": 26.6,
+     "end": 26.68
+    },
+    {
+     "word": "aí",
+     "start": 26.68,
+     "end": 27.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.82,
+   "end": 28.62,
+   "text": "não, aquela era",
+   "words": [
+    {
+     "word": "não,",
+     "start": 27.82,
+     "end": 27.96
+    },
+    {
+     "word": "aquela",
+     "start": 28.36,
+     "end": 28.44
+    },
+    {
+     "word": "era",
+     "start": 28.44,
+     "end": 28.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.66,
+   "end": 29.2,
+   "text": "uma Ferrari mesmo",
+   "words": [
+    {
+     "word": "uma",
+     "start": 28.66,
+     "end": 28.78
+    },
+    {
+     "word": "Ferrari",
+     "start": 28.78,
+     "end": 28.98
+    },
+    {
+     "word": "mesmo",
+     "start": 28.98,
+     "end": 29.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.24,
+   "end": 29.8,
+   "text": "nem vídeo, só",
+   "words": [
+    {
+     "word": "nem",
+     "start": 29.24,
+     "end": 29.34
+    },
+    {
+     "word": "vídeo,",
+     "start": 29.34,
+     "end": 29.58
+    },
+    {
+     "word": "só",
+     "start": 29.62,
+     "end": 29.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.84,
+   "end": 30.53,
+   "text": "filmei",
+   "words": [
+    {
+     "word": "filmei",
+     "start": 29.84,
+     "end": 30.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.25,
+   "end": 31.85,
+   "text": "caralho",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 31.25,
+     "end": 31.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.21,
+   "end": 32.88,
+   "text": "nossa",
+   "words": [
+    {
+     "word": "nossa",
+     "start": 32.21,
+     "end": 32.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.53,
+   "end": 34.22,
+   "text": "mano, de graça",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 33.53,
+     "end": 33.61
+    },
+    {
+     "word": "de",
+     "start": 33.71,
+     "end": 33.81
+    },
+    {
+     "word": "graça",
+     "start": 33.81,
+     "end": 34.22
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

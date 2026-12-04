@@ -1,0 +1,1046 @@
+{
+ "segments": [
+  {
+   "start": 0.63,
+   "end": 1.31,
+   "text": "acho que é melhor",
+   "words": [
+    {
+     "word": "acho",
+     "start": 0.63,
+     "end": 0.75
+    },
+    {
+     "word": "que",
+     "start": 0.75,
+     "end": 0.83
+    },
+    {
+     "word": "é",
+     "start": 0.83,
+     "end": 0.91
+    },
+    {
+     "word": "melhor",
+     "start": 0.91,
+     "end": 1.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.35,
+   "end": 2.27,
+   "text": "eu descansar agora",
+   "words": [
+    {
+     "word": "eu",
+     "start": 1.35,
+     "end": 1.47
+    },
+    {
+     "word": "descansar",
+     "start": 1.47,
+     "end": 1.93
+    },
+    {
+     "word": "agora",
+     "start": 1.93,
+     "end": 2.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.31,
+   "end": 3.49,
+   "text": "e depois do jogo",
+   "words": [
+    {
+     "word": "e",
+     "start": 2.31,
+     "end": 2.77
+    },
+    {
+     "word": "depois",
+     "start": 2.77,
+     "end": 3.07
+    },
+    {
+     "word": "do",
+     "start": 3.07,
+     "end": 3.21
+    },
+    {
+     "word": "jogo",
+     "start": 3.21,
+     "end": 3.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.53,
+   "end": 4.71,
+   "text": "a gente faz alguma",
+   "words": [
+    {
+     "word": "a",
+     "start": 3.53,
+     "end": 3.99
+    },
+    {
+     "word": "gente",
+     "start": 4.33,
+     "end": 4.41
+    },
+    {
+     "word": "faz",
+     "start": 4.41,
+     "end": 4.61
+    },
+    {
+     "word": "alguma",
+     "start": 4.61,
+     "end": 4.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.75,
+   "end": 6.06,
+   "text": "parada juntos e",
+   "words": [
+    {
+     "word": "parada",
+     "start": 4.75,
+     "end": 5.05
+    },
+    {
+     "word": "juntos",
+     "start": 5.05,
+     "end": 5.37
+    },
+    {
+     "word": "e",
+     "start": 5.37,
+     "end": 6.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.31,
+   "end": 6.83,
+   "text": "aí você a molecada",
+   "words": [
+    {
+     "word": "aí",
+     "start": 6.31,
+     "end": 6.39
+    },
+    {
+     "word": "você",
+     "start": 6.39,
+     "end": 6.49
+    },
+    {
+     "word": "a",
+     "start": 6.49,
+     "end": 6.59
+    },
+    {
+     "word": "molecada",
+     "start": 6.59,
+     "end": 6.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.87,
+   "end": 7.6,
+   "text": "foi dormir",
+   "words": [
+    {
+     "word": "foi",
+     "start": 6.87,
+     "end": 7.05
+    },
+    {
+     "word": "dormir",
+     "start": 7.05,
+     "end": 7.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.25,
+   "end": 8.85,
+   "text": "entendeu?",
+   "words": [
+    {
+     "word": "entendeu?",
+     "start": 8.25,
+     "end": 8.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.39,
+   "end": 10.17,
+   "text": "que vai ser tipo",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.39,
+     "end": 9.57
+    },
+    {
+     "word": "vai",
+     "start": 9.57,
+     "end": 9.75
+    },
+    {
+     "word": "ser",
+     "start": 9.75,
+     "end": 9.95
+    },
+    {
+     "word": "tipo",
+     "start": 9.95,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.21,
+   "end": 11.17,
+   "text": "10 da manhã",
+   "words": [
+    {
+     "word": "10",
+     "start": 10.21,
+     "end": 10.83
+    },
+    {
+     "word": "da",
+     "start": 10.91,
+     "end": 11.03
+    },
+    {
+     "word": "manhã",
+     "start": 11.03,
+     "end": 11.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.21,
+   "end": 11.83,
+   "text": "no Brasil, 9",
+   "words": [
+    {
+     "word": "no",
+     "start": 11.21,
+     "end": 11.35
+    },
+    {
+     "word": "Brasil,",
+     "start": 11.35,
+     "end": 11.59
+    },
+    {
+     "word": "9",
+     "start": 11.73,
+     "end": 11.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.87,
+   "end": 12.55,
+   "text": "da manhã no Brasil",
+   "words": [
+    {
+     "word": "da",
+     "start": 11.87,
+     "end": 11.97
+    },
+    {
+     "word": "manhã",
+     "start": 11.97,
+     "end": 12.15
+    },
+    {
+     "word": "no",
+     "start": 12.15,
+     "end": 12.21
+    },
+    {
+     "word": "Brasil",
+     "start": 12.21,
+     "end": 12.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.59,
+   "end": 14.08,
+   "text": "11 da manhã no Brasil que",
+   "words": [
+    {
+     "word": "11",
+     "start": 12.59,
+     "end": 12.77
+    },
+    {
+     "word": "da",
+     "start": 12.77,
+     "end": 12.85
+    },
+    {
+     "word": "manhã",
+     "start": 12.85,
+     "end": 13.01
+    },
+    {
+     "word": "no",
+     "start": 13.01,
+     "end": 13.09
+    },
+    {
+     "word": "Brasil",
+     "start": 13.09,
+     "end": 13.37
+    },
+    {
+     "word": "que",
+     "start": 13.37,
+     "end": 14.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.78,
+   "end": 16.52,
+   "text": "aí eu vou com vocês na noite",
+   "words": [
+    {
+     "word": "aí",
+     "start": 14.78,
+     "end": 14.86
+    },
+    {
+     "word": "eu",
+     "start": 14.86,
+     "end": 14.98
+    },
+    {
+     "word": "vou",
+     "start": 14.98,
+     "end": 15.16
+    },
+    {
+     "word": "com",
+     "start": 15.16,
+     "end": 15.3
+    },
+    {
+     "word": "vocês",
+     "start": 15.3,
+     "end": 15.66
+    },
+    {
+     "word": "na",
+     "start": 15.66,
+     "end": 16.24
+    },
+    {
+     "word": "noite",
+     "start": 16.24,
+     "end": 16.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.56,
+   "end": 17.71,
+   "text": "daqui e",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 16.56,
+     "end": 16.94
+    },
+    {
+     "word": "e",
+     "start": 16.94,
+     "end": 17.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.41,
+   "end": 18.87,
+   "text": "pela manhã",
+   "words": [
+    {
+     "word": "pela",
+     "start": 18.41,
+     "end": 18.63
+    },
+    {
+     "word": "manhã",
+     "start": 18.63,
+     "end": 18.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.91,
+   "end": 19.52,
+   "text": "do Brasil, tá",
+   "words": [
+    {
+     "word": "do",
+     "start": 18.91,
+     "end": 19.03
+    },
+    {
+     "word": "Brasil,",
+     "start": 19.03,
+     "end": 19.33
+    },
+    {
+     "word": "tá",
+     "start": 19.47,
+     "end": 19.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.49,
+   "end": 20.09,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 19.49,
+     "end": 20.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.51,
+   "end": 21.69,
+   "text": "eu acho que é melhor fazer isso",
+   "words": [
+    {
+     "word": "eu",
+     "start": 20.51,
+     "end": 20.73
+    },
+    {
+     "word": "acho",
+     "start": 20.73,
+     "end": 20.83
+    },
+    {
+     "word": "que",
+     "start": 20.83,
+     "end": 20.91
+    },
+    {
+     "word": "é",
+     "start": 20.91,
+     "end": 20.97
+    },
+    {
+     "word": "melhor",
+     "start": 20.97,
+     "end": 21.15
+    },
+    {
+     "word": "fazer",
+     "start": 21.15,
+     "end": 21.47
+    },
+    {
+     "word": "isso",
+     "start": 21.47,
+     "end": 21.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.73,
+   "end": 22.36,
+   "text": "porque",
+   "words": [
+    {
+     "word": "porque",
+     "start": 21.73,
+     "end": 22.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.41,
+   "end": 24.01,
+   "text": "se eu ficar aqui",
+   "words": [
+    {
+     "word": "se",
+     "start": 23.41,
+     "end": 23.53
+    },
+    {
+     "word": "eu",
+     "start": 23.53,
+     "end": 23.59
+    },
+    {
+     "word": "ficar",
+     "start": 23.59,
+     "end": 23.87
+    },
+    {
+     "word": "aqui",
+     "start": 23.87,
+     "end": 24.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.05,
+   "end": 25.48,
+   "text": "direto agora eu vou",
+   "words": [
+    {
+     "word": "direto",
+     "start": 24.05,
+     "end": 24.47
+    },
+    {
+     "word": "agora",
+     "start": 24.47,
+     "end": 24.81
+    },
+    {
+     "word": "eu",
+     "start": 24.81,
+     "end": 25.25
+    },
+    {
+     "word": "vou",
+     "start": 25.4,
+     "end": 25.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.52,
+   "end": 26.5,
+   "text": "ficar fodido, me",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 25.52,
+     "end": 25.68
+    },
+    {
+     "word": "fodido,",
+     "start": 25.68,
+     "end": 26.12
+    },
+    {
+     "word": "me",
+     "start": 26.34,
+     "end": 26.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.54,
+   "end": 27.19,
+   "text": "conheço",
+   "words": [
+    {
+     "word": "conheço",
+     "start": 26.54,
+     "end": 27.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.66,
+   "end": 30.16,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 29.66,
+     "end": 29.82
+    },
+    {
+     "word": "ligado?",
+     "start": 29.82,
+     "end": 30.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.2,
+   "end": 31.3,
+   "text": "e aí eu acho melhor a gente pegar",
+   "words": [
+    {
+     "word": "e",
+     "start": 30.2,
+     "end": 30.36
+    },
+    {
+     "word": "aí",
+     "start": 30.36,
+     "end": 30.44
+    },
+    {
+     "word": "eu",
+     "start": 30.44,
+     "end": 30.54
+    },
+    {
+     "word": "acho",
+     "start": 30.54,
+     "end": 30.66
+    },
+    {
+     "word": "melhor",
+     "start": 30.66,
+     "end": 30.9
+    },
+    {
+     "word": "a",
+     "start": 30.9,
+     "end": 31.06
+    },
+    {
+     "word": "gente",
+     "start": 31.06,
+     "end": 31.11
+    },
+    {
+     "word": "pegar",
+     "start": 31.11,
+     "end": 31.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.34,
+   "end": 32.38,
+   "text": "esse pós de manhã",
+   "words": [
+    {
+     "word": "esse",
+     "start": 31.34,
+     "end": 31.54
+    },
+    {
+     "word": "pós",
+     "start": 31.54,
+     "end": 31.88
+    },
+    {
+     "word": "de",
+     "start": 31.88,
+     "end": 32.14
+    },
+    {
+     "word": "manhã",
+     "start": 32.14,
+     "end": 32.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.42,
+   "end": 33.24,
+   "text": "do Brasil de noite",
+   "words": [
+    {
+     "word": "do",
+     "start": 32.42,
+     "end": 32.54
+    },
+    {
+     "word": "Brasil",
+     "start": 32.54,
+     "end": 32.84
+    },
+    {
+     "word": "de",
+     "start": 32.84,
+     "end": 33.02
+    },
+    {
+     "word": "noite",
+     "start": 33.02,
+     "end": 33.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.28,
+   "end": 34.61,
+   "text": "aqui do que eu",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 33.28,
+     "end": 33.6
+    },
+    {
+     "word": "do",
+     "start": 33.6,
+     "end": 34.1
+    },
+    {
+     "word": "que",
+     "start": 34.51,
+     "end": 34.56
+    },
+    {
+     "word": "eu",
+     "start": 34.56,
+     "end": 34.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.63,
+   "end": 35.37,
+   "text": "ficar engatado agora",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 34.63,
+     "end": 34.79
+    },
+    {
+     "word": "engatado",
+     "start": 34.79,
+     "end": 35.19
+    },
+    {
+     "word": "agora",
+     "start": 35.19,
+     "end": 35.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.41,
+   "end": 36.21,
+   "text": "de madrugada aqui",
+   "words": [
+    {
+     "word": "de",
+     "start": 35.41,
+     "end": 35.53
+    },
+    {
+     "word": "madrugada",
+     "start": 35.53,
+     "end": 35.95
+    },
+    {
+     "word": "aqui",
+     "start": 35.95,
+     "end": 36.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.25,
+   "end": 37.4,
+   "text": "cansadão",
+   "words": [
+    {
+     "word": "cansadão",
+     "start": 36.25,
+     "end": 37.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.35,
+   "end": 38.87,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 38.35,
+     "end": 38.65
+    },
+    {
+     "word": "ligado?",
+     "start": 38.65,
+     "end": 38.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.91,
+   "end": 39.58,
+   "text": "Vocês",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 38.91,
+     "end": 39.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.25,
+   "end": 40.99,
+   "text": "concordam comigo?",
+   "words": [
+    {
+     "word": "concordam",
+     "start": 40.25,
+     "end": 40.75
+    },
+    {
+     "word": "comigo?",
+     "start": 40.75,
+     "end": 40.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.03,
+   "end": 41.82,
+   "text": "Vocês compreendem?",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 41.03,
+     "end": 41.05
+    },
+    {
+     "word": "compreendem?",
+     "start": 41.05,
+     "end": 41.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.21,
+   "end": 57.89,
+   "text": "Nem vagabundo",
+   "words": [
+    {
+     "word": "Nem",
+     "start": 57.21,
+     "end": 57.57
+    },
+    {
+     "word": "vagabundo",
+     "start": 57.57,
+     "end": 57.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.93,
+   "end": 58.65,
+   "text": "em casa tá assim",
+   "words": [
+    {
+     "word": "em",
+     "start": 57.93,
+     "end": 58.05
+    },
+    {
+     "word": "casa",
+     "start": 58.05,
+     "end": 58.19
+    },
+    {
+     "word": "tá",
+     "start": 58.19,
+     "end": 58.33
+    },
+    {
+     "word": "assim",
+     "start": 58.33,
+     "end": 58.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.69,
+   "end": 59.29,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 58.69,
+     "end": 59.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.19,
+   "end": 60.85,
+   "text": "Mas hoje é o",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 60.19,
+     "end": 60.55
+    },
+    {
+     "word": "hoje",
+     "start": 60.55,
+     "end": 60.73
+    },
+    {
+     "word": "é",
+     "start": 60.73,
+     "end": 60.78
+    },
+    {
+     "word": "o",
+     "start": 60.78,
+     "end": 60.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.89,
+   "end": 61.43,
+   "text": "primeiro dia do jet",
+   "words": [
+    {
+     "word": "primeiro",
+     "start": 60.89,
+     "end": 61.03
+    },
+    {
+     "word": "dia",
+     "start": 61.03,
+     "end": 61.21
+    },
+    {
+     "word": "do",
+     "start": 61.21,
+     "end": 61.29
+    },
+    {
+     "word": "jet",
+     "start": 61.29,
+     "end": 61.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.47,
+   "end": 62.21,
+   "text": "lag também, né",
+   "words": [
+    {
+     "word": "lag",
+     "start": 61.47,
+     "end": 61.69
+    },
+    {
+     "word": "também,",
+     "start": 61.69,
+     "end": 61.97
+    },
+    {
+     "word": "né",
+     "start": 62.13,
+     "end": 62.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.25,
+   "end": 63.6,
+   "text": "galera? Quando ficar",
+   "words": [
+    {
+     "word": "galera?",
+     "start": 62.25,
+     "end": 62.43
+    },
+    {
+     "word": "Quando",
+     "start": 62.61,
+     "end": 62.79
+    },
+    {
+     "word": "ficar",
+     "start": 62.79,
+     "end": 63.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.64,
+   "end": 64.24,
+   "text": "legal",
+   "words": [
+    {
+     "word": "legal",
+     "start": 63.64,
+     "end": 64.24
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
