@@ -1,0 +1,1578 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.67,
+   "text": "Aqui mesmo",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "mesmo",
+     "start": 0.16,
+     "end": 0.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.98,
+   "end": 1.9,
+   "text": "mano, agora curiosidade",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 0.98,
+     "end": 1.1
+    },
+    {
+     "word": "agora",
+     "start": 1.26,
+     "end": 1.42
+    },
+    {
+     "word": "curiosidade",
+     "start": 1.42,
+     "end": 1.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.94,
+   "end": 3.04,
+   "text": "do curiosidade, eu não sei se vocês",
+   "words": [
+    {
+     "word": "do",
+     "start": 1.94,
+     "end": 2.1
+    },
+    {
+     "word": "curiosidade,",
+     "start": 2.1,
+     "end": 2.52
+    },
+    {
+     "word": "eu",
+     "start": 2.62,
+     "end": 2.7
+    },
+    {
+     "word": "não",
+     "start": 2.7,
+     "end": 2.76
+    },
+    {
+     "word": "sei",
+     "start": 2.76,
+     "end": 2.84
+    },
+    {
+     "word": "se",
+     "start": 2.84,
+     "end": 2.98
+    },
+    {
+     "word": "vocês",
+     "start": 2.98,
+     "end": 3.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.08,
+   "end": 3.63,
+   "text": "já falaram, acho que não é",
+   "words": [
+    {
+     "word": "já",
+     "start": 3.08,
+     "end": 3.16
+    },
+    {
+     "word": "falaram,",
+     "start": 3.16,
+     "end": 3.36
+    },
+    {
+     "word": "acho",
+     "start": 3.42,
+     "end": 3.48
+    },
+    {
+     "word": "que",
+     "start": 3.48,
+     "end": 3.53
+    },
+    {
+     "word": "não",
+     "start": 3.53,
+     "end": 3.58
+    },
+    {
+     "word": "é",
+     "start": 3.58,
+     "end": 3.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.66,
+   "end": 4.43,
+   "text": "que vocês já falaram, mas eu vou",
+   "words": [
+    {
+     "word": "que",
+     "start": 3.66,
+     "end": 3.74
+    },
+    {
+     "word": "vocês",
+     "start": 3.74,
+     "end": 3.8
+    },
+    {
+     "word": "já",
+     "start": 3.8,
+     "end": 3.86
+    },
+    {
+     "word": "falaram,",
+     "start": 3.86,
+     "end": 4.14
+    },
+    {
+     "word": "mas",
+     "start": 4.2,
+     "end": 4.28
+    },
+    {
+     "word": "eu",
+     "start": 4.28,
+     "end": 4.38
+    },
+    {
+     "word": "vou",
+     "start": 4.38,
+     "end": 4.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.44,
+   "end": 5.23,
+   "text": "comentar aqui",
+   "words": [
+    {
+     "word": "comentar",
+     "start": 4.44,
+     "end": 4.78
+    },
+    {
+     "word": "aqui",
+     "start": 4.78,
+     "end": 5.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.52,
+   "end": 6.77,
+   "text": "pra tropa da madrugada",
+   "words": [
+    {
+     "word": "pra",
+     "start": 5.52,
+     "end": 5.7
+    },
+    {
+     "word": "tropa",
+     "start": 5.7,
+     "end": 5.94
+    },
+    {
+     "word": "da",
+     "start": 5.94,
+     "end": 6.02
+    },
+    {
+     "word": "madrugada",
+     "start": 6.02,
+     "end": 6.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.34,
+   "end": 8.48,
+   "text": "aqui no Japão, mano",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 7.34,
+     "end": 7.76
+    },
+    {
+     "word": "no",
+     "start": 7.76,
+     "end": 7.9
+    },
+    {
+     "word": "Japão,",
+     "start": 7.9,
+     "end": 8.26
+    },
+    {
+     "word": "mano",
+     "start": 8.3,
+     "end": 8.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.52,
+   "end": 9.28,
+   "text": "os celulares todos",
+   "words": [
+    {
+     "word": "os",
+     "start": 8.52,
+     "end": 8.66
+    },
+    {
+     "word": "celulares",
+     "start": 8.66,
+     "end": 9.02
+    },
+    {
+     "word": "todos",
+     "start": 9.02,
+     "end": 9.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.32,
+   "end": 9.92,
+   "text": "são",
+   "words": [
+    {
+     "word": "são",
+     "start": 9.32,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.2,
+   "end": 11.68,
+   "text": "faz barulho, quando",
+   "words": [
+    {
+     "word": "faz",
+     "start": 10.2,
+     "end": 10.66
+    },
+    {
+     "word": "barulho,",
+     "start": 10.66,
+     "end": 11.22
+    },
+    {
+     "word": "quando",
+     "start": 11.46,
+     "end": 11.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.72,
+   "end": 12.4,
+   "text": "você aperta",
+   "words": [
+    {
+     "word": "você",
+     "start": 11.72,
+     "end": 11.98
+    },
+    {
+     "word": "aperta",
+     "start": 11.98,
+     "end": 12.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.44,
+   "end": 13.39,
+   "text": "pra tirar foto",
+   "words": [
+    {
+     "word": "pra",
+     "start": 12.44,
+     "end": 12.56
+    },
+    {
+     "word": "tirar",
+     "start": 12.56,
+     "end": 12.76
+    },
+    {
+     "word": "foto",
+     "start": 12.76,
+     "end": 13.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.86,
+   "end": 14.74,
+   "text": "eles botaram isso",
+   "words": [
+    {
+     "word": "eles",
+     "start": 13.86,
+     "end": 14.12
+    },
+    {
+     "word": "botaram",
+     "start": 14.12,
+     "end": 14.52
+    },
+    {
+     "word": "isso",
+     "start": 14.52,
+     "end": 14.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.78,
+   "end": 16.81,
+   "text": "como obrigatoriedade",
+   "words": [
+    {
+     "word": "como",
+     "start": 14.78,
+     "end": 15.12
+    },
+    {
+     "word": "obrigatoriedade",
+     "start": 15.12,
+     "end": 16.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.07,
+   "end": 17.65,
+   "text": "porque a galera era",
+   "words": [
+    {
+     "word": "porque",
+     "start": 17.07,
+     "end": 17.25
+    },
+    {
+     "word": "a",
+     "start": 17.25,
+     "end": 17.37
+    },
+    {
+     "word": "galera",
+     "start": 17.37,
+     "end": 17.55
+    },
+    {
+     "word": "era",
+     "start": 17.55,
+     "end": 17.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.69,
+   "end": 18.47,
+   "text": "meio tarada, ficava",
+   "words": [
+    {
+     "word": "meio",
+     "start": 17.69,
+     "end": 17.87
+    },
+    {
+     "word": "tarada,",
+     "start": 17.87,
+     "end": 18.25
+    },
+    {
+     "word": "ficava",
+     "start": 18.33,
+     "end": 18.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.51,
+   "end": 19.39,
+   "text": "tirando foto debaixo",
+   "words": [
+    {
+     "word": "tirando",
+     "start": 18.51,
+     "end": 18.75
+    },
+    {
+     "word": "foto",
+     "start": 18.75,
+     "end": 19.01
+    },
+    {
+     "word": "debaixo",
+     "start": 19.01,
+     "end": 19.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.43,
+   "end": 20.66,
+   "text": "da saída das meninas",
+   "words": [
+    {
+     "word": "da",
+     "start": 19.43,
+     "end": 19.53
+    },
+    {
+     "word": "saída",
+     "start": 19.53,
+     "end": 19.73
+    },
+    {
+     "word": "das",
+     "start": 19.73,
+     "end": 19.89
+    },
+    {
+     "word": "meninas",
+     "start": 19.89,
+     "end": 20.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.89,
+   "end": 21.41,
+   "text": "não sei o que, não sei",
+   "words": [
+    {
+     "word": "não",
+     "start": 20.89,
+     "end": 20.99
+    },
+    {
+     "word": "sei",
+     "start": 20.99,
+     "end": 21.11
+    },
+    {
+     "word": "o",
+     "start": 21.11,
+     "end": 21.19
+    },
+    {
+     "word": "que,",
+     "start": 21.19,
+     "end": 21.24
+    },
+    {
+     "word": "não",
+     "start": 21.29,
+     "end": 21.35
+    },
+    {
+     "word": "sei",
+     "start": 21.35,
+     "end": 21.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.45,
+   "end": 22.05,
+   "text": "o que lá",
+   "words": [
+    {
+     "word": "o",
+     "start": 21.45,
+     "end": 21.51
+    },
+    {
+     "word": "que",
+     "start": 21.51,
+     "end": 21.59
+    },
+    {
+     "word": "lá",
+     "start": 21.59,
+     "end": 22.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.37,
+   "end": 23.1,
+   "text": "então tipo assim",
+   "words": [
+    {
+     "word": "então",
+     "start": 22.37,
+     "end": 22.47
+    },
+    {
+     "word": "tipo",
+     "start": 22.47,
+     "end": 22.61
+    },
+    {
+     "word": "assim",
+     "start": 22.61,
+     "end": 23.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.35,
+   "end": 24.31,
+   "text": "aí agora o celular",
+   "words": [
+    {
+     "word": "aí",
+     "start": 23.35,
+     "end": 23.53
+    },
+    {
+     "word": "agora",
+     "start": 23.53,
+     "end": 23.85
+    },
+    {
+     "word": "o",
+     "start": 23.85,
+     "end": 24.03
+    },
+    {
+     "word": "celular",
+     "start": 24.03,
+     "end": 24.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.35,
+   "end": 25.53,
+   "text": "ele vem com uma obrigação",
+   "words": [
+    {
+     "word": "ele",
+     "start": 24.35,
+     "end": 24.41
+    },
+    {
+     "word": "vem",
+     "start": 24.41,
+     "end": 24.63
+    },
+    {
+     "word": "com",
+     "start": 24.63,
+     "end": 24.83
+    },
+    {
+     "word": "uma",
+     "start": 24.83,
+     "end": 24.91
+    },
+    {
+     "word": "obrigação",
+     "start": 24.91,
+     "end": 25.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.57,
+   "end": 26.65,
+   "text": "por exemplo, se você comprar um iPhone",
+   "words": [
+    {
+     "word": "por",
+     "start": 25.57,
+     "end": 25.63
+    },
+    {
+     "word": "exemplo,",
+     "start": 25.63,
+     "end": 25.71
+    },
+    {
+     "word": "se",
+     "start": 25.75,
+     "end": 25.87
+    },
+    {
+     "word": "você",
+     "start": 25.87,
+     "end": 25.92
+    },
+    {
+     "word": "comprar",
+     "start": 25.92,
+     "end": 26.13
+    },
+    {
+     "word": "um",
+     "start": 26.13,
+     "end": 26.21
+    },
+    {
+     "word": "iPhone",
+     "start": 26.21,
+     "end": 26.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.69,
+   "end": 27.89,
+   "text": "se você bater foto",
+   "words": [
+    {
+     "word": "se",
+     "start": 26.69,
+     "end": 26.81
+    },
+    {
+     "word": "você",
+     "start": 26.81,
+     "end": 26.95
+    },
+    {
+     "word": "bater",
+     "start": 26.95,
+     "end": 27.19
+    },
+    {
+     "word": "foto",
+     "start": 27.19,
+     "end": 27.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.93,
+   "end": 29.67,
+   "text": "ele vai fazer um barulho de plim",
+   "words": [
+    {
+     "word": "ele",
+     "start": 27.93,
+     "end": 28.09
+    },
+    {
+     "word": "vai",
+     "start": 28.09,
+     "end": 28.17
+    },
+    {
+     "word": "fazer",
+     "start": 28.17,
+     "end": 28.39
+    },
+    {
+     "word": "um",
+     "start": 28.39,
+     "end": 28.63
+    },
+    {
+     "word": "barulho",
+     "start": 28.63,
+     "end": 28.91
+    },
+    {
+     "word": "de",
+     "start": 28.91,
+     "end": 29.05
+    },
+    {
+     "word": "plim",
+     "start": 29.05,
+     "end": 29.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.71,
+   "end": 31.28,
+   "text": "tá ligado? pra saber que tem",
+   "words": [
+    {
+     "word": "tá",
+     "start": 29.71,
+     "end": 29.77
+    },
+    {
+     "word": "ligado?",
+     "start": 29.77,
+     "end": 29.99
+    },
+    {
+     "word": "pra",
+     "start": 29.99,
+     "end": 30.53
+    },
+    {
+     "word": "saber",
+     "start": 30.74,
+     "end": 31.04
+    },
+    {
+     "word": "que",
+     "start": 31.04,
+     "end": 31.18
+    },
+    {
+     "word": "tem",
+     "start": 31.18,
+     "end": 31.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.32,
+   "end": 32.08,
+   "text": "alguém, né?",
+   "words": [
+    {
+     "word": "alguém,",
+     "start": 31.32,
+     "end": 31.66
+    },
+    {
+     "word": "né?",
+     "start": 31.7,
+     "end": 32.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.12,
+   "end": 33.01,
+   "text": "Batendo foto",
+   "words": [
+    {
+     "word": "Batendo",
+     "start": 32.12,
+     "end": 32.44
+    },
+    {
+     "word": "foto",
+     "start": 32.44,
+     "end": 33.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.83,
+   "end": 34.88,
+   "text": "tá ligado? Qualquer celular",
+   "words": [
+    {
+     "word": "tá",
+     "start": 33.83,
+     "end": 33.91
+    },
+    {
+     "word": "ligado?",
+     "start": 33.91,
+     "end": 34.09
+    },
+    {
+     "word": "Qualquer",
+     "start": 34.15,
+     "end": 34.23
+    },
+    {
+     "word": "celular",
+     "start": 34.23,
+     "end": 34.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.12,
+   "end": 35.7,
+   "text": "Não, qualquer",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 35.12,
+     "end": 35.26
+    },
+    {
+     "word": "qualquer",
+     "start": 35.38,
+     "end": 35.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.74,
+   "end": 36.76,
+   "text": "Tô dando o exemplo do iPhone, porque",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 35.74,
+     "end": 35.86
+    },
+    {
+     "word": "dando",
+     "start": 35.86,
+     "end": 35.96
+    },
+    {
+     "word": "o",
+     "start": 35.96,
+     "end": 36.06
+    },
+    {
+     "word": "exemplo",
+     "start": 36.06,
+     "end": 36.16
+    },
+    {
+     "word": "do",
+     "start": 36.16,
+     "end": 36.28
+    },
+    {
+     "word": "iPhone,",
+     "start": 36.28,
+     "end": 36.56
+    },
+    {
+     "word": "porque",
+     "start": 36.68,
+     "end": 36.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.8,
+   "end": 37.87,
+   "text": "por exemplo, o iPhone não tem",
+   "words": [
+    {
+     "word": "por",
+     "start": 36.8,
+     "end": 36.88
+    },
+    {
+     "word": "exemplo,",
+     "start": 36.88,
+     "end": 36.94
+    },
+    {
+     "word": "o",
+     "start": 37.0,
+     "end": 37.06
+    },
+    {
+     "word": "iPhone",
+     "start": 37.06,
+     "end": 37.22
+    },
+    {
+     "word": "não",
+     "start": 37.22,
+     "end": 37.4
+    },
+    {
+     "word": "tem",
+     "start": 37.4,
+     "end": 37.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.27,
+   "end": 38.91,
+   "text": "Mas qualquer",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 38.27,
+     "end": 38.59
+    },
+    {
+     "word": "qualquer",
+     "start": 38.59,
+     "end": 38.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.95,
+   "end": 39.43,
+   "text": "celular",
+   "words": [
+    {
+     "word": "celular",
+     "start": 38.95,
+     "end": 39.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.47,
+   "end": 39.93,
+   "text": "Se o teu celular",
+   "words": [
+    {
+     "word": "Se",
+     "start": 39.47,
+     "end": 39.55
+    },
+    {
+     "word": "o",
+     "start": 39.55,
+     "end": 39.63
+    },
+    {
+     "word": "teu",
+     "start": 39.63,
+     "end": 39.68
+    },
+    {
+     "word": "celular",
+     "start": 39.68,
+     "end": 39.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.97,
+   "end": 41.09,
+   "text": "aí no Brasil não",
+   "words": [
+    {
+     "word": "aí",
+     "start": 39.97,
+     "end": 40.07
+    },
+    {
+     "word": "no",
+     "start": 40.07,
+     "end": 40.15
+    },
+    {
+     "word": "Brasil",
+     "start": 40.15,
+     "end": 40.53
+    },
+    {
+     "word": "não",
+     "start": 40.53,
+     "end": 41.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.13,
+   "end": 41.77,
+   "text": "faz isso aqui",
+   "words": [
+    {
+     "word": "faz",
+     "start": 41.13,
+     "end": 41.43
+    },
+    {
+     "word": "isso",
+     "start": 41.43,
+     "end": 41.67
+    },
+    {
+     "word": "aqui",
+     "start": 41.67,
+     "end": 41.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.81,
+   "end": 43.48,
+   "text": "no Japão, vai fazer",
+   "words": [
+    {
+     "word": "no",
+     "start": 41.81,
+     "end": 41.93
+    },
+    {
+     "word": "Japão,",
+     "start": 41.93,
+     "end": 42.25
+    },
+    {
+     "word": "vai",
+     "start": 42.61,
+     "end": 42.93
+    },
+    {
+     "word": "fazer",
+     "start": 42.93,
+     "end": 43.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.89,
+   "end": 44.51,
+   "text": "Exatamente por causa",
+   "words": [
+    {
+     "word": "Exatamente",
+     "start": 43.89,
+     "end": 44.21
+    },
+    {
+     "word": "por",
+     "start": 44.21,
+     "end": 44.43
+    },
+    {
+     "word": "causa",
+     "start": 44.43,
+     "end": 44.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.55,
+   "end": 45.78,
+   "text": "desse negócio",
+   "words": [
+    {
+     "word": "desse",
+     "start": 44.55,
+     "end": 45.23
+    },
+    {
+     "word": "negócio",
+     "start": 45.54,
+     "end": 45.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.82,
+   "end": 46.48,
+   "text": "da rapaziada ser",
+   "words": [
+    {
+     "word": "da",
+     "start": 45.82,
+     "end": 46.04
+    },
+    {
+     "word": "rapaziada",
+     "start": 46.04,
+     "end": 46.4
+    },
+    {
+     "word": "ser",
+     "start": 46.4,
+     "end": 46.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.52,
+   "end": 47.57,
+   "text": "meio tarado, tá",
+   "words": [
+    {
+     "word": "meio",
+     "start": 46.52,
+     "end": 46.7
+    },
+    {
+     "word": "tarado,",
+     "start": 46.7,
+     "end": 47.42
+    },
+    {
+     "word": "tá",
+     "start": 47.52,
+     "end": 47.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.56,
+   "end": 48.16,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 47.56,
+     "end": 48.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.74,
+   "end": 50.15,
+   "text": "É como ler isso",
+   "words": [
+    {
+     "word": "É",
+     "start": 48.74,
+     "end": 49.06
+    },
+    {
+     "word": "como",
+     "start": 49.06,
+     "end": 49.32
+    },
+    {
+     "word": "ler",
+     "start": 49.32,
+     "end": 49.56
+    },
+    {
+     "word": "isso",
+     "start": 49.56,
+     "end": 50.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.84,
+   "end": 51.55,
+   "text": "né? Enfim",
+   "words": [
+    {
+     "word": "né?",
+     "start": 50.84,
+     "end": 50.94
+    },
+    {
+     "word": "Enfim",
+     "start": 51.04,
+     "end": 51.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.38,
+   "end": 52.98,
+   "text": "Tá aí",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 52.38,
+     "end": 52.5
+    },
+    {
+     "word": "aí",
+     "start": 52.5,
+     "end": 52.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.4,
+   "end": 55.0,
+   "text": "Celular estrangeiro",
+   "words": [
+    {
+     "word": "Celular",
+     "start": 54.4,
+     "end": 54.72
+    },
+    {
+     "word": "estrangeiro",
+     "start": 54.72,
+     "end": 55.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.04,
+   "end": 55.79,
+   "text": "aqui é ouro",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 55.04,
+     "end": 55.2
+    },
+    {
+     "word": "é",
+     "start": 55.2,
+     "end": 55.3
+    },
+    {
+     "word": "ouro",
+     "start": 55.3,
+     "end": 55.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.4,
+   "end": 57.14,
+   "text": "Pois é, meu iPhone",
+   "words": [
+    {
+     "word": "Pois",
+     "start": 56.4,
+     "end": 56.6
+    },
+    {
+     "word": "é,",
+     "start": 56.6,
+     "end": 56.7
+    },
+    {
+     "word": "meu",
+     "start": 56.76,
+     "end": 56.86
+    },
+    {
+     "word": "iPhone",
+     "start": 56.86,
+     "end": 57.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.18,
+   "end": 57.64,
+   "text": "aqui vale mais",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 57.18,
+     "end": 57.32
+    },
+    {
+     "word": "vale",
+     "start": 57.32,
+     "end": 57.5
+    },
+    {
+     "word": "mais",
+     "start": 57.5,
+     "end": 57.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.68,
+   "end": 58.54,
+   "text": "do que o nosso Brasil",
+   "words": [
+    {
+     "word": "do",
+     "start": 57.68,
+     "end": 57.84
+    },
+    {
+     "word": "que",
+     "start": 57.84,
+     "end": 57.96
+    },
+    {
+     "word": "o",
+     "start": 57.96,
+     "end": 58.04
+    },
+    {
+     "word": "nosso",
+     "start": 58.04,
+     "end": 58.09
+    },
+    {
+     "word": "Brasil",
+     "start": 58.09,
+     "end": 58.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.58,
+   "end": 59.12,
+   "text": "O seu também vai",
+   "words": [
+    {
+     "word": "O",
+     "start": 58.58,
+     "end": 58.7
+    },
+    {
+     "word": "seu",
+     "start": 58.7,
+     "end": 58.82
+    },
+    {
+     "word": "também",
+     "start": 58.82,
+     "end": 59.04
+    },
+    {
+     "word": "vai",
+     "start": 59.04,
+     "end": 59.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.16,
+   "end": 59.76,
+   "text": "fazer",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 59.16,
+     "end": 59.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.29,
+   "end": 61.08,
+   "text": "Você já testou?",
+   "words": [
+    {
+     "word": "Você",
+     "start": 60.29,
+     "end": 60.45
+    },
+    {
+     "word": "já",
+     "start": 60.45,
+     "end": 60.57
+    },
+    {
+     "word": "testou?",
+     "start": 60.57,
+     "end": 61.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.07,
+   "end": 62.95,
+   "text": "Impossível. Pode fazer, pode",
+   "words": [
+    {
+     "word": "Impossível.",
+     "start": 62.07,
+     "end": 62.39
+    },
+    {
+     "word": "Pode",
+     "start": 62.49,
+     "end": 62.57
+    },
+    {
+     "word": "fazer,",
+     "start": 62.57,
+     "end": 62.81
+    },
+    {
+     "word": "pode",
+     "start": 62.87,
+     "end": 62.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.99,
+   "end": 63.58,
+   "text": "fazer",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 62.99,
+     "end": 63.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.62,
+   "end": 64.5,
+   "text": "Vai, vai fazer",
+   "words": [
+    {
+     "word": "Vai,",
+     "start": 63.62,
+     "end": 63.78
+    },
+    {
+     "word": "vai",
+     "start": 63.88,
+     "end": 64.24
+    },
+    {
+     "word": "fazer",
+     "start": 64.24,
+     "end": 64.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.54,
+   "end": 65.34,
+   "text": "Mentira, não fez?",
+   "words": [
+    {
+     "word": "Mentira,",
+     "start": 64.54,
+     "end": 64.86
+    },
+    {
+     "word": "não",
+     "start": 64.9,
+     "end": 65.0
+    },
+    {
+     "word": "fez?",
+     "start": 65.0,
+     "end": 65.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.38,
+   "end": 65.86,
+   "text": "Tessa, testa",
+   "words": [
+    {
+     "word": "Tessa,",
+     "start": 65.38,
+     "end": 65.54
+    },
+    {
+     "word": "testa",
+     "start": 65.66,
+     "end": 65.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.9,
+   "end": 66.66,
+   "text": "Quer dizer, tentou?",
+   "words": [
+    {
+     "word": "Quer",
+     "start": 65.9,
+     "end": 66.08
+    },
+    {
+     "word": "dizer,",
+     "start": 66.08,
+     "end": 66.16
+    },
+    {
+     "word": "tentou?",
+     "start": 66.2,
+     "end": 66.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.7,
+   "end": 67.3,
+   "text": "Obrigado",
+   "words": [
+    {
+     "word": "Obrigado",
+     "start": 66.7,
+     "end": 67.3
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
