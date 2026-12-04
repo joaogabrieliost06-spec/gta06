@@ -1,0 +1,449 @@
+{
+ "segments": [
+  {
+   "start": 4.75,
+   "end": 5.57,
+   "text": "É, você é randola",
+   "words": [
+    {
+     "word": "É,",
+     "start": 4.75,
+     "end": 4.93
+    },
+    {
+     "word": "você",
+     "start": 5.05,
+     "end": 5.1
+    },
+    {
+     "word": "é",
+     "start": 5.1,
+     "end": 5.15
+    },
+    {
+     "word": "randola",
+     "start": 5.15,
+     "end": 5.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.61,
+   "end": 6.21,
+   "text": "é isso?",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.61,
+     "end": 5.75
+    },
+    {
+     "word": "isso?",
+     "start": 5.75,
+     "end": 6.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.43,
+   "end": 8.57,
+   "text": "Não, você é guarda",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 7.43,
+     "end": 7.69
+    },
+    {
+     "word": "você",
+     "start": 7.99,
+     "end": 8.11
+    },
+    {
+     "word": "é",
+     "start": 8.11,
+     "end": 8.27
+    },
+    {
+     "word": "guarda",
+     "start": 8.27,
+     "end": 8.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.61,
+   "end": 10.04,
+   "text": "cara. Você é guarda",
+   "words": [
+    {
+     "word": "cara.",
+     "start": 8.61,
+     "end": 8.69
+    },
+    {
+     "word": "Você",
+     "start": 8.75,
+     "end": 8.93
+    },
+    {
+     "word": "é",
+     "start": 8.93,
+     "end": 9.09
+    },
+    {
+     "word": "guarda",
+     "start": 9.09,
+     "end": 10.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.92,
+   "end": 27.52,
+   "text": "Relaxa",
+   "words": [
+    {
+     "word": "Relaxa",
+     "start": 26.92,
+     "end": 27.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.0,
+   "end": 28.66,
+   "text": "Ele nunca vai saber",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 28.0,
+     "end": 28.16
+    },
+    {
+     "word": "nunca",
+     "start": 28.16,
+     "end": 28.32
+    },
+    {
+     "word": "vai",
+     "start": 28.32,
+     "end": 28.48
+    },
+    {
+     "word": "saber",
+     "start": 28.48,
+     "end": 28.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.7,
+   "end": 29.63,
+   "text": "o que aconteceu aqui",
+   "words": [
+    {
+     "word": "o",
+     "start": 28.7,
+     "end": 28.84
+    },
+    {
+     "word": "que",
+     "start": 28.84,
+     "end": 28.89
+    },
+    {
+     "word": "aconteceu",
+     "start": 28.89,
+     "end": 29.18
+    },
+    {
+     "word": "aqui",
+     "start": 29.18,
+     "end": 29.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.97,
+   "end": 44.57,
+   "text": "Uh!",
+   "words": [
+    {
+     "word": "Uh!",
+     "start": 43.97,
+     "end": 44.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.15,
+   "end": 45.75,
+   "text": "Uh!",
+   "words": [
+    {
+     "word": "Uh!",
+     "start": 45.15,
+     "end": 45.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.43,
+   "end": 48.21,
+   "text": "Tem alguma chave",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 47.43,
+     "end": 47.59
+    },
+    {
+     "word": "alguma",
+     "start": 47.59,
+     "end": 47.83
+    },
+    {
+     "word": "chave",
+     "start": 47.83,
+     "end": 48.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.25,
+   "end": 49.24,
+   "text": "que abre isso daqui?",
+   "words": [
+    {
+     "word": "que",
+     "start": 48.25,
+     "end": 48.39
+    },
+    {
+     "word": "abre",
+     "start": 48.39,
+     "end": 48.57
+    },
+    {
+     "word": "isso",
+     "start": 48.57,
+     "end": 48.71
+    },
+    {
+     "word": "daqui?",
+     "start": 48.71,
+     "end": 49.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.98,
+   "end": 52.58,
+   "text": "Não. Então vamos",
+   "words": [
+    {
+     "word": "Não.",
+     "start": 51.98,
+     "end": 52.2
+    },
+    {
+     "word": "Então",
+     "start": 52.34,
+     "end": 52.46
+    },
+    {
+     "word": "vamos",
+     "start": 52.46,
+     "end": 52.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.62,
+   "end": 53.81,
+   "text": "arrombar, se der",
+   "words": [
+    {
+     "word": "arrombar,",
+     "start": 52.62,
+     "end": 53.12
+    },
+    {
+     "word": "se",
+     "start": 53.28,
+     "end": 53.38
+    },
+    {
+     "word": "der",
+     "start": 53.38,
+     "end": 53.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.31,
+   "end": 58.87,
+   "text": "Ah, não tomou",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 58.31,
+     "end": 58.49
+    },
+    {
+     "word": "não",
+     "start": 58.51,
+     "end": 58.63
+    },
+    {
+     "word": "tomou",
+     "start": 58.63,
+     "end": 58.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.91,
+   "end": 59.51,
+   "text": "de tabela",
+   "words": [
+    {
+     "word": "de",
+     "start": 58.91,
+     "end": 58.99
+    },
+    {
+     "word": "tabela",
+     "start": 58.99,
+     "end": 59.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.55,
+   "end": 60.65,
+   "text": "Tomou porque, né",
+   "words": [
+    {
+     "word": "Tomou",
+     "start": 59.55,
+     "end": 59.85
+    },
+    {
+     "word": "porque,",
+     "start": 59.85,
+     "end": 60.21
+    },
+    {
+     "word": "né",
+     "start": 60.25,
+     "end": 60.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.69,
+   "end": 61.29,
+   "text": "ela tava no lugar",
+   "words": [
+    {
+     "word": "ela",
+     "start": 60.69,
+     "end": 60.79
+    },
+    {
+     "word": "tava",
+     "start": 60.79,
+     "end": 61.05
+    },
+    {
+     "word": "no",
+     "start": 61.05,
+     "end": 61.19
+    },
+    {
+     "word": "lugar",
+     "start": 61.19,
+     "end": 61.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.33,
+   "end": 61.79,
+   "text": "errado na hora",
+   "words": [
+    {
+     "word": "errado",
+     "start": 61.33,
+     "end": 61.59
+    },
+    {
+     "word": "na",
+     "start": 61.59,
+     "end": 61.69
+    },
+    {
+     "word": "hora",
+     "start": 61.69,
+     "end": 61.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.83,
+   "end": 62.58,
+   "text": "errada, mano",
+   "words": [
+    {
+     "word": "errada,",
+     "start": 61.83,
+     "end": 62.15
+    },
+    {
+     "word": "mano",
+     "start": 62.23,
+     "end": 62.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.64,
+   "end": 65.24,
+   "text": "Fiz bem",
+   "words": [
+    {
+     "word": "Fiz",
+     "start": 64.64,
+     "end": 64.8
+    },
+    {
+     "word": "bem",
+     "start": 64.8,
+     "end": 65.24
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
