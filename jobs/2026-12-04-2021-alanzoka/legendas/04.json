@@ -1,0 +1,488 @@
+{
+ "segments": [
+  {
+   "start": 1.43,
+   "end": 2.31,
+   "text": "beta foi legal, tá",
+   "words": [
+    {
+     "word": "beta",
+     "start": 1.43,
+     "end": 1.65
+    },
+    {
+     "word": "foi",
+     "start": 1.65,
+     "end": 1.87
+    },
+    {
+     "word": "legal,",
+     "start": 1.87,
+     "end": 2.11
+    },
+    {
+     "word": "tá",
+     "start": 2.23,
+     "end": 2.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.35,
+   "end": 3.51,
+   "text": "legal, eu quero",
+   "words": [
+    {
+     "word": "legal,",
+     "start": 2.35,
+     "end": 2.71
+    },
+    {
+     "word": "eu",
+     "start": 2.93,
+     "end": 3.37
+    },
+    {
+     "word": "quero",
+     "start": 3.37,
+     "end": 3.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.55,
+   "end": 4.97,
+   "text": "virar lixo também",
+   "words": [
+    {
+     "word": "virar",
+     "start": 3.55,
+     "end": 3.95
+    },
+    {
+     "word": "lixo",
+     "start": 3.95,
+     "end": 4.75
+    },
+    {
+     "word": "também",
+     "start": 4.75,
+     "end": 4.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.01,
+   "end": 5.82,
+   "text": "faz",
+   "words": [
+    {
+     "word": "faz",
+     "start": 5.01,
+     "end": 5.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.71,
+   "end": 8.34,
+   "text": "assim ó, vai ali",
+   "words": [
+    {
+     "word": "assim",
+     "start": 6.71,
+     "end": 6.99
+    },
+    {
+     "word": "ó,",
+     "start": 6.99,
+     "end": 7.11
+    },
+    {
+     "word": "vai",
+     "start": 7.19,
+     "end": 7.37
+    },
+    {
+     "word": "ali",
+     "start": 7.37,
+     "end": 8.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.11,
+   "end": 10.7,
+   "text": "em coleção ali",
+   "words": [
+    {
+     "word": "em",
+     "start": 10.11,
+     "end": 10.29
+    },
+    {
+     "word": "coleção",
+     "start": 10.29,
+     "end": 10.65
+    },
+    {
+     "word": "ali",
+     "start": 10.65,
+     "end": 10.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.67,
+   "end": 12.34,
+   "text": "clica nos livros",
+   "words": [
+    {
+     "word": "clica",
+     "start": 10.67,
+     "end": 10.87
+    },
+    {
+     "word": "nos",
+     "start": 10.87,
+     "end": 11.13
+    },
+    {
+     "word": "livros",
+     "start": 11.13,
+     "end": 12.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.95,
+   "end": 14.76,
+   "text": "comprei",
+   "words": [
+    {
+     "word": "comprei",
+     "start": 13.95,
+     "end": 14.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.13,
+   "end": 16.19,
+   "text": "comprei, comprei",
+   "words": [
+    {
+     "word": "comprei,",
+     "start": 15.13,
+     "end": 15.63
+    },
+    {
+     "word": "comprei",
+     "start": 15.65,
+     "end": 16.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.23,
+   "end": 17.8,
+   "text": "é comprou boa",
+   "words": [
+    {
+     "word": "é",
+     "start": 16.23,
+     "end": 16.63
+    },
+    {
+     "word": "comprou",
+     "start": 16.81,
+     "end": 17.25
+    },
+    {
+     "word": "boa",
+     "start": 17.25,
+     "end": 17.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.64,
+   "end": 21.79,
+   "text": "triplo lixo",
+   "words": [
+    {
+     "word": "triplo",
+     "start": 20.64,
+     "end": 20.94
+    },
+    {
+     "word": "lixo",
+     "start": 20.94,
+     "end": 21.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.77,
+   "end": 24.72,
+   "text": "pronto, agora eu sou",
+   "words": [
+    {
+     "word": "pronto,",
+     "start": 23.77,
+     "end": 24.17
+    },
+    {
+     "word": "agora",
+     "start": 24.43,
+     "end": 24.55
+    },
+    {
+     "word": "eu",
+     "start": 24.55,
+     "end": 24.67
+    },
+    {
+     "word": "sou",
+     "start": 24.67,
+     "end": 24.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.75,
+   "end": 25.6,
+   "text": "lixo também",
+   "words": [
+    {
+     "word": "lixo",
+     "start": 24.75,
+     "end": 25.07
+    },
+    {
+     "word": "também",
+     "start": 25.07,
+     "end": 25.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.57,
+   "end": 27.35,
+   "text": "agora eu sou lixo",
+   "words": [
+    {
+     "word": "agora",
+     "start": 26.57,
+     "end": 26.95
+    },
+    {
+     "word": "eu",
+     "start": 26.95,
+     "end": 27.05
+    },
+    {
+     "word": "sou",
+     "start": 27.05,
+     "end": 27.13
+    },
+    {
+     "word": "lixo",
+     "start": 27.13,
+     "end": 27.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.39,
+   "end": 27.99,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 27.39,
+     "end": 27.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.49,
+   "end": 29.89,
+   "text": "lixo, eu tô",
+   "words": [
+    {
+     "word": "lixo,",
+     "start": 28.49,
+     "end": 29.21
+    },
+    {
+     "word": "eu",
+     "start": 29.35,
+     "end": 29.81
+    },
+    {
+     "word": "tô",
+     "start": 29.81,
+     "end": 29.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.93,
+   "end": 30.8,
+   "text": "vendo, é",
+   "words": [
+    {
+     "word": "vendo,",
+     "start": 29.93,
+     "end": 30.09
+    },
+    {
+     "word": "é",
+     "start": 30.33,
+     "end": 30.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.45,
+   "end": 32.35,
+   "text": "o eu posso combinar",
+   "words": [
+    {
+     "word": "o",
+     "start": 31.45,
+     "end": 31.75
+    },
+    {
+     "word": "eu",
+     "start": 31.75,
+     "end": 31.89
+    },
+    {
+     "word": "posso",
+     "start": 31.89,
+     "end": 32.07
+    },
+    {
+     "word": "combinar",
+     "start": 32.07,
+     "end": 32.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.39,
+   "end": 33.45,
+   "text": "o lixo, lixo",
+   "words": [
+    {
+     "word": "o",
+     "start": 32.39,
+     "end": 32.53
+    },
+    {
+     "word": "lixo,",
+     "start": 32.53,
+     "end": 32.89
+    },
+    {
+     "word": "lixo",
+     "start": 32.99,
+     "end": 33.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.49,
+   "end": 35.32,
+   "text": "dançarino",
+   "words": [
+    {
+     "word": "dançarino",
+     "start": 33.49,
+     "end": 35.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.12,
+   "end": 39.31,
+   "text": "lixo",
+   "words": [
+    {
+     "word": "lixo",
+     "start": 38.12,
+     "end": 39.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.75,
+   "end": 42.68,
+   "text": "viajante lixo",
+   "words": [
+    {
+     "word": "viajante",
+     "start": 40.75,
+     "end": 41.75
+    },
+    {
+     "word": "lixo",
+     "start": 41.75,
+     "end": 42.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.77,
+   "end": 48.34,
+   "text": "pano, só tem pano?",
+   "words": [
+    {
+     "word": "pano,",
+     "start": 46.77,
+     "end": 47.09
+    },
+    {
+     "word": "só",
+     "start": 47.11,
+     "end": 47.23
+    },
+    {
+     "word": "tem",
+     "start": 47.23,
+     "end": 47.69
+    },
+    {
+     "word": "pano?",
+     "start": 47.69,
+     "end": 48.34
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
