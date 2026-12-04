@@ -1,0 +1,445 @@
+{
+ "segments": [
+  {
+   "start": 4.76,
+   "end": 5.54,
+   "text": "Falco, quando você",
+   "words": [
+    {
+     "word": "Falco,",
+     "start": 4.76,
+     "end": 5.08
+    },
+    {
+     "word": "quando",
+     "start": 5.16,
+     "end": 5.34
+    },
+    {
+     "word": "você",
+     "start": 5.34,
+     "end": 5.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.58,
+   "end": 6.44,
+   "text": "não vai na bola",
+   "words": [
+    {
+     "word": "não",
+     "start": 5.58,
+     "end": 5.94
+    },
+    {
+     "word": "vai",
+     "start": 5.94,
+     "end": 6.1
+    },
+    {
+     "word": "na",
+     "start": 6.1,
+     "end": 6.22
+    },
+    {
+     "word": "bola",
+     "start": 6.22,
+     "end": 6.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.48,
+   "end": 7.26,
+   "text": "e deixa alguém bom",
+   "words": [
+    {
+     "word": "e",
+     "start": 6.48,
+     "end": 6.6
+    },
+    {
+     "word": "deixa",
+     "start": 6.6,
+     "end": 6.8
+    },
+    {
+     "word": "alguém",
+     "start": 6.8,
+     "end": 7.06
+    },
+    {
+     "word": "bom",
+     "start": 7.06,
+     "end": 7.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.3,
+   "end": 7.91,
+   "text": "jogar, é isso",
+   "words": [
+    {
+     "word": "jogar,",
+     "start": 7.3,
+     "end": 7.68
+    },
+    {
+     "word": "é",
+     "start": 7.78,
+     "end": 7.86
+    },
+    {
+     "word": "isso",
+     "start": 7.86,
+     "end": 7.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.94,
+   "end": 8.71,
+   "text": "que acontece",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.94,
+     "end": 8.02
+    },
+    {
+     "word": "acontece",
+     "start": 8.02,
+     "end": 8.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.94,
+   "end": 9.96,
+   "text": "Mano, você é surreal",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 8.94,
+     "end": 9.26
+    },
+    {
+     "word": "você",
+     "start": 9.28,
+     "end": 9.5
+    },
+    {
+     "word": "é",
+     "start": 9.5,
+     "end": 9.66
+    },
+    {
+     "word": "surreal",
+     "start": 9.66,
+     "end": 9.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.0,
+   "end": 10.91,
+   "text": "de bom, cara",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.0,
+     "end": 10.2
+    },
+    {
+     "word": "bom,",
+     "start": 10.2,
+     "end": 10.44
+    },
+    {
+     "word": "cara",
+     "start": 10.52,
+     "end": 10.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.8,
+   "end": 15.89,
+   "text": "eu vou Meu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 14.8,
+     "end": 14.92
+    },
+    {
+     "word": "vou",
+     "start": 14.92,
+     "end": 15.1
+    },
+    {
+     "word": "Meu",
+     "start": 15.1,
+     "end": 15.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.24,
+   "end": 21.0,
+   "text": "Deus, achei, achei",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 20.24,
+     "end": 20.38
+    },
+    {
+     "word": "achei,",
+     "start": 20.46,
+     "end": 20.64
+    },
+    {
+     "word": "achei",
+     "start": 20.76,
+     "end": 21.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.04,
+   "end": 21.78,
+   "text": "achei o vídeo, achei",
+   "words": [
+    {
+     "word": "achei",
+     "start": 21.04,
+     "end": 21.22
+    },
+    {
+     "word": "o",
+     "start": 21.22,
+     "end": 21.34
+    },
+    {
+     "word": "vídeo,",
+     "start": 21.34,
+     "end": 21.54
+    },
+    {
+     "word": "achei",
+     "start": 21.56,
+     "end": 21.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.82,
+   "end": 22.96,
+   "text": "o vídeo, achei Mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 21.82,
+     "end": 21.92
+    },
+    {
+     "word": "vídeo,",
+     "start": 21.92,
+     "end": 22.08
+    },
+    {
+     "word": "achei",
+     "start": 22.08,
+     "end": 22.3
+    },
+    {
+     "word": "Mano",
+     "start": 22.3,
+     "end": 22.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.0,
+   "end": 23.96,
+   "text": "presta atenção no jogo, cara",
+   "words": [
+    {
+     "word": "presta",
+     "start": 23.0,
+     "end": 23.16
+    },
+    {
+     "word": "atenção",
+     "start": 23.16,
+     "end": 23.38
+    },
+    {
+     "word": "no",
+     "start": 23.38,
+     "end": 23.52
+    },
+    {
+     "word": "jogo,",
+     "start": 23.52,
+     "end": 23.74
+    },
+    {
+     "word": "cara",
+     "start": 23.82,
+     "end": 23.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.0,
+   "end": 24.58,
+   "text": "por isso você é horroroso",
+   "words": [
+    {
+     "word": "por",
+     "start": 24.0,
+     "end": 24.06
+    },
+    {
+     "word": "isso",
+     "start": 24.06,
+     "end": 24.16
+    },
+    {
+     "word": "você",
+     "start": 24.16,
+     "end": 24.24
+    },
+    {
+     "word": "é",
+     "start": 24.24,
+     "end": 24.29
+    },
+    {
+     "word": "horroroso",
+     "start": 24.29,
+     "end": 24.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.62,
+   "end": 25.31,
+   "text": "Eu acho",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 24.62,
+     "end": 24.82
+    },
+    {
+     "word": "acho",
+     "start": 24.82,
+     "end": 25.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.71,
+   "end": 26.31,
+   "text": "isso é horroroso?",
+   "words": [
+    {
+     "word": "isso",
+     "start": 25.71,
+     "end": 25.97
+    },
+    {
+     "word": "é",
+     "start": 25.97,
+     "end": 26.07
+    },
+    {
+     "word": "horroroso?",
+     "start": 26.07,
+     "end": 26.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.35,
+   "end": 27.6,
+   "text": "Olha isso aqui então, ó Meu",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 26.35,
+     "end": 26.43
+    },
+    {
+     "word": "isso",
+     "start": 26.43,
+     "end": 26.53
+    },
+    {
+     "word": "aqui",
+     "start": 26.53,
+     "end": 26.69
+    },
+    {
+     "word": "então,",
+     "start": 26.69,
+     "end": 26.87
+    },
+    {
+     "word": "ó",
+     "start": 26.91,
+     "end": 27.07
+    },
+    {
+     "word": "Meu",
+     "start": 27.07,
+     "end": 27.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.8,
+   "end": 30.59,
+   "text": "Deus do céu",
+   "words": [
+    {
+     "word": "Deus",
+     "start": 29.8,
+     "end": 30.06
+    },
+    {
+     "word": "do",
+     "start": 30.06,
+     "end": 30.2
+    },
+    {
+     "word": "céu",
+     "start": 30.2,
+     "end": 30.59
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

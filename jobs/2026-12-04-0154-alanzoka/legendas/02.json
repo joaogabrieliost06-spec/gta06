@@ -1,0 +1,605 @@
+{
+ "segments": [
+  {
+   "start": 3.1,
+   "end": 4.56,
+   "text": "Meu Deus, que coisa",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 3.1,
+     "end": 3.54
+    },
+    {
+     "word": "Deus,",
+     "start": 3.54,
+     "end": 3.88
+    },
+    {
+     "word": "que",
+     "start": 4.18,
+     "end": 4.28
+    },
+    {
+     "word": "coisa",
+     "start": 4.28,
+     "end": 4.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.6,
+   "end": 6.37,
+   "text": "horrorosa",
+   "words": [
+    {
+     "word": "horrorosa",
+     "start": 4.6,
+     "end": 6.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.66,
+   "end": 7.12,
+   "text": "caguei",
+   "words": [
+    {
+     "word": "caguei",
+     "start": 6.66,
+     "end": 7.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.16,
+   "end": 8.32,
+   "text": "pra caralho, olha",
+   "words": [
+    {
+     "word": "pra",
+     "start": 7.16,
+     "end": 7.3
+    },
+    {
+     "word": "caralho,",
+     "start": 7.3,
+     "end": 7.8
+    },
+    {
+     "word": "olha",
+     "start": 7.92,
+     "end": 8.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.36,
+   "end": 9.74,
+   "text": "esse flick Eu vi",
+   "words": [
+    {
+     "word": "esse",
+     "start": 8.36,
+     "end": 8.58
+    },
+    {
+     "word": "flick",
+     "start": 8.58,
+     "end": 8.8
+    },
+    {
+     "word": "Eu",
+     "start": 8.8,
+     "end": 9.22
+    },
+    {
+     "word": "vi",
+     "start": 9.22,
+     "end": 9.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.78,
+   "end": 10.3,
+   "text": "eu vi, eu tava",
+   "words": [
+    {
+     "word": "eu",
+     "start": 9.78,
+     "end": 9.86
+    },
+    {
+     "word": "vi,",
+     "start": 9.86,
+     "end": 10.04
+    },
+    {
+     "word": "eu",
+     "start": 10.18,
+     "end": 10.23
+    },
+    {
+     "word": "tava",
+     "start": 10.23,
+     "end": 10.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.34,
+   "end": 10.94,
+   "text": "vendo",
+   "words": [
+    {
+     "word": "vendo",
+     "start": 10.34,
+     "end": 10.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.69,
+   "end": 12.73,
+   "text": "Nossa, o cara deu",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 11.69,
+     "end": 12.39
+    },
+    {
+     "word": "o",
+     "start": 12.53,
+     "end": 12.58
+    },
+    {
+     "word": "cara",
+     "start": 12.58,
+     "end": 12.63
+    },
+    {
+     "word": "deu",
+     "start": 12.63,
+     "end": 12.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.77,
+   "end": 13.77,
+   "text": "um wizard flick sem",
+   "words": [
+    {
+     "word": "um",
+     "start": 12.77,
+     "end": 12.87
+    },
+    {
+     "word": "wizard",
+     "start": 12.87,
+     "end": 13.13
+    },
+    {
+     "word": "flick",
+     "start": 13.13,
+     "end": 13.59
+    },
+    {
+     "word": "sem",
+     "start": 13.59,
+     "end": 13.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.81,
+   "end": 14.41,
+   "text": "querer",
+   "words": [
+    {
+     "word": "querer",
+     "start": 13.81,
+     "end": 14.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.81,
+   "end": 18.46,
+   "text": "Ai, mano É",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 16.81,
+     "end": 17.25
+    },
+    {
+     "word": "mano",
+     "start": 17.45,
+     "end": 17.73
+    },
+    {
+     "word": "É",
+     "start": 17.73,
+     "end": 18.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.31,
+   "end": 21.29,
+   "text": "fake deles, tá?",
+   "words": [
+    {
+     "word": "fake",
+     "start": 20.31,
+     "end": 20.53
+    },
+    {
+     "word": "deles,",
+     "start": 20.53,
+     "end": 20.79
+    },
+    {
+     "word": "tá?",
+     "start": 20.99,
+     "end": 21.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.13,
+   "end": 23.59,
+   "text": "Fake no fake",
+   "words": [
+    {
+     "word": "Fake",
+     "start": 23.13,
+     "end": 23.23
+    },
+    {
+     "word": "no",
+     "start": 23.23,
+     "end": 23.37
+    },
+    {
+     "word": "fake",
+     "start": 23.37,
+     "end": 23.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.63,
+   "end": 24.84,
+   "text": "no fake Olha",
+   "words": [
+    {
+     "word": "no",
+     "start": 23.63,
+     "end": 23.97
+    },
+    {
+     "word": "fake",
+     "start": 23.97,
+     "end": 24.23
+    },
+    {
+     "word": "Olha",
+     "start": 24.23,
+     "end": 24.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.79,
+   "end": 31.7,
+   "text": "esse passe aí",
+   "words": [
+    {
+     "word": "esse",
+     "start": 26.79,
+     "end": 26.93
+    },
+    {
+     "word": "passe",
+     "start": 26.93,
+     "end": 27.19
+    },
+    {
+     "word": "aí",
+     "start": 31.29,
+     "end": 31.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.89,
+   "end": 32.49,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 31.89,
+     "end": 32.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.23,
+   "end": 34.27,
+   "text": "Cara, às vezes é melhor eu",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 33.23,
+     "end": 33.61
+    },
+    {
+     "word": "às",
+     "start": 33.69,
+     "end": 33.77
+    },
+    {
+     "word": "vezes",
+     "start": 33.77,
+     "end": 33.83
+    },
+    {
+     "word": "é",
+     "start": 33.83,
+     "end": 33.95
+    },
+    {
+     "word": "melhor",
+     "start": 33.95,
+     "end": 34.15
+    },
+    {
+     "word": "eu",
+     "start": 34.15,
+     "end": 34.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.31,
+   "end": 35.19,
+   "text": "com 200 boost",
+   "words": [
+    {
+     "word": "com",
+     "start": 34.31,
+     "end": 34.47
+    },
+    {
+     "word": "200",
+     "start": 34.47,
+     "end": 34.77
+    },
+    {
+     "word": "boost",
+     "start": 34.77,
+     "end": 35.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.23,
+   "end": 35.85,
+   "text": "do que você",
+   "words": [
+    {
+     "word": "do",
+     "start": 35.23,
+     "end": 35.41
+    },
+    {
+     "word": "que",
+     "start": 35.41,
+     "end": 35.53
+    },
+    {
+     "word": "você",
+     "start": 35.53,
+     "end": 35.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.89,
+   "end": 37.09,
+   "text": "com 100 Só fazer",
+   "words": [
+    {
+     "word": "com",
+     "start": 35.89,
+     "end": 36.25
+    },
+    {
+     "word": "100",
+     "start": 36.25,
+     "end": 36.59
+    },
+    {
+     "word": "Só",
+     "start": 36.59,
+     "end": 36.77
+    },
+    {
+     "word": "fazer",
+     "start": 36.77,
+     "end": 37.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.13,
+   "end": 37.78,
+   "text": "mano, open",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 37.13,
+     "end": 37.21
+    },
+    {
+     "word": "open",
+     "start": 37.25,
+     "end": 37.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.21,
+   "end": 39.06,
+   "text": "errou, né?",
+   "words": [
+    {
+     "word": "errou,",
+     "start": 38.21,
+     "end": 38.67
+    },
+    {
+     "word": "né?",
+     "start": 38.75,
+     "end": 39.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.0,
+   "end": 41.29,
+   "text": "Cara, pegou meu push",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 40.0,
+     "end": 40.16
+    },
+    {
+     "word": "pegou",
+     "start": 40.34,
+     "end": 40.64
+    },
+    {
+     "word": "meu",
+     "start": 40.64,
+     "end": 40.74
+    },
+    {
+     "word": "push",
+     "start": 40.74,
+     "end": 41.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.76,
+   "end": 43.01,
+   "text": "Bizarro, só",
+   "words": [
+    {
+     "word": "Bizarro,",
+     "start": 41.76,
+     "end": 42.42
+    },
+    {
+     "word": "só",
+     "start": 42.42,
+     "end": 43.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.63,
+   "end": 46.66,
+   "text": "fazer, olha o passe",
+   "words": [
+    {
+     "word": "fazer,",
+     "start": 45.63,
+     "end": 45.89
+    },
+    {
+     "word": "olha",
+     "start": 45.95,
+     "end": 46.03
+    },
+    {
+     "word": "o",
+     "start": 46.03,
+     "end": 46.13
+    },
+    {
+     "word": "passe",
+     "start": 46.13,
+     "end": 46.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.77,
+   "end": 52.91,
+   "text": "Mano, bumpei dois",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 51.77,
+     "end": 52.29
+    },
+    {
+     "word": "bumpei",
+     "start": 52.33,
+     "end": 52.57
+    },
+    {
+     "word": "dois",
+     "start": 52.57,
+     "end": 52.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.95,
+   "end": 53.55,
+   "text": "tchau",
+   "words": [
+    {
+     "word": "tchau",
+     "start": 52.95,
+     "end": 53.55
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
