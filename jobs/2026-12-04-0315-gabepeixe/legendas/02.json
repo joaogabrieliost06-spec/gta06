@@ -1,0 +1,873 @@
+{
+ "segments": [
+  {
+   "start": 1.3,
+   "end": 2.1,
+   "text": "que semana que vem",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.3,
+     "end": 1.52
+    },
+    {
+     "word": "semana",
+     "start": 1.52,
+     "end": 1.78
+    },
+    {
+     "word": "que",
+     "start": 1.78,
+     "end": 1.96
+    },
+    {
+     "word": "vem",
+     "start": 1.96,
+     "end": 2.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.14,
+   "end": 3.41,
+   "text": "tem drift em Suzuka",
+   "words": [
+    {
+     "word": "tem",
+     "start": 2.14,
+     "end": 2.3
+    },
+    {
+     "word": "drift",
+     "start": 2.3,
+     "end": 2.52
+    },
+    {
+     "word": "em",
+     "start": 2.52,
+     "end": 2.74
+    },
+    {
+     "word": "Suzuka",
+     "start": 2.74,
+     "end": 3.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.86,
+   "end": 4.84,
+   "text": "é top, aí eu",
+   "words": [
+    {
+     "word": "é",
+     "start": 3.86,
+     "end": 4.2
+    },
+    {
+     "word": "top,",
+     "start": 4.2,
+     "end": 4.48
+    },
+    {
+     "word": "aí",
+     "start": 4.62,
+     "end": 4.76
+    },
+    {
+     "word": "eu",
+     "start": 4.76,
+     "end": 4.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.88,
+   "end": 5.49,
+   "text": "animo",
+   "words": [
+    {
+     "word": "animo",
+     "start": 4.88,
+     "end": 5.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.03,
+   "end": 9.71,
+   "text": "Quanto tempo",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 9.03,
+     "end": 9.43
+    },
+    {
+     "word": "tempo",
+     "start": 9.43,
+     "end": 9.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.75,
+   "end": 10.36,
+   "text": "de carro?",
+   "words": [
+    {
+     "word": "de",
+     "start": 9.75,
+     "end": 9.97
+    },
+    {
+     "word": "carro?",
+     "start": 9.97,
+     "end": 10.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.74,
+   "end": 11.93,
+   "text": "Seis, sete horinhas",
+   "words": [
+    {
+     "word": "Seis,",
+     "start": 10.74,
+     "end": 11.14
+    },
+    {
+     "word": "sete",
+     "start": 11.24,
+     "end": 11.4
+    },
+    {
+     "word": "horinhas",
+     "start": 11.4,
+     "end": 11.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.35,
+   "end": 12.98,
+   "text": "Trem-bala?",
+   "words": [
+    {
+     "word": "Trem-bala?",
+     "start": 12.35,
+     "end": 12.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.02,
+   "end": 13.68,
+   "text": "Trem-bala é",
+   "words": [
+    {
+     "word": "Trem-bala",
+     "start": 13.02,
+     "end": 13.63
+    },
+    {
+     "word": "é",
+     "start": 13.63,
+     "end": 13.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.69,
+   "end": 14.77,
+   "text": "uma e duas horas Mas funciona",
+   "words": [
+    {
+     "word": "uma",
+     "start": 13.69,
+     "end": 13.89
+    },
+    {
+     "word": "e",
+     "start": 13.89,
+     "end": 14.09
+    },
+    {
+     "word": "duas",
+     "start": 14.09,
+     "end": 14.41
+    },
+    {
+     "word": "horas",
+     "start": 14.41,
+     "end": 14.46
+    },
+    {
+     "word": "Mas",
+     "start": 14.46,
+     "end": 14.53
+    },
+    {
+     "word": "funciona",
+     "start": 14.53,
+     "end": 14.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.81,
+   "end": 15.49,
+   "text": "a internet legal",
+   "words": [
+    {
+     "word": "a",
+     "start": 14.81,
+     "end": 14.97
+    },
+    {
+     "word": "internet",
+     "start": 14.97,
+     "end": 15.17
+    },
+    {
+     "word": "legal",
+     "start": 15.17,
+     "end": 15.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.53,
+   "end": 16.38,
+   "text": "do trem-bala?",
+   "words": [
+    {
+     "word": "do",
+     "start": 15.53,
+     "end": 15.65
+    },
+    {
+     "word": "trem-bala?",
+     "start": 15.65,
+     "end": 16.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.49,
+   "end": 18.09,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 17.49,
+     "end": 18.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.23,
+   "end": 19.23,
+   "text": "Não funciona?",
+   "words": [
+    {
+     "word": "Não",
+     "start": 18.23,
+     "end": 18.65
+    },
+    {
+     "word": "funciona?",
+     "start": 18.65,
+     "end": 19.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.27,
+   "end": 21.13,
+   "text": "Quando ele entra nos túneis, não Ah",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 19.27,
+     "end": 19.45
+    },
+    {
+     "word": "ele",
+     "start": 19.45,
+     "end": 19.59
+    },
+    {
+     "word": "entra",
+     "start": 19.59,
+     "end": 19.73
+    },
+    {
+     "word": "nos",
+     "start": 19.73,
+     "end": 19.91
+    },
+    {
+     "word": "túneis,",
+     "start": 19.91,
+     "end": 20.17
+    },
+    {
+     "word": "não",
+     "start": 20.21,
+     "end": 20.29
+    },
+    {
+     "word": "Ah",
+     "start": 20.29,
+     "end": 21.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.17,
+   "end": 22.97,
+   "text": "então, aí quebrou",
+   "words": [
+    {
+     "word": "então,",
+     "start": 21.17,
+     "end": 21.27
+    },
+    {
+     "word": "aí",
+     "start": 21.59,
+     "end": 21.85
+    },
+    {
+     "word": "quebrou",
+     "start": 21.85,
+     "end": 22.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.01,
+   "end": 23.56,
+   "text": "o controle Ah, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.01,
+     "end": 23.09
+    },
+    {
+     "word": "controle",
+     "start": 23.09,
+     "end": 23.23
+    },
+    {
+     "word": "Ah,",
+     "start": 23.23,
+     "end": 23.37
+    },
+    {
+     "word": "mano",
+     "start": 23.51,
+     "end": 23.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.59,
+   "end": 24.38,
+   "text": "mas vou te falar",
+   "words": [
+    {
+     "word": "mas",
+     "start": 23.59,
+     "end": 23.67
+    },
+    {
+     "word": "vou",
+     "start": 23.67,
+     "end": 23.79
+    },
+    {
+     "word": "te",
+     "start": 23.79,
+     "end": 23.87
+    },
+    {
+     "word": "falar",
+     "start": 23.87,
+     "end": 24.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.53,
+   "end": 28.07,
+   "text": "Suzuka é autódromo",
+   "words": [
+    {
+     "word": "Suzuka",
+     "start": 26.53,
+     "end": 26.93
+    },
+    {
+     "word": "é",
+     "start": 26.93,
+     "end": 27.31
+    },
+    {
+     "word": "autódromo",
+     "start": 27.31,
+     "end": 28.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.11,
+   "end": 29.25,
+   "text": "É tipo",
+   "words": [
+    {
+     "word": "É",
+     "start": 28.11,
+     "end": 28.31
+    },
+    {
+     "word": "tipo",
+     "start": 28.31,
+     "end": 29.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.29,
+   "end": 30.17,
+   "text": "Suzuka é onde tem",
+   "words": [
+    {
+     "word": "Suzuka",
+     "start": 29.29,
+     "end": 29.81
+    },
+    {
+     "word": "é",
+     "start": 29.81,
+     "end": 29.91
+    },
+    {
+     "word": "onde",
+     "start": 29.91,
+     "end": 30.03
+    },
+    {
+     "word": "tem",
+     "start": 30.03,
+     "end": 30.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.21,
+   "end": 31.5,
+   "text": "a Fórmula 1, pô",
+   "words": [
+    {
+     "word": "a",
+     "start": 30.21,
+     "end": 30.35
+    },
+    {
+     "word": "Fórmula",
+     "start": 30.35,
+     "end": 30.61
+    },
+    {
+     "word": "1,",
+     "start": 30.61,
+     "end": 30.79
+    },
+    {
+     "word": "pô",
+     "start": 30.81,
+     "end": 31.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.72,
+   "end": 32.47,
+   "text": "Do Japão",
+   "words": [
+    {
+     "word": "Do",
+     "start": 31.72,
+     "end": 31.88
+    },
+    {
+     "word": "Japão",
+     "start": 31.88,
+     "end": 32.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.8,
+   "end": 33.45,
+   "text": "Os",
+   "words": [
+    {
+     "word": "Os",
+     "start": 32.8,
+     "end": 33.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.87,
+   "end": 38.0,
+   "text": "caras fecham pra drift Mas",
+   "words": [
+    {
+     "word": "caras",
+     "start": 35.87,
+     "end": 36.05
+    },
+    {
+     "word": "fecham",
+     "start": 36.05,
+     "end": 36.31
+    },
+    {
+     "word": "pra",
+     "start": 36.31,
+     "end": 36.49
+    },
+    {
+     "word": "drift",
+     "start": 36.49,
+     "end": 37.09
+    },
+    {
+     "word": "Mas",
+     "start": 37.09,
+     "end": 38.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.48,
+   "end": 39.32,
+   "text": "sete horas daqui",
+   "words": [
+    {
+     "word": "sete",
+     "start": 38.48,
+     "end": 38.94
+    },
+    {
+     "word": "horas",
+     "start": 38.94,
+     "end": 39.08
+    },
+    {
+     "word": "daqui",
+     "start": 39.08,
+     "end": 39.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.36,
+   "end": 40.22,
+   "text": "é doideira, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 39.36,
+     "end": 39.48
+    },
+    {
+     "word": "doideira,",
+     "start": 39.48,
+     "end": 39.86
+    },
+    {
+     "word": "mano",
+     "start": 39.92,
+     "end": 40.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.74,
+   "end": 42.5,
+   "text": "Sete horinhas de carro",
+   "words": [
+    {
+     "word": "Sete",
+     "start": 41.74,
+     "end": 41.92
+    },
+    {
+     "word": "horinhas",
+     "start": 41.92,
+     "end": 42.2
+    },
+    {
+     "word": "de",
+     "start": 42.2,
+     "end": 42.34
+    },
+    {
+     "word": "carro",
+     "start": 42.34,
+     "end": 42.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.54,
+   "end": 43.26,
+   "text": "é brincadeira",
+   "words": [
+    {
+     "word": "é",
+     "start": 42.54,
+     "end": 42.66
+    },
+    {
+     "word": "brincadeira",
+     "start": 42.66,
+     "end": 43.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.3,
+   "end": 44.15,
+   "text": "É porque, tipo",
+   "words": [
+    {
+     "word": "É",
+     "start": 43.3,
+     "end": 43.56
+    },
+    {
+     "word": "porque,",
+     "start": 43.71,
+     "end": 43.85
+    },
+    {
+     "word": "tipo",
+     "start": 43.85,
+     "end": 44.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.19,
+   "end": 44.85,
+   "text": "trem-bala não funciona",
+   "words": [
+    {
+     "word": "trem-bala",
+     "start": 44.19,
+     "end": 44.53
+    },
+    {
+     "word": "não",
+     "start": 44.53,
+     "end": 44.61
+    },
+    {
+     "word": "funciona",
+     "start": 44.61,
+     "end": 44.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.89,
+   "end": 45.35,
+   "text": "na internet",
+   "words": [
+    {
+     "word": "na",
+     "start": 44.89,
+     "end": 44.99
+    },
+    {
+     "word": "internet",
+     "start": 44.99,
+     "end": 45.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.39,
+   "end": 46.03,
+   "text": "de carro",
+   "words": [
+    {
+     "word": "de",
+     "start": 45.39,
+     "end": 45.57
+    },
+    {
+     "word": "carro",
+     "start": 45.57,
+     "end": 46.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.07,
+   "end": 46.79,
+   "text": "Pode ser que a gente pegue",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 46.07,
+     "end": 46.23
+    },
+    {
+     "word": "ser",
+     "start": 46.23,
+     "end": 46.33
+    },
+    {
+     "word": "que",
+     "start": 46.33,
+     "end": 46.43
+    },
+    {
+     "word": "a",
+     "start": 46.43,
+     "end": 46.53
+    },
+    {
+     "word": "gente",
+     "start": 46.53,
+     "end": 46.59
+    },
+    {
+     "word": "pegue",
+     "start": 46.59,
+     "end": 46.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.83,
+   "end": 47.64,
+   "text": "os pontos também",
+   "words": [
+    {
+     "word": "os",
+     "start": 46.83,
+     "end": 46.95
+    },
+    {
+     "word": "pontos",
+     "start": 46.95,
+     "end": 47.09
+    },
+    {
+     "word": "também",
+     "start": 47.09,
+     "end": 47.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.1,
+   "end": 48.72,
+   "text": "Se funciona",
+   "words": [
+    {
+     "word": "Se",
+     "start": 48.1,
+     "end": 48.44
+    },
+    {
+     "word": "funciona",
+     "start": 48.44,
+     "end": 48.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.76,
+   "end": 49.62,
+   "text": "a Starlink, vai",
+   "words": [
+    {
+     "word": "a",
+     "start": 48.76,
+     "end": 48.86
+    },
+    {
+     "word": "Starlink,",
+     "start": 48.86,
+     "end": 49.3
+    },
+    {
+     "word": "vai",
+     "start": 49.44,
+     "end": 49.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.66,
+   "end": 50.26,
+   "text": "estar",
+   "words": [
+    {
+     "word": "estar",
+     "start": 49.66,
+     "end": 50.26
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
