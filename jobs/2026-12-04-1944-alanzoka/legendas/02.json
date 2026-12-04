@@ -1,0 +1,1479 @@
+{
+ "segments": [
+  {
+   "start": 0.62,
+   "end": 1.3,
+   "text": "Mano, a gente pegou",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.62,
+     "end": 0.94
+    },
+    {
+     "word": "a",
+     "start": 1.0,
+     "end": 1.05
+    },
+    {
+     "word": "gente",
+     "start": 1.05,
+     "end": 1.12
+    },
+    {
+     "word": "pegou",
+     "start": 1.12,
+     "end": 1.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.34,
+   "end": 1.9,
+   "text": "o caminho errado eu",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.34,
+     "end": 1.42
+    },
+    {
+     "word": "caminho",
+     "start": 1.42,
+     "end": 1.58
+    },
+    {
+     "word": "errado",
+     "start": 1.58,
+     "end": 1.8
+    },
+    {
+     "word": "eu",
+     "start": 1.8,
+     "end": 1.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.94,
+   "end": 3.03,
+   "text": "acho Ué",
+   "words": [
+    {
+     "word": "acho",
+     "start": 1.94,
+     "end": 2.16
+    },
+    {
+     "word": "Ué",
+     "start": 2.16,
+     "end": 3.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.67,
+   "end": 4.68,
+   "text": "como é que a gente volta?",
+   "words": [
+    {
+     "word": "como",
+     "start": 3.67,
+     "end": 3.87
+    },
+    {
+     "word": "é",
+     "start": 3.87,
+     "end": 3.93
+    },
+    {
+     "word": "que",
+     "start": 3.93,
+     "end": 3.98
+    },
+    {
+     "word": "a",
+     "start": 3.98,
+     "end": 4.05
+    },
+    {
+     "word": "gente",
+     "start": 4.05,
+     "end": 4.1
+    },
+    {
+     "word": "volta?",
+     "start": 4.1,
+     "end": 4.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.67,
+   "end": 7.0,
+   "text": "Não sei E",
+   "words": [
+    {
+     "word": "Não",
+     "start": 5.67,
+     "end": 5.99
+    },
+    {
+     "word": "sei",
+     "start": 5.99,
+     "end": 6.31
+    },
+    {
+     "word": "E",
+     "start": 6.31,
+     "end": 7.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.56,
+   "end": 9.99,
+   "text": "aí é onde o Edu tá mesmo",
+   "words": [
+    {
+     "word": "aí",
+     "start": 8.56,
+     "end": 8.68
+    },
+    {
+     "word": "é",
+     "start": 8.68,
+     "end": 8.74
+    },
+    {
+     "word": "onde",
+     "start": 8.74,
+     "end": 8.86
+    },
+    {
+     "word": "o",
+     "start": 8.86,
+     "end": 8.92
+    },
+    {
+     "word": "Edu",
+     "start": 8.92,
+     "end": 9.04
+    },
+    {
+     "word": "tá",
+     "start": 9.04,
+     "end": 9.36
+    },
+    {
+     "word": "mesmo",
+     "start": 9.36,
+     "end": 9.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.06,
+   "end": 13.05,
+   "text": "Esquece o baú",
+   "words": [
+    {
+     "word": "Esquece",
+     "start": 12.06,
+     "end": 12.46
+    },
+    {
+     "word": "o",
+     "start": 12.46,
+     "end": 12.54
+    },
+    {
+     "word": "baú",
+     "start": 12.54,
+     "end": 13.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.51,
+   "end": 14.16,
+   "text": "Se",
+   "words": [
+    {
+     "word": "Se",
+     "start": 13.51,
+     "end": 14.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.79,
+   "end": 15.73,
+   "text": "precisar cura Mano",
+   "words": [
+    {
+     "word": "precisar",
+     "start": 14.79,
+     "end": 15.19
+    },
+    {
+     "word": "cura",
+     "start": 15.19,
+     "end": 15.55
+    },
+    {
+     "word": "Mano",
+     "start": 15.55,
+     "end": 15.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.77,
+   "end": 17.12,
+   "text": "eu tô tomando muito dano Dá",
+   "words": [
+    {
+     "word": "eu",
+     "start": 15.77,
+     "end": 15.79
+    },
+    {
+     "word": "tô",
+     "start": 15.79,
+     "end": 15.85
+    },
+    {
+     "word": "tomando",
+     "start": 15.85,
+     "end": 16.11
+    },
+    {
+     "word": "muito",
+     "start": 16.11,
+     "end": 16.25
+    },
+    {
+     "word": "dano",
+     "start": 16.25,
+     "end": 16.73
+    },
+    {
+     "word": "Dá",
+     "start": 16.73,
+     "end": 17.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.45,
+   "end": 19.95,
+   "text": "pra chegar, dá",
+   "words": [
+    {
+     "word": "pra",
+     "start": 19.45,
+     "end": 19.53
+    },
+    {
+     "word": "chegar,",
+     "start": 19.53,
+     "end": 19.73
+    },
+    {
+     "word": "dá",
+     "start": 19.79,
+     "end": 19.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.99,
+   "end": 21.1,
+   "text": "pra chegar Nossa",
+   "words": [
+    {
+     "word": "pra",
+     "start": 19.99,
+     "end": 20.01
+    },
+    {
+     "word": "chegar",
+     "start": 20.01,
+     "end": 20.19
+    },
+    {
+     "word": "Nossa",
+     "start": 20.19,
+     "end": 21.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.39,
+   "end": 22.01,
+   "text": "vou chegar mano",
+   "words": [
+    {
+     "word": "vou",
+     "start": 21.39,
+     "end": 21.51
+    },
+    {
+     "word": "chegar",
+     "start": 21.51,
+     "end": 21.81
+    },
+    {
+     "word": "mano",
+     "start": 21.81,
+     "end": 22.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.05,
+   "end": 23.82,
+   "text": "no biquinho viu Eu",
+   "words": [
+    {
+     "word": "no",
+     "start": 22.05,
+     "end": 22.27
+    },
+    {
+     "word": "biquinho",
+     "start": 22.27,
+     "end": 22.93
+    },
+    {
+     "word": "viu",
+     "start": 22.93,
+     "end": 23.09
+    },
+    {
+     "word": "Eu",
+     "start": 23.09,
+     "end": 23.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.25,
+   "end": 25.73,
+   "text": "vou morrer eu acho",
+   "words": [
+    {
+     "word": "vou",
+     "start": 25.25,
+     "end": 25.35
+    },
+    {
+     "word": "morrer",
+     "start": 25.35,
+     "end": 25.55
+    },
+    {
+     "word": "eu",
+     "start": 25.55,
+     "end": 25.65
+    },
+    {
+     "word": "acho",
+     "start": 25.65,
+     "end": 25.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.77,
+   "end": 26.77,
+   "text": "Meu Deus Eu morri",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 25.77,
+     "end": 25.87
+    },
+    {
+     "word": "Deus",
+     "start": 25.87,
+     "end": 26.19
+    },
+    {
+     "word": "Eu",
+     "start": 26.19,
+     "end": 26.49
+    },
+    {
+     "word": "morri",
+     "start": 26.49,
+     "end": 26.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.81,
+   "end": 27.95,
+   "text": "eu morri, eu morri",
+   "words": [
+    {
+     "word": "eu",
+     "start": 26.81,
+     "end": 26.89
+    },
+    {
+     "word": "morri,",
+     "start": 26.89,
+     "end": 27.15
+    },
+    {
+     "word": "eu",
+     "start": 27.15,
+     "end": 27.65
+    },
+    {
+     "word": "morri",
+     "start": 27.65,
+     "end": 27.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.99,
+   "end": 29.33,
+   "text": "Edu, tá nas suas",
+   "words": [
+    {
+     "word": "Edu,",
+     "start": 27.99,
+     "end": 28.49
+    },
+    {
+     "word": "tá",
+     "start": 28.83,
+     "end": 29.07
+    },
+    {
+     "word": "nas",
+     "start": 29.07,
+     "end": 29.21
+    },
+    {
+     "word": "suas",
+     "start": 29.21,
+     "end": 29.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.37,
+   "end": 30.48,
+   "text": "mãos Eu",
+   "words": [
+    {
+     "word": "mãos",
+     "start": 29.37,
+     "end": 29.71
+    },
+    {
+     "word": "Eu",
+     "start": 29.71,
+     "end": 30.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.7,
+   "end": 31.31,
+   "text": "não tinha cura, só",
+   "words": [
+    {
+     "word": "não",
+     "start": 30.7,
+     "end": 30.8
+    },
+    {
+     "word": "tinha",
+     "start": 30.8,
+     "end": 30.98
+    },
+    {
+     "word": "cura,",
+     "start": 30.98,
+     "end": 31.2
+    },
+    {
+     "word": "só",
+     "start": 31.26,
+     "end": 31.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.34,
+   "end": 32.17,
+   "text": "tinha shield",
+   "words": [
+    {
+     "word": "tinha",
+     "start": 31.34,
+     "end": 31.58
+    },
+    {
+     "word": "shield",
+     "start": 31.58,
+     "end": 32.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.62,
+   "end": 33.27,
+   "text": "Você",
+   "words": [
+    {
+     "word": "Você",
+     "start": 32.62,
+     "end": 33.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.97,
+   "end": 34.91,
+   "text": "sola, você sola o cara",
+   "words": [
+    {
+     "word": "sola,",
+     "start": 33.97,
+     "end": 34.19
+    },
+    {
+     "word": "você",
+     "start": 34.29,
+     "end": 34.37
+    },
+    {
+     "word": "sola",
+     "start": 34.37,
+     "end": 34.57
+    },
+    {
+     "word": "o",
+     "start": 34.57,
+     "end": 34.75
+    },
+    {
+     "word": "cara",
+     "start": 34.75,
+     "end": 34.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.95,
+   "end": 35.83,
+   "text": "Você sola o cara",
+   "words": [
+    {
+     "word": "Você",
+     "start": 34.95,
+     "end": 35.35
+    },
+    {
+     "word": "sola",
+     "start": 35.35,
+     "end": 35.47
+    },
+    {
+     "word": "o",
+     "start": 35.47,
+     "end": 35.59
+    },
+    {
+     "word": "cara",
+     "start": 35.59,
+     "end": 35.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.87,
+   "end": 36.91,
+   "text": "você tem que levantar nós só",
+   "words": [
+    {
+     "word": "você",
+     "start": 35.87,
+     "end": 35.95
+    },
+    {
+     "word": "tem",
+     "start": 35.95,
+     "end": 36.01
+    },
+    {
+     "word": "que",
+     "start": 36.01,
+     "end": 36.09
+    },
+    {
+     "word": "levantar",
+     "start": 36.09,
+     "end": 36.45
+    },
+    {
+     "word": "nós",
+     "start": 36.45,
+     "end": 36.65
+    },
+    {
+     "word": "só",
+     "start": 36.65,
+     "end": 36.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.95,
+   "end": 37.47,
+   "text": "Eu devia ter me",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 36.95,
+     "end": 37.21
+    },
+    {
+     "word": "devia",
+     "start": 37.21,
+     "end": 37.33
+    },
+    {
+     "word": "ter",
+     "start": 37.33,
+     "end": 37.41
+    },
+    {
+     "word": "me",
+     "start": 37.41,
+     "end": 37.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.51,
+   "end": 38.19,
+   "text": "transformado, me",
+   "words": [
+    {
+     "word": "transformado,",
+     "start": 37.51,
+     "end": 37.99
+    },
+    {
+     "word": "me",
+     "start": 38.13,
+     "end": 38.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.23,
+   "end": 39.22,
+   "text": "curava mano",
+   "words": [
+    {
+     "word": "curava",
+     "start": 38.23,
+     "end": 38.61
+    },
+    {
+     "word": "mano",
+     "start": 38.61,
+     "end": 39.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.33,
+   "end": 43.9,
+   "text": "Boa Ih, caralho",
+   "words": [
+    {
+     "word": "Boa",
+     "start": 42.33,
+     "end": 42.73
+    },
+    {
+     "word": "Ih,",
+     "start": 42.73,
+     "end": 43.21
+    },
+    {
+     "word": "caralho",
+     "start": 43.31,
+     "end": 43.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.97,
+   "end": 44.68,
+   "text": "Não vai dar",
+   "words": [
+    {
+     "word": "Não",
+     "start": 43.97,
+     "end": 44.17
+    },
+    {
+     "word": "vai",
+     "start": 44.17,
+     "end": 44.31
+    },
+    {
+     "word": "dar",
+     "start": 44.31,
+     "end": 44.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.09,
+   "end": 45.71,
+   "text": "Nossa, eu vou",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 45.09,
+     "end": 45.49
+    },
+    {
+     "word": "eu",
+     "start": 45.61,
+     "end": 45.66
+    },
+    {
+     "word": "vou",
+     "start": 45.66,
+     "end": 45.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.75,
+   "end": 46.52,
+   "text": "morrer, mano",
+   "words": [
+    {
+     "word": "morrer,",
+     "start": 45.75,
+     "end": 46.03
+    },
+    {
+     "word": "mano",
+     "start": 46.19,
+     "end": 46.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.49,
+   "end": 48.09,
+   "text": "É, morremos",
+   "words": [
+    {
+     "word": "É,",
+     "start": 47.49,
+     "end": 47.51
+    },
+    {
+     "word": "morremos",
+     "start": 47.55,
+     "end": 48.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.49,
+   "end": 50.12,
+   "text": "Mano, eu morrer pro gás é triste",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 48.49,
+     "end": 48.65
+    },
+    {
+     "word": "eu",
+     "start": 48.69,
+     "end": 48.75
+    },
+    {
+     "word": "morrer",
+     "start": 48.75,
+     "end": 48.89
+    },
+    {
+     "word": "pro",
+     "start": 48.89,
+     "end": 49.07
+    },
+    {
+     "word": "gás",
+     "start": 49.07,
+     "end": 49.37
+    },
+    {
+     "word": "é",
+     "start": 49.37,
+     "end": 49.47
+    },
+    {
+     "word": "triste",
+     "start": 49.47,
+     "end": 50.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.17,
+   "end": 50.77,
+   "text": "aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 50.17,
+     "end": 50.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.25,
+   "end": 53.16,
+   "text": "Não tem cura?",
+   "words": [
+    {
+     "word": "Não",
+     "start": 52.25,
+     "end": 52.43
+    },
+    {
+     "word": "tem",
+     "start": 52.43,
+     "end": 52.57
+    },
+    {
+     "word": "cura?",
+     "start": 52.57,
+     "end": 53.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.41,
+   "end": 57.32,
+   "text": "Não mais",
+   "words": [
+    {
+     "word": "Não",
+     "start": 56.41,
+     "end": 56.69
+    },
+    {
+     "word": "mais",
+     "start": 56.69,
+     "end": 57.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.56,
+   "end": 60.79,
+   "text": "Nossa, mano",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 59.56,
+     "end": 59.96
+    },
+    {
+     "word": "mano",
+     "start": 60.28,
+     "end": 60.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.14,
+   "end": 61.6,
+   "text": "Cara, eu tava",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 61.14,
+     "end": 61.38
+    },
+    {
+     "word": "eu",
+     "start": 61.5,
+     "end": 61.55
+    },
+    {
+     "word": "tava",
+     "start": 61.55,
+     "end": 61.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.64,
+   "end": 62.84,
+   "text": "solando todo mundo",
+   "words": [
+    {
+     "word": "solando",
+     "start": 61.64,
+     "end": 62.1
+    },
+    {
+     "word": "todo",
+     "start": 62.1,
+     "end": 62.28
+    },
+    {
+     "word": "mundo",
+     "start": 62.28,
+     "end": 62.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.88,
+   "end": 63.99,
+   "text": "meu. Meu Deus",
+   "words": [
+    {
+     "word": "meu.",
+     "start": 62.88,
+     "end": 62.98
+    },
+    {
+     "word": "Meu",
+     "start": 63.26,
+     "end": 63.54
+    },
+    {
+     "word": "Deus",
+     "start": 63.54,
+     "end": 63.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.66,
+   "end": 65.26,
+   "text": "Eu devia ter me",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 64.66,
+     "end": 64.84
+    },
+    {
+     "word": "devia",
+     "start": 64.84,
+     "end": 65.02
+    },
+    {
+     "word": "ter",
+     "start": 65.02,
+     "end": 65.14
+    },
+    {
+     "word": "me",
+     "start": 65.14,
+     "end": 65.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.3,
+   "end": 66.36,
+   "text": "juntado, cara",
+   "words": [
+    {
+     "word": "juntado,",
+     "start": 65.3,
+     "end": 66.0
+    },
+    {
+     "word": "cara",
+     "start": 66.16,
+     "end": 66.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.4,
+   "end": 67.18,
+   "text": "Eu me curava",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 66.4,
+     "end": 66.554
+    },
+    {
+     "word": "me",
+     "start": 66.554,
+     "end": 66.709
+    },
+    {
+     "word": "curava",
+     "start": 66.709,
+     "end": 67.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.22,
+   "end": 68.03,
+   "text": "eu esqueci",
+   "words": [
+    {
+     "word": "eu",
+     "start": 67.22,
+     "end": 67.24
+    },
+    {
+     "word": "esqueci",
+     "start": 67.24,
+     "end": 68.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.16,
+   "end": 68.72,
+   "text": "Não dá, não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 68.16,
+     "end": 68.32
+    },
+    {
+     "word": "dá,",
+     "start": 68.32,
+     "end": 68.44
+    },
+    {
+     "word": "não",
+     "start": 68.56,
+     "end": 68.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.76,
+   "end": 70.06,
+   "text": "Nossa, mano, a gente perdeu pro bot",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 68.76,
+     "end": 68.88
+    },
+    {
+     "word": "mano,",
+     "start": 68.88,
+     "end": 68.94
+    },
+    {
+     "word": "a",
+     "start": 68.98,
+     "end": 69.04
+    },
+    {
+     "word": "gente",
+     "start": 69.04,
+     "end": 69.16
+    },
+    {
+     "word": "perdeu",
+     "start": 69.16,
+     "end": 69.52
+    },
+    {
+     "word": "pro",
+     "start": 69.52,
+     "end": 69.6
+    },
+    {
+     "word": "bot",
+     "start": 69.6,
+     "end": 70.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.1,
+   "end": 70.7,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 70.1,
+     "end": 70.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.2,
+   "end": 72.64,
+   "text": "Perdemos pro bot, mano",
+   "words": [
+    {
+     "word": "Perdemos",
+     "start": 71.2,
+     "end": 71.6
+    },
+    {
+     "word": "pro",
+     "start": 71.6,
+     "end": 71.82
+    },
+    {
+     "word": "bot,",
+     "start": 71.82,
+     "end": 72.16
+    },
+    {
+     "word": "mano",
+     "start": 72.3,
+     "end": 72.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.68,
+   "end": 73.32,
+   "text": "Ó, foi legal esse",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 72.68,
+     "end": 72.74
+    },
+    {
+     "word": "foi",
+     "start": 72.84,
+     "end": 72.98
+    },
+    {
+     "word": "legal",
+     "start": 72.98,
+     "end": 73.12
+    },
+    {
+     "word": "esse",
+     "start": 73.12,
+     "end": 73.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.36,
+   "end": 74.05,
+   "text": "bot aí",
+   "words": [
+    {
+     "word": "bot",
+     "start": 73.36,
+     "end": 73.6
+    },
+    {
+     "word": "aí",
+     "start": 73.6,
+     "end": 74.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.39,
+   "end": 76.42,
+   "text": "Nossa, mano",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 75.39,
+     "end": 75.79
+    },
+    {
+     "word": "mano",
+     "start": 76.07,
+     "end": 76.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.12,
+   "end": 78.07,
+   "text": "Segundo lugar",
+   "words": [
+    {
+     "word": "Segundo",
+     "start": 77.12,
+     "end": 77.52
+    },
+    {
+     "word": "lugar",
+     "start": 77.52,
+     "end": 78.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.32,
+   "end": 80.2,
+   "text": "faltou um bot x3",
+   "words": [
+    {
+     "word": "faltou",
+     "start": 78.32,
+     "end": 78.94
+    },
+    {
+     "word": "um",
+     "start": 78.94,
+     "end": 79.36
+    },
+    {
+     "word": "bot",
+     "start": 79.36,
+     "end": 79.68
+    },
+    {
+     "word": "x3",
+     "start": 79.68,
+     "end": 80.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.24,
+   "end": 80.94,
+   "text": "a gente perdeu",
+   "words": [
+    {
+     "word": "a",
+     "start": 80.24,
+     "end": 80.44
+    },
+    {
+     "word": "gente",
+     "start": 80.44,
+     "end": 80.54
+    },
+    {
+     "word": "perdeu",
+     "start": 80.54,
+     "end": 80.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.98,
+   "end": 81.77,
+   "text": "pro bot",
+   "words": [
+    {
+     "word": "pro",
+     "start": 80.98,
+     "end": 81.12
+    },
+    {
+     "word": "bot",
+     "start": 81.12,
+     "end": 81.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.21,
+   "end": 84.47,
+   "text": "Não é possível",
+   "words": [
+    {
+     "word": "Não",
+     "start": 83.21,
+     "end": 83.55
+    },
+    {
+     "word": "é",
+     "start": 83.55,
+     "end": 83.71
+    },
+    {
+     "word": "possível",
+     "start": 83.71,
+     "end": 84.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.51,
+   "end": 85.69,
+   "text": "mano. Não é possível, velho. Esse era",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 84.51,
+     "end": 84.63
+    },
+    {
+     "word": "Não",
+     "start": 84.77,
+     "end": 84.85
+    },
+    {
+     "word": "é",
+     "start": 84.85,
+     "end": 85.03
+    },
+    {
+     "word": "possível,",
+     "start": 85.03,
+     "end": 85.33
+    },
+    {
+     "word": "velho.",
+     "start": 85.33,
+     "end": 85.41
+    },
+    {
+     "word": "Esse",
+     "start": 85.41,
+     "end": 85.61
+    },
+    {
+     "word": "era",
+     "start": 85.61,
+     "end": 85.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.73,
+   "end": 86.89,
+   "text": "o último carinha",
+   "words": [
+    {
+     "word": "o",
+     "start": 85.73,
+     "end": 85.89
+    },
+    {
+     "word": "último",
+     "start": 85.89,
+     "end": 86.05
+    },
+    {
+     "word": "carinha",
+     "start": 86.05,
+     "end": 86.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.93,
+   "end": 88.14,
+   "text": "mano. Era o último",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 86.93,
+     "end": 87.03
+    },
+    {
+     "word": "Era",
+     "start": 87.15,
+     "end": 87.29
+    },
+    {
+     "word": "o",
+     "start": 87.29,
+     "end": 87.49
+    },
+    {
+     "word": "último",
+     "start": 87.49,
+     "end": 88.14
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
