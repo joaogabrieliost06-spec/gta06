@@ -1,0 +1,383 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 0.57,
+   "text": "Não só ficar",
+   "words": [
+    {
+     "word": "Não",
+     "start": 0.01,
+     "end": 0.21
+    },
+    {
+     "word": "só",
+     "start": 0.21,
+     "end": 0.39
+    },
+    {
+     "word": "ficar",
+     "start": 0.39,
+     "end": 0.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.61,
+   "end": 1.29,
+   "text": "no mesmo jogo",
+   "words": [
+    {
+     "word": "no",
+     "start": 0.61,
+     "end": 0.81
+    },
+    {
+     "word": "mesmo",
+     "start": 0.81,
+     "end": 1.07
+    },
+    {
+     "word": "jogo",
+     "start": 1.07,
+     "end": 1.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.33,
+   "end": 2.12,
+   "text": "de novo, né",
+   "words": [
+    {
+     "word": "de",
+     "start": 1.33,
+     "end": 1.47
+    },
+    {
+     "word": "novo,",
+     "start": 1.47,
+     "end": 1.73
+    },
+    {
+     "word": "né",
+     "start": 1.79,
+     "end": 2.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.99,
+   "end": 5.27,
+   "text": "vamos ver, vamos ver",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 3.99,
+     "end": 4.49
+    },
+    {
+     "word": "ver,",
+     "start": 4.49,
+     "end": 4.75
+    },
+    {
+     "word": "vamos",
+     "start": 4.77,
+     "end": 5.03
+    },
+    {
+     "word": "ver",
+     "start": 5.03,
+     "end": 5.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.31,
+   "end": 9.47,
+   "text": "Vamos ver, né",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 5.31,
+     "end": 5.55
+    },
+    {
+     "word": "ver,",
+     "start": 5.55,
+     "end": 9.15
+    },
+    {
+     "word": "né",
+     "start": 9.17,
+     "end": 9.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.13,
+   "end": 18.27,
+   "text": "entretenimento, tá",
+   "words": [
+    {
+     "word": "entretenimento,",
+     "start": 17.13,
+     "end": 18.03
+    },
+    {
+     "word": "tá",
+     "start": 18.09,
+     "end": 18.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.31,
+   "end": 18.94,
+   "text": "isso que eu digo",
+   "words": [
+    {
+     "word": "isso",
+     "start": 18.31,
+     "end": 18.35
+    },
+    {
+     "word": "que",
+     "start": 18.35,
+     "end": 18.43
+    },
+    {
+     "word": "eu",
+     "start": 18.43,
+     "end": 18.53
+    },
+    {
+     "word": "digo",
+     "start": 18.53,
+     "end": 18.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.83,
+   "end": 20.52,
+   "text": "Entretenimento",
+   "words": [
+    {
+     "word": "Entretenimento",
+     "start": 19.83,
+     "end": 20.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.95,
+   "end": 21.55,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 20.95,
+     "end": 21.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.1,
+   "end": 23.16,
+   "text": "Amanhã o que",
+   "words": [
+    {
+     "word": "Amanhã",
+     "start": 22.1,
+     "end": 22.94
+    },
+    {
+     "word": "o",
+     "start": 22.94,
+     "end": 23.08
+    },
+    {
+     "word": "que",
+     "start": 23.08,
+     "end": 23.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.2,
+   "end": 24.06,
+   "text": "é surpresinha",
+   "words": [
+    {
+     "word": "é",
+     "start": 23.2,
+     "end": 23.34
+    },
+    {
+     "word": "surpresinha",
+     "start": 23.34,
+     "end": 24.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.1,
+   "end": 24.96,
+   "text": "é surpresinha, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 24.1,
+     "end": 24.12
+    },
+    {
+     "word": "surpresinha,",
+     "start": 24.12,
+     "end": 24.74
+    },
+    {
+     "word": "mano",
+     "start": 24.78,
+     "end": 24.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.0,
+   "end": 25.69,
+   "text": "Tchau",
+   "words": [
+    {
+     "word": "Tchau",
+     "start": 25.0,
+     "end": 25.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.65,
+   "end": 27.31,
+   "text": "boa noite, tamo",
+   "words": [
+    {
+     "word": "boa",
+     "start": 26.65,
+     "end": 26.77
+    },
+    {
+     "word": "noite,",
+     "start": 26.77,
+     "end": 27.03
+    },
+    {
+     "word": "tamo",
+     "start": 27.13,
+     "end": 27.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.35,
+   "end": 28.13,
+   "text": "junto Obrigado",
+   "words": [
+    {
+     "word": "junto",
+     "start": 27.35,
+     "end": 27.63
+    },
+    {
+     "word": "Obrigado",
+     "start": 27.63,
+     "end": 28.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.17,
+   "end": 29.01,
+   "text": "pelo apoio de todos",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 28.17,
+     "end": 28.27
+    },
+    {
+     "word": "apoio",
+     "start": 28.27,
+     "end": 28.49
+    },
+    {
+     "word": "de",
+     "start": 28.49,
+     "end": 28.59
+    },
+    {
+     "word": "todos",
+     "start": 28.59,
+     "end": 29.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.05,
+   "end": 30.17,
+   "text": "até amanhã, tchau Eu",
+   "words": [
+    {
+     "word": "até",
+     "start": 29.05,
+     "end": 29.29
+    },
+    {
+     "word": "amanhã,",
+     "start": 29.29,
+     "end": 29.59
+    },
+    {
+     "word": "tchau",
+     "start": 29.67,
+     "end": 29.95
+    },
+    {
+     "word": "Eu",
+     "start": 29.95,
+     "end": 30.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.21,
+   "end": 30.82,
+   "text": "fui",
+   "words": [
+    {
+     "word": "fui",
+     "start": 30.21,
+     "end": 30.82
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
