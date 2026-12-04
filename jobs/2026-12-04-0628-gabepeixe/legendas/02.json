@@ -1,0 +1,673 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.07,
+   "text": "Mano, tipo, tem",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.0,
+     "end": 0.66
+    },
+    {
+     "word": "tipo,",
+     "start": 0.72,
+     "end": 0.88
+    },
+    {
+     "word": "tem",
+     "start": 1.02,
+     "end": 1.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.08,
+   "end": 2.02,
+   "text": "vários boné muito",
+   "words": [
+    {
+     "word": "vários",
+     "start": 1.08,
+     "end": 1.34
+    },
+    {
+     "word": "boné",
+     "start": 1.34,
+     "end": 1.64
+    },
+    {
+     "word": "muito",
+     "start": 1.64,
+     "end": 2.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.06,
+   "end": 3.58,
+   "text": "foda, eu encheria",
+   "words": [
+    {
+     "word": "foda,",
+     "start": 2.06,
+     "end": 2.64
+    },
+    {
+     "word": "eu",
+     "start": 2.84,
+     "end": 3.22
+    },
+    {
+     "word": "encheria",
+     "start": 3.22,
+     "end": 3.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.62,
+   "end": 4.58,
+   "text": "a minha mala de boné aqui",
+   "words": [
+    {
+     "word": "a",
+     "start": 3.62,
+     "end": 3.72
+    },
+    {
+     "word": "minha",
+     "start": 3.72,
+     "end": 3.77
+    },
+    {
+     "word": "mala",
+     "start": 3.77,
+     "end": 3.96
+    },
+    {
+     "word": "de",
+     "start": 3.96,
+     "end": 4.1
+    },
+    {
+     "word": "boné",
+     "start": 4.1,
+     "end": 4.44
+    },
+    {
+     "word": "aqui",
+     "start": 4.44,
+     "end": 4.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.62,
+   "end": 5.61,
+   "text": "facilmente",
+   "words": [
+    {
+     "word": "facilmente",
+     "start": 4.62,
+     "end": 5.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.02,
+   "end": 7.3,
+   "text": "mas a procedência eu",
+   "words": [
+    {
+     "word": "mas",
+     "start": 6.02,
+     "end": 6.3
+    },
+    {
+     "word": "a",
+     "start": 6.3,
+     "end": 6.44
+    },
+    {
+     "word": "procedência",
+     "start": 6.44,
+     "end": 7.06
+    },
+    {
+     "word": "eu",
+     "start": 7.06,
+     "end": 7.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.34,
+   "end": 7.98,
+   "text": "não tô confiando",
+   "words": [
+    {
+     "word": "não",
+     "start": 7.34,
+     "end": 7.46
+    },
+    {
+     "word": "tô",
+     "start": 7.46,
+     "end": 7.58
+    },
+    {
+     "word": "confiando",
+     "start": 7.58,
+     "end": 7.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.02,
+   "end": 8.6,
+   "text": "muito no outro Pô, mano",
+   "words": [
+    {
+     "word": "muito",
+     "start": 8.02,
+     "end": 8.28
+    },
+    {
+     "word": "no",
+     "start": 8.28,
+     "end": 8.4
+    },
+    {
+     "word": "outro",
+     "start": 8.4,
+     "end": 8.5
+    },
+    {
+     "word": "Pô,",
+     "start": 8.5,
+     "end": 8.55
+    },
+    {
+     "word": "mano",
+     "start": 8.55,
+     "end": 8.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.6,
+   "end": 9.48,
+   "text": "o cara mora aqui",
+   "words": [
+    {
+     "word": "o",
+     "start": 8.6,
+     "end": 8.66
+    },
+    {
+     "word": "cara",
+     "start": 8.66,
+     "end": 8.82
+    },
+    {
+     "word": "mora",
+     "start": 8.82,
+     "end": 9.32
+    },
+    {
+     "word": "aqui",
+     "start": 9.32,
+     "end": 9.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.52,
+   "end": 10.16,
+   "text": "ninguém não pode vir",
+   "words": [
+    {
+     "word": "ninguém",
+     "start": 9.52,
+     "end": 9.6
+    },
+    {
+     "word": "não",
+     "start": 9.6,
+     "end": 9.8
+    },
+    {
+     "word": "pode",
+     "start": 9.8,
+     "end": 10.06
+    },
+    {
+     "word": "vir",
+     "start": 10.06,
+     "end": 10.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.2,
+   "end": 10.78,
+   "text": "pra gostar Não, eu",
+   "words": [
+    {
+     "word": "pra",
+     "start": 10.2,
+     "end": 10.36
+    },
+    {
+     "word": "gostar",
+     "start": 10.36,
+     "end": 10.42
+    },
+    {
+     "word": "Não,",
+     "start": 10.42,
+     "end": 10.62
+    },
+    {
+     "word": "eu",
+     "start": 10.66,
+     "end": 10.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.82,
+   "end": 11.88,
+   "text": "sei, não tô falando",
+   "words": [
+    {
+     "word": "sei,",
+     "start": 10.82,
+     "end": 11.14
+    },
+    {
+     "word": "não",
+     "start": 11.34,
+     "end": 11.6
+    },
+    {
+     "word": "tô",
+     "start": 11.6,
+     "end": 11.72
+    },
+    {
+     "word": "falando",
+     "start": 11.72,
+     "end": 11.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.92,
+   "end": 12.61,
+   "text": "isso não, mano",
+   "words": [
+    {
+     "word": "isso",
+     "start": 11.92,
+     "end": 12.06
+    },
+    {
+     "word": "não,",
+     "start": 12.06,
+     "end": 12.16
+    },
+    {
+     "word": "mano",
+     "start": 12.22,
+     "end": 12.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.32,
+   "end": 14.07,
+   "text": "Qual a chance",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 13.32,
+     "end": 13.68
+    },
+    {
+     "word": "a",
+     "start": 13.68,
+     "end": 14.02
+    },
+    {
+     "word": "chance",
+     "start": 14.02,
+     "end": 14.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.1,
+   "end": 14.82,
+   "text": "de ser falso, ser",
+   "words": [
+    {
+     "word": "de",
+     "start": 14.1,
+     "end": 14.28
+    },
+    {
+     "word": "ser",
+     "start": 14.28,
+     "end": 14.36
+    },
+    {
+     "word": "falso,",
+     "start": 14.36,
+     "end": 14.68
+    },
+    {
+     "word": "ser",
+     "start": 14.76,
+     "end": 14.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.86,
+   "end": 15.52,
+   "text": "realista?",
+   "words": [
+    {
+     "word": "realista?",
+     "start": 14.86,
+     "end": 15.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.56,
+   "end": 16.24,
+   "text": "Ser falso?",
+   "words": [
+    {
+     "word": "Ser",
+     "start": 15.56,
+     "end": 15.74
+    },
+    {
+     "word": "falso?",
+     "start": 15.74,
+     "end": 16.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.28,
+   "end": 17.06,
+   "text": "Qual a porcentagem?",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 16.28,
+     "end": 16.54
+    },
+    {
+     "word": "a",
+     "start": 16.54,
+     "end": 16.68
+    },
+    {
+     "word": "porcentagem?",
+     "start": 16.68,
+     "end": 17.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.1,
+   "end": 17.7,
+   "text": "Ah, 1%",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 17.1,
+     "end": 17.22
+    },
+    {
+     "word": "1%",
+     "start": 17.22,
+     "end": 17.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.9,
+   "end": 18.5,
+   "text": "1%?",
+   "words": [
+    {
+     "word": "1%?",
+     "start": 17.9,
+     "end": 18.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.89,
+   "end": 21.13,
+   "text": "A chance de ser",
+   "words": [
+    {
+     "word": "A",
+     "start": 19.89,
+     "end": 20.25
+    },
+    {
+     "word": "chance",
+     "start": 20.25,
+     "end": 20.61
+    },
+    {
+     "word": "de",
+     "start": 20.61,
+     "end": 20.85
+    },
+    {
+     "word": "ser",
+     "start": 20.85,
+     "end": 21.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.17,
+   "end": 22.69,
+   "text": "segunda mão é grande",
+   "words": [
+    {
+     "word": "segunda",
+     "start": 21.17,
+     "end": 21.79
+    },
+    {
+     "word": "mão",
+     "start": 21.79,
+     "end": 22.03
+    },
+    {
+     "word": "é",
+     "start": 22.03,
+     "end": 22.45
+    },
+    {
+     "word": "grande",
+     "start": 22.45,
+     "end": 22.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.73,
+   "end": 23.31,
+   "text": "Segunda mão é",
+   "words": [
+    {
+     "word": "Segunda",
+     "start": 22.73,
+     "end": 23.11
+    },
+    {
+     "word": "mão",
+     "start": 23.11,
+     "end": 23.25
+    },
+    {
+     "word": "é",
+     "start": 23.25,
+     "end": 23.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.35,
+   "end": 24.23,
+   "text": "o quê? Ah, tipo",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.35,
+     "end": 23.39
+    },
+    {
+     "word": "quê?",
+     "start": 23.39,
+     "end": 23.47
+    },
+    {
+     "word": "Ah,",
+     "start": 23.83,
+     "end": 23.93
+    },
+    {
+     "word": "tipo",
+     "start": 24.03,
+     "end": 24.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.27,
+   "end": 25.11,
+   "text": "Usado Usado?",
+   "words": [
+    {
+     "word": "Usado",
+     "start": 24.27,
+     "end": 24.43
+    },
+    {
+     "word": "Usado?",
+     "start": 24.43,
+     "end": 25.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.15,
+   "end": 26.56,
+   "text": "Ah, vamos ver Não",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 25.15,
+     "end": 25.37
+    },
+    {
+     "word": "vamos",
+     "start": 25.47,
+     "end": 25.61
+    },
+    {
+     "word": "ver",
+     "start": 25.61,
+     "end": 25.81
+    },
+    {
+     "word": "Não",
+     "start": 25.81,
+     "end": 26.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.59,
+   "end": 28.43,
+   "text": "segunda mão tá mec",
+   "words": [
+    {
+     "word": "segunda",
+     "start": 27.59,
+     "end": 27.79
+    },
+    {
+     "word": "mão",
+     "start": 27.79,
+     "end": 27.99
+    },
+    {
+     "word": "tá",
+     "start": 27.99,
+     "end": 28.11
+    },
+    {
+     "word": "mec",
+     "start": 28.11,
+     "end": 28.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.47,
+   "end": 29.07,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 28.47,
+     "end": 29.07
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

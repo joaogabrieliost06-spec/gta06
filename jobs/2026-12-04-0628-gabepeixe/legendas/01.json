@@ -1,0 +1,771 @@
+{
+ "segments": [
+  {
+   "start": 0.27,
+   "end": 1.65,
+   "text": "Domingo, de manhã",
+   "words": [
+    {
+     "word": "Domingo,",
+     "start": 0.27,
+     "end": 0.89
+    },
+    {
+     "word": "de",
+     "start": 1.05,
+     "end": 1.11
+    },
+    {
+     "word": "manhã",
+     "start": 1.11,
+     "end": 1.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.69,
+   "end": 2.79,
+   "text": "a gente vai no galpão dos caras",
+   "words": [
+    {
+     "word": "a",
+     "start": 1.69,
+     "end": 1.79
+    },
+    {
+     "word": "gente",
+     "start": 1.79,
+     "end": 1.87
+    },
+    {
+     "word": "vai",
+     "start": 1.87,
+     "end": 2.01
+    },
+    {
+     "word": "no",
+     "start": 2.01,
+     "end": 2.13
+    },
+    {
+     "word": "galpão",
+     "start": 2.13,
+     "end": 2.49
+    },
+    {
+     "word": "dos",
+     "start": 2.49,
+     "end": 2.63
+    },
+    {
+     "word": "caras",
+     "start": 2.63,
+     "end": 2.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.83,
+   "end": 4.06,
+   "text": "ver os carros do leilão, mano",
+   "words": [
+    {
+     "word": "ver",
+     "start": 2.83,
+     "end": 2.93
+    },
+    {
+     "word": "os",
+     "start": 2.93,
+     "end": 3.05
+    },
+    {
+     "word": "carros",
+     "start": 3.05,
+     "end": 3.29
+    },
+    {
+     "word": "do",
+     "start": 3.29,
+     "end": 3.39
+    },
+    {
+     "word": "leilão,",
+     "start": 3.39,
+     "end": 3.69
+    },
+    {
+     "word": "mano",
+     "start": 3.73,
+     "end": 4.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.52,
+   "end": 5.2,
+   "text": "isso, viado, tá",
+   "words": [
+    {
+     "word": "isso,",
+     "start": 4.52,
+     "end": 4.78
+    },
+    {
+     "word": "viado,",
+     "start": 4.9,
+     "end": 5.02
+    },
+    {
+     "word": "tá",
+     "start": 5.1,
+     "end": 5.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.24,
+   "end": 5.98,
+   "text": "lotado, Taco Bell",
+   "words": [
+    {
+     "word": "lotado,",
+     "start": 5.24,
+     "end": 5.5
+    },
+    {
+     "word": "Taco",
+     "start": 5.52,
+     "end": 5.77
+    },
+    {
+     "word": "Bell",
+     "start": 5.77,
+     "end": 5.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.02,
+   "end": 6.77,
+   "text": "lotado?",
+   "words": [
+    {
+     "word": "lotado?",
+     "start": 6.02,
+     "end": 6.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.21,
+   "end": 8.95,
+   "text": "Impossível Ah, tem",
+   "words": [
+    {
+     "word": "Impossível",
+     "start": 8.21,
+     "end": 8.61
+    },
+    {
+     "word": "Ah,",
+     "start": 8.61,
+     "end": 8.85
+    },
+    {
+     "word": "tem",
+     "start": 8.89,
+     "end": 8.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.99,
+   "end": 9.61,
+   "text": "uns bichos aqui",
+   "words": [
+    {
+     "word": "uns",
+     "start": 8.99,
+     "end": 9.13
+    },
+    {
+     "word": "bichos",
+     "start": 9.13,
+     "end": 9.45
+    },
+    {
+     "word": "aqui",
+     "start": 9.45,
+     "end": 9.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.65,
+   "end": 10.63,
+   "text": "ó Não",
+   "words": [
+    {
+     "word": "ó",
+     "start": 9.65,
+     "end": 9.83
+    },
+    {
+     "word": "Não",
+     "start": 9.83,
+     "end": 10.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.67,
+   "end": 11.41,
+   "text": "Pokémon, vai dar",
+   "words": [
+    {
+     "word": "Pokémon,",
+     "start": 10.67,
+     "end": 10.99
+    },
+    {
+     "word": "vai",
+     "start": 11.23,
+     "end": 11.35
+    },
+    {
+     "word": "dar",
+     "start": 11.35,
+     "end": 11.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.45,
+   "end": 12.49,
+   "text": "Pokémon, hein Vai",
+   "words": [
+    {
+     "word": "Pokémon,",
+     "start": 11.45,
+     "end": 11.75
+    },
+    {
+     "word": "hein",
+     "start": 11.89,
+     "end": 11.95
+    },
+    {
+     "word": "Vai",
+     "start": 11.95,
+     "end": 12.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.53,
+   "end": 14.0,
+   "text": "dar Pokémon Não, dá",
+   "words": [
+    {
+     "word": "dar",
+     "start": 12.53,
+     "end": 12.79
+    },
+    {
+     "word": "Pokémon",
+     "start": 12.79,
+     "end": 13.33
+    },
+    {
+     "word": "Não,",
+     "start": 13.33,
+     "end": 13.51
+    },
+    {
+     "word": "dá",
+     "start": 13.59,
+     "end": 14.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.41,
+   "end": 15.7,
+   "text": "Pokémon Lutado",
+   "words": [
+    {
+     "word": "Pokémon",
+     "start": 14.41,
+     "end": 14.85
+    },
+    {
+     "word": "Lutado",
+     "start": 14.85,
+     "end": 15.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.14,
+   "end": 16.76,
+   "text": "vai dar Pokémon",
+   "words": [
+    {
+     "word": "vai",
+     "start": 16.14,
+     "end": 16.26
+    },
+    {
+     "word": "dar",
+     "start": 16.26,
+     "end": 16.38
+    },
+    {
+     "word": "Pokémon",
+     "start": 16.38,
+     "end": 16.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.8,
+   "end": 17.61,
+   "text": "viado É",
+   "words": [
+    {
+     "word": "viado",
+     "start": 16.8,
+     "end": 16.96
+    },
+    {
+     "word": "É",
+     "start": 16.96,
+     "end": 17.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.95,
+   "end": 18.55,
+   "text": "o Pikachu?",
+   "words": [
+    {
+     "word": "o",
+     "start": 17.95,
+     "end": 18.03
+    },
+    {
+     "word": "Pikachu?",
+     "start": 18.03,
+     "end": 18.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.64,
+   "end": 20.69,
+   "text": "Não é possível Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 19.64,
+     "end": 19.76
+    },
+    {
+     "word": "é",
+     "start": 19.76,
+     "end": 19.81
+    },
+    {
+     "word": "possível",
+     "start": 19.81,
+     "end": 20.1
+    },
+    {
+     "word": "Não",
+     "start": 20.1,
+     "end": 20.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.46,
+   "end": 25.98,
+   "text": "não, viado, ó Mano",
+   "words": [
+    {
+     "word": "não,",
+     "start": 24.46,
+     "end": 24.58
+    },
+    {
+     "word": "viado,",
+     "start": 24.8,
+     "end": 25.06
+    },
+    {
+     "word": "ó",
+     "start": 25.06,
+     "end": 25.38
+    },
+    {
+     "word": "Mano",
+     "start": 25.38,
+     "end": 25.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.02,
+   "end": 26.69,
+   "text": "tá lotado",
+   "words": [
+    {
+     "word": "tá",
+     "start": 26.02,
+     "end": 26.24
+    },
+    {
+     "word": "lotado",
+     "start": 26.24,
+     "end": 26.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.88,
+   "end": 28.7,
+   "text": "Qualquer fila",
+   "words": [
+    {
+     "word": "Qualquer",
+     "start": 27.88,
+     "end": 28.28
+    },
+    {
+     "word": "fila",
+     "start": 28.28,
+     "end": 28.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.74,
+   "end": 29.91,
+   "text": "qualquer fila. E",
+   "words": [
+    {
+     "word": "qualquer",
+     "start": 28.74,
+     "end": 28.94
+    },
+    {
+     "word": "fila.",
+     "start": 28.94,
+     "end": 29.28
+    },
+    {
+     "word": "E",
+     "start": 29.33,
+     "end": 29.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.95,
+   "end": 30.79,
+   "text": "é só mulher",
+   "words": [
+    {
+     "word": "é",
+     "start": 29.95,
+     "end": 30.07
+    },
+    {
+     "word": "só",
+     "start": 30.07,
+     "end": 30.23
+    },
+    {
+     "word": "mulher",
+     "start": 30.23,
+     "end": 30.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.83,
+   "end": 31.81,
+   "text": "ó, só tem mulher",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 30.83,
+     "end": 31.01
+    },
+    {
+     "word": "só",
+     "start": 31.03,
+     "end": 31.51
+    },
+    {
+     "word": "tem",
+     "start": 31.51,
+     "end": 31.57
+    },
+    {
+     "word": "mulher",
+     "start": 31.57,
+     "end": 31.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.85,
+   "end": 32.93,
+   "text": "Ah, deve ter alguma",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 31.85,
+     "end": 32.35
+    },
+    {
+     "word": "deve",
+     "start": 32.53,
+     "end": 32.59
+    },
+    {
+     "word": "ter",
+     "start": 32.59,
+     "end": 32.75
+    },
+    {
+     "word": "alguma",
+     "start": 32.75,
+     "end": 32.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.97,
+   "end": 33.95,
+   "text": "famosa, então",
+   "words": [
+    {
+     "word": "famosa,",
+     "start": 32.97,
+     "end": 33.59
+    },
+    {
+     "word": "então",
+     "start": 33.61,
+     "end": 33.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.99,
+   "end": 35.23,
+   "text": "pra... Que é patrocinada",
+   "words": [
+    {
+     "word": "pra...",
+     "start": 33.99,
+     "end": 34.25
+    },
+    {
+     "word": "Que",
+     "start": 34.25,
+     "end": 34.73
+    },
+    {
+     "word": "é",
+     "start": 34.73,
+     "end": 34.78
+    },
+    {
+     "word": "patrocinada",
+     "start": 34.78,
+     "end": 35.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.27,
+   "end": 37.89,
+   "text": "pela Taco Bell, que",
+   "words": [
+    {
+     "word": "pela",
+     "start": 35.27,
+     "end": 35.49
+    },
+    {
+     "word": "Taco",
+     "start": 35.49,
+     "end": 35.726
+    },
+    {
+     "word": "Bell,",
+     "start": 35.726,
+     "end": 36.01
+    },
+    {
+     "word": "que",
+     "start": 36.01,
+     "end": 37.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.93,
+   "end": 38.73,
+   "text": "loucura",
+   "words": [
+    {
+     "word": "loucura",
+     "start": 37.93,
+     "end": 38.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.77,
+   "end": 39.82,
+   "text": "esperar",
+   "words": [
+    {
+     "word": "esperar",
+     "start": 38.77,
+     "end": 39.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.37,
+   "end": 43.98,
+   "text": "aqui nada",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 42.37,
+     "end": 42.51
+    },
+    {
+     "word": "nada",
+     "start": 42.51,
+     "end": 43.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.39,
+   "end": 46.58,
+   "text": "a ver então gente",
+   "words": [
+    {
+     "word": "a",
+     "start": 44.39,
+     "end": 45.29
+    },
+    {
+     "word": "ver",
+     "start": 45.29,
+     "end": 45.39
+    },
+    {
+     "word": "então",
+     "start": 45.39,
+     "end": 45.73
+    },
+    {
+     "word": "gente",
+     "start": 45.73,
+     "end": 46.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.64,
+   "end": 47.49,
+   "text": "a fila tá",
+   "words": [
+    {
+     "word": "a",
+     "start": 46.64,
+     "end": 46.96
+    },
+    {
+     "word": "fila",
+     "start": 46.96,
+     "end": 47.3
+    },
+    {
+     "word": "tá",
+     "start": 47.3,
+     "end": 47.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.53,
+   "end": 49.02,
+   "text": "quilométrica",
+   "words": [
+    {
+     "word": "quilométrica",
+     "start": 47.53,
+     "end": 49.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.43,
+   "end": 51.8,
+   "text": "quilométrica",
+   "words": [
+    {
+     "word": "quilométrica",
+     "start": 50.43,
+     "end": 51.8
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
