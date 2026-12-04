@@ -1,0 +1,932 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 1.16,
+   "text": "Você é louco, mano",
+   "words": [
+    {
+     "word": "Você",
+     "start": 0.01,
+     "end": 0.21
+    },
+    {
+     "word": "é",
+     "start": 0.21,
+     "end": 0.31
+    },
+    {
+     "word": "louco,",
+     "start": 0.31,
+     "end": 0.67
+    },
+    {
+     "word": "mano",
+     "start": 0.77,
+     "end": 1.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.07,
+   "end": 4.87,
+   "text": "é o mais novo",
+   "words": [
+    {
+     "word": "é",
+     "start": 4.07,
+     "end": 4.37
+    },
+    {
+     "word": "o",
+     "start": 4.37,
+     "end": 4.43
+    },
+    {
+     "word": "mais",
+     "start": 4.43,
+     "end": 4.63
+    },
+    {
+     "word": "novo",
+     "start": 4.63,
+     "end": 4.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.91,
+   "end": 5.93,
+   "text": "que vai jogar hoje?",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.91,
+     "end": 5.05
+    },
+    {
+     "word": "vai",
+     "start": 5.05,
+     "end": 5.17
+    },
+    {
+     "word": "jogar",
+     "start": 5.17,
+     "end": 5.41
+    },
+    {
+     "word": "hoje?",
+     "start": 5.41,
+     "end": 5.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.97,
+   "end": 7.48,
+   "text": "Você é louco, será?",
+   "words": [
+    {
+     "word": "Você",
+     "start": 5.97,
+     "end": 6.27
+    },
+    {
+     "word": "é",
+     "start": 6.27,
+     "end": 6.47
+    },
+    {
+     "word": "louco,",
+     "start": 6.47,
+     "end": 6.91
+    },
+    {
+     "word": "será?",
+     "start": 6.99,
+     "end": 7.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.34,
+   "end": 10.12,
+   "text": "Caralho, hoje é só",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 9.34,
+     "end": 9.64
+    },
+    {
+     "word": "hoje",
+     "start": 9.7,
+     "end": 9.84
+    },
+    {
+     "word": "é",
+     "start": 9.84,
+     "end": 9.94
+    },
+    {
+     "word": "só",
+     "start": 9.94,
+     "end": 10.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.16,
+   "end": 10.84,
+   "text": "os idosos que vai",
+   "words": [
+    {
+     "word": "os",
+     "start": 10.16,
+     "end": 10.32
+    },
+    {
+     "word": "idosos",
+     "start": 10.32,
+     "end": 10.64
+    },
+    {
+     "word": "que",
+     "start": 10.64,
+     "end": 10.78
+    },
+    {
+     "word": "vai",
+     "start": 10.78,
+     "end": 10.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.88,
+   "end": 11.61,
+   "text": "jogar, hein?",
+   "words": [
+    {
+     "word": "jogar,",
+     "start": 10.88,
+     "end": 11.16
+    },
+    {
+     "word": "hein?",
+     "start": 11.28,
+     "end": 11.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.29,
+   "end": 14.83,
+   "text": "Hoje é só",
+   "words": [
+    {
+     "word": "Hoje",
+     "start": 14.29,
+     "end": 14.57
+    },
+    {
+     "word": "é",
+     "start": 14.57,
+     "end": 14.67
+    },
+    {
+     "word": "só",
+     "start": 14.67,
+     "end": 14.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.87,
+   "end": 15.61,
+   "text": "os idosos, mano",
+   "words": [
+    {
+     "word": "os",
+     "start": 14.87,
+     "end": 15.01
+    },
+    {
+     "word": "idosos,",
+     "start": 15.01,
+     "end": 15.39
+    },
+    {
+     "word": "mano",
+     "start": 15.49,
+     "end": 15.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.65,
+   "end": 16.44,
+   "text": "que loucura",
+   "words": [
+    {
+     "word": "que",
+     "start": 15.65,
+     "end": 15.75
+    },
+    {
+     "word": "loucura",
+     "start": 15.75,
+     "end": 16.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.8,
+   "end": 17.59,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 16.8,
+     "end": 17.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.3,
+   "end": 20.78,
+   "text": "Você é louco",
+   "words": [
+    {
+     "word": "Você",
+     "start": 20.3,
+     "end": 20.56
+    },
+    {
+     "word": "é",
+     "start": 20.56,
+     "end": 20.68
+    },
+    {
+     "word": "louco",
+     "start": 20.68,
+     "end": 20.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.82,
+   "end": 21.78,
+   "text": "é a velha guarda",
+   "words": [
+    {
+     "word": "é",
+     "start": 20.82,
+     "end": 20.9
+    },
+    {
+     "word": "a",
+     "start": 20.9,
+     "end": 21.02
+    },
+    {
+     "word": "velha",
+     "start": 21.02,
+     "end": 21.3
+    },
+    {
+     "word": "guarda",
+     "start": 21.3,
+     "end": 21.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.82,
+   "end": 22.43,
+   "text": "né, cara?",
+   "words": [
+    {
+     "word": "né,",
+     "start": 21.82,
+     "end": 21.86
+    },
+    {
+     "word": "cara?",
+     "start": 22.0,
+     "end": 22.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.57,
+   "end": 24.43,
+   "text": "É a velha guarda",
+   "words": [
+    {
+     "word": "É",
+     "start": 23.57,
+     "end": 23.69
+    },
+    {
+     "word": "a",
+     "start": 23.69,
+     "end": 23.81
+    },
+    {
+     "word": "velha",
+     "start": 23.81,
+     "end": 24.05
+    },
+    {
+     "word": "guarda",
+     "start": 24.05,
+     "end": 24.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.47,
+   "end": 25.34,
+   "text": "The Old Guard",
+   "words": [
+    {
+     "word": "The",
+     "start": 24.47,
+     "end": 24.55
+    },
+    {
+     "word": "Old",
+     "start": 24.55,
+     "end": 24.75
+    },
+    {
+     "word": "Guard",
+     "start": 24.75,
+     "end": 25.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.63,
+   "end": 31.84,
+   "text": "né? The Old Guard",
+   "words": [
+    {
+     "word": "né?",
+     "start": 30.63,
+     "end": 30.75
+    },
+    {
+     "word": "The",
+     "start": 30.89,
+     "end": 30.99
+    },
+    {
+     "word": "Old",
+     "start": 30.99,
+     "end": 31.17
+    },
+    {
+     "word": "Guard",
+     "start": 31.17,
+     "end": 31.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.02,
+   "end": 34.6,
+   "text": "é funk que tem",
+   "words": [
+    {
+     "word": "é",
+     "start": 34.02,
+     "end": 34.14
+    },
+    {
+     "word": "funk",
+     "start": 34.14,
+     "end": 34.3
+    },
+    {
+     "word": "que",
+     "start": 34.3,
+     "end": 34.46
+    },
+    {
+     "word": "tem",
+     "start": 34.46,
+     "end": 34.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.64,
+   "end": 35.22,
+   "text": "mano? sou mais velho",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 34.64,
+     "end": 34.7
+    },
+    {
+     "word": "sou",
+     "start": 34.8,
+     "end": 34.88
+    },
+    {
+     "word": "mais",
+     "start": 34.88,
+     "end": 35.02
+    },
+    {
+     "word": "velho",
+     "start": 35.02,
+     "end": 35.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.26,
+   "end": 35.89,
+   "text": "que ele?",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.26,
+     "end": 35.36
+    },
+    {
+     "word": "ele?",
+     "start": 35.36,
+     "end": 35.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.21,
+   "end": 36.82,
+   "text": "Deixa eu ver",
+   "words": [
+    {
+     "word": "Deixa",
+     "start": 36.21,
+     "end": 36.33
+    },
+    {
+     "word": "eu",
+     "start": 36.33,
+     "end": 36.39
+    },
+    {
+     "word": "ver",
+     "start": 36.39,
+     "end": 36.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.09,
+   "end": 40.7,
+   "text": "Olha",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 40.09,
+     "end": 40.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.39,
+   "end": 42.23,
+   "text": "a idade dele, cara",
+   "words": [
+    {
+     "word": "a",
+     "start": 41.39,
+     "end": 41.51
+    },
+    {
+     "word": "idade",
+     "start": 41.51,
+     "end": 41.77
+    },
+    {
+     "word": "dele,",
+     "start": 41.77,
+     "end": 42.01
+    },
+    {
+     "word": "cara",
+     "start": 42.09,
+     "end": 42.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.27,
+   "end": 42.91,
+   "text": "Ninguém fala a idade",
+   "words": [
+    {
+     "word": "Ninguém",
+     "start": 42.27,
+     "end": 42.45
+    },
+    {
+     "word": "fala",
+     "start": 42.45,
+     "end": 42.65
+    },
+    {
+     "word": "a",
+     "start": 42.65,
+     "end": 42.71
+    },
+    {
+     "word": "idade",
+     "start": 42.71,
+     "end": 42.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.95,
+   "end": 43.55,
+   "text": "dele",
+   "words": [
+    {
+     "word": "dele",
+     "start": 42.95,
+     "end": 43.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.56,
+   "end": 47.66,
+   "text": "Caralho, ele é um ano mais velho",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 46.56,
+     "end": 46.84
+    },
+    {
+     "word": "ele",
+     "start": 46.86,
+     "end": 46.91
+    },
+    {
+     "word": "é",
+     "start": 46.91,
+     "end": 47.02
+    },
+    {
+     "word": "um",
+     "start": 47.02,
+     "end": 47.16
+    },
+    {
+     "word": "ano",
+     "start": 47.16,
+     "end": 47.32
+    },
+    {
+     "word": "mais",
+     "start": 47.32,
+     "end": 47.5
+    },
+    {
+     "word": "velho",
+     "start": 47.5,
+     "end": 47.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.7,
+   "end": 48.45,
+   "text": "que eu, cara",
+   "words": [
+    {
+     "word": "que",
+     "start": 47.7,
+     "end": 47.76
+    },
+    {
+     "word": "eu,",
+     "start": 47.76,
+     "end": 47.94
+    },
+    {
+     "word": "cara",
+     "start": 48.06,
+     "end": 48.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.54,
+   "end": 49.28,
+   "text": "Alguns meses",
+   "words": [
+    {
+     "word": "Alguns",
+     "start": 48.54,
+     "end": 48.9
+    },
+    {
+     "word": "meses",
+     "start": 48.9,
+     "end": 49.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.32,
+   "end": 49.92,
+   "text": "na real",
+   "words": [
+    {
+     "word": "na",
+     "start": 49.32,
+     "end": 49.38
+    },
+    {
+     "word": "real",
+     "start": 49.38,
+     "end": 49.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.99,
+   "end": 50.77,
+   "text": "Caralho, eu sou mais",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 49.99,
+     "end": 50.33
+    },
+    {
+     "word": "eu",
+     "start": 50.33,
+     "end": 50.43
+    },
+    {
+     "word": "sou",
+     "start": 50.43,
+     "end": 50.55
+    },
+    {
+     "word": "mais",
+     "start": 50.55,
+     "end": 50.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.81,
+   "end": 51.52,
+   "text": "novo!",
+   "words": [
+    {
+     "word": "novo!",
+     "start": 50.81,
+     "end": 51.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.53,
+   "end": 55.01,
+   "text": "Ele é",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 54.53,
+     "end": 54.89
+    },
+    {
+     "word": "é",
+     "start": 54.89,
+     "end": 55.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.05,
+   "end": 56.01,
+   "text": "sete meses mais",
+   "words": [
+    {
+     "word": "sete",
+     "start": 55.05,
+     "end": 55.63
+    },
+    {
+     "word": "meses",
+     "start": 55.63,
+     "end": 55.83
+    },
+    {
+     "word": "mais",
+     "start": 55.83,
+     "end": 56.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.05,
+   "end": 57.0,
+   "text": "velho que eu",
+   "words": [
+    {
+     "word": "velho",
+     "start": 56.05,
+     "end": 56.37
+    },
+    {
+     "word": "que",
+     "start": 56.37,
+     "end": 56.51
+    },
+    {
+     "word": "eu",
+     "start": 56.51,
+     "end": 57.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.48,
+   "end": 58.09,
+   "text": "Yes!",
+   "words": [
+    {
+     "word": "Yes!",
+     "start": 57.48,
+     "end": 58.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.89,
+   "end": 60.5,
+   "text": "Eu sou novinho!",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 58.89,
+     "end": 59.19
+    },
+    {
+     "word": "sou",
+     "start": 59.19,
+     "end": 59.45
+    },
+    {
+     "word": "novinho!",
+     "start": 59.45,
+     "end": 60.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.94,
+   "end": 64.52,
+   "text": "Caralho, mano",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 63.94,
+     "end": 64.3
+    },
+    {
+     "word": "mano",
+     "start": 64.38,
+     "end": 64.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.56,
+   "end": 65.39,
+   "text": "Que loucura, mano",
+   "words": [
+    {
+     "word": "Que",
+     "start": 64.56,
+     "end": 64.64
+    },
+    {
+     "word": "loucura,",
+     "start": 64.64,
+     "end": 65.02
+    },
+    {
+     "word": "mano",
+     "start": 65.06,
+     "end": 65.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.64,
+   "end": 66.45,
+   "text": "Que loucura",
+   "words": [
+    {
+     "word": "Que",
+     "start": 65.64,
+     "end": 65.78
+    },
+    {
+     "word": "loucura",
+     "start": 65.78,
+     "end": 66.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.96,
+   "end": 67.91,
+   "text": "Raríssimo, cara",
+   "words": [
+    {
+     "word": "Raríssimo,",
+     "start": 66.96,
+     "end": 67.32
+    },
+    {
+     "word": "cara",
+     "start": 67.46,
+     "end": 67.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.98,
+   "end": 68.75,
+   "text": "Raríssimo, tá?",
+   "words": [
+    {
+     "word": "Raríssimo,",
+     "start": 67.98,
+     "end": 68.34
+    },
+    {
+     "word": "tá?",
+     "start": 68.42,
+     "end": 68.75
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
