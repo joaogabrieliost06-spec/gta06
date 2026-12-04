@@ -1,0 +1,804 @@
+{
+ "segments": [
+  {
+   "start": 0.55,
+   "end": 1.17,
+   "text": "Mano, eu fui",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.55,
+     "end": 0.83
+    },
+    {
+     "word": "eu",
+     "start": 0.85,
+     "end": 0.99
+    },
+    {
+     "word": "fui",
+     "start": 0.99,
+     "end": 1.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.21,
+   "end": 1.95,
+   "text": "e saí, pô, fui",
+   "words": [
+    {
+     "word": "e",
+     "start": 1.21,
+     "end": 1.37
+    },
+    {
+     "word": "saí,",
+     "start": 1.37,
+     "end": 1.63
+    },
+    {
+     "word": "pô,",
+     "start": 1.79,
+     "end": 1.84
+    },
+    {
+     "word": "fui",
+     "start": 1.85,
+     "end": 1.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.99,
+   "end": 2.55,
+   "text": "voltar lá com",
+   "words": [
+    {
+     "word": "voltar",
+     "start": 1.99,
+     "end": 2.27
+    },
+    {
+     "word": "lá",
+     "start": 2.27,
+     "end": 2.41
+    },
+    {
+     "word": "com",
+     "start": 2.41,
+     "end": 2.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.59,
+   "end": 3.53,
+   "text": "os parceiros e tudo",
+   "words": [
+    {
+     "word": "os",
+     "start": 2.59,
+     "end": 2.81
+    },
+    {
+     "word": "parceiros",
+     "start": 2.81,
+     "end": 3.37
+    },
+    {
+     "word": "e",
+     "start": 3.37,
+     "end": 3.45
+    },
+    {
+     "word": "tudo",
+     "start": 3.45,
+     "end": 3.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.57,
+   "end": 4.17,
+   "text": "mais",
+   "words": [
+    {
+     "word": "mais",
+     "start": 3.57,
+     "end": 4.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.43,
+   "end": 5.33,
+   "text": "cara vira pra minha cara e fala",
+   "words": [
+    {
+     "word": "cara",
+     "start": 4.43,
+     "end": 4.51
+    },
+    {
+     "word": "vira",
+     "start": 4.51,
+     "end": 4.75
+    },
+    {
+     "word": "pra",
+     "start": 4.75,
+     "end": 4.83
+    },
+    {
+     "word": "minha",
+     "start": 4.83,
+     "end": 4.97
+    },
+    {
+     "word": "cara",
+     "start": 4.97,
+     "end": 5.15
+    },
+    {
+     "word": "e",
+     "start": 5.15,
+     "end": 5.23
+    },
+    {
+     "word": "fala",
+     "start": 5.23,
+     "end": 5.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.37,
+   "end": 6.13,
+   "text": "assim É",
+   "words": [
+    {
+     "word": "assim",
+     "start": 5.37,
+     "end": 5.63
+    },
+    {
+     "word": "É",
+     "start": 5.63,
+     "end": 6.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.17,
+   "end": 7.24,
+   "text": "irmão, não pode sair",
+   "words": [
+    {
+     "word": "irmão,",
+     "start": 6.17,
+     "end": 6.31
+    },
+    {
+     "word": "não",
+     "start": 6.47,
+     "end": 6.67
+    },
+    {
+     "word": "pode",
+     "start": 6.88,
+     "end": 7.08
+    },
+    {
+     "word": "sair",
+     "start": 7.08,
+     "end": 7.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.28,
+   "end": 8.23,
+   "text": "daqui com água não",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 7.28,
+     "end": 7.5
+    },
+    {
+     "word": "com",
+     "start": 7.5,
+     "end": 7.64
+    },
+    {
+     "word": "água",
+     "start": 7.64,
+     "end": 7.8
+    },
+    {
+     "word": "não",
+     "start": 7.8,
+     "end": 8.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.99,
+   "end": 9.55,
+   "text": "Desgraçado, me fez",
+   "words": [
+    {
+     "word": "Desgraçado,",
+     "start": 8.99,
+     "end": 9.35
+    },
+    {
+     "word": "me",
+     "start": 9.35,
+     "end": 9.45
+    },
+    {
+     "word": "fez",
+     "start": 9.45,
+     "end": 9.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.59,
+   "end": 10.07,
+   "text": "tomar uma água",
+   "words": [
+    {
+     "word": "tomar",
+     "start": 9.59,
+     "end": 9.79
+    },
+    {
+     "word": "uma",
+     "start": 9.79,
+     "end": 9.93
+    },
+    {
+     "word": "água",
+     "start": 9.93,
+     "end": 10.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.11,
+   "end": 11.08,
+   "text": "inteira, mano",
+   "words": [
+    {
+     "word": "inteira,",
+     "start": 10.11,
+     "end": 10.59
+    },
+    {
+     "word": "mano",
+     "start": 10.61,
+     "end": 11.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.67,
+   "end": 13.28,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 12.67,
+     "end": 13.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.81,
+   "end": 15.37,
+   "text": "era aquela",
+   "words": [
+    {
+     "word": "era",
+     "start": 14.81,
+     "end": 15.17
+    },
+    {
+     "word": "aquela",
+     "start": 15.17,
+     "end": 15.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.41,
+   "end": 16.19,
+   "text": "garrafinha de água",
+   "words": [
+    {
+     "word": "garrafinha",
+     "start": 15.41,
+     "end": 15.93
+    },
+    {
+     "word": "de",
+     "start": 15.93,
+     "end": 16.09
+    },
+    {
+     "word": "água",
+     "start": 16.09,
+     "end": 16.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.23,
+   "end": 17.19,
+   "text": "de 300 não, mano",
+   "words": [
+    {
+     "word": "de",
+     "start": 16.23,
+     "end": 16.33
+    },
+    {
+     "word": "300",
+     "start": 16.33,
+     "end": 16.61
+    },
+    {
+     "word": "não,",
+     "start": 16.61,
+     "end": 16.89
+    },
+    {
+     "word": "mano",
+     "start": 17.01,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.23,
+   "end": 18.21,
+   "text": "Era aquela garrafona",
+   "words": [
+    {
+     "word": "Era",
+     "start": 17.23,
+     "end": 17.67
+    },
+    {
+     "word": "aquela",
+     "start": 17.67,
+     "end": 17.85
+    },
+    {
+     "word": "garrafona",
+     "start": 17.85,
+     "end": 18.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.25,
+   "end": 19.42,
+   "text": "de um litro Você",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.25,
+     "end": 18.37
+    },
+    {
+     "word": "um",
+     "start": 18.37,
+     "end": 18.47
+    },
+    {
+     "word": "litro",
+     "start": 18.47,
+     "end": 18.79
+    },
+    {
+     "word": "Você",
+     "start": 18.79,
+     "end": 19.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.54,
+   "end": 24.26,
+   "text": "pinta aí pra contar",
+   "words": [
+    {
+     "word": "pinta",
+     "start": 23.54,
+     "end": 23.8
+    },
+    {
+     "word": "aí",
+     "start": 23.8,
+     "end": 23.94
+    },
+    {
+     "word": "pra",
+     "start": 23.94,
+     "end": 24.06
+    },
+    {
+     "word": "contar",
+     "start": 24.06,
+     "end": 24.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.3,
+   "end": 25.37,
+   "text": "a história Vou",
+   "words": [
+    {
+     "word": "a",
+     "start": 24.3,
+     "end": 24.42
+    },
+    {
+     "word": "história",
+     "start": 24.42,
+     "end": 24.7
+    },
+    {
+     "word": "Vou",
+     "start": 24.7,
+     "end": 25.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.84,
+   "end": 26.91,
+   "text": "provar, na verdade",
+   "words": [
+    {
+     "word": "provar,",
+     "start": 25.84,
+     "end": 26.2
+    },
+    {
+     "word": "na",
+     "start": 26.26,
+     "end": 26.31
+    },
+    {
+     "word": "verdade",
+     "start": 26.31,
+     "end": 26.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.71,
+   "end": 28.41,
+   "text": "Pode deixar aqui",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 27.71,
+     "end": 28.15
+    },
+    {
+     "word": "deixar",
+     "start": 28.15,
+     "end": 28.33
+    },
+    {
+     "word": "aqui",
+     "start": 28.33,
+     "end": 28.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.45,
+   "end": 29.19,
+   "text": "que eu vou rabiscar",
+   "words": [
+    {
+     "word": "que",
+     "start": 28.45,
+     "end": 28.55
+    },
+    {
+     "word": "eu",
+     "start": 28.55,
+     "end": 28.63
+    },
+    {
+     "word": "vou",
+     "start": 28.63,
+     "end": 28.73
+    },
+    {
+     "word": "rabiscar",
+     "start": 28.73,
+     "end": 29.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.23,
+   "end": 29.77,
+   "text": "esse cara Não",
+   "words": [
+    {
+     "word": "esse",
+     "start": 29.23,
+     "end": 29.37
+    },
+    {
+     "word": "cara",
+     "start": 29.37,
+     "end": 29.55
+    },
+    {
+     "word": "Não",
+     "start": 29.55,
+     "end": 29.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.81,
+   "end": 30.51,
+   "text": "pra você, caralho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 29.81,
+     "end": 29.95
+    },
+    {
+     "word": "você,",
+     "start": 29.95,
+     "end": 30.13
+    },
+    {
+     "word": "caralho",
+     "start": 30.25,
+     "end": 30.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.55,
+   "end": 31.79,
+   "text": "É, você vai rabiscar",
+   "words": [
+    {
+     "word": "É,",
+     "start": 30.55,
+     "end": 30.73
+    },
+    {
+     "word": "você",
+     "start": 30.83,
+     "end": 30.89
+    },
+    {
+     "word": "vai",
+     "start": 30.89,
+     "end": 31.11
+    },
+    {
+     "word": "rabiscar",
+     "start": 31.11,
+     "end": 31.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.83,
+   "end": 32.71,
+   "text": "ele aí, vai rabiscar",
+   "words": [
+    {
+     "word": "ele",
+     "start": 31.83,
+     "end": 32.01
+    },
+    {
+     "word": "aí,",
+     "start": 32.01,
+     "end": 32.17
+    },
+    {
+     "word": "vai",
+     "start": 32.19,
+     "end": 32.27
+    },
+    {
+     "word": "rabiscar",
+     "start": 32.27,
+     "end": 32.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.75,
+   "end": 33.7,
+   "text": "quem, caralho?",
+   "words": [
+    {
+     "word": "quem,",
+     "start": 32.75,
+     "end": 32.93
+    },
+    {
+     "word": "caralho?",
+     "start": 33.09,
+     "end": 33.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.02,
+   "end": 34.53,
+   "text": "Quase que eu",
+   "words": [
+    {
+     "word": "Quase",
+     "start": 34.02,
+     "end": 34.38
+    },
+    {
+     "word": "que",
+     "start": 34.38,
+     "end": 34.48
+    },
+    {
+     "word": "eu",
+     "start": 34.48,
+     "end": 34.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.5,
+   "end": 35.02,
+   "text": "rabisquei Ô",
+   "words": [
+    {
+     "word": "rabisquei",
+     "start": 34.5,
+     "end": 34.72
+    },
+    {
+     "word": "Ô",
+     "start": 34.72,
+     "end": 35.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.06,
+   "end": 35.89,
+   "text": "Faber-Castell, vai",
+   "words": [
+    {
+     "word": "Faber-Castell,",
+     "start": 35.06,
+     "end": 35.76
+    },
+    {
+     "word": "vai",
+     "start": 35.84,
+     "end": 35.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.9,
+   "end": 36.46,
+   "text": "rabiscar ninguém",
+   "words": [
+    {
+     "word": "rabiscar",
+     "start": 35.9,
+     "end": 36.32
+    },
+    {
+     "word": "ninguém",
+     "start": 36.32,
+     "end": 36.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.5,
+   "end": 37.21,
+   "text": "não, ô",
+   "words": [
+    {
+     "word": "não,",
+     "start": 36.5,
+     "end": 36.74
+    },
+    {
+     "word": "ô",
+     "start": 36.8,
+     "end": 37.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.89,
+   "end": 38.86,
+   "text": "É bique",
+   "words": [
+    {
+     "word": "É",
+     "start": 37.89,
+     "end": 38.25
+    },
+    {
+     "word": "bique",
+     "start": 38.25,
+     "end": 38.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.16,
+   "end": 39.76,
+   "text": "melhor",
+   "words": [
+    {
+     "word": "melhor",
+     "start": 39.16,
+     "end": 39.76
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
