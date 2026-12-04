@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Yuri, Mac, Coringa, wagyu, marmoreio, yakisoba, macarrão, uva, ienes, drift, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:41", "fim": "0:01:20", "titulo": "O WAGYU É O BOI PARADO"},
+  {"id": "02", "inicio": "0:11:00", "fim": "0:12:00", "titulo": "EU TOMEI BANHO ONTEM!"},
+  {"id": "03", "inicio": "0:15:07", "fim": "0:15:55", "titulo": "NÃO SOU FÃ DE MACARRÃO, MAS É NOTA 10"},
+  {"id": "04", "inicio": "0:16:25", "fim": "0:17:05", "titulo": "NADA SUPEROU AQUELA UVA"},
+  {"id": "05", "inicio": "0:17:37", "fim": "0:18:05", "titulo": "QUASE 9 HORAS DE LIVE"}
+ ]
+}
