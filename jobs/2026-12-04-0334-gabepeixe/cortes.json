@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabe, Japão, Tóquio, Mac, Estagiário, wagyu, ienes, King crab, camarão, espetinho, gyoza, cerveja, chat, galera",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:27", "fim": "0:02:23", "titulo": "NO PIOR PAÍS PRA QUEM NÃO COME CAMARÃO"},
+  {"id": "02", "inicio": "0:02:37", "fim": "0:03:45", "titulo": "2 MIL IENES NO ESPETO DE WAGYU"},
+  {"id": "03", "inicio": "0:04:45", "fim": "0:05:30", "titulo": "QUE VEXAME, VIADO"},
+  {"id": "04", "inicio": "0:09:30", "fim": "0:10:05", "titulo": "NÃO PODERIA ESTAR MELHOR NO JAPÃO"},
+  {"id": "05", "inicio": "0:15:06", "fim": "0:16:06", "titulo": "WAGYU NOTA 10 DE 10"}
+ ]
+}
