@@ -1,0 +1,1460 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 0.8,
+   "text": "Não, dá pra ir",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 0.2,
+     "end": 0.42
+    },
+    {
+     "word": "dá",
+     "start": 0.52,
+     "end": 0.62
+    },
+    {
+     "word": "pra",
+     "start": 0.62,
+     "end": 0.74
+    },
+    {
+     "word": "ir",
+     "start": 0.74,
+     "end": 0.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.84,
+   "end": 1.34,
+   "text": "de trem",
+   "words": [
+    {
+     "word": "de",
+     "start": 0.84,
+     "end": 0.94
+    },
+    {
+     "word": "trem",
+     "start": 0.94,
+     "end": 1.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.38,
+   "end": 2.36,
+   "text": "Cadê o",
+   "words": [
+    {
+     "word": "Cadê",
+     "start": 1.38,
+     "end": 1.62
+    },
+    {
+     "word": "o",
+     "start": 1.62,
+     "end": 2.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.4,
+   "end": 2.86,
+   "text": "Pra onde?",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 2.4,
+     "end": 2.54
+    },
+    {
+     "word": "onde?",
+     "start": 2.54,
+     "end": 2.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.9,
+   "end": 3.5,
+   "text": "Simbora",
+   "words": [
+    {
+     "word": "Simbora",
+     "start": 2.9,
+     "end": 3.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.16,
+   "end": 5.86,
+   "text": "Mano, na moral",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 5.16,
+     "end": 5.46
+    },
+    {
+     "word": "na",
+     "start": 5.48,
+     "end": 5.58
+    },
+    {
+     "word": "moral",
+     "start": 5.58,
+     "end": 5.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.9,
+   "end": 6.5,
+   "text": "os caras estavam me",
+   "words": [
+    {
+     "word": "os",
+     "start": 5.9,
+     "end": 6.06
+    },
+    {
+     "word": "caras",
+     "start": 6.06,
+     "end": 6.26
+    },
+    {
+     "word": "estavam",
+     "start": 6.26,
+     "end": 6.36
+    },
+    {
+     "word": "me",
+     "start": 6.36,
+     "end": 6.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.54,
+   "end": 7.08,
+   "text": "atendendo numa má",
+   "words": [
+    {
+     "word": "atendendo",
+     "start": 6.54,
+     "end": 6.8
+    },
+    {
+     "word": "numa",
+     "start": 6.8,
+     "end": 6.96
+    },
+    {
+     "word": "má",
+     "start": 6.96,
+     "end": 7.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.12,
+   "end": 7.58,
+   "text": "vontade Tem",
+   "words": [
+    {
+     "word": "vontade",
+     "start": 7.12,
+     "end": 7.48
+    },
+    {
+     "word": "Tem",
+     "start": 7.48,
+     "end": 7.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.62,
+   "end": 9.58,
+   "text": "Adidas aqui, só tem",
+   "words": [
+    {
+     "word": "Adidas",
+     "start": 7.62,
+     "end": 8.28
+    },
+    {
+     "word": "aqui,",
+     "start": 8.28,
+     "end": 8.56
+    },
+    {
+     "word": "só",
+     "start": 8.86,
+     "end": 9.4
+    },
+    {
+     "word": "tem",
+     "start": 9.4,
+     "end": 9.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.62,
+   "end": 10.22,
+   "text": "roupa exclusiva",
+   "words": [
+    {
+     "word": "roupa",
+     "start": 9.62,
+     "end": 9.94
+    },
+    {
+     "word": "exclusiva",
+     "start": 9.94,
+     "end": 10.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.26,
+   "end": 10.86,
+   "text": "daqui e você consegue",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 10.26,
+     "end": 10.48
+    },
+    {
+     "word": "e",
+     "start": 10.48,
+     "end": 10.62
+    },
+    {
+     "word": "você",
+     "start": 10.62,
+     "end": 10.67
+    },
+    {
+     "word": "consegue",
+     "start": 10.67,
+     "end": 10.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.9,
+   "end": 11.44,
+   "text": "personalizar a",
+   "words": [
+    {
+     "word": "personalizar",
+     "start": 10.9,
+     "end": 11.36
+    },
+    {
+     "word": "a",
+     "start": 11.36,
+     "end": 11.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.48,
+   "end": 12.0,
+   "text": "sua blusa",
+   "words": [
+    {
+     "word": "sua",
+     "start": 11.48,
+     "end": 11.52
+    },
+    {
+     "word": "blusa",
+     "start": 11.52,
+     "end": 12.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.04,
+   "end": 13.12,
+   "text": "Legal E",
+   "words": [
+    {
+     "word": "Legal",
+     "start": 12.04,
+     "end": 12.64
+    },
+    {
+     "word": "E",
+     "start": 12.64,
+     "end": 13.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.16,
+   "end": 14.31,
+   "text": "é só nessa loja",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.16,
+     "end": 13.32
+    },
+    {
+     "word": "só",
+     "start": 13.32,
+     "end": 13.48
+    },
+    {
+     "word": "nessa",
+     "start": 13.48,
+     "end": 13.66
+    },
+    {
+     "word": "loja",
+     "start": 13.66,
+     "end": 14.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.1,
+   "end": 16.75,
+   "text": "bizarro Eu comprei dois kits",
+   "words": [
+    {
+     "word": "bizarro",
+     "start": 15.1,
+     "end": 15.46
+    },
+    {
+     "word": "Eu",
+     "start": 15.46,
+     "end": 15.92
+    },
+    {
+     "word": "comprei",
+     "start": 16.07,
+     "end": 16.35
+    },
+    {
+     "word": "dois",
+     "start": 16.35,
+     "end": 16.55
+    },
+    {
+     "word": "kits",
+     "start": 16.55,
+     "end": 16.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.79,
+   "end": 17.69,
+   "text": "aqui, mano, de frio",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 16.79,
+     "end": 17.05
+    },
+    {
+     "word": "mano,",
+     "start": 17.15,
+     "end": 17.25
+    },
+    {
+     "word": "de",
+     "start": 17.37,
+     "end": 17.47
+    },
+    {
+     "word": "frio",
+     "start": 17.47,
+     "end": 17.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.73,
+   "end": 19.03,
+   "text": "e moletom Mano",
+   "words": [
+    {
+     "word": "e",
+     "start": 17.73,
+     "end": 17.83
+    },
+    {
+     "word": "moletom",
+     "start": 17.83,
+     "end": 18.31
+    },
+    {
+     "word": "Mano",
+     "start": 18.31,
+     "end": 19.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.07,
+   "end": 20.27,
+   "text": "de verdade, os caras",
+   "words": [
+    {
+     "word": "de",
+     "start": 19.07,
+     "end": 19.25
+    },
+    {
+     "word": "verdade,",
+     "start": 19.25,
+     "end": 19.65
+    },
+    {
+     "word": "os",
+     "start": 19.97,
+     "end": 20.21
+    },
+    {
+     "word": "caras",
+     "start": 20.21,
+     "end": 20.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.31,
+   "end": 20.91,
+   "text": "estavam me atendendo",
+   "words": [
+    {
+     "word": "estavam",
+     "start": 20.31,
+     "end": 20.51
+    },
+    {
+     "word": "me",
+     "start": 20.51,
+     "end": 20.65
+    },
+    {
+     "word": "atendendo",
+     "start": 20.65,
+     "end": 20.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.95,
+   "end": 21.81,
+   "text": "numa má vontade",
+   "words": [
+    {
+     "word": "numa",
+     "start": 20.95,
+     "end": 21.15
+    },
+    {
+     "word": "má",
+     "start": 21.15,
+     "end": 21.31
+    },
+    {
+     "word": "vontade",
+     "start": 21.31,
+     "end": 21.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.85,
+   "end": 22.6,
+   "text": "surreal",
+   "words": [
+    {
+     "word": "surreal",
+     "start": 21.85,
+     "end": 22.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.19,
+   "end": 23.96,
+   "text": "surreal Mas é porque",
+   "words": [
+    {
+     "word": "surreal",
+     "start": 23.19,
+     "end": 23.59
+    },
+    {
+     "word": "Mas",
+     "start": 23.59,
+     "end": 23.81
+    },
+    {
+     "word": "é",
+     "start": 23.81,
+     "end": 23.91
+    },
+    {
+     "word": "porque",
+     "start": 23.91,
+     "end": 23.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.97,
+   "end": 24.45,
+   "text": "você não falava",
+   "words": [
+    {
+     "word": "você",
+     "start": 23.97,
+     "end": 24.07
+    },
+    {
+     "word": "não",
+     "start": 24.07,
+     "end": 24.13
+    },
+    {
+     "word": "falava",
+     "start": 24.13,
+     "end": 24.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.49,
+   "end": 25.42,
+   "text": "nada, né?",
+   "words": [
+    {
+     "word": "nada,",
+     "start": 24.49,
+     "end": 24.83
+    },
+    {
+     "word": "né?",
+     "start": 24.97,
+     "end": 25.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.61,
+   "end": 26.45,
+   "text": "Mano, não é, velho",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 25.61,
+     "end": 25.87
+    },
+    {
+     "word": "não",
+     "start": 25.93,
+     "end": 25.99
+    },
+    {
+     "word": "é,",
+     "start": 25.99,
+     "end": 26.19
+    },
+    {
+     "word": "velho",
+     "start": 26.27,
+     "end": 26.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.49,
+   "end": 27.47,
+   "text": "porque tipo assim",
+   "words": [
+    {
+     "word": "porque",
+     "start": 26.49,
+     "end": 26.61
+    },
+    {
+     "word": "tipo",
+     "start": 26.61,
+     "end": 26.81
+    },
+    {
+     "word": "assim",
+     "start": 26.81,
+     "end": 27.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.51,
+   "end": 29.47,
+   "text": "pegava a roupa",
+   "words": [
+    {
+     "word": "pegava",
+     "start": 27.51,
+     "end": 29.21
+    },
+    {
+     "word": "a",
+     "start": 29.21,
+     "end": 29.39
+    },
+    {
+     "word": "roupa",
+     "start": 29.39,
+     "end": 29.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.51,
+   "end": 30.75,
+   "text": "a roupa tava trancada, eu falava",
+   "words": [
+    {
+     "word": "a",
+     "start": 29.51,
+     "end": 29.59
+    },
+    {
+     "word": "roupa",
+     "start": 29.59,
+     "end": 29.73
+    },
+    {
+     "word": "tava",
+     "start": 29.73,
+     "end": 29.83
+    },
+    {
+     "word": "trancada,",
+     "start": 29.83,
+     "end": 30.21
+    },
+    {
+     "word": "eu",
+     "start": 30.29,
+     "end": 30.34
+    },
+    {
+     "word": "falava",
+     "start": 30.34,
+     "end": 30.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.79,
+   "end": 32.03,
+   "text": "apontava e pegava",
+   "words": [
+    {
+     "word": "apontava",
+     "start": 30.79,
+     "end": 31.55
+    },
+    {
+     "word": "e",
+     "start": 31.55,
+     "end": 31.73
+    },
+    {
+     "word": "pegava",
+     "start": 31.73,
+     "end": 32.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.07,
+   "end": 32.73,
+   "text": "na roupa",
+   "words": [
+    {
+     "word": "na",
+     "start": 32.07,
+     "end": 32.17
+    },
+    {
+     "word": "roupa",
+     "start": 32.17,
+     "end": 32.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.77,
+   "end": 33.32,
+   "text": "Tipo assim, ele",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 32.77,
+     "end": 33.09
+    },
+    {
+     "word": "assim,",
+     "start": 33.09,
+     "end": 33.21
+    },
+    {
+     "word": "ele",
+     "start": 33.27,
+     "end": 33.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.33,
+   "end": 34.16,
+   "text": "ficava tipo assim",
+   "words": [
+    {
+     "word": "ficava",
+     "start": 33.33,
+     "end": 33.57
+    },
+    {
+     "word": "tipo",
+     "start": 33.57,
+     "end": 33.69
+    },
+    {
+     "word": "assim",
+     "start": 33.69,
+     "end": 34.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.15,
+   "end": 35.79,
+   "text": "não vai nem comprar",
+   "words": [
+    {
+     "word": "não",
+     "start": 35.15,
+     "end": 35.29
+    },
+    {
+     "word": "vai",
+     "start": 35.29,
+     "end": 35.39
+    },
+    {
+     "word": "nem",
+     "start": 35.39,
+     "end": 35.49
+    },
+    {
+     "word": "comprar",
+     "start": 35.49,
+     "end": 35.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.83,
+   "end": 36.51,
+   "text": "só experimentando",
+   "words": [
+    {
+     "word": "só",
+     "start": 35.83,
+     "end": 35.93
+    },
+    {
+     "word": "experimentando",
+     "start": 35.93,
+     "end": 36.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.55,
+   "end": 37.32,
+   "text": "Tava tipo isso",
+   "words": [
+    {
+     "word": "Tava",
+     "start": 36.55,
+     "end": 36.63
+    },
+    {
+     "word": "tipo",
+     "start": 36.63,
+     "end": 36.79
+    },
+    {
+     "word": "isso",
+     "start": 36.79,
+     "end": 37.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.51,
+   "end": 38.17,
+   "text": "Não tava dando",
+   "words": [
+    {
+     "word": "Não",
+     "start": 37.51,
+     "end": 37.89
+    },
+    {
+     "word": "tava",
+     "start": 37.89,
+     "end": 38.05
+    },
+    {
+     "word": "dando",
+     "start": 38.05,
+     "end": 38.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.21,
+   "end": 39.56,
+   "text": "moral. Nem uma moral",
+   "words": [
+    {
+     "word": "moral.",
+     "start": 38.21,
+     "end": 38.45
+    },
+    {
+     "word": "Nem",
+     "start": 38.63,
+     "end": 38.83
+    },
+    {
+     "word": "uma",
+     "start": 38.83,
+     "end": 38.99
+    },
+    {
+     "word": "moral",
+     "start": 38.99,
+     "end": 39.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.11,
+   "end": 40.81,
+   "text": "Foi humilhado",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 40.11,
+     "end": 40.35
+    },
+    {
+     "word": "humilhado",
+     "start": 40.35,
+     "end": 40.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.85,
+   "end": 41.71,
+   "text": "no Japão",
+   "words": [
+    {
+     "word": "no",
+     "start": 40.85,
+     "end": 41.17
+    },
+    {
+     "word": "Japão",
+     "start": 41.17,
+     "end": 41.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.75,
+   "end": 42.41,
+   "text": "Mas aquele atendente",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 41.75,
+     "end": 41.89
+    },
+    {
+     "word": "aquele",
+     "start": 41.89,
+     "end": 42.05
+    },
+    {
+     "word": "atendente",
+     "start": 42.05,
+     "end": 42.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.45,
+   "end": 43.73,
+   "text": "lá tinha gostado de você",
+   "words": [
+    {
+     "word": "lá",
+     "start": 42.45,
+     "end": 42.57
+    },
+    {
+     "word": "tinha",
+     "start": 42.57,
+     "end": 42.71
+    },
+    {
+     "word": "gostado",
+     "start": 42.71,
+     "end": 43.37
+    },
+    {
+     "word": "de",
+     "start": 43.37,
+     "end": 43.47
+    },
+    {
+     "word": "você",
+     "start": 43.47,
+     "end": 43.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.77,
+   "end": 44.98,
+   "text": "Então, mas não foi ele que me atendeu",
+   "words": [
+    {
+     "word": "Então,",
+     "start": 43.77,
+     "end": 43.93
+    },
+    {
+     "word": "mas",
+     "start": 43.97,
+     "end": 44.05
+    },
+    {
+     "word": "não",
+     "start": 44.05,
+     "end": 44.13
+    },
+    {
+     "word": "foi",
+     "start": 44.13,
+     "end": 44.23
+    },
+    {
+     "word": "ele",
+     "start": 44.23,
+     "end": 44.33
+    },
+    {
+     "word": "que",
+     "start": 44.33,
+     "end": 44.39
+    },
+    {
+     "word": "me",
+     "start": 44.39,
+     "end": 44.45
+    },
+    {
+     "word": "atendeu",
+     "start": 44.45,
+     "end": 44.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.37,
+   "end": 46.09,
+   "text": "Ele ficou lá",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 45.37,
+     "end": 45.75
+    },
+    {
+     "word": "ficou",
+     "start": 45.75,
+     "end": 45.97
+    },
+    {
+     "word": "lá",
+     "start": 45.97,
+     "end": 46.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.13,
+   "end": 47.11,
+   "text": "de vigia da porta",
+   "words": [
+    {
+     "word": "de",
+     "start": 46.13,
+     "end": 46.27
+    },
+    {
+     "word": "vigia",
+     "start": 46.27,
+     "end": 46.61
+    },
+    {
+     "word": "da",
+     "start": 46.61,
+     "end": 46.77
+    },
+    {
+     "word": "porta",
+     "start": 46.77,
+     "end": 47.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.15,
+   "end": 47.87,
+   "text": "e botou todo",
+   "words": [
+    {
+     "word": "e",
+     "start": 47.15,
+     "end": 47.59
+    },
+    {
+     "word": "botou",
+     "start": 47.59,
+     "end": 47.79
+    },
+    {
+     "word": "todo",
+     "start": 47.79,
+     "end": 47.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.91,
+   "end": 48.8,
+   "text": "o pessoal pra me atender",
+   "words": [
+    {
+     "word": "o",
+     "start": 47.91,
+     "end": 47.93
+    },
+    {
+     "word": "pessoal",
+     "start": 47.93,
+     "end": 48.13
+    },
+    {
+     "word": "pra",
+     "start": 48.13,
+     "end": 48.23
+    },
+    {
+     "word": "me",
+     "start": 48.23,
+     "end": 48.29
+    },
+    {
+     "word": "atender",
+     "start": 48.29,
+     "end": 48.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.03,
+   "end": 49.91,
+   "text": "Mano, a mulher ficou",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 49.03,
+     "end": 49.31
+    },
+    {
+     "word": "a",
+     "start": 49.35,
+     "end": 49.47
+    },
+    {
+     "word": "mulher",
+     "start": 49.47,
+     "end": 49.73
+    },
+    {
+     "word": "ficou",
+     "start": 49.73,
+     "end": 49.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.95,
+   "end": 50.83,
+   "text": "numa má vontade terrível",
+   "words": [
+    {
+     "word": "numa",
+     "start": 49.95,
+     "end": 50.07
+    },
+    {
+     "word": "má",
+     "start": 50.07,
+     "end": 50.23
+    },
+    {
+     "word": "vontade",
+     "start": 50.23,
+     "end": 50.35
+    },
+    {
+     "word": "terrível",
+     "start": 50.35,
+     "end": 50.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.87,
+   "end": 51.51,
+   "text": "Eu peguei um kit",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 50.87,
+     "end": 50.95
+    },
+    {
+     "word": "peguei",
+     "start": 50.95,
+     "end": 51.09
+    },
+    {
+     "word": "um",
+     "start": 51.09,
+     "end": 51.17
+    },
+    {
+     "word": "kit",
+     "start": 51.17,
+     "end": 51.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.55,
+   "end": 52.29,
+   "text": "aí eu fui querer",
+   "words": [
+    {
+     "word": "aí",
+     "start": 51.55,
+     "end": 51.77
+    },
+    {
+     "word": "eu",
+     "start": 51.77,
+     "end": 52.03
+    },
+    {
+     "word": "fui",
+     "start": 52.03,
+     "end": 52.15
+    },
+    {
+     "word": "querer",
+     "start": 52.15,
+     "end": 52.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.33,
+   "end": 53.18,
+   "text": "pegar outro",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 52.33,
+     "end": 52.57
+    },
+    {
+     "word": "outro",
+     "start": 52.57,
+     "end": 53.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.55,
+   "end": 54.74,
+   "text": "Ela me chamando, me",
+   "words": [
+    {
+     "word": "Ela",
+     "start": 53.55,
+     "end": 53.73
+    },
+    {
+     "word": "me",
+     "start": 53.73,
+     "end": 54.19
+    },
+    {
+     "word": "chamando,",
+     "start": 54.19,
+     "end": 54.65
+    },
+    {
+     "word": "me",
+     "start": 54.69,
+     "end": 54.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.75,
+   "end": 55.25,
+   "text": "levando pro caixa",
+   "words": [
+    {
+     "word": "levando",
+     "start": 54.75,
+     "end": 54.93
+    },
+    {
+     "word": "pro",
+     "start": 54.93,
+     "end": 55.07
+    },
+    {
+     "word": "caixa",
+     "start": 55.07,
+     "end": 55.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.29,
+   "end": 56.01,
+   "text": "pra pagar logo",
+   "words": [
+    {
+     "word": "pra",
+     "start": 55.29,
+     "end": 55.41
+    },
+    {
+     "word": "pagar",
+     "start": 55.41,
+     "end": 55.65
+    },
+    {
+     "word": "logo",
+     "start": 55.65,
+     "end": 56.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.05,
+   "end": 56.65,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 56.05,
+     "end": 56.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.03,
+   "end": 58.2,
+   "text": "Vem pagar logo, vem",
+   "words": [
+    {
+     "word": "Vem",
+     "start": 57.03,
+     "end": 57.41
+    },
+    {
+     "word": "pagar",
+     "start": 57.41,
+     "end": 57.67
+    },
+    {
+     "word": "logo,",
+     "start": 57.67,
+     "end": 58.01
+    },
+    {
+     "word": "vem",
+     "start": 58.15,
+     "end": 58.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.19,
+   "end": 58.89,
+   "text": "pagar logo",
+   "words": [
+    {
+     "word": "pagar",
+     "start": 58.19,
+     "end": 58.39
+    },
+    {
+     "word": "logo",
+     "start": 58.39,
+     "end": 58.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.93,
+   "end": 59.41,
+   "text": "porra",
+   "words": [
+    {
+     "word": "porra",
+     "start": 58.93,
+     "end": 59.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.45,
+   "end": 61.32,
+   "text": "Medindo. Ai",
+   "words": [
+    {
+     "word": "Medindo.",
+     "start": 59.45,
+     "end": 59.83
+    },
+    {
+     "word": "Ai",
+     "start": 59.83,
+     "end": 61.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.67,
+   "end": 64.12,
+   "text": "caralho",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 61.67,
+     "end": 64.12
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
