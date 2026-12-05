@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Stag, estagiário, churrasco, steakhouse, shoyu, Lindt, Shibuya, The Church, balada, freira, Tóquio, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:25", "fim": "0:01:50", "titulo": "CARNE PRA MIM É SÓ SAL"},
+  {"id": "02", "inicio": "0:06:44", "fim": "0:08:06", "titulo": "NÃO TEM NADA DE BRASILEIRO NESSE RESTAURANTE"},
+  {"id": "03", "inicio": "0:09:53", "fim": "0:11:07", "titulo": "TÓQUIO DE NOITE É OUTRO MUNDO"},
+  {"id": "04", "inicio": "0:14:17", "fim": "0:15:45", "titulo": "UMA IGREJA QUE É BALADA"},
+  {"id": "05", "inicio": "0:18:49", "fim": "0:20:00", "titulo": "15 HORAS DE LIVE, VOU DORMIR"}
+ ]
+}
