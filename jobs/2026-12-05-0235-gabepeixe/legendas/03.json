@@ -1,0 +1,801 @@
+{
+ "segments": [
+  {
+   "start": 0.39,
+   "end": 1.39,
+   "text": "O Brabox falou",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.39,
+     "end": 0.93
+    },
+    {
+     "word": "Brabox",
+     "start": 0.93,
+     "end": 1.21
+    },
+    {
+     "word": "falou",
+     "start": 1.21,
+     "end": 1.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.43,
+   "end": 2.33,
+   "text": "que vai falar pra ela que achou",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.43,
+     "end": 1.55
+    },
+    {
+     "word": "vai",
+     "start": 1.55,
+     "end": 1.61
+    },
+    {
+     "word": "falar",
+     "start": 1.61,
+     "end": 1.81
+    },
+    {
+     "word": "pra",
+     "start": 1.81,
+     "end": 1.93
+    },
+    {
+     "word": "ela",
+     "start": 1.93,
+     "end": 2.05
+    },
+    {
+     "word": "que",
+     "start": 2.05,
+     "end": 2.17
+    },
+    {
+     "word": "achou",
+     "start": 2.17,
+     "end": 2.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.37,
+   "end": 2.97,
+   "text": "que ia ser uma experiência",
+   "words": [
+    {
+     "word": "que",
+     "start": 2.37,
+     "end": 2.49
+    },
+    {
+     "word": "ia",
+     "start": 2.49,
+     "end": 2.57
+    },
+    {
+     "word": "ser",
+     "start": 2.57,
+     "end": 2.65
+    },
+    {
+     "word": "uma",
+     "start": 2.65,
+     "end": 2.73
+    },
+    {
+     "word": "experiência",
+     "start": 2.73,
+     "end": 2.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.01,
+   "end": 4.26,
+   "text": "radical e nem gravou",
+   "words": [
+    {
+     "word": "radical",
+     "start": 3.01,
+     "end": 3.37
+    },
+    {
+     "word": "e",
+     "start": 3.37,
+     "end": 3.49
+    },
+    {
+     "word": "nem",
+     "start": 3.49,
+     "end": 3.61
+    },
+    {
+     "word": "gravou",
+     "start": 3.61,
+     "end": 4.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.37,
+   "end": 6.06,
+   "text": "é possível",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.37,
+     "end": 5.41
+    },
+    {
+     "word": "possível",
+     "start": 5.41,
+     "end": 6.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.31,
+   "end": 7.45,
+   "text": "Mano, eu vou falar",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 6.31,
+     "end": 6.95
+    },
+    {
+     "word": "eu",
+     "start": 6.97,
+     "end": 7.05
+    },
+    {
+     "word": "vou",
+     "start": 7.05,
+     "end": 7.17
+    },
+    {
+     "word": "falar",
+     "start": 7.17,
+     "end": 7.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.49,
+   "end": 8.26,
+   "text": "Dou",
+   "words": [
+    {
+     "word": "Dou",
+     "start": 7.49,
+     "end": 8.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.55,
+   "end": 9.27,
+   "text": "nota 5 só",
+   "words": [
+    {
+     "word": "nota",
+     "start": 8.55,
+     "end": 8.81
+    },
+    {
+     "word": "5",
+     "start": 8.81,
+     "end": 9.11
+    },
+    {
+     "word": "só",
+     "start": 9.11,
+     "end": 9.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.31,
+   "end": 10.09,
+   "text": "pra esse finalzinho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 9.31,
+     "end": 9.47
+    },
+    {
+     "word": "esse",
+     "start": 9.47,
+     "end": 9.63
+    },
+    {
+     "word": "finalzinho",
+     "start": 9.63,
+     "end": 10.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.13,
+   "end": 11.41,
+   "text": "de percurso 5",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.13,
+     "end": 10.25
+    },
+    {
+     "word": "percurso",
+     "start": 10.25,
+     "end": 10.77
+    },
+    {
+     "word": "5",
+     "start": 10.95,
+     "end": 11.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.45,
+   "end": 12.52,
+   "text": "de 10 Se",
+   "words": [
+    {
+     "word": "de",
+     "start": 11.45,
+     "end": 11.57
+    },
+    {
+     "word": "10",
+     "start": 11.57,
+     "end": 11.81
+    },
+    {
+     "word": "Se",
+     "start": 11.81,
+     "end": 12.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.11,
+   "end": 14.57,
+   "text": "vocês estiverem",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 14.11,
+     "end": 14.27
+    },
+    {
+     "word": "estiverem",
+     "start": 14.27,
+     "end": 14.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.61,
+   "end": 15.85,
+   "text": "vendo isso aí, já pode dar nota",
+   "words": [
+    {
+     "word": "vendo",
+     "start": 14.61,
+     "end": 14.85
+    },
+    {
+     "word": "isso",
+     "start": 14.85,
+     "end": 15.03
+    },
+    {
+     "word": "aí,",
+     "start": 15.03,
+     "end": 15.19
+    },
+    {
+     "word": "já",
+     "start": 15.27,
+     "end": 15.43
+    },
+    {
+     "word": "pode",
+     "start": 15.43,
+     "end": 15.57
+    },
+    {
+     "word": "dar",
+     "start": 15.57,
+     "end": 15.69
+    },
+    {
+     "word": "nota",
+     "start": 15.69,
+     "end": 15.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.89,
+   "end": 16.49,
+   "text": "de vocês 5",
+   "words": [
+    {
+     "word": "de",
+     "start": 15.89,
+     "end": 16.01
+    },
+    {
+     "word": "vocês",
+     "start": 16.01,
+     "end": 16.23
+    },
+    {
+     "word": "5",
+     "start": 16.23,
+     "end": 16.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.53,
+   "end": 17.14,
+   "text": "de 10",
+   "words": [
+    {
+     "word": "de",
+     "start": 16.53,
+     "end": 16.67
+    },
+    {
+     "word": "10",
+     "start": 16.67,
+     "end": 17.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.88,
+   "end": 38.08,
+   "text": "Mano, na moral",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 36.88,
+     "end": 37.56
+    },
+    {
+     "word": "na",
+     "start": 37.6,
+     "end": 37.76
+    },
+    {
+     "word": "moral",
+     "start": 37.76,
+     "end": 38.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.12,
+   "end": 39.41,
+   "text": "pessoal Viado",
+   "words": [
+    {
+     "word": "pessoal",
+     "start": 38.12,
+     "end": 38.46
+    },
+    {
+     "word": "Viado",
+     "start": 38.46,
+     "end": 39.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.56,
+   "end": 47.09,
+   "text": "só os últimos 30",
+   "words": [
+    {
+     "word": "só",
+     "start": 45.56,
+     "end": 45.7
+    },
+    {
+     "word": "os",
+     "start": 45.7,
+     "end": 45.86
+    },
+    {
+     "word": "últimos",
+     "start": 45.86,
+     "end": 46.16
+    },
+    {
+     "word": "30",
+     "start": 46.16,
+     "end": 47.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.37,
+   "end": 48.3,
+   "text": "segundos",
+   "words": [
+    {
+     "word": "segundos",
+     "start": 47.37,
+     "end": 48.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.32,
+   "end": 50.3,
+   "text": "Passei mais tempo",
+   "words": [
+    {
+     "word": "Passei",
+     "start": 49.32,
+     "end": 49.98
+    },
+    {
+     "word": "mais",
+     "start": 49.98,
+     "end": 50.14
+    },
+    {
+     "word": "tempo",
+     "start": 50.14,
+     "end": 50.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.34,
+   "end": 50.98,
+   "text": "fazendo tutorial",
+   "words": [
+    {
+     "word": "fazendo",
+     "start": 50.34,
+     "end": 50.62
+    },
+    {
+     "word": "tutorial",
+     "start": 50.62,
+     "end": 50.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.02,
+   "end": 51.76,
+   "text": "e levando esporro",
+   "words": [
+    {
+     "word": "e",
+     "start": 51.02,
+     "end": 51.16
+    },
+    {
+     "word": "levando",
+     "start": 51.16,
+     "end": 51.38
+    },
+    {
+     "word": "esporro",
+     "start": 51.38,
+     "end": 51.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.8,
+   "end": 53.21,
+   "text": "do que dirigindo Meu",
+   "words": [
+    {
+     "word": "do",
+     "start": 51.8,
+     "end": 51.86
+    },
+    {
+     "word": "que",
+     "start": 51.86,
+     "end": 51.96
+    },
+    {
+     "word": "dirigindo",
+     "start": 51.96,
+     "end": 52.5
+    },
+    {
+     "word": "Meu",
+     "start": 52.5,
+     "end": 53.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.23,
+   "end": 61.63,
+   "text": "Deus, olha",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 60.23,
+     "end": 61.27
+    },
+    {
+     "word": "olha",
+     "start": 61.47,
+     "end": 61.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.67,
+   "end": 62.47,
+   "text": "pra frente, viado",
+   "words": [
+    {
+     "word": "pra",
+     "start": 61.67,
+     "end": 61.87
+    },
+    {
+     "word": "frente,",
+     "start": 61.87,
+     "end": 62.21
+    },
+    {
+     "word": "viado",
+     "start": 62.31,
+     "end": 62.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.51,
+   "end": 64.01,
+   "text": "puta Quase bateu",
+   "words": [
+    {
+     "word": "puta",
+     "start": 62.51,
+     "end": 62.83
+    },
+    {
+     "word": "Quase",
+     "start": 62.83,
+     "end": 63.61
+    },
+    {
+     "word": "bateu",
+     "start": 63.61,
+     "end": 64.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.05,
+   "end": 65.06,
+   "text": "no cara, viado",
+   "words": [
+    {
+     "word": "no",
+     "start": 64.05,
+     "end": 64.19
+    },
+    {
+     "word": "cara,",
+     "start": 64.19,
+     "end": 64.47
+    },
+    {
+     "word": "viado",
+     "start": 64.55,
+     "end": 65.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.92,
+   "end": 67.1,
+   "text": "Ele quase bateu",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 65.92,
+     "end": 66.38
+    },
+    {
+     "word": "quase",
+     "start": 66.38,
+     "end": 66.68
+    },
+    {
+     "word": "bateu",
+     "start": 66.68,
+     "end": 67.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.14,
+   "end": 68.29,
+   "text": "no cara, viado",
+   "words": [
+    {
+     "word": "no",
+     "start": 67.14,
+     "end": 67.32
+    },
+    {
+     "word": "cara,",
+     "start": 67.32,
+     "end": 67.6
+    },
+    {
+     "word": "viado",
+     "start": 67.64,
+     "end": 68.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.89,
+   "end": 69.81,
+   "text": "Ah, calma, tem mais",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 68.89,
+     "end": 69.23
+    },
+    {
+     "word": "calma,",
+     "start": 69.31,
+     "end": 69.47
+    },
+    {
+     "word": "tem",
+     "start": 69.49,
+     "end": 69.65
+    },
+    {
+     "word": "mais",
+     "start": 69.65,
+     "end": 69.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.85,
+   "end": 70.5,
+   "text": "trilha, calma, tem",
+   "words": [
+    {
+     "word": "trilha,",
+     "start": 69.85,
+     "end": 70.13
+    },
+    {
+     "word": "calma,",
+     "start": 70.19,
+     "end": 70.41
+    },
+    {
+     "word": "tem",
+     "start": 70.45,
+     "end": 70.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.53,
+   "end": 71.13,
+   "text": "mais trilha Acabou",
+   "words": [
+    {
+     "word": "mais",
+     "start": 70.53,
+     "end": 70.71
+    },
+    {
+     "word": "trilha",
+     "start": 70.71,
+     "end": 70.91
+    },
+    {
+     "word": "Acabou",
+     "start": 70.91,
+     "end": 71.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.17,
+   "end": 71.77,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 71.17,
+     "end": 71.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.93,
+   "end": 73.04,
+   "text": "Acabou nada, viado",
+   "words": [
+    {
+     "word": "Acabou",
+     "start": 71.93,
+     "end": 72.29
+    },
+    {
+     "word": "nada,",
+     "start": 72.29,
+     "end": 72.521
+    },
+    {
+     "word": "viado",
+     "start": 72.521,
+     "end": 73.04
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "segments": [
+  {
+   "start": 0.78,
+   "end": 1.38,
+   "text": "Não, vai ter outro",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 0.78,
+     "end": 0.96
+    },
+    {
+     "word": "vai",
+     "start": 1.08,
+     "end": 1.16
+    },
+    {
+     "word": "ter",
+     "start": 1.16,
+     "end": 1.28
+    },
+    {
+     "word": "outro",
+     "start": 1.28,
+     "end": 1.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.42,
+   "end": 2.09,
+   "text": "caminho, viado, não",
+   "words": [
+    {
+     "word": "caminho,",
+     "start": 1.42,
+     "end": 1.78
+    },
+    {
+     "word": "viado,",
+     "start": 1.88,
+     "end": 1.96
+    },
+    {
+     "word": "não",
+     "start": 2.04,
+     "end": 2.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.12,
+   "end": 3.19,
+   "text": "é possível, não",
+   "words": [
+    {
+     "word": "é",
+     "start": 2.12,
+     "end": 2.16
+    },
+    {
+     "word": "possível,",
+     "start": 2.16,
+     "end": 2.54
+    },
+    {
+     "word": "não",
+     "start": 2.76,
+     "end": 3.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.98,
+   "end": 4.58,
+   "text": "possível",
+   "words": [
+    {
+     "word": "possível",
+     "start": 3.98,
+     "end": 4.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.89,
+   "end": 6.49,
+   "text": "virar?",
+   "words": [
+    {
+     "word": "virar?",
+     "start": 5.89,
+     "end": 6.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.82,
+   "end": 9.6,
+   "text": "Acabou de novo",
+   "words": [
+    {
+     "word": "Acabou",
+     "start": 8.82,
+     "end": 9.18
+    },
+    {
+     "word": "de",
+     "start": 9.18,
+     "end": 9.3
+    },
+    {
+     "word": "novo",
+     "start": 9.3,
+     "end": 9.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.64,
+   "end": 10.72,
+   "text": "galera, final 3",
+   "words": [
+    {
+     "word": "galera,",
+     "start": 9.64,
+     "end": 9.82
+    },
+    {
+     "word": "final",
+     "start": 10.0,
+     "end": 10.32
+    },
+    {
+     "word": "3",
+     "start": 10.32,
+     "end": 10.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.76,
+   "end": 11.22,
+   "text": "hein?",
+   "words": [
+    {
+     "word": "hein?",
+     "start": 10.76,
+     "end": 11.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.26,
+   "end": 12.34,
+   "text": "Isso aqui é igual GTA, nós vamos",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 11.26,
+     "end": 11.36
+    },
+    {
+     "word": "aqui",
+     "start": 11.36,
+     "end": 11.48
+    },
+    {
+     "word": "é",
+     "start": 11.48,
+     "end": 11.56
+    },
+    {
+     "word": "igual",
+     "start": 11.56,
+     "end": 11.68
+    },
+    {
+     "word": "GTA,",
+     "start": 11.68,
+     "end": 12.02
+    },
+    {
+     "word": "nós",
+     "start": 12.14,
+     "end": 12.24
+    },
+    {
+     "word": "vamos",
+     "start": 12.24,
+     "end": 12.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.38,
+   "end": 13.34,
+   "text": "descobrir 16 finais",
+   "words": [
+    {
+     "word": "descobrir",
+     "start": 12.38,
+     "end": 12.66
+    },
+    {
+     "word": "16",
+     "start": 12.66,
+     "end": 12.92
+    },
+    {
+     "word": "finais",
+     "start": 12.92,
+     "end": 13.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.38,
+   "end": 13.98,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 13.38,
+     "end": 13.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.65,
+   "end": 17.77,
+   "text": "Moleque, é igualzinho GTA",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 16.65,
+     "end": 17.01
+    },
+    {
+     "word": "é",
+     "start": 17.05,
+     "end": 17.15
+    },
+    {
+     "word": "igualzinho",
+     "start": 17.15,
+     "end": 17.53
+    },
+    {
+     "word": "GTA",
+     "start": 17.53,
+     "end": 17.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.81,
+   "end": 18.89,
+   "text": "A gente já viu",
+   "words": [
+    {
+     "word": "A",
+     "start": 17.81,
+     "end": 18.41
+    },
+    {
+     "word": "gente",
+     "start": 18.55,
+     "end": 18.63
+    },
+    {
+     "word": "já",
+     "start": 18.63,
+     "end": 18.79
+    },
+    {
+     "word": "viu",
+     "start": 18.79,
+     "end": 18.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.93,
+   "end": 20.05,
+   "text": "final 1, final 2",
+   "words": [
+    {
+     "word": "final",
+     "start": 18.93,
+     "end": 19.19
+    },
+    {
+     "word": "1,",
+     "start": 19.19,
+     "end": 19.41
+    },
+    {
+     "word": "final",
+     "start": 19.55,
+     "end": 19.69
+    },
+    {
+     "word": "2",
+     "start": 19.69,
+     "end": 20.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.09,
+   "end": 20.75,
+   "text": "final 3, estamos",
+   "words": [
+    {
+     "word": "final",
+     "start": 20.09,
+     "end": 20.23
+    },
+    {
+     "word": "3,",
+     "start": 20.23,
+     "end": 20.55
+    },
+    {
+     "word": "estamos",
+     "start": 20.67,
+     "end": 20.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.79,
+   "end": 22.02,
+   "text": "no final 4 agora",
+   "words": [
+    {
+     "word": "no",
+     "start": 20.79,
+     "end": 20.91
+    },
+    {
+     "word": "final",
+     "start": 20.91,
+     "end": 21.13
+    },
+    {
+     "word": "4",
+     "start": 21.13,
+     "end": 21.43
+    },
+    {
+     "word": "agora",
+     "start": 21.43,
+     "end": 22.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.65,
+   "end": 41.03,
+   "text": "Bonito demais, viado",
+   "words": [
+    {
+     "word": "Bonito",
+     "start": 39.65,
+     "end": 40.33
+    },
+    {
+     "word": "demais,",
+     "start": 40.33,
+     "end": 40.67
+    },
+    {
+     "word": "viado",
+     "start": 40.81,
+     "end": 41.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.07,
+   "end": 41.78,
+   "text": "Muito",
+   "words": [
+    {
+     "word": "Muito",
+     "start": 41.07,
+     "end": 41.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.93,
+   "end": 43.77,
+   "text": "obrigado, chat",
+   "words": [
+    {
+     "word": "obrigado,",
+     "start": 42.93,
+     "end": 43.35
+    },
+    {
+     "word": "chat",
+     "start": 43.47,
+     "end": 43.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.81,
+   "end": 45.19,
+   "text": "por fazer nós prestigiarmos esse",
+   "words": [
+    {
+     "word": "por",
+     "start": 43.81,
+     "end": 43.95
+    },
+    {
+     "word": "fazer",
+     "start": 43.95,
+     "end": 44.23
+    },
+    {
+     "word": "nós",
+     "start": 44.23,
+     "end": 44.45
+    },
+    {
+     "word": "prestigiarmos",
+     "start": 44.45,
+     "end": 45.03
+    },
+    {
+     "word": "esse",
+     "start": 45.03,
+     "end": 45.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.23,
+   "end": 46.35,
+   "text": "momento E tentando",
+   "words": [
+    {
+     "word": "momento",
+     "start": 45.23,
+     "end": 45.65
+    },
+    {
+     "word": "E",
+     "start": 45.65,
+     "end": 45.99
+    },
+    {
+     "word": "tentando",
+     "start": 45.99,
+     "end": 46.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.39,
+   "end": 47.35,
+   "text": "prestigiar com vocês",
+   "words": [
+    {
+     "word": "prestigiar",
+     "start": 46.39,
+     "end": 46.91
+    },
+    {
+     "word": "com",
+     "start": 46.91,
+     "end": 47.05
+    },
+    {
+     "word": "vocês",
+     "start": 47.05,
+     "end": 47.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.39,
+   "end": 48.58,
+   "text": "também, mano Muito",
+   "words": [
+    {
+     "word": "também,",
+     "start": 47.39,
+     "end": 47.73
+    },
+    {
+     "word": "mano",
+     "start": 47.81,
+     "end": 47.97
+    },
+    {
+     "word": "Muito",
+     "start": 47.97,
+     "end": 48.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.83,
+   "end": 49.52,
+   "text": "obrigado",
+   "words": [
+    {
+     "word": "obrigado",
+     "start": 48.83,
+     "end": 49.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.16,
+   "end": 52.21,
+   "text": "vocês são pica",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 51.16,
+     "end": 51.32
+    },
+    {
+     "word": "são",
+     "start": 51.32,
+     "end": 51.54
+    },
+    {
+     "word": "pica",
+     "start": 51.54,
+     "end": 52.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.25,
+   "end": 55.01,
+   "text": "Brincadeiras à parte",
+   "words": [
+    {
+     "word": "Brincadeiras",
+     "start": 54.25,
+     "end": 54.61
+    },
+    {
+     "word": "à",
+     "start": 54.61,
+     "end": 54.81
+    },
+    {
+     "word": "parte",
+     "start": 54.81,
+     "end": 55.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.05,
+   "end": 55.77,
+   "text": "aqui é bonito",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 55.05,
+     "end": 55.25
+    },
+    {
+     "word": "é",
+     "start": 55.25,
+     "end": 55.39
+    },
+    {
+     "word": "bonito",
+     "start": 55.39,
+     "end": 55.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.81,
+   "end": 56.64,
+   "text": "pelo menos, mano",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 55.81,
+     "end": 55.89
+    },
+    {
+     "word": "menos,",
+     "start": 55.89,
+     "end": 56.11
+    },
+    {
+     "word": "mano",
+     "start": 56.21,
+     "end": 56.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.07,
+   "end": 60.71,
+   "text": "Lembrando, quem não",
+   "words": [
+    {
+     "word": "Lembrando,",
+     "start": 60.07,
+     "end": 60.43
+    },
+    {
+     "word": "quem",
+     "start": 60.51,
+     "end": 60.63
+    },
+    {
+     "word": "não",
+     "start": 60.63,
+     "end": 60.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.75,
+   "end": 61.81,
+   "text": "tá seguindo aí, já",
+   "words": [
+    {
+     "word": "tá",
+     "start": 60.75,
+     "end": 60.87
+    },
+    {
+     "word": "seguindo",
+     "start": 60.87,
+     "end": 61.29
+    },
+    {
+     "word": "aí,",
+     "start": 61.29,
+     "end": 61.49
+    },
+    {
+     "word": "já",
+     "start": 61.67,
+     "end": 61.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.85,
+   "end": 63.0,
+   "text": "segue aí, viu, pai?",
+   "words": [
+    {
+     "word": "segue",
+     "start": 61.85,
+     "end": 62.17
+    },
+    {
+     "word": "aí,",
+     "start": 62.17,
+     "end": 62.33
+    },
+    {
+     "word": "viu,",
+     "start": 62.43,
+     "end": 62.51
+    },
+    {
+     "word": "pai?",
+     "start": 62.59,
+     "end": 63.0
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

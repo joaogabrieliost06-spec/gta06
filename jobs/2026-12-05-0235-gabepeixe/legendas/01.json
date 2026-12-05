@@ -1,0 +1,707 @@
+{
+ "segments": [
+  {
+   "start": 0.36,
+   "end": 1.12,
+   "text": "Pô, aí eu esperava",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 0.36,
+     "end": 0.6
+    },
+    {
+     "word": "aí",
+     "start": 0.64,
+     "end": 0.76
+    },
+    {
+     "word": "eu",
+     "start": 0.76,
+     "end": 0.84
+    },
+    {
+     "word": "esperava",
+     "start": 0.84,
+     "end": 1.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.16,
+   "end": 1.87,
+   "text": "uma trilha, ver",
+   "words": [
+    {
+     "word": "uma",
+     "start": 1.16,
+     "end": 1.32
+    },
+    {
+     "word": "trilha,",
+     "start": 1.32,
+     "end": 1.76
+    },
+    {
+     "word": "ver",
+     "start": 1.82,
+     "end": 1.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.9,
+   "end": 2.75,
+   "text": "um urso",
+   "words": [
+    {
+     "word": "um",
+     "start": 1.9,
+     "end": 2.04
+    },
+    {
+     "word": "urso",
+     "start": 2.04,
+     "end": 2.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.44,
+   "end": 4.46,
+   "text": "ver o Brabox lutando",
+   "words": [
+    {
+     "word": "ver",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "word": "o",
+     "start": 3.52,
+     "end": 3.72
+    },
+    {
+     "word": "Brabox",
+     "start": 3.72,
+     "end": 4.08
+    },
+    {
+     "word": "lutando",
+     "start": 4.08,
+     "end": 4.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.5,
+   "end": 5.15,
+   "text": "com o urso, tá",
+   "words": [
+    {
+     "word": "com",
+     "start": 4.5,
+     "end": 4.64
+    },
+    {
+     "word": "o",
+     "start": 4.64,
+     "end": 4.78
+    },
+    {
+     "word": "urso,",
+     "start": 4.78,
+     "end": 5.04
+    },
+    {
+     "word": "tá",
+     "start": 5.1,
+     "end": 5.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.18,
+   "end": 5.78,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 5.18,
+     "end": 5.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.85,
+   "end": 21.33,
+   "text": "Mano, eu acho",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 20.85,
+     "end": 21.13
+    },
+    {
+     "word": "eu",
+     "start": 21.19,
+     "end": 21.24
+    },
+    {
+     "word": "acho",
+     "start": 21.24,
+     "end": 21.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.37,
+   "end": 22.54,
+   "text": "que é só isso aqui mesmo",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.37,
+     "end": 21.47
+    },
+    {
+     "word": "é",
+     "start": 21.47,
+     "end": 21.55
+    },
+    {
+     "word": "só",
+     "start": 21.55,
+     "end": 21.69
+    },
+    {
+     "word": "isso",
+     "start": 21.69,
+     "end": 21.83
+    },
+    {
+     "word": "aqui",
+     "start": 21.83,
+     "end": 21.99
+    },
+    {
+     "word": "mesmo",
+     "start": 21.99,
+     "end": 22.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.22,
+   "end": 23.82,
+   "text": "será?",
+   "words": [
+    {
+     "word": "será?",
+     "start": 23.22,
+     "end": 23.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.08,
+   "end": 25.82,
+   "text": "Não é possível que o cara vai",
+   "words": [
+    {
+     "word": "Não",
+     "start": 25.08,
+     "end": 25.3
+    },
+    {
+     "word": "é",
+     "start": 25.3,
+     "end": 25.36
+    },
+    {
+     "word": "possível",
+     "start": 25.36,
+     "end": 25.52
+    },
+    {
+     "word": "que",
+     "start": 25.52,
+     "end": 25.64
+    },
+    {
+     "word": "o",
+     "start": 25.64,
+     "end": 25.69
+    },
+    {
+     "word": "cara",
+     "start": 25.69,
+     "end": 25.74
+    },
+    {
+     "word": "vai",
+     "start": 25.74,
+     "end": 25.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.86,
+   "end": 26.9,
+   "text": "rodar 30 minutos",
+   "words": [
+    {
+     "word": "rodar",
+     "start": 25.86,
+     "end": 26.2
+    },
+    {
+     "word": "30",
+     "start": 26.2,
+     "end": 26.62
+    },
+    {
+     "word": "minutos",
+     "start": 26.62,
+     "end": 26.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.94,
+   "end": 27.79,
+   "text": "aqui com a gente",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 26.94,
+     "end": 27.12
+    },
+    {
+     "word": "com",
+     "start": 27.12,
+     "end": 27.28
+    },
+    {
+     "word": "a",
+     "start": 27.28,
+     "end": 27.36
+    },
+    {
+     "word": "gente",
+     "start": 27.36,
+     "end": 27.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.91,
+   "end": 36.75,
+   "text": "na moral, acampar",
+   "words": [
+    {
+     "word": "na",
+     "start": 35.91,
+     "end": 36.01
+    },
+    {
+     "word": "moral,",
+     "start": 36.01,
+     "end": 36.19
+    },
+    {
+     "word": "acampar",
+     "start": 36.33,
+     "end": 36.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.79,
+   "end": 37.25,
+   "text": "aqui à noite deve",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 36.79,
+     "end": 36.89
+    },
+    {
+     "word": "à",
+     "start": 36.89,
+     "end": 36.97
+    },
+    {
+     "word": "noite",
+     "start": 36.97,
+     "end": 37.13
+    },
+    {
+     "word": "deve",
+     "start": 37.13,
+     "end": 37.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.29,
+   "end": 38.17,
+   "text": "ser maneiro, pô",
+   "words": [
+    {
+     "word": "ser",
+     "start": 37.29,
+     "end": 37.45
+    },
+    {
+     "word": "maneiro,",
+     "start": 37.45,
+     "end": 37.85
+    },
+    {
+     "word": "pô",
+     "start": 37.91,
+     "end": 38.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.21,
+   "end": 39.01,
+   "text": "Mas, pô, é, lugar",
+   "words": [
+    {
+     "word": "Mas,",
+     "start": 38.21,
+     "end": 38.55
+    },
+    {
+     "word": "pô,",
+     "start": 38.67,
+     "end": 38.73
+    },
+    {
+     "word": "é,",
+     "start": 38.81,
+     "end": 38.86
+    },
+    {
+     "word": "lugar",
+     "start": 38.91,
+     "end": 39.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.05,
+   "end": 40.72,
+   "text": "bonito demais, velho",
+   "words": [
+    {
+     "word": "bonito",
+     "start": 39.05,
+     "end": 39.53
+    },
+    {
+     "word": "demais,",
+     "start": 39.53,
+     "end": 39.95
+    },
+    {
+     "word": "velho",
+     "start": 40.03,
+     "end": 40.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.84,
+   "end": 41.72,
+   "text": "O Japão é lindo",
+   "words": [
+    {
+     "word": "O",
+     "start": 40.84,
+     "end": 41.0
+    },
+    {
+     "word": "Japão",
+     "start": 41.0,
+     "end": 41.28
+    },
+    {
+     "word": "é",
+     "start": 41.28,
+     "end": 41.4
+    },
+    {
+     "word": "lindo",
+     "start": 41.4,
+     "end": 41.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.76,
+   "end": 43.29,
+   "text": "mano, o Japão é lindo Não",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 41.76,
+     "end": 41.82
+    },
+    {
+     "word": "o",
+     "start": 41.92,
+     "end": 42.0
+    },
+    {
+     "word": "Japão",
+     "start": 42.0,
+     "end": 42.24
+    },
+    {
+     "word": "é",
+     "start": 42.24,
+     "end": 42.3
+    },
+    {
+     "word": "lindo",
+     "start": 42.3,
+     "end": 42.58
+    },
+    {
+     "word": "Não",
+     "start": 42.58,
+     "end": 43.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.15,
+   "end": 51.7,
+   "text": "tamo indo pra outro lugar, ó Não",
+   "words": [
+    {
+     "word": "tamo",
+     "start": 50.15,
+     "end": 50.25
+    },
+    {
+     "word": "indo",
+     "start": 50.25,
+     "end": 50.33
+    },
+    {
+     "word": "pra",
+     "start": 50.33,
+     "end": 50.43
+    },
+    {
+     "word": "outro",
+     "start": 50.43,
+     "end": 50.57
+    },
+    {
+     "word": "lugar,",
+     "start": 50.57,
+     "end": 50.85
+    },
+    {
+     "word": "ó",
+     "start": 50.89,
+     "end": 51.07
+    },
+    {
+     "word": "Não",
+     "start": 51.07,
+     "end": 51.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.01,
+   "end": 53.41,
+   "text": "não é a mesma coisa não, é lugares",
+   "words": [
+    {
+     "word": "não",
+     "start": 52.01,
+     "end": 52.09
+    },
+    {
+     "word": "é",
+     "start": 52.09,
+     "end": 52.14
+    },
+    {
+     "word": "a",
+     "start": 52.14,
+     "end": 52.19
+    },
+    {
+     "word": "mesma",
+     "start": 52.19,
+     "end": 52.29
+    },
+    {
+     "word": "coisa",
+     "start": 52.29,
+     "end": 52.61
+    },
+    {
+     "word": "não,",
+     "start": 52.61,
+     "end": 52.83
+    },
+    {
+     "word": "é",
+     "start": 53.01,
+     "end": 53.11
+    },
+    {
+     "word": "lugares",
+     "start": 53.11,
+     "end": 53.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.45,
+   "end": 54.48,
+   "text": "diferentes, ó",
+   "words": [
+    {
+     "word": "diferentes,",
+     "start": 53.45,
+     "end": 53.89
+    },
+    {
+     "word": "ó",
+     "start": 54.13,
+     "end": 54.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.17,
+   "end": 57.06,
+   "text": "Olha",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 56.17,
+     "end": 57.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.36,
+   "end": 59.11,
+   "text": "aí, né, não Tamo",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 57.36,
+     "end": 57.74
+    },
+    {
+     "word": "né,",
+     "start": 58.02,
+     "end": 58.12
+    },
+    {
+     "word": "não",
+     "start": 58.22,
+     "end": 58.38
+    },
+    {
+     "word": "Tamo",
+     "start": 58.38,
+     "end": 59.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.49,
+   "end": 65.19,
+   "text": "indo pra um lugar diferente, pô, legal",
+   "words": [
+    {
+     "word": "indo",
+     "start": 63.49,
+     "end": 63.59
+    },
+    {
+     "word": "pra",
+     "start": 63.59,
+     "end": 63.71
+    },
+    {
+     "word": "um",
+     "start": 63.71,
+     "end": 63.79
+    },
+    {
+     "word": "lugar",
+     "start": 63.79,
+     "end": 63.89
+    },
+    {
+     "word": "diferente,",
+     "start": 63.89,
+     "end": 64.33
+    },
+    {
+     "word": "pô,",
+     "start": 64.51,
+     "end": 64.73
+    },
+    {
+     "word": "legal",
+     "start": 64.81,
+     "end": 65.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.23,
+   "end": 65.83,
+   "text": "demais",
+   "words": [
+    {
+     "word": "demais",
+     "start": 65.23,
+     "end": 65.83
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
