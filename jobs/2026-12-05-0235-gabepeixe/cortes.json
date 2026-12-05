@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Yuri, estagiário, Monte Fuji, quadriciclo, trilha, GTA, Red Bull, tutorial, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:05:33", "fim": "0:06:39", "titulo": "EU ESPERAVA VER UM URSO"},
+  {"id": "02", "inicio": "0:08:07", "fim": "0:09:21", "titulo": "NOTA DO PASSEIO: 4 DE 10"},
+  {"id": "03", "inicio": "0:13:12", "fim": "0:14:25", "titulo": "MAIS TEMPO DE TUTORIAL QUE DIRIGINDO"},
+  {"id": "04", "inicio": "0:15:22", "fim": "0:16:25", "titulo": "ESSE PASSEIO TEM MAIS FINAIS QUE GTA"},
+  {"id": "05", "inicio": "0:18:43", "fim": "0:19:32", "titulo": "OLHA ESSA VISTA DO MONTE FUJI"}
+ ]
+}
