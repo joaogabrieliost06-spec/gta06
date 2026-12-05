@@ -1,0 +1,929 @@
+{
+ "segments": [
+  {
+   "start": 0.46,
+   "end": 1.04,
+   "text": "O Alan quer jogar",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.46,
+     "end": 0.66
+    },
+    {
+     "word": "Alan",
+     "start": 0.66,
+     "end": 0.76
+    },
+    {
+     "word": "quer",
+     "start": 0.76,
+     "end": 0.86
+    },
+    {
+     "word": "jogar",
+     "start": 0.86,
+     "end": 1.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.08,
+   "end": 2.02,
+   "text": "mano, eu indo embora, eu vou pedir",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 1.08,
+     "end": 1.1
+    },
+    {
+     "word": "eu",
+     "start": 1.18,
+     "end": 1.24
+    },
+    {
+     "word": "indo",
+     "start": 1.24,
+     "end": 1.32
+    },
+    {
+     "word": "embora,",
+     "start": 1.32,
+     "end": 1.52
+    },
+    {
+     "word": "eu",
+     "start": 1.7,
+     "end": 1.78
+    },
+    {
+     "word": "vou",
+     "start": 1.78,
+     "end": 1.9
+    },
+    {
+     "word": "pedir",
+     "start": 1.9,
+     "end": 2.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.06,
+   "end": 3.08,
+   "text": "refund já, vambora",
+   "words": [
+    {
+     "word": "refund",
+     "start": 2.06,
+     "end": 2.34
+    },
+    {
+     "word": "já,",
+     "start": 2.34,
+     "end": 2.58
+    },
+    {
+     "word": "vambora",
+     "start": 2.78,
+     "end": 3.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.12,
+   "end": 4.06,
+   "text": "Comprei, comprei",
+   "words": [
+    {
+     "word": "Comprei,",
+     "start": 3.12,
+     "end": 3.7
+    },
+    {
+     "word": "comprei",
+     "start": 3.78,
+     "end": 4.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.1,
+   "end": 4.7,
+   "text": "comprei",
+   "words": [
+    {
+     "word": "comprei",
+     "start": 4.1,
+     "end": 4.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.36,
+   "end": 5.96,
+   "text": "Cara, que eu tenho",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 5.36,
+     "end": 5.68
+    },
+    {
+     "word": "que",
+     "start": 5.78,
+     "end": 5.86
+    },
+    {
+     "word": "eu",
+     "start": 5.86,
+     "end": 5.91
+    },
+    {
+     "word": "tenho",
+     "start": 5.91,
+     "end": 5.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.98,
+   "end": 6.58,
+   "text": "um ranço desse jogo",
+   "words": [
+    {
+     "word": "um",
+     "start": 5.98,
+     "end": 6.08
+    },
+    {
+     "word": "ranço",
+     "start": 6.08,
+     "end": 6.26
+    },
+    {
+     "word": "desse",
+     "start": 6.26,
+     "end": 6.46
+    },
+    {
+     "word": "jogo",
+     "start": 6.46,
+     "end": 6.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.62,
+   "end": 8.1,
+   "text": "porque a porra do Dev ficava no meu chat",
+   "words": [
+    {
+     "word": "porque",
+     "start": 6.62,
+     "end": 6.9
+    },
+    {
+     "word": "a",
+     "start": 6.9,
+     "end": 7.0
+    },
+    {
+     "word": "porra",
+     "start": 7.0,
+     "end": 7.16
+    },
+    {
+     "word": "do",
+     "start": 7.16,
+     "end": 7.22
+    },
+    {
+     "word": "Dev",
+     "start": 7.22,
+     "end": 7.4
+    },
+    {
+     "word": "ficava",
+     "start": 7.4,
+     "end": 7.74
+    },
+    {
+     "word": "no",
+     "start": 7.74,
+     "end": 7.84
+    },
+    {
+     "word": "meu",
+     "start": 7.84,
+     "end": 7.94
+    },
+    {
+     "word": "chat",
+     "start": 7.94,
+     "end": 8.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.14,
+   "end": 9.02,
+   "text": "o dia inteiro pedindo pra eu jogar",
+   "words": [
+    {
+     "word": "o",
+     "start": 8.14,
+     "end": 8.28
+    },
+    {
+     "word": "dia",
+     "start": 8.28,
+     "end": 8.38
+    },
+    {
+     "word": "inteiro",
+     "start": 8.38,
+     "end": 8.6
+    },
+    {
+     "word": "pedindo",
+     "start": 8.6,
+     "end": 8.8
+    },
+    {
+     "word": "pra",
+     "start": 8.8,
+     "end": 8.88
+    },
+    {
+     "word": "eu",
+     "start": 8.88,
+     "end": 8.94
+    },
+    {
+     "word": "jogar",
+     "start": 8.94,
+     "end": 9.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.06,
+   "end": 10.55,
+   "text": "essa merda, mano Ele",
+   "words": [
+    {
+     "word": "essa",
+     "start": 9.06,
+     "end": 9.22
+    },
+    {
+     "word": "merda,",
+     "start": 9.22,
+     "end": 9.56
+    },
+    {
+     "word": "mano",
+     "start": 9.62,
+     "end": 9.8
+    },
+    {
+     "word": "Ele",
+     "start": 9.8,
+     "end": 10.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.67,
+   "end": 11.39,
+   "text": "tomou banho, ele",
+   "words": [
+    {
+     "word": "tomou",
+     "start": 10.67,
+     "end": 10.93
+    },
+    {
+     "word": "banho,",
+     "start": 10.93,
+     "end": 11.19
+    },
+    {
+     "word": "ele",
+     "start": 11.23,
+     "end": 11.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.43,
+   "end": 11.96,
+   "text": "tomou banho no",
+   "words": [
+    {
+     "word": "tomou",
+     "start": 11.43,
+     "end": 11.73
+    },
+    {
+     "word": "banho",
+     "start": 11.73,
+     "end": 11.91
+    },
+    {
+     "word": "no",
+     "start": 11.91,
+     "end": 11.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.95,
+   "end": 12.63,
+   "text": "meu chat, esse Dev",
+   "words": [
+    {
+     "word": "meu",
+     "start": 11.95,
+     "end": 12.11
+    },
+    {
+     "word": "chat,",
+     "start": 12.11,
+     "end": 12.31
+    },
+    {
+     "word": "esse",
+     "start": 12.41,
+     "end": 12.51
+    },
+    {
+     "word": "Dev",
+     "start": 12.51,
+     "end": 12.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.67,
+   "end": 13.31,
+   "text": "é muito chato desse",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.67,
+     "end": 12.75
+    },
+    {
+     "word": "muito",
+     "start": 12.75,
+     "end": 12.85
+    },
+    {
+     "word": "chato",
+     "start": 12.85,
+     "end": 13.17
+    },
+    {
+     "word": "desse",
+     "start": 13.17,
+     "end": 13.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.35,
+   "end": 14.5,
+   "text": "jogo, mano Sério?",
+   "words": [
+    {
+     "word": "jogo,",
+     "start": 13.35,
+     "end": 13.57
+    },
+    {
+     "word": "mano",
+     "start": 13.65,
+     "end": 13.75
+    },
+    {
+     "word": "Sério?",
+     "start": 13.75,
+     "end": 14.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.57,
+   "end": 15.73,
+   "text": "Sério, insuportável",
+   "words": [
+    {
+     "word": "Sério,",
+     "start": 14.57,
+     "end": 14.89
+    },
+    {
+     "word": "insuportável",
+     "start": 15.01,
+     "end": 15.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.77,
+   "end": 16.79,
+   "text": "eu ficava o dia inteiro, ele",
+   "words": [
+    {
+     "word": "eu",
+     "start": 15.77,
+     "end": 15.87
+    },
+    {
+     "word": "ficava",
+     "start": 15.87,
+     "end": 15.97
+    },
+    {
+     "word": "o",
+     "start": 15.97,
+     "end": 16.07
+    },
+    {
+     "word": "dia",
+     "start": 16.07,
+     "end": 16.25
+    },
+    {
+     "word": "inteiro,",
+     "start": 16.25,
+     "end": 16.41
+    },
+    {
+     "word": "ele",
+     "start": 16.53,
+     "end": 16.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.83,
+   "end": 17.91,
+   "text": "ficava mandando 50",
+   "words": [
+    {
+     "word": "ficava",
+     "start": 16.83,
+     "end": 17.37
+    },
+    {
+     "word": "mandando",
+     "start": 17.37,
+     "end": 17.65
+    },
+    {
+     "word": "50",
+     "start": 17.65,
+     "end": 17.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.95,
+   "end": 18.71,
+   "text": "subs de presente",
+   "words": [
+    {
+     "word": "subs",
+     "start": 17.95,
+     "end": 18.27
+    },
+    {
+     "word": "de",
+     "start": 18.27,
+     "end": 18.43
+    },
+    {
+     "word": "presente",
+     "start": 18.43,
+     "end": 18.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.75,
+   "end": 19.43,
+   "text": "toda hora, lá",
+   "words": [
+    {
+     "word": "toda",
+     "start": 18.75,
+     "end": 19.01
+    },
+    {
+     "word": "hora,",
+     "start": 19.01,
+     "end": 19.29
+    },
+    {
+     "word": "lá",
+     "start": 19.37,
+     "end": 19.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.47,
+   "end": 20.45,
+   "text": "da Rússia, velho",
+   "words": [
+    {
+     "word": "da",
+     "start": 19.47,
+     "end": 19.71
+    },
+    {
+     "word": "Rússia,",
+     "start": 19.71,
+     "end": 20.03
+    },
+    {
+     "word": "velho",
+     "start": 20.07,
+     "end": 20.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.49,
+   "end": 21.57,
+   "text": "É, mano, ele ficava",
+   "words": [
+    {
+     "word": "É,",
+     "start": 20.49,
+     "end": 20.71
+    },
+    {
+     "word": "mano,",
+     "start": 21.05,
+     "end": 21.13
+    },
+    {
+     "word": "ele",
+     "start": 21.23,
+     "end": 21.31
+    },
+    {
+     "word": "ficava",
+     "start": 21.31,
+     "end": 21.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.61,
+   "end": 22.61,
+   "text": "toda hora mandando",
+   "words": [
+    {
+     "word": "toda",
+     "start": 21.61,
+     "end": 21.99
+    },
+    {
+     "word": "hora",
+     "start": 21.99,
+     "end": 22.31
+    },
+    {
+     "word": "mandando",
+     "start": 22.31,
+     "end": 22.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.65,
+   "end": 23.69,
+   "text": "50 subs de presente",
+   "words": [
+    {
+     "word": "50",
+     "start": 22.65,
+     "end": 22.97
+    },
+    {
+     "word": "subs",
+     "start": 22.97,
+     "end": 23.35
+    },
+    {
+     "word": "de",
+     "start": 23.35,
+     "end": 23.47
+    },
+    {
+     "word": "presente",
+     "start": 23.47,
+     "end": 23.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.73,
+   "end": 24.29,
+   "text": "me dando dinheiro",
+   "words": [
+    {
+     "word": "me",
+     "start": 23.73,
+     "end": 23.87
+    },
+    {
+     "word": "dando",
+     "start": 23.87,
+     "end": 24.01
+    },
+    {
+     "word": "dinheiro",
+     "start": 24.01,
+     "end": 24.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.33,
+   "end": 25.43,
+   "text": "mano Joga meu jogo",
+   "words": [
+    {
+     "word": "mano",
+     "start": 24.33,
+     "end": 24.35
+    },
+    {
+     "word": "Joga",
+     "start": 24.35,
+     "end": 24.95
+    },
+    {
+     "word": "meu",
+     "start": 24.95,
+     "end": 25.11
+    },
+    {
+     "word": "jogo",
+     "start": 25.11,
+     "end": 25.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.47,
+   "end": 26.37,
+   "text": "joga meu jogo aí",
+   "words": [
+    {
+     "word": "joga",
+     "start": 25.47,
+     "end": 25.83
+    },
+    {
+     "word": "meu",
+     "start": 25.83,
+     "end": 25.91
+    },
+    {
+     "word": "jogo",
+     "start": 25.91,
+     "end": 26.09
+    },
+    {
+     "word": "aí",
+     "start": 26.09,
+     "end": 26.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.41,
+   "end": 26.89,
+   "text": "pelo amor de Deus",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 26.41,
+     "end": 26.49
+    },
+    {
+     "word": "amor",
+     "start": 26.49,
+     "end": 26.63
+    },
+    {
+     "word": "de",
+     "start": 26.63,
+     "end": 26.73
+    },
+    {
+     "word": "Deus",
+     "start": 26.73,
+     "end": 26.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.93,
+   "end": 28.0,
+   "text": "você é muito chato",
+   "words": [
+    {
+     "word": "você",
+     "start": 26.93,
+     "end": 27.05
+    },
+    {
+     "word": "é",
+     "start": 27.05,
+     "end": 27.17
+    },
+    {
+     "word": "muito",
+     "start": 27.17,
+     "end": 27.59
+    },
+    {
+     "word": "chato",
+     "start": 27.59,
+     "end": 28.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.49,
+   "end": 29.36,
+   "text": "Hey, Dimitri, I want",
+   "words": [
+    {
+     "word": "Hey,",
+     "start": 28.49,
+     "end": 28.75
+    },
+    {
+     "word": "Dimitri,",
+     "start": 28.77,
+     "end": 29.15
+    },
+    {
+     "word": "I",
+     "start": 29.15,
+     "end": 29.31
+    },
+    {
+     "word": "want",
+     "start": 29.31,
+     "end": 29.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.39,
+   "end": 30.06,
+   "text": "some gear",
+   "words": [
+    {
+     "word": "some",
+     "start": 29.39,
+     "end": 29.69
+    },
+    {
+     "word": "gear",
+     "start": 29.69,
+     "end": 30.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.73,
+   "end": 34.27,
+   "text": "I can give me",
+   "words": [
+    {
+     "word": "I",
+     "start": 31.73,
+     "end": 32.25
+    },
+    {
+     "word": "can",
+     "start": 32.25,
+     "end": 32.43
+    },
+    {
+     "word": "give",
+     "start": 32.43,
+     "end": 34.05
+    },
+    {
+     "word": "me",
+     "start": 34.05,
+     "end": 34.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.31,
+   "end": 35.32,
+   "text": "some gear",
+   "words": [
+    {
+     "word": "some",
+     "start": 34.31,
+     "end": 34.55
+    },
+    {
+     "word": "gear",
+     "start": 34.55,
+     "end": 35.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.85,
+   "end": 36.93,
+   "text": "Cê é louco",
+   "words": [
+    {
+     "word": "Cê",
+     "start": 35.85,
+     "end": 36.29
+    },
+    {
+     "word": "é",
+     "start": 36.29,
+     "end": 36.39
+    },
+    {
+     "word": "louco",
+     "start": 36.39,
+     "end": 36.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.97,
+   "end": 37.72,
+   "text": "mano. Não",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 36.97,
+     "end": 37.13
+    },
+    {
+     "word": "Não",
+     "start": 37.37,
+     "end": 37.72
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
