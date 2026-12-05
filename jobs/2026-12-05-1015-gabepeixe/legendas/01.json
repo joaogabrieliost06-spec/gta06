@@ -1,0 +1,1664 @@
+{
+ "segments": [
+  {
+   "start": 0.65,
+   "end": 1.29,
+   "text": "Mal vai dar tempo",
+   "words": [
+    {
+     "word": "Mal",
+     "start": 0.65,
+     "end": 0.89
+    },
+    {
+     "word": "vai",
+     "start": 0.89,
+     "end": 1.03
+    },
+    {
+     "word": "dar",
+     "start": 1.03,
+     "end": 1.13
+    },
+    {
+     "word": "tempo",
+     "start": 1.13,
+     "end": 1.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.33,
+   "end": 1.87,
+   "text": "de acostumar esse",
+   "words": [
+    {
+     "word": "de",
+     "start": 1.33,
+     "end": 1.41
+    },
+    {
+     "word": "acostumar",
+     "start": 1.41,
+     "end": 1.79
+    },
+    {
+     "word": "esse",
+     "start": 1.79,
+     "end": 1.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.91,
+   "end": 2.55,
+   "text": "fuso horário aqui",
+   "words": [
+    {
+     "word": "fuso",
+     "start": 1.91,
+     "end": 2.15
+    },
+    {
+     "word": "horário",
+     "start": 2.15,
+     "end": 2.39
+    },
+    {
+     "word": "aqui",
+     "start": 2.39,
+     "end": 2.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.59,
+   "end": 3.05,
+   "text": "é mais uns dois",
+   "words": [
+    {
+     "word": "é",
+     "start": 2.59,
+     "end": 2.61
+    },
+    {
+     "word": "mais",
+     "start": 2.61,
+     "end": 2.71
+    },
+    {
+     "word": "uns",
+     "start": 2.71,
+     "end": 2.87
+    },
+    {
+     "word": "dois",
+     "start": 2.87,
+     "end": 3.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.09,
+   "end": 5.25,
+   "text": "dias, dois, um, dois",
+   "words": [
+    {
+     "word": "dias,",
+     "start": 3.09,
+     "end": 3.45
+    },
+    {
+     "word": "dois,",
+     "start": 3.85,
+     "end": 4.11
+    },
+    {
+     "word": "um,",
+     "start": 4.31,
+     "end": 4.69
+    },
+    {
+     "word": "dois",
+     "start": 5.07,
+     "end": 5.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.29,
+   "end": 6.36,
+   "text": "dias aí, por exemplo",
+   "words": [
+    {
+     "word": "dias",
+     "start": 5.29,
+     "end": 5.55
+    },
+    {
+     "word": "aí,",
+     "start": 5.55,
+     "end": 5.75
+    },
+    {
+     "word": "por",
+     "start": 5.85,
+     "end": 5.93
+    },
+    {
+     "word": "exemplo",
+     "start": 5.93,
+     "end": 6.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.03,
+   "end": 7.55,
+   "text": "eu já levantei",
+   "words": [
+    {
+     "word": "eu",
+     "start": 7.03,
+     "end": 7.13
+    },
+    {
+     "word": "já",
+     "start": 7.13,
+     "end": 7.21
+    },
+    {
+     "word": "levantei",
+     "start": 7.21,
+     "end": 7.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.59,
+   "end": 8.25,
+   "text": "melhor do que ontem",
+   "words": [
+    {
+     "word": "melhor",
+     "start": 7.59,
+     "end": 7.75
+    },
+    {
+     "word": "do",
+     "start": 7.75,
+     "end": 7.89
+    },
+    {
+     "word": "que",
+     "start": 7.89,
+     "end": 7.95
+    },
+    {
+     "word": "ontem",
+     "start": 7.95,
+     "end": 8.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.29,
+   "end": 9.53,
+   "text": "amanhã eu devo me levantar melhor",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 8.29,
+     "end": 8.45
+    },
+    {
+     "word": "eu",
+     "start": 8.45,
+     "end": 8.53
+    },
+    {
+     "word": "devo",
+     "start": 8.53,
+     "end": 8.61
+    },
+    {
+     "word": "me",
+     "start": 8.61,
+     "end": 8.75
+    },
+    {
+     "word": "levantar",
+     "start": 8.75,
+     "end": 9.41
+    },
+    {
+     "word": "melhor",
+     "start": 9.41,
+     "end": 9.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.57,
+   "end": 10.49,
+   "text": "do que hoje, tal",
+   "words": [
+    {
+     "word": "do",
+     "start": 9.57,
+     "end": 9.73
+    },
+    {
+     "word": "que",
+     "start": 9.73,
+     "end": 9.79
+    },
+    {
+     "word": "hoje,",
+     "start": 9.79,
+     "end": 10.05
+    },
+    {
+     "word": "tal",
+     "start": 10.21,
+     "end": 10.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.53,
+   "end": 11.05,
+   "text": "aí depois da manhã",
+   "words": [
+    {
+     "word": "aí",
+     "start": 10.53,
+     "end": 10.59
+    },
+    {
+     "word": "depois",
+     "start": 10.59,
+     "end": 10.81
+    },
+    {
+     "word": "da",
+     "start": 10.81,
+     "end": 10.95
+    },
+    {
+     "word": "manhã",
+     "start": 10.95,
+     "end": 11.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.09,
+   "end": 11.73,
+   "text": "já deve estar legal",
+   "words": [
+    {
+     "word": "já",
+     "start": 11.09,
+     "end": 11.19
+    },
+    {
+     "word": "deve",
+     "start": 11.19,
+     "end": 11.31
+    },
+    {
+     "word": "estar",
+     "start": 11.31,
+     "end": 11.43
+    },
+    {
+     "word": "legal",
+     "start": 11.43,
+     "end": 11.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.77,
+   "end": 13.51,
+   "text": "Aí vai mais três",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 11.77,
+     "end": 12.39
+    },
+    {
+     "word": "vai",
+     "start": 12.57,
+     "end": 12.75
+    },
+    {
+     "word": "mais",
+     "start": 12.75,
+     "end": 13.21
+    },
+    {
+     "word": "três",
+     "start": 13.21,
+     "end": 13.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.55,
+   "end": 14.07,
+   "text": "quatro, cinco dias",
+   "words": [
+    {
+     "word": "quatro,",
+     "start": 13.55,
+     "end": 13.69
+    },
+    {
+     "word": "cinco",
+     "start": 13.77,
+     "end": 13.93
+    },
+    {
+     "word": "dias",
+     "start": 13.93,
+     "end": 14.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.11,
+   "end": 14.85,
+   "text": "de live, depois já",
+   "words": [
+    {
+     "word": "de",
+     "start": 14.11,
+     "end": 14.25
+    },
+    {
+     "word": "live,",
+     "start": 14.25,
+     "end": 14.45
+    },
+    {
+     "word": "depois",
+     "start": 14.53,
+     "end": 14.75
+    },
+    {
+     "word": "já",
+     "start": 14.75,
+     "end": 14.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.89,
+   "end": 16.25,
+   "text": "tem que voltar pro Brasil, já caga",
+   "words": [
+    {
+     "word": "tem",
+     "start": 14.89,
+     "end": 15.01
+    },
+    {
+     "word": "que",
+     "start": 15.01,
+     "end": 15.09
+    },
+    {
+     "word": "voltar",
+     "start": 15.09,
+     "end": 15.37
+    },
+    {
+     "word": "pro",
+     "start": 15.37,
+     "end": 15.53
+    },
+    {
+     "word": "Brasil,",
+     "start": 15.53,
+     "end": 15.75
+    },
+    {
+     "word": "já",
+     "start": 15.83,
+     "end": 15.97
+    },
+    {
+     "word": "caga",
+     "start": 15.97,
+     "end": 16.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.29,
+   "end": 17.24,
+   "text": "tudo de novo",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 16.29,
+     "end": 16.59
+    },
+    {
+     "word": "de",
+     "start": 16.59,
+     "end": 16.73
+    },
+    {
+     "word": "novo",
+     "start": 16.73,
+     "end": 17.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.91,
+   "end": 19.35,
+   "text": "Pô, é impossível",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 17.91,
+     "end": 18.47
+    },
+    {
+     "word": "é",
+     "start": 18.55,
+     "end": 18.69
+    },
+    {
+     "word": "impossível",
+     "start": 18.69,
+     "end": 19.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.39,
+   "end": 20.28,
+   "text": "velho Eu",
+   "words": [
+    {
+     "word": "velho",
+     "start": 19.39,
+     "end": 19.67
+    },
+    {
+     "word": "Eu",
+     "start": 19.67,
+     "end": 20.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.07,
+   "end": 22.01,
+   "text": "vou tentar adaptar",
+   "words": [
+    {
+     "word": "vou",
+     "start": 21.07,
+     "end": 21.19
+    },
+    {
+     "word": "tentar",
+     "start": 21.19,
+     "end": 21.41
+    },
+    {
+     "word": "adaptar",
+     "start": 21.41,
+     "end": 22.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.05,
+   "end": 23.05,
+   "text": "ajeitar meu jet lag",
+   "words": [
+    {
+     "word": "ajeitar",
+     "start": 22.05,
+     "end": 22.49
+    },
+    {
+     "word": "meu",
+     "start": 22.49,
+     "end": 22.65
+    },
+    {
+     "word": "jet",
+     "start": 22.65,
+     "end": 22.85
+    },
+    {
+     "word": "lag",
+     "start": 22.85,
+     "end": 23.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.09,
+   "end": 23.81,
+   "text": "já nesse próximo",
+   "words": [
+    {
+     "word": "já",
+     "start": 23.09,
+     "end": 23.25
+    },
+    {
+     "word": "nesse",
+     "start": 23.25,
+     "end": 23.45
+    },
+    {
+     "word": "próximo",
+     "start": 23.45,
+     "end": 23.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.85,
+   "end": 25.08,
+   "text": "voo, mano Quando",
+   "words": [
+    {
+     "word": "voo,",
+     "start": 23.85,
+     "end": 24.21
+    },
+    {
+     "word": "mano",
+     "start": 24.21,
+     "end": 24.33
+    },
+    {
+     "word": "Quando",
+     "start": 24.33,
+     "end": 25.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.85,
+   "end": 26.94,
+   "text": "for o voo de volta",
+   "words": [
+    {
+     "word": "for",
+     "start": 25.85,
+     "end": 26.01
+    },
+    {
+     "word": "o",
+     "start": 26.01,
+     "end": 26.13
+    },
+    {
+     "word": "voo",
+     "start": 26.13,
+     "end": 26.23
+    },
+    {
+     "word": "de",
+     "start": 26.23,
+     "end": 26.35
+    },
+    {
+     "word": "volta",
+     "start": 26.35,
+     "end": 26.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.49,
+   "end": 28.25,
+   "text": "vou ver quando que eu chego",
+   "words": [
+    {
+     "word": "vou",
+     "start": 27.49,
+     "end": 27.59
+    },
+    {
+     "word": "ver",
+     "start": 27.59,
+     "end": 27.73
+    },
+    {
+     "word": "quando",
+     "start": 27.73,
+     "end": 27.95
+    },
+    {
+     "word": "que",
+     "start": 27.95,
+     "end": 28.07
+    },
+    {
+     "word": "eu",
+     "start": 28.07,
+     "end": 28.12
+    },
+    {
+     "word": "chego",
+     "start": 28.12,
+     "end": 28.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.29,
+   "end": 28.81,
+   "text": "no Brasil, como",
+   "words": [
+    {
+     "word": "no",
+     "start": 28.29,
+     "end": 28.41
+    },
+    {
+     "word": "Brasil,",
+     "start": 28.41,
+     "end": 28.65
+    },
+    {
+     "word": "como",
+     "start": 28.75,
+     "end": 28.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.85,
+   "end": 29.49,
+   "text": "é que é pra eu já chegar",
+   "words": [
+    {
+     "word": "é",
+     "start": 28.85,
+     "end": 28.93
+    },
+    {
+     "word": "que",
+     "start": 28.93,
+     "end": 28.99
+    },
+    {
+     "word": "é",
+     "start": 28.99,
+     "end": 29.07
+    },
+    {
+     "word": "pra",
+     "start": 29.07,
+     "end": 29.19
+    },
+    {
+     "word": "eu",
+     "start": 29.19,
+     "end": 29.27
+    },
+    {
+     "word": "já",
+     "start": 29.27,
+     "end": 29.35
+    },
+    {
+     "word": "chegar",
+     "start": 29.35,
+     "end": 29.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.53,
+   "end": 30.46,
+   "text": "no Brasil já",
+   "words": [
+    {
+     "word": "no",
+     "start": 29.53,
+     "end": 29.67
+    },
+    {
+     "word": "Brasil",
+     "start": 29.67,
+     "end": 29.97
+    },
+    {
+     "word": "já",
+     "start": 29.97,
+     "end": 30.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.67,
+   "end": 31.93,
+   "text": "mano Pra dormir",
+   "words": [
+    {
+     "word": "mano",
+     "start": 30.67,
+     "end": 30.95
+    },
+    {
+     "word": "Pra",
+     "start": 30.95,
+     "end": 31.53
+    },
+    {
+     "word": "dormir",
+     "start": 31.71,
+     "end": 31.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.97,
+   "end": 32.71,
+   "text": "a noite, mano, vocês",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.97,
+     "end": 32.15
+    },
+    {
+     "word": "noite,",
+     "start": 32.15,
+     "end": 32.29
+    },
+    {
+     "word": "mano,",
+     "start": 32.41,
+     "end": 32.49
+    },
+    {
+     "word": "vocês",
+     "start": 32.63,
+     "end": 32.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.75,
+   "end": 33.37,
+   "text": "não estão entendendo, gente",
+   "words": [
+    {
+     "word": "não",
+     "start": 32.75,
+     "end": 32.89
+    },
+    {
+     "word": "estão",
+     "start": 32.89,
+     "end": 32.95
+    },
+    {
+     "word": "entendendo,",
+     "start": 32.95,
+     "end": 33.21
+    },
+    {
+     "word": "gente",
+     "start": 33.29,
+     "end": 33.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.41,
+   "end": 34.39,
+   "text": "acaba com o camarada",
+   "words": [
+    {
+     "word": "acaba",
+     "start": 33.41,
+     "end": 33.77
+    },
+    {
+     "word": "com",
+     "start": 33.77,
+     "end": 34.03
+    },
+    {
+     "word": "o",
+     "start": 34.03,
+     "end": 34.13
+    },
+    {
+     "word": "camarada",
+     "start": 34.13,
+     "end": 34.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.43,
+   "end": 35.56,
+   "text": "Você fica com sono",
+   "words": [
+    {
+     "word": "Você",
+     "start": 34.43,
+     "end": 34.57
+    },
+    {
+     "word": "fica",
+     "start": 34.57,
+     "end": 34.75
+    },
+    {
+     "word": "com",
+     "start": 34.75,
+     "end": 34.95
+    },
+    {
+     "word": "sono",
+     "start": 34.95,
+     "end": 35.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.25,
+   "end": 36.97,
+   "text": "sono, sono",
+   "words": [
+    {
+     "word": "sono,",
+     "start": 36.25,
+     "end": 36.75
+    },
+    {
+     "word": "sono",
+     "start": 36.87,
+     "end": 36.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.01,
+   "end": 37.52,
+   "text": "Por exemplo, eu",
+   "words": [
+    {
+     "word": "Por",
+     "start": 37.01,
+     "end": 37.17
+    },
+    {
+     "word": "exemplo,",
+     "start": 37.17,
+     "end": 37.35
+    },
+    {
+     "word": "eu",
+     "start": 37.47,
+     "end": 37.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.55,
+   "end": 38.15,
+   "text": "tô aqui, mano, são",
+   "words": [
+    {
+     "word": "tô",
+     "start": 37.55,
+     "end": 37.61
+    },
+    {
+     "word": "aqui,",
+     "start": 37.61,
+     "end": 37.85
+    },
+    {
+     "word": "mano,",
+     "start": 37.93,
+     "end": 38.05
+    },
+    {
+     "word": "são",
+     "start": 38.07,
+     "end": 38.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.19,
+   "end": 39.8,
+   "text": "7h18 da noite",
+   "words": [
+    {
+     "word": "7h18",
+     "start": 38.19,
+     "end": 38.97
+    },
+    {
+     "word": "da",
+     "start": 38.97,
+     "end": 39.19
+    },
+    {
+     "word": "noite",
+     "start": 39.19,
+     "end": 39.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.05,
+   "end": 41.23,
+   "text": "Moleque, nunca",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 40.05,
+     "end": 40.65
+    },
+    {
+     "word": "nunca",
+     "start": 40.97,
+     "end": 41.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.27,
+   "end": 42.35,
+   "text": "que eu dormiria 7h18",
+   "words": [
+    {
+     "word": "que",
+     "start": 41.27,
+     "end": 41.41
+    },
+    {
+     "word": "eu",
+     "start": 41.41,
+     "end": 41.47
+    },
+    {
+     "word": "dormiria",
+     "start": 41.47,
+     "end": 41.83
+    },
+    {
+     "word": "7h18",
+     "start": 41.83,
+     "end": 42.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.39,
+   "end": 43.03,
+   "text": "da noite no Brasil",
+   "words": [
+    {
+     "word": "da",
+     "start": 42.39,
+     "end": 42.53
+    },
+    {
+     "word": "noite",
+     "start": 42.53,
+     "end": 42.71
+    },
+    {
+     "word": "no",
+     "start": 42.71,
+     "end": 42.83
+    },
+    {
+     "word": "Brasil",
+     "start": 42.83,
+     "end": 43.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.07,
+   "end": 44.54,
+   "text": "da noite no Brasil, nunca. Sinto",
+   "words": [
+    {
+     "word": "da",
+     "start": 43.07,
+     "end": 43.19
+    },
+    {
+     "word": "noite",
+     "start": 43.19,
+     "end": 43.31
+    },
+    {
+     "word": "no",
+     "start": 43.31,
+     "end": 43.43
+    },
+    {
+     "word": "Brasil,",
+     "start": 43.43,
+     "end": 43.55
+    },
+    {
+     "word": "nunca.",
+     "start": 43.55,
+     "end": 43.91
+    },
+    {
+     "word": "Sinto",
+     "start": 43.91,
+     "end": 44.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.68,
+   "end": 47.28,
+   "text": "de",
+   "words": [
+    {
+     "word": "de",
+     "start": 46.68,
+     "end": 47.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.09,
+   "end": 51.67,
+   "text": "sono desgraçado",
+   "words": [
+    {
+     "word": "sono",
+     "start": 50.09,
+     "end": 50.33
+    },
+    {
+     "word": "desgraçado",
+     "start": 50.67,
+     "end": 51.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.71,
+   "end": 52.59,
+   "text": "Agora é porque eu",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 51.71,
+     "end": 52.25
+    },
+    {
+     "word": "é",
+     "start": 52.25,
+     "end": 52.47
+    },
+    {
+     "word": "porque",
+     "start": 52.47,
+     "end": 52.52
+    },
+    {
+     "word": "eu",
+     "start": 52.52,
+     "end": 52.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.63,
+   "end": 53.17,
+   "text": "tô dormindo, ontem",
+   "words": [
+    {
+     "word": "tô",
+     "start": 52.63,
+     "end": 52.69
+    },
+    {
+     "word": "dormindo,",
+     "start": 52.69,
+     "end": 53.05
+    },
+    {
+     "word": "ontem",
+     "start": 53.11,
+     "end": 53.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.21,
+   "end": 53.99,
+   "text": "eu dormi em 6h50",
+   "words": [
+    {
+     "word": "eu",
+     "start": 53.21,
+     "end": 53.33
+    },
+    {
+     "word": "dormi",
+     "start": 53.33,
+     "end": 53.53
+    },
+    {
+     "word": "em",
+     "start": 53.53,
+     "end": 53.59
+    },
+    {
+     "word": "6h50",
+     "start": 53.59,
+     "end": 53.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.03,
+   "end": 54.79,
+   "text": "Ontem eu apaguei",
+   "words": [
+    {
+     "word": "Ontem",
+     "start": 54.03,
+     "end": 54.27
+    },
+    {
+     "word": "eu",
+     "start": 54.27,
+     "end": 54.35
+    },
+    {
+     "word": "apaguei",
+     "start": 54.35,
+     "end": 54.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.83,
+   "end": 56.33,
+   "text": "mano Ontem eu fechei",
+   "words": [
+    {
+     "word": "mano",
+     "start": 54.83,
+     "end": 54.93
+    },
+    {
+     "word": "Ontem",
+     "start": 54.93,
+     "end": 55.57
+    },
+    {
+     "word": "eu",
+     "start": 55.57,
+     "end": 55.69
+    },
+    {
+     "word": "fechei",
+     "start": 55.69,
+     "end": 56.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.37,
+   "end": 56.89,
+   "text": "a live, fiquei",
+   "words": [
+    {
+     "word": "a",
+     "start": 56.37,
+     "end": 56.41
+    },
+    {
+     "word": "live,",
+     "start": 56.41,
+     "end": 56.63
+    },
+    {
+     "word": "fiquei",
+     "start": 56.75,
+     "end": 56.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.93,
+   "end": 57.55,
+   "text": "rolando na cama",
+   "words": [
+    {
+     "word": "rolando",
+     "start": 56.93,
+     "end": 57.25
+    },
+    {
+     "word": "na",
+     "start": 57.25,
+     "end": 57.39
+    },
+    {
+     "word": "cama",
+     "start": 57.39,
+     "end": 57.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.59,
+   "end": 58.27,
+   "text": "Pensando em coisa",
+   "words": [
+    {
+     "word": "Pensando",
+     "start": 57.59,
+     "end": 57.97
+    },
+    {
+     "word": "em",
+     "start": 57.97,
+     "end": 58.05
+    },
+    {
+     "word": "coisa",
+     "start": 58.05,
+     "end": 58.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.31,
+   "end": 59.23,
+   "text": "pra fazer com vocês",
+   "words": [
+    {
+     "word": "pra",
+     "start": 58.31,
+     "end": 58.45
+    },
+    {
+     "word": "fazer",
+     "start": 58.45,
+     "end": 58.73
+    },
+    {
+     "word": "com",
+     "start": 58.73,
+     "end": 58.87
+    },
+    {
+     "word": "vocês",
+     "start": 58.87,
+     "end": 59.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.27,
+   "end": 59.85,
+   "text": "rolando o TikTok",
+   "words": [
+    {
+     "word": "rolando",
+     "start": 59.27,
+     "end": 59.53
+    },
+    {
+     "word": "o",
+     "start": 59.53,
+     "end": 59.65
+    },
+    {
+     "word": "TikTok",
+     "start": 59.65,
+     "end": 59.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.89,
+   "end": 61.15,
+   "text": "Que agora recomendo",
+   "words": [
+    {
+     "word": "Que",
+     "start": 59.89,
+     "end": 60.57
+    },
+    {
+     "word": "agora",
+     "start": 60.57,
+     "end": 60.77
+    },
+    {
+     "word": "recomendo",
+     "start": 60.77,
+     "end": 61.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.19,
+   "end": 62.58,
+   "text": "um monte de coisa do Brasil Aqui, tá",
+   "words": [
+    {
+     "word": "um",
+     "start": 61.19,
+     "end": 61.29
+    },
+    {
+     "word": "monte",
+     "start": 61.29,
+     "end": 61.41
+    },
+    {
+     "word": "de",
+     "start": 61.41,
+     "end": 61.51
+    },
+    {
+     "word": "coisa",
+     "start": 61.51,
+     "end": 61.67
+    },
+    {
+     "word": "do",
+     "start": 61.67,
+     "end": 61.81
+    },
+    {
+     "word": "Brasil",
+     "start": 61.81,
+     "end": 62.11
+    },
+    {
+     "word": "Aqui,",
+     "start": 62.11,
+     "end": 62.43
+    },
+    {
+     "word": "tá",
+     "start": 62.53,
+     "end": 62.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.61,
+   "end": 63.17,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 62.61,
+     "end": 63.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.21,
+   "end": 64.04,
+   "text": "Do Japão",
+   "words": [
+    {
+     "word": "Do",
+     "start": 63.21,
+     "end": 63.27
+    },
+    {
+     "word": "Japão",
+     "start": 63.27,
+     "end": 64.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.67,
+   "end": 65.63,
+   "text": "Achei as paradas",
+   "words": [
+    {
+     "word": "Achei",
+     "start": 64.67,
+     "end": 65.27
+    },
+    {
+     "word": "as",
+     "start": 65.27,
+     "end": 65.37
+    },
+    {
+     "word": "paradas",
+     "start": 65.37,
+     "end": 65.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.67,
+   "end": 67.13,
+   "text": "legais pra fazer Só",
+   "words": [
+    {
+     "word": "legais",
+     "start": 65.67,
+     "end": 65.95
+    },
+    {
+     "word": "pra",
+     "start": 65.95,
+     "end": 66.09
+    },
+    {
+     "word": "fazer",
+     "start": 66.09,
+     "end": 66.53
+    },
+    {
+     "word": "Só",
+     "start": 66.53,
+     "end": 67.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.17,
+   "end": 67.87,
+   "text": "que tipo assim",
+   "words": [
+    {
+     "word": "que",
+     "start": 67.17,
+     "end": 67.31
+    },
+    {
+     "word": "tipo",
+     "start": 67.31,
+     "end": 67.51
+    },
+    {
+     "word": "assim",
+     "start": 67.51,
+     "end": 67.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.91,
+   "end": 68.51,
+   "text": "porra",
+   "words": [
+    {
+     "word": "porra",
+     "start": 67.91,
+     "end": 68.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.79,
+   "end": 71.69,
+   "text": "pensa viado Tá",
+   "words": [
+    {
+     "word": "pensa",
+     "start": 70.79,
+     "end": 71.15
+    },
+    {
+     "word": "viado",
+     "start": 71.15,
+     "end": 71.55
+    },
+    {
+     "word": "Tá",
+     "start": 71.55,
+     "end": 71.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.73,
+   "end": 72.33,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 71.73,
+     "end": 72.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.68,
+   "end": 75.32,
+   "text": "Só apaguei Virei",
+   "words": [
+    {
+     "word": "Só",
+     "start": 73.68,
+     "end": 73.9
+    },
+    {
+     "word": "apaguei",
+     "start": 73.9,
+     "end": 75.04
+    },
+    {
+     "word": "Virei",
+     "start": 75.04,
+     "end": 75.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.36,
+   "end": 75.96,
+   "text": "pro lado",
+   "words": [
+    {
+     "word": "pro",
+     "start": 75.36,
+     "end": 75.44
+    },
+    {
+     "word": "lado",
+     "start": 75.44,
+     "end": 75.96
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

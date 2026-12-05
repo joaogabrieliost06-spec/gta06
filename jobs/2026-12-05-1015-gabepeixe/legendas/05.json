@@ -1,0 +1,1999 @@
+{
+ "segments": [
+  {
+   "start": 0.12,
+   "end": 2.08,
+   "text": "bichão vai dormir",
+   "words": [
+    {
+     "word": "bichão",
+     "start": 0.12,
+     "end": 0.3
+    },
+    {
+     "word": "vai",
+     "start": 0.3,
+     "end": 1.8
+    },
+    {
+     "word": "dormir",
+     "start": 1.8,
+     "end": 2.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.12,
+   "end": 2.9,
+   "text": "agora, que molho",
+   "words": [
+    {
+     "word": "agora,",
+     "start": 2.12,
+     "end": 2.32
+    },
+    {
+     "word": "que",
+     "start": 2.58,
+     "end": 2.7
+    },
+    {
+     "word": "molho",
+     "start": 2.7,
+     "end": 2.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.94,
+   "end": 3.66,
+   "text": "aleatório o bichão",
+   "words": [
+    {
+     "word": "aleatório",
+     "start": 2.94,
+     "end": 3.3
+    },
+    {
+     "word": "o",
+     "start": 3.3,
+     "end": 3.42
+    },
+    {
+     "word": "bichão",
+     "start": 3.42,
+     "end": 3.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.7,
+   "end": 4.2,
+   "text": "tá vindo com",
+   "words": [
+    {
+     "word": "tá",
+     "start": 3.7,
+     "end": 3.86
+    },
+    {
+     "word": "vindo",
+     "start": 3.86,
+     "end": 4.1
+    },
+    {
+     "word": "com",
+     "start": 4.1,
+     "end": 4.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.24,
+   "end": 4.91,
+   "text": "o Neymar",
+   "words": [
+    {
+     "word": "o",
+     "start": 4.24,
+     "end": 4.32
+    },
+    {
+     "word": "Neymar",
+     "start": 4.32,
+     "end": 4.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.19,
+   "end": 6.25,
+   "text": "e a gente tava discutindo sobre",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.19,
+     "end": 5.23
+    },
+    {
+     "word": "a",
+     "start": 5.23,
+     "end": 5.35
+    },
+    {
+     "word": "gente",
+     "start": 5.35,
+     "end": 5.43
+    },
+    {
+     "word": "tava",
+     "start": 5.43,
+     "end": 5.61
+    },
+    {
+     "word": "discutindo",
+     "start": 5.61,
+     "end": 6.05
+    },
+    {
+     "word": "sobre",
+     "start": 6.05,
+     "end": 6.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.29,
+   "end": 7.14,
+   "text": "isso, falei, cara",
+   "words": [
+    {
+     "word": "isso,",
+     "start": 6.29,
+     "end": 6.41
+    },
+    {
+     "word": "falei,",
+     "start": 6.49,
+     "end": 6.59
+    },
+    {
+     "word": "cara",
+     "start": 6.73,
+     "end": 7.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.58,
+   "end": 8.3,
+   "text": "o Neymar usa",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.58,
+     "end": 7.74
+    },
+    {
+     "word": "Neymar",
+     "start": 7.74,
+     "end": 8.08
+    },
+    {
+     "word": "usa",
+     "start": 8.08,
+     "end": 8.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.34,
+   "end": 8.82,
+   "text": "o avião do Neymar",
+   "words": [
+    {
+     "word": "o",
+     "start": 8.34,
+     "end": 8.52
+    },
+    {
+     "word": "avião",
+     "start": 8.52,
+     "end": 8.57
+    },
+    {
+     "word": "do",
+     "start": 8.57,
+     "end": 8.64
+    },
+    {
+     "word": "Neymar",
+     "start": 8.64,
+     "end": 8.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.86,
+   "end": 9.76,
+   "text": "olha, que a gente falou exatamente",
+   "words": [
+    {
+     "word": "olha,",
+     "start": 8.86,
+     "end": 8.98
+    },
+    {
+     "word": "que",
+     "start": 9.1,
+     "end": 9.15
+    },
+    {
+     "word": "a",
+     "start": 9.15,
+     "end": 9.2
+    },
+    {
+     "word": "gente",
+     "start": 9.2,
+     "end": 9.25
+    },
+    {
+     "word": "falou",
+     "start": 9.25,
+     "end": 9.44
+    },
+    {
+     "word": "exatamente",
+     "start": 9.44,
+     "end": 9.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.8,
+   "end": 10.6,
+   "text": "sobre isso, eu não",
+   "words": [
+    {
+     "word": "sobre",
+     "start": 9.8,
+     "end": 10.12
+    },
+    {
+     "word": "isso,",
+     "start": 10.12,
+     "end": 10.36
+    },
+    {
+     "word": "eu",
+     "start": 10.42,
+     "end": 10.54
+    },
+    {
+     "word": "não",
+     "start": 10.54,
+     "end": 10.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.64,
+   "end": 11.3,
+   "text": "tava em live, tá",
+   "words": [
+    {
+     "word": "tava",
+     "start": 10.64,
+     "end": 10.78
+    },
+    {
+     "word": "em",
+     "start": 10.78,
+     "end": 10.88
+    },
+    {
+     "word": "live,",
+     "start": 10.88,
+     "end": 11.06
+    },
+    {
+     "word": "tá",
+     "start": 11.22,
+     "end": 11.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.34,
+   "end": 12.6,
+   "text": "galera, a gente tava discutindo sobre",
+   "words": [
+    {
+     "word": "galera,",
+     "start": 11.34,
+     "end": 11.42
+    },
+    {
+     "word": "a",
+     "start": 11.54,
+     "end": 11.59
+    },
+    {
+     "word": "gente",
+     "start": 11.59,
+     "end": 11.64
+    },
+    {
+     "word": "tava",
+     "start": 11.64,
+     "end": 11.76
+    },
+    {
+     "word": "discutindo",
+     "start": 11.76,
+     "end": 12.22
+    },
+    {
+     "word": "sobre",
+     "start": 12.22,
+     "end": 12.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.64,
+   "end": 13.24,
+   "text": "ah",
+   "words": [
+    {
+     "word": "ah",
+     "start": 12.64,
+     "end": 13.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.26,
+   "end": 14.96,
+   "text": "não sei se tava em live, acho",
+   "words": [
+    {
+     "word": "não",
+     "start": 14.26,
+     "end": 14.38
+    },
+    {
+     "word": "sei",
+     "start": 14.38,
+     "end": 14.48
+    },
+    {
+     "word": "se",
+     "start": 14.48,
+     "end": 14.58
+    },
+    {
+     "word": "tava",
+     "start": 14.58,
+     "end": 14.66
+    },
+    {
+     "word": "em",
+     "start": 14.66,
+     "end": 14.8
+    },
+    {
+     "word": "live,",
+     "start": 14.8,
+     "end": 14.85
+    },
+    {
+     "word": "acho",
+     "start": 14.86,
+     "end": 14.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.0,
+   "end": 16.08,
+   "text": "que não tava, falei, mano, eu falei",
+   "words": [
+    {
+     "word": "que",
+     "start": 15.0,
+     "end": 15.02
+    },
+    {
+     "word": "não",
+     "start": 15.02,
+     "end": 15.14
+    },
+    {
+     "word": "tava,",
+     "start": 15.14,
+     "end": 15.3
+    },
+    {
+     "word": "falei,",
+     "start": 15.38,
+     "end": 15.52
+    },
+    {
+     "word": "mano,",
+     "start": 15.64,
+     "end": 15.74
+    },
+    {
+     "word": "eu",
+     "start": 15.86,
+     "end": 15.96
+    },
+    {
+     "word": "falei",
+     "start": 15.96,
+     "end": 16.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.12,
+   "end": 16.74,
+   "text": "pra Brabox assim",
+   "words": [
+    {
+     "word": "pra",
+     "start": 16.12,
+     "end": 16.22
+    },
+    {
+     "word": "Brabox",
+     "start": 16.22,
+     "end": 16.52
+    },
+    {
+     "word": "assim",
+     "start": 16.52,
+     "end": 16.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.78,
+   "end": 17.85,
+   "text": "galera, eu falei pra Brabox",
+   "words": [
+    {
+     "word": "galera,",
+     "start": 16.78,
+     "end": 16.94
+    },
+    {
+     "word": "eu",
+     "start": 17.08,
+     "end": 17.14
+    },
+    {
+     "word": "falei",
+     "start": 17.14,
+     "end": 17.24
+    },
+    {
+     "word": "pra",
+     "start": 17.24,
+     "end": 17.34
+    },
+    {
+     "word": "Brabox",
+     "start": 17.34,
+     "end": 17.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.08,
+   "end": 19.1,
+   "text": "você acha que o Neymar, ele pega",
+   "words": [
+    {
+     "word": "você",
+     "start": 18.08,
+     "end": 18.24
+    },
+    {
+     "word": "acha",
+     "start": 18.24,
+     "end": 18.34
+    },
+    {
+     "word": "que",
+     "start": 18.34,
+     "end": 18.42
+    },
+    {
+     "word": "o",
+     "start": 18.42,
+     "end": 18.48
+    },
+    {
+     "word": "Neymar,",
+     "start": 18.48,
+     "end": 18.8
+    },
+    {
+     "word": "ele",
+     "start": 18.8,
+     "end": 18.96
+    },
+    {
+     "word": "pega",
+     "start": 18.96,
+     "end": 19.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.14,
+   "end": 19.74,
+   "text": "o avião dele, vem",
+   "words": [
+    {
+     "word": "o",
+     "start": 19.14,
+     "end": 19.24
+    },
+    {
+     "word": "avião",
+     "start": 19.24,
+     "end": 19.46
+    },
+    {
+     "word": "dele,",
+     "start": 19.46,
+     "end": 19.62
+    },
+    {
+     "word": "vem",
+     "start": 19.68,
+     "end": 19.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.78,
+   "end": 20.44,
+   "text": "pra cá, ele voa",
+   "words": [
+    {
+     "word": "pra",
+     "start": 19.78,
+     "end": 19.94
+    },
+    {
+     "word": "cá,",
+     "start": 19.94,
+     "end": 20.08
+    },
+    {
+     "word": "ele",
+     "start": 20.14,
+     "end": 20.2
+    },
+    {
+     "word": "voa",
+     "start": 20.2,
+     "end": 20.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.48,
+   "end": 21.48,
+   "text": "voa aqui de boa",
+   "words": [
+    {
+     "word": "voa",
+     "start": 20.48,
+     "end": 20.92
+    },
+    {
+     "word": "aqui",
+     "start": 20.92,
+     "end": 21.04
+    },
+    {
+     "word": "de",
+     "start": 21.04,
+     "end": 21.16
+    },
+    {
+     "word": "boa",
+     "start": 21.16,
+     "end": 21.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.52,
+   "end": 22.02,
+   "text": "viado, ninguém vai",
+   "words": [
+    {
+     "word": "viado,",
+     "start": 21.52,
+     "end": 21.64
+    },
+    {
+     "word": "ninguém",
+     "start": 21.74,
+     "end": 21.92
+    },
+    {
+     "word": "vai",
+     "start": 21.92,
+     "end": 22.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.06,
+   "end": 22.72,
+   "text": "ficar tietando ele",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 22.06,
+     "end": 22.24
+    },
+    {
+     "word": "tietando",
+     "start": 22.24,
+     "end": 22.62
+    },
+    {
+     "word": "ele",
+     "start": 22.62,
+     "end": 22.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.76,
+   "end": 23.36,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 22.76,
+     "end": 23.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.64,
+   "end": 24.38,
+   "text": "defeito, viado",
+   "words": [
+    {
+     "word": "defeito,",
+     "start": 23.64,
+     "end": 24.04
+    },
+    {
+     "word": "viado",
+     "start": 24.16,
+     "end": 24.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.42,
+   "end": 25.26,
+   "text": "o Neymar viajou três",
+   "words": [
+    {
+     "word": "o",
+     "start": 24.42,
+     "end": 24.56
+    },
+    {
+     "word": "Neymar",
+     "start": 24.56,
+     "end": 24.78
+    },
+    {
+     "word": "viajou",
+     "start": 24.78,
+     "end": 25.12
+    },
+    {
+     "word": "três",
+     "start": 25.12,
+     "end": 25.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.3,
+   "end": 25.93,
+   "text": "dias depois, ele tá",
+   "words": [
+    {
+     "word": "dias",
+     "start": 25.3,
+     "end": 25.44
+    },
+    {
+     "word": "depois,",
+     "start": 25.44,
+     "end": 25.7
+    },
+    {
+     "word": "ele",
+     "start": 25.76,
+     "end": 25.88
+    },
+    {
+     "word": "tá",
+     "start": 25.88,
+     "end": 25.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.96,
+   "end": 26.58,
+   "text": "com cara de cu",
+   "words": [
+    {
+     "word": "com",
+     "start": 25.96,
+     "end": 26.06
+    },
+    {
+     "word": "cara",
+     "start": 26.06,
+     "end": 26.18
+    },
+    {
+     "word": "de",
+     "start": 26.18,
+     "end": 26.32
+    },
+    {
+     "word": "cu",
+     "start": 26.32,
+     "end": 26.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.62,
+   "end": 27.25,
+   "text": "mano, porque ele",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 26.62,
+     "end": 26.66
+    },
+    {
+     "word": "porque",
+     "start": 27.03,
+     "end": 27.19
+    },
+    {
+     "word": "ele",
+     "start": 27.19,
+     "end": 27.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.29,
+   "end": 28.07,
+   "text": "lembrou do eu falei",
+   "words": [
+    {
+     "word": "lembrou",
+     "start": 27.29,
+     "end": 27.61
+    },
+    {
+     "word": "do",
+     "start": 27.61,
+     "end": 27.71
+    },
+    {
+     "word": "eu",
+     "start": 27.71,
+     "end": 27.81
+    },
+    {
+     "word": "falei",
+     "start": 27.81,
+     "end": 28.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.11,
+   "end": 29.12,
+   "text": "eu falei, mano, o",
+   "words": [
+    {
+     "word": "eu",
+     "start": 28.11,
+     "end": 28.13
+    },
+    {
+     "word": "falei,",
+     "start": 28.13,
+     "end": 28.25
+    },
+    {
+     "word": "mano,",
+     "start": 28.35,
+     "end": 28.49
+    },
+    {
+     "word": "o",
+     "start": 28.75,
+     "end": 29.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.47,
+   "end": 30.29,
+   "text": "Neymar vai de boa",
+   "words": [
+    {
+     "word": "Neymar",
+     "start": 29.47,
+     "end": 29.63
+    },
+    {
+     "word": "vai",
+     "start": 29.63,
+     "end": 29.77
+    },
+    {
+     "word": "de",
+     "start": 29.77,
+     "end": 29.93
+    },
+    {
+     "word": "boa",
+     "start": 29.93,
+     "end": 30.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.33,
+   "end": 30.89,
+   "text": "mano, ele falou",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 30.33,
+     "end": 30.39
+    },
+    {
+     "word": "ele",
+     "start": 30.49,
+     "end": 30.63
+    },
+    {
+     "word": "falou",
+     "start": 30.63,
+     "end": 30.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.93,
+   "end": 31.71,
+   "text": "não, não é possível",
+   "words": [
+    {
+     "word": "não,",
+     "start": 30.93,
+     "end": 31.07
+    },
+    {
+     "word": "não",
+     "start": 31.15,
+     "end": 31.25
+    },
+    {
+     "word": "é",
+     "start": 31.25,
+     "end": 31.3
+    },
+    {
+     "word": "possível",
+     "start": 31.3,
+     "end": 31.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.75,
+   "end": 32.85,
+   "text": "não sei o que, falando",
+   "words": [
+    {
+     "word": "não",
+     "start": 31.75,
+     "end": 31.87
+    },
+    {
+     "word": "sei",
+     "start": 31.87,
+     "end": 31.92
+    },
+    {
+     "word": "o",
+     "start": 31.92,
+     "end": 32.01
+    },
+    {
+     "word": "que,",
+     "start": 32.01,
+     "end": 32.13
+    },
+    {
+     "word": "falando",
+     "start": 32.49,
+     "end": 32.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.89,
+   "end": 33.86,
+   "text": "que vai, viado",
+   "words": [
+    {
+     "word": "que",
+     "start": 32.89,
+     "end": 33.09
+    },
+    {
+     "word": "vai,",
+     "start": 33.09,
+     "end": 33.35
+    },
+    {
+     "word": "viado",
+     "start": 33.47,
+     "end": 33.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.17,
+   "end": 35.69,
+   "text": "feito o Neymar",
+   "words": [
+    {
+     "word": "feito",
+     "start": 35.17,
+     "end": 35.47
+    },
+    {
+     "word": "o",
+     "start": 35.47,
+     "end": 35.63
+    },
+    {
+     "word": "Neymar",
+     "start": 35.63,
+     "end": 35.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.73,
+   "end": 36.92,
+   "text": "de boa, viado",
+   "words": [
+    {
+     "word": "de",
+     "start": 35.73,
+     "end": 35.87
+    },
+    {
+     "word": "boa,",
+     "start": 35.87,
+     "end": 36.35
+    },
+    {
+     "word": "viado",
+     "start": 36.49,
+     "end": 36.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.85,
+   "end": 39.45,
+   "text": "só que o Neymar",
+   "words": [
+    {
+     "word": "só",
+     "start": 38.85,
+     "end": 38.97
+    },
+    {
+     "word": "que",
+     "start": 38.97,
+     "end": 39.09
+    },
+    {
+     "word": "o",
+     "start": 39.09,
+     "end": 39.17
+    },
+    {
+     "word": "Neymar",
+     "start": 39.17,
+     "end": 39.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.49,
+   "end": 40.23,
+   "text": "o Neymar tá indo",
+   "words": [
+    {
+     "word": "o",
+     "start": 39.49,
+     "end": 39.73
+    },
+    {
+     "word": "Neymar",
+     "start": 39.73,
+     "end": 40.05
+    },
+    {
+     "word": "tá",
+     "start": 40.05,
+     "end": 40.17
+    },
+    {
+     "word": "indo",
+     "start": 40.17,
+     "end": 40.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.27,
+   "end": 41.34,
+   "text": "pra Dubai, né, mano",
+   "words": [
+    {
+     "word": "pra",
+     "start": 40.27,
+     "end": 40.39
+    },
+    {
+     "word": "Dubai,",
+     "start": 40.39,
+     "end": 40.75
+    },
+    {
+     "word": "né,",
+     "start": 40.85,
+     "end": 40.95
+    },
+    {
+     "word": "mano",
+     "start": 40.99,
+     "end": 41.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.8,
+   "end": 43.46,
+   "text": "agora, é bizarro ver",
+   "words": [
+    {
+     "word": "agora,",
+     "start": 41.8,
+     "end": 42.04
+    },
+    {
+     "word": "é",
+     "start": 42.42,
+     "end": 42.5
+    },
+    {
+     "word": "bizarro",
+     "start": 42.5,
+     "end": 43.08
+    },
+    {
+     "word": "ver",
+     "start": 43.08,
+     "end": 43.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.5,
+   "end": 44.66,
+   "text": "o nível do Neymar",
+   "words": [
+    {
+     "word": "o",
+     "start": 43.5,
+     "end": 43.62
+    },
+    {
+     "word": "nível",
+     "start": 43.62,
+     "end": 44.06
+    },
+    {
+     "word": "do",
+     "start": 44.06,
+     "end": 44.2
+    },
+    {
+     "word": "Neymar",
+     "start": 44.2,
+     "end": 44.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.7,
+   "end": 45.52,
+   "text": "eu falar pra mim que ele vai passar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 44.7,
+     "end": 44.78
+    },
+    {
+     "word": "falar",
+     "start": 44.78,
+     "end": 44.94
+    },
+    {
+     "word": "pra",
+     "start": 44.94,
+     "end": 45.02
+    },
+    {
+     "word": "mim",
+     "start": 45.02,
+     "end": 45.14
+    },
+    {
+     "word": "que",
+     "start": 45.14,
+     "end": 45.26
+    },
+    {
+     "word": "ele",
+     "start": 45.26,
+     "end": 45.31
+    },
+    {
+     "word": "vai",
+     "start": 45.31,
+     "end": 45.36
+    },
+    {
+     "word": "passar",
+     "start": 45.36,
+     "end": 45.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.56,
+   "end": 46.64,
+   "text": "na imigração normal",
+   "words": [
+    {
+     "word": "na",
+     "start": 45.56,
+     "end": 45.68
+    },
+    {
+     "word": "imigração",
+     "start": 45.68,
+     "end": 46.14
+    },
+    {
+     "word": "normal",
+     "start": 46.14,
+     "end": 46.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.68,
+   "end": 47.36,
+   "text": "viado, como se fosse",
+   "words": [
+    {
+     "word": "viado,",
+     "start": 46.68,
+     "end": 46.84
+    },
+    {
+     "word": "como",
+     "start": 46.94,
+     "end": 47.04
+    },
+    {
+     "word": "se",
+     "start": 47.04,
+     "end": 47.16
+    },
+    {
+     "word": "fosse",
+     "start": 47.16,
+     "end": 47.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.4,
+   "end": 48.35,
+   "text": "normal, viado",
+   "words": [
+    {
+     "word": "normal,",
+     "start": 47.4,
+     "end": 47.76
+    },
+    {
+     "word": "viado",
+     "start": 47.94,
+     "end": 48.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.51,
+   "end": 52.48,
+   "text": "engraçado",
+   "words": [
+    {
+     "word": "engraçado",
+     "start": 51.51,
+     "end": 52.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.73,
+   "end": 53.47,
+   "text": "que pelo Coringa tá",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.73,
+     "end": 52.79
+    },
+    {
+     "word": "pelo",
+     "start": 52.79,
+     "end": 53.03
+    },
+    {
+     "word": "Coringa",
+     "start": 53.03,
+     "end": 53.41
+    },
+    {
+     "word": "tá",
+     "start": 53.41,
+     "end": 53.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.51,
+   "end": 54.37,
+   "text": "indo pro Japão, teve",
+   "words": [
+    {
+     "word": "indo",
+     "start": 53.51,
+     "end": 53.63
+    },
+    {
+     "word": "pro",
+     "start": 53.63,
+     "end": 53.77
+    },
+    {
+     "word": "Japão,",
+     "start": 53.77,
+     "end": 54.19
+    },
+    {
+     "word": "teve",
+     "start": 54.27,
+     "end": 54.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.41,
+   "end": 55.01,
+   "text": "uma página que",
+   "words": [
+    {
+     "word": "uma",
+     "start": 54.41,
+     "end": 54.59
+    },
+    {
+     "word": "página",
+     "start": 54.59,
+     "end": 54.89
+    },
+    {
+     "word": "que",
+     "start": 54.89,
+     "end": 55.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.05,
+   "end": 55.55,
+   "text": "é fanática",
+   "words": [
+    {
+     "word": "é",
+     "start": 55.05,
+     "end": 55.17
+    },
+    {
+     "word": "fanática",
+     "start": 55.17,
+     "end": 55.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.59,
+   "end": 56.37,
+   "text": "do Neymar, que posta",
+   "words": [
+    {
+     "word": "do",
+     "start": 55.59,
+     "end": 55.73
+    },
+    {
+     "word": "Neymar,",
+     "start": 55.73,
+     "end": 56.03
+    },
+    {
+     "word": "que",
+     "start": 56.13,
+     "end": 56.18
+    },
+    {
+     "word": "posta",
+     "start": 56.18,
+     "end": 56.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.41,
+   "end": 57.22,
+   "text": "tudo do Neymar",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 56.41,
+     "end": 56.57
+    },
+    {
+     "word": "do",
+     "start": 56.57,
+     "end": 56.67
+    },
+    {
+     "word": "Neymar",
+     "start": 56.67,
+     "end": 57.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.38,
+   "end": 57.9,
+   "text": "botou que ele tava",
+   "words": [
+    {
+     "word": "botou",
+     "start": 57.38,
+     "end": 57.66
+    },
+    {
+     "word": "que",
+     "start": 57.66,
+     "end": 57.76
+    },
+    {
+     "word": "ele",
+     "start": 57.76,
+     "end": 57.84
+    },
+    {
+     "word": "tava",
+     "start": 57.84,
+     "end": 57.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.94,
+   "end": 58.52,
+   "text": "indo pro Japão",
+   "words": [
+    {
+     "word": "indo",
+     "start": 57.94,
+     "end": 58.1
+    },
+    {
+     "word": "pro",
+     "start": 58.1,
+     "end": 58.24
+    },
+    {
+     "word": "Japão",
+     "start": 58.24,
+     "end": 58.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.56,
+   "end": 59.41,
+   "text": "também, viado",
+   "words": [
+    {
+     "word": "também,",
+     "start": 58.56,
+     "end": 58.82
+    },
+    {
+     "word": "viado",
+     "start": 58.96,
+     "end": 59.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.18,
+   "end": 61.7,
+   "text": "o cara falou",
+   "words": [
+    {
+     "word": "o",
+     "start": 61.18,
+     "end": 61.34
+    },
+    {
+     "word": "cara",
+     "start": 61.34,
+     "end": 61.39
+    },
+    {
+     "word": "falou",
+     "start": 61.39,
+     "end": 61.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.74,
+   "end": 63.24,
+   "text": "o Neymar tá indo pro Japão, só porque",
+   "words": [
+    {
+     "word": "o",
+     "start": 61.74,
+     "end": 61.78
+    },
+    {
+     "word": "Neymar",
+     "start": 61.78,
+     "end": 62.0
+    },
+    {
+     "word": "tá",
+     "start": 62.0,
+     "end": 62.08
+    },
+    {
+     "word": "indo",
+     "start": 62.08,
+     "end": 62.18
+    },
+    {
+     "word": "pro",
+     "start": 62.18,
+     "end": 62.32
+    },
+    {
+     "word": "Japão,",
+     "start": 62.32,
+     "end": 62.84
+    },
+    {
+     "word": "só",
+     "start": 62.9,
+     "end": 63.08
+    },
+    {
+     "word": "porque",
+     "start": 63.08,
+     "end": 63.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.28,
+   "end": 63.76,
+   "text": "ele sabia que",
+   "words": [
+    {
+     "word": "ele",
+     "start": 63.28,
+     "end": 63.44
+    },
+    {
+     "word": "sabia",
+     "start": 63.44,
+     "end": 63.62
+    },
+    {
+     "word": "que",
+     "start": 63.62,
+     "end": 63.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.8,
+   "end": 64.57,
+   "text": "a gente tá no Japão",
+   "words": [
+    {
+     "word": "a",
+     "start": 63.8,
+     "end": 63.86
+    },
+    {
+     "word": "gente",
+     "start": 63.86,
+     "end": 63.91
+    },
+    {
+     "word": "tá",
+     "start": 63.91,
+     "end": 63.98
+    },
+    {
+     "word": "no",
+     "start": 63.98,
+     "end": 64.1
+    },
+    {
+     "word": "Japão",
+     "start": 64.1,
+     "end": 64.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.1,
+   "end": 65.86,
+   "text": "o Coringa tá vindo",
+   "words": [
+    {
+     "word": "o",
+     "start": 65.1,
+     "end": 65.22
+    },
+    {
+     "word": "Coringa",
+     "start": 65.22,
+     "end": 65.42
+    },
+    {
+     "word": "tá",
+     "start": 65.42,
+     "end": 65.52
+    },
+    {
+     "word": "vindo",
+     "start": 65.52,
+     "end": 65.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.9,
+   "end": 67.1,
+   "text": "que a gente tá aqui, aí o cara",
+   "words": [
+    {
+     "word": "que",
+     "start": 65.9,
+     "end": 65.96
+    },
+    {
+     "word": "a",
+     "start": 65.96,
+     "end": 66.06
+    },
+    {
+     "word": "gente",
+     "start": 66.06,
+     "end": 66.12
+    },
+    {
+     "word": "tá",
+     "start": 66.12,
+     "end": 66.26
+    },
+    {
+     "word": "aqui,",
+     "start": 66.26,
+     "end": 66.46
+    },
+    {
+     "word": "aí",
+     "start": 66.58,
+     "end": 66.68
+    },
+    {
+     "word": "o",
+     "start": 66.68,
+     "end": 66.98
+    },
+    {
+     "word": "cara",
+     "start": 66.98,
+     "end": 67.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.14,
+   "end": 67.59,
+   "text": "botou que ia",
+   "words": [
+    {
+     "word": "botou",
+     "start": 67.14,
+     "end": 67.42
+    },
+    {
+     "word": "que",
+     "start": 67.42,
+     "end": 67.54
+    },
+    {
+     "word": "ia",
+     "start": 67.54,
+     "end": 67.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.56,
+   "end": 68.11,
+   "text": "pro Japão, mas não",
+   "words": [
+    {
+     "word": "pro",
+     "start": 67.56,
+     "end": 67.62
+    },
+    {
+     "word": "Japão,",
+     "start": 67.62,
+     "end": 67.88
+    },
+    {
+     "word": "mas",
+     "start": 67.94,
+     "end": 68.06
+    },
+    {
+     "word": "não",
+     "start": 68.06,
+     "end": 68.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.14,
+   "end": 68.77,
+   "text": "é, o",
+   "words": [
+    {
+     "word": "é,",
+     "start": 68.14,
+     "end": 68.32
+    },
+    {
+     "word": "o",
+     "start": 68.44,
+     "end": 68.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.05,
+   "end": 69.5,
+   "text": "Neymar tá indo",
+   "words": [
+    {
+     "word": "Neymar",
+     "start": 69.05,
+     "end": 69.39
+    },
+    {
+     "word": "tá",
+     "start": 69.39,
+     "end": 69.45
+    },
+    {
+     "word": "indo",
+     "start": 69.45,
+     "end": 69.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.51,
+   "end": 70.18,
+   "text": "pra Dubai, tá",
+   "words": [
+    {
+     "word": "pra",
+     "start": 69.51,
+     "end": 69.65
+    },
+    {
+     "word": "Dubai,",
+     "start": 69.65,
+     "end": 69.97
+    },
+    {
+     "word": "tá",
+     "start": 70.13,
+     "end": 70.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.15,
+   "end": 70.75,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 70.15,
+     "end": 70.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.11,
+   "end": 75.71,
+   "text": "Agora você pode",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 75.11,
+     "end": 75.41
+    },
+    {
+     "word": "você",
+     "start": 75.41,
+     "end": 75.57
+    },
+    {
+     "word": "pode",
+     "start": 75.57,
+     "end": 75.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.75,
+   "end": 76.73,
+   "text": "falar que foi no mesmo cabelo",
+   "words": [
+    {
+     "word": "falar",
+     "start": 75.75,
+     "end": 75.93
+    },
+    {
+     "word": "que",
+     "start": 75.93,
+     "end": 76.01
+    },
+    {
+     "word": "foi",
+     "start": 76.01,
+     "end": 76.09
+    },
+    {
+     "word": "no",
+     "start": 76.09,
+     "end": 76.15
+    },
+    {
+     "word": "mesmo",
+     "start": 76.15,
+     "end": 76.31
+    },
+    {
+     "word": "cabelo",
+     "start": 76.31,
+     "end": 76.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.77,
+   "end": 77.48,
+   "text": "Neymar, verdade",
+   "words": [
+    {
+     "word": "Neymar,",
+     "start": 76.77,
+     "end": 77.01
+    },
+    {
+     "word": "verdade",
+     "start": 77.03,
+     "end": 77.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.41,
+   "end": 79.07,
+   "text": "Talvez no mesmo",
+   "words": [
+    {
+     "word": "Talvez",
+     "start": 78.41,
+     "end": 78.73
+    },
+    {
+     "word": "no",
+     "start": 78.73,
+     "end": 78.87
+    },
+    {
+     "word": "mesmo",
+     "start": 78.87,
+     "end": 79.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.11,
+   "end": 80.4,
+   "text": "bagulho, né?",
+   "words": [
+    {
+     "word": "bagulho,",
+     "start": 79.11,
+     "end": 80.05
+    },
+    {
+     "word": "né?",
+     "start": 80.09,
+     "end": 80.4
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
