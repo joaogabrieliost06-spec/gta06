@@ -1,0 +1,1153 @@
+{
+ "segments": [
+  {
+   "start": 0.55,
+   "end": 1.75,
+   "text": "Salada, tem salada",
+   "words": [
+    {
+     "word": "Salada,",
+     "start": 0.55,
+     "end": 1.13
+    },
+    {
+     "word": "tem",
+     "start": 1.25,
+     "end": 1.31
+    },
+    {
+     "word": "salada",
+     "start": 1.31,
+     "end": 1.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.79,
+   "end": 2.83,
+   "text": "tem batata frita",
+   "words": [
+    {
+     "word": "tem",
+     "start": 1.79,
+     "end": 1.87
+    },
+    {
+     "word": "batata",
+     "start": 1.87,
+     "end": 2.21
+    },
+    {
+     "word": "frita",
+     "start": 2.21,
+     "end": 2.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.87,
+   "end": 4.15,
+   "text": "churrasco, picanha",
+   "words": [
+    {
+     "word": "churrasco,",
+     "start": 2.87,
+     "end": 3.45
+    },
+    {
+     "word": "picanha",
+     "start": 3.59,
+     "end": 4.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.19,
+   "end": 5.11,
+   "text": "alcatra, costela",
+   "words": [
+    {
+     "word": "alcatra,",
+     "start": 4.19,
+     "end": 4.65
+    },
+    {
+     "word": "costela",
+     "start": 4.79,
+     "end": 5.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.15,
+   "end": 6.11,
+   "text": "de porco, ombro",
+   "words": [
+    {
+     "word": "de",
+     "start": 5.15,
+     "end": 5.27
+    },
+    {
+     "word": "porco,",
+     "start": 5.27,
+     "end": 5.69
+    },
+    {
+     "word": "ombro",
+     "start": 5.95,
+     "end": 6.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.15,
+   "end": 7.01,
+   "text": "de porco, salsicha",
+   "words": [
+    {
+     "word": "de",
+     "start": 6.15,
+     "end": 6.27
+    },
+    {
+     "word": "porco,",
+     "start": 6.27,
+     "end": 6.63
+    },
+    {
+     "word": "salsicha",
+     "start": 6.77,
+     "end": 7.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.05,
+   "end": 8.03,
+   "text": "brasileira, coração",
+   "words": [
+    {
+     "word": "brasileira,",
+     "start": 7.05,
+     "end": 7.49
+    },
+    {
+     "word": "coração",
+     "start": 7.57,
+     "end": 8.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.07,
+   "end": 9.25,
+   "text": "frango, abacaxi",
+   "words": [
+    {
+     "word": "frango,",
+     "start": 8.07,
+     "end": 8.37
+    },
+    {
+     "word": "abacaxi",
+     "start": 8.69,
+     "end": 9.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.29,
+   "end": 9.83,
+   "text": "berinjela",
+   "words": [
+    {
+     "word": "berinjela",
+     "start": 9.29,
+     "end": 9.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.87,
+   "end": 11.1,
+   "text": "abobrinha, páprica",
+   "words": [
+    {
+     "word": "abobrinha,",
+     "start": 9.87,
+     "end": 10.27
+    },
+    {
+     "word": "páprica",
+     "start": 10.47,
+     "end": 11.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.65,
+   "end": 12.37,
+   "text": "batata assada",
+   "words": [
+    {
+     "word": "batata",
+     "start": 11.65,
+     "end": 11.97
+    },
+    {
+     "word": "assada",
+     "start": 11.97,
+     "end": 12.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.41,
+   "end": 13.66,
+   "text": "cebola, cogumelo",
+   "words": [
+    {
+     "word": "cebola,",
+     "start": 12.41,
+     "end": 12.77
+    },
+    {
+     "word": "cogumelo",
+     "start": 12.93,
+     "end": 13.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.03,
+   "end": 16.24,
+   "text": "sushi de carne",
+   "words": [
+    {
+     "word": "sushi",
+     "start": 15.03,
+     "end": 15.43
+    },
+    {
+     "word": "de",
+     "start": 15.43,
+     "end": 15.65
+    },
+    {
+     "word": "carne",
+     "start": 15.65,
+     "end": 16.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.61,
+   "end": 19.79,
+   "text": "Sushi de coxa",
+   "words": [
+    {
+     "word": "Sushi",
+     "start": 18.61,
+     "end": 19.17
+    },
+    {
+     "word": "de",
+     "start": 19.17,
+     "end": 19.35
+    },
+    {
+     "word": "coxa",
+     "start": 19.35,
+     "end": 19.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.83,
+   "end": 20.96,
+   "text": "de carne wagyu",
+   "words": [
+    {
+     "word": "de",
+     "start": 19.83,
+     "end": 19.97
+    },
+    {
+     "word": "carne",
+     "start": 19.97,
+     "end": 20.25
+    },
+    {
+     "word": "wagyu",
+     "start": 20.25,
+     "end": 20.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.93,
+   "end": 22.41,
+   "text": "sushi de carne",
+   "words": [
+    {
+     "word": "sushi",
+     "start": 21.93,
+     "end": 22.11
+    },
+    {
+     "word": "de",
+     "start": 22.11,
+     "end": 22.25
+    },
+    {
+     "word": "carne",
+     "start": 22.25,
+     "end": 22.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.45,
+   "end": 23.11,
+   "text": "assada, sushi",
+   "words": [
+    {
+     "word": "assada,",
+     "start": 22.45,
+     "end": 22.85
+    },
+    {
+     "word": "sushi",
+     "start": 22.99,
+     "end": 23.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.15,
+   "end": 23.71,
+   "text": "de carne crua",
+   "words": [
+    {
+     "word": "de",
+     "start": 23.15,
+     "end": 23.31
+    },
+    {
+     "word": "carne",
+     "start": 23.31,
+     "end": 23.49
+    },
+    {
+     "word": "crua",
+     "start": 23.49,
+     "end": 23.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.75,
+   "end": 25.17,
+   "text": "com presunto, arroz",
+   "words": [
+    {
+     "word": "com",
+     "start": 23.75,
+     "end": 23.89
+    },
+    {
+     "word": "presunto,",
+     "start": 23.89,
+     "end": 24.31
+    },
+    {
+     "word": "arroz",
+     "start": 24.61,
+     "end": 25.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.21,
+   "end": 26.18,
+   "text": "churrasco de água",
+   "words": [
+    {
+     "word": "churrasco",
+     "start": 25.21,
+     "end": 25.63
+    },
+    {
+     "word": "de",
+     "start": 25.63,
+     "end": 25.77
+    },
+    {
+     "word": "água",
+     "start": 25.77,
+     "end": 26.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.63,
+   "end": 28.44,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 27.63,
+     "end": 28.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.53,
+   "end": 29.52,
+   "text": "japonês, corre",
+   "words": [
+    {
+     "word": "japonês,",
+     "start": 28.53,
+     "end": 29.05
+    },
+    {
+     "word": "corre",
+     "start": 29.13,
+     "end": 29.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.08,
+   "end": 31.1,
+   "text": "Mano, porque a gente vai ser a única",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 30.08,
+     "end": 30.44
+    },
+    {
+     "word": "porque",
+     "start": 30.52,
+     "end": 30.62
+    },
+    {
+     "word": "a",
+     "start": 30.62,
+     "end": 30.7
+    },
+    {
+     "word": "gente",
+     "start": 30.7,
+     "end": 30.75
+    },
+    {
+     "word": "vai",
+     "start": 30.75,
+     "end": 30.82
+    },
+    {
+     "word": "ser",
+     "start": 30.82,
+     "end": 30.9
+    },
+    {
+     "word": "a",
+     "start": 30.9,
+     "end": 31.0
+    },
+    {
+     "word": "única",
+     "start": 31.0,
+     "end": 31.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.14,
+   "end": 31.82,
+   "text": "carne que é",
+   "words": [
+    {
+     "word": "carne",
+     "start": 31.14,
+     "end": 31.48
+    },
+    {
+     "word": "que",
+     "start": 31.48,
+     "end": 31.72
+    },
+    {
+     "word": "é",
+     "start": 31.72,
+     "end": 31.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.86,
+   "end": 33.26,
+   "text": "a carne alcatra",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.86,
+     "end": 32.2
+    },
+    {
+     "word": "carne",
+     "start": 32.2,
+     "end": 32.46
+    },
+    {
+     "word": "alcatra",
+     "start": 32.46,
+     "end": 33.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.3,
+   "end": 34.84,
+   "text": "Mano, tem picanha",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 33.3,
+     "end": 33.58
+    },
+    {
+     "word": "tem",
+     "start": 33.66,
+     "end": 33.74
+    },
+    {
+     "word": "picanha",
+     "start": 33.74,
+     "end": 34.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.88,
+   "end": 35.57,
+   "text": "alcatra",
+   "words": [
+    {
+     "word": "alcatra",
+     "start": 34.88,
+     "end": 35.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.47,
+   "end": 37.05,
+   "text": "Só isso",
+   "words": [
+    {
+     "word": "Só",
+     "start": 36.47,
+     "end": 36.73
+    },
+    {
+     "word": "isso",
+     "start": 36.73,
+     "end": 37.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.09,
+   "end": 37.75,
+   "text": "Eu comeria só",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 37.09,
+     "end": 37.27
+    },
+    {
+     "word": "comeria",
+     "start": 37.27,
+     "end": 37.67
+    },
+    {
+     "word": "só",
+     "start": 37.67,
+     "end": 37.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.79,
+   "end": 38.84,
+   "text": "picanha e alcatra",
+   "words": [
+    {
+     "word": "picanha",
+     "start": 37.79,
+     "end": 38.19
+    },
+    {
+     "word": "e",
+     "start": 38.19,
+     "end": 38.29
+    },
+    {
+     "word": "alcatra",
+     "start": 38.29,
+     "end": 38.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.54,
+   "end": 41.38,
+   "text": "Mas aí, você queria",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 39.54,
+     "end": 39.9
+    },
+    {
+     "word": "aí,",
+     "start": 39.9,
+     "end": 40.14
+    },
+    {
+     "word": "você",
+     "start": 40.14,
+     "end": 41.16
+    },
+    {
+     "word": "queria",
+     "start": 41.16,
+     "end": 41.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.42,
+   "end": 43.21,
+   "text": "ver se só tem",
+   "words": [
+    {
+     "word": "ver",
+     "start": 41.42,
+     "end": 41.64
+    },
+    {
+     "word": "se",
+     "start": 41.64,
+     "end": 41.84
+    },
+    {
+     "word": "só",
+     "start": 41.84,
+     "end": 42.08
+    },
+    {
+     "word": "tem",
+     "start": 42.08,
+     "end": 43.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.25,
+   "end": 44.05,
+   "text": "Pô, aqui tem mais",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 43.25,
+     "end": 43.53
+    },
+    {
+     "word": "aqui",
+     "start": 43.55,
+     "end": 43.69
+    },
+    {
+     "word": "tem",
+     "start": 43.69,
+     "end": 43.85
+    },
+    {
+     "word": "mais",
+     "start": 43.85,
+     "end": 44.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.09,
+   "end": 44.86,
+   "text": "opção ainda",
+   "words": [
+    {
+     "word": "opção",
+     "start": 44.09,
+     "end": 44.41
+    },
+    {
+     "word": "ainda",
+     "start": 44.41,
+     "end": 44.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.21,
+   "end": 45.98,
+   "text": "Caralho, mano",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 45.21,
+     "end": 45.57
+    },
+    {
+     "word": "mano",
+     "start": 45.65,
+     "end": 45.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.1,
+   "end": 48.66,
+   "text": "Ah, isso é bom",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 48.1,
+     "end": 48.26
+    },
+    {
+     "word": "isso",
+     "start": 48.28,
+     "end": 48.4
+    },
+    {
+     "word": "é",
+     "start": 48.4,
+     "end": 48.45
+    },
+    {
+     "word": "bom",
+     "start": 48.45,
+     "end": 48.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.7,
+   "end": 49.2,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 48.7,
+     "end": 49.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.24,
+   "end": 49.97,
+   "text": "Tá, isso",
+   "words": [
+    {
+     "word": "Tá,",
+     "start": 49.24,
+     "end": 49.4
+    },
+    {
+     "word": "isso",
+     "start": 49.52,
+     "end": 49.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.19,
+   "end": 56.35,
+   "text": "aqui, deixa eu ver",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 54.19,
+     "end": 55.93
+    },
+    {
+     "word": "deixa",
+     "start": 56.08,
+     "end": 56.22
+    },
+    {
+     "word": "eu",
+     "start": 56.22,
+     "end": 56.3
+    },
+    {
+     "word": "ver",
+     "start": 56.3,
+     "end": 56.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.38,
+   "end": 57.31,
+   "text": "o que tem diferença",
+   "words": [
+    {
+     "word": "o",
+     "start": 56.38,
+     "end": 56.44
+    },
+    {
+     "word": "que",
+     "start": 56.44,
+     "end": 56.49
+    },
+    {
+     "word": "tem",
+     "start": 56.49,
+     "end": 56.6
+    },
+    {
+     "word": "diferença",
+     "start": 56.6,
+     "end": 57.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.91,
+   "end": 60.88,
+   "text": "S ou M?",
+   "words": [
+    {
+     "word": "S",
+     "start": 59.91,
+     "end": 60.27
+    },
+    {
+     "word": "ou",
+     "start": 60.27,
+     "end": 60.47
+    },
+    {
+     "word": "M?",
+     "start": 60.47,
+     "end": 60.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.78,
+   "end": 63.4,
+   "text": "Mano, esse aqui tem",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 62.78,
+     "end": 63.04
+    },
+    {
+     "word": "esse",
+     "start": 63.06,
+     "end": 63.18
+    },
+    {
+     "word": "aqui",
+     "start": 63.18,
+     "end": 63.3
+    },
+    {
+     "word": "tem",
+     "start": 63.3,
+     "end": 63.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.44,
+   "end": 64.39,
+   "text": "mais entrada",
+   "words": [
+    {
+     "word": "mais",
+     "start": 63.44,
+     "end": 63.68
+    },
+    {
+     "word": "entrada",
+     "start": 63.68,
+     "end": 64.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.48,
+   "end": 70.27,
+   "text": "Esse aqui tem bife",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 69.48,
+     "end": 69.64
+    },
+    {
+     "word": "aqui",
+     "start": 69.64,
+     "end": 69.76
+    },
+    {
+     "word": "tem",
+     "start": 69.76,
+     "end": 69.92
+    },
+    {
+     "word": "bife",
+     "start": 69.92,
+     "end": 70.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.31,
+   "end": 70.89,
+   "text": "de alho, bife",
+   "words": [
+    {
+     "word": "de",
+     "start": 70.31,
+     "end": 70.51
+    },
+    {
+     "word": "alho,",
+     "start": 70.51,
+     "end": 70.69
+    },
+    {
+     "word": "bife",
+     "start": 70.77,
+     "end": 70.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.93,
+   "end": 71.76,
+   "text": "de pimenta",
+   "words": [
+    {
+     "word": "de",
+     "start": 70.93,
+     "end": 71.05
+    },
+    {
+     "word": "pimenta",
+     "start": 71.05,
+     "end": 71.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.99,
+   "end": 73.3,
+   "text": "alcatra, lombo",
+   "words": [
+    {
+     "word": "alcatra,",
+     "start": 71.99,
+     "end": 72.59
+    },
+    {
+     "word": "lombo",
+     "start": 72.77,
+     "end": 73.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.37,
+   "end": 74.16,
+   "text": "lombo",
+   "words": [
+    {
+     "word": "lombo",
+     "start": 73.37,
+     "end": 74.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.51,
+   "end": 75.78,
+   "text": "picanha",
+   "words": [
+    {
+     "word": "picanha",
+     "start": 74.51,
+     "end": 75.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.65,
+   "end": 80.26,
+   "text": "Tem o quê?",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 79.65,
+     "end": 79.81
+    },
+    {
+     "word": "o",
+     "start": 79.81,
+     "end": 79.95
+    },
+    {
+     "word": "quê?",
+     "start": 79.95,
+     "end": 80.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.61,
+   "end": 81.97,
+   "text": "Esse aqui tem lombo",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 80.61,
+     "end": 80.89
+    },
+    {
+     "word": "aqui",
+     "start": 80.89,
+     "end": 81.01
+    },
+    {
+     "word": "tem",
+     "start": 81.01,
+     "end": 81.29
+    },
+    {
+     "word": "lombo",
+     "start": 81.29,
+     "end": 81.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.01,
+   "end": 83.71,
+   "text": "a mais Lombo",
+   "words": [
+    {
+     "word": "a",
+     "start": 82.01,
+     "end": 82.23
+    },
+    {
+     "word": "mais",
+     "start": 82.28,
+     "end": 82.56
+    },
+    {
+     "word": "Lombo",
+     "start": 82.56,
+     "end": 83.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.25,
+   "end": 85.56,
+   "text": "bife de alho",
+   "words": [
+    {
+     "word": "bife",
+     "start": 84.25,
+     "end": 84.65
+    },
+    {
+     "word": "de",
+     "start": 84.65,
+     "end": 84.93
+    },
+    {
+     "word": "alho",
+     "start": 84.93,
+     "end": 85.56
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
