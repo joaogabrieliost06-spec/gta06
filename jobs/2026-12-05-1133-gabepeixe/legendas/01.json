@@ -1,0 +1,713 @@
+{
+ "segments": [
+  {
+   "start": 1.52,
+   "end": 2.16,
+   "text": "vou te falar",
+   "words": [
+    {
+     "word": "vou",
+     "start": 1.52,
+     "end": 1.92
+    },
+    {
+     "word": "te",
+     "start": 1.92,
+     "end": 2.08
+    },
+    {
+     "word": "falar",
+     "start": 2.08,
+     "end": 2.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.2,
+   "end": 2.99,
+   "text": "uma parada já",
+   "words": [
+    {
+     "word": "uma",
+     "start": 2.2,
+     "end": 2.3
+    },
+    {
+     "word": "parada",
+     "start": 2.3,
+     "end": 2.54
+    },
+    {
+     "word": "já",
+     "start": 2.54,
+     "end": 2.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.58,
+   "end": 5.11,
+   "text": "tá, a",
+   "words": [
+    {
+     "word": "tá,",
+     "start": 3.58,
+     "end": 4.04
+    },
+    {
+     "word": "a",
+     "start": 4.24,
+     "end": 5.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.94,
+   "end": 6.8,
+   "text": "pra você ver que ela é, ela",
+   "words": [
+    {
+     "word": "pra",
+     "start": 5.94,
+     "end": 6.08
+    },
+    {
+     "word": "você",
+     "start": 6.08,
+     "end": 6.22
+    },
+    {
+     "word": "ver",
+     "start": 6.22,
+     "end": 6.32
+    },
+    {
+     "word": "que",
+     "start": 6.32,
+     "end": 6.44
+    },
+    {
+     "word": "ela",
+     "start": 6.44,
+     "end": 6.58
+    },
+    {
+     "word": "é,",
+     "start": 6.58,
+     "end": 6.66
+    },
+    {
+     "word": "ela",
+     "start": 6.7,
+     "end": 6.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.84,
+   "end": 7.44,
+   "text": "é",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.84,
+     "end": 7.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.32,
+   "end": 12.34,
+   "text": "caralho, mano, isso",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 9.32,
+     "end": 11.04
+    },
+    {
+     "word": "mano,",
+     "start": 11.22,
+     "end": 11.3
+    },
+    {
+     "word": "isso",
+     "start": 11.74,
+     "end": 12.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.38,
+   "end": 12.88,
+   "text": "aqui não é carne",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 12.38,
+     "end": 12.56
+    },
+    {
+     "word": "não",
+     "start": 12.56,
+     "end": 12.7
+    },
+    {
+     "word": "é",
+     "start": 12.7,
+     "end": 12.75
+    },
+    {
+     "word": "carne",
+     "start": 12.75,
+     "end": 12.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.92,
+   "end": 13.52,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 12.92,
+     "end": 13.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.14,
+   "end": 16.79,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 16.14,
+     "end": 16.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.43,
+   "end": 20.64,
+   "text": "shoyu na carne, ó",
+   "words": [
+    {
+     "word": "shoyu",
+     "start": 19.43,
+     "end": 19.77
+    },
+    {
+     "word": "na",
+     "start": 19.77,
+     "end": 19.91
+    },
+    {
+     "word": "carne,",
+     "start": 19.91,
+     "end": 20.21
+    },
+    {
+     "word": "ó",
+     "start": 20.31,
+     "end": 20.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.39,
+   "end": 23.31,
+   "text": "esse aqui é muito",
+   "words": [
+    {
+     "word": "esse",
+     "start": 22.39,
+     "end": 22.61
+    },
+    {
+     "word": "aqui",
+     "start": 22.61,
+     "end": 22.87
+    },
+    {
+     "word": "é",
+     "start": 22.87,
+     "end": 23.07
+    },
+    {
+     "word": "muito",
+     "start": 23.07,
+     "end": 23.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.35,
+   "end": 24.04,
+   "text": "grave",
+   "words": [
+    {
+     "word": "grave",
+     "start": 23.35,
+     "end": 24.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.03,
+   "end": 25.77,
+   "text": "cara, com 5 dias",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 25.03,
+     "end": 25.29
+    },
+    {
+     "word": "com",
+     "start": 25.41,
+     "end": 25.47
+    },
+    {
+     "word": "5",
+     "start": 25.47,
+     "end": 25.71
+    },
+    {
+     "word": "dias",
+     "start": 25.71,
+     "end": 25.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.81,
+   "end": 26.86,
+   "text": "mastigando isso aqui, peraí",
+   "words": [
+    {
+     "word": "mastigando",
+     "start": 25.81,
+     "end": 26.19
+    },
+    {
+     "word": "isso",
+     "start": 26.19,
+     "end": 26.25
+    },
+    {
+     "word": "aqui,",
+     "start": 26.25,
+     "end": 26.35
+    },
+    {
+     "word": "peraí",
+     "start": 26.47,
+     "end": 26.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.73,
+   "end": 28.81,
+   "text": "duro, tá com shoyu",
+   "words": [
+    {
+     "word": "duro,",
+     "start": 27.73,
+     "end": 28.03
+    },
+    {
+     "word": "tá",
+     "start": 28.13,
+     "end": 28.25
+    },
+    {
+     "word": "com",
+     "start": 28.25,
+     "end": 28.39
+    },
+    {
+     "word": "shoyu",
+     "start": 28.39,
+     "end": 28.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.85,
+   "end": 29.62,
+   "text": "tá doce",
+   "words": [
+    {
+     "word": "tá",
+     "start": 28.85,
+     "end": 28.95
+    },
+    {
+     "word": "doce",
+     "start": 28.95,
+     "end": 29.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.52,
+   "end": 41.25,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 40.52,
+     "end": 41.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.72,
+   "end": 43.98,
+   "text": "existe isso",
+   "words": [
+    {
+     "word": "existe",
+     "start": 42.72,
+     "end": 43.62
+    },
+    {
+     "word": "isso",
+     "start": 43.62,
+     "end": 43.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.02,
+   "end": 50.36,
+   "text": "existe",
+   "words": [
+    {
+     "word": "existe",
+     "start": 44.02,
+     "end": 50.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.4,
+   "end": 51.88,
+   "text": "que a carne caiu",
+   "words": [
+    {
+     "word": "que",
+     "start": 50.4,
+     "end": 51.34
+    },
+    {
+     "word": "a",
+     "start": 51.34,
+     "end": 51.56
+    },
+    {
+     "word": "carne",
+     "start": 51.56,
+     "end": 51.62
+    },
+    {
+     "word": "caiu",
+     "start": 51.62,
+     "end": 51.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.92,
+   "end": 52.71,
+   "text": "no chão inteiro",
+   "words": [
+    {
+     "word": "no",
+     "start": 51.92,
+     "end": 52.0
+    },
+    {
+     "word": "chão",
+     "start": 52.0,
+     "end": 52.22
+    },
+    {
+     "word": "inteiro",
+     "start": 52.22,
+     "end": 52.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.62,
+   "end": 54.91,
+   "text": "Está doce mesmo",
+   "words": [
+    {
+     "word": "Está",
+     "start": 53.62,
+     "end": 54.1
+    },
+    {
+     "word": "doce",
+     "start": 54.1,
+     "end": 54.42
+    },
+    {
+     "word": "mesmo",
+     "start": 54.42,
+     "end": 54.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.96,
+   "end": 56.12,
+   "text": "Nossa, está muito",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 54.96,
+     "end": 55.32
+    },
+    {
+     "word": "está",
+     "start": 55.56,
+     "end": 55.66
+    },
+    {
+     "word": "muito",
+     "start": 55.66,
+     "end": 56.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.16,
+   "end": 56.76,
+   "text": "bem",
+   "words": [
+    {
+     "word": "bem",
+     "start": 56.16,
+     "end": 56.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.14,
+   "end": 64.35,
+   "text": "Eu esperava",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 63.14,
+     "end": 63.62
+    },
+    {
+     "word": "esperava",
+     "start": 63.62,
+     "end": 64.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.58,
+   "end": 70.36,
+   "text": "esse shoyu nada",
+   "words": [
+    {
+     "word": "esse",
+     "start": 69.58,
+     "end": 70.06
+    },
+    {
+     "word": "shoyu",
+     "start": 70.06,
+     "end": 70.28
+    },
+    {
+     "word": "nada",
+     "start": 70.28,
+     "end": 70.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.4,
+   "end": 71.0,
+   "text": "a ver",
+   "words": [
+    {
+     "word": "a",
+     "start": 70.4,
+     "end": 70.56
+    },
+    {
+     "word": "ver",
+     "start": 70.56,
+     "end": 71.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.72,
+   "end": 75.5,
+   "text": "Galera, shoyu",
+   "words": [
+    {
+     "word": "Galera,",
+     "start": 74.72,
+     "end": 75.2
+    },
+    {
+     "word": "shoyu",
+     "start": 75.36,
+     "end": 75.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.54,
+   "end": 76.57,
+   "text": "na carne, viado",
+   "words": [
+    {
+     "word": "na",
+     "start": 75.54,
+     "end": 75.68
+    },
+    {
+     "word": "carne,",
+     "start": 75.68,
+     "end": 76.0
+    },
+    {
+     "word": "viado",
+     "start": 76.14,
+     "end": 76.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.74,
+   "end": 78.47,
+   "text": "Roubou",
+   "words": [
+    {
+     "word": "Roubou",
+     "start": 77.74,
+     "end": 78.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.96,
+   "end": 81.0,
+   "text": "Aí jogou um brócolis",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 79.96,
+     "end": 80.44
+    },
+    {
+     "word": "jogou",
+     "start": 80.44,
+     "end": 80.68
+    },
+    {
+     "word": "um",
+     "start": 80.68,
+     "end": 80.8
+    },
+    {
+     "word": "brócolis",
+     "start": 80.8,
+     "end": 81.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.04,
+   "end": 82.2,
+   "text": "de enfeite E",
+   "words": [
+    {
+     "word": "de",
+     "start": 81.04,
+     "end": 81.22
+    },
+    {
+     "word": "enfeite",
+     "start": 81.22,
+     "end": 81.72
+    },
+    {
+     "word": "E",
+     "start": 81.72,
+     "end": 82.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.24,
+   "end": 83.81,
+   "text": "um tomate desgastado",
+   "words": [
+    {
+     "word": "um",
+     "start": 82.24,
+     "end": 82.34
+    },
+    {
+     "word": "tomate",
+     "start": 82.34,
+     "end": 82.78
+    },
+    {
+     "word": "desgastado",
+     "start": 82.78,
+     "end": 83.81
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
