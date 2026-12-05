@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Bazabo, Stag, estagiário, Yuri, Monte Fuji, Mishima Skywalk, ponte suspensa, tirolesa, rapel, patinete, TikTok, vlog, live, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:10", "fim": "0:01:50", "titulo": "PATINETE QUE PEGA 80 KM/H"},
+  {"id": "02", "inicio": "0:04:39", "fim": "0:06:03", "titulo": "AQUI NÃO PODE FAZER LIVE"},
+  {"id": "03", "inicio": "0:11:24", "fim": "0:12:05", "titulo": "NÃO SABIA QUE O MONTE FUJI ERA TÃO PERTO"},
+  {"id": "04", "inicio": "0:12:12", "fim": "0:13:04", "titulo": "A PONTE BALANÇA PRA CARALHO"},
+  {"id": "05", "inicio": "0:18:07", "fim": "0:19:26", "titulo": "EU NÃO QUERO DESCER NA TIROLESA"}
+ ]
+}
