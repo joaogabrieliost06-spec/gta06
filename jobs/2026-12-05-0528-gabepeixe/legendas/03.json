@@ -1,0 +1,736 @@
+{
+ "segments": [
+  {
+   "start": 1.94,
+   "end": 2.84,
+   "text": "Quem que mandou esse",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 1.94,
+     "end": 2.46
+    },
+    {
+     "word": "que",
+     "start": 2.46,
+     "end": 2.54
+    },
+    {
+     "word": "mandou",
+     "start": 2.54,
+     "end": 2.76
+    },
+    {
+     "word": "esse",
+     "start": 2.76,
+     "end": 2.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.88,
+   "end": 3.69,
+   "text": "sonete aí, mano?",
+   "words": [
+    {
+     "word": "sonete",
+     "start": 2.88,
+     "end": 3.14
+    },
+    {
+     "word": "aí,",
+     "start": 3.14,
+     "end": 3.3
+    },
+    {
+     "word": "mano?",
+     "start": 3.32,
+     "end": 3.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.5,
+   "end": 5.9,
+   "text": "Dinossauro mandou 10",
+   "words": [
+    {
+     "word": "Dinossauro",
+     "start": 4.5,
+     "end": 5.02
+    },
+    {
+     "word": "mandou",
+     "start": 5.02,
+     "end": 5.52
+    },
+    {
+     "word": "10",
+     "start": 5.52,
+     "end": 5.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.94,
+   "end": 6.67,
+   "text": "reais",
+   "words": [
+    {
+     "word": "reais",
+     "start": 5.94,
+     "end": 6.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.88,
+   "end": 8.26,
+   "text": "o Dibifan rapaziada",
+   "words": [
+    {
+     "word": "o",
+     "start": 6.88,
+     "end": 6.92
+    },
+    {
+     "word": "Dibifan",
+     "start": 6.92,
+     "end": 7.56
+    },
+    {
+     "word": "rapaziada",
+     "start": 7.56,
+     "end": 8.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.3,
+   "end": 9.78,
+   "text": "do carro, absorve",
+   "words": [
+    {
+     "word": "do",
+     "start": 8.3,
+     "end": 8.5
+    },
+    {
+     "word": "carro,",
+     "start": 8.5,
+     "end": 8.92
+    },
+    {
+     "word": "absorve",
+     "start": 9.06,
+     "end": 9.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.82,
+   "end": 10.96,
+   "text": "Gabi, vê se tá",
+   "words": [
+    {
+     "word": "Gabi,",
+     "start": 9.82,
+     "end": 10.36
+    },
+    {
+     "word": "vê",
+     "start": 10.52,
+     "end": 10.68
+    },
+    {
+     "word": "se",
+     "start": 10.68,
+     "end": 10.8
+    },
+    {
+     "word": "tá",
+     "start": 10.8,
+     "end": 10.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.0,
+   "end": 11.72,
+   "text": "igual a porra",
+   "words": [
+    {
+     "word": "igual",
+     "start": 11.0,
+     "end": 11.32
+    },
+    {
+     "word": "a",
+     "start": 11.32,
+     "end": 11.46
+    },
+    {
+     "word": "porra",
+     "start": 11.46,
+     "end": 11.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.76,
+   "end": 13.01,
+   "text": "do Windows XP",
+   "words": [
+    {
+     "word": "do",
+     "start": 11.76,
+     "end": 11.94
+    },
+    {
+     "word": "Windows",
+     "start": 11.94,
+     "end": 12.26
+    },
+    {
+     "word": "XP",
+     "start": 12.26,
+     "end": 13.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.26,
+   "end": 14.3,
+   "text": "não tem nem perigo",
+   "words": [
+    {
+     "word": "não",
+     "start": 13.26,
+     "end": 13.38
+    },
+    {
+     "word": "tem",
+     "start": 13.38,
+     "end": 13.62
+    },
+    {
+     "word": "nem",
+     "start": 13.62,
+     "end": 13.82
+    },
+    {
+     "word": "perigo",
+     "start": 13.82,
+     "end": 14.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.34,
+   "end": 15.72,
+   "text": "o e o Stag",
+   "words": [
+    {
+     "word": "o",
+     "start": 14.34,
+     "end": 14.48
+    },
+    {
+     "word": "e",
+     "start": 14.9,
+     "end": 15.24
+    },
+    {
+     "word": "o",
+     "start": 15.24,
+     "end": 15.34
+    },
+    {
+     "word": "Stag",
+     "start": 15.34,
+     "end": 15.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.76,
+   "end": 17.06,
+   "text": "não tirar um cochilo",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.76,
+     "end": 16.04
+    },
+    {
+     "word": "tirar",
+     "start": 16.04,
+     "end": 16.36
+    },
+    {
+     "word": "um",
+     "start": 16.36,
+     "end": 16.58
+    },
+    {
+     "word": "cochilo",
+     "start": 16.58,
+     "end": 17.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.1,
+   "end": 18.38,
+   "text": "nesse banco de trás",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 17.1,
+     "end": 17.4
+    },
+    {
+     "word": "banco",
+     "start": 17.4,
+     "end": 17.8
+    },
+    {
+     "word": "de",
+     "start": 17.8,
+     "end": 18.04
+    },
+    {
+     "word": "trás",
+     "start": 18.04,
+     "end": 18.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.42,
+   "end": 19.47,
+   "text": "Porra",
+   "words": [
+    {
+     "word": "Porra",
+     "start": 18.42,
+     "end": 19.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.29,
+   "end": 23.79,
+   "text": "Alain mandou 10",
+   "words": [
+    {
+     "word": "Alain",
+     "start": 23.29,
+     "end": 23.33
+    },
+    {
+     "word": "mandou",
+     "start": 23.33,
+     "end": 23.59
+    },
+    {
+     "word": "10",
+     "start": 23.59,
+     "end": 23.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.83,
+   "end": 24.46,
+   "text": "reais",
+   "words": [
+    {
+     "word": "reais",
+     "start": 23.83,
+     "end": 24.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.89,
+   "end": 25.37,
+   "text": "aí Alain vai",
+   "words": [
+    {
+     "word": "aí",
+     "start": 24.89,
+     "end": 25.07
+    },
+    {
+     "word": "Alain",
+     "start": 25.07,
+     "end": 25.27
+    },
+    {
+     "word": "vai",
+     "start": 25.27,
+     "end": 25.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.41,
+   "end": 26.14,
+   "text": "se fuder",
+   "words": [
+    {
+     "word": "se",
+     "start": 25.41,
+     "end": 25.55
+    },
+    {
+     "word": "fuder",
+     "start": 25.55,
+     "end": 26.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.49,
+   "end": 27.62,
+   "text": "filho é o caralho",
+   "words": [
+    {
+     "word": "filho",
+     "start": 26.49,
+     "end": 26.77
+    },
+    {
+     "word": "é",
+     "start": 26.77,
+     "end": 26.85
+    },
+    {
+     "word": "o",
+     "start": 26.85,
+     "end": 26.91
+    },
+    {
+     "word": "caralho",
+     "start": 26.91,
+     "end": 27.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.69,
+   "end": 29.12,
+   "text": "nós é gangsta, porra",
+   "words": [
+    {
+     "word": "nós",
+     "start": 27.69,
+     "end": 27.85
+    },
+    {
+     "word": "é",
+     "start": 27.85,
+     "end": 28.05
+    },
+    {
+     "word": "gangsta,",
+     "start": 28.05,
+     "end": 28.33
+    },
+    {
+     "word": "porra",
+     "start": 28.57,
+     "end": 29.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.37,
+   "end": 30.92,
+   "text": "Nós é gangsta, o",
+   "words": [
+    {
+     "word": "Nós",
+     "start": 29.37,
+     "end": 29.73
+    },
+    {
+     "word": "é",
+     "start": 29.73,
+     "end": 29.99
+    },
+    {
+     "word": "gangsta,",
+     "start": 29.99,
+     "end": 30.43
+    },
+    {
+     "word": "o",
+     "start": 30.51,
+     "end": 30.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.91,
+   "end": 32.71,
+   "text": "chat é gangsta",
+   "words": [
+    {
+     "word": "chat",
+     "start": 31.91,
+     "end": 32.07
+    },
+    {
+     "word": "é",
+     "start": 32.07,
+     "end": 32.25
+    },
+    {
+     "word": "gangsta",
+     "start": 32.25,
+     "end": 32.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.75,
+   "end": 33.7,
+   "text": "vocês",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 32.75,
+     "end": 33.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.33,
+   "end": 35.35,
+   "text": "são os mais",
+   "words": [
+    {
+     "word": "são",
+     "start": 34.33,
+     "end": 35.01
+    },
+    {
+     "word": "os",
+     "start": 35.01,
+     "end": 35.19
+    },
+    {
+     "word": "mais",
+     "start": 35.19,
+     "end": 35.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.39,
+   "end": 36.12,
+   "text": "e mais, né?",
+   "words": [
+    {
+     "word": "e",
+     "start": 35.39,
+     "end": 35.53
+    },
+    {
+     "word": "mais,",
+     "start": 35.53,
+     "end": 35.69
+    },
+    {
+     "word": "né?",
+     "start": 35.79,
+     "end": 36.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.16,
+   "end": 39.97,
+   "text": "Gangster",
+   "words": [
+    {
+     "word": "Gangster",
+     "start": 39.16,
+     "end": 39.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.38,
+   "end": 40.9,
+   "text": "Gangster",
+   "words": [
+    {
+     "word": "Gangster",
+     "start": 40.38,
+     "end": 40.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.94,
+   "end": 41.84,
+   "text": "me pega também",
+   "words": [
+    {
+     "word": "me",
+     "start": 40.94,
+     "end": 41.14
+    },
+    {
+     "word": "pega",
+     "start": 41.14,
+     "end": 41.48
+    },
+    {
+     "word": "também",
+     "start": 41.48,
+     "end": 41.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.88,
+   "end": 42.53,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 41.88,
+     "end": 42.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.62,
+   "end": 43.35,
+   "text": "Gangster",
+   "words": [
+    {
+     "word": "Gangster",
+     "start": 42.62,
+     "end": 43.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.39,
+   "end": 45.32,
+   "text": "Oppa Gangnam Style",
+   "words": [
+    {
+     "word": "Oppa",
+     "start": 43.39,
+     "end": 43.867
+    },
+    {
+     "word": "Gangnam",
+     "start": 43.867,
+     "end": 44.63
+    },
+    {
+     "word": "Style",
+     "start": 44.63,
+     "end": 45.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.53,
+   "end": 47.34,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 46.53,
+     "end": 47.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.83,
+   "end": 49.87,
+   "text": "é loucura, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 48.83,
+     "end": 48.89
+    },
+    {
+     "word": "loucura,",
+     "start": 48.89,
+     "end": 49.63
+    },
+    {
+     "word": "mano",
+     "start": 49.73,
+     "end": 49.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.91,
+   "end": 50.94,
+   "text": "É loucura, loucura",
+   "words": [
+    {
+     "word": "É",
+     "start": 49.91,
+     "end": 49.97
+    },
+    {
+     "word": "loucura,",
+     "start": 49.97,
+     "end": 50.31
+    },
+    {
+     "word": "loucura",
+     "start": 50.37,
+     "end": 50.94
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

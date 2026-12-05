@@ -1,0 +1,1228 @@
+{
+ "segments": [
+  {
+   "start": 0.59,
+   "end": 1.67,
+   "text": "Eu não sei que deu errado",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.59,
+     "end": 0.67
+    },
+    {
+     "word": "não",
+     "start": 0.67,
+     "end": 0.72
+    },
+    {
+     "word": "sei",
+     "start": 0.72,
+     "end": 0.91
+    },
+    {
+     "word": "que",
+     "start": 0.91,
+     "end": 1.05
+    },
+    {
+     "word": "deu",
+     "start": 1.05,
+     "end": 1.19
+    },
+    {
+     "word": "errado",
+     "start": 1.19,
+     "end": 1.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.71,
+   "end": 3.17,
+   "text": "queria muito comprar",
+   "words": [
+    {
+     "word": "queria",
+     "start": 1.71,
+     "end": 2.63
+    },
+    {
+     "word": "muito",
+     "start": 2.63,
+     "end": 2.89
+    },
+    {
+     "word": "comprar",
+     "start": 2.89,
+     "end": 3.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.21,
+   "end": 3.93,
+   "text": "um carro, mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 3.21,
+     "end": 3.31
+    },
+    {
+     "word": "carro,",
+     "start": 3.31,
+     "end": 3.59
+    },
+    {
+     "word": "mano",
+     "start": 3.61,
+     "end": 3.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.97,
+   "end": 5.31,
+   "text": "AG28 mandou 10",
+   "words": [
+    {
+     "word": "AG28",
+     "start": 3.97,
+     "end": 4.53
+    },
+    {
+     "word": "mandou",
+     "start": 4.53,
+     "end": 5.07
+    },
+    {
+     "word": "10",
+     "start": 5.07,
+     "end": 5.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.35,
+   "end": 6.02,
+   "text": "reais",
+   "words": [
+    {
+     "word": "reais",
+     "start": 5.35,
+     "end": 6.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.43,
+   "end": 7.69,
+   "text": "fala, RPZD, muito",
+   "words": [
+    {
+     "word": "fala,",
+     "start": 6.43,
+     "end": 6.63
+    },
+    {
+     "word": "RPZD,",
+     "start": 6.73,
+     "end": 7.35
+    },
+    {
+     "word": "muito",
+     "start": 7.35,
+     "end": 7.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.73,
+   "end": 8.49,
+   "text": "bom o que vocês",
+   "words": [
+    {
+     "word": "bom",
+     "start": 7.73,
+     "end": 7.95
+    },
+    {
+     "word": "o",
+     "start": 7.95,
+     "end": 8.05
+    },
+    {
+     "word": "que",
+     "start": 8.05,
+     "end": 8.17
+    },
+    {
+     "word": "vocês",
+     "start": 8.17,
+     "end": 8.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.53,
+   "end": 9.95,
+   "text": "estão fazendo Deixa",
+   "words": [
+    {
+     "word": "estão",
+     "start": 8.53,
+     "end": 8.81
+    },
+    {
+     "word": "fazendo",
+     "start": 8.81,
+     "end": 9.33
+    },
+    {
+     "word": "Deixa",
+     "start": 9.33,
+     "end": 9.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.99,
+   "end": 10.83,
+   "text": "eu falar, não sei",
+   "words": [
+    {
+     "word": "eu",
+     "start": 9.99,
+     "end": 10.15
+    },
+    {
+     "word": "falar,",
+     "start": 10.15,
+     "end": 10.45
+    },
+    {
+     "word": "não",
+     "start": 10.59,
+     "end": 10.67
+    },
+    {
+     "word": "sei",
+     "start": 10.67,
+     "end": 10.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.87,
+   "end": 11.33,
+   "text": "se tem aí",
+   "words": [
+    {
+     "word": "se",
+     "start": 10.87,
+     "end": 11.03
+    },
+    {
+     "word": "tem",
+     "start": 11.03,
+     "end": 11.21
+    },
+    {
+     "word": "aí",
+     "start": 11.21,
+     "end": 11.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.37,
+   "end": 12.45,
+   "text": "no Japão, mas queria",
+   "words": [
+    {
+     "word": "no",
+     "start": 11.37,
+     "end": 11.51
+    },
+    {
+     "word": "Japão,",
+     "start": 11.51,
+     "end": 11.91
+    },
+    {
+     "word": "mas",
+     "start": 11.99,
+     "end": 12.21
+    },
+    {
+     "word": "queria",
+     "start": 12.21,
+     "end": 12.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.49,
+   "end": 13.47,
+   "text": "muito ver vocês",
+   "words": [
+    {
+     "word": "muito",
+     "start": 12.49,
+     "end": 12.87
+    },
+    {
+     "word": "ver",
+     "start": 12.87,
+     "end": 13.09
+    },
+    {
+     "word": "vocês",
+     "start": 13.09,
+     "end": 13.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.51,
+   "end": 14.23,
+   "text": "provando tipo",
+   "words": [
+    {
+     "word": "provando",
+     "start": 13.51,
+     "end": 13.97
+    },
+    {
+     "word": "tipo",
+     "start": 13.97,
+     "end": 14.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.27,
+   "end": 15.59,
+   "text": "escorpião, gafanhoto",
+   "words": [
+    {
+     "word": "escorpião,",
+     "start": 14.27,
+     "end": 14.97
+    },
+    {
+     "word": "gafanhoto",
+     "start": 14.97,
+     "end": 15.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.63,
+   "end": 16.41,
+   "text": "e luto, essas coisas",
+   "words": [
+    {
+     "word": "e",
+     "start": 15.63,
+     "end": 15.73
+    },
+    {
+     "word": "luto,",
+     "start": 15.73,
+     "end": 15.85
+    },
+    {
+     "word": "essas",
+     "start": 16.03,
+     "end": 16.08
+    },
+    {
+     "word": "coisas",
+     "start": 16.08,
+     "end": 16.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.45,
+   "end": 17.34,
+   "text": "na China tem, não",
+   "words": [
+    {
+     "word": "na",
+     "start": 16.45,
+     "end": 16.69
+    },
+    {
+     "word": "China",
+     "start": 16.69,
+     "end": 16.95
+    },
+    {
+     "word": "tem,",
+     "start": 16.95,
+     "end": 17.19
+    },
+    {
+     "word": "não",
+     "start": 17.29,
+     "end": 17.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.37,
+   "end": 18.27,
+   "text": "sei se no Japão",
+   "words": [
+    {
+     "word": "sei",
+     "start": 17.37,
+     "end": 17.57
+    },
+    {
+     "word": "se",
+     "start": 17.57,
+     "end": 17.75
+    },
+    {
+     "word": "no",
+     "start": 17.75,
+     "end": 17.87
+    },
+    {
+     "word": "Japão",
+     "start": 17.87,
+     "end": 18.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.31,
+   "end": 19.42,
+   "text": "tem você Falou",
+   "words": [
+    {
+     "word": "tem",
+     "start": 18.31,
+     "end": 18.43
+    },
+    {
+     "word": "você",
+     "start": 18.43,
+     "end": 18.83
+    },
+    {
+     "word": "Falou",
+     "start": 18.83,
+     "end": 19.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.63,
+   "end": 22.31,
+   "text": "que não tem aqui",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.63,
+     "end": 21.73
+    },
+    {
+     "word": "não",
+     "start": 21.73,
+     "end": 21.87
+    },
+    {
+     "word": "tem",
+     "start": 21.87,
+     "end": 22.07
+    },
+    {
+     "word": "aqui",
+     "start": 22.07,
+     "end": 22.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.35,
+   "end": 22.85,
+   "text": "eu pensei que tinha",
+   "words": [
+    {
+     "word": "eu",
+     "start": 22.35,
+     "end": 22.37
+    },
+    {
+     "word": "pensei",
+     "start": 22.37,
+     "end": 22.65
+    },
+    {
+     "word": "que",
+     "start": 22.65,
+     "end": 22.71
+    },
+    {
+     "word": "tinha",
+     "start": 22.71,
+     "end": 22.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.89,
+   "end": 24.15,
+   "text": "também, não falei que isso é coisa",
+   "words": [
+    {
+     "word": "também,",
+     "start": 22.89,
+     "end": 23.25
+    },
+    {
+     "word": "não",
+     "start": 23.35,
+     "end": 23.41
+    },
+    {
+     "word": "falei",
+     "start": 23.41,
+     "end": 23.57
+    },
+    {
+     "word": "que",
+     "start": 23.77,
+     "end": 23.95
+    },
+    {
+     "word": "isso",
+     "start": 23.95,
+     "end": 24.05
+    },
+    {
+     "word": "é",
+     "start": 24.05,
+     "end": 24.1
+    },
+    {
+     "word": "coisa",
+     "start": 24.1,
+     "end": 24.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.19,
+   "end": 24.91,
+   "text": "da Tailândia",
+   "words": [
+    {
+     "word": "da",
+     "start": 24.19,
+     "end": 24.33
+    },
+    {
+     "word": "Tailândia",
+     "start": 24.33,
+     "end": 24.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.95,
+   "end": 25.57,
+   "text": "pelo menos num vídeo",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 24.95,
+     "end": 25.13
+    },
+    {
+     "word": "menos",
+     "start": 25.13,
+     "end": 25.31
+    },
+    {
+     "word": "num",
+     "start": 25.31,
+     "end": 25.43
+    },
+    {
+     "word": "vídeo",
+     "start": 25.43,
+     "end": 25.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.61,
+   "end": 26.24,
+   "text": "da Tailândia eu vi",
+   "words": [
+    {
+     "word": "da",
+     "start": 25.61,
+     "end": 25.73
+    },
+    {
+     "word": "Tailândia",
+     "start": 25.73,
+     "end": 26.05
+    },
+    {
+     "word": "eu",
+     "start": 26.05,
+     "end": 26.19
+    },
+    {
+     "word": "vi",
+     "start": 26.19,
+     "end": 26.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.27,
+   "end": 27.01,
+   "text": "que isso é coisa",
+   "words": [
+    {
+     "word": "que",
+     "start": 26.27,
+     "end": 26.35
+    },
+    {
+     "word": "isso",
+     "start": 26.35,
+     "end": 26.47
+    },
+    {
+     "word": "é",
+     "start": 26.47,
+     "end": 26.69
+    },
+    {
+     "word": "coisa",
+     "start": 26.69,
+     "end": 27.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.05,
+   "end": 27.74,
+   "text": "de gringo",
+   "words": [
+    {
+     "word": "de",
+     "start": 27.05,
+     "end": 27.17
+    },
+    {
+     "word": "gringo",
+     "start": 27.17,
+     "end": 27.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.01,
+   "end": 28.7,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 28.01,
+     "end": 28.17
+    },
+    {
+     "word": "ligado?",
+     "start": 28.17,
+     "end": 28.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.98,
+   "end": 30.24,
+   "text": "Tipo assim, eles botam lá nas ruas",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 28.98,
+     "end": 29.14
+    },
+    {
+     "word": "assim,",
+     "start": 29.14,
+     "end": 29.28
+    },
+    {
+     "word": "eles",
+     "start": 29.32,
+     "end": 29.46
+    },
+    {
+     "word": "botam",
+     "start": 29.46,
+     "end": 29.82
+    },
+    {
+     "word": "lá",
+     "start": 29.82,
+     "end": 29.94
+    },
+    {
+     "word": "nas",
+     "start": 29.94,
+     "end": 30.12
+    },
+    {
+     "word": "ruas",
+     "start": 30.12,
+     "end": 30.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.28,
+   "end": 30.86,
+   "text": "porque é famoso",
+   "words": [
+    {
+     "word": "porque",
+     "start": 30.28,
+     "end": 30.46
+    },
+    {
+     "word": "é",
+     "start": 30.46,
+     "end": 30.56
+    },
+    {
+     "word": "famoso",
+     "start": 30.56,
+     "end": 30.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.9,
+   "end": 31.93,
+   "text": "nos vídeos e tal",
+   "words": [
+    {
+     "word": "nos",
+     "start": 30.9,
+     "end": 31.12
+    },
+    {
+     "word": "vídeos",
+     "start": 31.12,
+     "end": 31.38
+    },
+    {
+     "word": "e",
+     "start": 31.38,
+     "end": 31.56
+    },
+    {
+     "word": "tal",
+     "start": 31.56,
+     "end": 31.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.98,
+   "end": 32.92,
+   "text": "Mas nem eles comem",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 31.98,
+     "end": 32.28
+    },
+    {
+     "word": "nem",
+     "start": 32.28,
+     "end": 32.44
+    },
+    {
+     "word": "eles",
+     "start": 32.44,
+     "end": 32.64
+    },
+    {
+     "word": "comem",
+     "start": 32.64,
+     "end": 32.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.96,
+   "end": 33.96,
+   "text": "assim no dia a dia, não comem",
+   "words": [
+    {
+     "word": "assim",
+     "start": 32.96,
+     "end": 33.04
+    },
+    {
+     "word": "no",
+     "start": 33.04,
+     "end": 33.16
+    },
+    {
+     "word": "dia",
+     "start": 33.16,
+     "end": 33.24
+    },
+    {
+     "word": "a",
+     "start": 33.24,
+     "end": 33.38
+    },
+    {
+     "word": "dia,",
+     "start": 33.38,
+     "end": 33.46
+    },
+    {
+     "word": "não",
+     "start": 33.58,
+     "end": 33.68
+    },
+    {
+     "word": "comem",
+     "start": 33.68,
+     "end": 33.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.0,
+   "end": 34.6,
+   "text": "tipo",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 34.0,
+     "end": 34.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.46,
+   "end": 37.26,
+   "text": "escorpião, tá ligado?",
+   "words": [
+    {
+     "word": "escorpião,",
+     "start": 36.46,
+     "end": 36.92
+    },
+    {
+     "word": "tá",
+     "start": 37.08,
+     "end": 37.13
+    },
+    {
+     "word": "ligado?",
+     "start": 37.13,
+     "end": 37.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.3,
+   "end": 38.1,
+   "text": "Arroz com escorpião",
+   "words": [
+    {
+     "word": "Arroz",
+     "start": 37.3,
+     "end": 37.48
+    },
+    {
+     "word": "com",
+     "start": 37.48,
+     "end": 37.56
+    },
+    {
+     "word": "escorpião",
+     "start": 37.56,
+     "end": 38.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.14,
+   "end": 38.64,
+   "text": "pô, não existe",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 38.14,
+     "end": 38.22
+    },
+    {
+     "word": "não",
+     "start": 38.3,
+     "end": 38.35
+    },
+    {
+     "word": "existe",
+     "start": 38.35,
+     "end": 38.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.68,
+   "end": 39.84,
+   "text": "Isso aí é culpa turista mesmo",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 38.68,
+     "end": 38.74
+    },
+    {
+     "word": "aí",
+     "start": 38.74,
+     "end": 38.8
+    },
+    {
+     "word": "é",
+     "start": 38.8,
+     "end": 38.92
+    },
+    {
+     "word": "culpa",
+     "start": 38.92,
+     "end": 39.08
+    },
+    {
+     "word": "turista",
+     "start": 39.08,
+     "end": 39.54
+    },
+    {
+     "word": "mesmo",
+     "start": 39.54,
+     "end": 39.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.88,
+   "end": 40.48,
+   "text": "favor",
+   "words": [
+    {
+     "word": "favor",
+     "start": 39.88,
+     "end": 40.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.63,
+   "end": 42.15,
+   "text": "Não, mas nem arroz",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 41.63,
+     "end": 41.75
+    },
+    {
+     "word": "mas",
+     "start": 41.81,
+     "end": 41.89
+    },
+    {
+     "word": "nem",
+     "start": 41.89,
+     "end": 41.97
+    },
+    {
+     "word": "arroz",
+     "start": 41.97,
+     "end": 42.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.19,
+   "end": 43.23,
+   "text": "com escorpião não, tipo",
+   "words": [
+    {
+     "word": "com",
+     "start": 42.19,
+     "end": 42.29
+    },
+    {
+     "word": "escorpião",
+     "start": 42.29,
+     "end": 43.01
+    },
+    {
+     "word": "não,",
+     "start": 43.01,
+     "end": 43.07
+    },
+    {
+     "word": "tipo",
+     "start": 43.15,
+     "end": 43.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.27,
+   "end": 44.23,
+   "text": "espetinho de cura",
+   "words": [
+    {
+     "word": "espetinho",
+     "start": 43.27,
+     "end": 43.83
+    },
+    {
+     "word": "de",
+     "start": 43.83,
+     "end": 43.93
+    },
+    {
+     "word": "cura",
+     "start": 43.93,
+     "end": 44.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.27,
+   "end": 45.29,
+   "text": "ligado? É, pô, é isso",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 44.27,
+     "end": 44.55
+    },
+    {
+     "word": "É,",
+     "start": 44.75,
+     "end": 44.95
+    },
+    {
+     "word": "pô,",
+     "start": 45.03,
+     "end": 45.13
+    },
+    {
+     "word": "é",
+     "start": 45.15,
+     "end": 45.21
+    },
+    {
+     "word": "isso",
+     "start": 45.21,
+     "end": 45.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.33,
+   "end": 46.05,
+   "text": "que eu tô falando",
+   "words": [
+    {
+     "word": "que",
+     "start": 45.33,
+     "end": 45.39
+    },
+    {
+     "word": "eu",
+     "start": 45.39,
+     "end": 45.47
+    },
+    {
+     "word": "tô",
+     "start": 45.47,
+     "end": 45.55
+    },
+    {
+     "word": "falando",
+     "start": 45.55,
+     "end": 46.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.09,
+   "end": 47.25,
+   "text": "É de escorpião",
+   "words": [
+    {
+     "word": "É",
+     "start": 46.09,
+     "end": 46.39
+    },
+    {
+     "word": "de",
+     "start": 46.39,
+     "end": 46.51
+    },
+    {
+     "word": "escorpião",
+     "start": 46.51,
+     "end": 47.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.29,
+   "end": 49.29,
+   "text": "é de lagarta",
+   "words": [
+    {
+     "word": "é",
+     "start": 47.29,
+     "end": 47.41
+    },
+    {
+     "word": "de",
+     "start": 47.41,
+     "end": 47.67
+    },
+    {
+     "word": "lagarta",
+     "start": 47.67,
+     "end": 49.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.33,
+   "end": 50.57,
+   "text": "é de besouro",
+   "words": [
+    {
+     "word": "é",
+     "start": 49.33,
+     "end": 49.67
+    },
+    {
+     "word": "de",
+     "start": 49.67,
+     "end": 49.83
+    },
+    {
+     "word": "besouro",
+     "start": 49.83,
+     "end": 50.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.61,
+   "end": 51.45,
+   "text": "é de essas paradas",
+   "words": [
+    {
+     "word": "é",
+     "start": 50.61,
+     "end": 50.69
+    },
+    {
+     "word": "de",
+     "start": 50.69,
+     "end": 50.85
+    },
+    {
+     "word": "essas",
+     "start": 50.85,
+     "end": 51.13
+    },
+    {
+     "word": "paradas",
+     "start": 51.13,
+     "end": 51.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.49,
+   "end": 52.09,
+   "text": "assim",
+   "words": [
+    {
+     "word": "assim",
+     "start": 51.49,
+     "end": 52.09
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
