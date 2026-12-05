@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Yuri, estagiário, gyoza, lámen, Coca-Cola, Gotemba, outlet, sumô, iene, nabo, shoyu, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:05:19", "fim": "0:06:13", "titulo": "ISSO QUE É EXPERIÊNCIA"},
+  {"id": "02", "inicio": "0:06:26", "fim": "0:07:20", "titulo": "EU NÃO GOSTO DE COMIDA PELANDO"},
+  {"id": "03", "inicio": "0:09:14", "fim": "0:10:28", "titulo": "BARULHO NO MACARRÃO É ELOGIO"},
+  {"id": "04", "inicio": "0:11:03", "fim": "0:11:56", "titulo": "JÁ TÔ NA TERCEIRA COCA"},
+  {"id": "05", "inicio": "0:15:14", "fim": "0:16:34", "titulo": "ELE COME TUDO E NÃO ENGORDA"}
+ ]
+}
