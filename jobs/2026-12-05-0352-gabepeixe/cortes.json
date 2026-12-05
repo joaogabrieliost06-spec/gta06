@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Yuri, estagiário, Yu-Gi-Oh, Kaiba, Yugi, Joey, Dragão Branco de Olhos Azuis, Dragão Negro de Olhos Vermelhos, Charles do Bronx, UFC, LivePix, teletransporte, Miata, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:01", "fim": "0:02:35", "titulo": "QUEM LEVA, CHARLES OU DIEGO?"},
+  {"id": "02", "inicio": "0:03:53", "fim": "0:05:22", "titulo": "O DRAGÃO BRANCO É DO KAIBA"},
+  {"id": "03", "inicio": "0:09:35", "fim": "0:10:19", "titulo": "O ESTAGIÁRIO NÃO GASTA COM COMIDA"},
+  {"id": "04", "inicio": "0:10:57", "fim": "0:12:24", "titulo": "A GENTE TÁ NO FUTURO"},
+  {"id": "05", "inicio": "0:13:45", "fim": "0:14:39", "titulo": "QUEM TEM MAIS DINHEIRO?"}
+ ]
+}
