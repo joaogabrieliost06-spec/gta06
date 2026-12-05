@@ -14,7 +14,7 @@
 
 ## 03: Ele não sabe quem é o Popó
 - **Título:** "ELE NÃO SABE QUEM É O POPÓ" 🥊 alanzoka
-- **Descrição:** O Sangra só conhece o Popó como "o cara que lutou contra o Tyson", e não conhece o Guga nem o Giba. Créditos: alanzoka – https://www.twitch.tv/alanzoka
+- **Descrição:** O Sangra só conhece o Popó como "o cara que lutou contra o Whindersson", e não conhece o Guga nem o Giba. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #popo #cortesdelive #shorts
 - **Thumbnail:** Alan indignado + texto "QUEM?"
 
