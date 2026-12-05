@@ -1,8 +1,8 @@
 # Cortes: Gabepeixe, IRL no Japão dia 2 (05/12/2026, bloco das 10:34 UTC)
 
-## 01: Que merda é essa? É sukiyaki
-- **Título:** "QUE MERDA É ESSA? É SUKIYAKI" 🍲 Gabepeixe
-- **Descrição:** A galera descobre um prato japonês com carne fininha e ninguém entende nada. Créditos: Gabepeixe – https://kick.com/gabepeixe
+## 01: Que merda é essa? É Sukiya
+- **Título:** "QUE MERDA É ESSA? É SUKIYA" 🍲 Gabepeixe
+- **Descrição:** A galera descobre a rede Sukiya, de tigela de arroz com carne fininha, e ninguém sabe o que é. Créditos: Gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #comidajaponesa #gabepeixe #japao #irl #cortesdelive #shorts
 - **Thumbnail:** Gabe olhando o cardápio + texto "QUE ISSO?"
 
