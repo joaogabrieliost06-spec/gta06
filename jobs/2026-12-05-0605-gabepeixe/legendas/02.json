@@ -1,0 +1,1487 @@
+{
+ "segments": [
+  {
+   "start": 3.31,
+   "end": 4.47,
+   "text": "você é muito bom",
+   "words": [
+    {
+     "word": "você",
+     "start": 3.31,
+     "end": 3.65
+    },
+    {
+     "word": "é",
+     "start": 3.65,
+     "end": 3.99
+    },
+    {
+     "word": "muito",
+     "start": 3.99,
+     "end": 4.27
+    },
+    {
+     "word": "bom",
+     "start": 4.27,
+     "end": 4.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.51,
+   "end": 5.6,
+   "text": "que a galera não sabe",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.51,
+     "end": 4.65
+    },
+    {
+     "word": "a",
+     "start": 4.65,
+     "end": 4.7
+    },
+    {
+     "word": "galera",
+     "start": 4.7,
+     "end": 4.79
+    },
+    {
+     "word": "não",
+     "start": 4.79,
+     "end": 4.99
+    },
+    {
+     "word": "sabe",
+     "start": 4.99,
+     "end": 5.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.59,
+   "end": 7.68,
+   "text": "totó",
+   "words": [
+    {
+     "word": "totó",
+     "start": 6.59,
+     "end": 7.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.6,
+   "end": 9.64,
+   "text": "bem",
+   "words": [
+    {
+     "word": "bem",
+     "start": 8.6,
+     "end": 9.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.68,
+   "end": 11.24,
+   "text": "bolinho eu podia",
+   "words": [
+    {
+     "word": "bolinho",
+     "start": 9.68,
+     "end": 10.02
+    },
+    {
+     "word": "eu",
+     "start": 10.36,
+     "end": 11.04
+    },
+    {
+     "word": "podia",
+     "start": 11.04,
+     "end": 11.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.28,
+   "end": 11.84,
+   "text": "fazer essa pergunta",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 11.28,
+     "end": 11.48
+    },
+    {
+     "word": "essa",
+     "start": 11.48,
+     "end": 11.6
+    },
+    {
+     "word": "pergunta",
+     "start": 11.6,
+     "end": 11.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.88,
+   "end": 12.76,
+   "text": "para o rapaz que está assistindo",
+   "words": [
+    {
+     "word": "para",
+     "start": 11.88,
+     "end": 12.1
+    },
+    {
+     "word": "o",
+     "start": 12.1,
+     "end": 12.24
+    },
+    {
+     "word": "rapaz",
+     "start": 12.24,
+     "end": 12.32
+    },
+    {
+     "word": "que",
+     "start": 12.32,
+     "end": 12.4
+    },
+    {
+     "word": "está",
+     "start": 12.4,
+     "end": 12.46
+    },
+    {
+     "word": "assistindo",
+     "start": 12.46,
+     "end": 12.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.8,
+   "end": 13.62,
+   "text": "o que vocês são",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.8,
+     "end": 12.94
+    },
+    {
+     "word": "que",
+     "start": 12.94,
+     "end": 13.06
+    },
+    {
+     "word": "vocês",
+     "start": 13.06,
+     "end": 13.36
+    },
+    {
+     "word": "são",
+     "start": 13.36,
+     "end": 13.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.66,
+   "end": 14.14,
+   "text": "muito bons",
+   "words": [
+    {
+     "word": "muito",
+     "start": 13.66,
+     "end": 13.92
+    },
+    {
+     "word": "bons",
+     "start": 13.92,
+     "end": 14.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.18,
+   "end": 14.86,
+   "text": "que ninguém sabe",
+   "words": [
+    {
+     "word": "que",
+     "start": 14.18,
+     "end": 14.32
+    },
+    {
+     "word": "ninguém",
+     "start": 14.32,
+     "end": 14.56
+    },
+    {
+     "word": "sabe",
+     "start": 14.56,
+     "end": 14.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.9,
+   "end": 15.96,
+   "text": "que eu sou muito",
+   "words": [
+    {
+     "word": "que",
+     "start": 14.9,
+     "end": 15.02
+    },
+    {
+     "word": "eu",
+     "start": 15.02,
+     "end": 15.18
+    },
+    {
+     "word": "sou",
+     "start": 15.18,
+     "end": 15.64
+    },
+    {
+     "word": "muito",
+     "start": 15.64,
+     "end": 15.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.0,
+   "end": 19.02,
+   "text": "bom então muito bom",
+   "words": [
+    {
+     "word": "bom",
+     "start": 16.0,
+     "end": 16.3
+    },
+    {
+     "word": "então",
+     "start": 16.3,
+     "end": 16.48
+    },
+    {
+     "word": "muito",
+     "start": 16.68,
+     "end": 17.28
+    },
+    {
+     "word": "bom",
+     "start": 17.28,
+     "end": 19.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.06,
+   "end": 20.48,
+   "text": "muito bom bolinho",
+   "words": [
+    {
+     "word": "muito",
+     "start": 19.06,
+     "end": 19.22
+    },
+    {
+     "word": "bom",
+     "start": 19.22,
+     "end": 19.9
+    },
+    {
+     "word": "bolinho",
+     "start": 20.22,
+     "end": 20.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.52,
+   "end": 21.16,
+   "text": "por exemplo botão",
+   "words": [
+    {
+     "word": "por",
+     "start": 20.52,
+     "end": 20.68
+    },
+    {
+     "word": "exemplo",
+     "start": 20.68,
+     "end": 20.84
+    },
+    {
+     "word": "botão",
+     "start": 20.84,
+     "end": 21.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.2,
+   "end": 21.78,
+   "text": "a parada que ninguém",
+   "words": [
+    {
+     "word": "a",
+     "start": 21.2,
+     "end": 21.32
+    },
+    {
+     "word": "parada",
+     "start": 21.32,
+     "end": 21.5
+    },
+    {
+     "word": "que",
+     "start": 21.5,
+     "end": 21.64
+    },
+    {
+     "word": "ninguém",
+     "start": 21.64,
+     "end": 21.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.82,
+   "end": 22.96,
+   "text": "sabia agora muito",
+   "words": [
+    {
+     "word": "sabia",
+     "start": 21.82,
+     "end": 22.18
+    },
+    {
+     "word": "agora",
+     "start": 22.18,
+     "end": 22.7
+    },
+    {
+     "word": "muito",
+     "start": 22.7,
+     "end": 22.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.0,
+   "end": 23.83,
+   "text": "bom é",
+   "words": [
+    {
+     "word": "bom",
+     "start": 23.0,
+     "end": 23.24
+    },
+    {
+     "word": "é",
+     "start": 23.24,
+     "end": 23.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.91,
+   "end": 27.13,
+   "text": "mas muito bom bom bom",
+   "words": [
+    {
+     "word": "mas",
+     "start": 24.91,
+     "end": 25.11
+    },
+    {
+     "word": "muito",
+     "start": 25.11,
+     "end": 25.49
+    },
+    {
+     "word": "bom",
+     "start": 25.49,
+     "end": 25.87
+    },
+    {
+     "word": "bom",
+     "start": 25.87,
+     "end": 26.77
+    },
+    {
+     "word": "bom",
+     "start": 26.77,
+     "end": 27.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.17,
+   "end": 28.46,
+   "text": "sentido de ser",
+   "words": [
+    {
+     "word": "sentido",
+     "start": 27.17,
+     "end": 27.71
+    },
+    {
+     "word": "de",
+     "start": 27.71,
+     "end": 27.91
+    },
+    {
+     "word": "ser",
+     "start": 27.91,
+     "end": 28.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.78,
+   "end": 29.94,
+   "text": "muito bom rei",
+   "words": [
+    {
+     "word": "muito",
+     "start": 28.78,
+     "end": 29.48
+    },
+    {
+     "word": "bom",
+     "start": 29.48,
+     "end": 29.74
+    },
+    {
+     "word": "rei",
+     "start": 29.74,
+     "end": 29.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.98,
+   "end": 31.22,
+   "text": "do recreio é rei",
+   "words": [
+    {
+     "word": "do",
+     "start": 29.98,
+     "end": 30.06
+    },
+    {
+     "word": "recreio",
+     "start": 30.06,
+     "end": 30.52
+    },
+    {
+     "word": "é",
+     "start": 30.52,
+     "end": 30.98
+    },
+    {
+     "word": "rei",
+     "start": 30.98,
+     "end": 31.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.26,
+   "end": 32.23,
+   "text": "do recreio ele",
+   "words": [
+    {
+     "word": "do",
+     "start": 31.26,
+     "end": 31.34
+    },
+    {
+     "word": "recreio",
+     "start": 31.34,
+     "end": 31.66
+    },
+    {
+     "word": "ele",
+     "start": 31.66,
+     "end": 32.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.51,
+   "end": 34.05,
+   "text": "para comparação",
+   "words": [
+    {
+     "word": "para",
+     "start": 32.51,
+     "end": 33.11
+    },
+    {
+     "word": "comparação",
+     "start": 33.11,
+     "end": 34.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.09,
+   "end": 34.75,
+   "text": "uma coisa que vocês",
+   "words": [
+    {
+     "word": "uma",
+     "start": 34.09,
+     "end": 34.13
+    },
+    {
+     "word": "coisa",
+     "start": 34.13,
+     "end": 34.37
+    },
+    {
+     "word": "que",
+     "start": 34.37,
+     "end": 34.57
+    },
+    {
+     "word": "vocês",
+     "start": 34.57,
+     "end": 34.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.79,
+   "end": 35.49,
+   "text": "fazem que, tipo assim",
+   "words": [
+    {
+     "word": "fazem",
+     "start": 34.79,
+     "end": 35.13
+    },
+    {
+     "word": "que,",
+     "start": 35.13,
+     "end": 35.25
+    },
+    {
+     "word": "tipo",
+     "start": 35.27,
+     "end": 35.39
+    },
+    {
+     "word": "assim",
+     "start": 35.39,
+     "end": 35.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.53,
+   "end": 36.15,
+   "text": "ninguém sabe se você",
+   "words": [
+    {
+     "word": "ninguém",
+     "start": 35.53,
+     "end": 35.67
+    },
+    {
+     "word": "sabe",
+     "start": 35.67,
+     "end": 35.91
+    },
+    {
+     "word": "se",
+     "start": 35.91,
+     "end": 36.09
+    },
+    {
+     "word": "você",
+     "start": 36.09,
+     "end": 36.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.19,
+   "end": 36.79,
+   "text": "um pico",
+   "words": [
+    {
+     "word": "um",
+     "start": 36.19,
+     "end": 36.29
+    },
+    {
+     "word": "pico",
+     "start": 36.29,
+     "end": 36.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.89,
+   "end": 37.57,
+   "text": "Você amouso muito",
+   "words": [
+    {
+     "word": "Você",
+     "start": 36.89,
+     "end": 37.25
+    },
+    {
+     "word": "amouso",
+     "start": 37.25,
+     "end": 37.43
+    },
+    {
+     "word": "muito",
+     "start": 37.43,
+     "end": 37.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.61,
+   "end": 38.21,
+   "text": "bom",
+   "words": [
+    {
+     "word": "bom",
+     "start": 37.61,
+     "end": 38.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.11,
+   "end": 41.75,
+   "text": "Bater punhento",
+   "words": [
+    {
+     "word": "Bater",
+     "start": 41.11,
+     "end": 41.45
+    },
+    {
+     "word": "punhento",
+     "start": 41.45,
+     "end": 41.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.79,
+   "end": 42.33,
+   "text": "é foda",
+   "words": [
+    {
+     "word": "é",
+     "start": 41.79,
+     "end": 41.97
+    },
+    {
+     "word": "foda",
+     "start": 41.97,
+     "end": 42.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.37,
+   "end": 43.05,
+   "text": "Na cama",
+   "words": [
+    {
+     "word": "Na",
+     "start": 42.37,
+     "end": 42.53
+    },
+    {
+     "word": "cama",
+     "start": 42.53,
+     "end": 43.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.09,
+   "end": 44.08,
+   "text": "Aí já sabe, né?",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 43.09,
+     "end": 43.21
+    },
+    {
+     "word": "já",
+     "start": 43.21,
+     "end": 43.37
+    },
+    {
+     "word": "sabe,",
+     "start": 43.37,
+     "end": 43.69
+    },
+    {
+     "word": "né?",
+     "start": 43.75,
+     "end": 44.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.89,
+   "end": 45.5,
+   "text": "Xadrez",
+   "words": [
+    {
+     "word": "Xadrez",
+     "start": 44.89,
+     "end": 45.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.84,
+   "end": 46.86,
+   "text": "Não sei o é xadrez, mas queria",
+   "words": [
+    {
+     "word": "Não",
+     "start": 45.84,
+     "end": 46.08
+    },
+    {
+     "word": "sei",
+     "start": 46.08,
+     "end": 46.24
+    },
+    {
+     "word": "o",
+     "start": 46.24,
+     "end": 46.3
+    },
+    {
+     "word": "é",
+     "start": 46.3,
+     "end": 46.4
+    },
+    {
+     "word": "xadrez,",
+     "start": 46.4,
+     "end": 46.64
+    },
+    {
+     "word": "mas",
+     "start": 46.72,
+     "end": 46.77
+    },
+    {
+     "word": "queria",
+     "start": 46.77,
+     "end": 46.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.9,
+   "end": 47.4,
+   "text": "saber",
+   "words": [
+    {
+     "word": "saber",
+     "start": 46.9,
+     "end": 47.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.44,
+   "end": 48.32,
+   "text": "É, xadrez eu sei",
+   "words": [
+    {
+     "word": "É,",
+     "start": 47.44,
+     "end": 47.6
+    },
+    {
+     "word": "xadrez",
+     "start": 47.72,
+     "end": 48.02
+    },
+    {
+     "word": "eu",
+     "start": 48.02,
+     "end": 48.12
+    },
+    {
+     "word": "sei",
+     "start": 48.12,
+     "end": 48.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.36,
+   "end": 49.02,
+   "text": "mas não sou bom",
+   "words": [
+    {
+     "word": "mas",
+     "start": 48.36,
+     "end": 48.46
+    },
+    {
+     "word": "não",
+     "start": 48.46,
+     "end": 48.74
+    },
+    {
+     "word": "sou",
+     "start": 48.74,
+     "end": 48.86
+    },
+    {
+     "word": "bom",
+     "start": 48.86,
+     "end": 49.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.06,
+   "end": 49.52,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 49.06,
+     "end": 49.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.56,
+   "end": 50.02,
+   "text": "Mas eu sei",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 49.56,
+     "end": 49.72
+    },
+    {
+     "word": "eu",
+     "start": 49.72,
+     "end": 49.84
+    },
+    {
+     "word": "sei",
+     "start": 49.84,
+     "end": 50.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.06,
+   "end": 50.79,
+   "text": "a menor ideia",
+   "words": [
+    {
+     "word": "a",
+     "start": 50.06,
+     "end": 50.12
+    },
+    {
+     "word": "menor",
+     "start": 50.12,
+     "end": 50.28
+    },
+    {
+     "word": "ideia",
+     "start": 50.28,
+     "end": 50.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.59,
+   "end": 52.79,
+   "text": "MVzinho. Qual banho MVzinho",
+   "words": [
+    {
+     "word": "MVzinho.",
+     "start": 51.59,
+     "end": 51.95
+    },
+    {
+     "word": "Qual",
+     "start": 52.05,
+     "end": 52.17
+    },
+    {
+     "word": "banho",
+     "start": 52.17,
+     "end": 52.39
+    },
+    {
+     "word": "MVzinho",
+     "start": 52.39,
+     "end": 52.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.83,
+   "end": 53.43,
+   "text": "aí, velho?",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 52.83,
+     "end": 52.99
+    },
+    {
+     "word": "velho?",
+     "start": 53.03,
+     "end": 53.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.54,
+   "end": 54.51,
+   "text": "Esse filho do mapa",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 53.54,
+     "end": 53.74
+    },
+    {
+     "word": "filho",
+     "start": 53.74,
+     "end": 53.94
+    },
+    {
+     "word": "do",
+     "start": 53.94,
+     "end": 54.06
+    },
+    {
+     "word": "mapa",
+     "start": 54.06,
+     "end": 54.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.45,
+   "end": 65.25,
+   "text": "Eu sou o melhor",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 64.45,
+     "end": 64.61
+    },
+    {
+     "word": "sou",
+     "start": 64.61,
+     "end": 64.93
+    },
+    {
+     "word": "o",
+     "start": 64.93,
+     "end": 65.09
+    },
+    {
+     "word": "melhor",
+     "start": 65.09,
+     "end": 65.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.29,
+   "end": 66.55,
+   "text": "jogador de badminton",
+   "words": [
+    {
+     "word": "jogador",
+     "start": 65.29,
+     "end": 65.75
+    },
+    {
+     "word": "de",
+     "start": 65.75,
+     "end": 65.91
+    },
+    {
+     "word": "badminton",
+     "start": 65.91,
+     "end": 66.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.59,
+   "end": 67.77,
+   "text": "do estado da Guadalajara",
+   "words": [
+    {
+     "word": "do",
+     "start": 66.59,
+     "end": 66.79
+    },
+    {
+     "word": "estado",
+     "start": 66.79,
+     "end": 67.01
+    },
+    {
+     "word": "da",
+     "start": 67.01,
+     "end": 67.15
+    },
+    {
+     "word": "Guadalajara",
+     "start": 67.15,
+     "end": 67.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.81,
+   "end": 68.42,
+   "text": "Badminton",
+   "words": [
+    {
+     "word": "Badminton",
+     "start": 67.81,
+     "end": 68.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.71,
+   "end": 69.98,
+   "text": "Badminton é pegado",
+   "words": [
+    {
+     "word": "Badminton",
+     "start": 68.71,
+     "end": 69.07
+    },
+    {
+     "word": "é",
+     "start": 69.07,
+     "end": 69.25
+    },
+    {
+     "word": "pegado",
+     "start": 69.25,
+     "end": 69.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.35,
+   "end": 77.13,
+   "text": "Não, pipa eu sou",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 76.35,
+     "end": 76.55
+    },
+    {
+     "word": "pipa",
+     "start": 76.65,
+     "end": 76.93
+    },
+    {
+     "word": "eu",
+     "start": 76.93,
+     "end": 77.01
+    },
+    {
+     "word": "sou",
+     "start": 77.01,
+     "end": 77.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.17,
+   "end": 78.41,
+   "text": "bom também, mas acho que pipa",
+   "words": [
+    {
+     "word": "bom",
+     "start": 77.17,
+     "end": 77.31
+    },
+    {
+     "word": "também,",
+     "start": 77.31,
+     "end": 77.55
+    },
+    {
+     "word": "mas",
+     "start": 77.63,
+     "end": 77.75
+    },
+    {
+     "word": "acho",
+     "start": 77.75,
+     "end": 77.99
+    },
+    {
+     "word": "que",
+     "start": 77.99,
+     "end": 78.13
+    },
+    {
+     "word": "pipa",
+     "start": 78.13,
+     "end": 78.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.45,
+   "end": 79.21,
+   "text": "copo de cerveja",
+   "words": [
+    {
+     "word": "copo",
+     "start": 78.45,
+     "end": 78.63
+    },
+    {
+     "word": "de",
+     "start": 78.63,
+     "end": 78.79
+    },
+    {
+     "word": "cerveja",
+     "start": 78.79,
+     "end": 79.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.25,
+   "end": 80.25,
+   "text": "e me deixa sentado",
+   "words": [
+    {
+     "word": "e",
+     "start": 79.25,
+     "end": 79.31
+    },
+    {
+     "word": "me",
+     "start": 79.31,
+     "end": 79.43
+    },
+    {
+     "word": "deixa",
+     "start": 79.43,
+     "end": 79.65
+    },
+    {
+     "word": "sentado",
+     "start": 79.65,
+     "end": 80.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.29,
+   "end": 81.26,
+   "text": "Amasso todo mundo",
+   "words": [
+    {
+     "word": "Amasso",
+     "start": 80.29,
+     "end": 80.65
+    },
+    {
+     "word": "todo",
+     "start": 80.65,
+     "end": 80.81
+    },
+    {
+     "word": "mundo",
+     "start": 80.81,
+     "end": 81.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.91,
+   "end": 82.83,
+   "text": "Não, é que eu acho que qualquer",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 81.91,
+     "end": 81.99
+    },
+    {
+     "word": "é",
+     "start": 81.99,
+     "end": 82.11
+    },
+    {
+     "word": "que",
+     "start": 82.11,
+     "end": 82.16
+    },
+    {
+     "word": "eu",
+     "start": 82.16,
+     "end": 82.21
+    },
+    {
+     "word": "acho",
+     "start": 82.21,
+     "end": 82.31
+    },
+    {
+     "word": "que",
+     "start": 82.31,
+     "end": 82.65
+    },
+    {
+     "word": "qualquer",
+     "start": 82.65,
+     "end": 82.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.87,
+   "end": 84.19,
+   "text": "cara do... Pipa, eu me garanto",
+   "words": [
+    {
+     "word": "cara",
+     "start": 82.87,
+     "end": 83.09
+    },
+    {
+     "word": "do...",
+     "start": 83.09,
+     "end": 83.27
+    },
+    {
+     "word": "Pipa,",
+     "start": 83.27,
+     "end": 83.53
+    },
+    {
+     "word": "eu",
+     "start": 83.55,
+     "end": 83.65
+    },
+    {
+     "word": "me",
+     "start": 83.65,
+     "end": 83.75
+    },
+    {
+     "word": "garanto",
+     "start": 83.75,
+     "end": 84.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.23,
+   "end": 84.99,
+   "text": "Não, pipa, qualquer",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 84.23,
+     "end": 84.39
+    },
+    {
+     "word": "pipa,",
+     "start": 84.67,
+     "end": 84.83
+    },
+    {
+     "word": "qualquer",
+     "start": 84.87,
+     "end": 84.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.03,
+   "end": 85.91,
+   "text": "cara, por exemplo",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 85.03,
+     "end": 85.31
+    },
+    {
+     "word": "por",
+     "start": 85.51,
+     "end": 85.67
+    },
+    {
+     "word": "exemplo",
+     "start": 85.67,
+     "end": 85.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.95,
+   "end": 86.67,
+   "text": "do Rio de Janeiro",
+   "words": [
+    {
+     "word": "do",
+     "start": 85.95,
+     "end": 85.97
+    },
+    {
+     "word": "Rio",
+     "start": 85.97,
+     "end": 86.07
+    },
+    {
+     "word": "de",
+     "start": 86.07,
+     "end": 86.17
+    },
+    {
+     "word": "Janeiro",
+     "start": 86.17,
+     "end": 86.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.71,
+   "end": 87.45,
+   "text": "sabe soltar pipa",
+   "words": [
+    {
+     "word": "sabe",
+     "start": 86.71,
+     "end": 86.97
+    },
+    {
+     "word": "soltar",
+     "start": 86.97,
+     "end": 87.21
+    },
+    {
+     "word": "pipa",
+     "start": 87.21,
+     "end": 87.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.49,
+   "end": 88.09,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 87.49,
+     "end": 88.09
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
