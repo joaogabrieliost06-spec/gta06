@@ -1,0 +1,777 @@
+{
+ "segments": [
+  {
+   "start": 0.68,
+   "end": 2.18,
+   "text": "Ahn, mano, conheço",
+   "words": [
+    {
+     "word": "Ahn,",
+     "start": 0.68,
+     "end": 1.0
+    },
+    {
+     "word": "mano,",
+     "start": 1.34,
+     "end": 1.46
+    },
+    {
+     "word": "conheço",
+     "start": 1.6,
+     "end": 2.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.22,
+   "end": 3.2,
+   "text": "né, ele",
+   "words": [
+    {
+     "word": "né,",
+     "start": 2.22,
+     "end": 2.38
+    },
+    {
+     "word": "ele",
+     "start": 2.66,
+     "end": 3.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.24,
+   "end": 3.98,
+   "text": "Não, ele tá metendo",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 3.24,
+     "end": 3.52
+    },
+    {
+     "word": "ele",
+     "start": 3.62,
+     "end": 3.67
+    },
+    {
+     "word": "tá",
+     "start": 3.67,
+     "end": 3.74
+    },
+    {
+     "word": "metendo",
+     "start": 3.74,
+     "end": 3.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.02,
+   "end": 4.61,
+   "text": "louco, já, agora ele",
+   "words": [
+    {
+     "word": "louco,",
+     "start": 4.02,
+     "end": 4.26
+    },
+    {
+     "word": "já,",
+     "start": 4.34,
+     "end": 4.39
+    },
+    {
+     "word": "agora",
+     "start": 4.44,
+     "end": 4.56
+    },
+    {
+     "word": "ele",
+     "start": 4.56,
+     "end": 4.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.64,
+   "end": 5.28,
+   "text": "tá metendo louco",
+   "words": [
+    {
+     "word": "tá",
+     "start": 4.64,
+     "end": 4.68
+    },
+    {
+     "word": "metendo",
+     "start": 4.68,
+     "end": 4.96
+    },
+    {
+     "word": "louco",
+     "start": 4.96,
+     "end": 5.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.32,
+   "end": 5.84,
+   "text": "Agora tá metendo metendo louco",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 5.32,
+     "end": 5.44
+    },
+    {
+     "word": "tá",
+     "start": 5.44,
+     "end": 5.54
+    },
+    {
+     "word": "metendo",
+     "start": 5.54,
+     "end": 5.74
+    },
+    {
+     "word": "metendo",
+     "start": 5.74,
+     "end": 5.79
+    },
+    {
+     "word": "louco",
+     "start": 5.79,
+     "end": 5.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.82,
+   "end": 6.28,
+   "text": "Tá, agora tá",
+   "words": [
+    {
+     "word": "Tá,",
+     "start": 5.82,
+     "end": 6.02
+    },
+    {
+     "word": "agora",
+     "start": 6.12,
+     "end": 6.2
+    },
+    {
+     "word": "tá",
+     "start": 6.2,
+     "end": 6.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.32,
+   "end": 7.41,
+   "text": "metendo louco, conheço, cara",
+   "words": [
+    {
+     "word": "metendo",
+     "start": 6.32,
+     "end": 6.42
+    },
+    {
+     "word": "louco,",
+     "start": 6.42,
+     "end": 6.66
+    },
+    {
+     "word": "conheço,",
+     "start": 6.78,
+     "end": 7.0
+    },
+    {
+     "word": "cara",
+     "start": 7.08,
+     "end": 7.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.03,
+   "end": 9.95,
+   "text": "em loja eu conheço",
+   "words": [
+    {
+     "word": "em",
+     "start": 9.03,
+     "end": 9.23
+    },
+    {
+     "word": "loja",
+     "start": 9.23,
+     "end": 9.45
+    },
+    {
+     "word": "eu",
+     "start": 9.45,
+     "end": 9.61
+    },
+    {
+     "word": "conheço",
+     "start": 9.61,
+     "end": 9.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.99,
+   "end": 10.96,
+   "text": "você não conhece o Guga, pô?",
+   "words": [
+    {
+     "word": "você",
+     "start": 9.99,
+     "end": 10.07
+    },
+    {
+     "word": "não",
+     "start": 10.07,
+     "end": 10.17
+    },
+    {
+     "word": "conhece",
+     "start": 10.17,
+     "end": 10.43
+    },
+    {
+     "word": "o",
+     "start": 10.43,
+     "end": 10.59
+    },
+    {
+     "word": "Guga,",
+     "start": 10.59,
+     "end": 10.79
+    },
+    {
+     "word": "pô?",
+     "start": 10.91,
+     "end": 10.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.99,
+   "end": 11.59,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 10.99,
+     "end": 11.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.81,
+   "end": 12.59,
+   "text": "o Guga é bizarro",
+   "words": [
+    {
+     "word": "o",
+     "start": 11.81,
+     "end": 11.91
+    },
+    {
+     "word": "Guga",
+     "start": 11.91,
+     "end": 12.15
+    },
+    {
+     "word": "é",
+     "start": 12.15,
+     "end": 12.23
+    },
+    {
+     "word": "bizarro",
+     "start": 12.23,
+     "end": 12.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.63,
+   "end": 13.45,
+   "text": "o Guga é bizarro",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.63,
+     "end": 12.87
+    },
+    {
+     "word": "Guga",
+     "start": 12.87,
+     "end": 13.01
+    },
+    {
+     "word": "é",
+     "start": 13.01,
+     "end": 13.09
+    },
+    {
+     "word": "bizarro",
+     "start": 13.09,
+     "end": 13.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.49,
+   "end": 14.37,
+   "text": "O Rubinho Barrichello",
+   "words": [
+    {
+     "word": "O",
+     "start": 13.49,
+     "end": 13.67
+    },
+    {
+     "word": "Rubinho",
+     "start": 13.67,
+     "end": 13.97
+    },
+    {
+     "word": "Barrichello",
+     "start": 13.97,
+     "end": 14.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.41,
+   "end": 15.29,
+   "text": "é bizarro também",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.41,
+     "end": 14.53
+    },
+    {
+     "word": "bizarro",
+     "start": 14.53,
+     "end": 15.03
+    },
+    {
+     "word": "também",
+     "start": 15.03,
+     "end": 15.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.33,
+   "end": 16.33,
+   "text": "mano. Não, pera",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 15.33,
+     "end": 15.47
+    },
+    {
+     "word": "Não,",
+     "start": 15.93,
+     "end": 16.05
+    },
+    {
+     "word": "pera",
+     "start": 16.13,
+     "end": 16.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.37,
+   "end": 17.33,
+   "text": "Guga, Guga, joguei",
+   "words": [
+    {
+     "word": "Guga,",
+     "start": 16.37,
+     "end": 16.57
+    },
+    {
+     "word": "Guga,",
+     "start": 16.87,
+     "end": 17.09
+    },
+    {
+     "word": "joguei",
+     "start": 17.13,
+     "end": 17.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.37,
+   "end": 17.97,
+   "text": "no Guga aqui",
+   "words": [
+    {
+     "word": "no",
+     "start": 17.37,
+     "end": 17.43
+    },
+    {
+     "word": "Guga",
+     "start": 17.43,
+     "end": 17.59
+    },
+    {
+     "word": "aqui",
+     "start": 17.59,
+     "end": 17.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.01,
+   "end": 18.89,
+   "text": "Gustavo Kuerten",
+   "words": [
+    {
+     "word": "Gustavo",
+     "start": 18.01,
+     "end": 18.33
+    },
+    {
+     "word": "Kuerten",
+     "start": 18.33,
+     "end": 18.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.93,
+   "end": 19.77,
+   "text": "cara, Gustavo",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 18.93,
+     "end": 19.07
+    },
+    {
+     "word": "Gustavo",
+     "start": 19.33,
+     "end": 19.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.81,
+   "end": 20.52,
+   "text": "Kuerten",
+   "words": [
+    {
+     "word": "Kuerten",
+     "start": 19.81,
+     "end": 20.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.11,
+   "end": 22.2,
+   "text": "Ah, o Roland Garros",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 21.11,
+     "end": 21.33
+    },
+    {
+     "word": "o",
+     "start": 21.53,
+     "end": 21.59
+    },
+    {
+     "word": "Roland",
+     "start": 21.59,
+     "end": 21.73
+    },
+    {
+     "word": "Garros",
+     "start": 21.73,
+     "end": 22.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.27,
+   "end": 23.26,
+   "text": "né, o Roland Garros",
+   "words": [
+    {
+     "word": "né,",
+     "start": 22.27,
+     "end": 22.31
+    },
+    {
+     "word": "o",
+     "start": 22.37,
+     "end": 22.42
+    },
+    {
+     "word": "Roland",
+     "start": 22.42,
+     "end": 22.59
+    },
+    {
+     "word": "Garros",
+     "start": 22.59,
+     "end": 23.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.75,
+   "end": 26.46,
+   "text": "mano, chego",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 25.75,
+     "end": 25.79
+    },
+    {
+     "word": "chego",
+     "start": 25.99,
+     "end": 26.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.29,
+   "end": 30.28,
+   "text": "ganhei o Roland Garros",
+   "words": [
+    {
+     "word": "ganhei",
+     "start": 29.29,
+     "end": 29.39
+    },
+    {
+     "word": "o",
+     "start": 29.39,
+     "end": 29.49
+    },
+    {
+     "word": "Roland",
+     "start": 29.49,
+     "end": 29.65
+    },
+    {
+     "word": "Garros",
+     "start": 29.65,
+     "end": 30.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.49,
+   "end": 31.52,
+   "text": "É do mesmo, mano",
+   "words": [
+    {
+     "word": "É",
+     "start": 30.49,
+     "end": 30.63
+    },
+    {
+     "word": "do",
+     "start": 30.63,
+     "end": 30.75
+    },
+    {
+     "word": "mesmo,",
+     "start": 30.75,
+     "end": 31.03
+    },
+    {
+     "word": "mano",
+     "start": 31.17,
+     "end": 31.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.76,
+   "end": 32.46,
+   "text": "Oi, ele falou isso",
+   "words": [
+    {
+     "word": "Oi,",
+     "start": 31.76,
+     "end": 31.96
+    },
+    {
+     "word": "ele",
+     "start": 32.08,
+     "end": 32.16
+    },
+    {
+     "word": "falou",
+     "start": 32.16,
+     "end": 32.38
+    },
+    {
+     "word": "isso",
+     "start": 32.38,
+     "end": 32.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.5,
+   "end": 33.7,
+   "text": "bem lá na entrevista, meu",
+   "words": [
+    {
+     "word": "bem",
+     "start": 32.5,
+     "end": 32.64
+    },
+    {
+     "word": "lá",
+     "start": 32.64,
+     "end": 32.78
+    },
+    {
+     "word": "na",
+     "start": 32.78,
+     "end": 33.0
+    },
+    {
+     "word": "entrevista,",
+     "start": 33.0,
+     "end": 33.48
+    },
+    {
+     "word": "meu",
+     "start": 33.58,
+     "end": 33.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.74,
+   "end": 34.2,
+   "text": "Ele falou isso?",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 33.74,
+     "end": 33.9
+    },
+    {
+     "word": "falou",
+     "start": 33.9,
+     "end": 34.08
+    },
+    {
+     "word": "isso?",
+     "start": 34.08,
+     "end": 34.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.24,
+   "end": 35.48,
+   "text": "Que fake é esse, cara?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 34.24,
+     "end": 34.34
+    },
+    {
+     "word": "fake",
+     "start": 34.34,
+     "end": 34.64
+    },
+    {
+     "word": "é",
+     "start": 34.64,
+     "end": 34.78
+    },
+    {
+     "word": "esse,",
+     "start": 34.78,
+     "end": 35.04
+    },
+    {
+     "word": "cara?",
+     "start": 35.14,
+     "end": 35.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.52,
+   "end": 37.17,
+   "text": "Vou girar rapidinho",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 35.52,
+     "end": 35.8
+    },
+    {
+     "word": "girar",
+     "start": 35.8,
+     "end": 36.52
+    },
+    {
+     "word": "rapidinho",
+     "start": 36.52,
+     "end": 37.17
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

@@ -1,0 +1,1588 @@
+{
+ "segments": [
+  {
+   "start": 0.04,
+   "end": 1.1,
+   "text": "Você conhece o",
+   "words": [
+    {
+     "word": "Você",
+     "start": 0.04,
+     "end": 0.6
+    },
+    {
+     "word": "conhece",
+     "start": 0.6,
+     "end": 0.96
+    },
+    {
+     "word": "o",
+     "start": 0.96,
+     "end": 1.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.14,
+   "end": 2.9,
+   "text": "Gilberto Barros",
+   "words": [
+    {
+     "word": "Gilberto",
+     "start": 1.14,
+     "end": 2.56
+    },
+    {
+     "word": "Barros",
+     "start": 2.56,
+     "end": 2.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.94,
+   "end": 3.75,
+   "text": "ou Sangras?",
+   "words": [
+    {
+     "word": "ou",
+     "start": 2.94,
+     "end": 3.1
+    },
+    {
+     "word": "Sangras?",
+     "start": 3.1,
+     "end": 3.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.32,
+   "end": 8.38,
+   "text": "Raul Gil, Raul Gil",
+   "words": [
+    {
+     "word": "Raul",
+     "start": 7.32,
+     "end": 7.64
+    },
+    {
+     "word": "Gil,",
+     "start": 7.64,
+     "end": 7.8
+    },
+    {
+     "word": "Raul",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "word": "Gil",
+     "start": 8.16,
+     "end": 8.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.42,
+   "end": 9.21,
+   "text": "pelo menos, vai",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 8.42,
+     "end": 8.5
+    },
+    {
+     "word": "menos,",
+     "start": 8.5,
+     "end": 8.74
+    },
+    {
+     "word": "vai",
+     "start": 8.82,
+     "end": 9.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.13,
+   "end": 11.53,
+   "text": "Raul Gil, Raul Gil",
+   "words": [
+    {
+     "word": "Raul",
+     "start": 10.13,
+     "end": 10.45
+    },
+    {
+     "word": "Gil,",
+     "start": 10.45,
+     "end": 10.55
+    },
+    {
+     "word": "Raul",
+     "start": 10.77,
+     "end": 11.31
+    },
+    {
+     "word": "Gil",
+     "start": 11.31,
+     "end": 11.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.57,
+   "end": 12.13,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 11.57,
+     "end": 12.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.17,
+   "end": 12.69,
+   "text": "Cantor, cara",
+   "words": [
+    {
+     "word": "Cantor,",
+     "start": 12.17,
+     "end": 12.47
+    },
+    {
+     "word": "cara",
+     "start": 12.59,
+     "end": 12.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.73,
+   "end": 13.5,
+   "text": "conheço, cara",
+   "words": [
+    {
+     "word": "conheço,",
+     "start": 12.73,
+     "end": 13.05
+    },
+    {
+     "word": "cara",
+     "start": 13.15,
+     "end": 13.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.01,
+   "end": 14.61,
+   "text": "Cantor?",
+   "words": [
+    {
+     "word": "Cantor?",
+     "start": 14.01,
+     "end": 14.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.98,
+   "end": 16.72,
+   "text": "Meu Deus, mano",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 15.98,
+     "end": 16.14
+    },
+    {
+     "word": "Deus,",
+     "start": 16.14,
+     "end": 16.28
+    },
+    {
+     "word": "mano",
+     "start": 16.46,
+     "end": 16.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.76,
+   "end": 17.86,
+   "text": "É, ele canta, pô",
+   "words": [
+    {
+     "word": "É,",
+     "start": 16.76,
+     "end": 16.94
+    },
+    {
+     "word": "ele",
+     "start": 17.06,
+     "end": 17.14
+    },
+    {
+     "word": "canta,",
+     "start": 17.14,
+     "end": 17.54
+    },
+    {
+     "word": "pô",
+     "start": 17.66,
+     "end": 17.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.9,
+   "end": 18.71,
+   "text": "o Raul Gil canta",
+   "words": [
+    {
+     "word": "o",
+     "start": 17.9,
+     "end": 17.94
+    },
+    {
+     "word": "Raul",
+     "start": 17.94,
+     "end": 18.08
+    },
+    {
+     "word": "Gil",
+     "start": 18.08,
+     "end": 18.18
+    },
+    {
+     "word": "canta",
+     "start": 18.18,
+     "end": 18.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.76,
+   "end": 19.57,
+   "text": "canta, pô",
+   "words": [
+    {
+     "word": "canta,",
+     "start": 18.76,
+     "end": 19.06
+    },
+    {
+     "word": "pô",
+     "start": 19.18,
+     "end": 19.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.41,
+   "end": 20.94,
+   "text": "Não conhece o",
+   "words": [
+    {
+     "word": "Não",
+     "start": 20.41,
+     "end": 20.59
+    },
+    {
+     "word": "conhece",
+     "start": 20.59,
+     "end": 20.89
+    },
+    {
+     "word": "o",
+     "start": 20.89,
+     "end": 20.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.95,
+   "end": 21.71,
+   "text": "que você falou",
+   "words": [
+    {
+     "word": "que",
+     "start": 20.95,
+     "end": 20.99
+    },
+    {
+     "word": "você",
+     "start": 20.99,
+     "end": 21.19
+    },
+    {
+     "word": "falou",
+     "start": 21.19,
+     "end": 21.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.75,
+   "end": 23.08,
+   "text": "mano. Raul Gil, conheço",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 21.75,
+     "end": 21.79
+    },
+    {
+     "word": "Raul",
+     "start": 21.91,
+     "end": 22.17
+    },
+    {
+     "word": "Gil,",
+     "start": 22.17,
+     "end": 22.35
+    },
+    {
+     "word": "conheço",
+     "start": 22.47,
+     "end": 23.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.51,
+   "end": 24.19,
+   "text": "De nome, não sei",
+   "words": [
+    {
+     "word": "De",
+     "start": 23.51,
+     "end": 23.69
+    },
+    {
+     "word": "nome,",
+     "start": 23.69,
+     "end": 23.89
+    },
+    {
+     "word": "não",
+     "start": 24.03,
+     "end": 24.13
+    },
+    {
+     "word": "sei",
+     "start": 24.13,
+     "end": 24.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.23,
+   "end": 24.83,
+   "text": "o que ele faz",
+   "words": [
+    {
+     "word": "o",
+     "start": 24.23,
+     "end": 24.29
+    },
+    {
+     "word": "que",
+     "start": 24.29,
+     "end": 24.34
+    },
+    {
+     "word": "ele",
+     "start": 24.34,
+     "end": 24.39
+    },
+    {
+     "word": "faz",
+     "start": 24.39,
+     "end": 24.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.3,
+   "end": 27.66,
+   "text": "Meu Deus do Raul Gil canta",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 26.3,
+     "end": 26.4
+    },
+    {
+     "word": "Deus",
+     "start": 26.61,
+     "end": 27.07
+    },
+    {
+     "word": "do",
+     "start": 27.07,
+     "end": 27.15
+    },
+    {
+     "word": "Raul",
+     "start": 27.41,
+     "end": 27.47
+    },
+    {
+     "word": "Gil",
+     "start": 27.47,
+     "end": 27.61
+    },
+    {
+     "word": "canta",
+     "start": 27.61,
+     "end": 27.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.67,
+   "end": 28.27,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 27.67,
+     "end": 28.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.53,
+   "end": 29.25,
+   "text": "na minha escola eu",
+   "words": [
+    {
+     "word": "na",
+     "start": 28.53,
+     "end": 28.67
+    },
+    {
+     "word": "minha",
+     "start": 28.67,
+     "end": 28.85
+    },
+    {
+     "word": "escola",
+     "start": 28.85,
+     "end": 29.19
+    },
+    {
+     "word": "eu",
+     "start": 29.19,
+     "end": 29.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.29,
+   "end": 30.97,
+   "text": "tava procurando, tá",
+   "words": [
+    {
+     "word": "tava",
+     "start": 29.29,
+     "end": 29.37
+    },
+    {
+     "word": "procurando,",
+     "start": 29.37,
+     "end": 30.03
+    },
+    {
+     "word": "tá",
+     "start": 30.29,
+     "end": 30.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.01,
+   "end": 31.61,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 31.01,
+     "end": 31.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.63,
+   "end": 33.35,
+   "text": "Geografia, onde",
+   "words": [
+    {
+     "word": "Geografia,",
+     "start": 32.63,
+     "end": 32.95
+    },
+    {
+     "word": "onde",
+     "start": 33.23,
+     "end": 33.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.39,
+   "end": 33.89,
+   "text": "é que fica",
+   "words": [
+    {
+     "word": "é",
+     "start": 33.39,
+     "end": 33.47
+    },
+    {
+     "word": "que",
+     "start": 33.47,
+     "end": 33.57
+    },
+    {
+     "word": "fica",
+     "start": 33.57,
+     "end": 33.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.93,
+   "end": 34.89,
+   "text": "a Tendão de Aquiles",
+   "words": [
+    {
+     "word": "a",
+     "start": 33.93,
+     "end": 34.31
+    },
+    {
+     "word": "Tendão",
+     "start": 34.31,
+     "end": 34.43
+    },
+    {
+     "word": "de",
+     "start": 34.43,
+     "end": 34.51
+    },
+    {
+     "word": "Aquiles",
+     "start": 34.51,
+     "end": 34.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.93,
+   "end": 35.83,
+   "text": "nada disso aí, mano",
+   "words": [
+    {
+     "word": "nada",
+     "start": 34.93,
+     "end": 35.07
+    },
+    {
+     "word": "disso",
+     "start": 35.07,
+     "end": 35.33
+    },
+    {
+     "word": "aí,",
+     "start": 35.33,
+     "end": 35.43
+    },
+    {
+     "word": "mano",
+     "start": 35.53,
+     "end": 35.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.63,
+   "end": 37.39,
+   "text": "Cara, eu achando",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 36.63,
+     "end": 36.99
+    },
+    {
+     "word": "eu",
+     "start": 37.13,
+     "end": 37.27
+    },
+    {
+     "word": "achando",
+     "start": 37.27,
+     "end": 37.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.43,
+   "end": 38.11,
+   "text": "que ele tá 100",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.43,
+     "end": 37.75
+    },
+    {
+     "word": "ele",
+     "start": 37.75,
+     "end": 37.85
+    },
+    {
+     "word": "tá",
+     "start": 37.85,
+     "end": 37.97
+    },
+    {
+     "word": "100",
+     "start": 37.97,
+     "end": 38.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.15,
+   "end": 39.41,
+   "text": "% metendo louco, mano. Não",
+   "words": [
+    {
+     "word": "%",
+     "start": 38.15,
+     "end": 38.55
+    },
+    {
+     "word": "metendo",
+     "start": 38.55,
+     "end": 38.91
+    },
+    {
+     "word": "louco,",
+     "start": 38.91,
+     "end": 39.05
+    },
+    {
+     "word": "mano.",
+     "start": 39.07,
+     "end": 39.25
+    },
+    {
+     "word": "Não",
+     "start": 39.25,
+     "end": 39.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.45,
+   "end": 40.47,
+   "text": "possível, mano",
+   "words": [
+    {
+     "word": "possível,",
+     "start": 39.45,
+     "end": 40.13
+    },
+    {
+     "word": "mano",
+     "start": 40.29,
+     "end": 40.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.51,
+   "end": 41.19,
+   "text": "conhecer ninguém",
+   "words": [
+    {
+     "word": "conhecer",
+     "start": 40.51,
+     "end": 40.81
+    },
+    {
+     "word": "ninguém",
+     "start": 40.81,
+     "end": 41.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.23,
+   "end": 41.83,
+   "text": "velho, não é possível",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 41.23,
+     "end": 41.27
+    },
+    {
+     "word": "não",
+     "start": 41.31,
+     "end": 41.41
+    },
+    {
+     "word": "é",
+     "start": 41.41,
+     "end": 41.47
+    },
+    {
+     "word": "possível",
+     "start": 41.47,
+     "end": 41.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.31,
+   "end": 43.41,
+   "text": "Aqui eu passei",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 42.31,
+     "end": 42.67
+    },
+    {
+     "word": "eu",
+     "start": 42.67,
+     "end": 42.91
+    },
+    {
+     "word": "passei",
+     "start": 42.91,
+     "end": 43.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.45,
+   "end": 43.93,
+   "text": "Você nunca viu",
+   "words": [
+    {
+     "word": "Você",
+     "start": 43.45,
+     "end": 43.57
+    },
+    {
+     "word": "nunca",
+     "start": 43.57,
+     "end": 43.73
+    },
+    {
+     "word": "viu",
+     "start": 43.73,
+     "end": 43.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.97,
+   "end": 44.73,
+   "text": "a Maisa lá",
+   "words": [
+    {
+     "word": "a",
+     "start": 43.97,
+     "end": 44.11
+    },
+    {
+     "word": "Maisa",
+     "start": 44.11,
+     "end": 44.59
+    },
+    {
+     "word": "lá",
+     "start": 44.59,
+     "end": 44.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.77,
+   "end": 46.41,
+   "text": "no Raul Gil, quando",
+   "words": [
+    {
+     "word": "no",
+     "start": 44.77,
+     "end": 45.11
+    },
+    {
+     "word": "Raul",
+     "start": 45.11,
+     "end": 45.61
+    },
+    {
+     "word": "Gil,",
+     "start": 45.61,
+     "end": 45.75
+    },
+    {
+     "word": "quando",
+     "start": 46.09,
+     "end": 46.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.45,
+   "end": 47.35,
+   "text": "ela tinha 5 anos",
+   "words": [
+    {
+     "word": "ela",
+     "start": 46.45,
+     "end": 46.57
+    },
+    {
+     "word": "tinha",
+     "start": 46.57,
+     "end": 46.91
+    },
+    {
+     "word": "5",
+     "start": 46.91,
+     "end": 47.21
+    },
+    {
+     "word": "anos",
+     "start": 47.21,
+     "end": 47.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.39,
+   "end": 48.04,
+   "text": "de idade?",
+   "words": [
+    {
+     "word": "de",
+     "start": 47.39,
+     "end": 47.51
+    },
+    {
+     "word": "idade?",
+     "start": 47.51,
+     "end": 48.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.54,
+   "end": 51.31,
+   "text": "Loucura isso",
+   "words": [
+    {
+     "word": "Loucura",
+     "start": 50.54,
+     "end": 50.9
+    },
+    {
+     "word": "isso",
+     "start": 50.9,
+     "end": 51.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.44,
+   "end": 52.04,
+   "text": "Loucura",
+   "words": [
+    {
+     "word": "Loucura",
+     "start": 51.44,
+     "end": 52.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.34,
+   "end": 56.02,
+   "text": "Você conhece Edir",
+   "words": [
+    {
+     "word": "Você",
+     "start": 55.34,
+     "end": 55.48
+    },
+    {
+     "word": "conhece",
+     "start": 55.48,
+     "end": 55.86
+    },
+    {
+     "word": "Edir",
+     "start": 55.86,
+     "end": 56.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.06,
+   "end": 57.06,
+   "text": "Macedo e Juliano",
+   "words": [
+    {
+     "word": "Macedo",
+     "start": 56.06,
+     "end": 56.68
+    },
+    {
+     "word": "e",
+     "start": 56.68,
+     "end": 56.86
+    },
+    {
+     "word": "Juliano",
+     "start": 56.86,
+     "end": 57.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.1,
+   "end": 57.79,
+   "text": "Floss?",
+   "words": [
+    {
+     "word": "Floss?",
+     "start": 57.1,
+     "end": 57.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.9,
+   "end": 59.04,
+   "text": "Isso, fudeu",
+   "words": [
+    {
+     "word": "Isso,",
+     "start": 57.9,
+     "end": 58.26
+    },
+    {
+     "word": "fudeu",
+     "start": 58.44,
+     "end": 59.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.08,
+   "end": 60.12,
+   "text": "Não é possível",
+   "words": [
+    {
+     "word": "Não",
+     "start": 59.08,
+     "end": 59.26
+    },
+    {
+     "word": "é",
+     "start": 59.26,
+     "end": 59.32
+    },
+    {
+     "word": "possível",
+     "start": 59.32,
+     "end": 60.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.16,
+   "end": 60.9,
+   "text": "mano. Nem vou ter dado",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 60.16,
+     "end": 60.28
+    },
+    {
+     "word": "Nem",
+     "start": 60.4,
+     "end": 60.54
+    },
+    {
+     "word": "vou",
+     "start": 60.54,
+     "end": 60.68
+    },
+    {
+     "word": "ter",
+     "start": 60.68,
+     "end": 60.8
+    },
+    {
+     "word": "dado",
+     "start": 60.8,
+     "end": 60.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.94,
+   "end": 61.66,
+   "text": "quem é, mano",
+   "words": [
+    {
+     "word": "quem",
+     "start": 60.94,
+     "end": 61.14
+    },
+    {
+     "word": "é,",
+     "start": 61.14,
+     "end": 61.3
+    },
+    {
+     "word": "mano",
+     "start": 61.4,
+     "end": 61.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.7,
+   "end": 62.48,
+   "text": "Não, mano",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 61.7,
+     "end": 61.92
+    },
+    {
+     "word": "mano",
+     "start": 62.18,
+     "end": 62.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.52,
+   "end": 63.18,
+   "text": "tô perguntando de mim",
+   "words": [
+    {
+     "word": "tô",
+     "start": 62.52,
+     "end": 62.6
+    },
+    {
+     "word": "perguntando",
+     "start": 62.6,
+     "end": 62.96
+    },
+    {
+     "word": "de",
+     "start": 62.96,
+     "end": 63.04
+    },
+    {
+     "word": "mim",
+     "start": 63.04,
+     "end": 63.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.22,
+   "end": 64.36,
+   "text": "tô perguntando de você, pô",
+   "words": [
+    {
+     "word": "tô",
+     "start": 63.22,
+     "end": 63.26
+    },
+    {
+     "word": "perguntando",
+     "start": 63.26,
+     "end": 63.5
+    },
+    {
+     "word": "de",
+     "start": 63.5,
+     "end": 63.68
+    },
+    {
+     "word": "você,",
+     "start": 63.68,
+     "end": 63.98
+    },
+    {
+     "word": "pô",
+     "start": 64.16,
+     "end": 64.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.4,
+   "end": 64.86,
+   "text": "Eu também não sei",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 64.4,
+     "end": 64.48
+    },
+    {
+     "word": "também",
+     "start": 64.48,
+     "end": 64.64
+    },
+    {
+     "word": "não",
+     "start": 64.64,
+     "end": 64.76
+    },
+    {
+     "word": "sei",
+     "start": 64.76,
+     "end": 64.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.9,
+   "end": 65.74,
+   "text": "quem é, mas eu",
+   "words": [
+    {
+     "word": "quem",
+     "start": 64.9,
+     "end": 65.08
+    },
+    {
+     "word": "é,",
+     "start": 65.08,
+     "end": 65.22
+    },
+    {
+     "word": "mas",
+     "start": 65.34,
+     "end": 65.46
+    },
+    {
+     "word": "eu",
+     "start": 65.46,
+     "end": 65.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.78,
+   "end": 66.52,
+   "text": "quero saber se você",
+   "words": [
+    {
+     "word": "quero",
+     "start": 65.78,
+     "end": 65.94
+    },
+    {
+     "word": "saber",
+     "start": 65.94,
+     "end": 66.26
+    },
+    {
+     "word": "se",
+     "start": 66.26,
+     "end": 66.4
+    },
+    {
+     "word": "você",
+     "start": 66.4,
+     "end": 66.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.56,
+   "end": 67.35,
+   "text": "sabe quem é",
+   "words": [
+    {
+     "word": "sabe",
+     "start": 66.56,
+     "end": 66.86
+    },
+    {
+     "word": "quem",
+     "start": 66.86,
+     "end": 67.04
+    },
+    {
+     "word": "é",
+     "start": 67.04,
+     "end": 67.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.52,
+   "end": 68.34,
+   "text": "Eu vou tomar um pouquinho",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 67.52,
+     "end": 67.7
+    },
+    {
+     "word": "vou",
+     "start": 67.7,
+     "end": 67.86
+    },
+    {
+     "word": "tomar",
+     "start": 67.86,
+     "end": 67.98
+    },
+    {
+     "word": "um",
+     "start": 67.98,
+     "end": 68.16
+    },
+    {
+     "word": "pouquinho",
+     "start": 68.16,
+     "end": 68.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.38,
+   "end": 69.38,
+   "text": "Tá bem baitando",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 68.38,
+     "end": 68.74
+    },
+    {
+     "word": "bem",
+     "start": 68.74,
+     "end": 68.88
+    },
+    {
+     "word": "baitando",
+     "start": 68.88,
+     "end": 69.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.42,
+   "end": 70.27,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 69.42,
+     "end": 70.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.41,
+   "end": 71.01,
+   "text": "Né?",
+   "words": [
+    {
+     "word": "Né?",
+     "start": 70.41,
+     "end": 71.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.09,
+   "end": 72.22,
+   "text": "Vai logo, filho!",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 71.09,
+     "end": 71.39
+    },
+    {
+     "word": "logo,",
+     "start": 71.39,
+     "end": 71.67
+    },
+    {
+     "word": "filho!",
+     "start": 71.81,
+     "end": 72.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.57,
+   "end": 74.36,
+   "text": "então, Galo?",
+   "words": [
+    {
+     "word": "então,",
+     "start": 73.57,
+     "end": 73.87
+    },
+    {
+     "word": "Galo?",
+     "start": 73.99,
+     "end": 74.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.95,
+   "end": 76.11,
+   "text": "então, Galagol? é possível",
+   "words": [
+    {
+     "word": "então,",
+     "start": 74.95,
+     "end": 75.134
+    },
+    {
+     "word": "Galagol?",
+     "start": 75.134,
+     "end": 75.37
+    },
+    {
+     "word": "é",
+     "start": 75.37,
+     "end": 75.43
+    },
+    {
+     "word": "possível",
+     "start": 75.43,
+     "end": 76.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.15,
+   "end": 76.92,
+   "text": "cara. Eu joguei e eu",
+   "words": [
+    {
+     "word": "cara.",
+     "start": 76.15,
+     "end": 76.27
+    },
+    {
+     "word": "Eu",
+     "start": 76.35,
+     "end": 76.45
+    },
+    {
+     "word": "joguei",
+     "start": 76.45,
+     "end": 76.79
+    },
+    {
+     "word": "e",
+     "start": 76.79,
+     "end": 76.87
+    },
+    {
+     "word": "eu",
+     "start": 76.87,
+     "end": 76.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.95,
+   "end": 77.62,
+   "text": "renincio, cara",
+   "words": [
+    {
+     "word": "renincio,",
+     "start": 76.95,
+     "end": 77.41
+    },
+    {
+     "word": "cara",
+     "start": 77.57,
+     "end": 77.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.65,
+   "end": 78.35,
+   "text": "renuncio, cara",
+   "words": [
+    {
+     "word": "renuncio,",
+     "start": 77.65,
+     "end": 78.112
+    },
+    {
+     "word": "cara",
+     "start": 78.112,
+     "end": 78.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.39,
+   "end": 79.27,
+   "text": "eu sei quem é, pô",
+   "words": [
+    {
+     "word": "eu",
+     "start": 78.39,
+     "end": 78.47
+    },
+    {
+     "word": "sei",
+     "start": 78.47,
+     "end": 78.65
+    },
+    {
+     "word": "quem",
+     "start": 78.65,
+     "end": 78.81
+    },
+    {
+     "word": "é,",
+     "start": 78.81,
+     "end": 78.99
+    },
+    {
+     "word": "pô",
+     "start": 79.11,
+     "end": 79.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.31,
+   "end": 80.22,
+   "text": "Ele foi no Big",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 79.31,
+     "end": 79.33
+    },
+    {
+     "word": "foi",
+     "start": 79.33,
+     "end": 79.59
+    },
+    {
+     "word": "no",
+     "start": 79.59,
+     "end": 79.69
+    },
+    {
+     "word": "Big",
+     "start": 79.69,
+     "end": 80.22
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

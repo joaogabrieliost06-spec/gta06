@@ -1,0 +1,946 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 0.75,
+   "text": "Eu vou transferir",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.01,
+     "end": 0.21
+    },
+    {
+     "word": "vou",
+     "start": 0.21,
+     "end": 0.33
+    },
+    {
+     "word": "transferir",
+     "start": 0.33,
+     "end": 0.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.79,
+   "end": 1.45,
+   "text": "o tanto de cliques",
+   "words": [
+    {
+     "word": "o",
+     "start": 0.79,
+     "end": 0.87
+    },
+    {
+     "word": "tanto",
+     "start": 0.87,
+     "end": 1.07
+    },
+    {
+     "word": "de",
+     "start": 1.07,
+     "end": 1.21
+    },
+    {
+     "word": "cliques",
+     "start": 1.21,
+     "end": 1.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.49,
+   "end": 2.96,
+   "text": "que eu vou dar também pra você",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.49,
+     "end": 1.63
+    },
+    {
+     "word": "eu",
+     "start": 1.63,
+     "end": 1.69
+    },
+    {
+     "word": "vou",
+     "start": 1.69,
+     "end": 1.79
+    },
+    {
+     "word": "dar",
+     "start": 1.79,
+     "end": 1.97
+    },
+    {
+     "word": "também",
+     "start": 1.97,
+     "end": 2.25
+    },
+    {
+     "word": "pra",
+     "start": 2.25,
+     "end": 2.41
+    },
+    {
+     "word": "você",
+     "start": 2.41,
+     "end": 2.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.13,
+   "end": 4.23,
+   "text": "mano, o Cap é muito sujo, velho",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 3.13,
+     "end": 3.25
+    },
+    {
+     "word": "o",
+     "start": 3.39,
+     "end": 3.45
+    },
+    {
+     "word": "Cap",
+     "start": 3.45,
+     "end": 3.51
+    },
+    {
+     "word": "é",
+     "start": 3.51,
+     "end": 3.59
+    },
+    {
+     "word": "muito",
+     "start": 3.59,
+     "end": 3.77
+    },
+    {
+     "word": "sujo,",
+     "start": 3.77,
+     "end": 4.05
+    },
+    {
+     "word": "velho",
+     "start": 4.13,
+     "end": 4.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.27,
+   "end": 4.89,
+   "text": "que bizarro isso",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.27,
+     "end": 4.37
+    },
+    {
+     "word": "bizarro",
+     "start": 4.37,
+     "end": 4.75
+    },
+    {
+     "word": "isso",
+     "start": 4.75,
+     "end": 4.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.93,
+   "end": 5.88,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 4.93,
+     "end": 5.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.21,
+   "end": 6.89,
+   "text": "mas você vai tomar",
+   "words": [
+    {
+     "word": "mas",
+     "start": 6.21,
+     "end": 6.27
+    },
+    {
+     "word": "você",
+     "start": 6.27,
+     "end": 6.39
+    },
+    {
+     "word": "vai",
+     "start": 6.39,
+     "end": 6.49
+    },
+    {
+     "word": "tomar",
+     "start": 6.49,
+     "end": 6.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.93,
+   "end": 7.53,
+   "text": "porque Deus me",
+   "words": [
+    {
+     "word": "porque",
+     "start": 6.93,
+     "end": 7.01
+    },
+    {
+     "word": "Deus",
+     "start": 7.01,
+     "end": 7.29
+    },
+    {
+     "word": "me",
+     "start": 7.29,
+     "end": 7.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.57,
+   "end": 8.5,
+   "text": "protege, mano",
+   "words": [
+    {
+     "word": "protege,",
+     "start": 7.57,
+     "end": 8.09
+    },
+    {
+     "word": "mano",
+     "start": 8.13,
+     "end": 8.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.0,
+   "end": 12.34,
+   "text": "Eita, eita, cuidado",
+   "words": [
+    {
+     "word": "Eita,",
+     "start": 11.0,
+     "end": 11.36
+    },
+    {
+     "word": "eita,",
+     "start": 11.36,
+     "end": 11.72
+    },
+    {
+     "word": "cuidado",
+     "start": 12.0,
+     "end": 12.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.38,
+   "end": 13.53,
+   "text": "Cap começa as suas",
+   "words": [
+    {
+     "word": "Cap",
+     "start": 12.38,
+     "end": 12.54
+    },
+    {
+     "word": "começa",
+     "start": 12.96,
+     "end": 13.26
+    },
+    {
+     "word": "as",
+     "start": 13.26,
+     "end": 13.48
+    },
+    {
+     "word": "suas",
+     "start": 13.48,
+     "end": 13.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.54,
+   "end": 14.69,
+   "text": "palavras Cuidado",
+   "words": [
+    {
+     "word": "palavras",
+     "start": 13.54,
+     "end": 13.84
+    },
+    {
+     "word": "Cuidado",
+     "start": 13.84,
+     "end": 14.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.74,
+   "end": 15.36,
+   "text": "nossa, cuidado",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 14.74,
+     "end": 15.0
+    },
+    {
+     "word": "cuidado",
+     "start": 15.12,
+     "end": 15.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.4,
+   "end": 16.83,
+   "text": "hein, vai ser que nem um, cuidado",
+   "words": [
+    {
+     "word": "hein,",
+     "start": 15.4,
+     "end": 15.46
+    },
+    {
+     "word": "vai",
+     "start": 15.46,
+     "end": 15.56
+    },
+    {
+     "word": "ser",
+     "start": 15.56,
+     "end": 15.68
+    },
+    {
+     "word": "que",
+     "start": 15.68,
+     "end": 15.78
+    },
+    {
+     "word": "nem",
+     "start": 15.78,
+     "end": 15.94
+    },
+    {
+     "word": "um,",
+     "start": 15.94,
+     "end": 16.14
+    },
+    {
+     "word": "cuidado",
+     "start": 16.22,
+     "end": 16.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.2,
+   "end": 17.96,
+   "text": "É, ela aqui",
+   "words": [
+    {
+     "word": "É,",
+     "start": 17.2,
+     "end": 17.56
+    },
+    {
+     "word": "ela",
+     "start": 17.74,
+     "end": 17.82
+    },
+    {
+     "word": "aqui",
+     "start": 17.82,
+     "end": 17.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.0,
+   "end": 18.58,
+   "text": "pra você, ó",
+   "words": [
+    {
+     "word": "pra",
+     "start": 18.0,
+     "end": 18.14
+    },
+    {
+     "word": "você,",
+     "start": 18.14,
+     "end": 18.4
+    },
+    {
+     "word": "ó",
+     "start": 18.46,
+     "end": 18.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.62,
+   "end": 19.71,
+   "text": "ó Ué, eu sou",
+   "words": [
+    {
+     "word": "ó",
+     "start": 18.62,
+     "end": 19.06
+    },
+    {
+     "word": "Ué,",
+     "start": 19.15,
+     "end": 19.51
+    },
+    {
+     "word": "eu",
+     "start": 19.57,
+     "end": 19.65
+    },
+    {
+     "word": "sou",
+     "start": 19.65,
+     "end": 19.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.75,
+   "end": 20.83,
+   "text": "obrigado a fazer todos os cliques",
+   "words": [
+    {
+     "word": "obrigado",
+     "start": 19.75,
+     "end": 19.93
+    },
+    {
+     "word": "a",
+     "start": 19.93,
+     "end": 20.05
+    },
+    {
+     "word": "fazer",
+     "start": 20.05,
+     "end": 20.23
+    },
+    {
+     "word": "todos",
+     "start": 20.23,
+     "end": 20.39
+    },
+    {
+     "word": "os",
+     "start": 20.39,
+     "end": 20.59
+    },
+    {
+     "word": "cliques",
+     "start": 20.59,
+     "end": 20.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.87,
+   "end": 21.96,
+   "text": "É lógico, irmão",
+   "words": [
+    {
+     "word": "É",
+     "start": 20.87,
+     "end": 21.13
+    },
+    {
+     "word": "lógico,",
+     "start": 21.13,
+     "end": 21.45
+    },
+    {
+     "word": "irmão",
+     "start": 21.59,
+     "end": 21.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.08,
+   "end": 23.64,
+   "text": "Vai tomar",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 23.08,
+     "end": 23.44
+    },
+    {
+     "word": "tomar",
+     "start": 23.44,
+     "end": 23.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.68,
+   "end": 24.98,
+   "text": "no último Vai, vai",
+   "words": [
+    {
+     "word": "no",
+     "start": 23.68,
+     "end": 23.9
+    },
+    {
+     "word": "último",
+     "start": 23.9,
+     "end": 24.14
+    },
+    {
+     "word": "Vai,",
+     "start": 24.14,
+     "end": 24.54
+    },
+    {
+     "word": "vai",
+     "start": 24.66,
+     "end": 24.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.02,
+   "end": 25.93,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 25.02,
+     "end": 25.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.59,
+   "end": 28.59,
+   "text": "quantos cliques são",
+   "words": [
+    {
+     "word": "quantos",
+     "start": 27.59,
+     "end": 27.93
+    },
+    {
+     "word": "cliques",
+     "start": 27.93,
+     "end": 28.25
+    },
+    {
+     "word": "são",
+     "start": 28.25,
+     "end": 28.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.63,
+   "end": 29.91,
+   "text": "mano É que eu",
+   "words": [
+    {
+     "word": "mano",
+     "start": 28.63,
+     "end": 28.85
+    },
+    {
+     "word": "É",
+     "start": 28.85,
+     "end": 29.29
+    },
+    {
+     "word": "que",
+     "start": 29.29,
+     "end": 29.55
+    },
+    {
+     "word": "eu",
+     "start": 29.55,
+     "end": 29.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.95,
+   "end": 30.65,
+   "text": "joguei transferência",
+   "words": [
+    {
+     "word": "joguei",
+     "start": 29.95,
+     "end": 30.21
+    },
+    {
+     "word": "transferência",
+     "start": 30.21,
+     "end": 30.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.69,
+   "end": 32.1,
+   "text": "pra ele Eu joguei",
+   "words": [
+    {
+     "word": "pra",
+     "start": 30.69,
+     "end": 30.95
+    },
+    {
+     "word": "ele",
+     "start": 30.95,
+     "end": 31.17
+    },
+    {
+     "word": "Eu",
+     "start": 31.17,
+     "end": 31.63
+    },
+    {
+     "word": "joguei",
+     "start": 31.9,
+     "end": 32.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.14,
+   "end": 32.6,
+   "text": "transferência",
+   "words": [
+    {
+     "word": "transferência",
+     "start": 32.14,
+     "end": 32.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.64,
+   "end": 33.27,
+   "text": "pra ele",
+   "words": [
+    {
+     "word": "pra",
+     "start": 32.64,
+     "end": 32.84
+    },
+    {
+     "word": "ele",
+     "start": 32.84,
+     "end": 33.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.12,
+   "end": 36.15,
+   "text": "Eita, troca",
+   "words": [
+    {
+     "word": "Eita,",
+     "start": 35.12,
+     "end": 35.52
+    },
+    {
+     "word": "troca",
+     "start": 35.66,
+     "end": 36.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.52,
+   "end": 38.32,
+   "text": "Ué, cadê minhas",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 37.52,
+     "end": 37.92
+    },
+    {
+     "word": "cadê",
+     "start": 37.98,
+     "end": 38.14
+    },
+    {
+     "word": "minhas",
+     "start": 38.14,
+     "end": 38.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.36,
+   "end": 38.9,
+   "text": "cartas?",
+   "words": [
+    {
+     "word": "cartas?",
+     "start": 38.36,
+     "end": 38.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.94,
+   "end": 39.8,
+   "text": "Nossa, eu mamei. Eu",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 38.94,
+     "end": 39.14
+    },
+    {
+     "word": "eu",
+     "start": 39.22,
+     "end": 39.34
+    },
+    {
+     "word": "mamei.",
+     "start": 39.34,
+     "end": 39.66
+    },
+    {
+     "word": "Eu",
+     "start": 39.66,
+     "end": 39.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.84,
+   "end": 40.64,
+   "text": "não vou tomar, mano",
+   "words": [
+    {
+     "word": "não",
+     "start": 39.84,
+     "end": 40.06
+    },
+    {
+     "word": "vou",
+     "start": 40.06,
+     "end": 40.2
+    },
+    {
+     "word": "tomar,",
+     "start": 40.2,
+     "end": 40.46
+    },
+    {
+     "word": "mano",
+     "start": 40.56,
+     "end": 40.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.68,
+   "end": 41.19,
+   "text": "Mil cairam à",
+   "words": [
+    {
+     "word": "Mil",
+     "start": 40.68,
+     "end": 40.86
+    },
+    {
+     "word": "cairam",
+     "start": 40.86,
+     "end": 41.14
+    },
+    {
+     "word": "à",
+     "start": 41.14,
+     "end": 41.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.22,
+   "end": 41.88,
+   "text": "minha direita Dez",
+   "words": [
+    {
+     "word": "minha",
+     "start": 41.22,
+     "end": 41.26
+    },
+    {
+     "word": "direita",
+     "start": 41.26,
+     "end": 41.62
+    },
+    {
+     "word": "Dez",
+     "start": 41.62,
+     "end": 41.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.92,
+   "end": 43.0,
+   "text": "mil Meu Deus, 20",
+   "words": [
+    {
+     "word": "mil",
+     "start": 41.92,
+     "end": 42.06
+    },
+    {
+     "word": "Meu",
+     "start": 42.06,
+     "end": 42.5
+    },
+    {
+     "word": "Deus,",
+     "start": 42.5,
+     "end": 42.72
+    },
+    {
+     "word": "20",
+     "start": 42.84,
+     "end": 43.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.04,
+   "end": 44.31,
+   "text": "cliques Ai",
+   "words": [
+    {
+     "word": "cliques",
+     "start": 43.04,
+     "end": 43.54
+    },
+    {
+     "word": "Ai",
+     "start": 43.54,
+     "end": 44.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.32,
+   "end": 45.92,
+   "text": "Mano, eu tava",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 45.32,
+     "end": 45.72
+    },
+    {
+     "word": "eu",
+     "start": 45.74,
+     "end": 45.84
+    },
+    {
+     "word": "tava",
+     "start": 45.84,
+     "end": 45.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.96,
+   "end": 47.13,
+   "text": "com 20 cliques",
+   "words": [
+    {
+     "word": "com",
+     "start": 45.96,
+     "end": 46.16
+    },
+    {
+     "word": "20",
+     "start": 46.16,
+     "end": 46.52
+    },
+    {
+     "word": "cliques",
+     "start": 46.52,
+     "end": 47.13
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
