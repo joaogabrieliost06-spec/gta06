@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Stag, estagiário, rodízio, picanha, alcatra, rump steak, batata frita, guaraná, Coca Zero, Coca-Cola, hashi, pauzinho, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:30", "fim": "0:01:57", "titulo": "ELES ACHAM QUE ALCATRA É PICANHA"},
+  {"id": "02", "inicio": "0:04:24", "fim": "0:05:54", "titulo": "NÃO TEM GUARANÁ NEM COCA ZERO"},
+  {"id": "03", "inicio": "0:08:15", "fim": "0:09:44", "titulo": "A COCA VEIO AGUADA E SEM GÁS"},
+  {"id": "04", "inicio": "0:10:45", "fim": "0:12:08", "titulo": "SERÁ QUE EU CAÍ NO GOLPE?"},
+  {"id": "05", "inicio": "0:13:16", "fim": "0:14:42", "titulo": "A BATATA FRITA É NOTA DEZ"}
+ ]
+}
