@@ -6,16 +6,16 @@
 - **Hashtags:** #gabepeixe #baka #japao #irl #cortesdelive #shorts
 - **Thumbnail:** Galera no carro + texto "BAKA"
 
-## 02: Quanto custa esse carro no Brasil?
-- **Título:** "QUANTO CUSTA ESSE CARRO NO BRASIL?" 🚗 Gabepeixe
-- **Descrição:** Vendo os carros japoneses na rua, a galera faz a conta de quanto custaria importar um pro Brasil. Créditos: Gabepeixe – https://kick.com/gabepeixe
+## 02: Quanto custa uma Porsche no Brasil?
+- **Título:** "QUANTO CUSTA UMA PORSCHE NO BRASIL?" 🚗 Gabepeixe
+- **Descrição:** Falando de Aston Martin e Porsche, a galera explica quanto custa e quanto demora pra ter um carro desses no Brasil. Créditos: Gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #carros #japao #irl #cortesdelive #shorts
-- **Thumbnail:** Carro japonês + texto "700 MIL?"
+- **Thumbnail:** Porsche + texto "1 MILHÃO?"
 
-## 03: Aposta valendo soco na cara
-- **Título:** "APOSTA VALENDO SOCO NA CARA" 👊 Gabepeixe
-- **Descrição:** O Gabi faz uma previsão pro ano que vem e a aposta termina valendo um soco na cara. Créditos: Gabepeixe – https://kick.com/gabepeixe
-- **Hashtags:** #gabepeixe #aposta #japao #irl #cortesdelive #shorts
+## 03: Se o Vasco não cair, soco na cara
+- **Título:** "SE O VASCO NÃO CAIR, SOCO NA CARA" 👊 Gabepeixe
+- **Descrição:** O Gabi prevê que o Vasco vai cair no ano que vem e a aposta com o amigo vascaíno termina valendo soco na cara. Créditos: Gabepeixe – https://kick.com/gabepeixe
+- **Hashtags:** #gabepeixe #vasco #botafogo #japao #irl #cortesdelive #shorts
 - **Thumbnail:** Gabi apontando + texto "VALENDO SOCO"
 
 ## 04: O melhor do mundo no futebol de botão
