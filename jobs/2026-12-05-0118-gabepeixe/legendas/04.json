@@ -1,0 +1,1012 @@
+{
+ "segments": [
+  {
+   "start": 1.07,
+   "end": 1.67,
+   "text": "o que?",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.07,
+     "end": 1.23
+    },
+    {
+     "word": "que?",
+     "start": 1.23,
+     "end": 1.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.12,
+   "end": 2.72,
+   "text": "Six seven",
+   "words": [
+    {
+     "word": "Six",
+     "start": 2.12,
+     "end": 2.236
+    },
+    {
+     "word": "seven",
+     "start": 2.236,
+     "end": 2.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.43,
+   "end": 4.03,
+   "text": "o que?",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.43,
+     "end": 3.59
+    },
+    {
+     "word": "que?",
+     "start": 3.59,
+     "end": 4.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.21,
+   "end": 4.81,
+   "text": "Ué?",
+   "words": [
+    {
+     "word": "Ué?",
+     "start": 4.21,
+     "end": 4.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.11,
+   "end": 6.15,
+   "text": "Eu sou six seven",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 5.11,
+     "end": 5.21
+    },
+    {
+     "word": "sou",
+     "start": 5.21,
+     "end": 5.35
+    },
+    {
+     "word": "six",
+     "start": 5.35,
+     "end": 5.612
+    },
+    {
+     "word": "seven",
+     "start": 5.612,
+     "end": 6.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.19,
+   "end": 6.79,
+   "text": "eu sou",
+   "words": [
+    {
+     "word": "eu",
+     "start": 6.19,
+     "end": 6.27
+    },
+    {
+     "word": "sou",
+     "start": 6.27,
+     "end": 6.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.99,
+   "end": 7.83,
+   "text": "boy, eu sou sigma",
+   "words": [
+    {
+     "word": "boy,",
+     "start": 6.99,
+     "end": 7.29
+    },
+    {
+     "word": "eu",
+     "start": 7.39,
+     "end": 7.49
+    },
+    {
+     "word": "sou",
+     "start": 7.49,
+     "end": 7.61
+    },
+    {
+     "word": "sigma",
+     "start": 7.61,
+     "end": 7.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.87,
+   "end": 8.33,
+   "text": "boy",
+   "words": [
+    {
+     "word": "boy",
+     "start": 7.87,
+     "end": 8.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.37,
+   "end": 9.17,
+   "text": "Tu é sigma boy?",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 8.37,
+     "end": 8.47
+    },
+    {
+     "word": "é",
+     "start": 8.47,
+     "end": 8.61
+    },
+    {
+     "word": "sigma",
+     "start": 8.61,
+     "end": 8.81
+    },
+    {
+     "word": "boy?",
+     "start": 8.81,
+     "end": 9.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.21,
+   "end": 10.61,
+   "text": "Tu é alfa, beta",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 9.21,
+     "end": 9.31
+    },
+    {
+     "word": "é",
+     "start": 9.31,
+     "end": 10.09
+    },
+    {
+     "word": "alfa,",
+     "start": 10.09,
+     "end": 10.45
+    },
+    {
+     "word": "beta",
+     "start": 10.55,
+     "end": 10.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.65,
+   "end": 11.26,
+   "text": "ou gama?",
+   "words": [
+    {
+     "word": "ou",
+     "start": 10.65,
+     "end": 10.77
+    },
+    {
+     "word": "gama?",
+     "start": 10.77,
+     "end": 11.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.66,
+   "end": 12.18,
+   "text": "Gama",
+   "words": [
+    {
+     "word": "Gama",
+     "start": 11.66,
+     "end": 12.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.22,
+   "end": 13.28,
+   "text": "Tu é sigma boy?",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 12.22,
+     "end": 12.36
+    },
+    {
+     "word": "é",
+     "start": 12.36,
+     "end": 12.42
+    },
+    {
+     "word": "sigma",
+     "start": 12.42,
+     "end": 12.78
+    },
+    {
+     "word": "boy?",
+     "start": 12.78,
+     "end": 13.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.32,
+   "end": 13.78,
+   "text": "Uhum",
+   "words": [
+    {
+     "word": "Uhum",
+     "start": 13.32,
+     "end": 13.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.82,
+   "end": 14.57,
+   "text": "Sigma boy",
+   "words": [
+    {
+     "word": "Sigma",
+     "start": 13.82,
+     "end": 14.02
+    },
+    {
+     "word": "boy",
+     "start": 14.02,
+     "end": 14.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.89,
+   "end": 16.67,
+   "text": "Na verdade, ele tá",
+   "words": [
+    {
+     "word": "Na",
+     "start": 15.89,
+     "end": 16.05
+    },
+    {
+     "word": "verdade,",
+     "start": 16.05,
+     "end": 16.21
+    },
+    {
+     "word": "ele",
+     "start": 16.29,
+     "end": 16.61
+    },
+    {
+     "word": "tá",
+     "start": 16.61,
+     "end": 16.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.71,
+   "end": 17.59,
+   "text": "mais que um Betinha",
+   "words": [
+    {
+     "word": "mais",
+     "start": 16.71,
+     "end": 16.89
+    },
+    {
+     "word": "que",
+     "start": 16.89,
+     "end": 17.01
+    },
+    {
+     "word": "um",
+     "start": 17.01,
+     "end": 17.09
+    },
+    {
+     "word": "Betinha",
+     "start": 17.09,
+     "end": 17.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.63,
+   "end": 18.23,
+   "text": "na real",
+   "words": [
+    {
+     "word": "na",
+     "start": 17.63,
+     "end": 17.67
+    },
+    {
+     "word": "real",
+     "start": 17.67,
+     "end": 18.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.38,
+   "end": 20.61,
+   "text": "Ele é um Betinha",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 19.38,
+     "end": 19.7
+    },
+    {
+     "word": "é",
+     "start": 19.7,
+     "end": 19.76
+    },
+    {
+     "word": "um",
+     "start": 19.76,
+     "end": 19.82
+    },
+    {
+     "word": "Betinha",
+     "start": 19.82,
+     "end": 20.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.51,
+   "end": 22.13,
+   "text": "ele é um Betinha",
+   "words": [
+    {
+     "word": "ele",
+     "start": 21.51,
+     "end": 21.79
+    },
+    {
+     "word": "é",
+     "start": 21.79,
+     "end": 21.89
+    },
+    {
+     "word": "um",
+     "start": 21.89,
+     "end": 21.94
+    },
+    {
+     "word": "Betinha",
+     "start": 21.94,
+     "end": 22.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.17,
+   "end": 22.79,
+   "text": "mais, na",
+   "words": [
+    {
+     "word": "mais,",
+     "start": 22.17,
+     "end": 22.37
+    },
+    {
+     "word": "na",
+     "start": 22.69,
+     "end": 22.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.83,
+   "end": 23.89,
+   "text": "Alfa, beta, sigma",
+   "words": [
+    {
+     "word": "Alfa,",
+     "start": 22.83,
+     "end": 23.15
+    },
+    {
+     "word": "beta,",
+     "start": 23.29,
+     "end": 23.39
+    },
+    {
+     "word": "sigma",
+     "start": 23.59,
+     "end": 23.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.93,
+   "end": 24.86,
+   "text": "qual é o mais pico?",
+   "words": [
+    {
+     "word": "qual",
+     "start": 23.93,
+     "end": 24.09
+    },
+    {
+     "word": "é",
+     "start": 24.09,
+     "end": 24.17
+    },
+    {
+     "word": "o",
+     "start": 24.17,
+     "end": 24.22
+    },
+    {
+     "word": "mais",
+     "start": 24.22,
+     "end": 24.33
+    },
+    {
+     "word": "pico?",
+     "start": 24.33,
+     "end": 24.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.81,
+   "end": 27.73,
+   "text": "Mano, eu acho... Nenhum, né?",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 26.81,
+     "end": 27.13
+    },
+    {
+     "word": "eu",
+     "start": 27.19,
+     "end": 27.29
+    },
+    {
+     "word": "acho...",
+     "start": 27.29,
+     "end": 27.35
+    },
+    {
+     "word": "Nenhum,",
+     "start": 27.35,
+     "end": 27.57
+    },
+    {
+     "word": "né?",
+     "start": 27.67,
+     "end": 27.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.77,
+   "end": 28.23,
+   "text": "Tudo uma merda",
+   "words": [
+    {
+     "word": "Tudo",
+     "start": 27.77,
+     "end": 27.85
+    },
+    {
+     "word": "uma",
+     "start": 27.85,
+     "end": 27.99
+    },
+    {
+     "word": "merda",
+     "start": 27.99,
+     "end": 28.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.27,
+   "end": 28.87,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 28.27,
+     "end": 28.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.08,
+   "end": 31.2,
+   "text": "mas eu acho que eu iria de",
+   "words": [
+    {
+     "word": "mas",
+     "start": 30.08,
+     "end": 30.22
+    },
+    {
+     "word": "eu",
+     "start": 30.22,
+     "end": 30.32
+    },
+    {
+     "word": "acho",
+     "start": 30.32,
+     "end": 30.42
+    },
+    {
+     "word": "que",
+     "start": 30.42,
+     "end": 30.52
+    },
+    {
+     "word": "eu",
+     "start": 30.52,
+     "end": 30.6
+    },
+    {
+     "word": "iria",
+     "start": 30.6,
+     "end": 30.74
+    },
+    {
+     "word": "de",
+     "start": 30.74,
+     "end": 31.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.24,
+   "end": 32.1,
+   "text": "Uma cadeia alimentar",
+   "words": [
+    {
+     "word": "Uma",
+     "start": 31.24,
+     "end": 31.38
+    },
+    {
+     "word": "cadeia",
+     "start": 31.38,
+     "end": 31.64
+    },
+    {
+     "word": "alimentar",
+     "start": 31.64,
+     "end": 32.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.14,
+   "end": 32.78,
+   "text": "Cara, vocês dois tem",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 32.14,
+     "end": 32.3
+    },
+    {
+     "word": "vocês",
+     "start": 32.38,
+     "end": 32.54
+    },
+    {
+     "word": "dois",
+     "start": 32.54,
+     "end": 32.72
+    },
+    {
+     "word": "tem",
+     "start": 32.72,
+     "end": 32.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.82,
+   "end": 33.71,
+   "text": "31 anos?",
+   "words": [
+    {
+     "word": "31",
+     "start": 32.82,
+     "end": 33.16
+    },
+    {
+     "word": "anos?",
+     "start": 33.16,
+     "end": 33.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.91,
+   "end": 34.51,
+   "text": "Sim",
+   "words": [
+    {
+     "word": "Sim",
+     "start": 33.91,
+     "end": 34.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.89,
+   "end": 35.63,
+   "text": "Porra, é isso?",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 34.89,
+     "end": 35.19
+    },
+    {
+     "word": "é",
+     "start": 35.29,
+     "end": 35.37
+    },
+    {
+     "word": "isso?",
+     "start": 35.37,
+     "end": 35.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.67,
+   "end": 36.13,
+   "text": "Tem quantos anos?",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 35.67,
+     "end": 35.77
+    },
+    {
+     "word": "quantos",
+     "start": 35.77,
+     "end": 35.97
+    },
+    {
+     "word": "anos?",
+     "start": 35.97,
+     "end": 36.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.17,
+   "end": 36.77,
+   "text": "26",
+   "words": [
+    {
+     "word": "26",
+     "start": 36.17,
+     "end": 36.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.03,
+   "end": 37.61,
+   "text": "É, tá nosso filhão",
+   "words": [
+    {
+     "word": "É,",
+     "start": 37.03,
+     "end": 37.11
+    },
+    {
+     "word": "tá",
+     "start": 37.17,
+     "end": 37.22
+    },
+    {
+     "word": "nosso",
+     "start": 37.22,
+     "end": 37.33
+    },
+    {
+     "word": "filhão",
+     "start": 37.33,
+     "end": 37.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.65,
+   "end": 38.19,
+   "text": "mesmo. É",
+   "words": [
+    {
+     "word": "mesmo.",
+     "start": 37.65,
+     "end": 37.83
+    },
+    {
+     "word": "É",
+     "start": 38.03,
+     "end": 38.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.23,
+   "end": 39.04,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 38.23,
+     "end": 39.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.55,
+   "end": 40.05,
+   "text": "sou malho",
+   "words": [
+    {
+     "word": "sou",
+     "start": 39.55,
+     "end": 39.71
+    },
+    {
+     "word": "malho",
+     "start": 39.71,
+     "end": 40.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.09,
+   "end": 41.54,
+   "text": "family, otter Você",
+   "words": [
+    {
+     "word": "family,",
+     "start": 40.09,
+     "end": 40.31
+    },
+    {
+     "word": "otter",
+     "start": 40.31,
+     "end": 40.75
+    },
+    {
+     "word": "Você",
+     "start": 41.02,
+     "end": 41.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.58,
+   "end": 42.25,
+   "text": "é outra",
+   "words": [
+    {
+     "word": "é",
+     "start": 41.58,
+     "end": 41.76
+    },
+    {
+     "word": "outra",
+     "start": 41.76,
+     "end": 42.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.48,
+   "end": 43.61,
+   "text": "older Isso",
+   "words": [
+    {
+     "word": "older",
+     "start": 42.48,
+     "end": 42.9
+    },
+    {
+     "word": "Isso",
+     "start": 42.9,
+     "end": 43.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.08,
+   "end": 45.16,
+   "text": "aqui é sexy, né, velho?",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 44.08,
+     "end": 44.24
+    },
+    {
+     "word": "é",
+     "start": 44.24,
+     "end": 44.36
+    },
+    {
+     "word": "sexy,",
+     "start": 44.36,
+     "end": 44.66
+    },
+    {
+     "word": "né,",
+     "start": 44.78,
+     "end": 44.84
+    },
+    {
+     "word": "velho?",
+     "start": 44.94,
+     "end": 45.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.2,
+   "end": 46.06,
+   "text": "Certeza Vou otar",
+   "words": [
+    {
+     "word": "Certeza",
+     "start": 45.2,
+     "end": 45.58
+    },
+    {
+     "word": "Vou",
+     "start": 45.58,
+     "end": 45.9
+    },
+    {
+     "word": "otar",
+     "start": 45.9,
+     "end": 46.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.1,
+   "end": 47.05,
+   "text": "mesmo que vocês",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 46.1,
+     "end": 46.26
+    },
+    {
+     "word": "que",
+     "start": 46.26,
+     "end": 46.38
+    },
+    {
+     "word": "vocês",
+     "start": 46.38,
+     "end": 47.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.39,
+   "end": 49.43,
+   "text": "Cara, que animal",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 48.39,
+     "end": 48.77
+    },
+    {
+     "word": "que",
+     "start": 48.89,
+     "end": 48.95
+    },
+    {
+     "word": "animal",
+     "start": 48.95,
+     "end": 49.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.47,
+   "end": 50.07,
+   "text": "mulher",
+   "words": [
+    {
+     "word": "mulher",
+     "start": 49.47,
+     "end": 50.07
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
