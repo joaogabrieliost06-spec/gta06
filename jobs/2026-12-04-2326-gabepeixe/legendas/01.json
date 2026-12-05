@@ -1,0 +1,1287 @@
+{
+ "segments": [
+  {
+   "start": 0.43,
+   "end": 1.26,
+   "text": "É então, e",
+   "words": [
+    {
+     "word": "É",
+     "start": 0.43,
+     "end": 0.65
+    },
+    {
+     "word": "então,",
+     "start": 0.65,
+     "end": 0.87
+    },
+    {
+     "word": "e",
+     "start": 1.21,
+     "end": 1.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.29,
+   "end": 1.85,
+   "text": "a gente vai direto",
+   "words": [
+    {
+     "word": "a",
+     "start": 1.29,
+     "end": 1.39
+    },
+    {
+     "word": "gente",
+     "start": 1.39,
+     "end": 1.45
+    },
+    {
+     "word": "vai",
+     "start": 1.45,
+     "end": 1.59
+    },
+    {
+     "word": "direto",
+     "start": 1.59,
+     "end": 1.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.89,
+   "end": 2.71,
+   "text": "pro voo, a gente",
+   "words": [
+    {
+     "word": "pro",
+     "start": 1.89,
+     "end": 2.01
+    },
+    {
+     "word": "voo,",
+     "start": 2.01,
+     "end": 2.47
+    },
+    {
+     "word": "a",
+     "start": 2.61,
+     "end": 2.66
+    },
+    {
+     "word": "gente",
+     "start": 2.66,
+     "end": 2.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.73,
+   "end": 3.59,
+   "text": "teria que pegar",
+   "words": [
+    {
+     "word": "teria",
+     "start": 2.73,
+     "end": 3.37
+    },
+    {
+     "word": "que",
+     "start": 3.37,
+     "end": 3.47
+    },
+    {
+     "word": "pegar",
+     "start": 3.47,
+     "end": 3.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.63,
+   "end": 4.13,
+   "text": "uma autorização",
+   "words": [
+    {
+     "word": "uma",
+     "start": 3.63,
+     "end": 3.69
+    },
+    {
+     "word": "autorização",
+     "start": 3.69,
+     "end": 4.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.17,
+   "end": 6.02,
+   "text": "pra sair do aeroporto e",
+   "words": [
+    {
+     "word": "pra",
+     "start": 4.17,
+     "end": 4.45
+    },
+    {
+     "word": "sair",
+     "start": 4.45,
+     "end": 4.63
+    },
+    {
+     "word": "do",
+     "start": 4.63,
+     "end": 4.71
+    },
+    {
+     "word": "aeroporto",
+     "start": 4.71,
+     "end": 5.29
+    },
+    {
+     "word": "e",
+     "start": 5.29,
+     "end": 6.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.23,
+   "end": 6.99,
+   "text": "ter o voo",
+   "words": [
+    {
+     "word": "ter",
+     "start": 6.23,
+     "end": 6.65
+    },
+    {
+     "word": "o",
+     "start": 6.65,
+     "end": 6.85
+    },
+    {
+     "word": "voo",
+     "start": 6.85,
+     "end": 6.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.03,
+   "end": 7.65,
+   "text": "no outro dia ainda",
+   "words": [
+    {
+     "word": "no",
+     "start": 7.03,
+     "end": 7.13
+    },
+    {
+     "word": "outro",
+     "start": 7.13,
+     "end": 7.29
+    },
+    {
+     "word": "dia",
+     "start": 7.29,
+     "end": 7.53
+    },
+    {
+     "word": "ainda",
+     "start": 7.53,
+     "end": 7.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.69,
+   "end": 8.57,
+   "text": "Lula mandou 10",
+   "words": [
+    {
+     "word": "Lula",
+     "start": 7.69,
+     "end": 7.99
+    },
+    {
+     "word": "mandou",
+     "start": 7.99,
+     "end": 8.35
+    },
+    {
+     "word": "10",
+     "start": 8.35,
+     "end": 8.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.61,
+   "end": 9.85,
+   "text": "reais, o estagiário",
+   "words": [
+    {
+     "word": "reais,",
+     "start": 8.61,
+     "end": 8.95
+    },
+    {
+     "word": "o",
+     "start": 9.19,
+     "end": 9.33
+    },
+    {
+     "word": "estagiário",
+     "start": 9.33,
+     "end": 9.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.89,
+   "end": 10.61,
+   "text": "tem cara daqueles",
+   "words": [
+    {
+     "word": "tem",
+     "start": 9.89,
+     "end": 10.07
+    },
+    {
+     "word": "cara",
+     "start": 10.07,
+     "end": 10.31
+    },
+    {
+     "word": "daqueles",
+     "start": 10.31,
+     "end": 10.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.65,
+   "end": 11.45,
+   "text": "garotos de programa",
+   "words": [
+    {
+     "word": "garotos",
+     "start": 10.65,
+     "end": 11.03
+    },
+    {
+     "word": "de",
+     "start": 11.03,
+     "end": 11.15
+    },
+    {
+     "word": "programa",
+     "start": 11.15,
+     "end": 11.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.49,
+   "end": 12.33,
+   "text": "carioca que aparece",
+   "words": [
+    {
+     "word": "carioca",
+     "start": 11.49,
+     "end": 11.99
+    },
+    {
+     "word": "que",
+     "start": 11.99,
+     "end": 12.11
+    },
+    {
+     "word": "aparece",
+     "start": 12.11,
+     "end": 12.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.37,
+   "end": 12.95,
+   "text": "dando golpe",
+   "words": [
+    {
+     "word": "dando",
+     "start": 12.37,
+     "end": 12.63
+    },
+    {
+     "word": "golpe",
+     "start": 12.63,
+     "end": 12.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.99,
+   "end": 14.06,
+   "text": "em turista gay",
+   "words": [
+    {
+     "word": "em",
+     "start": 12.99,
+     "end": 13.11
+    },
+    {
+     "word": "turista",
+     "start": 13.11,
+     "end": 13.47
+    },
+    {
+     "word": "gay",
+     "start": 13.47,
+     "end": 14.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.54,
+   "end": 20.54,
+   "text": "Catfish, catfish",
+   "words": [
+    {
+     "word": "Catfish,",
+     "start": 19.54,
+     "end": 20.06
+    },
+    {
+     "word": "catfish",
+     "start": 20.06,
+     "end": 20.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.58,
+   "end": 21.29,
+   "text": "é foda",
+   "words": [
+    {
+     "word": "é",
+     "start": 20.58,
+     "end": 20.82
+    },
+    {
+     "word": "foda",
+     "start": 20.82,
+     "end": 21.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.72,
+   "end": 22.94,
+   "text": "caralho mano",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 21.72,
+     "end": 22.56
+    },
+    {
+     "word": "mano",
+     "start": 22.56,
+     "end": 22.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.98,
+   "end": 25.03,
+   "text": "que isso mano, que",
+   "words": [
+    {
+     "word": "que",
+     "start": 22.98,
+     "end": 23.08
+    },
+    {
+     "word": "isso",
+     "start": 23.08,
+     "end": 23.5
+    },
+    {
+     "word": "mano,",
+     "start": 23.5,
+     "end": 23.74
+    },
+    {
+     "word": "que",
+     "start": 23.94,
+     "end": 25.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.38,
+   "end": 26.71,
+   "text": "info específico né",
+   "words": [
+    {
+     "word": "info",
+     "start": 25.38,
+     "end": 25.86
+    },
+    {
+     "word": "específico",
+     "start": 25.86,
+     "end": 26.66
+    },
+    {
+     "word": "né",
+     "start": 26.66,
+     "end": 26.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.74,
+   "end": 27.74,
+   "text": "Rodrigo mandou 10",
+   "words": [
+    {
+     "word": "Rodrigo",
+     "start": 26.74,
+     "end": 27.2
+    },
+    {
+     "word": "mandou",
+     "start": 27.2,
+     "end": 27.56
+    },
+    {
+     "word": "10",
+     "start": 27.56,
+     "end": 27.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.78,
+   "end": 28.53,
+   "text": "reais",
+   "words": [
+    {
+     "word": "reais",
+     "start": 27.78,
+     "end": 28.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.82,
+   "end": 29.82,
+   "text": "Gabi, você é",
+   "words": [
+    {
+     "word": "Gabi,",
+     "start": 28.82,
+     "end": 29.22
+    },
+    {
+     "word": "você",
+     "start": 29.5,
+     "end": 29.74
+    },
+    {
+     "word": "é",
+     "start": 29.74,
+     "end": 29.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.86,
+   "end": 30.44,
+   "text": "um cara muito",
+   "words": [
+    {
+     "word": "um",
+     "start": 29.86,
+     "end": 29.9
+    },
+    {
+     "word": "cara",
+     "start": 29.9,
+     "end": 30.16
+    },
+    {
+     "word": "muito",
+     "start": 30.16,
+     "end": 30.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.48,
+   "end": 32.2,
+   "text": "inteligente, legal",
+   "words": [
+    {
+     "word": "inteligente,",
+     "start": 30.48,
+     "end": 31.3
+    },
+    {
+     "word": "legal",
+     "start": 31.68,
+     "end": 32.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.24,
+   "end": 34.04,
+   "text": "gosto de você, porém",
+   "words": [
+    {
+     "word": "gosto",
+     "start": 32.24,
+     "end": 32.68
+    },
+    {
+     "word": "de",
+     "start": 32.68,
+     "end": 32.94
+    },
+    {
+     "word": "você,",
+     "start": 32.94,
+     "end": 33.36
+    },
+    {
+     "word": "porém",
+     "start": 33.72,
+     "end": 34.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.08,
+   "end": 35.4,
+   "text": "Nem o brechó aceita",
+   "words": [
+    {
+     "word": "Nem",
+     "start": 34.08,
+     "end": 34.52
+    },
+    {
+     "word": "o",
+     "start": 34.52,
+     "end": 34.68
+    },
+    {
+     "word": "brechó",
+     "start": 34.68,
+     "end": 35.04
+    },
+    {
+     "word": "aceita",
+     "start": 35.04,
+     "end": 35.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.44,
+   "end": 36.16,
+   "text": "essa blusa como",
+   "words": [
+    {
+     "word": "essa",
+     "start": 35.44,
+     "end": 35.62
+    },
+    {
+     "word": "blusa",
+     "start": 35.62,
+     "end": 35.96
+    },
+    {
+     "word": "como",
+     "start": 35.96,
+     "end": 36.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.2,
+   "end": 37.47,
+   "text": "doação, kkkk",
+   "words": [
+    {
+     "word": "doação,",
+     "start": 36.2,
+     "end": 36.66
+    },
+    {
+     "word": "kkkk",
+     "start": 36.66,
+     "end": 37.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.54,
+   "end": 38.14,
+   "text": "Tamo junto",
+   "words": [
+    {
+     "word": "Tamo",
+     "start": 37.54,
+     "end": 37.7
+    },
+    {
+     "word": "junto",
+     "start": 37.7,
+     "end": 38.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.18,
+   "end": 39.38,
+   "text": "O brechó, hoje",
+   "words": [
+    {
+     "word": "O",
+     "start": 38.18,
+     "end": 38.34
+    },
+    {
+     "word": "brechó,",
+     "start": 38.68,
+     "end": 39.04
+    },
+    {
+     "word": "hoje",
+     "start": 39.1,
+     "end": 39.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.42,
+   "end": 40.25,
+   "text": "de tarde?",
+   "words": [
+    {
+     "word": "de",
+     "start": 39.42,
+     "end": 39.7
+    },
+    {
+     "word": "tarde?",
+     "start": 39.7,
+     "end": 40.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.39,
+   "end": 42.12,
+   "text": "A gente tá indo",
+   "words": [
+    {
+     "word": "A",
+     "start": 41.39,
+     "end": 41.83
+    },
+    {
+     "word": "gente",
+     "start": 41.83,
+     "end": 41.99
+    },
+    {
+     "word": "tá",
+     "start": 41.99,
+     "end": 42.07
+    },
+    {
+     "word": "indo",
+     "start": 42.07,
+     "end": 42.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.13,
+   "end": 42.97,
+   "text": "pra uma cidadezinha",
+   "words": [
+    {
+     "word": "pra",
+     "start": 42.13,
+     "end": 42.27
+    },
+    {
+     "word": "uma",
+     "start": 42.27,
+     "end": 42.32
+    },
+    {
+     "word": "cidadezinha",
+     "start": 42.32,
+     "end": 42.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.01,
+   "end": 44.21,
+   "text": "né? Se tiver como",
+   "words": [
+    {
+     "word": "né?",
+     "start": 43.01,
+     "end": 43.11
+    },
+    {
+     "word": "Se",
+     "start": 43.25,
+     "end": 43.37
+    },
+    {
+     "word": "tiver",
+     "start": 43.37,
+     "end": 43.77
+    },
+    {
+     "word": "como",
+     "start": 43.77,
+     "end": 44.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.25,
+   "end": 44.89,
+   "text": "Essa cidade aqui",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 44.25,
+     "end": 44.47
+    },
+    {
+     "word": "cidade",
+     "start": 44.47,
+     "end": 44.73
+    },
+    {
+     "word": "aqui",
+     "start": 44.73,
+     "end": 44.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.93,
+   "end": 45.6,
+   "text": "no Marisco",
+   "words": [
+    {
+     "word": "no",
+     "start": 44.93,
+     "end": 45.03
+    },
+    {
+     "word": "Marisco",
+     "start": 45.03,
+     "end": 45.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.74,
+   "end": 48.52,
+   "text": "Eu não sei, né?",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 47.74,
+     "end": 47.92
+    },
+    {
+     "word": "não",
+     "start": 47.92,
+     "end": 48.08
+    },
+    {
+     "word": "sei,",
+     "start": 48.08,
+     "end": 48.34
+    },
+    {
+     "word": "né?",
+     "start": 48.44,
+     "end": 48.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.56,
+   "end": 49.65,
+   "text": "A tá há",
+   "words": [
+    {
+     "word": "A",
+     "start": 48.56,
+     "end": 48.78
+    },
+    {
+     "word": "tá",
+     "start": 48.78,
+     "end": 48.96
+    },
+    {
+     "word": "há",
+     "start": 48.96,
+     "end": 49.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.84,
+   "end": 50.44,
+   "text": "uma hora de chegar",
+   "words": [
+    {
+     "word": "uma",
+     "start": 49.84,
+     "end": 49.98
+    },
+    {
+     "word": "hora",
+     "start": 49.98,
+     "end": 50.2
+    },
+    {
+     "word": "de",
+     "start": 50.2,
+     "end": 50.32
+    },
+    {
+     "word": "chegar",
+     "start": 50.32,
+     "end": 50.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.48,
+   "end": 51.08,
+   "text": "lá",
+   "words": [
+    {
+     "word": "lá",
+     "start": 50.48,
+     "end": 51.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.11,
+   "end": 52.77,
+   "text": "E a rua assim",
+   "words": [
+    {
+     "word": "E",
+     "start": 52.11,
+     "end": 52.31
+    },
+    {
+     "word": "a",
+     "start": 52.31,
+     "end": 52.41
+    },
+    {
+     "word": "rua",
+     "start": 52.41,
+     "end": 52.63
+    },
+    {
+     "word": "assim",
+     "start": 52.63,
+     "end": 52.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.81,
+   "end": 53.73,
+   "text": "aqui, bonitinha, manhã",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 52.81,
+     "end": 52.97
+    },
+    {
+     "word": "bonitinha,",
+     "start": 53.07,
+     "end": 53.47
+    },
+    {
+     "word": "manhã",
+     "start": 53.55,
+     "end": 53.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.77,
+   "end": 54.39,
+   "text": "Vem para lá",
+   "words": [
+    {
+     "word": "Vem",
+     "start": 53.77,
+     "end": 53.97
+    },
+    {
+     "word": "para",
+     "start": 53.97,
+     "end": 54.15
+    },
+    {
+     "word": "lá",
+     "start": 54.15,
+     "end": 54.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.43,
+   "end": 54.89,
+   "text": "o Stagg",
+   "words": [
+    {
+     "word": "o",
+     "start": 54.43,
+     "end": 54.47
+    },
+    {
+     "word": "Stagg",
+     "start": 54.47,
+     "end": 54.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.93,
+   "end": 55.96,
+   "text": "Mandou 10 reais",
+   "words": [
+    {
+     "word": "Mandou",
+     "start": 54.93,
+     "end": 55.17
+    },
+    {
+     "word": "10",
+     "start": 55.17,
+     "end": 55.41
+    },
+    {
+     "word": "reais",
+     "start": 55.41,
+     "end": 55.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.33,
+   "end": 57.68,
+   "text": "Pula o muro, Stagg",
+   "words": [
+    {
+     "word": "Pula",
+     "start": 56.33,
+     "end": 56.63
+    },
+    {
+     "word": "o",
+     "start": 56.63,
+     "end": 56.73
+    },
+    {
+     "word": "muro,",
+     "start": 56.73,
+     "end": 56.93
+    },
+    {
+     "word": "Stagg",
+     "start": 57.05,
+     "end": 57.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.83,
+   "end": 58.79,
+   "text": "Imagina uma viagem",
+   "words": [
+    {
+     "word": "Imagina",
+     "start": 57.83,
+     "end": 58.27
+    },
+    {
+     "word": "uma",
+     "start": 58.27,
+     "end": 58.45
+    },
+    {
+     "word": "viagem",
+     "start": 58.45,
+     "end": 58.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.83,
+   "end": 59.65,
+   "text": "dessa com o pessoal",
+   "words": [
+    {
+     "word": "dessa",
+     "start": 58.83,
+     "end": 59.11
+    },
+    {
+     "word": "com",
+     "start": 59.11,
+     "end": 59.33
+    },
+    {
+     "word": "o",
+     "start": 59.33,
+     "end": 59.45
+    },
+    {
+     "word": "pessoal",
+     "start": 59.45,
+     "end": 59.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.69,
+   "end": 60.53,
+   "text": "do Dibrados",
+   "words": [
+    {
+     "word": "do",
+     "start": 59.69,
+     "end": 59.85
+    },
+    {
+     "word": "Dibrados",
+     "start": 59.85,
+     "end": 60.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.57,
+   "end": 61.75,
+   "text": "30 minutos do reio",
+   "words": [
+    {
+     "word": "30",
+     "start": 60.57,
+     "end": 60.83
+    },
+    {
+     "word": "minutos",
+     "start": 60.83,
+     "end": 61.27
+    },
+    {
+     "word": "do",
+     "start": 61.27,
+     "end": 61.47
+    },
+    {
+     "word": "reio",
+     "start": 61.47,
+     "end": 61.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.79,
+   "end": 62.75,
+   "text": "falando merda",
+   "words": [
+    {
+     "word": "falando",
+     "start": 61.79,
+     "end": 62.11
+    },
+    {
+     "word": "merda",
+     "start": 62.11,
+     "end": 62.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.79,
+   "end": 63.81,
+   "text": "E o Renan dizendo",
+   "words": [
+    {
+     "word": "E",
+     "start": 62.79,
+     "end": 63.17
+    },
+    {
+     "word": "o",
+     "start": 63.17,
+     "end": 63.29
+    },
+    {
+     "word": "Renan",
+     "start": 63.29,
+     "end": 63.57
+    },
+    {
+     "word": "dizendo",
+     "start": 63.57,
+     "end": 63.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.85,
+   "end": 64.75,
+   "text": "que no Japão ele",
+   "words": [
+    {
+     "word": "que",
+     "start": 63.85,
+     "end": 64.15
+    },
+    {
+     "word": "no",
+     "start": 64.15,
+     "end": 64.25
+    },
+    {
+     "word": "Japão",
+     "start": 64.25,
+     "end": 64.61
+    },
+    {
+     "word": "ele",
+     "start": 64.61,
+     "end": 64.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.79,
+   "end": 65.93,
+   "text": "torce pro Yokohama",
+   "words": [
+    {
+     "word": "torce",
+     "start": 64.79,
+     "end": 65.21
+    },
+    {
+     "word": "pro",
+     "start": 65.21,
+     "end": 65.39
+    },
+    {
+     "word": "Yokohama",
+     "start": 65.39,
+     "end": 65.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.97,
+   "end": 66.64,
+   "text": "Marinos",
+   "words": [
+    {
+     "word": "Marinos",
+     "start": 65.97,
+     "end": 66.64
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

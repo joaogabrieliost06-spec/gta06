@@ -1,0 +1,830 @@
+{
+ "segments": [
+  {
+   "start": 0.43,
+   "end": 2.14,
+   "text": "TH mandou 10 reais",
+   "words": [
+    {
+     "word": "TH",
+     "start": 0.43,
+     "end": 0.81
+    },
+    {
+     "word": "mandou",
+     "start": 0.81,
+     "end": 1.23
+    },
+    {
+     "word": "10",
+     "start": 1.23,
+     "end": 1.55
+    },
+    {
+     "word": "reais",
+     "start": 1.55,
+     "end": 2.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.52,
+   "end": 3.24,
+   "text": "o Yudi, como for",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.52,
+     "end": 2.64
+    },
+    {
+     "word": "Yudi,",
+     "start": 2.64,
+     "end": 2.78
+    },
+    {
+     "word": "como",
+     "start": 2.96,
+     "end": 3.02
+    },
+    {
+     "word": "for",
+     "start": 3.02,
+     "end": 3.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.28,
+   "end": 4.14,
+   "text": "sair do Brasil",
+   "words": [
+    {
+     "word": "sair",
+     "start": 3.28,
+     "end": 3.54
+    },
+    {
+     "word": "do",
+     "start": 3.54,
+     "end": 3.72
+    },
+    {
+     "word": "Brasil",
+     "start": 3.72,
+     "end": 4.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.18,
+   "end": 5.16,
+   "text": "abandonar a Priscila",
+   "words": [
+    {
+     "word": "abandonar",
+     "start": 4.18,
+     "end": 4.66
+    },
+    {
+     "word": "a",
+     "start": 4.66,
+     "end": 4.78
+    },
+    {
+     "word": "Priscila",
+     "start": 4.78,
+     "end": 5.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.2,
+   "end": 6.08,
+   "text": "e fazer o programa",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.2,
+     "end": 5.3
+    },
+    {
+     "word": "fazer",
+     "start": 5.3,
+     "end": 5.6
+    },
+    {
+     "word": "o",
+     "start": 5.6,
+     "end": 5.8
+    },
+    {
+     "word": "programa",
+     "start": 5.8,
+     "end": 6.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.12,
+   "end": 6.96,
+   "text": "no Japão, agora",
+   "words": [
+    {
+     "word": "no",
+     "start": 6.12,
+     "end": 6.28
+    },
+    {
+     "word": "Japão,",
+     "start": 6.28,
+     "end": 6.68
+    },
+    {
+     "word": "agora",
+     "start": 6.8,
+     "end": 6.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.0,
+   "end": 8.8,
+   "text": "sorteado PS5, Yenna",
+   "words": [
+    {
+     "word": "sorteado",
+     "start": 7.0,
+     "end": 7.64
+    },
+    {
+     "word": "PS5,",
+     "start": 7.64,
+     "end": 8.44
+    },
+    {
+     "word": "Yenna",
+     "start": 8.6,
+     "end": 8.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.84,
+   "end": 9.92,
+   "text": "pra criançada novo",
+   "words": [
+    {
+     "word": "pra",
+     "start": 8.84,
+     "end": 8.96
+    },
+    {
+     "word": "criançada",
+     "start": 8.96,
+     "end": 9.58
+    },
+    {
+     "word": "novo",
+     "start": 9.58,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.96,
+   "end": 10.9,
+   "text": "funk do Yudi",
+   "words": [
+    {
+     "word": "funk",
+     "start": 9.96,
+     "end": 10.34
+    },
+    {
+     "word": "do",
+     "start": 10.34,
+     "end": 10.56
+    },
+    {
+     "word": "Yudi",
+     "start": 10.56,
+     "end": 10.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.94,
+   "end": 12.16,
+   "text": "que vai dar PS5",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.94,
+     "end": 11.0
+    },
+    {
+     "word": "vai",
+     "start": 11.0,
+     "end": 11.2
+    },
+    {
+     "word": "dar",
+     "start": 11.2,
+     "end": 11.4
+    },
+    {
+     "word": "PS5",
+     "start": 11.4,
+     "end": 12.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.2,
+   "end": 13.35,
+   "text": "sem garantia",
+   "words": [
+    {
+     "word": "sem",
+     "start": 12.2,
+     "end": 12.48
+    },
+    {
+     "word": "garantia",
+     "start": 12.48,
+     "end": 13.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.7,
+   "end": 27.13,
+   "text": "mandou 10 reais",
+   "words": [
+    {
+     "word": "mandou",
+     "start": 25.7,
+     "end": 26.22
+    },
+    {
+     "word": "10",
+     "start": 26.22,
+     "end": 26.46
+    },
+    {
+     "word": "reais",
+     "start": 26.46,
+     "end": 27.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.47,
+   "end": 28.03,
+   "text": "Gabi, diante",
+   "words": [
+    {
+     "word": "Gabi,",
+     "start": 27.47,
+     "end": 27.83
+    },
+    {
+     "word": "diante",
+     "start": 27.83,
+     "end": 28.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.07,
+   "end": 28.81,
+   "text": "da atual crise",
+   "words": [
+    {
+     "word": "da",
+     "start": 28.07,
+     "end": 28.27
+    },
+    {
+     "word": "atual",
+     "start": 28.27,
+     "end": 28.49
+    },
+    {
+     "word": "crise",
+     "start": 28.49,
+     "end": 28.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.85,
+   "end": 30.07,
+   "text": "existencial da alta",
+   "words": [
+    {
+     "word": "existencial",
+     "start": 28.85,
+     "end": 29.65
+    },
+    {
+     "word": "da",
+     "start": 29.65,
+     "end": 29.85
+    },
+    {
+     "word": "alta",
+     "start": 29.85,
+     "end": 30.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.11,
+   "end": 30.61,
+   "text": "costura",
+   "words": [
+    {
+     "word": "costura",
+     "start": 30.11,
+     "end": 30.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.65,
+   "end": 31.77,
+   "text": "contemporânea O",
+   "words": [
+    {
+     "word": "contemporânea",
+     "start": 30.65,
+     "end": 31.43
+    },
+    {
+     "word": "O",
+     "start": 31.43,
+     "end": 31.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.81,
+   "end": 32.79,
+   "text": "seu visual de hoje",
+   "words": [
+    {
+     "word": "seu",
+     "start": 31.81,
+     "end": 32.01
+    },
+    {
+     "word": "visual",
+     "start": 32.01,
+     "end": 32.43
+    },
+    {
+     "word": "de",
+     "start": 32.43,
+     "end": 32.59
+    },
+    {
+     "word": "hoje",
+     "start": 32.59,
+     "end": 32.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.83,
+   "end": 33.65,
+   "text": "é um manifesto",
+   "words": [
+    {
+     "word": "é",
+     "start": 32.83,
+     "end": 32.93
+    },
+    {
+     "word": "um",
+     "start": 32.93,
+     "end": 33.01
+    },
+    {
+     "word": "manifesto",
+     "start": 33.01,
+     "end": 33.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.69,
+   "end": 34.45,
+   "text": "contra o bom gosto",
+   "words": [
+    {
+     "word": "contra",
+     "start": 33.69,
+     "end": 33.87
+    },
+    {
+     "word": "o",
+     "start": 33.87,
+     "end": 33.99
+    },
+    {
+     "word": "bom",
+     "start": 33.99,
+     "end": 34.13
+    },
+    {
+     "word": "gosto",
+     "start": 34.13,
+     "end": 34.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.49,
+   "end": 34.95,
+   "text": "Ou apenas",
+   "words": [
+    {
+     "word": "Ou",
+     "start": 34.49,
+     "end": 34.67
+    },
+    {
+     "word": "apenas",
+     "start": 34.67,
+     "end": 34.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.99,
+   "end": 35.65,
+   "text": "um acidente",
+   "words": [
+    {
+     "word": "um",
+     "start": 34.99,
+     "end": 35.19
+    },
+    {
+     "word": "acidente",
+     "start": 35.19,
+     "end": 35.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.69,
+   "end": 37.22,
+   "text": "doméstico no escuro",
+   "words": [
+    {
+     "word": "doméstico",
+     "start": 35.69,
+     "end": 36.41
+    },
+    {
+     "word": "no",
+     "start": 36.41,
+     "end": 36.57
+    },
+    {
+     "word": "escuro",
+     "start": 36.57,
+     "end": 37.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.43,
+   "end": 40.33,
+   "text": "E expressar a",
+   "words": [
+    {
+     "word": "E",
+     "start": 39.43,
+     "end": 39.65
+    },
+    {
+     "word": "expressar",
+     "start": 39.65,
+     "end": 40.21
+    },
+    {
+     "word": "a",
+     "start": 40.21,
+     "end": 40.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.37,
+   "end": 41.33,
+   "text": "minha liberdade",
+   "words": [
+    {
+     "word": "minha",
+     "start": 40.37,
+     "end": 40.53
+    },
+    {
+     "word": "liberdade",
+     "start": 40.53,
+     "end": 41.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.37,
+   "end": 42.09,
+   "text": "de expressão",
+   "words": [
+    {
+     "word": "de",
+     "start": 41.37,
+     "end": 41.49
+    },
+    {
+     "word": "expressão",
+     "start": 41.49,
+     "end": 42.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.13,
+   "end": 44.39,
+   "text": "Por todos os",
+   "words": [
+    {
+     "word": "Por",
+     "start": 42.13,
+     "end": 42.55
+    },
+    {
+     "word": "todos",
+     "start": 42.98,
+     "end": 43.4
+    },
+    {
+     "word": "os",
+     "start": 43.4,
+     "end": 44.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.43,
+   "end": 45.25,
+   "text": "Por todo mundo, tá",
+   "words": [
+    {
+     "word": "Por",
+     "start": 44.43,
+     "end": 44.61
+    },
+    {
+     "word": "todo",
+     "start": 44.61,
+     "end": 44.79
+    },
+    {
+     "word": "mundo,",
+     "start": 44.79,
+     "end": 45.09
+    },
+    {
+     "word": "tá",
+     "start": 45.19,
+     "end": 45.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.29,
+   "end": 45.77,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 45.29,
+     "end": 45.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.81,
+   "end": 46.3,
+   "text": "Tá entendendo o",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 45.81,
+     "end": 45.95
+    },
+    {
+     "word": "entendendo",
+     "start": 45.95,
+     "end": 46.25
+    },
+    {
+     "word": "o",
+     "start": 46.25,
+     "end": 46.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.33,
+   "end": 46.96,
+   "text": "que eu tô falando?",
+   "words": [
+    {
+     "word": "que",
+     "start": 46.33,
+     "end": 46.37
+    },
+    {
+     "word": "eu",
+     "start": 46.37,
+     "end": 46.42
+    },
+    {
+     "word": "tô",
+     "start": 46.42,
+     "end": 46.47
+    },
+    {
+     "word": "falando?",
+     "start": 46.47,
+     "end": 46.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.37,
+   "end": 47.89,
+   "text": "Isso aqui é algo",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 47.37,
+     "end": 47.55
+    },
+    {
+     "word": "aqui",
+     "start": 47.55,
+     "end": 47.67
+    },
+    {
+     "word": "é",
+     "start": 47.67,
+     "end": 47.77
+    },
+    {
+     "word": "algo",
+     "start": 47.77,
+     "end": 47.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.93,
+   "end": 49.03,
+   "text": "cultural, mano Isso",
+   "words": [
+    {
+     "word": "cultural,",
+     "start": 47.93,
+     "end": 48.47
+    },
+    {
+     "word": "mano",
+     "start": 48.49,
+     "end": 48.71
+    },
+    {
+     "word": "Isso",
+     "start": 48.71,
+     "end": 49.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.07,
+   "end": 49.81,
+   "text": "é literalmente",
+   "words": [
+    {
+     "word": "é",
+     "start": 49.07,
+     "end": 49.15
+    },
+    {
+     "word": "literalmente",
+     "start": 49.15,
+     "end": 49.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.85,
+   "end": 51.78,
+   "text": "um manifesto, mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 49.85,
+     "end": 50.25
+    },
+    {
+     "word": "manifesto,",
+     "start": 50.25,
+     "end": 51.41
+    },
+    {
+     "word": "mano",
+     "start": 51.41,
+     "end": 51.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.61,
+   "end": 53.59,
+   "text": "Mais respeito aí",
+   "words": [
+    {
+     "word": "Mais",
+     "start": 52.61,
+     "end": 53.03
+    },
+    {
+     "word": "respeito",
+     "start": 53.03,
+     "end": 53.53
+    },
+    {
+     "word": "aí",
+     "start": 53.53,
+     "end": 53.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.63,
+   "end": 54.32,
+   "text": "com",
+   "words": [
+    {
+     "word": "com",
+     "start": 53.63,
+     "end": 54.32
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
