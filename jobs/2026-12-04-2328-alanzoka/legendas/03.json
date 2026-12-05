@@ -1,0 +1,1245 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 0.87,
+   "text": "Aqui ó pra você",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 0.11,
+     "end": 0.47
+    },
+    {
+     "word": "ó",
+     "start": 0.47,
+     "end": 0.57
+    },
+    {
+     "word": "pra",
+     "start": 0.57,
+     "end": 0.63
+    },
+    {
+     "word": "você",
+     "start": 0.63,
+     "end": 0.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.91,
+   "end": 1.83,
+   "text": "aqui ó, aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 0.91,
+     "end": 1.03
+    },
+    {
+     "word": "ó,",
+     "start": 1.03,
+     "end": 1.63
+    },
+    {
+     "word": "aqui",
+     "start": 1.69,
+     "end": 1.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.87,
+   "end": 2.33,
+   "text": "ó, aqui",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 1.87,
+     "end": 2.07
+    },
+    {
+     "word": "aqui",
+     "start": 2.07,
+     "end": 2.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.37,
+   "end": 2.97,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 2.37,
+     "end": 2.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.61,
+   "end": 4.55,
+   "text": "Galagol, você é o cara",
+   "words": [
+    {
+     "word": "Galagol,",
+     "start": 3.61,
+     "end": 3.75
+    },
+    {
+     "word": "você",
+     "start": 3.91,
+     "end": 4.13
+    },
+    {
+     "word": "é",
+     "start": 4.13,
+     "end": 4.25
+    },
+    {
+     "word": "o",
+     "start": 4.25,
+     "end": 4.3
+    },
+    {
+     "word": "cara",
+     "start": 4.3,
+     "end": 4.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.59,
+   "end": 5.42,
+   "text": "você é o cara",
+   "words": [
+    {
+     "word": "você",
+     "start": 4.59,
+     "end": 4.77
+    },
+    {
+     "word": "é",
+     "start": 4.77,
+     "end": 4.89
+    },
+    {
+     "word": "o",
+     "start": 4.89,
+     "end": 4.95
+    },
+    {
+     "word": "cara",
+     "start": 4.95,
+     "end": 5.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.75,
+   "end": 6.35,
+   "text": "valeu",
+   "words": [
+    {
+     "word": "valeu",
+     "start": 5.75,
+     "end": 6.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.17,
+   "end": 7.77,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 7.17,
+     "end": 7.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.53,
+   "end": 9.01,
+   "text": "sou eu?",
+   "words": [
+    {
+     "word": "sou",
+     "start": 8.53,
+     "end": 8.63
+    },
+    {
+     "word": "eu?",
+     "start": 8.63,
+     "end": 9.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.05,
+   "end": 9.94,
+   "text": "Minha vez",
+   "words": [
+    {
+     "word": "Minha",
+     "start": 9.05,
+     "end": 9.35
+    },
+    {
+     "word": "vez",
+     "start": 9.35,
+     "end": 9.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.07,
+   "end": 11.12,
+   "text": "vai, vai",
+   "words": [
+    {
+     "word": "vai,",
+     "start": 10.07,
+     "end": 10.57
+    },
+    {
+     "word": "vai",
+     "start": 10.57,
+     "end": 11.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.81,
+   "end": 12.7,
+   "text": "Impossível, toma",
+   "words": [
+    {
+     "word": "Impossível,",
+     "start": 11.81,
+     "end": 12.13
+    },
+    {
+     "word": "toma",
+     "start": 12.13,
+     "end": 12.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.85,
+   "end": 14.65,
+   "text": "Sangra, você não tem",
+   "words": [
+    {
+     "word": "Sangra,",
+     "start": 13.85,
+     "end": 14.17
+    },
+    {
+     "word": "você",
+     "start": 14.19,
+     "end": 14.35
+    },
+    {
+     "word": "não",
+     "start": 14.35,
+     "end": 14.53
+    },
+    {
+     "word": "tem",
+     "start": 14.53,
+     "end": 14.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.69,
+   "end": 15.51,
+   "text": "entendido esse jogo",
+   "words": [
+    {
+     "word": "entendido",
+     "start": 14.69,
+     "end": 15.01
+    },
+    {
+     "word": "esse",
+     "start": 15.01,
+     "end": 15.17
+    },
+    {
+     "word": "jogo",
+     "start": 15.17,
+     "end": 15.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.55,
+   "end": 16.02,
+   "text": "Sangra, a gente tem",
+   "words": [
+    {
+     "word": "Sangra,",
+     "start": 15.55,
+     "end": 15.79
+    },
+    {
+     "word": "a",
+     "start": 15.83,
+     "end": 15.88
+    },
+    {
+     "word": "gente",
+     "start": 15.88,
+     "end": 15.97
+    },
+    {
+     "word": "tem",
+     "start": 15.97,
+     "end": 16.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.05,
+   "end": 16.87,
+   "text": "que apertar no botão",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.05,
+     "end": 16.13
+    },
+    {
+     "word": "apertar",
+     "start": 16.13,
+     "end": 16.37
+    },
+    {
+     "word": "no",
+     "start": 16.37,
+     "end": 16.49
+    },
+    {
+     "word": "botão",
+     "start": 16.49,
+     "end": 16.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.91,
+   "end": 17.79,
+   "text": "Se o botão for",
+   "words": [
+    {
+     "word": "Se",
+     "start": 16.91,
+     "end": 17.37
+    },
+    {
+     "word": "o",
+     "start": 17.37,
+     "end": 17.51
+    },
+    {
+     "word": "botão",
+     "start": 17.51,
+     "end": 17.67
+    },
+    {
+     "word": "for",
+     "start": 17.67,
+     "end": 17.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.83,
+   "end": 18.67,
+   "text": "armadilha Você perde",
+   "words": [
+    {
+     "word": "armadilha",
+     "start": 17.83,
+     "end": 18.41
+    },
+    {
+     "word": "Você",
+     "start": 18.41,
+     "end": 18.57
+    },
+    {
+     "word": "perde",
+     "start": 18.57,
+     "end": 18.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.71,
+   "end": 19.31,
+   "text": "a mão",
+   "words": [
+    {
+     "word": "a",
+     "start": 18.71,
+     "end": 18.85
+    },
+    {
+     "word": "mão",
+     "start": 18.85,
+     "end": 19.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.67,
+   "end": 20.35,
+   "text": "Você perde",
+   "words": [
+    {
+     "word": "Você",
+     "start": 19.67,
+     "end": 20.23
+    },
+    {
+     "word": "perde",
+     "start": 20.23,
+     "end": 20.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.39,
+   "end": 21.61,
+   "text": "a sua mãozinha",
+   "words": [
+    {
+     "word": "a",
+     "start": 20.39,
+     "end": 20.81
+    },
+    {
+     "word": "sua",
+     "start": 20.81,
+     "end": 20.86
+    },
+    {
+     "word": "mãozinha",
+     "start": 20.86,
+     "end": 21.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.65,
+   "end": 22.35,
+   "text": "É Eu",
+   "words": [
+    {
+     "word": "É",
+     "start": 21.65,
+     "end": 22.01
+    },
+    {
+     "word": "Eu",
+     "start": 22.01,
+     "end": 22.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.39,
+   "end": 23.49,
+   "text": "não vou perder, não vou perder",
+   "words": [
+    {
+     "word": "não",
+     "start": 22.39,
+     "end": 22.47
+    },
+    {
+     "word": "vou",
+     "start": 22.47,
+     "end": 22.63
+    },
+    {
+     "word": "perder,",
+     "start": 22.63,
+     "end": 23.09
+    },
+    {
+     "word": "não",
+     "start": 23.17,
+     "end": 23.31
+    },
+    {
+     "word": "vou",
+     "start": 23.31,
+     "end": 23.39
+    },
+    {
+     "word": "perder",
+     "start": 23.39,
+     "end": 23.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.53,
+   "end": 24.49,
+   "text": "minha mão, Você vai ser o primeiro",
+   "words": [
+    {
+     "word": "minha",
+     "start": 23.53,
+     "end": 23.63
+    },
+    {
+     "word": "mão,",
+     "start": 23.63,
+     "end": 23.77
+    },
+    {
+     "word": "Você",
+     "start": 23.85,
+     "end": 23.93
+    },
+    {
+     "word": "vai",
+     "start": 23.93,
+     "end": 24.09
+    },
+    {
+     "word": "ser",
+     "start": 24.09,
+     "end": 24.25
+    },
+    {
+     "word": "o",
+     "start": 24.25,
+     "end": 24.31
+    },
+    {
+     "word": "primeiro",
+     "start": 24.31,
+     "end": 24.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.53,
+   "end": 25.13,
+   "text": "a perder a mão",
+   "words": [
+    {
+     "word": "a",
+     "start": 24.53,
+     "end": 24.65
+    },
+    {
+     "word": "perder",
+     "start": 24.65,
+     "end": 24.81
+    },
+    {
+     "word": "a",
+     "start": 24.81,
+     "end": 24.95
+    },
+    {
+     "word": "mão",
+     "start": 24.95,
+     "end": 25.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.17,
+   "end": 26.17,
+   "text": "mano, isso que é bizarro, porque",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 25.17,
+     "end": 25.23
+    },
+    {
+     "word": "isso",
+     "start": 25.33,
+     "end": 25.49
+    },
+    {
+     "word": "que",
+     "start": 25.49,
+     "end": 25.55
+    },
+    {
+     "word": "é",
+     "start": 25.55,
+     "end": 25.61
+    },
+    {
+     "word": "bizarro,",
+     "start": 25.61,
+     "end": 25.97
+    },
+    {
+     "word": "porque",
+     "start": 26.07,
+     "end": 26.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.21,
+   "end": 27.29,
+   "text": "você, cara Você",
+   "words": [
+    {
+     "word": "você,",
+     "start": 26.21,
+     "end": 26.45
+    },
+    {
+     "word": "cara",
+     "start": 26.51,
+     "end": 26.71
+    },
+    {
+     "word": "Você",
+     "start": 26.71,
+     "end": 27.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.33,
+   "end": 28.23,
+   "text": "materializou, você",
+   "words": [
+    {
+     "word": "materializou,",
+     "start": 27.33,
+     "end": 28.07
+    },
+    {
+     "word": "você",
+     "start": 28.15,
+     "end": 28.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.27,
+   "end": 29.38,
+   "text": "materializou sua mão",
+   "words": [
+    {
+     "word": "materializou",
+     "start": 28.27,
+     "end": 28.79
+    },
+    {
+     "word": "sua",
+     "start": 28.79,
+     "end": 28.95
+    },
+    {
+     "word": "mão",
+     "start": 28.95,
+     "end": 29.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.13,
+   "end": 30.75,
+   "text": "velho, como eu vou",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 30.13,
+     "end": 30.41
+    },
+    {
+     "word": "como",
+     "start": 30.41,
+     "end": 30.53
+    },
+    {
+     "word": "eu",
+     "start": 30.53,
+     "end": 30.63
+    },
+    {
+     "word": "vou",
+     "start": 30.63,
+     "end": 30.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.79,
+   "end": 31.77,
+   "text": "manter a minha mão",
+   "words": [
+    {
+     "word": "manter",
+     "start": 30.79,
+     "end": 31.37
+    },
+    {
+     "word": "a",
+     "start": 31.37,
+     "end": 31.55
+    },
+    {
+     "word": "minha",
+     "start": 31.55,
+     "end": 31.67
+    },
+    {
+     "word": "mão",
+     "start": 31.67,
+     "end": 31.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.81,
+   "end": 32.57,
+   "text": "aqui pra você, ó",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 31.81,
+     "end": 31.93
+    },
+    {
+     "word": "pra",
+     "start": 31.93,
+     "end": 32.03
+    },
+    {
+     "word": "você,",
+     "start": 32.03,
+     "end": 32.31
+    },
+    {
+     "word": "ó",
+     "start": 32.41,
+     "end": 32.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.61,
+   "end": 33.57,
+   "text": "Mano, olha a minha mão aqui",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 32.61,
+     "end": 32.75
+    },
+    {
+     "word": "olha",
+     "start": 32.75,
+     "end": 32.91
+    },
+    {
+     "word": "a",
+     "start": 32.91,
+     "end": 33.03
+    },
+    {
+     "word": "minha",
+     "start": 33.03,
+     "end": 33.15
+    },
+    {
+     "word": "mão",
+     "start": 33.15,
+     "end": 33.27
+    },
+    {
+     "word": "aqui",
+     "start": 33.27,
+     "end": 33.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.61,
+   "end": 34.23,
+   "text": "Cara, karma fica",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 33.61,
+     "end": 33.67
+    },
+    {
+     "word": "karma",
+     "start": 33.85,
+     "end": 34.01
+    },
+    {
+     "word": "fica",
+     "start": 34.01,
+     "end": 34.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.27,
+   "end": 34.97,
+   "text": "Sangra",
+   "words": [
+    {
+     "word": "Sangra",
+     "start": 34.27,
+     "end": 34.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.01,
+   "end": 35.53,
+   "text": "cê vai provar",
+   "words": [
+    {
+     "word": "cê",
+     "start": 35.01,
+     "end": 35.11
+    },
+    {
+     "word": "vai",
+     "start": 35.11,
+     "end": 35.21
+    },
+    {
+     "word": "provar",
+     "start": 35.21,
+     "end": 35.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.57,
+   "end": 36.39,
+   "text": "que o karma existe",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.57,
+     "end": 35.69
+    },
+    {
+     "word": "o",
+     "start": 35.69,
+     "end": 35.77
+    },
+    {
+     "word": "karma",
+     "start": 35.77,
+     "end": 35.93
+    },
+    {
+     "word": "existe",
+     "start": 35.93,
+     "end": 36.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.43,
+   "end": 37.03,
+   "text": "Hum",
+   "words": [
+    {
+     "word": "Hum",
+     "start": 36.43,
+     "end": 37.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.35,
+   "end": 38.65,
+   "text": "toma. O Cap parece",
+   "words": [
+    {
+     "word": "toma.",
+     "start": 37.35,
+     "end": 37.45
+    },
+    {
+     "word": "O",
+     "start": 37.81,
+     "end": 37.91
+    },
+    {
+     "word": "Cap",
+     "start": 37.91,
+     "end": 38.31
+    },
+    {
+     "word": "parece",
+     "start": 38.31,
+     "end": 38.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.69,
+   "end": 39.78,
+   "text": "o Ancelotti, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 38.69,
+     "end": 38.89
+    },
+    {
+     "word": "Ancelotti,",
+     "start": 38.89,
+     "end": 39.29
+    },
+    {
+     "word": "mano",
+     "start": 39.41,
+     "end": 39.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.01,
+   "end": 40.61,
+   "text": "Easy",
+   "words": [
+    {
+     "word": "Easy",
+     "start": 40.01,
+     "end": 40.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.95,
+   "end": 41.63,
+   "text": "Ah, vou chamar",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 40.95,
+     "end": 41.27
+    },
+    {
+     "word": "vou",
+     "start": 41.33,
+     "end": 41.41
+    },
+    {
+     "word": "chamar",
+     "start": 41.41,
+     "end": 41.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.67,
+   "end": 42.55,
+   "text": "o Neymar pra copa",
+   "words": [
+    {
+     "word": "o",
+     "start": 41.67,
+     "end": 41.71
+    },
+    {
+     "word": "Neymar",
+     "start": 41.71,
+     "end": 41.99
+    },
+    {
+     "word": "pra",
+     "start": 41.99,
+     "end": 42.13
+    },
+    {
+     "word": "copa",
+     "start": 42.13,
+     "end": 42.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.59,
+   "end": 43.11,
+   "text": "hoje, mano",
+   "words": [
+    {
+     "word": "hoje,",
+     "start": 42.59,
+     "end": 42.85
+    },
+    {
+     "word": "mano",
+     "start": 42.93,
+     "end": 43.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.15,
+   "end": 44.23,
+   "text": "Cara, o Ancelotti",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 43.15,
+     "end": 43.37
+    },
+    {
+     "word": "o",
+     "start": 43.71,
+     "end": 43.97
+    },
+    {
+     "word": "Ancelotti",
+     "start": 43.97,
+     "end": 44.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.27,
+   "end": 44.75,
+   "text": "A gente já fez",
+   "words": [
+    {
+     "word": "A",
+     "start": 44.27,
+     "end": 44.43
+    },
+    {
+     "word": "gente",
+     "start": 44.43,
+     "end": 44.48
+    },
+    {
+     "word": "já",
+     "start": 44.48,
+     "end": 44.65
+    },
+    {
+     "word": "fez",
+     "start": 44.65,
+     "end": 44.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.79,
+   "end": 45.57,
+   "text": "essa piada na última",
+   "words": [
+    {
+     "word": "essa",
+     "start": 44.79,
+     "end": 44.93
+    },
+    {
+     "word": "piada",
+     "start": 44.93,
+     "end": 45.17
+    },
+    {
+     "word": "na",
+     "start": 45.17,
+     "end": 45.37
+    },
+    {
+     "word": "última",
+     "start": 45.37,
+     "end": 45.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.61,
+   "end": 46.79,
+   "text": "Já fizemos na última",
+   "words": [
+    {
+     "word": "Já",
+     "start": 45.61,
+     "end": 45.87
+    },
+    {
+     "word": "fizemos",
+     "start": 45.87,
+     "end": 46.27
+    },
+    {
+     "word": "na",
+     "start": 46.27,
+     "end": 46.39
+    },
+    {
+     "word": "última",
+     "start": 46.39,
+     "end": 46.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.83,
+   "end": 47.67,
+   "text": "mano. Corta essa parte",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 46.83,
+     "end": 46.87
+    },
+    {
+     "word": "Corta",
+     "start": 47.03,
+     "end": 47.23
+    },
+    {
+     "word": "essa",
+     "start": 47.23,
+     "end": 47.37
+    },
+    {
+     "word": "parte",
+     "start": 47.37,
+     "end": 47.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.71,
+   "end": 48.42,
+   "text": "deixa o riso",
+   "words": [
+    {
+     "word": "deixa",
+     "start": 47.71,
+     "end": 47.79
+    },
+    {
+     "word": "o",
+     "start": 47.79,
+     "end": 47.95
+    },
+    {
+     "word": "riso",
+     "start": 47.95,
+     "end": 48.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.71,
+   "end": 49.81,
+   "text": "tá. Cara, piada aí",
+   "words": [
+    {
+     "word": "tá.",
+     "start": 48.71,
+     "end": 48.77
+    },
+    {
+     "word": "Cara,",
+     "start": 49.05,
+     "end": 49.37
+    },
+    {
+     "word": "piada",
+     "start": 49.47,
+     "end": 49.65
+    },
+    {
+     "word": "aí",
+     "start": 49.65,
+     "end": 49.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.85,
+   "end": 50.45,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 49.85,
+     "end": 50.45
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
