@@ -1,0 +1,987 @@
+{
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 2.03,
+   "text": "novo aqui é",
+   "words": [
+    {
+     "word": "novo",
+     "start": 1.0,
+     "end": 1.08
+    },
+    {
+     "word": "aqui",
+     "start": 1.08,
+     "end": 1.34
+    },
+    {
+     "word": "é",
+     "start": 1.34,
+     "end": 2.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.6,
+   "end": 4.75,
+   "text": "horrível",
+   "words": [
+    {
+     "word": "horrível",
+     "start": 2.6,
+     "end": 4.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.13,
+   "end": 6.82,
+   "text": "ano novo também não",
+   "words": [
+    {
+     "word": "ano",
+     "start": 5.13,
+     "end": 5.31
+    },
+    {
+     "word": "novo",
+     "start": 5.31,
+     "end": 5.43
+    },
+    {
+     "word": "também",
+     "start": 5.43,
+     "end": 5.65
+    },
+    {
+     "word": "não",
+     "start": 5.65,
+     "end": 6.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.86,
+   "end": 8.19,
+   "text": "tem fogos porra",
+   "words": [
+    {
+     "word": "tem",
+     "start": 6.86,
+     "end": 7.04
+    },
+    {
+     "word": "fogos",
+     "start": 7.04,
+     "end": 7.44
+    },
+    {
+     "word": "porra",
+     "start": 7.44,
+     "end": 8.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.15,
+   "end": 9.77,
+   "text": "como não mas eu",
+   "words": [
+    {
+     "word": "como",
+     "start": 9.15,
+     "end": 9.37
+    },
+    {
+     "word": "não",
+     "start": 9.37,
+     "end": 9.55
+    },
+    {
+     "word": "mas",
+     "start": 9.55,
+     "end": 9.69
+    },
+    {
+     "word": "eu",
+     "start": 9.69,
+     "end": 9.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.81,
+   "end": 10.27,
+   "text": "vi um anúncio",
+   "words": [
+    {
+     "word": "vi",
+     "start": 9.81,
+     "end": 9.93
+    },
+    {
+     "word": "um",
+     "start": 9.93,
+     "end": 10.01
+    },
+    {
+     "word": "anúncio",
+     "start": 10.01,
+     "end": 10.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.31,
+   "end": 10.87,
+   "text": "de fogos lá",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.31,
+     "end": 10.47
+    },
+    {
+     "word": "fogos",
+     "start": 10.47,
+     "end": 10.77
+    },
+    {
+     "word": "lá",
+     "start": 10.77,
+     "end": 10.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.91,
+   "end": 11.86,
+   "text": "no",
+   "words": [
+    {
+     "word": "no",
+     "start": 10.91,
+     "end": 11.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.59,
+   "end": 15.33,
+   "text": "outlet tinha um cara",
+   "words": [
+    {
+     "word": "outlet",
+     "start": 12.59,
+     "end": 14.17
+    },
+    {
+     "word": "tinha",
+     "start": 14.25,
+     "end": 14.75
+    },
+    {
+     "word": "um",
+     "start": 14.75,
+     "end": 15.17
+    },
+    {
+     "word": "cara",
+     "start": 15.17,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.37,
+   "end": 16.01,
+   "text": "lá com um prédio",
+   "words": [
+    {
+     "word": "lá",
+     "start": 15.37,
+     "end": 15.49
+    },
+    {
+     "word": "com",
+     "start": 15.49,
+     "end": 15.67
+    },
+    {
+     "word": "um",
+     "start": 15.67,
+     "end": 15.83
+    },
+    {
+     "word": "prédio",
+     "start": 15.83,
+     "end": 16.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.05,
+   "end": 16.83,
+   "text": "que vai ver fogos",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.05,
+     "end": 16.15
+    },
+    {
+     "word": "vai",
+     "start": 16.15,
+     "end": 16.27
+    },
+    {
+     "word": "ver",
+     "start": 16.27,
+     "end": 16.41
+    },
+    {
+     "word": "fogos",
+     "start": 16.41,
+     "end": 16.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.87,
+   "end": 17.61,
+   "text": "e tal vendendo não",
+   "words": [
+    {
+     "word": "e",
+     "start": 16.87,
+     "end": 16.99
+    },
+    {
+     "word": "tal",
+     "start": 16.99,
+     "end": 17.05
+    },
+    {
+     "word": "vendendo",
+     "start": 17.05,
+     "end": 17.51
+    },
+    {
+     "word": "não",
+     "start": 17.51,
+     "end": 17.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.65,
+   "end": 18.76,
+   "text": "sei o que que dia",
+   "words": [
+    {
+     "word": "sei",
+     "start": 17.65,
+     "end": 17.77
+    },
+    {
+     "word": "o",
+     "start": 17.77,
+     "end": 17.87
+    },
+    {
+     "word": "que",
+     "start": 17.87,
+     "end": 17.97
+    },
+    {
+     "word": "que",
+     "start": 17.97,
+     "end": 18.31
+    },
+    {
+     "word": "dia",
+     "start": 18.31,
+     "end": 18.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.59,
+   "end": 21.45,
+   "text": "hoje não mas",
+   "words": [
+    {
+     "word": "hoje",
+     "start": 19.59,
+     "end": 20.35
+    },
+    {
+     "word": "não",
+     "start": 20.35,
+     "end": 20.89
+    },
+    {
+     "word": "mas",
+     "start": 21.23,
+     "end": 21.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.49,
+   "end": 22.09,
+   "text": "que dia que ia",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.49,
+     "end": 21.65
+    },
+    {
+     "word": "dia",
+     "start": 21.65,
+     "end": 21.85
+    },
+    {
+     "word": "que",
+     "start": 21.85,
+     "end": 22.01
+    },
+    {
+     "word": "ia",
+     "start": 22.01,
+     "end": 22.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.13,
+   "end": 23.6,
+   "text": "ser o fogos sei",
+   "words": [
+    {
+     "word": "ser",
+     "start": 22.13,
+     "end": 22.21
+    },
+    {
+     "word": "o",
+     "start": 22.21,
+     "end": 22.33
+    },
+    {
+     "word": "fogos",
+     "start": 22.33,
+     "end": 22.69
+    },
+    {
+     "word": "sei",
+     "start": 23.0,
+     "end": 23.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.64,
+   "end": 24.66,
+   "text": "lá é porque aqui",
+   "words": [
+    {
+     "word": "lá",
+     "start": 23.64,
+     "end": 23.82
+    },
+    {
+     "word": "é",
+     "start": 23.82,
+     "end": 24.22
+    },
+    {
+     "word": "porque",
+     "start": 24.22,
+     "end": 24.42
+    },
+    {
+     "word": "aqui",
+     "start": 24.42,
+     "end": 24.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.7,
+   "end": 26.18,
+   "text": "a cada entrada",
+   "words": [
+    {
+     "word": "a",
+     "start": 24.7,
+     "end": 25.36
+    },
+    {
+     "word": "cada",
+     "start": 25.36,
+     "end": 25.6
+    },
+    {
+     "word": "entrada",
+     "start": 25.6,
+     "end": 26.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.22,
+   "end": 26.92,
+   "text": "de estação eles",
+   "words": [
+    {
+     "word": "de",
+     "start": 26.22,
+     "end": 26.4
+    },
+    {
+     "word": "estação",
+     "start": 26.4,
+     "end": 26.74
+    },
+    {
+     "word": "eles",
+     "start": 26.74,
+     "end": 26.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.96,
+   "end": 28.86,
+   "text": "fazem tipo uma eles",
+   "words": [
+    {
+     "word": "fazem",
+     "start": 26.96,
+     "end": 27.34
+    },
+    {
+     "word": "tipo",
+     "start": 27.34,
+     "end": 27.66
+    },
+    {
+     "word": "uma",
+     "start": 27.66,
+     "end": 28.0
+    },
+    {
+     "word": "eles",
+     "start": 28.0,
+     "end": 28.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.9,
+   "end": 30.41,
+   "text": "comemoram com fogos",
+   "words": [
+    {
+     "word": "comemoram",
+     "start": 28.9,
+     "end": 29.56
+    },
+    {
+     "word": "com",
+     "start": 29.56,
+     "end": 29.7
+    },
+    {
+     "word": "fogos",
+     "start": 29.7,
+     "end": 30.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.94,
+   "end": 31.96,
+   "text": "mas no dia primeiro",
+   "words": [
+    {
+     "word": "mas",
+     "start": 30.94,
+     "end": 31.44
+    },
+    {
+     "word": "no",
+     "start": 31.44,
+     "end": 31.56
+    },
+    {
+     "word": "dia",
+     "start": 31.56,
+     "end": 31.66
+    },
+    {
+     "word": "primeiro",
+     "start": 31.66,
+     "end": 31.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.0,
+   "end": 32.86,
+   "text": "não tem fogos porque",
+   "words": [
+    {
+     "word": "não",
+     "start": 32.0,
+     "end": 32.22
+    },
+    {
+     "word": "tem",
+     "start": 32.22,
+     "end": 32.42
+    },
+    {
+     "word": "fogos",
+     "start": 32.42,
+     "end": 32.76
+    },
+    {
+     "word": "porque",
+     "start": 32.76,
+     "end": 32.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.9,
+   "end": 34.14,
+   "text": "não é uma mudança",
+   "words": [
+    {
+     "word": "não",
+     "start": 32.9,
+     "end": 33.02
+    },
+    {
+     "word": "é",
+     "start": 33.02,
+     "end": 33.14
+    },
+    {
+     "word": "uma",
+     "start": 33.14,
+     "end": 33.66
+    },
+    {
+     "word": "mudança",
+     "start": 33.66,
+     "end": 34.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.18,
+   "end": 34.83,
+   "text": "estação",
+   "words": [
+    {
+     "word": "estação",
+     "start": 34.18,
+     "end": 34.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.5,
+   "end": 36.1,
+   "text": "Tipo",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 35.5,
+     "end": 36.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.34,
+   "end": 37.1,
+   "text": "saiu do outono",
+   "words": [
+    {
+     "word": "saiu",
+     "start": 36.34,
+     "end": 36.66
+    },
+    {
+     "word": "do",
+     "start": 36.66,
+     "end": 36.76
+    },
+    {
+     "word": "outono",
+     "start": 36.76,
+     "end": 37.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.14,
+   "end": 38.23,
+   "text": "pro inverno",
+   "words": [
+    {
+     "word": "pro",
+     "start": 37.14,
+     "end": 37.3
+    },
+    {
+     "word": "inverno",
+     "start": 37.3,
+     "end": 38.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.9,
+   "end": 39.5,
+   "text": "Irmão",
+   "words": [
+    {
+     "word": "Irmão",
+     "start": 38.9,
+     "end": 39.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.06,
+   "end": 40.97,
+   "text": "Tem fogo",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 40.06,
+     "end": 40.34
+    },
+    {
+     "word": "fogo",
+     "start": 40.34,
+     "end": 40.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.19,
+   "end": 41.97,
+   "text": "Irmão, vamos lá",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 41.19,
+     "end": 41.51
+    },
+    {
+     "word": "vamos",
+     "start": 41.59,
+     "end": 41.71
+    },
+    {
+     "word": "lá",
+     "start": 41.71,
+     "end": 41.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.01,
+   "end": 42.53,
+   "text": "Todo mundo segue",
+   "words": [
+    {
+     "word": "Todo",
+     "start": 42.01,
+     "end": 42.17
+    },
+    {
+     "word": "mundo",
+     "start": 42.17,
+     "end": 42.35
+    },
+    {
+     "word": "segue",
+     "start": 42.35,
+     "end": 42.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.57,
+   "end": 43.6,
+   "text": "o mesmo calendário",
+   "words": [
+    {
+     "word": "o",
+     "start": 42.57,
+     "end": 42.67
+    },
+    {
+     "word": "mesmo",
+     "start": 42.67,
+     "end": 42.79
+    },
+    {
+     "word": "calendário",
+     "start": 42.79,
+     "end": 43.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.4,
+   "end": 45.79,
+   "text": "Não, não é foda",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 44.4,
+     "end": 44.54
+    },
+    {
+     "word": "não",
+     "start": 44.66,
+     "end": 44.94
+    },
+    {
+     "word": "é",
+     "start": 44.94,
+     "end": 45.2
+    },
+    {
+     "word": "foda",
+     "start": 45.2,
+     "end": 45.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.64,
+   "end": 47.4,
+   "text": "Não, aqui o Japão",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 46.64,
+     "end": 46.8
+    },
+    {
+     "word": "aqui",
+     "start": 46.94,
+     "end": 47.06
+    },
+    {
+     "word": "o",
+     "start": 47.06,
+     "end": 47.18
+    },
+    {
+     "word": "Japão",
+     "start": 47.18,
+     "end": 47.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.44,
+   "end": 47.94,
+   "text": "segue o mesmo calendário",
+   "words": [
+    {
+     "word": "segue",
+     "start": 47.44,
+     "end": 47.62
+    },
+    {
+     "word": "o",
+     "start": 47.62,
+     "end": 47.72
+    },
+    {
+     "word": "mesmo",
+     "start": 47.72,
+     "end": 47.82
+    },
+    {
+     "word": "calendário",
+     "start": 47.82,
+     "end": 47.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.98,
+   "end": 48.82,
+   "text": "segue, segue, mas tipo",
+   "words": [
+    {
+     "word": "segue,",
+     "start": 47.98,
+     "end": 48.24
+    },
+    {
+     "word": "segue,",
+     "start": 48.38,
+     "end": 48.48
+    },
+    {
+     "word": "mas",
+     "start": 48.56,
+     "end": 48.7
+    },
+    {
+     "word": "tipo",
+     "start": 48.7,
+     "end": 48.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.86,
+   "end": 49.86,
+   "text": "assim, é em questão",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 48.86,
+     "end": 49.1
+    },
+    {
+     "word": "é",
+     "start": 49.4,
+     "end": 49.5
+    },
+    {
+     "word": "em",
+     "start": 49.5,
+     "end": 49.68
+    },
+    {
+     "word": "questão",
+     "start": 49.68,
+     "end": 49.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.9,
+   "end": 50.58,
+   "text": "do fogo e",
+   "words": [
+    {
+     "word": "do",
+     "start": 49.9,
+     "end": 50.06
+    },
+    {
+     "word": "fogo",
+     "start": 50.06,
+     "end": 50.44
+    },
+    {
+     "word": "e",
+     "start": 50.44,
+     "end": 50.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.62,
+   "end": 51.3,
+   "text": "do final do ano",
+   "words": [
+    {
+     "word": "do",
+     "start": 50.62,
+     "end": 50.84
+    },
+    {
+     "word": "final",
+     "start": 50.84,
+     "end": 51.06
+    },
+    {
+     "word": "do",
+     "start": 51.06,
+     "end": 51.2
+    },
+    {
+     "word": "ano",
+     "start": 51.2,
+     "end": 51.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.34,
+   "end": 51.94,
+   "text": "é triste",
+   "words": [
+    {
+     "word": "é",
+     "start": 51.34,
+     "end": 51.46
+    },
+    {
+     "word": "triste",
+     "start": 51.46,
+     "end": 51.94
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

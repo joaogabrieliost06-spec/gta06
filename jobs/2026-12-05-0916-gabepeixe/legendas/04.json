@@ -1,0 +1,1683 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 0.67,
+   "text": "Nada a ver",
+   "words": [
+    {
+     "word": "Nada",
+     "start": 0.2,
+     "end": 0.5
+    },
+    {
+     "word": "a",
+     "start": 0.5,
+     "end": 0.62
+    },
+    {
+     "word": "ver",
+     "start": 0.62,
+     "end": 0.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.68,
+   "end": 1.38,
+   "text": "com o Brasil, mano",
+   "words": [
+    {
+     "word": "com",
+     "start": 0.68,
+     "end": 0.78
+    },
+    {
+     "word": "o",
+     "start": 0.78,
+     "end": 0.86
+    },
+    {
+     "word": "Brasil,",
+     "start": 0.86,
+     "end": 1.12
+    },
+    {
+     "word": "mano",
+     "start": 1.24,
+     "end": 1.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.42,
+   "end": 2.54,
+   "text": "Tipo assim, sabe",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 1.42,
+     "end": 2.04
+    },
+    {
+     "word": "assim,",
+     "start": 2.04,
+     "end": 2.18
+    },
+    {
+     "word": "sabe",
+     "start": 2.26,
+     "end": 2.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.58,
+   "end": 3.5,
+   "text": "o que os japoneses",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.58,
+     "end": 2.7
+    },
+    {
+     "word": "que",
+     "start": 2.7,
+     "end": 2.75
+    },
+    {
+     "word": "os",
+     "start": 2.75,
+     "end": 2.82
+    },
+    {
+     "word": "japoneses",
+     "start": 2.82,
+     "end": 3.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.54,
+   "end": 4.36,
+   "text": "fazem no Natal?",
+   "words": [
+    {
+     "word": "fazem",
+     "start": 3.54,
+     "end": 3.7
+    },
+    {
+     "word": "no",
+     "start": 3.7,
+     "end": 3.86
+    },
+    {
+     "word": "Natal?",
+     "start": 3.86,
+     "end": 4.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.4,
+   "end": 4.98,
+   "text": "Sim A tradição",
+   "words": [
+    {
+     "word": "Sim",
+     "start": 4.4,
+     "end": 4.58
+    },
+    {
+     "word": "A",
+     "start": 4.58,
+     "end": 4.66
+    },
+    {
+     "word": "tradição",
+     "start": 4.66,
+     "end": 4.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.02,
+   "end": 5.62,
+   "text": "deles?",
+   "words": [
+    {
+     "word": "deles?",
+     "start": 5.02,
+     "end": 5.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.78,
+   "end": 6.54,
+   "text": "Comprar frango",
+   "words": [
+    {
+     "word": "Comprar",
+     "start": 5.78,
+     "end": 6.22
+    },
+    {
+     "word": "frango",
+     "start": 6.22,
+     "end": 6.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.58,
+   "end": 7.54,
+   "text": "do KFC e",
+   "words": [
+    {
+     "word": "do",
+     "start": 6.58,
+     "end": 6.7
+    },
+    {
+     "word": "KFC",
+     "start": 6.7,
+     "end": 7.12
+    },
+    {
+     "word": "e",
+     "start": 7.12,
+     "end": 7.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.58,
+   "end": 8.25,
+   "text": "um bolo",
+   "words": [
+    {
+     "word": "um",
+     "start": 7.58,
+     "end": 7.7
+    },
+    {
+     "word": "bolo",
+     "start": 7.7,
+     "end": 8.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.45,
+   "end": 10.33,
+   "text": "A ceia deles",
+   "words": [
+    {
+     "word": "A",
+     "start": 9.45,
+     "end": 9.89
+    },
+    {
+     "word": "ceia",
+     "start": 9.89,
+     "end": 10.19
+    },
+    {
+     "word": "deles",
+     "start": 10.19,
+     "end": 10.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.37,
+   "end": 11.19,
+   "text": "é frango, KFC",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.37,
+     "end": 10.53
+    },
+    {
+     "word": "frango,",
+     "start": 10.53,
+     "end": 10.85
+    },
+    {
+     "word": "KFC",
+     "start": 10.93,
+     "end": 11.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.23,
+   "end": 12.35,
+   "text": "e bolo, é isso",
+   "words": [
+    {
+     "word": "e",
+     "start": 11.23,
+     "end": 11.45
+    },
+    {
+     "word": "bolo,",
+     "start": 11.45,
+     "end": 11.77
+    },
+    {
+     "word": "é",
+     "start": 11.81,
+     "end": 12.17
+    },
+    {
+     "word": "isso",
+     "start": 12.17,
+     "end": 12.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.39,
+   "end": 13.49,
+   "text": "Preguiça de cozinhar",
+   "words": [
+    {
+     "word": "Preguiça",
+     "start": 12.39,
+     "end": 13.05
+    },
+    {
+     "word": "de",
+     "start": 13.05,
+     "end": 13.17
+    },
+    {
+     "word": "cozinhar",
+     "start": 13.17,
+     "end": 13.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.53,
+   "end": 14.13,
+   "text": "com o KFC?",
+   "words": [
+    {
+     "word": "com",
+     "start": 13.53,
+     "end": 13.69
+    },
+    {
+     "word": "o",
+     "start": 13.69,
+     "end": 13.79
+    },
+    {
+     "word": "KFC?",
+     "start": 13.79,
+     "end": 14.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.17,
+   "end": 14.97,
+   "text": "Não, é cultural",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 14.17,
+     "end": 14.35
+    },
+    {
+     "word": "é",
+     "start": 14.47,
+     "end": 14.63
+    },
+    {
+     "word": "cultural",
+     "start": 14.63,
+     "end": 14.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.01,
+   "end": 16.53,
+   "text": "É frango, KFC",
+   "words": [
+    {
+     "word": "É",
+     "start": 15.01,
+     "end": 15.53
+    },
+    {
+     "word": "frango,",
+     "start": 15.53,
+     "end": 15.93
+    },
+    {
+     "word": "KFC",
+     "start": 16.05,
+     "end": 16.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.57,
+   "end": 17.96,
+   "text": "e bolo Não sei",
+   "words": [
+    {
+     "word": "e",
+     "start": 16.57,
+     "end": 16.89
+    },
+    {
+     "word": "bolo",
+     "start": 16.89,
+     "end": 17.15
+    },
+    {
+     "word": "Não",
+     "start": 17.15,
+     "end": 17.59
+    },
+    {
+     "word": "sei",
+     "start": 17.86,
+     "end": 17.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.0,
+   "end": 18.68,
+   "text": "porquê, não faço",
+   "words": [
+    {
+     "word": "porquê,",
+     "start": 18.0,
+     "end": 18.32
+    },
+    {
+     "word": "não",
+     "start": 18.42,
+     "end": 18.54
+    },
+    {
+     "word": "faço",
+     "start": 18.54,
+     "end": 18.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.72,
+   "end": 19.49,
+   "text": "ideia porquê",
+   "words": [
+    {
+     "word": "ideia",
+     "start": 18.72,
+     "end": 18.88
+    },
+    {
+     "word": "porquê",
+     "start": 18.88,
+     "end": 19.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.65,
+   "end": 20.88,
+   "text": "Mas como é",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 19.65,
+     "end": 20.19
+    },
+    {
+     "word": "como",
+     "start": 20.19,
+     "end": 20.83
+    },
+    {
+     "word": "é",
+     "start": 20.83,
+     "end": 20.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.91,
+   "end": 21.97,
+   "text": "que é passado",
+   "words": [
+    {
+     "word": "que",
+     "start": 20.91,
+     "end": 20.99
+    },
+    {
+     "word": "é",
+     "start": 20.99,
+     "end": 21.11
+    },
+    {
+     "word": "passado",
+     "start": 21.11,
+     "end": 21.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.01,
+   "end": 22.92,
+   "text": "o Natal aqui?",
+   "words": [
+    {
+     "word": "o",
+     "start": 22.01,
+     "end": 22.19
+    },
+    {
+     "word": "Natal",
+     "start": 22.19,
+     "end": 22.45
+    },
+    {
+     "word": "aqui?",
+     "start": 22.45,
+     "end": 22.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.15,
+   "end": 24.53,
+   "text": "Ah, mano, os últimos",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 23.15,
+     "end": 23.45
+    },
+    {
+     "word": "mano,",
+     "start": 23.67,
+     "end": 23.89
+    },
+    {
+     "word": "os",
+     "start": 24.25,
+     "end": 24.41
+    },
+    {
+     "word": "últimos",
+     "start": 24.41,
+     "end": 24.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.57,
+   "end": 25.39,
+   "text": "Natal meus eu passei",
+   "words": [
+    {
+     "word": "Natal",
+     "start": 24.57,
+     "end": 24.95
+    },
+    {
+     "word": "meus",
+     "start": 24.95,
+     "end": 25.13
+    },
+    {
+     "word": "eu",
+     "start": 25.13,
+     "end": 25.21
+    },
+    {
+     "word": "passei",
+     "start": 25.21,
+     "end": 25.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.43,
+   "end": 26.14,
+   "text": "trabalhando",
+   "words": [
+    {
+     "word": "trabalhando",
+     "start": 25.43,
+     "end": 26.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.39,
+   "end": 27.92,
+   "text": "Não tem feriado, não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 26.39,
+     "end": 27.05
+    },
+    {
+     "word": "tem",
+     "start": 27.05,
+     "end": 27.33
+    },
+    {
+     "word": "feriado,",
+     "start": 27.33,
+     "end": 27.81
+    },
+    {
+     "word": "não",
+     "start": 27.87,
+     "end": 27.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.95,
+   "end": 29.0,
+   "text": "é férias A",
+   "words": [
+    {
+     "word": "é",
+     "start": 27.95,
+     "end": 27.97
+    },
+    {
+     "word": "férias",
+     "start": 27.97,
+     "end": 28.31
+    },
+    {
+     "word": "A",
+     "start": 28.31,
+     "end": 29.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.82,
+   "end": 30.83,
+   "text": "maioria, tipo",
+   "words": [
+    {
+     "word": "maioria,",
+     "start": 29.82,
+     "end": 30.06
+    },
+    {
+     "word": "tipo",
+     "start": 30.2,
+     "end": 30.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.2,
+   "end": 31.8,
+   "text": "se for cair",
+   "words": [
+    {
+     "word": "se",
+     "start": 31.2,
+     "end": 31.32
+    },
+    {
+     "word": "for",
+     "start": 31.32,
+     "end": 31.54
+    },
+    {
+     "word": "cair",
+     "start": 31.54,
+     "end": 31.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.84,
+   "end": 32.6,
+   "text": "numa quarta -feira",
+   "words": [
+    {
+     "word": "numa",
+     "start": 31.84,
+     "end": 32.06
+    },
+    {
+     "word": "quarta",
+     "start": 32.06,
+     "end": 32.4
+    },
+    {
+     "word": "-feira",
+     "start": 32.4,
+     "end": 32.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.64,
+   "end": 34.0,
+   "text": "você vai trabalhar normal Não",
+   "words": [
+    {
+     "word": "você",
+     "start": 32.64,
+     "end": 32.74
+    },
+    {
+     "word": "vai",
+     "start": 32.74,
+     "end": 32.82
+    },
+    {
+     "word": "trabalhar",
+     "start": 32.82,
+     "end": 33.08
+    },
+    {
+     "word": "normal",
+     "start": 33.08,
+     "end": 33.32
+    },
+    {
+     "word": "Não",
+     "start": 33.32,
+     "end": 34.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.04,
+   "end": 34.89,
+   "text": "porque por exemplo",
+   "words": [
+    {
+     "word": "porque",
+     "start": 34.04,
+     "end": 34.18
+    },
+    {
+     "word": "por",
+     "start": 34.18,
+     "end": 34.32
+    },
+    {
+     "word": "exemplo",
+     "start": 34.32,
+     "end": 34.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.06,
+   "end": 35.6,
+   "text": "lá no Brasil",
+   "words": [
+    {
+     "word": "lá",
+     "start": 35.06,
+     "end": 35.2
+    },
+    {
+     "word": "no",
+     "start": 35.2,
+     "end": 35.32
+    },
+    {
+     "word": "Brasil",
+     "start": 35.32,
+     "end": 35.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.64,
+   "end": 36.52,
+   "text": "Culturalmente",
+   "words": [
+    {
+     "word": "Culturalmente",
+     "start": 35.64,
+     "end": 36.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.56,
+   "end": 37.06,
+   "text": "a gente tem",
+   "words": [
+    {
+     "word": "a",
+     "start": 36.56,
+     "end": 36.7
+    },
+    {
+     "word": "gente",
+     "start": 36.7,
+     "end": 36.84
+    },
+    {
+     "word": "tem",
+     "start": 36.84,
+     "end": 37.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.1,
+   "end": 38.45,
+   "text": "o Natal A gente",
+   "words": [
+    {
+     "word": "o",
+     "start": 37.1,
+     "end": 37.2
+    },
+    {
+     "word": "Natal",
+     "start": 37.2,
+     "end": 37.62
+    },
+    {
+     "word": "A",
+     "start": 37.62,
+     "end": 38.1
+    },
+    {
+     "word": "gente",
+     "start": 38.35,
+     "end": 38.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.49,
+   "end": 39.19,
+   "text": "comemora",
+   "words": [
+    {
+     "word": "comemora",
+     "start": 38.49,
+     "end": 39.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.23,
+   "end": 39.77,
+   "text": "na realidade, no dia",
+   "words": [
+    {
+     "word": "na",
+     "start": 39.23,
+     "end": 39.29
+    },
+    {
+     "word": "realidade,",
+     "start": 39.29,
+     "end": 39.53
+    },
+    {
+     "word": "no",
+     "start": 39.63,
+     "end": 39.71
+    },
+    {
+     "word": "dia",
+     "start": 39.71,
+     "end": 39.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.81,
+   "end": 41.16,
+   "text": "24 Que",
+   "words": [
+    {
+     "word": "24",
+     "start": 39.81,
+     "end": 40.39
+    },
+    {
+     "word": "Que",
+     "start": 40.39,
+     "end": 41.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.53,
+   "end": 42.37,
+   "text": "todo mundo tá Mano",
+   "words": [
+    {
+     "word": "todo",
+     "start": 41.53,
+     "end": 41.81
+    },
+    {
+     "word": "mundo",
+     "start": 41.81,
+     "end": 41.95
+    },
+    {
+     "word": "tá",
+     "start": 41.95,
+     "end": 42.11
+    },
+    {
+     "word": "Mano",
+     "start": 42.11,
+     "end": 42.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.41,
+   "end": 43.55,
+   "text": "dia 24 era padrão",
+   "words": [
+    {
+     "word": "dia",
+     "start": 42.41,
+     "end": 42.51
+    },
+    {
+     "word": "24",
+     "start": 42.51,
+     "end": 42.87
+    },
+    {
+     "word": "era",
+     "start": 42.87,
+     "end": 43.09
+    },
+    {
+     "word": "padrão",
+     "start": 43.09,
+     "end": 43.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.59,
+   "end": 44.05,
+   "text": "quando eu com",
+   "words": [
+    {
+     "word": "quando",
+     "start": 43.59,
+     "end": 43.85
+    },
+    {
+     "word": "eu",
+     "start": 43.85,
+     "end": 43.95
+    },
+    {
+     "word": "com",
+     "start": 43.95,
+     "end": 44.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.09,
+   "end": 45.09,
+   "text": "a família Você vê",
+   "words": [
+    {
+     "word": "a",
+     "start": 44.09,
+     "end": 44.19
+    },
+    {
+     "word": "família",
+     "start": 44.19,
+     "end": 44.57
+    },
+    {
+     "word": "Você",
+     "start": 44.57,
+     "end": 45.03
+    },
+    {
+     "word": "vê",
+     "start": 45.03,
+     "end": 45.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.13,
+   "end": 46.21,
+   "text": "todo mundo levantando cedo",
+   "words": [
+    {
+     "word": "todo",
+     "start": 45.13,
+     "end": 45.31
+    },
+    {
+     "word": "mundo",
+     "start": 45.31,
+     "end": 45.47
+    },
+    {
+     "word": "levantando",
+     "start": 45.47,
+     "end": 45.87
+    },
+    {
+     "word": "cedo",
+     "start": 45.87,
+     "end": 46.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.25,
+   "end": 46.81,
+   "text": "Botando frango",
+   "words": [
+    {
+     "word": "Botando",
+     "start": 46.25,
+     "end": 46.61
+    },
+    {
+     "word": "frango",
+     "start": 46.61,
+     "end": 46.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.85,
+   "end": 47.41,
+   "text": "pra cozinhar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 46.85,
+     "end": 46.97
+    },
+    {
+     "word": "cozinhar",
+     "start": 46.97,
+     "end": 47.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.45,
+   "end": 48.21,
+   "text": "cozinhando Fazendo",
+   "words": [
+    {
+     "word": "cozinhando",
+     "start": 47.45,
+     "end": 48.01
+    },
+    {
+     "word": "Fazendo",
+     "start": 48.01,
+     "end": 48.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.25,
+   "end": 48.73,
+   "text": "comida o dia",
+   "words": [
+    {
+     "word": "comida",
+     "start": 48.25,
+     "end": 48.49
+    },
+    {
+     "word": "o",
+     "start": 48.49,
+     "end": 48.65
+    },
+    {
+     "word": "dia",
+     "start": 48.65,
+     "end": 48.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.77,
+   "end": 49.61,
+   "text": "inteiro, aí vai",
+   "words": [
+    {
+     "word": "inteiro,",
+     "start": 48.77,
+     "end": 49.17
+    },
+    {
+     "word": "aí",
+     "start": 49.45,
+     "end": 49.55
+    },
+    {
+     "word": "vai",
+     "start": 49.55,
+     "end": 49.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.65,
+   "end": 50.59,
+   "text": "dando 6 da tarde",
+   "words": [
+    {
+     "word": "dando",
+     "start": 49.65,
+     "end": 49.83
+    },
+    {
+     "word": "6",
+     "start": 49.83,
+     "end": 50.09
+    },
+    {
+     "word": "da",
+     "start": 50.09,
+     "end": 50.29
+    },
+    {
+     "word": "tarde",
+     "start": 50.29,
+     "end": 50.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.63,
+   "end": 51.97,
+   "text": "7, começa a arrumar",
+   "words": [
+    {
+     "word": "7,",
+     "start": 50.63,
+     "end": 51.05
+    },
+    {
+     "word": "começa",
+     "start": 51.25,
+     "end": 51.69
+    },
+    {
+     "word": "a",
+     "start": 51.69,
+     "end": 51.77
+    },
+    {
+     "word": "arrumar",
+     "start": 51.77,
+     "end": 51.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.01,
+   "end": 52.97,
+   "text": "as mesas ali Deixar",
+   "words": [
+    {
+     "word": "as",
+     "start": 52.01,
+     "end": 52.17
+    },
+    {
+     "word": "mesas",
+     "start": 52.17,
+     "end": 52.49
+    },
+    {
+     "word": "ali",
+     "start": 52.49,
+     "end": 52.65
+    },
+    {
+     "word": "Deixar",
+     "start": 52.65,
+     "end": 52.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.01,
+   "end": 53.63,
+   "text": "tudo, depois vai",
+   "words": [
+    {
+     "word": "tudo,",
+     "start": 53.01,
+     "end": 53.25
+    },
+    {
+     "word": "depois",
+     "start": 53.33,
+     "end": 53.49
+    },
+    {
+     "word": "vai",
+     "start": 53.49,
+     "end": 53.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.67,
+   "end": 54.23,
+   "text": "se arrumar Tomar",
+   "words": [
+    {
+     "word": "se",
+     "start": 53.67,
+     "end": 53.75
+    },
+    {
+     "word": "arrumar",
+     "start": 53.75,
+     "end": 54.01
+    },
+    {
+     "word": "Tomar",
+     "start": 54.01,
+     "end": 54.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.27,
+   "end": 54.85,
+   "text": "um banho, recebe",
+   "words": [
+    {
+     "word": "um",
+     "start": 54.27,
+     "end": 54.39
+    },
+    {
+     "word": "banho,",
+     "start": 54.39,
+     "end": 54.57
+    },
+    {
+     "word": "recebe",
+     "start": 54.63,
+     "end": 54.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.89,
+   "end": 56.21,
+   "text": "família E aí você",
+   "words": [
+    {
+     "word": "família",
+     "start": 54.89,
+     "end": 55.37
+    },
+    {
+     "word": "E",
+     "start": 55.37,
+     "end": 55.91
+    },
+    {
+     "word": "aí",
+     "start": 55.91,
+     "end": 56.01
+    },
+    {
+     "word": "você",
+     "start": 56.01,
+     "end": 56.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.25,
+   "end": 57.39,
+   "text": "ceia, fica ali todo",
+   "words": [
+    {
+     "word": "ceia,",
+     "start": 56.25,
+     "end": 56.71
+    },
+    {
+     "word": "fica",
+     "start": 56.81,
+     "end": 56.97
+    },
+    {
+     "word": "ali",
+     "start": 56.97,
+     "end": 57.09
+    },
+    {
+     "word": "todo",
+     "start": 57.09,
+     "end": 57.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.43,
+   "end": 58.15,
+   "text": "mundo até tarde",
+   "words": [
+    {
+     "word": "mundo",
+     "start": 57.43,
+     "end": 57.61
+    },
+    {
+     "word": "até",
+     "start": 57.61,
+     "end": 57.83
+    },
+    {
+     "word": "tarde",
+     "start": 57.83,
+     "end": 58.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.19,
+   "end": 58.81,
+   "text": "Bebendo",
+   "words": [
+    {
+     "word": "Bebendo",
+     "start": 58.19,
+     "end": 58.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.85,
+   "end": 59.39,
+   "text": "conversando",
+   "words": [
+    {
+     "word": "conversando",
+     "start": 58.85,
+     "end": 59.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.43,
+   "end": 60.29,
+   "text": "resenhando Tá",
+   "words": [
+    {
+     "word": "resenhando",
+     "start": 59.43,
+     "end": 59.91
+    },
+    {
+     "word": "Tá",
+     "start": 59.91,
+     "end": 60.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.33,
+   "end": 60.93,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 60.33,
+     "end": 60.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.22,
+   "end": 62.38,
+   "text": "Só que aí você",
+   "words": [
+    {
+     "word": "Só",
+     "start": 61.22,
+     "end": 61.7
+    },
+    {
+     "word": "que",
+     "start": 61.7,
+     "end": 61.88
+    },
+    {
+     "word": "aí",
+     "start": 61.88,
+     "end": 62.12
+    },
+    {
+     "word": "você",
+     "start": 62.12,
+     "end": 62.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.42,
+   "end": 63.34,
+   "text": "No dia 25",
+   "words": [
+    {
+     "word": "No",
+     "start": 62.42,
+     "end": 62.7
+    },
+    {
+     "word": "dia",
+     "start": 62.7,
+     "end": 62.84
+    },
+    {
+     "word": "25",
+     "start": 62.84,
+     "end": 63.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.38,
+   "end": 64.78,
+   "text": "geralmente Pô, isso",
+   "words": [
+    {
+     "word": "geralmente",
+     "start": 63.38,
+     "end": 63.8
+    },
+    {
+     "word": "Pô,",
+     "start": 64.14,
+     "end": 64.46
+    },
+    {
+     "word": "isso",
+     "start": 64.5,
+     "end": 64.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.82,
+   "end": 65.42,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 64.82,
+     "end": 65.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.86,
+   "end": 66.78,
+   "text": "Você come o resto",
+   "words": [
+    {
+     "word": "Você",
+     "start": 65.86,
+     "end": 66.18
+    },
+    {
+     "word": "come",
+     "start": 66.18,
+     "end": 66.5
+    },
+    {
+     "word": "o",
+     "start": 66.5,
+     "end": 66.58
+    },
+    {
+     "word": "resto",
+     "start": 66.58,
+     "end": 66.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.82,
+   "end": 67.46,
+   "text": "da ceia De 25",
+   "words": [
+    {
+     "word": "da",
+     "start": 66.82,
+     "end": 67.0
+    },
+    {
+     "word": "ceia",
+     "start": 67.0,
+     "end": 67.24
+    },
+    {
+     "word": "De",
+     "start": 67.24,
+     "end": 67.32
+    },
+    {
+     "word": "25",
+     "start": 67.32,
+     "end": 67.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.5,
+   "end": 68.12,
+   "text": "você levanta todo",
+   "words": [
+    {
+     "word": "você",
+     "start": 67.5,
+     "end": 67.74
+    },
+    {
+     "word": "levanta",
+     "start": 67.74,
+     "end": 68.04
+    },
+    {
+     "word": "todo",
+     "start": 68.04,
+     "end": 68.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.16,
+   "end": 68.74,
+   "text": "mundo, come o resto",
+   "words": [
+    {
+     "word": "mundo,",
+     "start": 68.16,
+     "end": 68.32
+    },
+    {
+     "word": "come",
+     "start": 68.42,
+     "end": 68.54
+    },
+    {
+     "word": "o",
+     "start": 68.54,
+     "end": 68.6
+    },
+    {
+     "word": "resto",
+     "start": 68.6,
+     "end": 68.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.78,
+   "end": 69.46,
+   "text": "da ceia Às faz",
+   "words": [
+    {
+     "word": "da",
+     "start": 68.78,
+     "end": 68.94
+    },
+    {
+     "word": "ceia",
+     "start": 68.94,
+     "end": 69.2
+    },
+    {
+     "word": "Às",
+     "start": 69.2,
+     "end": 69.36
+    },
+    {
+     "word": "faz",
+     "start": 69.36,
+     "end": 69.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.5,
+   "end": 70.51,
+   "text": "até um churrasco",
+   "words": [
+    {
+     "word": "até",
+     "start": 69.5,
+     "end": 69.62
+    },
+    {
+     "word": "um",
+     "start": 69.62,
+     "end": 69.7
+    },
+    {
+     "word": "churrasco",
+     "start": 69.7,
+     "end": 70.51
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
