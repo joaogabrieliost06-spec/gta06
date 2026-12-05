@@ -1,0 +1,805 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.25,
+   "text": "Mandou 10 reais",
+   "words": [
+    {
+     "word": "Mandou",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": "10",
+     "start": 0.34,
+     "end": 0.66
+    },
+    {
+     "word": "reais",
+     "start": 0.66,
+     "end": 1.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.76,
+   "end": 2.66,
+   "text": "Boa rapaziada",
+   "words": [
+    {
+     "word": "Boa",
+     "start": 1.76,
+     "end": 1.96
+    },
+    {
+     "word": "rapaziada",
+     "start": 1.96,
+     "end": 2.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.7,
+   "end": 3.5,
+   "text": "o estagiário tá",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.7,
+     "end": 2.78
+    },
+    {
+     "word": "estagiário",
+     "start": 2.78,
+     "end": 3.32
+    },
+    {
+     "word": "tá",
+     "start": 3.32,
+     "end": 3.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.54,
+   "end": 5.2,
+   "text": "com o dinheiro do almoço, senão ele",
+   "words": [
+    {
+     "word": "com",
+     "start": 3.54,
+     "end": 3.74
+    },
+    {
+     "word": "o",
+     "start": 3.74,
+     "end": 3.82
+    },
+    {
+     "word": "dinheiro",
+     "start": 3.82,
+     "end": 4.0
+    },
+    {
+     "word": "do",
+     "start": 4.0,
+     "end": 4.16
+    },
+    {
+     "word": "almoço,",
+     "start": 4.16,
+     "end": 4.58
+    },
+    {
+     "word": "senão",
+     "start": 4.8,
+     "end": 5.08
+    },
+    {
+     "word": "ele",
+     "start": 5.08,
+     "end": 5.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.24,
+   "end": 6.25,
+   "text": "vai esquecer",
+   "words": [
+    {
+     "word": "vai",
+     "start": 5.24,
+     "end": 5.4
+    },
+    {
+     "word": "esquecer",
+     "start": 5.4,
+     "end": 6.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.98,
+   "end": 8.34,
+   "text": "Mano, vou até pegar aqui o dinheiro",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 6.98,
+     "end": 7.54
+    },
+    {
+     "word": "vou",
+     "start": 7.6,
+     "end": 7.7
+    },
+    {
+     "word": "até",
+     "start": 7.7,
+     "end": 7.76
+    },
+    {
+     "word": "pegar",
+     "start": 7.76,
+     "end": 8.02
+    },
+    {
+     "word": "aqui",
+     "start": 8.02,
+     "end": 8.16
+    },
+    {
+     "word": "o",
+     "start": 8.16,
+     "end": 8.22
+    },
+    {
+     "word": "dinheiro",
+     "start": 8.22,
+     "end": 8.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.38,
+   "end": 9.75,
+   "text": "logo, sem sacanagem",
+   "words": [
+    {
+     "word": "logo,",
+     "start": 8.38,
+     "end": 8.66
+    },
+    {
+     "word": "sem",
+     "start": 8.84,
+     "end": 9.0
+    },
+    {
+     "word": "sacanagem",
+     "start": 9.0,
+     "end": 9.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.98,
+   "end": 10.44,
+   "text": "É pra não ter",
+   "words": [
+    {
+     "word": "É",
+     "start": 9.98,
+     "end": 10.08
+    },
+    {
+     "word": "pra",
+     "start": 10.08,
+     "end": 10.18
+    },
+    {
+     "word": "não",
+     "start": 10.18,
+     "end": 10.3
+    },
+    {
+     "word": "ter",
+     "start": 10.3,
+     "end": 10.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.48,
+   "end": 10.94,
+   "text": "perigo",
+   "words": [
+    {
+     "word": "perigo",
+     "start": 10.48,
+     "end": 10.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.98,
+   "end": 11.95,
+   "text": "gente, é mesmo Tá",
+   "words": [
+    {
+     "word": "gente,",
+     "start": 10.98,
+     "end": 11.0
+    },
+    {
+     "word": "é",
+     "start": 11.02,
+     "end": 11.16
+    },
+    {
+     "word": "mesmo",
+     "start": 11.16,
+     "end": 11.32
+    },
+    {
+     "word": "Tá",
+     "start": 11.32,
+     "end": 11.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.51,
+   "end": 14.17,
+   "text": "pra nascer um cara",
+   "words": [
+    {
+     "word": "pra",
+     "start": 13.51,
+     "end": 13.65
+    },
+    {
+     "word": "nascer",
+     "start": 13.65,
+     "end": 13.87
+    },
+    {
+     "word": "um",
+     "start": 13.87,
+     "end": 13.95
+    },
+    {
+     "word": "cara",
+     "start": 13.95,
+     "end": 14.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.21,
+   "end": 15.6,
+   "text": "mas, mano, eu acho que se botar",
+   "words": [
+    {
+     "word": "mas,",
+     "start": 14.21,
+     "end": 14.27
+    },
+    {
+     "word": "mano,",
+     "start": 14.27,
+     "end": 14.35
+    },
+    {
+     "word": "eu",
+     "start": 14.41,
+     "end": 14.49
+    },
+    {
+     "word": "acho",
+     "start": 14.49,
+     "end": 14.59
+    },
+    {
+     "word": "que",
+     "start": 14.59,
+     "end": 14.73
+    },
+    {
+     "word": "se",
+     "start": 14.73,
+     "end": 15.29
+    },
+    {
+     "word": "botar",
+     "start": 15.38,
+     "end": 15.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.64,
+   "end": 16.26,
+   "text": "o Play Rádio",
+   "words": [
+    {
+     "word": "o",
+     "start": 15.64,
+     "end": 15.74
+    },
+    {
+     "word": "Play",
+     "start": 15.74,
+     "end": 15.94
+    },
+    {
+     "word": "Rádio",
+     "start": 15.94,
+     "end": 16.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.3,
+   "end": 17.75,
+   "text": "o estagiário desconecta, viado",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.3,
+     "end": 16.34
+    },
+    {
+     "word": "estagiário",
+     "start": 16.34,
+     "end": 16.7
+    },
+    {
+     "word": "desconecta,",
+     "start": 16.7,
+     "end": 17.2
+    },
+    {
+     "word": "viado",
+     "start": 17.32,
+     "end": 17.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.95,
+   "end": 21.73,
+   "text": "Mano, se",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 20.95,
+     "end": 21.27
+    },
+    {
+     "word": "se",
+     "start": 21.68,
+     "end": 21.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.74,
+   "end": 22.24,
+   "text": "o estagiário puder",
+   "words": [
+    {
+     "word": "o",
+     "start": 21.74,
+     "end": 21.86
+    },
+    {
+     "word": "estagiário",
+     "start": 21.86,
+     "end": 22.08
+    },
+    {
+     "word": "puder",
+     "start": 22.08,
+     "end": 22.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.28,
+   "end": 23.02,
+   "text": "fazer uma refeição",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 22.28,
+     "end": 22.5
+    },
+    {
+     "word": "uma",
+     "start": 22.5,
+     "end": 22.64
+    },
+    {
+     "word": "refeição",
+     "start": 22.64,
+     "end": 23.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.06,
+   "end": 24.05,
+   "text": "no dia pra não gastar dinheiro, ele",
+   "words": [
+    {
+     "word": "no",
+     "start": 23.06,
+     "end": 23.16
+    },
+    {
+     "word": "dia",
+     "start": 23.16,
+     "end": 23.28
+    },
+    {
+     "word": "pra",
+     "start": 23.28,
+     "end": 23.4
+    },
+    {
+     "word": "não",
+     "start": 23.4,
+     "end": 23.5
+    },
+    {
+     "word": "gastar",
+     "start": 23.5,
+     "end": 23.74
+    },
+    {
+     "word": "dinheiro,",
+     "start": 23.74,
+     "end": 23.92
+    },
+    {
+     "word": "ele",
+     "start": 24.0,
+     "end": 24.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.06,
+   "end": 24.93,
+   "text": "faz, mano O",
+   "words": [
+    {
+     "word": "faz,",
+     "start": 24.06,
+     "end": 24.26
+    },
+    {
+     "word": "mano",
+     "start": 24.34,
+     "end": 24.42
+    },
+    {
+     "word": "O",
+     "start": 24.42,
+     "end": 24.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.53,
+   "end": 27.71,
+   "text": "Gabi também é demais, né?",
+   "words": [
+    {
+     "word": "Gabi",
+     "start": 26.53,
+     "end": 26.75
+    },
+    {
+     "word": "também",
+     "start": 26.75,
+     "end": 26.95
+    },
+    {
+     "word": "é",
+     "start": 26.95,
+     "end": 27.09
+    },
+    {
+     "word": "demais,",
+     "start": 27.09,
+     "end": 27.35
+    },
+    {
+     "word": "né?",
+     "start": 27.47,
+     "end": 27.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.75,
+   "end": 28.73,
+   "text": "A gente tinha direito à porra",
+   "words": [
+    {
+     "word": "A",
+     "start": 27.75,
+     "end": 27.93
+    },
+    {
+     "word": "gente",
+     "start": 27.93,
+     "end": 28.05
+    },
+    {
+     "word": "tinha",
+     "start": 28.05,
+     "end": 28.15
+    },
+    {
+     "word": "direito",
+     "start": 28.15,
+     "end": 28.39
+    },
+    {
+     "word": "à",
+     "start": 28.39,
+     "end": 28.59
+    },
+    {
+     "word": "porra",
+     "start": 28.59,
+     "end": 28.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.77,
+   "end": 29.23,
+   "text": "da sala",
+   "words": [
+    {
+     "word": "da",
+     "start": 28.77,
+     "end": 28.85
+    },
+    {
+     "word": "sala",
+     "start": 28.85,
+     "end": 29.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.27,
+   "end": 29.82,
+   "text": "no aeroporto, ele",
+   "words": [
+    {
+     "word": "no",
+     "start": 29.27,
+     "end": 29.45
+    },
+    {
+     "word": "aeroporto,",
+     "start": 29.45,
+     "end": 29.71
+    },
+    {
+     "word": "ele",
+     "start": 29.77,
+     "end": 29.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.81,
+   "end": 30.53,
+   "text": "decidiu ir comer",
+   "words": [
+    {
+     "word": "decidiu",
+     "start": 29.81,
+     "end": 30.23
+    },
+    {
+     "word": "ir",
+     "start": 30.23,
+     "end": 30.33
+    },
+    {
+     "word": "comer",
+     "start": 30.33,
+     "end": 30.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.57,
+   "end": 31.11,
+   "text": "no restaurante",
+   "words": [
+    {
+     "word": "no",
+     "start": 30.57,
+     "end": 30.69
+    },
+    {
+     "word": "restaurante",
+     "start": 30.69,
+     "end": 31.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.15,
+   "end": 32.07,
+   "text": "pagando 260 reais",
+   "words": [
+    {
+     "word": "pagando",
+     "start": 31.15,
+     "end": 31.35
+    },
+    {
+     "word": "260",
+     "start": 31.35,
+     "end": 31.69
+    },
+    {
+     "word": "reais",
+     "start": 31.69,
+     "end": 32.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.11,
+   "end": 32.71,
+   "text": "num pão",
+   "words": [
+    {
+     "word": "num",
+     "start": 32.11,
+     "end": 32.23
+    },
+    {
+     "word": "pão",
+     "start": 32.23,
+     "end": 32.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.52,
+   "end": 35.38,
+   "text": "Irmão, a gente comeu",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 34.52,
+     "end": 34.84
+    },
+    {
+     "word": "a",
+     "start": 34.96,
+     "end": 35.06
+    },
+    {
+     "word": "gente",
+     "start": 35.06,
+     "end": 35.16
+    },
+    {
+     "word": "comeu",
+     "start": 35.16,
+     "end": 35.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.42,
+   "end": 35.96,
+   "text": "arroz, cara",
+   "words": [
+    {
+     "word": "arroz,",
+     "start": 35.42,
+     "end": 35.78
+    },
+    {
+     "word": "cara",
+     "start": 35.9,
+     "end": 35.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.0,
+   "end": 37.08,
+   "text": "Júlio mandou 20",
+   "words": [
+    {
+     "word": "Júlio",
+     "start": 36.0,
+     "end": 36.36
+    },
+    {
+     "word": "mandou",
+     "start": 36.36,
+     "end": 36.76
+    },
+    {
+     "word": "20",
+     "start": 36.76,
+     "end": 37.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.12,
+   "end": 37.73,
+   "text": "reais",
+   "words": [
+    {
+     "word": "reais",
+     "start": 37.12,
+     "end": 37.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.97,
+   "end": 44.02,
+   "text": "Valeu",
+   "words": [
+    {
+     "word": "Valeu",
+     "start": 42.97,
+     "end": 44.02
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

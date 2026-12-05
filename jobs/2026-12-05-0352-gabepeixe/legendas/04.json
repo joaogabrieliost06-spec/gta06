@@ -1,0 +1,1921 @@
+{
+ "segments": [
+  {
+   "start": 1.45,
+   "end": 2.39,
+   "text": "que eu tô com a fome mesmo",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.45,
+     "end": 1.55
+    },
+    {
+     "word": "eu",
+     "start": 1.55,
+     "end": 1.65
+    },
+    {
+     "word": "tô",
+     "start": 1.65,
+     "end": 1.71
+    },
+    {
+     "word": "com",
+     "start": 1.71,
+     "end": 1.85
+    },
+    {
+     "word": "a",
+     "start": 1.85,
+     "end": 1.93
+    },
+    {
+     "word": "fome",
+     "start": 1.93,
+     "end": 2.19
+    },
+    {
+     "word": "mesmo",
+     "start": 2.19,
+     "end": 2.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.43,
+   "end": 3.41,
+   "text": "são quase uma",
+   "words": [
+    {
+     "word": "são",
+     "start": 2.43,
+     "end": 2.97
+    },
+    {
+     "word": "quase",
+     "start": 2.97,
+     "end": 3.25
+    },
+    {
+     "word": "uma",
+     "start": 3.25,
+     "end": 3.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.45,
+   "end": 4.21,
+   "text": "da manhã no Brasil",
+   "words": [
+    {
+     "word": "da",
+     "start": 3.45,
+     "end": 3.59
+    },
+    {
+     "word": "manhã",
+     "start": 3.59,
+     "end": 3.81
+    },
+    {
+     "word": "no",
+     "start": 3.81,
+     "end": 3.95
+    },
+    {
+     "word": "Brasil",
+     "start": 3.95,
+     "end": 4.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.25,
+   "end": 5.38,
+   "text": "tiver uma",
+   "words": [
+    {
+     "word": "tiver",
+     "start": 4.25,
+     "end": 4.53
+    },
+    {
+     "word": "uma",
+     "start": 4.53,
+     "end": 5.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.63,
+   "end": 6.99,
+   "text": "e dois da tarde",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.63,
+     "end": 5.81
+    },
+    {
+     "word": "dois",
+     "start": 5.81,
+     "end": 6.07
+    },
+    {
+     "word": "da",
+     "start": 6.07,
+     "end": 6.27
+    },
+    {
+     "word": "tarde",
+     "start": 6.27,
+     "end": 6.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.03,
+   "end": 8.85,
+   "text": "aqui no Japão",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 7.03,
+     "end": 7.23
+    },
+    {
+     "word": "no",
+     "start": 7.23,
+     "end": 8.11
+    },
+    {
+     "word": "Japão",
+     "start": 8.2,
+     "end": 8.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.71,
+   "end": 10.85,
+   "text": "uma e dois",
+   "words": [
+    {
+     "word": "uma",
+     "start": 9.71,
+     "end": 10.39
+    },
+    {
+     "word": "e",
+     "start": 10.39,
+     "end": 10.63
+    },
+    {
+     "word": "dois",
+     "start": 10.63,
+     "end": 10.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.89,
+   "end": 11.89,
+   "text": "da tarde a",
+   "words": [
+    {
+     "word": "da",
+     "start": 10.89,
+     "end": 11.11
+    },
+    {
+     "word": "tarde",
+     "start": 11.11,
+     "end": 11.61
+    },
+    {
+     "word": "a",
+     "start": 11.61,
+     "end": 11.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.93,
+   "end": 13.49,
+   "text": "no Japão e",
+   "words": [
+    {
+     "word": "no",
+     "start": 11.93,
+     "end": 12.27
+    },
+    {
+     "word": "Japão",
+     "start": 12.27,
+     "end": 13.05
+    },
+    {
+     "word": "e",
+     "start": 13.05,
+     "end": 13.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.53,
+   "end": 14.05,
+   "text": "uma e dois",
+   "words": [
+    {
+     "word": "uma",
+     "start": 13.53,
+     "end": 13.75
+    },
+    {
+     "word": "e",
+     "start": 13.75,
+     "end": 13.93
+    },
+    {
+     "word": "dois",
+     "start": 13.93,
+     "end": 14.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.09,
+   "end": 15.54,
+   "text": "no Brasil da manhã",
+   "words": [
+    {
+     "word": "no",
+     "start": 14.09,
+     "end": 14.25
+    },
+    {
+     "word": "Brasil",
+     "start": 14.25,
+     "end": 14.63
+    },
+    {
+     "word": "da",
+     "start": 14.63,
+     "end": 14.79
+    },
+    {
+     "word": "manhã",
+     "start": 14.79,
+     "end": 15.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.15,
+   "end": 18.62,
+   "text": "é que a tá",
+   "words": [
+    {
+     "word": "é",
+     "start": 18.15,
+     "end": 18.33
+    },
+    {
+     "word": "que",
+     "start": 18.33,
+     "end": 18.45
+    },
+    {
+     "word": "a",
+     "start": 18.45,
+     "end": 18.57
+    },
+    {
+     "word": "tá",
+     "start": 18.57,
+     "end": 18.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.61,
+   "end": 19.33,
+   "text": "em lados opostos",
+   "words": [
+    {
+     "word": "em",
+     "start": 18.61,
+     "end": 18.69
+    },
+    {
+     "word": "lados",
+     "start": 18.69,
+     "end": 18.87
+    },
+    {
+     "word": "opostos",
+     "start": 18.87,
+     "end": 19.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.37,
+   "end": 20.47,
+   "text": "do mundo né mas é bem legal",
+   "words": [
+    {
+     "word": "do",
+     "start": 19.37,
+     "end": 19.49
+    },
+    {
+     "word": "mundo",
+     "start": 19.49,
+     "end": 19.69
+    },
+    {
+     "word": "né",
+     "start": 19.69,
+     "end": 19.81
+    },
+    {
+     "word": "mas",
+     "start": 19.81,
+     "end": 19.95
+    },
+    {
+     "word": "é",
+     "start": 19.95,
+     "end": 20.11
+    },
+    {
+     "word": "bem",
+     "start": 20.11,
+     "end": 20.23
+    },
+    {
+     "word": "legal",
+     "start": 20.23,
+     "end": 20.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.51,
+   "end": 21.11,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 20.51,
+     "end": 21.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.3,
+   "end": 22.57,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 21.3,
+     "end": 22.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.3,
+   "end": 24.58,
+   "text": "lado oposto do mundo",
+   "words": [
+    {
+     "word": "lado",
+     "start": 23.3,
+     "end": 23.62
+    },
+    {
+     "word": "oposto",
+     "start": 23.62,
+     "end": 24.3
+    },
+    {
+     "word": "do",
+     "start": 24.3,
+     "end": 24.44
+    },
+    {
+     "word": "mundo",
+     "start": 24.44,
+     "end": 24.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.62,
+   "end": 25.24,
+   "text": "a",
+   "words": [
+    {
+     "word": "a",
+     "start": 24.62,
+     "end": 25.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.28,
+   "end": 25.84,
+   "text": "galera do chat tá",
+   "words": [
+    {
+     "word": "galera",
+     "start": 25.28,
+     "end": 25.48
+    },
+    {
+     "word": "do",
+     "start": 25.48,
+     "end": 25.6
+    },
+    {
+     "word": "chat",
+     "start": 25.6,
+     "end": 25.74
+    },
+    {
+     "word": "tá",
+     "start": 25.74,
+     "end": 25.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.88,
+   "end": 26.93,
+   "text": "de lado está do outro",
+   "words": [
+    {
+     "word": "de",
+     "start": 25.88,
+     "end": 26.02
+    },
+    {
+     "word": "lado",
+     "start": 26.02,
+     "end": 26.14
+    },
+    {
+     "word": "está",
+     "start": 26.14,
+     "end": 26.32
+    },
+    {
+     "word": "do",
+     "start": 26.32,
+     "end": 26.44
+    },
+    {
+     "word": "outro",
+     "start": 26.44,
+     "end": 26.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.11,
+   "end": 29.21,
+   "text": "moleque literalmente",
+   "words": [
+    {
+     "word": "moleque",
+     "start": 28.11,
+     "end": 28.65
+    },
+    {
+     "word": "literalmente",
+     "start": 28.65,
+     "end": 29.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.25,
+   "end": 29.81,
+   "text": "12 horas",
+   "words": [
+    {
+     "word": "12",
+     "start": 29.25,
+     "end": 29.61
+    },
+    {
+     "word": "horas",
+     "start": 29.61,
+     "end": 29.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.85,
+   "end": 30.5,
+   "text": "de diferença",
+   "words": [
+    {
+     "word": "de",
+     "start": 29.85,
+     "end": 29.97
+    },
+    {
+     "word": "diferença",
+     "start": 29.97,
+     "end": 30.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.6,
+   "end": 33.06,
+   "text": "12 horas",
+   "words": [
+    {
+     "word": "12",
+     "start": 32.6,
+     "end": 32.9
+    },
+    {
+     "word": "horas",
+     "start": 32.9,
+     "end": 33.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.1,
+   "end": 33.78,
+   "text": "de diferença só",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.1,
+     "end": 33.22
+    },
+    {
+     "word": "diferença",
+     "start": 33.22,
+     "end": 33.52
+    },
+    {
+     "word": "só",
+     "start": 33.52,
+     "end": 33.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.82,
+   "end": 34.83,
+   "text": "que a tá no futuro",
+   "words": [
+    {
+     "word": "que",
+     "start": 33.82,
+     "end": 33.96
+    },
+    {
+     "word": "a",
+     "start": 33.96,
+     "end": 34.06
+    },
+    {
+     "word": "tá",
+     "start": 34.06,
+     "end": 34.11
+    },
+    {
+     "word": "no",
+     "start": 34.11,
+     "end": 34.2
+    },
+    {
+     "word": "futuro",
+     "start": 34.2,
+     "end": 34.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.89,
+   "end": 35.45,
+   "text": "Nós estamos",
+   "words": [
+    {
+     "word": "Nós",
+     "start": 34.89,
+     "end": 35.35
+    },
+    {
+     "word": "estamos",
+     "start": 35.35,
+     "end": 35.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.49,
+   "end": 36.11,
+   "text": "no futuro, cara",
+   "words": [
+    {
+     "word": "no",
+     "start": 35.49,
+     "end": 35.61
+    },
+    {
+     "word": "futuro,",
+     "start": 35.61,
+     "end": 35.91
+    },
+    {
+     "word": "cara",
+     "start": 36.05,
+     "end": 36.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.15,
+   "end": 36.67,
+   "text": "A gente sabe",
+   "words": [
+    {
+     "word": "A",
+     "start": 36.15,
+     "end": 36.27
+    },
+    {
+     "word": "gente",
+     "start": 36.27,
+     "end": 36.41
+    },
+    {
+     "word": "sabe",
+     "start": 36.41,
+     "end": 36.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.71,
+   "end": 37.45,
+   "text": "o que vai acontecer",
+   "words": [
+    {
+     "word": "o",
+     "start": 36.71,
+     "end": 36.93
+    },
+    {
+     "word": "que",
+     "start": 36.93,
+     "end": 37.03
+    },
+    {
+     "word": "vai",
+     "start": 37.03,
+     "end": 37.17
+    },
+    {
+     "word": "acontecer",
+     "start": 37.17,
+     "end": 37.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.49,
+   "end": 38.13,
+   "text": "na vida deles daqui",
+   "words": [
+    {
+     "word": "na",
+     "start": 37.49,
+     "end": 37.55
+    },
+    {
+     "word": "vida",
+     "start": 37.55,
+     "end": 37.71
+    },
+    {
+     "word": "deles",
+     "start": 37.71,
+     "end": 37.95
+    },
+    {
+     "word": "daqui",
+     "start": 37.95,
+     "end": 38.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.17,
+   "end": 39.02,
+   "text": "a 12 horas",
+   "words": [
+    {
+     "word": "a",
+     "start": 38.17,
+     "end": 38.29
+    },
+    {
+     "word": "12",
+     "start": 38.29,
+     "end": 38.49
+    },
+    {
+     "word": "horas",
+     "start": 38.49,
+     "end": 39.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.01,
+   "end": 41.52,
+   "text": "Moleque, a gente",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 41.01,
+     "end": 41.37
+    },
+    {
+     "word": "a",
+     "start": 41.39,
+     "end": 41.47
+    },
+    {
+     "word": "gente",
+     "start": 41.47,
+     "end": 41.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.55,
+   "end": 42.33,
+   "text": "poderia também ter",
+   "words": [
+    {
+     "word": "poderia",
+     "start": 41.55,
+     "end": 41.75
+    },
+    {
+     "word": "também",
+     "start": 41.75,
+     "end": 41.99
+    },
+    {
+     "word": "ter",
+     "start": 41.99,
+     "end": 42.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.37,
+   "end": 43.07,
+   "text": "um Doutor Estranho",
+   "words": [
+    {
+     "word": "um",
+     "start": 42.37,
+     "end": 42.53
+    },
+    {
+     "word": "Doutor",
+     "start": 42.53,
+     "end": 42.79
+    },
+    {
+     "word": "Estranho",
+     "start": 42.79,
+     "end": 43.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.11,
+   "end": 44.37,
+   "text": "aqui Pra não precisar voltar 30",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 43.11,
+     "end": 43.25
+    },
+    {
+     "word": "Pra",
+     "start": 43.25,
+     "end": 43.41
+    },
+    {
+     "word": "não",
+     "start": 43.41,
+     "end": 43.55
+    },
+    {
+     "word": "precisar",
+     "start": 43.55,
+     "end": 43.83
+    },
+    {
+     "word": "voltar",
+     "start": 43.83,
+     "end": 44.13
+    },
+    {
+     "word": "30",
+     "start": 44.13,
+     "end": 44.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.41,
+   "end": 45.3,
+   "text": "horas, né, mano?",
+   "words": [
+    {
+     "word": "horas,",
+     "start": 44.41,
+     "end": 44.75
+    },
+    {
+     "word": "né,",
+     "start": 44.77,
+     "end": 44.87
+    },
+    {
+     "word": "mano?",
+     "start": 44.91,
+     "end": 45.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.71,
+   "end": 47.31,
+   "text": "O quê?",
+   "words": [
+    {
+     "word": "O",
+     "start": 46.71,
+     "end": 46.81
+    },
+    {
+     "word": "quê?",
+     "start": 46.81,
+     "end": 47.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.47,
+   "end": 48.11,
+   "text": "Um Doutor Estranho",
+   "words": [
+    {
+     "word": "Um",
+     "start": 47.47,
+     "end": 47.61
+    },
+    {
+     "word": "Doutor",
+     "start": 47.61,
+     "end": 47.81
+    },
+    {
+     "word": "Estranho",
+     "start": 47.81,
+     "end": 48.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.15,
+   "end": 48.71,
+   "text": "aqui fazer um",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 48.15,
+     "end": 48.25
+    },
+    {
+     "word": "fazer",
+     "start": 48.25,
+     "end": 48.43
+    },
+    {
+     "word": "um",
+     "start": 48.43,
+     "end": 48.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.75,
+   "end": 49.43,
+   "text": "Ia ser bom demais",
+   "words": [
+    {
+     "word": "Ia",
+     "start": 48.75,
+     "end": 48.99
+    },
+    {
+     "word": "ser",
+     "start": 48.99,
+     "end": 49.11
+    },
+    {
+     "word": "bom",
+     "start": 49.11,
+     "end": 49.27
+    },
+    {
+     "word": "demais",
+     "start": 49.27,
+     "end": 49.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.47,
+   "end": 50.53,
+   "text": "Ia ser bom demais",
+   "words": [
+    {
+     "word": "Ia",
+     "start": 49.47,
+     "end": 49.95
+    },
+    {
+     "word": "ser",
+     "start": 49.95,
+     "end": 50.01
+    },
+    {
+     "word": "bom",
+     "start": 50.01,
+     "end": 50.17
+    },
+    {
+     "word": "demais",
+     "start": 50.17,
+     "end": 50.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.57,
+   "end": 51.17,
+   "text": "né, viado?",
+   "words": [
+    {
+     "word": "né,",
+     "start": 50.57,
+     "end": 50.67
+    },
+    {
+     "word": "viado?",
+     "start": 50.73,
+     "end": 51.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.32,
+   "end": 51.88,
+   "text": "Moleque, imagina",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 51.32,
+     "end": 51.52
+    },
+    {
+     "word": "imagina",
+     "start": 51.58,
+     "end": 51.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.92,
+   "end": 52.83,
+   "text": "Se eu pudesse ter",
+   "words": [
+    {
+     "word": "Se",
+     "start": 51.92,
+     "end": 52.32
+    },
+    {
+     "word": "eu",
+     "start": 52.43,
+     "end": 52.53
+    },
+    {
+     "word": "pudesse",
+     "start": 52.53,
+     "end": 52.73
+    },
+    {
+     "word": "ter",
+     "start": 52.73,
+     "end": 52.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.87,
+   "end": 53.85,
+   "text": "um poder Eu acho",
+   "words": [
+    {
+     "word": "um",
+     "start": 52.87,
+     "end": 52.97
+    },
+    {
+     "word": "poder",
+     "start": 52.97,
+     "end": 53.29
+    },
+    {
+     "word": "Eu",
+     "start": 53.29,
+     "end": 53.69
+    },
+    {
+     "word": "acho",
+     "start": 53.69,
+     "end": 53.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.89,
+   "end": 54.47,
+   "text": "que teria o poder",
+   "words": [
+    {
+     "word": "que",
+     "start": 53.89,
+     "end": 54.07
+    },
+    {
+     "word": "teria",
+     "start": 54.07,
+     "end": 54.12
+    },
+    {
+     "word": "o",
+     "start": 54.12,
+     "end": 54.27
+    },
+    {
+     "word": "poder",
+     "start": 54.27,
+     "end": 54.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.51,
+   "end": 55.11,
+   "text": "de, tipo",
+   "words": [
+    {
+     "word": "de,",
+     "start": 54.51,
+     "end": 54.69
+    },
+    {
+     "word": "tipo",
+     "start": 54.81,
+     "end": 55.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.15,
+   "end": 56.33,
+   "text": "teleportar",
+   "words": [
+    {
+     "word": "teleportar",
+     "start": 55.15,
+     "end": 56.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.37,
+   "end": 56.97,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 56.37,
+     "end": 56.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.29,
+   "end": 58.72,
+   "text": "Moleque, cara, eu ia",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 57.29,
+     "end": 57.65
+    },
+    {
+     "word": "cara,",
+     "start": 58.08,
+     "end": 58.24
+    },
+    {
+     "word": "eu",
+     "start": 58.38,
+     "end": 58.5
+    },
+    {
+     "word": "ia",
+     "start": 58.5,
+     "end": 58.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.76,
+   "end": 60.25,
+   "text": "ser muito rico",
+   "words": [
+    {
+     "word": "ser",
+     "start": 58.76,
+     "end": 59.52
+    },
+    {
+     "word": "muito",
+     "start": 59.52,
+     "end": 59.74
+    },
+    {
+     "word": "rico",
+     "start": 59.74,
+     "end": 60.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.23,
+   "end": 61.94,
+   "text": "Viado",
+   "words": [
+    {
+     "word": "Viado",
+     "start": 61.23,
+     "end": 61.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.66,
+   "end": 63.16,
+   "text": "se eu sou super",
+   "words": [
+    {
+     "word": "se",
+     "start": 62.66,
+     "end": 62.76
+    },
+    {
+     "word": "eu",
+     "start": 62.76,
+     "end": 62.82
+    },
+    {
+     "word": "sou",
+     "start": 62.82,
+     "end": 62.92
+    },
+    {
+     "word": "super",
+     "start": 62.92,
+     "end": 63.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.2,
+   "end": 64.38,
+   "text": "-herói Eu escolho",
+   "words": [
+    {
+     "word": "-herói",
+     "start": 63.2,
+     "end": 63.52
+    },
+    {
+     "word": "Eu",
+     "start": 63.64,
+     "end": 64.1
+    },
+    {
+     "word": "escolho",
+     "start": 64.1,
+     "end": 64.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.42,
+   "end": 65.05,
+   "text": "teleportar Você",
+   "words": [
+    {
+     "word": "teleportar",
+     "start": 64.42,
+     "end": 65.0
+    },
+    {
+     "word": "Você",
+     "start": 65.0,
+     "end": 65.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.08,
+   "end": 65.96,
+   "text": "prefere o teleporte",
+   "words": [
+    {
+     "word": "prefere",
+     "start": 65.08,
+     "end": 65.44
+    },
+    {
+     "word": "o",
+     "start": 65.44,
+     "end": 65.56
+    },
+    {
+     "word": "teleporte",
+     "start": 65.56,
+     "end": 65.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.0,
+   "end": 67.06,
+   "text": "do que a super -velocidade?",
+   "words": [
+    {
+     "word": "do",
+     "start": 66.0,
+     "end": 66.08
+    },
+    {
+     "word": "que",
+     "start": 66.08,
+     "end": 66.13
+    },
+    {
+     "word": "a",
+     "start": 66.13,
+     "end": 66.22
+    },
+    {
+     "word": "super",
+     "start": 66.22,
+     "end": 66.4
+    },
+    {
+     "word": "-velocidade?",
+     "start": 66.4,
+     "end": 67.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.1,
+   "end": 68.03,
+   "text": "Sim, sabe por quê?",
+   "words": [
+    {
+     "word": "Sim,",
+     "start": 67.1,
+     "end": 67.34
+    },
+    {
+     "word": "sabe",
+     "start": 67.4,
+     "end": 67.56
+    },
+    {
+     "word": "por",
+     "start": 67.56,
+     "end": 67.72
+    },
+    {
+     "word": "quê?",
+     "start": 67.72,
+     "end": 68.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.96,
+   "end": 70.6,
+   "text": "Mano, com o teleporte Eu",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 68.96,
+     "end": 69.22
+    },
+    {
+     "word": "com",
+     "start": 69.3,
+     "end": 69.44
+    },
+    {
+     "word": "o",
+     "start": 69.44,
+     "end": 69.6
+    },
+    {
+     "word": "teleporte",
+     "start": 69.6,
+     "end": 70.48
+    },
+    {
+     "word": "Eu",
+     "start": 70.48,
+     "end": 70.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.64,
+   "end": 71.48,
+   "text": "simplesmente ia",
+   "words": [
+    {
+     "word": "simplesmente",
+     "start": 70.64,
+     "end": 71.06
+    },
+    {
+     "word": "ia",
+     "start": 71.06,
+     "end": 71.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.52,
+   "end": 72.5,
+   "text": "na Best Buy, comprar",
+   "words": [
+    {
+     "word": "na",
+     "start": 71.52,
+     "end": 71.64
+    },
+    {
+     "word": "Best",
+     "start": 71.64,
+     "end": 71.86
+    },
+    {
+     "word": "Buy,",
+     "start": 71.86,
+     "end": 72.12
+    },
+    {
+     "word": "comprar",
+     "start": 72.22,
+     "end": 72.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.54,
+   "end": 73.36,
+   "text": "todos os eletrônicos que estão sendo",
+   "words": [
+    {
+     "word": "todos",
+     "start": 72.54,
+     "end": 72.74
+    },
+    {
+     "word": "os",
+     "start": 72.74,
+     "end": 72.88
+    },
+    {
+     "word": "eletrônicos",
+     "start": 72.88,
+     "end": 73.16
+    },
+    {
+     "word": "que",
+     "start": 73.16,
+     "end": 73.26
+    },
+    {
+     "word": "estão",
+     "start": 73.26,
+     "end": 73.31
+    },
+    {
+     "word": "sendo",
+     "start": 73.31,
+     "end": 73.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.4,
+   "end": 74.18,
+   "text": "no Brasil e revender",
+   "words": [
+    {
+     "word": "no",
+     "start": 73.4,
+     "end": 73.48
+    },
+    {
+     "word": "Brasil",
+     "start": 73.48,
+     "end": 73.66
+    },
+    {
+     "word": "e",
+     "start": 73.66,
+     "end": 73.74
+    },
+    {
+     "word": "revender",
+     "start": 73.74,
+     "end": 74.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.22,
+   "end": 74.99,
+   "text": "Mais caro",
+   "words": [
+    {
+     "word": "Mais",
+     "start": 74.22,
+     "end": 74.44
+    },
+    {
+     "word": "caro",
+     "start": 74.44,
+     "end": 74.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.26,
+   "end": 76.08,
+   "text": "Pum, você ia pagar",
+   "words": [
+    {
+     "word": "Pum,",
+     "start": 75.26,
+     "end": 75.44
+    },
+    {
+     "word": "você",
+     "start": 75.7,
+     "end": 75.88
+    },
+    {
+     "word": "ia",
+     "start": 75.88,
+     "end": 75.94
+    },
+    {
+     "word": "pagar",
+     "start": 75.94,
+     "end": 76.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.12,
+   "end": 76.85,
+   "text": "um imposto",
+   "words": [
+    {
+     "word": "um",
+     "start": 76.12,
+     "end": 76.24
+    },
+    {
+     "word": "imposto",
+     "start": 76.24,
+     "end": 76.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.94,
+   "end": 77.94,
+   "text": "Moleque, eu ia ganhar muito",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 76.94,
+     "end": 77.26
+    },
+    {
+     "word": "eu",
+     "start": 77.38,
+     "end": 77.48
+    },
+    {
+     "word": "ia",
+     "start": 77.48,
+     "end": 77.6
+    },
+    {
+     "word": "ganhar",
+     "start": 77.6,
+     "end": 77.78
+    },
+    {
+     "word": "muito",
+     "start": 77.78,
+     "end": 77.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.98,
+   "end": 78.68,
+   "text": "dinheiro, viado. O é isso?",
+   "words": [
+    {
+     "word": "dinheiro,",
+     "start": 77.98,
+     "end": 78.24
+    },
+    {
+     "word": "viado.",
+     "start": 78.3,
+     "end": 78.36
+    },
+    {
+     "word": "O",
+     "start": 78.4,
+     "end": 78.45
+    },
+    {
+     "word": "é",
+     "start": 78.45,
+     "end": 78.52
+    },
+    {
+     "word": "isso?",
+     "start": 78.52,
+     "end": 78.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.72,
+   "end": 79.44,
+   "text": "Se eu sou teleporte",
+   "words": [
+    {
+     "word": "Se",
+     "start": 78.72,
+     "end": 78.82
+    },
+    {
+     "word": "eu",
+     "start": 78.82,
+     "end": 78.87
+    },
+    {
+     "word": "sou",
+     "start": 78.87,
+     "end": 78.94
+    },
+    {
+     "word": "teleporte",
+     "start": 78.94,
+     "end": 79.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.48,
+   "end": 79.98,
+   "text": "eu não preciso",
+   "words": [
+    {
+     "word": "eu",
+     "start": 79.48,
+     "end": 79.6
+    },
+    {
+     "word": "não",
+     "start": 79.6,
+     "end": 79.76
+    },
+    {
+     "word": "preciso",
+     "start": 79.76,
+     "end": 79.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.02,
+   "end": 81.04,
+   "text": "vender nada, viado",
+   "words": [
+    {
+     "word": "vender",
+     "start": 80.02,
+     "end": 80.4
+    },
+    {
+     "word": "nada,",
+     "start": 80.4,
+     "end": 80.76
+    },
+    {
+     "word": "viado",
+     "start": 80.92,
+     "end": 81.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.08,
+   "end": 81.9,
+   "text": "que você pensou",
+   "words": [
+    {
+     "word": "que",
+     "start": 81.08,
+     "end": 81.16
+    },
+    {
+     "word": "você",
+     "start": 81.16,
+     "end": 81.34
+    },
+    {
+     "word": "pensou",
+     "start": 81.34,
+     "end": 81.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.94,
+   "end": 82.49,
+   "text": "teleporte, é",
+   "words": [
+    {
+     "word": "teleporte,",
+     "start": 81.94,
+     "end": 82.44
+    },
+    {
+     "word": "é",
+     "start": 82.44,
+     "end": 82.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.52,
+   "end": 83.72,
+   "text": "comprar na Best Buy",
+   "words": [
+    {
+     "word": "comprar",
+     "start": 82.52,
+     "end": 82.92
+    },
+    {
+     "word": "na",
+     "start": 83.12,
+     "end": 83.4
+    },
+    {
+     "word": "Best",
+     "start": 83.4,
+     "end": 83.58
+    },
+    {
+     "word": "Buy",
+     "start": 83.58,
+     "end": 83.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.76,
+   "end": 84.58,
+   "text": "e vender nada",
+   "words": [
+    {
+     "word": "e",
+     "start": 83.76,
+     "end": 84.14
+    },
+    {
+     "word": "vender",
+     "start": 84.14,
+     "end": 84.22
+    },
+    {
+     "word": "nada",
+     "start": 84.22,
+     "end": 84.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.62,
+   "end": 85.68,
+   "text": "Pra revender, viado",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 84.62,
+     "end": 84.72
+    },
+    {
+     "word": "revender,",
+     "start": 84.72,
+     "end": 85.26
+    },
+    {
+     "word": "viado",
+     "start": 85.4,
+     "end": 85.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.72,
+   "end": 86.36,
+   "text": "Eu ia ganhar muito",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 85.72,
+     "end": 85.86
+    },
+    {
+     "word": "ia",
+     "start": 85.86,
+     "end": 86.0
+    },
+    {
+     "word": "ganhar",
+     "start": 86.0,
+     "end": 86.18
+    },
+    {
+     "word": "muito",
+     "start": 86.18,
+     "end": 86.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 86.4,
+   "end": 87.25,
+   "text": "dinheiro, viado",
+   "words": [
+    {
+     "word": "dinheiro,",
+     "start": 86.4,
+     "end": 86.7
+    },
+    {
+     "word": "viado",
+     "start": 86.84,
+     "end": 87.25
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
