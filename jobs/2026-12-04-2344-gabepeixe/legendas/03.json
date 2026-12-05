@@ -1,0 +1,764 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 1.53,
+   "text": "Moraes mandou 10",
+   "words": [
+    {
+     "word": "Moraes",
+     "start": 0.11,
+     "end": 1.03
+    },
+    {
+     "word": "mandou",
+     "start": 1.03,
+     "end": 1.33
+    },
+    {
+     "word": "10",
+     "start": 1.33,
+     "end": 1.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.57,
+   "end": 2.17,
+   "text": "reais",
+   "words": [
+    {
+     "word": "reais",
+     "start": 1.57,
+     "end": 2.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.5,
+   "end": 3.18,
+   "text": "acabou a luz",
+   "words": [
+    {
+     "word": "acabou",
+     "start": 2.5,
+     "end": 2.84
+    },
+    {
+     "word": "a",
+     "start": 2.84,
+     "end": 3.04
+    },
+    {
+     "word": "luz",
+     "start": 3.04,
+     "end": 3.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.22,
+   "end": 3.91,
+   "text": "do hotel",
+   "words": [
+    {
+     "word": "do",
+     "start": 3.22,
+     "end": 3.36
+    },
+    {
+     "word": "hotel",
+     "start": 3.36,
+     "end": 3.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.19,
+   "end": 4.93,
+   "text": "Gabi se vestiu",
+   "words": [
+    {
+     "word": "Gabi",
+     "start": 4.19,
+     "end": 4.49
+    },
+    {
+     "word": "se",
+     "start": 4.49,
+     "end": 4.59
+    },
+    {
+     "word": "vestiu",
+     "start": 4.59,
+     "end": 4.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.97,
+   "end": 6.06,
+   "text": "no escuro hoje",
+   "words": [
+    {
+     "word": "no",
+     "start": 4.97,
+     "end": 5.07
+    },
+    {
+     "word": "escuro",
+     "start": 5.07,
+     "end": 5.47
+    },
+    {
+     "word": "hoje",
+     "start": 5.47,
+     "end": 6.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.79,
+   "end": 7.83,
+   "text": "Moleque, é igual",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 6.79,
+     "end": 7.39
+    },
+    {
+     "word": "é",
+     "start": 7.45,
+     "end": 7.59
+    },
+    {
+     "word": "igual",
+     "start": 7.59,
+     "end": 7.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.87,
+   "end": 8.87,
+   "text": "os Embedianos mesmo",
+   "words": [
+    {
+     "word": "os",
+     "start": 7.87,
+     "end": 8.05
+    },
+    {
+     "word": "Embedianos",
+     "start": 8.05,
+     "end": 8.59
+    },
+    {
+     "word": "mesmo",
+     "start": 8.59,
+     "end": 8.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.91,
+   "end": 10.82,
+   "text": "viado Que isso",
+   "words": [
+    {
+     "word": "viado",
+     "start": 8.91,
+     "end": 9.19
+    },
+    {
+     "word": "Que",
+     "start": 9.19,
+     "end": 9.87
+    },
+    {
+     "word": "isso",
+     "start": 10.12,
+     "end": 10.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.86,
+   "end": 12.18,
+   "text": "mano, pelo amor de Tá",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 10.86,
+     "end": 10.98
+    },
+    {
+     "word": "pelo",
+     "start": 11.2,
+     "end": 11.46
+    },
+    {
+     "word": "amor",
+     "start": 11.46,
+     "end": 11.76
+    },
+    {
+     "word": "de",
+     "start": 11.76,
+     "end": 11.96
+    },
+    {
+     "word": "Tá",
+     "start": 11.96,
+     "end": 12.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.22,
+   "end": 13.4,
+   "text": "bom, Gabi Peixe",
+   "words": [
+    {
+     "word": "bom,",
+     "start": 12.22,
+     "end": 12.5
+    },
+    {
+     "word": "Gabi",
+     "start": 12.68,
+     "end": 13.0
+    },
+    {
+     "word": "Peixe",
+     "start": 13.0,
+     "end": 13.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.44,
+   "end": 14.24,
+   "text": "vamos falar sobre",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 13.44,
+     "end": 13.56
+    },
+    {
+     "word": "falar",
+     "start": 13.56,
+     "end": 13.96
+    },
+    {
+     "word": "sobre",
+     "start": 13.96,
+     "end": 14.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.28,
+   "end": 15.4,
+   "text": "o Monte Fuji",
+   "words": [
+    {
+     "word": "o",
+     "start": 14.28,
+     "end": 14.44
+    },
+    {
+     "word": "Monte",
+     "start": 14.44,
+     "end": 14.72
+    },
+    {
+     "word": "Fuji",
+     "start": 14.72,
+     "end": 15.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.44,
+   "end": 16.51,
+   "text": "Por favor, irmão",
+   "words": [
+    {
+     "word": "Por",
+     "start": 15.44,
+     "end": 16.0
+    },
+    {
+     "word": "favor,",
+     "start": 16.0,
+     "end": 16.32
+    },
+    {
+     "word": "irmão",
+     "start": 16.46,
+     "end": 16.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.48,
+   "end": 17.44,
+   "text": "O Monte Fuji",
+   "words": [
+    {
+     "word": "O",
+     "start": 16.48,
+     "end": 16.6
+    },
+    {
+     "word": "Monte",
+     "start": 16.6,
+     "end": 16.92
+    },
+    {
+     "word": "Fuji",
+     "start": 16.92,
+     "end": 17.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.48,
+   "end": 19.21,
+   "text": "é igual a cabeça",
+   "words": [
+    {
+     "word": "é",
+     "start": 17.48,
+     "end": 18.14
+    },
+    {
+     "word": "igual",
+     "start": 18.29,
+     "end": 18.65
+    },
+    {
+     "word": "a",
+     "start": 18.65,
+     "end": 18.83
+    },
+    {
+     "word": "cabeça",
+     "start": 18.83,
+     "end": 19.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.25,
+   "end": 20.01,
+   "text": "do meu pau",
+   "words": [
+    {
+     "word": "do",
+     "start": 19.25,
+     "end": 19.47
+    },
+    {
+     "word": "meu",
+     "start": 19.47,
+     "end": 19.67
+    },
+    {
+     "word": "pau",
+     "start": 19.67,
+     "end": 20.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.05,
+   "end": 21.84,
+   "text": "É grande",
+   "words": [
+    {
+     "word": "É",
+     "start": 20.05,
+     "end": 20.97
+    },
+    {
+     "word": "grande",
+     "start": 20.97,
+     "end": 21.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.65,
+   "end": 23.7,
+   "text": "é bonita",
+   "words": [
+    {
+     "word": "é",
+     "start": 22.65,
+     "end": 22.73
+    },
+    {
+     "word": "bonita",
+     "start": 22.73,
+     "end": 23.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.66,
+   "end": 26.02,
+   "text": "emociona as pessoas",
+   "words": [
+    {
+     "word": "emociona",
+     "start": 24.66,
+     "end": 25.18
+    },
+    {
+     "word": "as",
+     "start": 25.18,
+     "end": 25.44
+    },
+    {
+     "word": "pessoas",
+     "start": 25.44,
+     "end": 26.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.06,
+   "end": 27.68,
+   "text": "e todo mundo quer",
+   "words": [
+    {
+     "word": "e",
+     "start": 26.06,
+     "end": 26.84
+    },
+    {
+     "word": "todo",
+     "start": 26.84,
+     "end": 27.2
+    },
+    {
+     "word": "mundo",
+     "start": 27.2,
+     "end": 27.44
+    },
+    {
+     "word": "quer",
+     "start": 27.44,
+     "end": 27.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.72,
+   "end": 28.32,
+   "text": "ver",
+   "words": [
+    {
+     "word": "ver",
+     "start": 27.72,
+     "end": 28.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.63,
+   "end": 29.38,
+   "text": "Show?",
+   "words": [
+    {
+     "word": "Show?",
+     "start": 28.63,
+     "end": 29.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.81,
+   "end": 30.68,
+   "text": "Que show",
+   "words": [
+    {
+     "word": "Que",
+     "start": 29.81,
+     "end": 30.11
+    },
+    {
+     "word": "show",
+     "start": 30.11,
+     "end": 30.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.05,
+   "end": 35.92,
+   "text": "tem doente",
+   "words": [
+    {
+     "word": "tem",
+     "start": 35.05,
+     "end": 35.37
+    },
+    {
+     "word": "doente",
+     "start": 35.37,
+     "end": 35.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.07,
+   "end": 39.17,
+   "text": "Rapaziada, vocês não",
+   "words": [
+    {
+     "word": "Rapaziada,",
+     "start": 38.07,
+     "end": 38.69
+    },
+    {
+     "word": "vocês",
+     "start": 38.87,
+     "end": 38.97
+    },
+    {
+     "word": "não",
+     "start": 38.97,
+     "end": 39.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.21,
+   "end": 39.71,
+   "text": "vão comprar",
+   "words": [
+    {
+     "word": "vão",
+     "start": 39.21,
+     "end": 39.39
+    },
+    {
+     "word": "comprar",
+     "start": 39.39,
+     "end": 39.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.75,
+   "end": 41.15,
+   "text": "o microfone Não",
+   "words": [
+    {
+     "word": "o",
+     "start": 39.75,
+     "end": 39.89
+    },
+    {
+     "word": "microfone",
+     "start": 39.89,
+     "end": 40.57
+    },
+    {
+     "word": "Não",
+     "start": 40.57,
+     "end": 41.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.19,
+   "end": 41.81,
+   "text": "dá pra ouvir",
+   "words": [
+    {
+     "word": "dá",
+     "start": 41.19,
+     "end": 41.35
+    },
+    {
+     "word": "pra",
+     "start": 41.35,
+     "end": 41.51
+    },
+    {
+     "word": "ouvir",
+     "start": 41.51,
+     "end": 41.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.85,
+   "end": 42.54,
+   "text": "o Brabox E",
+   "words": [
+    {
+     "word": "o",
+     "start": 41.85,
+     "end": 41.95
+    },
+    {
+     "word": "Brabox",
+     "start": 41.95,
+     "end": 42.49
+    },
+    {
+     "word": "E",
+     "start": 42.49,
+     "end": 42.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.57,
+   "end": 43.37,
+   "text": "o Stag direito",
+   "words": [
+    {
+     "word": "o",
+     "start": 42.57,
+     "end": 42.71
+    },
+    {
+     "word": "Stag",
+     "start": 42.71,
+     "end": 43.07
+    },
+    {
+     "word": "direito",
+     "start": 43.07,
+     "end": 43.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.41,
+   "end": 44.31,
+   "text": "Parece que estão",
+   "words": [
+    {
+     "word": "Parece",
+     "start": 43.41,
+     "end": 43.85
+    },
+    {
+     "word": "que",
+     "start": 43.85,
+     "end": 44.21
+    },
+    {
+     "word": "estão",
+     "start": 44.21,
+     "end": 44.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.35,
+   "end": 45.37,
+   "text": "chupando uma pica",
+   "words": [
+    {
+     "word": "chupando",
+     "start": 44.35,
+     "end": 44.83
+    },
+    {
+     "word": "uma",
+     "start": 44.83,
+     "end": 45.01
+    },
+    {
+     "word": "pica",
+     "start": 45.01,
+     "end": 45.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.41,
+   "end": 46.31,
+   "text": "E estão de boca",
+   "words": [
+    {
+     "word": "E",
+     "start": 45.41,
+     "end": 45.87
+    },
+    {
+     "word": "estão",
+     "start": 45.87,
+     "end": 46.01
+    },
+    {
+     "word": "de",
+     "start": 46.01,
+     "end": 46.13
+    },
+    {
+     "word": "boca",
+     "start": 46.13,
+     "end": 46.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.35,
+   "end": 47.02,
+   "text": "cheia",
+   "words": [
+    {
+     "word": "cheia",
+     "start": 46.35,
+     "end": 47.02
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

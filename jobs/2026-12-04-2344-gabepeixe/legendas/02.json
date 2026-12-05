@@ -1,0 +1,933 @@
+{
+ "segments": [
+  {
+   "start": 0.43,
+   "end": 1.42,
+   "text": "Caralho, viado",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 0.43,
+     "end": 0.79
+    },
+    {
+     "word": "viado",
+     "start": 0.93,
+     "end": 1.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.53,
+   "end": 2.07,
+   "text": "gente, tô bem",
+   "words": [
+    {
+     "word": "gente,",
+     "start": 1.53,
+     "end": 1.65
+    },
+    {
+     "word": "tô",
+     "start": 1.85,
+     "end": 1.93
+    },
+    {
+     "word": "bem",
+     "start": 1.93,
+     "end": 2.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.11,
+   "end": 2.93,
+   "text": "vestido, vamos mudar",
+   "words": [
+    {
+     "word": "vestido,",
+     "start": 2.11,
+     "end": 2.49
+    },
+    {
+     "word": "vamos",
+     "start": 2.59,
+     "end": 2.71
+    },
+    {
+     "word": "mudar",
+     "start": 2.71,
+     "end": 2.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.97,
+   "end": 4.1,
+   "text": "a página já, vamos",
+   "words": [
+    {
+     "word": "a",
+     "start": 2.97,
+     "end": 3.13
+    },
+    {
+     "word": "página",
+     "start": 3.13,
+     "end": 3.41
+    },
+    {
+     "word": "já,",
+     "start": 3.41,
+     "end": 3.69
+    },
+    {
+     "word": "vamos",
+     "start": 4.05,
+     "end": 4.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.13,
+   "end": 4.91,
+   "text": "falar sobre o Monte",
+   "words": [
+    {
+     "word": "falar",
+     "start": 4.13,
+     "end": 4.39
+    },
+    {
+     "word": "sobre",
+     "start": 4.39,
+     "end": 4.63
+    },
+    {
+     "word": "o",
+     "start": 4.63,
+     "end": 4.75
+    },
+    {
+     "word": "Monte",
+     "start": 4.75,
+     "end": 4.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.95,
+   "end": 6.35,
+   "text": "Fuji, caralho Tu",
+   "words": [
+    {
+     "word": "Fuji,",
+     "start": 4.95,
+     "end": 5.27
+    },
+    {
+     "word": "caralho",
+     "start": 5.51,
+     "end": 6.05
+    },
+    {
+     "word": "Tu",
+     "start": 6.23,
+     "end": 6.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.39,
+   "end": 7.01,
+   "text": "fica vendo esse",
+   "words": [
+    {
+     "word": "fica",
+     "start": 6.39,
+     "end": 6.63
+    },
+    {
+     "word": "vendo",
+     "start": 6.63,
+     "end": 6.85
+    },
+    {
+     "word": "esse",
+     "start": 6.85,
+     "end": 7.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.05,
+   "end": 8.11,
+   "text": "barro todo dia que você sai",
+   "words": [
+    {
+     "word": "barro",
+     "start": 7.05,
+     "end": 7.41
+    },
+    {
+     "word": "todo",
+     "start": 7.41,
+     "end": 7.61
+    },
+    {
+     "word": "dia",
+     "start": 7.61,
+     "end": 7.79
+    },
+    {
+     "word": "que",
+     "start": 7.79,
+     "end": 7.89
+    },
+    {
+     "word": "você",
+     "start": 7.89,
+     "end": 7.97
+    },
+    {
+     "word": "sai",
+     "start": 7.97,
+     "end": 8.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.15,
+   "end": 9.35,
+   "text": "de casa aí, aquela",
+   "words": [
+    {
+     "word": "de",
+     "start": 8.15,
+     "end": 8.27
+    },
+    {
+     "word": "casa",
+     "start": 8.27,
+     "end": 8.59
+    },
+    {
+     "word": "aí,",
+     "start": 8.59,
+     "end": 8.83
+    },
+    {
+     "word": "aquela",
+     "start": 9.11,
+     "end": 9.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.39,
+   "end": 10.13,
+   "text": "estrada cheia",
+   "words": [
+    {
+     "word": "estrada",
+     "start": 9.39,
+     "end": 9.77
+    },
+    {
+     "word": "cheia",
+     "start": 9.77,
+     "end": 10.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.17,
+   "end": 11.01,
+   "text": "de buracos",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.17,
+     "end": 10.27
+    },
+    {
+     "word": "buracos",
+     "start": 10.27,
+     "end": 11.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.05,
+   "end": 12.05,
+   "text": "um político roubando",
+   "words": [
+    {
+     "word": "um",
+     "start": 11.05,
+     "end": 11.15
+    },
+    {
+     "word": "político",
+     "start": 11.15,
+     "end": 11.53
+    },
+    {
+     "word": "roubando",
+     "start": 11.53,
+     "end": 12.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.09,
+   "end": 13.19,
+   "text": "todo ano, a gente",
+   "words": [
+    {
+     "word": "todo",
+     "start": 12.09,
+     "end": 12.31
+    },
+    {
+     "word": "ano,",
+     "start": 12.31,
+     "end": 12.69
+    },
+    {
+     "word": "a",
+     "start": 12.87,
+     "end": 13.09
+    },
+    {
+     "word": "gente",
+     "start": 13.09,
+     "end": 13.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.23,
+   "end": 14.49,
+   "text": "no Monte Fuji, tu vai ficar me",
+   "words": [
+    {
+     "word": "no",
+     "start": 13.23,
+     "end": 13.39
+    },
+    {
+     "word": "Monte",
+     "start": 13.39,
+     "end": 13.65
+    },
+    {
+     "word": "Fuji,",
+     "start": 13.65,
+     "end": 13.95
+    },
+    {
+     "word": "tu",
+     "start": 14.03,
+     "end": 14.09
+    },
+    {
+     "word": "vai",
+     "start": 14.09,
+     "end": 14.21
+    },
+    {
+     "word": "ficar",
+     "start": 14.21,
+     "end": 14.37
+    },
+    {
+     "word": "me",
+     "start": 14.37,
+     "end": 14.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.53,
+   "end": 15.17,
+   "text": "criticando com",
+   "words": [
+    {
+     "word": "criticando",
+     "start": 14.53,
+     "end": 15.09
+    },
+    {
+     "word": "com",
+     "start": 15.09,
+     "end": 15.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.21,
+   "end": 15.75,
+   "text": "a minha roupa",
+   "words": [
+    {
+     "word": "a",
+     "start": 15.21,
+     "end": 15.27
+    },
+    {
+     "word": "minha",
+     "start": 15.27,
+     "end": 15.35
+    },
+    {
+     "word": "roupa",
+     "start": 15.35,
+     "end": 15.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.79,
+   "end": 16.4,
+   "text": "caralho",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 15.79,
+     "end": 16.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.74,
+   "end": 19.7,
+   "text": "Mano, toda vez",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 18.74,
+     "end": 19.1
+    },
+    {
+     "word": "toda",
+     "start": 19.1,
+     "end": 19.46
+    },
+    {
+     "word": "vez",
+     "start": 19.46,
+     "end": 19.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.74,
+   "end": 20.79,
+   "text": "é uma roupa, viado",
+   "words": [
+    {
+     "word": "é",
+     "start": 19.74,
+     "end": 19.88
+    },
+    {
+     "word": "uma",
+     "start": 19.88,
+     "end": 19.93
+    },
+    {
+     "word": "roupa,",
+     "start": 19.93,
+     "end": 20.32
+    },
+    {
+     "word": "viado",
+     "start": 20.36,
+     "end": 20.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.94,
+   "end": 21.78,
+   "text": "Mano, tu quer meu casaco",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 20.94,
+     "end": 21.3
+    },
+    {
+     "word": "tu",
+     "start": 21.34,
+     "end": 21.39
+    },
+    {
+     "word": "quer",
+     "start": 21.39,
+     "end": 21.46
+    },
+    {
+     "word": "meu",
+     "start": 21.46,
+     "end": 21.56
+    },
+    {
+     "word": "casaco",
+     "start": 21.56,
+     "end": 21.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.82,
+   "end": 22.48,
+   "text": "emprestado?",
+   "words": [
+    {
+     "word": "emprestado?",
+     "start": 21.82,
+     "end": 22.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.52,
+   "end": 23.26,
+   "text": "Não, vai te fuder",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 22.52,
+     "end": 22.74
+    },
+    {
+     "word": "vai",
+     "start": 22.86,
+     "end": 22.92
+    },
+    {
+     "word": "te",
+     "start": 22.92,
+     "end": 23.08
+    },
+    {
+     "word": "fuder",
+     "start": 23.08,
+     "end": 23.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.3,
+   "end": 25.04,
+   "text": "também, pô Mano",
+   "words": [
+    {
+     "word": "também,",
+     "start": 23.3,
+     "end": 23.58
+    },
+    {
+     "word": "pô",
+     "start": 23.64,
+     "end": 24.24
+    },
+    {
+     "word": "Mano",
+     "start": 24.24,
+     "end": 25.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.08,
+   "end": 25.82,
+   "text": "ninguém vai falar",
+   "words": [
+    {
+     "word": "ninguém",
+     "start": 25.08,
+     "end": 25.4
+    },
+    {
+     "word": "vai",
+     "start": 25.4,
+     "end": 25.56
+    },
+    {
+     "word": "falar",
+     "start": 25.56,
+     "end": 25.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.86,
+   "end": 26.4,
+   "text": "mano, eu quero muito",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 25.86,
+     "end": 25.94
+    },
+    {
+     "word": "eu",
+     "start": 26.04,
+     "end": 26.09
+    },
+    {
+     "word": "quero",
+     "start": 26.09,
+     "end": 26.26
+    },
+    {
+     "word": "muito",
+     "start": 26.26,
+     "end": 26.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.44,
+   "end": 26.9,
+   "text": "que tu compre aquele",
+   "words": [
+    {
+     "word": "que",
+     "start": 26.44,
+     "end": 26.54
+    },
+    {
+     "word": "tu",
+     "start": 26.54,
+     "end": 26.59
+    },
+    {
+     "word": "compre",
+     "start": 26.59,
+     "end": 26.76
+    },
+    {
+     "word": "aquele",
+     "start": 26.76,
+     "end": 26.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.94,
+   "end": 27.52,
+   "text": "sapato medido",
+   "words": [
+    {
+     "word": "sapato",
+     "start": 26.94,
+     "end": 27.22
+    },
+    {
+     "word": "medido",
+     "start": 27.22,
+     "end": 27.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.56,
+   "end": 28.15,
+   "text": "na Prada, que tu",
+   "words": [
+    {
+     "word": "na",
+     "start": 27.56,
+     "end": 27.72
+    },
+    {
+     "word": "Prada,",
+     "start": 27.72,
+     "end": 27.92
+    },
+    {
+     "word": "que",
+     "start": 27.94,
+     "end": 28.1
+    },
+    {
+     "word": "tu",
+     "start": 28.1,
+     "end": 28.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.14,
+   "end": 28.74,
+   "text": "vai ouvir pra cabeça",
+   "words": [
+    {
+     "word": "vai",
+     "start": 28.14,
+     "end": 28.24
+    },
+    {
+     "word": "ouvir",
+     "start": 28.24,
+     "end": 28.42
+    },
+    {
+     "word": "pra",
+     "start": 28.42,
+     "end": 28.52
+    },
+    {
+     "word": "cabeça",
+     "start": 28.52,
+     "end": 28.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.78,
+   "end": 29.53,
+   "text": "o resto da viagem",
+   "words": [
+    {
+     "word": "o",
+     "start": 28.78,
+     "end": 28.92
+    },
+    {
+     "word": "resto",
+     "start": 28.92,
+     "end": 28.97
+    },
+    {
+     "word": "da",
+     "start": 28.97,
+     "end": 29.14
+    },
+    {
+     "word": "viagem",
+     "start": 29.14,
+     "end": 29.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.68,
+   "end": 32.01,
+   "text": "tá, cê mandou 10 reais",
+   "words": [
+    {
+     "word": "tá,",
+     "start": 29.68,
+     "end": 29.8
+    },
+    {
+     "word": "cê",
+     "start": 29.96,
+     "end": 30.24
+    },
+    {
+     "word": "mandou",
+     "start": 30.24,
+     "end": 30.66
+    },
+    {
+     "word": "10",
+     "start": 30.66,
+     "end": 31.2
+    },
+    {
+     "word": "reais",
+     "start": 31.2,
+     "end": 32.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.3,
+   "end": 33.68,
+   "text": "Salve, Brabox",
+   "words": [
+    {
+     "word": "Salve,",
+     "start": 32.3,
+     "end": 32.9
+    },
+    {
+     "word": "Brabox",
+     "start": 32.96,
+     "end": 33.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.72,
+   "end": 35.18,
+   "text": "salve, Stag, cadê",
+   "words": [
+    {
+     "word": "salve,",
+     "start": 33.72,
+     "end": 34.14
+    },
+    {
+     "word": "Stag,",
+     "start": 34.34,
+     "end": 34.66
+    },
+    {
+     "word": "cadê",
+     "start": 34.84,
+     "end": 35.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.22,
+   "end": 35.82,
+   "text": "o Gab?",
+   "words": [
+    {
+     "word": "o",
+     "start": 35.22,
+     "end": 35.4
+    },
+    {
+     "word": "Gab?",
+     "start": 35.4,
+     "end": 35.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.0,
+   "end": 37.46,
+   "text": "Quem é esse mendigo",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 36.0,
+     "end": 36.44
+    },
+    {
+     "word": "é",
+     "start": 36.44,
+     "end": 36.68
+    },
+    {
+     "word": "esse",
+     "start": 36.68,
+     "end": 36.9
+    },
+    {
+     "word": "mendigo",
+     "start": 36.9,
+     "end": 37.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.5,
+   "end": 38.52,
+   "text": "enrolado nesse",
+   "words": [
+    {
+     "word": "enrolado",
+     "start": 37.5,
+     "end": 38.22
+    },
+    {
+     "word": "nesse",
+     "start": 38.22,
+     "end": 38.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.56,
+   "end": 39.7,
+   "text": "cobertor do lado",
+   "words": [
+    {
+     "word": "cobertor",
+     "start": 38.56,
+     "end": 39.24
+    },
+    {
+     "word": "do",
+     "start": 39.24,
+     "end": 39.46
+    },
+    {
+     "word": "lado",
+     "start": 39.46,
+     "end": 39.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.74,
+   "end": 41.71,
+   "text": "do Yuri? Kkkk",
+   "words": [
+    {
+     "word": "do",
+     "start": 39.74,
+     "end": 40.04
+    },
+    {
+     "word": "Yuri?",
+     "start": 40.04,
+     "end": 40.32
+    },
+    {
+     "word": "Kkkk",
+     "start": 40.32,
+     "end": 41.71
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
