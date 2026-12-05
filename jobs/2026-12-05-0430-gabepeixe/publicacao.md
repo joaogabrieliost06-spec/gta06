@@ -12,11 +12,11 @@
 - **Hashtags:** #gabepeixe #japao #cocacola #irl #cortesdelive #shorts
 - **Thumbnail:** Coca na mesa + texto "SOU BRASILEIRO"
 
-## 03: Ligação de vídeo no meio do almoço
-- **Título:** "LIGAÇÃO DE VÍDEO NO MEIO DO ALMOÇO NO JAPÃO" 📱 Gabepeixe
-- **Descrição:** Pra provar uma história, a galera liga pro Curiga no meio do almoço e a conversa vai parar na internet do voo. Créditos: Gabepeixe – https://kick.com/gabepeixe
-- **Hashtags:** #gabepeixe #japao #irl #cortesdelive #shorts
-- **Thumbnail:** Celular na chamada + texto "LIGA PRA ELE"
+## 03: Ligamos pro Neymar no Japão
+- **Título:** "LIGAMOS PRO CURIGA E QUEM APARECEU FOI O NEYMAR" 📱 Gabepeixe
+- **Descrição:** No meio do almoço, a galera liga de vídeo pro Curiga só pra pedir pra ver o Neymar de pijama. Créditos: Gabepeixe – https://kick.com/gabepeixe
+- **Hashtags:** #gabepeixe #neymar #japao #irl #cortesdelive #shorts
+- **Thumbnail:** Celular na chamada + texto "CADÊ O NEYMAR?"
 
 ## 04: No Japão pode fazer barulho comendo
 - **Título:** "NO JAPÃO PODE FAZER BARULHO COMENDO LÁMEN" 🍜 Gabepeixe
