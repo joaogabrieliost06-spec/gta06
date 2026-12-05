@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Coringa, Neymar, Dubai, jet lag, fuso horário, sabonete líquido, chuveiro, travesseiro, drift, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:02:22", "fim": "0:03:38", "titulo": "NUNCA QUE EU DORMIRIA 7 DA NOITE NO BRASIL"},
+  {"id": "02", "inicio": "0:05:22", "fim": "0:06:30", "titulo": "SE A VIA É 80, EU VOU ANDAR 80"},
+  {"id": "03", "inicio": "0:11:03", "fim": "0:12:17", "titulo": "BANHO COM SABONETE LÍQUIDO É HORRÍVEL"},
+  {"id": "04", "inicio": "0:12:52", "fim": "0:14:10", "titulo": "O CHUVEIRO DO JAPÃO É BAIXO DEMAIS"},
+  {"id": "05", "inicio": "0:15:35", "fim": "0:17:00", "titulo": "O NEYMAR TAMBÉM VEIO PRO JAPÃO?"}
+ ]
+}
