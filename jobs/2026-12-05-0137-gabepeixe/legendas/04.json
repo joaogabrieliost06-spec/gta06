@@ -1,0 +1,2083 @@
+{
+ "segments": [
+  {
+   "start": 4.55,
+   "end": 5.66,
+   "text": "paga lá, pai",
+   "words": [
+    {
+     "word": "paga",
+     "start": 4.55,
+     "end": 4.91
+    },
+    {
+     "word": "lá,",
+     "start": 4.91,
+     "end": 5.13
+    },
+    {
+     "word": "pai",
+     "start": 5.27,
+     "end": 5.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.9,
+   "end": 7.66,
+   "text": "paga lá, vai",
+   "words": [
+    {
+     "word": "paga",
+     "start": 6.9,
+     "end": 7.14
+    },
+    {
+     "word": "lá,",
+     "start": 7.14,
+     "end": 7.4
+    },
+    {
+     "word": "vai",
+     "start": 7.54,
+     "end": 7.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.7,
+   "end": 8.49,
+   "text": "lá, paga lá",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 7.7,
+     "end": 7.8
+    },
+    {
+     "word": "paga",
+     "start": 7.94,
+     "end": 8.08
+    },
+    {
+     "word": "lá",
+     "start": 8.08,
+     "end": 8.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.51,
+   "end": 11.12,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 10.51,
+     "end": 11.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.99,
+   "end": 12.67,
+   "text": "tem que pagar",
+   "words": [
+    {
+     "word": "tem",
+     "start": 11.99,
+     "end": 12.25
+    },
+    {
+     "word": "que",
+     "start": 12.25,
+     "end": 12.37
+    },
+    {
+     "word": "pagar",
+     "start": 12.37,
+     "end": 12.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.71,
+   "end": 13.81,
+   "text": "é 5 mil",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.71,
+     "end": 13.01
+    },
+    {
+     "word": "5",
+     "start": 13.01,
+     "end": 13.59
+    },
+    {
+     "word": "mil",
+     "start": 13.59,
+     "end": 13.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.85,
+   "end": 15.08,
+   "text": "de cada um",
+   "words": [
+    {
+     "word": "de",
+     "start": 13.85,
+     "end": 14.11
+    },
+    {
+     "word": "cada",
+     "start": 14.11,
+     "end": 14.29
+    },
+    {
+     "word": "um",
+     "start": 14.29,
+     "end": 15.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.57,
+   "end": 20.35,
+   "text": "não, vocês não tem",
+   "words": [
+    {
+     "word": "não,",
+     "start": 19.57,
+     "end": 19.93
+    },
+    {
+     "word": "vocês",
+     "start": 20.05,
+     "end": 20.19
+    },
+    {
+     "word": "não",
+     "start": 20.19,
+     "end": 20.29
+    },
+    {
+     "word": "tem",
+     "start": 20.29,
+     "end": 20.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.39,
+   "end": 21.24,
+   "text": "que pagar 20 mil",
+   "words": [
+    {
+     "word": "que",
+     "start": 20.39,
+     "end": 20.45
+    },
+    {
+     "word": "pagar",
+     "start": 20.45,
+     "end": 20.59
+    },
+    {
+     "word": "20",
+     "start": 20.59,
+     "end": 20.77
+    },
+    {
+     "word": "mil",
+     "start": 20.77,
+     "end": 21.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.63,
+   "end": 22.27,
+   "text": "vocês vão pagar",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 21.63,
+     "end": 21.97
+    },
+    {
+     "word": "vão",
+     "start": 21.97,
+     "end": 22.11
+    },
+    {
+     "word": "pagar",
+     "start": 22.11,
+     "end": 22.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.31,
+   "end": 23.15,
+   "text": "o meu não, cada",
+   "words": [
+    {
+     "word": "o",
+     "start": 22.31,
+     "end": 22.41
+    },
+    {
+     "word": "meu",
+     "start": 22.41,
+     "end": 22.61
+    },
+    {
+     "word": "não,",
+     "start": 22.61,
+     "end": 22.91
+    },
+    {
+     "word": "cada",
+     "start": 23.03,
+     "end": 23.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.19,
+   "end": 23.67,
+   "text": "um pagam o",
+   "words": [
+    {
+     "word": "um",
+     "start": 23.19,
+     "end": 23.29
+    },
+    {
+     "word": "pagam",
+     "start": 23.29,
+     "end": 23.57
+    },
+    {
+     "word": "o",
+     "start": 23.57,
+     "end": 23.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.71,
+   "end": 24.22,
+   "text": "meu e o outro",
+   "words": [
+    {
+     "word": "meu",
+     "start": 23.71,
+     "end": 23.91
+    },
+    {
+     "word": "e",
+     "start": 23.91,
+     "end": 24.09
+    },
+    {
+     "word": "o",
+     "start": 24.09,
+     "end": 24.17
+    },
+    {
+     "word": "outro",
+     "start": 24.17,
+     "end": 24.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.25,
+   "end": 25.36,
+   "text": "pagam o do Yuri, pô",
+   "words": [
+    {
+     "word": "pagam",
+     "start": 24.25,
+     "end": 24.47
+    },
+    {
+     "word": "o",
+     "start": 24.47,
+     "end": 24.62
+    },
+    {
+     "word": "do",
+     "start": 24.62,
+     "end": 24.67
+    },
+    {
+     "word": "Yuri,",
+     "start": 24.67,
+     "end": 24.81
+    },
+    {
+     "word": "pô",
+     "start": 24.89,
+     "end": 25.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.08,
+   "end": 27.66,
+   "text": "justo, né, mano",
+   "words": [
+    {
+     "word": "justo,",
+     "start": 27.08,
+     "end": 27.28
+    },
+    {
+     "word": "né,",
+     "start": 27.4,
+     "end": 27.48
+    },
+    {
+     "word": "mano",
+     "start": 27.54,
+     "end": 27.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.7,
+   "end": 28.5,
+   "text": "de verdade, vamos",
+   "words": [
+    {
+     "word": "de",
+     "start": 27.7,
+     "end": 27.9
+    },
+    {
+     "word": "verdade,",
+     "start": 27.9,
+     "end": 28.18
+    },
+    {
+     "word": "vamos",
+     "start": 28.28,
+     "end": 28.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.54,
+   "end": 29.04,
+   "text": "parar de pagar",
+   "words": [
+    {
+     "word": "parar",
+     "start": 28.54,
+     "end": 28.7
+    },
+    {
+     "word": "de",
+     "start": 28.7,
+     "end": 28.82
+    },
+    {
+     "word": "pagar",
+     "start": 28.82,
+     "end": 29.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.08,
+   "end": 29.67,
+   "text": "vamos fazer, vamos",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 29.08,
+     "end": 29.24
+    },
+    {
+     "word": "fazer,",
+     "start": 29.24,
+     "end": 29.52
+    },
+    {
+     "word": "vamos",
+     "start": 29.62,
+     "end": 29.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.68,
+   "end": 30.82,
+   "text": "parar pagar um pagar",
+   "words": [
+    {
+     "word": "parar",
+     "start": 29.68,
+     "end": 29.9
+    },
+    {
+     "word": "pagar",
+     "start": 29.9,
+     "end": 30.4
+    },
+    {
+     "word": "um",
+     "start": 30.54,
+     "end": 30.68
+    },
+    {
+     "word": "pagar",
+     "start": 30.68,
+     "end": 30.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.86,
+   "end": 31.4,
+   "text": "uma coisa, não",
+   "words": [
+    {
+     "word": "uma",
+     "start": 30.86,
+     "end": 31.04
+    },
+    {
+     "word": "coisa,",
+     "start": 31.04,
+     "end": 31.22
+    },
+    {
+     "word": "não",
+     "start": 31.28,
+     "end": 31.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.44,
+   "end": 32.58,
+   "text": "existe isso, eu pago",
+   "words": [
+    {
+     "word": "existe",
+     "start": 31.44,
+     "end": 31.7
+    },
+    {
+     "word": "isso,",
+     "start": 31.7,
+     "end": 32.02
+    },
+    {
+     "word": "eu",
+     "start": 32.22,
+     "end": 32.34
+    },
+    {
+     "word": "pago",
+     "start": 32.34,
+     "end": 32.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.62,
+   "end": 33.4,
+   "text": "um bagulho de 5",
+   "words": [
+    {
+     "word": "um",
+     "start": 32.62,
+     "end": 32.7
+    },
+    {
+     "word": "bagulho",
+     "start": 32.7,
+     "end": 32.98
+    },
+    {
+     "word": "de",
+     "start": 32.98,
+     "end": 33.12
+    },
+    {
+     "word": "5",
+     "start": 33.12,
+     "end": 33.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.44,
+   "end": 34.14,
+   "text": "mil para 4",
+   "words": [
+    {
+     "word": "mil",
+     "start": 33.44,
+     "end": 33.58
+    },
+    {
+     "word": "para",
+     "start": 33.58,
+     "end": 33.86
+    },
+    {
+     "word": "4",
+     "start": 33.86,
+     "end": 34.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.18,
+   "end": 34.98,
+   "text": "e eu tenho",
+   "words": [
+    {
+     "word": "e",
+     "start": 34.18,
+     "end": 34.78
+    },
+    {
+     "word": "eu",
+     "start": 34.78,
+     "end": 34.92
+    },
+    {
+     "word": "tenho",
+     "start": 34.92,
+     "end": 34.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.02,
+   "end": 36.26,
+   "text": "que pagar 20 mil",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.02,
+     "end": 35.08
+    },
+    {
+     "word": "pagar",
+     "start": 35.08,
+     "end": 35.32
+    },
+    {
+     "word": "20",
+     "start": 35.32,
+     "end": 35.76
+    },
+    {
+     "word": "mil",
+     "start": 35.76,
+     "end": 36.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.3,
+   "end": 36.93,
+   "text": "é loucura, pô Tu",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.3,
+     "end": 36.34
+    },
+    {
+     "word": "loucura,",
+     "start": 36.34,
+     "end": 36.7
+    },
+    {
+     "word": "pô",
+     "start": 36.76,
+     "end": 36.88
+    },
+    {
+     "word": "Tu",
+     "start": 36.88,
+     "end": 36.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.92,
+   "end": 37.71,
+   "text": "sai na vantagem",
+   "words": [
+    {
+     "word": "sai",
+     "start": 36.92,
+     "end": 37.06
+    },
+    {
+     "word": "na",
+     "start": 37.06,
+     "end": 37.16
+    },
+    {
+     "word": "vantagem",
+     "start": 37.16,
+     "end": 37.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.88,
+   "end": 38.46,
+   "text": "o almoço, pagar",
+   "words": [
+    {
+     "word": "o",
+     "start": 37.88,
+     "end": 38.04
+    },
+    {
+     "word": "almoço,",
+     "start": 38.04,
+     "end": 38.28
+    },
+    {
+     "word": "pagar",
+     "start": 38.28,
+     "end": 38.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.5,
+   "end": 39.8,
+   "text": "o almoço. De verdade, de verdade",
+   "words": [
+    {
+     "word": "o",
+     "start": 38.5,
+     "end": 38.62
+    },
+    {
+     "word": "almoço.",
+     "start": 38.62,
+     "end": 38.8
+    },
+    {
+     "word": "De",
+     "start": 38.88,
+     "end": 38.96
+    },
+    {
+     "word": "verdade,",
+     "start": 38.96,
+     "end": 39.28
+    },
+    {
+     "word": "de",
+     "start": 39.56,
+     "end": 39.61
+    },
+    {
+     "word": "verdade",
+     "start": 39.61,
+     "end": 39.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.84,
+   "end": 41.03,
+   "text": "não é pagar o almoço",
+   "words": [
+    {
+     "word": "não",
+     "start": 39.84,
+     "end": 39.92
+    },
+    {
+     "word": "é",
+     "start": 39.92,
+     "end": 40.04
+    },
+    {
+     "word": "pagar",
+     "start": 40.04,
+     "end": 40.24
+    },
+    {
+     "word": "o",
+     "start": 40.24,
+     "end": 40.42
+    },
+    {
+     "word": "almoço",
+     "start": 40.42,
+     "end": 41.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.12,
+   "end": 42.06,
+   "text": "é o mínimo. Não, então beleza",
+   "words": [
+    {
+     "word": "é",
+     "start": 41.12,
+     "end": 41.16
+    },
+    {
+     "word": "o",
+     "start": 41.16,
+     "end": 41.28
+    },
+    {
+     "word": "mínimo.",
+     "start": 41.28,
+     "end": 41.42
+    },
+    {
+     "word": "Não,",
+     "start": 41.5,
+     "end": 41.56
+    },
+    {
+     "word": "então",
+     "start": 41.66,
+     "end": 41.72
+    },
+    {
+     "word": "beleza",
+     "start": 41.72,
+     "end": 42.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.1,
+   "end": 42.73,
+   "text": "então beleza",
+   "words": [
+    {
+     "word": "então",
+     "start": 42.1,
+     "end": 42.24
+    },
+    {
+     "word": "beleza",
+     "start": 42.24,
+     "end": 42.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.96,
+   "end": 43.82,
+   "text": "Beleza. Eu vou pagar",
+   "words": [
+    {
+     "word": "Beleza.",
+     "start": 42.96,
+     "end": 43.26
+    },
+    {
+     "word": "Eu",
+     "start": 43.42,
+     "end": 43.56
+    },
+    {
+     "word": "vou",
+     "start": 43.56,
+     "end": 43.66
+    },
+    {
+     "word": "pagar",
+     "start": 43.66,
+     "end": 43.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.86,
+   "end": 45.23,
+   "text": "o do Yuri e aí vocês vão",
+   "words": [
+    {
+     "word": "o",
+     "start": 43.86,
+     "end": 43.96
+    },
+    {
+     "word": "do",
+     "start": 43.96,
+     "end": 44.04
+    },
+    {
+     "word": "Yuri",
+     "start": 44.04,
+     "end": 44.28
+    },
+    {
+     "word": "e",
+     "start": 44.28,
+     "end": 44.82
+    },
+    {
+     "word": "aí",
+     "start": 44.87,
+     "end": 44.99
+    },
+    {
+     "word": "vocês",
+     "start": 44.99,
+     "end": 45.13
+    },
+    {
+     "word": "vão",
+     "start": 45.13,
+     "end": 45.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.27,
+   "end": 46.12,
+   "text": "ficar de xereca",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 45.27,
+     "end": 45.43
+    },
+    {
+     "word": "de",
+     "start": 45.43,
+     "end": 45.55
+    },
+    {
+     "word": "xereca",
+     "start": 45.55,
+     "end": 46.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.25,
+   "end": 46.71,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 46.25,
+     "end": 46.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.75,
+   "end": 47.25,
+   "text": "Não, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 46.75,
+     "end": 46.93
+    },
+    {
+     "word": "não",
+     "start": 47.01,
+     "end": 47.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.29,
+   "end": 47.75,
+   "text": "Eu vou pagar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 47.29,
+     "end": 47.45
+    },
+    {
+     "word": "vou",
+     "start": 47.45,
+     "end": 47.61
+    },
+    {
+     "word": "pagar",
+     "start": 47.61,
+     "end": 47.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.79,
+   "end": 49.02,
+   "text": "o Yuri e vocês vão ficar de xereca",
+   "words": [
+    {
+     "word": "o",
+     "start": 47.79,
+     "end": 47.87
+    },
+    {
+     "word": "Yuri",
+     "start": 47.87,
+     "end": 48.01
+    },
+    {
+     "word": "e",
+     "start": 48.01,
+     "end": 48.09
+    },
+    {
+     "word": "vocês",
+     "start": 48.09,
+     "end": 48.14
+    },
+    {
+     "word": "vão",
+     "start": 48.14,
+     "end": 48.25
+    },
+    {
+     "word": "ficar",
+     "start": 48.25,
+     "end": 48.39
+    },
+    {
+     "word": "de",
+     "start": 48.39,
+     "end": 48.49
+    },
+    {
+     "word": "xereca",
+     "start": 48.49,
+     "end": 49.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.33,
+   "end": 50.23,
+   "text": "Eu vou pagar o do Yuri",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 49.33,
+     "end": 49.63
+    },
+    {
+     "word": "vou",
+     "start": 49.63,
+     "end": 49.73
+    },
+    {
+     "word": "pagar",
+     "start": 49.73,
+     "end": 49.93
+    },
+    {
+     "word": "o",
+     "start": 49.93,
+     "end": 50.05
+    },
+    {
+     "word": "do",
+     "start": 50.05,
+     "end": 50.11
+    },
+    {
+     "word": "Yuri",
+     "start": 50.11,
+     "end": 50.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.27,
+   "end": 51.29,
+   "text": "e vocês vão... Não, eu vou pagar",
+   "words": [
+    {
+     "word": "e",
+     "start": 50.27,
+     "end": 50.37
+    },
+    {
+     "word": "vocês",
+     "start": 50.37,
+     "end": 50.53
+    },
+    {
+     "word": "vão...",
+     "start": 50.53,
+     "end": 50.67
+    },
+    {
+     "word": "Não,",
+     "start": 50.67,
+     "end": 50.79
+    },
+    {
+     "word": "eu",
+     "start": 50.95,
+     "end": 51.0
+    },
+    {
+     "word": "vou",
+     "start": 51.0,
+     "end": 51.13
+    },
+    {
+     "word": "pagar",
+     "start": 51.13,
+     "end": 51.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.33,
+   "end": 52.01,
+   "text": "o meu. Eu vou pagar",
+   "words": [
+    {
+     "word": "o",
+     "start": 51.33,
+     "end": 51.41
+    },
+    {
+     "word": "meu.",
+     "start": 51.41,
+     "end": 51.57
+    },
+    {
+     "word": "Eu",
+     "start": 51.69,
+     "end": 51.81
+    },
+    {
+     "word": "vou",
+     "start": 51.81,
+     "end": 51.89
+    },
+    {
+     "word": "pagar",
+     "start": 51.89,
+     "end": 52.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.05,
+   "end": 53.13,
+   "text": "o meu. A gente não divide",
+   "words": [
+    {
+     "word": "o",
+     "start": 52.05,
+     "end": 52.11
+    },
+    {
+     "word": "meu.",
+     "start": 52.11,
+     "end": 52.19
+    },
+    {
+     "word": "A",
+     "start": 52.35,
+     "end": 52.51
+    },
+    {
+     "word": "gente",
+     "start": 52.51,
+     "end": 52.63
+    },
+    {
+     "word": "não",
+     "start": 52.63,
+     "end": 52.85
+    },
+    {
+     "word": "divide",
+     "start": 52.85,
+     "end": 53.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.17,
+   "end": 53.69,
+   "text": "mais nada nessa",
+   "words": [
+    {
+     "word": "mais",
+     "start": 53.17,
+     "end": 53.37
+    },
+    {
+     "word": "nada",
+     "start": 53.37,
+     "end": 53.53
+    },
+    {
+     "word": "nessa",
+     "start": 53.53,
+     "end": 53.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.73,
+   "end": 54.23,
+   "text": "viagem",
+   "words": [
+    {
+     "word": "viagem",
+     "start": 53.73,
+     "end": 54.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.27,
+   "end": 54.85,
+   "text": "Já vou deixar bem",
+   "words": [
+    {
+     "word": "Já",
+     "start": 54.27,
+     "end": 54.43
+    },
+    {
+     "word": "vou",
+     "start": 54.43,
+     "end": 54.59
+    },
+    {
+     "word": "deixar",
+     "start": 54.59,
+     "end": 54.75
+    },
+    {
+     "word": "bem",
+     "start": 54.75,
+     "end": 54.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.89,
+   "end": 55.49,
+   "text": "claro",
+   "words": [
+    {
+     "word": "claro",
+     "start": 54.89,
+     "end": 55.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.55,
+   "end": 56.47,
+   "text": "Já dei aí os 10 mil, cara",
+   "words": [
+    {
+     "word": "Já",
+     "start": 55.55,
+     "end": 55.69
+    },
+    {
+     "word": "dei",
+     "start": 55.69,
+     "end": 55.85
+    },
+    {
+     "word": "aí",
+     "start": 55.85,
+     "end": 56.01
+    },
+    {
+     "word": "os",
+     "start": 56.01,
+     "end": 56.07
+    },
+    {
+     "word": "10",
+     "start": 56.07,
+     "end": 56.21
+    },
+    {
+     "word": "mil,",
+     "start": 56.21,
+     "end": 56.33
+    },
+    {
+     "word": "cara",
+     "start": 56.41,
+     "end": 56.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.51,
+   "end": 56.99,
+   "text": "Pode pagar aí",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 56.51,
+     "end": 56.65
+    },
+    {
+     "word": "pagar",
+     "start": 56.65,
+     "end": 56.79
+    },
+    {
+     "word": "aí",
+     "start": 56.79,
+     "end": 56.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.03,
+   "end": 58.21,
+   "text": "Primeiramente, a conta não vai fechar",
+   "words": [
+    {
+     "word": "Primeiramente,",
+     "start": 57.03,
+     "end": 57.27
+    },
+    {
+     "word": "a",
+     "start": 57.33,
+     "end": 57.43
+    },
+    {
+     "word": "conta",
+     "start": 57.43,
+     "end": 57.59
+    },
+    {
+     "word": "não",
+     "start": 57.59,
+     "end": 57.69
+    },
+    {
+     "word": "vai",
+     "start": 57.69,
+     "end": 57.77
+    },
+    {
+     "word": "fechar",
+     "start": 57.77,
+     "end": 58.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.25,
+   "end": 59.28,
+   "text": "A gente vai",
+   "words": [
+    {
+     "word": "A",
+     "start": 58.25,
+     "end": 58.33
+    },
+    {
+     "word": "gente",
+     "start": 58.33,
+     "end": 58.45
+    },
+    {
+     "word": "vai",
+     "start": 58.45,
+     "end": 59.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.88,
+   "end": 60.69,
+   "text": "ter que dividir",
+   "words": [
+    {
+     "word": "ter",
+     "start": 59.88,
+     "end": 60.0
+    },
+    {
+     "word": "que",
+     "start": 60.0,
+     "end": 60.08
+    },
+    {
+     "word": "dividir",
+     "start": 60.08,
+     "end": 60.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.86,
+   "end": 61.4,
+   "text": "Justo",
+   "words": [
+    {
+     "word": "Justo",
+     "start": 60.86,
+     "end": 61.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.44,
+   "end": 62.19,
+   "text": "Não tá justo",
+   "words": [
+    {
+     "word": "Não",
+     "start": 61.44,
+     "end": 61.48
+    },
+    {
+     "word": "tá",
+     "start": 61.48,
+     "end": 61.7
+    },
+    {
+     "word": "justo",
+     "start": 61.7,
+     "end": 62.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.11,
+   "end": 63.71,
+   "text": "Primeiramente, tu",
+   "words": [
+    {
+     "word": "Primeiramente,",
+     "start": 63.11,
+     "end": 63.39
+    },
+    {
+     "word": "tu",
+     "start": 63.53,
+     "end": 63.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.75,
+   "end": 65.22,
+   "text": "tu é o mais vagabundo de todos",
+   "words": [
+    {
+     "word": "tu",
+     "start": 63.75,
+     "end": 63.95
+    },
+    {
+     "word": "é",
+     "start": 63.95,
+     "end": 64.01
+    },
+    {
+     "word": "o",
+     "start": 64.01,
+     "end": 64.07
+    },
+    {
+     "word": "mais",
+     "start": 64.07,
+     "end": 64.21
+    },
+    {
+     "word": "vagabundo",
+     "start": 64.21,
+     "end": 64.63
+    },
+    {
+     "word": "de",
+     "start": 64.63,
+     "end": 64.75
+    },
+    {
+     "word": "todos",
+     "start": 64.75,
+     "end": 65.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.33,
+   "end": 66.21,
+   "text": "Ontem eu paguei a janta",
+   "words": [
+    {
+     "word": "Ontem",
+     "start": 65.33,
+     "end": 65.61
+    },
+    {
+     "word": "eu",
+     "start": 65.61,
+     "end": 65.67
+    },
+    {
+     "word": "paguei",
+     "start": 65.67,
+     "end": 65.93
+    },
+    {
+     "word": "a",
+     "start": 65.93,
+     "end": 65.98
+    },
+    {
+     "word": "janta",
+     "start": 65.98,
+     "end": 66.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.25,
+   "end": 67.05,
+   "text": "Mano, eu não vou lá não",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 66.25,
+     "end": 66.41
+    },
+    {
+     "word": "eu",
+     "start": 66.47,
+     "end": 66.53
+    },
+    {
+     "word": "não",
+     "start": 66.53,
+     "end": 66.63
+    },
+    {
+     "word": "vou",
+     "start": 66.63,
+     "end": 66.77
+    },
+    {
+     "word": "lá",
+     "start": 66.77,
+     "end": 66.87
+    },
+    {
+     "word": "não",
+     "start": 66.87,
+     "end": 67.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.09,
+   "end": 67.61,
+   "text": "Vai lá levar então",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 67.09,
+     "end": 67.19
+    },
+    {
+     "word": "lá",
+     "start": 67.19,
+     "end": 67.27
+    },
+    {
+     "word": "levar",
+     "start": 67.27,
+     "end": 67.49
+    },
+    {
+     "word": "então",
+     "start": 67.49,
+     "end": 67.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.65,
+   "end": 68.58,
+   "text": "o dinheiro. Escuta, ontem eu",
+   "words": [
+    {
+     "word": "o",
+     "start": 67.65,
+     "end": 67.79
+    },
+    {
+     "word": "dinheiro.",
+     "start": 67.79,
+     "end": 67.87
+    },
+    {
+     "word": "Escuta,",
+     "start": 68.01,
+     "end": 68.27
+    },
+    {
+     "word": "ontem",
+     "start": 68.33,
+     "end": 68.53
+    },
+    {
+     "word": "eu",
+     "start": 68.53,
+     "end": 68.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.61,
+   "end": 69.13,
+   "text": "paguei janta, sabe",
+   "words": [
+    {
+     "word": "paguei",
+     "start": 68.61,
+     "end": 68.83
+    },
+    {
+     "word": "janta,",
+     "start": 68.83,
+     "end": 69.01
+    },
+    {
+     "word": "sabe",
+     "start": 69.07,
+     "end": 69.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.17,
+   "end": 69.93,
+   "text": "o que ele falou pra mim?",
+   "words": [
+    {
+     "word": "o",
+     "start": 69.17,
+     "end": 69.25
+    },
+    {
+     "word": "que",
+     "start": 69.25,
+     "end": 69.3
+    },
+    {
+     "word": "ele",
+     "start": 69.3,
+     "end": 69.39
+    },
+    {
+     "word": "falou",
+     "start": 69.39,
+     "end": 69.55
+    },
+    {
+     "word": "pra",
+     "start": 69.55,
+     "end": 69.67
+    },
+    {
+     "word": "mim?",
+     "start": 69.67,
+     "end": 69.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.97,
+   "end": 71.0,
+   "text": "Eu paguei a coca",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 69.97,
+     "end": 70.19
+    },
+    {
+     "word": "paguei",
+     "start": 70.19,
+     "end": 70.43
+    },
+    {
+     "word": "a",
+     "start": 70.43,
+     "end": 70.48
+    },
+    {
+     "word": "coca",
+     "start": 70.48,
+     "end": 71.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.55,
+   "end": 72.41,
+   "text": "Quanto que foi a janta de vocês",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 71.55,
+     "end": 71.79
+    },
+    {
+     "word": "que",
+     "start": 71.79,
+     "end": 71.87
+    },
+    {
+     "word": "foi",
+     "start": 71.87,
+     "end": 71.93
+    },
+    {
+     "word": "a",
+     "start": 71.93,
+     "end": 72.01
+    },
+    {
+     "word": "janta",
+     "start": 72.01,
+     "end": 72.15
+    },
+    {
+     "word": "de",
+     "start": 72.15,
+     "end": 72.25
+    },
+    {
+     "word": "vocês",
+     "start": 72.25,
+     "end": 72.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.45,
+   "end": 73.67,
+   "text": "ontem? Dois mil ienes",
+   "words": [
+    {
+     "word": "ontem?",
+     "start": 72.45,
+     "end": 72.77
+    },
+    {
+     "word": "Dois",
+     "start": 72.87,
+     "end": 73.15
+    },
+    {
+     "word": "mil",
+     "start": 73.15,
+     "end": 73.35
+    },
+    {
+     "word": "ienes",
+     "start": 73.35,
+     "end": 73.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.71,
+   "end": 74.18,
+   "text": "cara",
+   "words": [
+    {
+     "word": "cara",
+     "start": 73.71,
+     "end": 74.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.22,
+   "end": 75.21,
+   "text": "Fica de brincadeira",
+   "words": [
+    {
+     "word": "Fica",
+     "start": 74.22,
+     "end": 74.38
+    },
+    {
+     "word": "de",
+     "start": 74.38,
+     "end": 74.48
+    },
+    {
+     "word": "brincadeira",
+     "start": 74.48,
+     "end": 75.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.44,
+   "end": 76.62,
+   "text": "Dois mil ienes aonde?",
+   "words": [
+    {
+     "word": "Dois",
+     "start": 75.44,
+     "end": 75.72
+    },
+    {
+     "word": "mil",
+     "start": 75.72,
+     "end": 75.86
+    },
+    {
+     "word": "ienes",
+     "start": 75.86,
+     "end": 76.14
+    },
+    {
+     "word": "aonde?",
+     "start": 76.14,
+     "end": 76.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.66,
+   "end": 77.12,
+   "text": "Foi dois mil",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 76.66,
+     "end": 76.84
+    },
+    {
+     "word": "dois",
+     "start": 76.84,
+     "end": 77.02
+    },
+    {
+     "word": "mil",
+     "start": 77.02,
+     "end": 77.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.16,
+   "end": 77.88,
+   "text": "e novecentos ienes",
+   "words": [
+    {
+     "word": "e",
+     "start": 77.16,
+     "end": 77.28
+    },
+    {
+     "word": "novecentos",
+     "start": 77.28,
+     "end": 77.58
+    },
+    {
+     "word": "ienes",
+     "start": 77.58,
+     "end": 77.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.92,
+   "end": 78.48,
+   "text": "cara, nossa janta",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 77.92,
+     "end": 77.94
+    },
+    {
+     "word": "nossa",
+     "start": 77.94,
+     "end": 78.12
+    },
+    {
+     "word": "janta",
+     "start": 78.12,
+     "end": 78.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.52,
+   "end": 79.8,
+   "text": "cara. Eu paguei lá, porra",
+   "words": [
+    {
+     "word": "cara.",
+     "start": 78.52,
+     "end": 78.58
+    },
+    {
+     "word": "Eu",
+     "start": 78.66,
+     "end": 78.74
+    },
+    {
+     "word": "paguei",
+     "start": 78.74,
+     "end": 79.08
+    },
+    {
+     "word": "lá,",
+     "start": 79.08,
+     "end": 79.26
+    },
+    {
+     "word": "porra",
+     "start": 79.6,
+     "end": 79.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.84,
+   "end": 80.68,
+   "text": "oitocentos e tantos",
+   "words": [
+    {
+     "word": "oitocentos",
+     "start": 79.84,
+     "end": 80.26
+    },
+    {
+     "word": "e",
+     "start": 80.26,
+     "end": 80.42
+    },
+    {
+     "word": "tantos",
+     "start": 80.42,
+     "end": 80.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.72,
+   "end": 81.78,
+   "text": "ienes das bebidas",
+   "words": [
+    {
+     "word": "ienes",
+     "start": 80.72,
+     "end": 80.94
+    },
+    {
+     "word": "das",
+     "start": 80.94,
+     "end": 81.18
+    },
+    {
+     "word": "bebidas",
+     "start": 81.18,
+     "end": 81.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.82,
+   "end": 82.52,
+   "text": "Tu gastou mil",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 81.82,
+     "end": 82.1
+    },
+    {
+     "word": "gastou",
+     "start": 82.1,
+     "end": 82.42
+    },
+    {
+     "word": "mil",
+     "start": 82.42,
+     "end": 82.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.56,
+   "end": 83.12,
+   "text": "e quinhentos ienes",
+   "words": [
+    {
+     "word": "e",
+     "start": 82.56,
+     "end": 82.66
+    },
+    {
+     "word": "quinhentos",
+     "start": 82.66,
+     "end": 82.86
+    },
+    {
+     "word": "ienes",
+     "start": 82.86,
+     "end": 83.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.16,
+   "end": 83.91,
+   "text": "a mais que eu",
+   "words": [
+    {
+     "word": "a",
+     "start": 83.16,
+     "end": 83.26
+    },
+    {
+     "word": "mais",
+     "start": 83.26,
+     "end": 83.4
+    },
+    {
+     "word": "que",
+     "start": 83.4,
+     "end": 83.52
+    },
+    {
+     "word": "eu",
+     "start": 83.52,
+     "end": 83.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.69,
+   "end": 85.29,
+   "text": "Só",
+   "words": [
+    {
+     "word": "Só",
+     "start": 84.69,
+     "end": 85.29
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
