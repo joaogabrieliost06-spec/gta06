@@ -1,0 +1,914 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.16,
+   "text": "Mano, eu fiquei emocionado com",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "eu",
+     "start": 0.28,
+     "end": 0.34
+    },
+    {
+     "word": "fiquei",
+     "start": 0.34,
+     "end": 0.44
+    },
+    {
+     "word": "emocionado",
+     "start": 0.44,
+     "end": 1.02
+    },
+    {
+     "word": "com",
+     "start": 1.02,
+     "end": 1.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.2,
+   "end": 1.96,
+   "text": "o moleque, tadinho",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.2,
+     "end": 1.24
+    },
+    {
+     "word": "moleque,",
+     "start": 1.24,
+     "end": 1.5
+    },
+    {
+     "word": "tadinho",
+     "start": 1.6,
+     "end": 1.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.0,
+   "end": 2.6,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 2.0,
+     "end": 2.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.98,
+   "end": 3.99,
+   "text": "Mano, ele mora aqui",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 2.98,
+     "end": 3.26
+    },
+    {
+     "word": "ele",
+     "start": 3.32,
+     "end": 3.4
+    },
+    {
+     "word": "mora",
+     "start": 3.4,
+     "end": 3.94
+    },
+    {
+     "word": "aqui",
+     "start": 3.94,
+     "end": 3.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.02,
+   "end": 4.63,
+   "text": "há 15 anos, ele",
+   "words": [
+    {
+     "word": "há",
+     "start": 4.02,
+     "end": 4.08
+    },
+    {
+     "word": "15",
+     "start": 4.08,
+     "end": 4.26
+    },
+    {
+     "word": "anos,",
+     "start": 4.26,
+     "end": 4.48
+    },
+    {
+     "word": "ele",
+     "start": 4.58,
+     "end": 4.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.66,
+   "end": 5.24,
+   "text": "tem 15 anos",
+   "words": [
+    {
+     "word": "tem",
+     "start": 4.66,
+     "end": 4.78
+    },
+    {
+     "word": "15",
+     "start": 4.78,
+     "end": 4.98
+    },
+    {
+     "word": "anos",
+     "start": 4.98,
+     "end": 5.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.28,
+   "end": 5.93,
+   "text": "É, ele",
+   "words": [
+    {
+     "word": "É,",
+     "start": 5.28,
+     "end": 5.58
+    },
+    {
+     "word": "ele",
+     "start": 5.88,
+     "end": 5.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.92,
+   "end": 6.7,
+   "text": "falou, eu tava ali",
+   "words": [
+    {
+     "word": "falou,",
+     "start": 5.92,
+     "end": 6.18
+    },
+    {
+     "word": "eu",
+     "start": 6.32,
+     "end": 6.4
+    },
+    {
+     "word": "tava",
+     "start": 6.4,
+     "end": 6.54
+    },
+    {
+     "word": "ali",
+     "start": 6.54,
+     "end": 6.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.74,
+   "end": 7.54,
+   "text": "Ele aprendeu a falar português",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 6.74,
+     "end": 6.8
+    },
+    {
+     "word": "aprendeu",
+     "start": 6.8,
+     "end": 7.08
+    },
+    {
+     "word": "a",
+     "start": 7.08,
+     "end": 7.14
+    },
+    {
+     "word": "falar",
+     "start": 7.14,
+     "end": 7.22
+    },
+    {
+     "word": "português",
+     "start": 7.22,
+     "end": 7.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.58,
+   "end": 8.18,
+   "text": "vendo live",
+   "words": [
+    {
+     "word": "vendo",
+     "start": 7.58,
+     "end": 7.68
+    },
+    {
+     "word": "live",
+     "start": 7.68,
+     "end": 8.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.75,
+   "end": 9.49,
+   "text": "Mano, é japonês?",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 8.75,
+     "end": 9.03
+    },
+    {
+     "word": "é",
+     "start": 9.17,
+     "end": 9.25
+    },
+    {
+     "word": "japonês?",
+     "start": 9.25,
+     "end": 9.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.53,
+   "end": 10.17,
+   "text": "Ele é assim jundívio",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 9.53,
+     "end": 9.59
+    },
+    {
+     "word": "é",
+     "start": 9.59,
+     "end": 9.73
+    },
+    {
+     "word": "assim",
+     "start": 9.73,
+     "end": 9.83
+    },
+    {
+     "word": "jundívio",
+     "start": 9.83,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.21,
+   "end": 10.75,
+   "text": "e tudo, viu? nunca",
+   "words": [
+    {
+     "word": "e",
+     "start": 10.21,
+     "end": 10.37
+    },
+    {
+     "word": "tudo,",
+     "start": 10.37,
+     "end": 10.51
+    },
+    {
+     "word": "viu?",
+     "start": 10.59,
+     "end": 10.67
+    },
+    {
+     "word": "nunca",
+     "start": 10.69,
+     "end": 10.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.79,
+   "end": 11.85,
+   "text": "foi ao Brasil Ele",
+   "words": [
+    {
+     "word": "foi",
+     "start": 10.79,
+     "end": 10.91
+    },
+    {
+     "word": "ao",
+     "start": 10.91,
+     "end": 10.99
+    },
+    {
+     "word": "Brasil",
+     "start": 10.99,
+     "end": 11.21
+    },
+    {
+     "word": "Ele",
+     "start": 11.21,
+     "end": 11.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.89,
+   "end": 12.61,
+   "text": "é japonês, Quer",
+   "words": [
+    {
+     "word": "é",
+     "start": 11.89,
+     "end": 11.97
+    },
+    {
+     "word": "japonês,",
+     "start": 11.97,
+     "end": 12.37
+    },
+    {
+     "word": "Quer",
+     "start": 12.47,
+     "end": 12.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.65,
+   "end": 13.21,
+   "text": "dizer, ele foi",
+   "words": [
+    {
+     "word": "dizer,",
+     "start": 12.65,
+     "end": 12.75
+    },
+    {
+     "word": "ele",
+     "start": 12.81,
+     "end": 12.93
+    },
+    {
+     "word": "foi",
+     "start": 12.93,
+     "end": 13.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.25,
+   "end": 13.99,
+   "text": "ao Brasil quando tinha 4 anos",
+   "words": [
+    {
+     "word": "ao",
+     "start": 13.25,
+     "end": 13.33
+    },
+    {
+     "word": "Brasil",
+     "start": 13.33,
+     "end": 13.51
+    },
+    {
+     "word": "quando",
+     "start": 13.51,
+     "end": 13.61
+    },
+    {
+     "word": "tinha",
+     "start": 13.61,
+     "end": 13.69
+    },
+    {
+     "word": "4",
+     "start": 13.69,
+     "end": 13.87
+    },
+    {
+     "word": "anos",
+     "start": 13.87,
+     "end": 13.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.03,
+   "end": 14.69,
+   "text": "de idade uma vez",
+   "words": [
+    {
+     "word": "de",
+     "start": 14.03,
+     "end": 14.09
+    },
+    {
+     "word": "idade",
+     "start": 14.09,
+     "end": 14.23
+    },
+    {
+     "word": "uma",
+     "start": 14.23,
+     "end": 14.37
+    },
+    {
+     "word": "vez",
+     "start": 14.37,
+     "end": 14.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.73,
+   "end": 15.85,
+   "text": "E ele aprendeu",
+   "words": [
+    {
+     "word": "E",
+     "start": 14.73,
+     "end": 15.27
+    },
+    {
+     "word": "ele",
+     "start": 15.27,
+     "end": 15.49
+    },
+    {
+     "word": "aprendeu",
+     "start": 15.49,
+     "end": 15.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.89,
+   "end": 16.99,
+   "text": "a falar português curtindo música",
+   "words": [
+    {
+     "word": "a",
+     "start": 15.89,
+     "end": 15.95
+    },
+    {
+     "word": "falar",
+     "start": 15.95,
+     "end": 16.05
+    },
+    {
+     "word": "português",
+     "start": 16.05,
+     "end": 16.33
+    },
+    {
+     "word": "curtindo",
+     "start": 16.33,
+     "end": 16.61
+    },
+    {
+     "word": "música",
+     "start": 16.61,
+     "end": 16.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.03,
+   "end": 17.61,
+   "text": "e vendo live Ele",
+   "words": [
+    {
+     "word": "e",
+     "start": 17.03,
+     "end": 17.25
+    },
+    {
+     "word": "vendo",
+     "start": 17.25,
+     "end": 17.33
+    },
+    {
+     "word": "live",
+     "start": 17.33,
+     "end": 17.51
+    },
+    {
+     "word": "Ele",
+     "start": 17.51,
+     "end": 17.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.65,
+   "end": 18.41,
+   "text": "falou ouvindo funk",
+   "words": [
+    {
+     "word": "falou",
+     "start": 17.65,
+     "end": 17.81
+    },
+    {
+     "word": "ouvindo",
+     "start": 17.81,
+     "end": 18.09
+    },
+    {
+     "word": "funk",
+     "start": 18.09,
+     "end": 18.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.45,
+   "end": 19.26,
+   "text": "Ouvindo funk",
+   "words": [
+    {
+     "word": "Ouvindo",
+     "start": 18.45,
+     "end": 18.85
+    },
+    {
+     "word": "funk",
+     "start": 18.85,
+     "end": 19.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.3,
+   "end": 21.16,
+   "text": "oficial Legal, hein",
+   "words": [
+    {
+     "word": "oficial",
+     "start": 19.3,
+     "end": 20.18
+    },
+    {
+     "word": "Legal,",
+     "start": 20.56,
+     "end": 20.84
+    },
+    {
+     "word": "hein",
+     "start": 21.04,
+     "end": 21.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.2,
+   "end": 22.26,
+   "text": "mano Ele é japonês",
+   "words": [
+    {
+     "word": "mano",
+     "start": 21.2,
+     "end": 21.34
+    },
+    {
+     "word": "Ele",
+     "start": 21.34,
+     "end": 21.66
+    },
+    {
+     "word": "é",
+     "start": 21.66,
+     "end": 21.76
+    },
+    {
+     "word": "japonês",
+     "start": 21.76,
+     "end": 22.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.3,
+   "end": 23.5,
+   "text": "tá ligado? É, deu pra ver",
+   "words": [
+    {
+     "word": "tá",
+     "start": 22.3,
+     "end": 22.32
+    },
+    {
+     "word": "ligado?",
+     "start": 22.32,
+     "end": 22.48
+    },
+    {
+     "word": "É,",
+     "start": 22.74,
+     "end": 22.86
+    },
+    {
+     "word": "deu",
+     "start": 22.94,
+     "end": 23.32
+    },
+    {
+     "word": "pra",
+     "start": 23.32,
+     "end": 23.42
+    },
+    {
+     "word": "ver",
+     "start": 23.42,
+     "end": 23.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.54,
+   "end": 24.46,
+   "text": "que ele tem o sotaque, que eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.54,
+     "end": 23.64
+    },
+    {
+     "word": "ele",
+     "start": 23.64,
+     "end": 23.72
+    },
+    {
+     "word": "tem",
+     "start": 23.72,
+     "end": 23.82
+    },
+    {
+     "word": "o",
+     "start": 23.82,
+     "end": 23.9
+    },
+    {
+     "word": "sotaque,",
+     "start": 23.9,
+     "end": 24.22
+    },
+    {
+     "word": "que",
+     "start": 24.32,
+     "end": 24.38
+    },
+    {
+     "word": "eu",
+     "start": 24.38,
+     "end": 24.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.5,
+   "end": 25.0,
+   "text": "perguntei de onde",
+   "words": [
+    {
+     "word": "perguntei",
+     "start": 24.5,
+     "end": 24.86
+    },
+    {
+     "word": "de",
+     "start": 24.86,
+     "end": 24.92
+    },
+    {
+     "word": "onde",
+     "start": 24.92,
+     "end": 25.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.04,
+   "end": 25.88,
+   "text": "ele era, ele falou",
+   "words": [
+    {
+     "word": "ele",
+     "start": 25.04,
+     "end": 25.24
+    },
+    {
+     "word": "era,",
+     "start": 25.24,
+     "end": 25.48
+    },
+    {
+     "word": "ele",
+     "start": 25.58,
+     "end": 25.66
+    },
+    {
+     "word": "falou",
+     "start": 25.66,
+     "end": 25.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.92,
+   "end": 26.45,
+   "text": "bem Ele nasceu no",
+   "words": [
+    {
+     "word": "bem",
+     "start": 25.92,
+     "end": 26.08
+    },
+    {
+     "word": "Ele",
+     "start": 26.08,
+     "end": 26.3
+    },
+    {
+     "word": "nasceu",
+     "start": 26.3,
+     "end": 26.4
+    },
+    {
+     "word": "no",
+     "start": 26.4,
+     "end": 26.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.46,
+   "end": 27.64,
+   "text": "Japão, ele aprendeu",
+   "words": [
+    {
+     "word": "Japão,",
+     "start": 26.46,
+     "end": 26.96
+    },
+    {
+     "word": "ele",
+     "start": 27.28,
+     "end": 27.33
+    },
+    {
+     "word": "aprendeu",
+     "start": 27.33,
+     "end": 27.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.68,
+   "end": 28.48,
+   "text": "a falar português vendo live",
+   "words": [
+    {
+     "word": "a",
+     "start": 27.68,
+     "end": 27.78
+    },
+    {
+     "word": "falar",
+     "start": 27.78,
+     "end": 27.83
+    },
+    {
+     "word": "português",
+     "start": 27.83,
+     "end": 28.14
+    },
+    {
+     "word": "vendo",
+     "start": 28.14,
+     "end": 28.26
+    },
+    {
+     "word": "live",
+     "start": 28.26,
+     "end": 28.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.52,
+   "end": 29.18,
+   "text": "e curtindo música",
+   "words": [
+    {
+     "word": "e",
+     "start": 28.52,
+     "end": 28.78
+    },
+    {
+     "word": "curtindo",
+     "start": 28.78,
+     "end": 28.98
+    },
+    {
+     "word": "música",
+     "start": 28.98,
+     "end": 29.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.22,
+   "end": 29.99,
+   "text": "que",
+   "words": [
+    {
+     "word": "que",
+     "start": 29.22,
+     "end": 29.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.4,
+   "end": 32.87,
+   "text": "legal ok",
+   "words": [
+    {
+     "word": "legal",
+     "start": 30.4,
+     "end": 30.72
+    },
+    {
+     "word": "ok",
+     "start": 30.72,
+     "end": 32.87
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

@@ -1,0 +1,798 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 0.76,
+   "text": "Ah não, a gente",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "word": "não,",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "word": "a",
+     "start": 0.62,
+     "end": 0.7
+    },
+    {
+     "word": "gente",
+     "start": 0.7,
+     "end": 0.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.8,
+   "end": 1.5,
+   "text": "vai entrar na trilha",
+   "words": [
+    {
+     "word": "vai",
+     "start": 0.8,
+     "end": 0.94
+    },
+    {
+     "word": "entrar",
+     "start": 0.94,
+     "end": 1.14
+    },
+    {
+     "word": "na",
+     "start": 1.14,
+     "end": 1.28
+    },
+    {
+     "word": "trilha",
+     "start": 1.28,
+     "end": 1.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.54,
+   "end": 2.14,
+   "text": "ainda?",
+   "words": [
+    {
+     "word": "ainda?",
+     "start": 1.54,
+     "end": 2.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.71,
+   "end": 5.47,
+   "text": "Não, pô",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 4.71,
+     "end": 4.97
+    },
+    {
+     "word": "pô",
+     "start": 5.17,
+     "end": 5.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.51,
+   "end": 6.29,
+   "text": "Sabe o que eu pensei?",
+   "words": [
+    {
+     "word": "Sabe",
+     "start": 5.51,
+     "end": 5.71
+    },
+    {
+     "word": "o",
+     "start": 5.71,
+     "end": 5.81
+    },
+    {
+     "word": "que",
+     "start": 5.81,
+     "end": 5.86
+    },
+    {
+     "word": "eu",
+     "start": 5.86,
+     "end": 5.91
+    },
+    {
+     "word": "pensei?",
+     "start": 5.91,
+     "end": 6.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.33,
+   "end": 7.21,
+   "text": "Se fosse 60 minutos",
+   "words": [
+    {
+     "word": "Se",
+     "start": 6.33,
+     "end": 6.39
+    },
+    {
+     "word": "fosse",
+     "start": 6.39,
+     "end": 6.55
+    },
+    {
+     "word": "60",
+     "start": 6.55,
+     "end": 6.95
+    },
+    {
+     "word": "minutos",
+     "start": 6.95,
+     "end": 7.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.25,
+   "end": 8.15,
+   "text": "subindo e descendo",
+   "words": [
+    {
+     "word": "subindo",
+     "start": 7.25,
+     "end": 7.63
+    },
+    {
+     "word": "e",
+     "start": 7.63,
+     "end": 7.71
+    },
+    {
+     "word": "descendo",
+     "start": 7.71,
+     "end": 8.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.19,
+   "end": 8.79,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 8.19,
+     "end": 8.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.91,
+   "end": 37.63,
+   "text": "tá ligado, né?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 36.91,
+     "end": 37.05
+    },
+    {
+     "word": "ligado,",
+     "start": 37.05,
+     "end": 37.47
+    },
+    {
+     "word": "né?",
+     "start": 37.51,
+     "end": 37.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.67,
+   "end": 38.13,
+   "text": "Pra economizar",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 37.67,
+     "end": 37.75
+    },
+    {
+     "word": "economizar",
+     "start": 37.75,
+     "end": 38.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.17,
+   "end": 38.87,
+   "text": "combustível é ponto",
+   "words": [
+    {
+     "word": "combustível",
+     "start": 38.17,
+     "end": 38.63
+    },
+    {
+     "word": "é",
+     "start": 38.63,
+     "end": 38.75
+    },
+    {
+     "word": "ponto",
+     "start": 38.75,
+     "end": 38.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.91,
+   "end": 39.55,
+   "text": "morto e vai descendo",
+   "words": [
+    {
+     "word": "morto",
+     "start": 38.91,
+     "end": 39.19
+    },
+    {
+     "word": "e",
+     "start": 39.19,
+     "end": 39.27
+    },
+    {
+     "word": "vai",
+     "start": 39.27,
+     "end": 39.33
+    },
+    {
+     "word": "descendo",
+     "start": 39.33,
+     "end": 39.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.59,
+   "end": 40.8,
+   "text": "na moral Meca",
+   "words": [
+    {
+     "word": "na",
+     "start": 39.59,
+     "end": 39.71
+    },
+    {
+     "word": "moral",
+     "start": 39.71,
+     "end": 39.99
+    },
+    {
+     "word": "Meca",
+     "start": 39.99,
+     "end": 40.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.07,
+   "end": 50.63,
+   "text": "esse cheirão",
+   "words": [
+    {
+     "word": "esse",
+     "start": 50.07,
+     "end": 50.29
+    },
+    {
+     "word": "cheirão",
+     "start": 50.29,
+     "end": 50.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.67,
+   "end": 51.17,
+   "text": "de diesel que",
+   "words": [
+    {
+     "word": "de",
+     "start": 50.67,
+     "end": 50.83
+    },
+    {
+     "word": "diesel",
+     "start": 50.83,
+     "end": 51.09
+    },
+    {
+     "word": "que",
+     "start": 51.09,
+     "end": 51.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.21,
+   "end": 51.79,
+   "text": "o estagiário está",
+   "words": [
+    {
+     "word": "o",
+     "start": 51.21,
+     "end": 51.35
+    },
+    {
+     "word": "estagiário",
+     "start": 51.35,
+     "end": 51.59
+    },
+    {
+     "word": "está",
+     "start": 51.59,
+     "end": 51.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.83,
+   "end": 52.67,
+   "text": "deixando na minha cara",
+   "words": [
+    {
+     "word": "deixando",
+     "start": 51.83,
+     "end": 52.25
+    },
+    {
+     "word": "na",
+     "start": 52.25,
+     "end": 52.33
+    },
+    {
+     "word": "minha",
+     "start": 52.33,
+     "end": 52.49
+    },
+    {
+     "word": "cara",
+     "start": 52.49,
+     "end": 52.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.71,
+   "end": 53.8,
+   "text": "é brincadeira",
+   "words": [
+    {
+     "word": "é",
+     "start": 52.71,
+     "end": 52.79
+    },
+    {
+     "word": "brincadeira",
+     "start": 52.79,
+     "end": 53.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.0,
+   "end": 55.89,
+   "text": "Combustível queimando",
+   "words": [
+    {
+     "word": "Combustível",
+     "start": 55.0,
+     "end": 55.32
+    },
+    {
+     "word": "queimando",
+     "start": 55.32,
+     "end": 55.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.3,
+   "end": 61.37,
+   "text": "beleza Isso",
+   "words": [
+    {
+     "word": "beleza",
+     "start": 60.3,
+     "end": 60.5
+    },
+    {
+     "word": "Isso",
+     "start": 60.5,
+     "end": 61.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.57,
+   "end": 66.17,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 65.57,
+     "end": 66.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.99,
+   "end": 67.83,
+   "text": "Eu acho que aquilo aqui foi só",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 66.99,
+     "end": 67.07
+    },
+    {
+     "word": "acho",
+     "start": 67.07,
+     "end": 67.19
+    },
+    {
+     "word": "que",
+     "start": 67.19,
+     "end": 67.27
+    },
+    {
+     "word": "aquilo",
+     "start": 67.27,
+     "end": 67.45
+    },
+    {
+     "word": "aqui",
+     "start": 67.45,
+     "end": 67.57
+    },
+    {
+     "word": "foi",
+     "start": 67.57,
+     "end": 67.71
+    },
+    {
+     "word": "só",
+     "start": 67.71,
+     "end": 67.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.87,
+   "end": 69.12,
+   "text": "pra dar um",
+   "words": [
+    {
+     "word": "pra",
+     "start": 67.87,
+     "end": 67.99
+    },
+    {
+     "word": "dar",
+     "start": 67.99,
+     "end": 68.15
+    },
+    {
+     "word": "um",
+     "start": 68.15,
+     "end": 69.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.52,
+   "end": 71.34,
+   "text": "Moleque, os caras fizeram todo",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 70.52,
+     "end": 70.64
+    },
+    {
+     "word": "os",
+     "start": 70.66,
+     "end": 70.76
+    },
+    {
+     "word": "caras",
+     "start": 70.76,
+     "end": 70.88
+    },
+    {
+     "word": "fizeram",
+     "start": 70.88,
+     "end": 71.24
+    },
+    {
+     "word": "todo",
+     "start": 71.24,
+     "end": 71.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.38,
+   "end": 72.52,
+   "text": "um percurso Mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 71.38,
+     "end": 71.56
+    },
+    {
+     "word": "percurso",
+     "start": 71.56,
+     "end": 72.12
+    },
+    {
+     "word": "Mano",
+     "start": 72.12,
+     "end": 72.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.56,
+   "end": 73.38,
+   "text": "mas não tem ninguém",
+   "words": [
+    {
+     "word": "mas",
+     "start": 72.56,
+     "end": 72.64
+    },
+    {
+     "word": "não",
+     "start": 72.64,
+     "end": 72.76
+    },
+    {
+     "word": "tem",
+     "start": 72.76,
+     "end": 72.92
+    },
+    {
+     "word": "ninguém",
+     "start": 72.92,
+     "end": 73.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.42,
+   "end": 74.6,
+   "text": "por que não pode filmar isso aqui",
+   "words": [
+    {
+     "word": "por",
+     "start": 73.42,
+     "end": 73.5
+    },
+    {
+     "word": "que",
+     "start": 73.5,
+     "end": 73.55
+    },
+    {
+     "word": "não",
+     "start": 73.55,
+     "end": 73.72
+    },
+    {
+     "word": "pode",
+     "start": 73.72,
+     "end": 73.9
+    },
+    {
+     "word": "filmar",
+     "start": 73.9,
+     "end": 74.22
+    },
+    {
+     "word": "isso",
+     "start": 74.22,
+     "end": 74.38
+    },
+    {
+     "word": "aqui",
+     "start": 74.38,
+     "end": 74.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.64,
+   "end": 75.24,
+   "text": "cara?",
+   "words": [
+    {
+     "word": "cara?",
+     "start": 74.64,
+     "end": 75.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.43,
+   "end": 79.91,
+   "text": "Mano, maneiro",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 79.43,
+     "end": 79.75
+    },
+    {
+     "word": "maneiro",
+     "start": 79.75,
+     "end": 79.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.95,
+   "end": 81.4,
+   "text": "maneiro, mas tipo",
+   "words": [
+    {
+     "word": "maneiro,",
+     "start": 79.95,
+     "end": 80.27
+    },
+    {
+     "word": "mas",
+     "start": 80.35,
+     "end": 80.47
+    },
+    {
+     "word": "tipo",
+     "start": 80.47,
+     "end": 81.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.7,
+   "end": 84.38,
+   "text": "Não, é maneirinho",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 83.7,
+     "end": 83.82
+    },
+    {
+     "word": "é",
+     "start": 83.88,
+     "end": 83.93
+    },
+    {
+     "word": "maneirinho",
+     "start": 83.93,
+     "end": 84.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.42,
+   "end": 85.02,
+   "text": "mas eu acho que isso aqui",
+   "words": [
+    {
+     "word": "mas",
+     "start": 84.42,
+     "end": 84.52
+    },
+    {
+     "word": "eu",
+     "start": 84.52,
+     "end": 84.64
+    },
+    {
+     "word": "acho",
+     "start": 84.64,
+     "end": 84.76
+    },
+    {
+     "word": "que",
+     "start": 84.76,
+     "end": 84.84
+    },
+    {
+     "word": "isso",
+     "start": 84.84,
+     "end": 84.94
+    },
+    {
+     "word": "aqui",
+     "start": 84.94,
+     "end": 85.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.06,
+   "end": 86.29,
+   "text": "é um tutorial, viado",
+   "words": [
+    {
+     "word": "é",
+     "start": 85.06,
+     "end": 85.12
+    },
+    {
+     "word": "um",
+     "start": 85.12,
+     "end": 85.18
+    },
+    {
+     "word": "tutorial,",
+     "start": 85.18,
+     "end": 85.5
+    },
+    {
+     "word": "viado",
+     "start": 85.78,
+     "end": 86.29
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
