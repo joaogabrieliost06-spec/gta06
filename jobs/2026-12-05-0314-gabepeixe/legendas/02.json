@@ -1,0 +1,1174 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 0.83,
+   "text": "Quero sair daqui",
+   "words": [
+    {
+     "word": "Quero",
+     "start": 0.01,
+     "end": 0.45
+    },
+    {
+     "word": "sair",
+     "start": 0.45,
+     "end": 0.65
+    },
+    {
+     "word": "daqui",
+     "start": 0.65,
+     "end": 0.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.87,
+   "end": 1.73,
+   "text": "logo, eu tô me sentindo",
+   "words": [
+    {
+     "word": "logo,",
+     "start": 0.87,
+     "end": 1.07
+    },
+    {
+     "word": "eu",
+     "start": 1.19,
+     "end": 1.24
+    },
+    {
+     "word": "tô",
+     "start": 1.24,
+     "end": 1.29
+    },
+    {
+     "word": "me",
+     "start": 1.29,
+     "end": 1.39
+    },
+    {
+     "word": "sentindo",
+     "start": 1.39,
+     "end": 1.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.77,
+   "end": 2.37,
+   "text": "Mano, sabe qual",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.77,
+     "end": 2.07
+    },
+    {
+     "word": "sabe",
+     "start": 2.13,
+     "end": 2.29
+    },
+    {
+     "word": "qual",
+     "start": 2.29,
+     "end": 2.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.41,
+   "end": 3.11,
+   "text": "o sentimento",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.41,
+     "end": 2.47
+    },
+    {
+     "word": "sentimento",
+     "start": 2.47,
+     "end": 3.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.15,
+   "end": 3.69,
+   "text": "Vigiado, vigiado",
+   "words": [
+    {
+     "word": "Vigiado,",
+     "start": 3.15,
+     "end": 3.31
+    },
+    {
+     "word": "vigiado",
+     "start": 3.41,
+     "end": 3.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.73,
+   "end": 4.83,
+   "text": "Exatamente, mas sabe",
+   "words": [
+    {
+     "word": "Exatamente,",
+     "start": 3.73,
+     "end": 4.21
+    },
+    {
+     "word": "mas",
+     "start": 4.51,
+     "end": 4.67
+    },
+    {
+     "word": "sabe",
+     "start": 4.67,
+     "end": 4.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.87,
+   "end": 5.63,
+   "text": "um outro sentimento",
+   "words": [
+    {
+     "word": "um",
+     "start": 4.87,
+     "end": 5.13
+    },
+    {
+     "word": "outro",
+     "start": 5.13,
+     "end": 5.29
+    },
+    {
+     "word": "sentimento",
+     "start": 5.29,
+     "end": 5.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.67,
+   "end": 6.71,
+   "text": "que eu tô? Eu tô me sentindo",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.67,
+     "end": 5.79
+    },
+    {
+     "word": "eu",
+     "start": 5.79,
+     "end": 5.87
+    },
+    {
+     "word": "tô?",
+     "start": 5.87,
+     "end": 5.95
+    },
+    {
+     "word": "Eu",
+     "start": 6.07,
+     "end": 6.17
+    },
+    {
+     "word": "tô",
+     "start": 6.17,
+     "end": 6.25
+    },
+    {
+     "word": "me",
+     "start": 6.25,
+     "end": 6.35
+    },
+    {
+     "word": "sentindo",
+     "start": 6.35,
+     "end": 6.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.75,
+   "end": 7.97,
+   "text": "como se eu",
+   "words": [
+    {
+     "word": "como",
+     "start": 6.75,
+     "end": 6.99
+    },
+    {
+     "word": "se",
+     "start": 6.99,
+     "end": 7.23
+    },
+    {
+     "word": "eu",
+     "start": 7.23,
+     "end": 7.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.01,
+   "end": 8.89,
+   "text": "tivesse",
+   "words": [
+    {
+     "word": "tivesse",
+     "start": 8.01,
+     "end": 8.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.93,
+   "end": 9.84,
+   "text": "Como é que eu vou explicar?",
+   "words": [
+    {
+     "word": "Como",
+     "start": 8.93,
+     "end": 9.15
+    },
+    {
+     "word": "é",
+     "start": 9.15,
+     "end": 9.23
+    },
+    {
+     "word": "que",
+     "start": 9.23,
+     "end": 9.28
+    },
+    {
+     "word": "eu",
+     "start": 9.28,
+     "end": 9.33
+    },
+    {
+     "word": "vou",
+     "start": 9.33,
+     "end": 9.38
+    },
+    {
+     "word": "explicar?",
+     "start": 9.38,
+     "end": 9.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.15,
+   "end": 10.75,
+   "text": "Eu tô me sentindo",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 10.15,
+     "end": 10.31
+    },
+    {
+     "word": "tô",
+     "start": 10.31,
+     "end": 10.39
+    },
+    {
+     "word": "me",
+     "start": 10.39,
+     "end": 10.49
+    },
+    {
+     "word": "sentindo",
+     "start": 10.49,
+     "end": 10.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.79,
+   "end": 11.39,
+   "text": "como se eu tivesse",
+   "words": [
+    {
+     "word": "como",
+     "start": 10.79,
+     "end": 10.95
+    },
+    {
+     "word": "se",
+     "start": 10.95,
+     "end": 11.07
+    },
+    {
+     "word": "eu",
+     "start": 11.07,
+     "end": 11.13
+    },
+    {
+     "word": "tivesse",
+     "start": 11.13,
+     "end": 11.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.43,
+   "end": 12.45,
+   "text": "tirado uma nota",
+   "words": [
+    {
+     "word": "tirado",
+     "start": 11.43,
+     "end": 12.21
+    },
+    {
+     "word": "uma",
+     "start": 12.21,
+     "end": 12.31
+    },
+    {
+     "word": "nota",
+     "start": 12.31,
+     "end": 12.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.49,
+   "end": 13.47,
+   "text": "vermelha e tô escondendo meus",
+   "words": [
+    {
+     "word": "vermelha",
+     "start": 12.49,
+     "end": 12.85
+    },
+    {
+     "word": "e",
+     "start": 12.85,
+     "end": 12.93
+    },
+    {
+     "word": "tô",
+     "start": 12.93,
+     "end": 12.99
+    },
+    {
+     "word": "escondendo",
+     "start": 12.99,
+     "end": 13.31
+    },
+    {
+     "word": "meus",
+     "start": 13.31,
+     "end": 13.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.51,
+   "end": 14.55,
+   "text": "pais, velho Com 10",
+   "words": [
+    {
+     "word": "pais,",
+     "start": 13.51,
+     "end": 13.79
+    },
+    {
+     "word": "velho",
+     "start": 13.83,
+     "end": 14.05
+    },
+    {
+     "word": "Com",
+     "start": 14.05,
+     "end": 14.25
+    },
+    {
+     "word": "10",
+     "start": 14.25,
+     "end": 14.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.59,
+   "end": 15.13,
+   "text": "anos de idade Colando na",
+   "words": [
+    {
+     "word": "anos",
+     "start": 14.59,
+     "end": 14.75
+    },
+    {
+     "word": "de",
+     "start": 14.75,
+     "end": 14.93
+    },
+    {
+     "word": "idade",
+     "start": 14.93,
+     "end": 15.03
+    },
+    {
+     "word": "Colando",
+     "start": 15.03,
+     "end": 15.08
+    },
+    {
+     "word": "na",
+     "start": 15.08,
+     "end": 15.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.17,
+   "end": 15.85,
+   "text": "prova, né, velho?",
+   "words": [
+    {
+     "word": "prova,",
+     "start": 15.17,
+     "end": 15.43
+    },
+    {
+     "word": "né,",
+     "start": 15.51,
+     "end": 15.57
+    },
+    {
+     "word": "velho?",
+     "start": 15.61,
+     "end": 15.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.89,
+   "end": 16.81,
+   "text": "Não, colando na prova é mec",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 15.89,
+     "end": 15.97
+    },
+    {
+     "word": "colando",
+     "start": 16.03,
+     "end": 16.27
+    },
+    {
+     "word": "na",
+     "start": 16.27,
+     "end": 16.35
+    },
+    {
+     "word": "prova",
+     "start": 16.35,
+     "end": 16.53
+    },
+    {
+     "word": "é",
+     "start": 16.53,
+     "end": 16.63
+    },
+    {
+     "word": "mec",
+     "start": 16.63,
+     "end": 16.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.85,
+   "end": 17.95,
+   "text": "Não fico com nada",
+   "words": [
+    {
+     "word": "Não",
+     "start": 16.85,
+     "end": 17.29
+    },
+    {
+     "word": "fico",
+     "start": 17.29,
+     "end": 17.55
+    },
+    {
+     "word": "com",
+     "start": 17.55,
+     "end": 17.79
+    },
+    {
+     "word": "nada",
+     "start": 17.79,
+     "end": 17.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.99,
+   "end": 19.91,
+   "text": "de me sentindo mal",
+   "words": [
+    {
+     "word": "de",
+     "start": 17.99,
+     "end": 18.17
+    },
+    {
+     "word": "me",
+     "start": 18.17,
+     "end": 19.29
+    },
+    {
+     "word": "sentindo",
+     "start": 19.47,
+     "end": 19.79
+    },
+    {
+     "word": "mal",
+     "start": 19.79,
+     "end": 19.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.95,
+   "end": 20.63,
+   "text": "Mas eu tô me",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 19.95,
+     "end": 20.41
+    },
+    {
+     "word": "eu",
+     "start": 20.41,
+     "end": 20.51
+    },
+    {
+     "word": "tô",
+     "start": 20.51,
+     "end": 20.57
+    },
+    {
+     "word": "me",
+     "start": 20.57,
+     "end": 20.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.67,
+   "end": 21.53,
+   "text": "sentindo aqui agora",
+   "words": [
+    {
+     "word": "sentindo",
+     "start": 20.67,
+     "end": 21.01
+    },
+    {
+     "word": "aqui",
+     "start": 21.01,
+     "end": 21.25
+    },
+    {
+     "word": "agora",
+     "start": 21.25,
+     "end": 21.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.57,
+   "end": 22.19,
+   "text": "como se eu tivesse",
+   "words": [
+    {
+     "word": "como",
+     "start": 21.57,
+     "end": 21.87
+    },
+    {
+     "word": "se",
+     "start": 21.87,
+     "end": 21.99
+    },
+    {
+     "word": "eu",
+     "start": 21.99,
+     "end": 22.04
+    },
+    {
+     "word": "tivesse",
+     "start": 22.04,
+     "end": 22.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.23,
+   "end": 23.09,
+   "text": "feito algo mais",
+   "words": [
+    {
+     "word": "feito",
+     "start": 22.23,
+     "end": 22.49
+    },
+    {
+     "word": "algo",
+     "start": 22.49,
+     "end": 22.69
+    },
+    {
+     "word": "mais",
+     "start": 22.69,
+     "end": 23.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.13,
+   "end": 23.79,
+   "text": "absurdo do mundo",
+   "words": [
+    {
+     "word": "absurdo",
+     "start": 23.13,
+     "end": 23.53
+    },
+    {
+     "word": "do",
+     "start": 23.53,
+     "end": 23.63
+    },
+    {
+     "word": "mundo",
+     "start": 23.63,
+     "end": 23.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.83,
+   "end": 24.63,
+   "text": "E eu tô dando",
+   "words": [
+    {
+     "word": "E",
+     "start": 23.83,
+     "end": 24.35
+    },
+    {
+     "word": "eu",
+     "start": 24.35,
+     "end": 24.43
+    },
+    {
+     "word": "tô",
+     "start": 24.43,
+     "end": 24.51
+    },
+    {
+     "word": "dando",
+     "start": 24.51,
+     "end": 24.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.67,
+   "end": 25.25,
+   "text": "graças a Deus",
+   "words": [
+    {
+     "word": "graças",
+     "start": 24.67,
+     "end": 25.03
+    },
+    {
+     "word": "a",
+     "start": 25.03,
+     "end": 25.17
+    },
+    {
+     "word": "Deus",
+     "start": 25.17,
+     "end": 25.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.29,
+   "end": 26.47,
+   "text": "que eu botei o desfoque de rosto",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.29,
+     "end": 25.45
+    },
+    {
+     "word": "eu",
+     "start": 25.45,
+     "end": 25.5
+    },
+    {
+     "word": "botei",
+     "start": 25.5,
+     "end": 25.71
+    },
+    {
+     "word": "o",
+     "start": 25.71,
+     "end": 25.79
+    },
+    {
+     "word": "desfoque",
+     "start": 25.79,
+     "end": 26.13
+    },
+    {
+     "word": "de",
+     "start": 26.13,
+     "end": 26.23
+    },
+    {
+     "word": "rosto",
+     "start": 26.23,
+     "end": 26.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.51,
+   "end": 27.16,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 26.51,
+     "end": 27.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.92,
+   "end": 29.24,
+   "text": "Porque, me moral",
+   "words": [
+    {
+     "word": "Porque,",
+     "start": 27.92,
+     "end": 28.32
+    },
+    {
+     "word": "me",
+     "start": 28.74,
+     "end": 28.84
+    },
+    {
+     "word": "moral",
+     "start": 28.84,
+     "end": 29.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.28,
+   "end": 30.2,
+   "text": "velho provar alguma merda",
+   "words": [
+    {
+     "word": "velho",
+     "start": 29.28,
+     "end": 29.34
+    },
+    {
+     "word": "provar",
+     "start": 29.34,
+     "end": 29.64
+    },
+    {
+     "word": "alguma",
+     "start": 29.64,
+     "end": 29.82
+    },
+    {
+     "word": "merda",
+     "start": 29.82,
+     "end": 30.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.24,
+   "end": 31.01,
+   "text": "tá... Porque assim",
+   "words": [
+    {
+     "word": "tá...",
+     "start": 30.24,
+     "end": 30.48
+    },
+    {
+     "word": "Porque",
+     "start": 30.48,
+     "end": 30.58
+    },
+    {
+     "word": "assim",
+     "start": 30.58,
+     "end": 31.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.86,
+   "end": 32.48,
+   "text": "cara, se a gente",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 31.86,
+     "end": 32.02
+    },
+    {
+     "word": "se",
+     "start": 32.24,
+     "end": 32.32
+    },
+    {
+     "word": "a",
+     "start": 32.32,
+     "end": 32.4
+    },
+    {
+     "word": "gente",
+     "start": 32.4,
+     "end": 32.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.52,
+   "end": 33.72,
+   "text": "for analisar, zero",
+   "words": [
+    {
+     "word": "for",
+     "start": 32.52,
+     "end": 32.68
+    },
+    {
+     "word": "analisar,",
+     "start": 32.68,
+     "end": 33.22
+    },
+    {
+     "word": "zero",
+     "start": 33.34,
+     "end": 33.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.76,
+   "end": 35.83,
+   "text": "risco de qualquer",
+   "words": [
+    {
+     "word": "risco",
+     "start": 33.76,
+     "end": 34.28
+    },
+    {
+     "word": "de",
+     "start": 34.49,
+     "end": 35.11
+    },
+    {
+     "word": "qualquer",
+     "start": 35.11,
+     "end": 35.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.87,
+   "end": 36.79,
+   "text": "coisa, Não tem nada",
+   "words": [
+    {
+     "word": "coisa,",
+     "start": 35.87,
+     "end": 36.19
+    },
+    {
+     "word": "Não",
+     "start": 36.35,
+     "end": 36.4
+    },
+    {
+     "word": "tem",
+     "start": 36.4,
+     "end": 36.49
+    },
+    {
+     "word": "nada",
+     "start": 36.49,
+     "end": 36.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.83,
+   "end": 37.99,
+   "text": "viagem. Não tem nada, mãe",
+   "words": [
+    {
+     "word": "viagem.",
+     "start": 36.83,
+     "end": 36.99
+    },
+    {
+     "word": "Não",
+     "start": 37.11,
+     "end": 37.21
+    },
+    {
+     "word": "tem",
+     "start": 37.21,
+     "end": 37.37
+    },
+    {
+     "word": "nada,",
+     "start": 37.37,
+     "end": 37.67
+    },
+    {
+     "word": "mãe",
+     "start": 37.75,
+     "end": 37.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.03,
+   "end": 38.63,
+   "text": "Tipo assim",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 38.03,
+     "end": 38.17
+    },
+    {
+     "word": "assim",
+     "start": 38.17,
+     "end": 38.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.18,
+   "end": 40.1,
+   "text": "não tem, se tivesse",
+   "words": [
+    {
+     "word": "não",
+     "start": 39.18,
+     "end": 39.26
+    },
+    {
+     "word": "tem,",
+     "start": 39.26,
+     "end": 39.48
+    },
+    {
+     "word": "se",
+     "start": 39.62,
+     "end": 39.88
+    },
+    {
+     "word": "tivesse",
+     "start": 39.88,
+     "end": 40.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.14,
+   "end": 41.44,
+   "text": "muita criança",
+   "words": [
+    {
+     "word": "muita",
+     "start": 40.14,
+     "end": 40.42
+    },
+    {
+     "word": "criança",
+     "start": 40.42,
+     "end": 41.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.48,
+   "end": 42.68,
+   "text": "É a coisa mano",
+   "words": [
+    {
+     "word": "É",
+     "start": 41.48,
+     "end": 42.1
+    },
+    {
+     "word": "a",
+     "start": 42.1,
+     "end": 42.18
+    },
+    {
+     "word": "coisa",
+     "start": 42.18,
+     "end": 42.34
+    },
+    {
+     "word": "mano",
+     "start": 42.5,
+     "end": 42.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.72,
+   "end": 43.28,
+   "text": "tem nada",
+   "words": [
+    {
+     "word": "tem",
+     "start": 42.72,
+     "end": 42.82
+    },
+    {
+     "word": "nada",
+     "start": 42.82,
+     "end": 43.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.32,
+   "end": 44.06,
+   "text": "É a coisa mais",
+   "words": [
+    {
+     "word": "É",
+     "start": 43.32,
+     "end": 43.48
+    },
+    {
+     "word": "a",
+     "start": 43.48,
+     "end": 43.56
+    },
+    {
+     "word": "coisa",
+     "start": 43.56,
+     "end": 43.76
+    },
+    {
+     "word": "mais",
+     "start": 43.76,
+     "end": 44.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.1,
+   "end": 45.15,
+   "text": "tranquila do mundo",
+   "words": [
+    {
+     "word": "tranquila",
+     "start": 44.1,
+     "end": 44.64
+    },
+    {
+     "word": "do",
+     "start": 44.64,
+     "end": 44.8
+    },
+    {
+     "word": "mundo",
+     "start": 44.8,
+     "end": 45.15
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
