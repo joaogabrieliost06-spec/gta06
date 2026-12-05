@@ -1,0 +1,1554 @@
+{
+ "segments": [
+  {
+   "start": 0.1,
+   "end": 0.62,
+   "text": "rolê da hora",
+   "words": [
+    {
+     "word": "rolê",
+     "start": 0.1,
+     "end": 0.28
+    },
+    {
+     "word": "da",
+     "start": 0.28,
+     "end": 0.44
+    },
+    {
+     "word": "hora",
+     "start": 0.44,
+     "end": 0.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.66,
+   "end": 1.56,
+   "text": "pra caramba, tipo",
+   "words": [
+    {
+     "word": "pra",
+     "start": 0.66,
+     "end": 0.84
+    },
+    {
+     "word": "caramba,",
+     "start": 0.84,
+     "end": 1.3
+    },
+    {
+     "word": "tipo",
+     "start": 1.44,
+     "end": 1.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.6,
+   "end": 2.2,
+   "text": "assim",
+   "words": [
+    {
+     "word": "assim",
+     "start": 1.6,
+     "end": 2.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.34,
+   "end": 3.61,
+   "text": "essa, sabe",
+   "words": [
+    {
+     "word": "essa,",
+     "start": 2.34,
+     "end": 2.84
+    },
+    {
+     "word": "sabe",
+     "start": 3.08,
+     "end": 3.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.11,
+   "end": 5.23,
+   "text": "quando você, não sei se já foi",
+   "words": [
+    {
+     "word": "quando",
+     "start": 4.11,
+     "end": 4.47
+    },
+    {
+     "word": "você,",
+     "start": 4.47,
+     "end": 4.61
+    },
+    {
+     "word": "não",
+     "start": 4.71,
+     "end": 4.91
+    },
+    {
+     "word": "sei",
+     "start": 4.91,
+     "end": 4.99
+    },
+    {
+     "word": "se",
+     "start": 4.99,
+     "end": 5.07
+    },
+    {
+     "word": "já",
+     "start": 5.07,
+     "end": 5.15
+    },
+    {
+     "word": "foi",
+     "start": 5.15,
+     "end": 5.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.27,
+   "end": 6.09,
+   "text": "no cassino, mas você",
+   "words": [
+    {
+     "word": "no",
+     "start": 5.27,
+     "end": 5.37
+    },
+    {
+     "word": "cassino,",
+     "start": 5.37,
+     "end": 5.79
+    },
+    {
+     "word": "mas",
+     "start": 5.87,
+     "end": 6.01
+    },
+    {
+     "word": "você",
+     "start": 6.01,
+     "end": 6.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.13,
+   "end": 7.04,
+   "text": "entra no cassino",
+   "words": [
+    {
+     "word": "entra",
+     "start": 6.13,
+     "end": 6.23
+    },
+    {
+     "word": "no",
+     "start": 6.23,
+     "end": 6.35
+    },
+    {
+     "word": "cassino",
+     "start": 6.35,
+     "end": 7.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.45,
+   "end": 7.99,
+   "text": "a hora parece",
+   "words": [
+    {
+     "word": "a",
+     "start": 7.45,
+     "end": 7.61
+    },
+    {
+     "word": "hora",
+     "start": 7.61,
+     "end": 7.77
+    },
+    {
+     "word": "parece",
+     "start": 7.77,
+     "end": 7.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.03,
+   "end": 8.69,
+   "text": "que passa muito",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.03,
+     "end": 8.19
+    },
+    {
+     "word": "passa",
+     "start": 8.19,
+     "end": 8.47
+    },
+    {
+     "word": "muito",
+     "start": 8.47,
+     "end": 8.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.73,
+   "end": 9.45,
+   "text": "rápido e você",
+   "words": [
+    {
+     "word": "rápido",
+     "start": 8.73,
+     "end": 9.07
+    },
+    {
+     "word": "e",
+     "start": 9.07,
+     "end": 9.29
+    },
+    {
+     "word": "você",
+     "start": 9.29,
+     "end": 9.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.49,
+   "end": 10.85,
+   "text": "nem vê, parece isso",
+   "words": [
+    {
+     "word": "nem",
+     "start": 9.49,
+     "end": 9.65
+    },
+    {
+     "word": "vê,",
+     "start": 9.65,
+     "end": 9.81
+    },
+    {
+     "word": "parece",
+     "start": 10.21,
+     "end": 10.51
+    },
+    {
+     "word": "isso",
+     "start": 10.51,
+     "end": 10.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.89,
+   "end": 12.07,
+   "text": "porque é muita coisa",
+   "words": [
+    {
+     "word": "porque",
+     "start": 10.89,
+     "end": 11.45
+    },
+    {
+     "word": "é",
+     "start": 11.45,
+     "end": 11.71
+    },
+    {
+     "word": "muita",
+     "start": 11.71,
+     "end": 11.87
+    },
+    {
+     "word": "coisa",
+     "start": 11.87,
+     "end": 12.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.11,
+   "end": 12.71,
+   "text": "da hora, que",
+   "words": [
+    {
+     "word": "da",
+     "start": 12.11,
+     "end": 12.29
+    },
+    {
+     "word": "hora,",
+     "start": 12.29,
+     "end": 12.53
+    },
+    {
+     "word": "que",
+     "start": 12.59,
+     "end": 12.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.75,
+   "end": 13.96,
+   "text": "a hora passa voando",
+   "words": [
+    {
+     "word": "a",
+     "start": 12.75,
+     "end": 12.85
+    },
+    {
+     "word": "hora",
+     "start": 12.85,
+     "end": 12.97
+    },
+    {
+     "word": "passa",
+     "start": 12.97,
+     "end": 13.23
+    },
+    {
+     "word": "voando",
+     "start": 13.23,
+     "end": 13.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.49,
+   "end": 16.52,
+   "text": "joga tigrinho, pai?",
+   "words": [
+    {
+     "word": "joga",
+     "start": 15.49,
+     "end": 15.71
+    },
+    {
+     "word": "tigrinho,",
+     "start": 15.71,
+     "end": 16.03
+    },
+    {
+     "word": "pai?",
+     "start": 16.13,
+     "end": 16.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.87,
+   "end": 17.66,
+   "text": "Não, sei o que",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 16.87,
+     "end": 17.03
+    },
+    {
+     "word": "sei",
+     "start": 17.11,
+     "end": 17.21
+    },
+    {
+     "word": "o",
+     "start": 17.21,
+     "end": 17.27
+    },
+    {
+     "word": "que",
+     "start": 17.27,
+     "end": 17.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.94,
+   "end": 19.72,
+   "text": "só pokémon, é",
+   "words": [
+    {
+     "word": "só",
+     "start": 17.94,
+     "end": 18.52
+    },
+    {
+     "word": "pokémon,",
+     "start": 18.67,
+     "end": 19.13
+    },
+    {
+     "word": "é",
+     "start": 19.21,
+     "end": 19.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.55,
+   "end": 22.15,
+   "text": "sabe?",
+   "words": [
+    {
+     "word": "sabe?",
+     "start": 21.55,
+     "end": 22.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.58,
+   "end": 24.5,
+   "text": "Moleque, caralho",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 23.58,
+     "end": 23.98
+    },
+    {
+     "word": "caralho",
+     "start": 23.98,
+     "end": 24.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.54,
+   "end": 25.08,
+   "text": "Vian",
+   "words": [
+    {
+     "word": "Vian",
+     "start": 24.54,
+     "end": 25.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.12,
+   "end": 26.0,
+   "text": "museu, deixa eu ver",
+   "words": [
+    {
+     "word": "museu,",
+     "start": 25.12,
+     "end": 25.36
+    },
+    {
+     "word": "deixa",
+     "start": 25.54,
+     "end": 25.66
+    },
+    {
+     "word": "eu",
+     "start": 25.66,
+     "end": 25.78
+    },
+    {
+     "word": "ver",
+     "start": 25.78,
+     "end": 26.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.04,
+   "end": 27.22,
+   "text": "sensorial, Team",
+   "words": [
+    {
+     "word": "sensorial,",
+     "start": 26.04,
+     "end": 26.68
+    },
+    {
+     "word": "Team",
+     "start": 26.8,
+     "end": 27.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.26,
+   "end": 28.68,
+   "text": "Labs, team de time",
+   "words": [
+    {
+     "word": "Labs,",
+     "start": 27.26,
+     "end": 27.84
+    },
+    {
+     "word": "team",
+     "start": 28.1,
+     "end": 28.3
+    },
+    {
+     "word": "de",
+     "start": 28.3,
+     "end": 28.44
+    },
+    {
+     "word": "time",
+     "start": 28.44,
+     "end": 28.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.72,
+   "end": 29.46,
+   "text": "e lab, team",
+   "words": [
+    {
+     "word": "e",
+     "start": 28.72,
+     "end": 29.1
+    },
+    {
+     "word": "lab,",
+     "start": 29.1,
+     "end": 29.3
+    },
+    {
+     "word": "team",
+     "start": 29.36,
+     "end": 29.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.5,
+   "end": 30.02,
+   "text": "de time ou",
+   "words": [
+    {
+     "word": "de",
+     "start": 29.5,
+     "end": 29.68
+    },
+    {
+     "word": "time",
+     "start": 29.68,
+     "end": 29.9
+    },
+    {
+     "word": "ou",
+     "start": 29.9,
+     "end": 30.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.06,
+   "end": 31.48,
+   "text": "de adolescente?",
+   "words": [
+    {
+     "word": "de",
+     "start": 30.06,
+     "end": 30.44
+    },
+    {
+     "word": "adolescente?",
+     "start": 30.44,
+     "end": 31.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.52,
+   "end": 32.89,
+   "text": "team de time",
+   "words": [
+    {
+     "word": "team",
+     "start": 31.52,
+     "end": 31.64
+    },
+    {
+     "word": "de",
+     "start": 31.64,
+     "end": 32.38
+    },
+    {
+     "word": "time",
+     "start": 32.38,
+     "end": 32.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.38,
+   "end": 34.52,
+   "text": "team labs, team",
+   "words": [
+    {
+     "word": "team",
+     "start": 33.38,
+     "end": 33.56
+    },
+    {
+     "word": "labs,",
+     "start": 33.56,
+     "end": 34.08
+    },
+    {
+     "word": "team",
+     "start": 34.38,
+     "end": 34.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.56,
+   "end": 35.27,
+   "text": "labs",
+   "words": [
+    {
+     "word": "labs",
+     "start": 34.56,
+     "end": 35.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.17,
+   "end": 36.77,
+   "text": "planet",
+   "words": [
+    {
+     "word": "planet",
+     "start": 36.17,
+     "end": 36.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.34,
+   "end": 38.04,
+   "text": "Planets, Tóquio",
+   "words": [
+    {
+     "word": "Planets,",
+     "start": 37.34,
+     "end": 37.62
+    },
+    {
+     "word": "Tóquio",
+     "start": 37.68,
+     "end": 38.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.08,
+   "end": 38.69,
+   "text": "Tickets",
+   "words": [
+    {
+     "word": "Tickets",
+     "start": 38.08,
+     "end": 38.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.74,
+   "end": 42.66,
+   "text": "Moleque, o bagulho é papo",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 41.74,
+     "end": 42.02
+    },
+    {
+     "word": "o",
+     "start": 42.14,
+     "end": 42.19
+    },
+    {
+     "word": "bagulho",
+     "start": 42.19,
+     "end": 42.4
+    },
+    {
+     "word": "é",
+     "start": 42.4,
+     "end": 42.46
+    },
+    {
+     "word": "papo",
+     "start": 42.46,
+     "end": 42.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.7,
+   "end": 43.95,
+   "text": "de psicodélico, tá?",
+   "words": [
+    {
+     "word": "de",
+     "start": 42.7,
+     "end": 42.8
+    },
+    {
+     "word": "psicodélico,",
+     "start": 42.8,
+     "end": 43.6
+    },
+    {
+     "word": "tá?",
+     "start": 43.64,
+     "end": 43.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.54,
+   "end": 45.06,
+   "text": "Moleque, papo",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 44.54,
+     "end": 44.82
+    },
+    {
+     "word": "papo",
+     "start": 44.82,
+     "end": 45.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.1,
+   "end": 45.84,
+   "text": "de epilepsia aqui",
+   "words": [
+    {
+     "word": "de",
+     "start": 45.1,
+     "end": 45.22
+    },
+    {
+     "word": "epilepsia",
+     "start": 45.22,
+     "end": 45.74
+    },
+    {
+     "word": "aqui",
+     "start": 45.74,
+     "end": 45.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.88,
+   "end": 46.81,
+   "text": "mata, viado",
+   "words": [
+    {
+     "word": "mata,",
+     "start": 45.88,
+     "end": 46.2
+    },
+    {
+     "word": "viado",
+     "start": 46.34,
+     "end": 46.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.96,
+   "end": 47.88,
+   "text": "Mata. Tem que deixar",
+   "words": [
+    {
+     "word": "Mata.",
+     "start": 46.96,
+     "end": 47.24
+    },
+    {
+     "word": "Tem",
+     "start": 47.44,
+     "end": 47.6
+    },
+    {
+     "word": "que",
+     "start": 47.6,
+     "end": 47.7
+    },
+    {
+     "word": "deixar",
+     "start": 47.7,
+     "end": 47.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.92,
+   "end": 48.91,
+   "text": "o aviso na live",
+   "words": [
+    {
+     "word": "o",
+     "start": 47.92,
+     "end": 48.02
+    },
+    {
+     "word": "aviso",
+     "start": 48.02,
+     "end": 48.28
+    },
+    {
+     "word": "na",
+     "start": 48.28,
+     "end": 48.38
+    },
+    {
+     "word": "live",
+     "start": 48.38,
+     "end": 48.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.11,
+   "end": 49.77,
+   "text": "Não, não vou deixar",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 49.11,
+     "end": 49.39
+    },
+    {
+     "word": "não",
+     "start": 49.45,
+     "end": 49.51
+    },
+    {
+     "word": "vou",
+     "start": 49.51,
+     "end": 49.61
+    },
+    {
+     "word": "deixar",
+     "start": 49.61,
+     "end": 49.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.81,
+   "end": 50.53,
+   "text": "o aviso nenhum, não",
+   "words": [
+    {
+     "word": "o",
+     "start": 49.81,
+     "end": 50.01
+    },
+    {
+     "word": "aviso",
+     "start": 50.01,
+     "end": 50.07
+    },
+    {
+     "word": "nenhum,",
+     "start": 50.07,
+     "end": 50.31
+    },
+    {
+     "word": "não",
+     "start": 50.39,
+     "end": 50.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.57,
+   "end": 51.33,
+   "text": "viado. Se você tiver",
+   "words": [
+    {
+     "word": "viado.",
+     "start": 50.57,
+     "end": 50.73
+    },
+    {
+     "word": "Se",
+     "start": 50.83,
+     "end": 50.93
+    },
+    {
+     "word": "você",
+     "start": 50.93,
+     "end": 51.13
+    },
+    {
+     "word": "tiver",
+     "start": 51.13,
+     "end": 51.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.37,
+   "end": 52.13,
+   "text": "epilepsia",
+   "words": [
+    {
+     "word": "epilepsia",
+     "start": 51.37,
+     "end": 52.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.17,
+   "end": 53.35,
+   "text": "Não, eu vou avisar antes",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 52.17,
+     "end": 52.31
+    },
+    {
+     "word": "eu",
+     "start": 52.39,
+     "end": 52.53
+    },
+    {
+     "word": "vou",
+     "start": 52.53,
+     "end": 52.61
+    },
+    {
+     "word": "avisar",
+     "start": 52.61,
+     "end": 52.99
+    },
+    {
+     "word": "antes",
+     "start": 52.99,
+     "end": 53.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.39,
+   "end": 54.06,
+   "text": "né? Mas, pô, não vou",
+   "words": [
+    {
+     "word": "né?",
+     "start": 53.39,
+     "end": 53.47
+    },
+    {
+     "word": "Mas,",
+     "start": 53.55,
+     "end": 53.71
+    },
+    {
+     "word": "pô,",
+     "start": 53.83,
+     "end": 53.89
+    },
+    {
+     "word": "não",
+     "start": 53.91,
+     "end": 54.01
+    },
+    {
+     "word": "vou",
+     "start": 54.01,
+     "end": 54.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.07,
+   "end": 55.16,
+   "text": "deixar o aviso, não",
+   "words": [
+    {
+     "word": "deixar",
+     "start": 54.07,
+     "end": 54.27
+    },
+    {
+     "word": "o",
+     "start": 54.27,
+     "end": 54.35
+    },
+    {
+     "word": "aviso,",
+     "start": 54.35,
+     "end": 54.71
+    },
+    {
+     "word": "não",
+     "start": 54.77,
+     "end": 55.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.24,
+   "end": 56.74,
+   "text": "Moleque, mas é",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 56.24,
+     "end": 56.52
+    },
+    {
+     "word": "mas",
+     "start": 56.58,
+     "end": 56.68
+    },
+    {
+     "word": "é",
+     "start": 56.68,
+     "end": 56.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.78,
+   "end": 57.24,
+   "text": "o maior bagulho",
+   "words": [
+    {
+     "word": "o",
+     "start": 56.78,
+     "end": 56.84
+    },
+    {
+     "word": "maior",
+     "start": 56.84,
+     "end": 56.96
+    },
+    {
+     "word": "bagulho",
+     "start": 56.96,
+     "end": 57.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.28,
+   "end": 58.38,
+   "text": "psicodélico mesmo",
+   "words": [
+    {
+     "word": "psicodélico",
+     "start": 57.28,
+     "end": 58.04
+    },
+    {
+     "word": "mesmo",
+     "start": 58.04,
+     "end": 58.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.42,
+   "end": 59.02,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 58.42,
+     "end": 59.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.3,
+   "end": 59.84,
+   "text": "Tipo assim, é maior",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 59.3,
+     "end": 59.52
+    },
+    {
+     "word": "assim,",
+     "start": 59.52,
+     "end": 59.66
+    },
+    {
+     "word": "é",
+     "start": 59.72,
+     "end": 59.78
+    },
+    {
+     "word": "maior",
+     "start": 59.78,
+     "end": 59.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.88,
+   "end": 61.32,
+   "text": "bagulho meio",
+   "words": [
+    {
+     "word": "bagulho",
+     "start": 59.88,
+     "end": 60.3
+    },
+    {
+     "word": "meio",
+     "start": 60.3,
+     "end": 61.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.36,
+   "end": 62.64,
+   "text": "Como é que eu vou explicar",
+   "words": [
+    {
+     "word": "Como",
+     "start": 61.36,
+     "end": 61.58
+    },
+    {
+     "word": "é",
+     "start": 61.58,
+     "end": 61.64
+    },
+    {
+     "word": "que",
+     "start": 61.64,
+     "end": 61.7
+    },
+    {
+     "word": "eu",
+     "start": 61.7,
+     "end": 61.78
+    },
+    {
+     "word": "vou",
+     "start": 61.78,
+     "end": 61.96
+    },
+    {
+     "word": "explicar",
+     "start": 61.96,
+     "end": 62.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.68,
+   "end": 63.18,
+   "text": "mas meio",
+   "words": [
+    {
+     "word": "mas",
+     "start": 62.68,
+     "end": 62.72
+    },
+    {
+     "word": "meio",
+     "start": 62.72,
+     "end": 63.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.22,
+   "end": 64.39,
+   "text": "Não sei explicar, galera",
+   "words": [
+    {
+     "word": "Não",
+     "start": 63.22,
+     "end": 63.44
+    },
+    {
+     "word": "sei",
+     "start": 63.44,
+     "end": 63.58
+    },
+    {
+     "word": "explicar,",
+     "start": 63.58,
+     "end": 63.9
+    },
+    {
+     "word": "galera",
+     "start": 64.02,
+     "end": 64.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.5,
+   "end": 65.02,
+   "text": "Tipo, é um bagulho",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 64.5,
+     "end": 64.68
+    },
+    {
+     "word": "é",
+     "start": 64.7,
+     "end": 64.8
+    },
+    {
+     "word": "um",
+     "start": 64.8,
+     "end": 64.85
+    },
+    {
+     "word": "bagulho",
+     "start": 64.85,
+     "end": 65.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.06,
+   "end": 66.44,
+   "text": "maior cheio de... Eu tenho medo",
+   "words": [
+    {
+     "word": "maior",
+     "start": 65.06,
+     "end": 65.5
+    },
+    {
+     "word": "cheio",
+     "start": 65.5,
+     "end": 65.76
+    },
+    {
+     "word": "de...",
+     "start": 65.76,
+     "end": 66.08
+    },
+    {
+     "word": "Eu",
+     "start": 66.08,
+     "end": 66.22
+    },
+    {
+     "word": "tenho",
+     "start": 66.22,
+     "end": 66.28
+    },
+    {
+     "word": "medo",
+     "start": 66.28,
+     "end": 66.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.48,
+   "end": 67.5,
+   "text": "de se deixar",
+   "words": [
+    {
+     "word": "de",
+     "start": 66.48,
+     "end": 66.58
+    },
+    {
+     "word": "se",
+     "start": 66.58,
+     "end": 66.63
+    },
+    {
+     "word": "deixar",
+     "start": 66.63,
+     "end": 67.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.54,
+   "end": 68.55,
+   "text": "com dor de cabeça",
+   "words": [
+    {
+     "word": "com",
+     "start": 67.54,
+     "end": 67.7
+    },
+    {
+     "word": "dor",
+     "start": 67.7,
+     "end": 67.8
+    },
+    {
+     "word": "de",
+     "start": 67.8,
+     "end": 67.92
+    },
+    {
+     "word": "cabeça",
+     "start": 67.92,
+     "end": 68.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.34,
+   "end": 70.5,
+   "text": "Porque eu não tô vendo nada. Eu acho que era",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 69.34,
+     "end": 69.62
+    },
+    {
+     "word": "eu",
+     "start": 69.62,
+     "end": 69.68
+    },
+    {
+     "word": "não",
+     "start": 69.68,
+     "end": 69.76
+    },
+    {
+     "word": "tô",
+     "start": 69.76,
+     "end": 69.82
+    },
+    {
+     "word": "vendo",
+     "start": 69.82,
+     "end": 70.0
+    },
+    {
+     "word": "nada.",
+     "start": 70.0,
+     "end": 70.16
+    },
+    {
+     "word": "Eu",
+     "start": 70.16,
+     "end": 70.26
+    },
+    {
+     "word": "acho",
+     "start": 70.26,
+     "end": 70.34
+    },
+    {
+     "word": "que",
+     "start": 70.34,
+     "end": 70.4
+    },
+    {
+     "word": "era",
+     "start": 70.4,
+     "end": 70.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.54,
+   "end": 71.21,
+   "text": "aberto",
+   "words": [
+    {
+     "word": "aberto",
+     "start": 70.54,
+     "end": 71.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.66,
+   "end": 74.04,
+   "text": "Não é uma parada",
+   "words": [
+    {
+     "word": "Não",
+     "start": 72.66,
+     "end": 72.86
+    },
+    {
+     "word": "é",
+     "start": 72.86,
+     "end": 73.0
+    },
+    {
+     "word": "uma",
+     "start": 73.0,
+     "end": 73.72
+    },
+    {
+     "word": "parada",
+     "start": 73.72,
+     "end": 74.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.08,
+   "end": 75.09,
+   "text": "meio que",
+   "words": [
+    {
+     "word": "meio",
+     "start": 74.08,
+     "end": 74.3
+    },
+    {
+     "word": "que",
+     "start": 74.3,
+     "end": 75.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.84,
+   "end": 77.78,
+   "text": "É muita luz, eu",
+   "words": [
+    {
+     "word": "É",
+     "start": 76.84,
+     "end": 77.12
+    },
+    {
+     "word": "muita",
+     "start": 77.12,
+     "end": 77.36
+    },
+    {
+     "word": "luz,",
+     "start": 77.36,
+     "end": 77.62
+    },
+    {
+     "word": "eu",
+     "start": 77.7,
+     "end": 77.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.82,
+   "end": 78.42,
+   "text": "acho",
+   "words": [
+    {
+     "word": "acho",
+     "start": 77.82,
+     "end": 78.42
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
