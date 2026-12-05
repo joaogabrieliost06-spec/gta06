@@ -1,0 +1,1263 @@
+{
+ "segments": [
+  {
+   "start": 0.27,
+   "end": 0.92,
+   "text": "Meu Deus, tem",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 0.27,
+     "end": 0.61
+    },
+    {
+     "word": "Deus,",
+     "start": 0.61,
+     "end": 0.77
+    },
+    {
+     "word": "tem",
+     "start": 0.87,
+     "end": 0.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.93,
+   "end": 1.65,
+   "text": "uma Pokémon Store",
+   "words": [
+    {
+     "word": "uma",
+     "start": 0.93,
+     "end": 1.05
+    },
+    {
+     "word": "Pokémon",
+     "start": 1.05,
+     "end": 1.35
+    },
+    {
+     "word": "Store",
+     "start": 1.35,
+     "end": 1.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.69,
+   "end": 2.29,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 1.69,
+     "end": 2.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.62,
+   "end": 3.76,
+   "text": "Moleque, tem uma Pokémon Store",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 2.62,
+     "end": 2.94
+    },
+    {
+     "word": "tem",
+     "start": 3.0,
+     "end": 3.06
+    },
+    {
+     "word": "uma",
+     "start": 3.06,
+     "end": 3.16
+    },
+    {
+     "word": "Pokémon",
+     "start": 3.16,
+     "end": 3.48
+    },
+    {
+     "word": "Store",
+     "start": 3.48,
+     "end": 3.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.8,
+   "end": 4.61,
+   "text": "aqui, viado",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 3.8,
+     "end": 4.0
+    },
+    {
+     "word": "viado",
+     "start": 4.14,
+     "end": 4.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.94,
+   "end": 6.68,
+   "text": "Moleque, cadê o",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 5.94,
+     "end": 6.24
+    },
+    {
+     "word": "cadê",
+     "start": 6.32,
+     "end": 6.52
+    },
+    {
+     "word": "o",
+     "start": 6.52,
+     "end": 6.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.72,
+   "end": 8.1,
+   "text": "Moleque, tem uma Pokémon Store ali, vamos ali",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 6.72,
+     "end": 6.96
+    },
+    {
+     "word": "tem",
+     "start": 6.98,
+     "end": 7.06
+    },
+    {
+     "word": "uma",
+     "start": 7.06,
+     "end": 7.16
+    },
+    {
+     "word": "Pokémon",
+     "start": 7.16,
+     "end": 7.38
+    },
+    {
+     "word": "Store",
+     "start": 7.38,
+     "end": 7.66
+    },
+    {
+     "word": "ali,",
+     "start": 7.66,
+     "end": 7.78
+    },
+    {
+     "word": "vamos",
+     "start": 7.84,
+     "end": 7.94
+    },
+    {
+     "word": "ali",
+     "start": 7.94,
+     "end": 8.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.14,
+   "end": 8.74,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 8.14,
+     "end": 8.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.7,
+   "end": 10.34,
+   "text": "o sumô",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.7,
+     "end": 9.86
+    },
+    {
+     "word": "sumô",
+     "start": 9.86,
+     "end": 10.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.38,
+   "end": 11.2,
+   "text": "Vou dar um Pokémon Store",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 10.38,
+     "end": 10.52
+    },
+    {
+     "word": "dar",
+     "start": 10.52,
+     "end": 10.64
+    },
+    {
+     "word": "um",
+     "start": 10.64,
+     "end": 10.72
+    },
+    {
+     "word": "Pokémon",
+     "start": 10.72,
+     "end": 10.9
+    },
+    {
+     "word": "Store",
+     "start": 10.9,
+     "end": 11.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.24,
+   "end": 11.96,
+   "text": "ali, mano, não tem",
+   "words": [
+    {
+     "word": "ali,",
+     "start": 11.24,
+     "end": 11.4
+    },
+    {
+     "word": "mano,",
+     "start": 11.52,
+     "end": 11.58
+    },
+    {
+     "word": "não",
+     "start": 11.72,
+     "end": 11.84
+    },
+    {
+     "word": "tem",
+     "start": 11.84,
+     "end": 11.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.0,
+   "end": 12.99,
+   "text": "jeito, não tem erro",
+   "words": [
+    {
+     "word": "jeito,",
+     "start": 12.0,
+     "end": 12.2
+    },
+    {
+     "word": "não",
+     "start": 12.3,
+     "end": 12.42
+    },
+    {
+     "word": "tem",
+     "start": 12.42,
+     "end": 12.56
+    },
+    {
+     "word": "erro",
+     "start": 12.56,
+     "end": 12.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.43,
+   "end": 14.4,
+   "text": "não tem perigo",
+   "words": [
+    {
+     "word": "não",
+     "start": 13.43,
+     "end": 13.57
+    },
+    {
+     "word": "tem",
+     "start": 13.57,
+     "end": 13.71
+    },
+    {
+     "word": "perigo",
+     "start": 13.71,
+     "end": 14.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.33,
+   "end": 15.93,
+   "text": "moleque",
+   "words": [
+    {
+     "word": "moleque",
+     "start": 15.33,
+     "end": 15.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.08,
+   "end": 18.26,
+   "text": "Sumô fica 25 minutos",
+   "words": [
+    {
+     "word": "Sumô",
+     "start": 17.08,
+     "end": 17.36
+    },
+    {
+     "word": "fica",
+     "start": 17.36,
+     "end": 17.68
+    },
+    {
+     "word": "25",
+     "start": 17.68,
+     "end": 17.96
+    },
+    {
+     "word": "minutos",
+     "start": 17.96,
+     "end": 18.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.3,
+   "end": 19.04,
+   "text": "de carro lá",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.3,
+     "end": 18.44
+    },
+    {
+     "word": "carro",
+     "start": 18.44,
+     "end": 18.66
+    },
+    {
+     "word": "lá",
+     "start": 18.66,
+     "end": 19.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.08,
+   "end": 19.82,
+   "text": "Ah, tá de boa",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 19.08,
+     "end": 19.4
+    },
+    {
+     "word": "tá",
+     "start": 19.42,
+     "end": 19.54
+    },
+    {
+     "word": "de",
+     "start": 19.54,
+     "end": 19.66
+    },
+    {
+     "word": "boa",
+     "start": 19.66,
+     "end": 19.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.86,
+   "end": 20.47,
+   "text": "tá pertinho",
+   "words": [
+    {
+     "word": "tá",
+     "start": 19.86,
+     "end": 19.94
+    },
+    {
+     "word": "pertinho",
+     "start": 19.94,
+     "end": 20.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.79,
+   "end": 21.47,
+   "text": "Tem que reservar",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 20.79,
+     "end": 20.97
+    },
+    {
+     "word": "que",
+     "start": 20.97,
+     "end": 21.07
+    },
+    {
+     "word": "reservar",
+     "start": 21.07,
+     "end": 21.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.51,
+   "end": 22.17,
+   "text": "se reservar vai ter",
+   "words": [
+    {
+     "word": "se",
+     "start": 21.51,
+     "end": 21.63
+    },
+    {
+     "word": "reservar",
+     "start": 21.63,
+     "end": 22.01
+    },
+    {
+     "word": "vai",
+     "start": 22.01,
+     "end": 22.11
+    },
+    {
+     "word": "ter",
+     "start": 22.11,
+     "end": 22.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.21,
+   "end": 22.71,
+   "text": "que ser esse",
+   "words": [
+    {
+     "word": "que",
+     "start": 22.21,
+     "end": 22.29
+    },
+    {
+     "word": "ser",
+     "start": 22.29,
+     "end": 22.39
+    },
+    {
+     "word": "esse",
+     "start": 22.39,
+     "end": 22.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.75,
+   "end": 23.35,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 22.75,
+     "end": 23.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.33,
+   "end": 26.35,
+   "text": "tá de boa, acho que a gente falou",
+   "words": [
+    {
+     "word": "tá",
+     "start": 25.33,
+     "end": 25.41
+    },
+    {
+     "word": "de",
+     "start": 25.41,
+     "end": 25.55
+    },
+    {
+     "word": "boa,",
+     "start": 25.55,
+     "end": 25.73
+    },
+    {
+     "word": "acho",
+     "start": 25.91,
+     "end": 25.96
+    },
+    {
+     "word": "que",
+     "start": 25.96,
+     "end": 26.03
+    },
+    {
+     "word": "a",
+     "start": 26.03,
+     "end": 26.09
+    },
+    {
+     "word": "gente",
+     "start": 26.09,
+     "end": 26.19
+    },
+    {
+     "word": "falou",
+     "start": 26.19,
+     "end": 26.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.39,
+   "end": 27.09,
+   "text": "o que quer fazer",
+   "words": [
+    {
+     "word": "o",
+     "start": 26.39,
+     "end": 26.45
+    },
+    {
+     "word": "que",
+     "start": 26.45,
+     "end": 26.57
+    },
+    {
+     "word": "quer",
+     "start": 26.57,
+     "end": 26.62
+    },
+    {
+     "word": "fazer",
+     "start": 26.62,
+     "end": 27.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.13,
+   "end": 28.02,
+   "text": "Guardinha tá aí",
+   "words": [
+    {
+     "word": "Guardinha",
+     "start": 27.13,
+     "end": 27.45
+    },
+    {
+     "word": "tá",
+     "start": 27.45,
+     "end": 27.63
+    },
+    {
+     "word": "aí",
+     "start": 27.63,
+     "end": 28.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.29,
+   "end": 29.23,
+   "text": "Não pode, pode falar",
+   "words": [
+    {
+     "word": "Não",
+     "start": 28.29,
+     "end": 28.53
+    },
+    {
+     "word": "pode,",
+     "start": 28.53,
+     "end": 28.73
+    },
+    {
+     "word": "pode",
+     "start": 28.79,
+     "end": 29.13
+    },
+    {
+     "word": "falar",
+     "start": 29.13,
+     "end": 29.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.27,
+   "end": 29.73,
+   "text": "na minha cara?",
+   "words": [
+    {
+     "word": "na",
+     "start": 29.27,
+     "end": 29.41
+    },
+    {
+     "word": "minha",
+     "start": 29.41,
+     "end": 29.49
+    },
+    {
+     "word": "cara?",
+     "start": 29.49,
+     "end": 29.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.77,
+   "end": 30.6,
+   "text": "Vou falar na minha cara",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 29.77,
+     "end": 29.95
+    },
+    {
+     "word": "falar",
+     "start": 29.95,
+     "end": 30.03
+    },
+    {
+     "word": "na",
+     "start": 30.03,
+     "end": 30.13
+    },
+    {
+     "word": "minha",
+     "start": 30.13,
+     "end": 30.19
+    },
+    {
+     "word": "cara",
+     "start": 30.19,
+     "end": 30.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.37,
+   "end": 32.22,
+   "text": "Não se pode",
+   "words": [
+    {
+     "word": "Não",
+     "start": 31.37,
+     "end": 31.57
+    },
+    {
+     "word": "se",
+     "start": 31.57,
+     "end": 31.67
+    },
+    {
+     "word": "pode",
+     "start": 31.67,
+     "end": 32.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.08,
+   "end": 41.8,
+   "text": "tranquilão vamos ver",
+   "words": [
+    {
+     "word": "tranquilão",
+     "start": 40.08,
+     "end": 40.52
+    },
+    {
+     "word": "vamos",
+     "start": 40.52,
+     "end": 41.7
+    },
+    {
+     "word": "ver",
+     "start": 41.7,
+     "end": 41.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.84,
+   "end": 42.38,
+   "text": "o que temos aqui",
+   "words": [
+    {
+     "word": "o",
+     "start": 41.84,
+     "end": 41.92
+    },
+    {
+     "word": "que",
+     "start": 41.92,
+     "end": 41.98
+    },
+    {
+     "word": "temos",
+     "start": 41.98,
+     "end": 42.22
+    },
+    {
+     "word": "aqui",
+     "start": 42.22,
+     "end": 42.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.42,
+   "end": 43.41,
+   "text": "casaco da equipe",
+   "words": [
+    {
+     "word": "casaco",
+     "start": 42.42,
+     "end": 42.8
+    },
+    {
+     "word": "da",
+     "start": 42.8,
+     "end": 42.92
+    },
+    {
+     "word": "equipe",
+     "start": 42.92,
+     "end": 43.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.77,
+   "end": 50.41,
+   "text": "caralho mas tem",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 49.77,
+     "end": 50.21
+    },
+    {
+     "word": "mas",
+     "start": 50.21,
+     "end": 50.33
+    },
+    {
+     "word": "tem",
+     "start": 50.33,
+     "end": 50.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.45,
+   "end": 51.41,
+   "text": "umas paradas é tipo",
+   "words": [
+    {
+     "word": "umas",
+     "start": 50.45,
+     "end": 50.53
+    },
+    {
+     "word": "paradas",
+     "start": 50.53,
+     "end": 50.83
+    },
+    {
+     "word": "é",
+     "start": 50.83,
+     "end": 50.97
+    },
+    {
+     "word": "tipo",
+     "start": 50.97,
+     "end": 51.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.45,
+   "end": 52.27,
+   "text": "é literalmente",
+   "words": [
+    {
+     "word": "é",
+     "start": 51.45,
+     "end": 51.63
+    },
+    {
+     "word": "literalmente",
+     "start": 51.63,
+     "end": 52.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.31,
+   "end": 53.46,
+   "text": "é tudo do pokémon",
+   "words": [
+    {
+     "word": "é",
+     "start": 52.31,
+     "end": 52.47
+    },
+    {
+     "word": "tudo",
+     "start": 52.47,
+     "end": 52.63
+    },
+    {
+     "word": "do",
+     "start": 52.63,
+     "end": 52.79
+    },
+    {
+     "word": "pokémon",
+     "start": 52.79,
+     "end": 53.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.91,
+   "end": 54.6,
+   "text": "tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 53.91,
+     "end": 54.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.62,
+   "end": 56.15,
+   "text": "no precinho esse",
+   "words": [
+    {
+     "word": "no",
+     "start": 55.62,
+     "end": 55.78
+    },
+    {
+     "word": "precinho",
+     "start": 55.78,
+     "end": 56.1
+    },
+    {
+     "word": "esse",
+     "start": 56.1,
+     "end": 56.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.18,
+   "end": 56.78,
+   "text": "nintendo switch 2",
+   "words": [
+    {
+     "word": "nintendo",
+     "start": 56.18,
+     "end": 56.4
+    },
+    {
+     "word": "switch",
+     "start": 56.4,
+     "end": 56.66
+    },
+    {
+     "word": "2",
+     "start": 56.66,
+     "end": 56.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.82,
+   "end": 57.42,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 56.82,
+     "end": 57.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.17,
+   "end": 60.25,
+   "text": "eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 58.17,
+     "end": 60.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.29,
+   "end": 61.51,
+   "text": "tenho dois da coleção do zelda",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 60.29,
+     "end": 60.43
+    },
+    {
+     "word": "dois",
+     "start": 60.43,
+     "end": 60.67
+    },
+    {
+     "word": "da",
+     "start": 60.67,
+     "end": 60.81
+    },
+    {
+     "word": "coleção",
+     "start": 60.81,
+     "end": 61.11
+    },
+    {
+     "word": "do",
+     "start": 61.11,
+     "end": 61.25
+    },
+    {
+     "word": "zelda",
+     "start": 61.25,
+     "end": 61.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.55,
+   "end": 62.15,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 61.55,
+     "end": 62.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.37,
+   "end": 64.73,
+   "text": "capa aqui é maneirinha, viado",
+   "words": [
+    {
+     "word": "capa",
+     "start": 63.37,
+     "end": 63.57
+    },
+    {
+     "word": "aqui",
+     "start": 63.57,
+     "end": 63.69
+    },
+    {
+     "word": "é",
+     "start": 63.69,
+     "end": 63.83
+    },
+    {
+     "word": "maneirinha,",
+     "start": 63.83,
+     "end": 64.35
+    },
+    {
+     "word": "viado",
+     "start": 64.49,
+     "end": 64.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.77,
+   "end": 65.69,
+   "text": "Do Pokémon Center",
+   "words": [
+    {
+     "word": "Do",
+     "start": 64.77,
+     "end": 64.89
+    },
+    {
+     "word": "Pokémon",
+     "start": 64.89,
+     "end": 65.11
+    },
+    {
+     "word": "Center",
+     "start": 65.11,
+     "end": 65.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.73,
+   "end": 66.33,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 65.73,
+     "end": 66.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.56,
+   "end": 67.5,
+   "text": "Eu usaria essa capa",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 66.56,
+     "end": 66.72
+    },
+    {
+     "word": "usaria",
+     "start": 66.72,
+     "end": 67.06
+    },
+    {
+     "word": "essa",
+     "start": 67.06,
+     "end": 67.22
+    },
+    {
+     "word": "capa",
+     "start": 67.22,
+     "end": 67.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.54,
+   "end": 68.14,
+   "text": "aqui, mano",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 67.54,
+     "end": 67.66
+    },
+    {
+     "word": "mano",
+     "start": 67.76,
+     "end": 68.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.9,
+   "end": 70.99,
+   "text": "Brasil e Japão, né?",
+   "words": [
+    {
+     "word": "Brasil",
+     "start": 69.9,
+     "end": 70.2
+    },
+    {
+     "word": "e",
+     "start": 70.2,
+     "end": 70.3
+    },
+    {
+     "word": "Japão,",
+     "start": 70.3,
+     "end": 70.64
+    },
+    {
+     "word": "né?",
+     "start": 70.68,
+     "end": 70.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.28,
+   "end": 71.84,
+   "text": "no Japão",
+   "words": [
+    {
+     "word": "no",
+     "start": 71.28,
+     "end": 71.4
+    },
+    {
+     "word": "Japão",
+     "start": 71.4,
+     "end": 71.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.88,
+   "end": 72.48,
+   "text": "Mas é o Japão",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 71.88,
+     "end": 72.12
+    },
+    {
+     "word": "é",
+     "start": 72.12,
+     "end": 72.18
+    },
+    {
+     "word": "o",
+     "start": 72.18,
+     "end": 72.28
+    },
+    {
+     "word": "Japão",
+     "start": 72.28,
+     "end": 72.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.52,
+   "end": 73.12,
+   "text": "é isso?",
+   "words": [
+    {
+     "word": "é",
+     "start": 72.52,
+     "end": 72.54
+    },
+    {
+     "word": "isso?",
+     "start": 72.54,
+     "end": 73.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.06,
+   "end": 75.09,
+   "text": "Nossa, mano",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 74.06,
+     "end": 74.38
+    },
+    {
+     "word": "mano",
+     "start": 74.74,
+     "end": 75.09
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
