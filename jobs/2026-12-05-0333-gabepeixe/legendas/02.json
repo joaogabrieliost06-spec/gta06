@@ -1,0 +1,1581 @@
+{
+ "segments": [
+  {
+   "start": 0.17,
+   "end": 0.99,
+   "text": "Cara, eu acho",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 0.17,
+     "end": 0.47
+    },
+    {
+     "word": "eu",
+     "start": 0.67,
+     "end": 0.77
+    },
+    {
+     "word": "acho",
+     "start": 0.77,
+     "end": 0.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.03,
+   "end": 1.59,
+   "text": "que é assim",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.03,
+     "end": 1.17
+    },
+    {
+     "word": "é",
+     "start": 1.17,
+     "end": 1.31
+    },
+    {
+     "word": "assim",
+     "start": 1.31,
+     "end": 1.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.63,
+   "end": 2.56,
+   "text": "que ela perguntou",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.63,
+     "end": 1.69
+    },
+    {
+     "word": "ela",
+     "start": 1.69,
+     "end": 1.79
+    },
+    {
+     "word": "perguntou",
+     "start": 1.79,
+     "end": 2.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.6,
+   "end": 3.64,
+   "text": "livestream, né",
+   "words": [
+    {
+     "word": "livestream,",
+     "start": 2.6,
+     "end": 3.08
+    },
+    {
+     "word": "né",
+     "start": 3.48,
+     "end": 3.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.68,
+   "end": 4.71,
+   "text": "na verdade",
+   "words": [
+    {
+     "word": "na",
+     "start": 3.68,
+     "end": 3.84
+    },
+    {
+     "word": "verdade",
+     "start": 3.84,
+     "end": 4.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.09,
+   "end": 7.32,
+   "text": "que filmar pode, até",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.09,
+     "end": 5.27
+    },
+    {
+     "word": "filmar",
+     "start": 5.27,
+     "end": 5.67
+    },
+    {
+     "word": "pode,",
+     "start": 5.67,
+     "end": 6.15
+    },
+    {
+     "word": "até",
+     "start": 6.6,
+     "end": 7.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.36,
+   "end": 8.84,
+   "text": "pra postar o vídeo",
+   "words": [
+    {
+     "word": "pra",
+     "start": 7.36,
+     "end": 7.58
+    },
+    {
+     "word": "postar",
+     "start": 7.58,
+     "end": 8.04
+    },
+    {
+     "word": "o",
+     "start": 8.04,
+     "end": 8.28
+    },
+    {
+     "word": "vídeo",
+     "start": 8.28,
+     "end": 8.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.88,
+   "end": 9.4,
+   "text": "depois eles tem",
+   "words": [
+    {
+     "word": "depois",
+     "start": 8.88,
+     "end": 9.02
+    },
+    {
+     "word": "eles",
+     "start": 9.02,
+     "end": 9.3
+    },
+    {
+     "word": "tem",
+     "start": 9.3,
+     "end": 9.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.44,
+   "end": 10.12,
+   "text": "que analisar antes",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.44,
+     "end": 9.54
+    },
+    {
+     "word": "analisar",
+     "start": 9.54,
+     "end": 9.94
+    },
+    {
+     "word": "antes",
+     "start": 9.94,
+     "end": 10.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.16,
+   "end": 10.86,
+   "text": "de postar, né",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.16,
+     "end": 10.26
+    },
+    {
+     "word": "postar,",
+     "start": 10.26,
+     "end": 10.74
+    },
+    {
+     "word": "né",
+     "start": 10.8,
+     "end": 10.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.9,
+   "end": 11.87,
+   "text": "é isso que ela falou",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.9,
+     "end": 11.02
+    },
+    {
+     "word": "isso",
+     "start": 11.02,
+     "end": 11.12
+    },
+    {
+     "word": "que",
+     "start": 11.12,
+     "end": 11.2
+    },
+    {
+     "word": "ela",
+     "start": 11.2,
+     "end": 11.3
+    },
+    {
+     "word": "falou",
+     "start": 11.3,
+     "end": 11.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.48,
+   "end": 13.42,
+   "text": "livestream, eu acho",
+   "words": [
+    {
+     "word": "livestream,",
+     "start": 12.48,
+     "end": 12.96
+    },
+    {
+     "word": "eu",
+     "start": 13.2,
+     "end": 13.34
+    },
+    {
+     "word": "acho",
+     "start": 13.34,
+     "end": 13.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.46,
+   "end": 13.98,
+   "text": "que eles querem",
+   "words": [
+    {
+     "word": "que",
+     "start": 13.46,
+     "end": 13.56
+    },
+    {
+     "word": "eles",
+     "start": 13.56,
+     "end": 13.74
+    },
+    {
+     "word": "querem",
+     "start": 13.74,
+     "end": 13.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.02,
+   "end": 14.76,
+   "text": "evitar, tipo",
+   "words": [
+    {
+     "word": "evitar,",
+     "start": 14.02,
+     "end": 14.44
+    },
+    {
+     "word": "tipo",
+     "start": 14.56,
+     "end": 14.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.8,
+   "end": 15.48,
+   "text": "se acontecer algum",
+   "words": [
+    {
+     "word": "se",
+     "start": 14.8,
+     "end": 14.88
+    },
+    {
+     "word": "acontecer",
+     "start": 14.88,
+     "end": 15.3
+    },
+    {
+     "word": "algum",
+     "start": 15.3,
+     "end": 15.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.52,
+   "end": 16.18,
+   "text": "acidente, alguma",
+   "words": [
+    {
+     "word": "acidente,",
+     "start": 15.52,
+     "end": 15.96
+    },
+    {
+     "word": "alguma",
+     "start": 16.08,
+     "end": 16.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.22,
+   "end": 16.88,
+   "text": "coisa, vai estar",
+   "words": [
+    {
+     "word": "coisa,",
+     "start": 16.22,
+     "end": 16.56
+    },
+    {
+     "word": "vai",
+     "start": 16.62,
+     "end": 16.76
+    },
+    {
+     "word": "estar",
+     "start": 16.76,
+     "end": 16.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.92,
+   "end": 17.75,
+   "text": "ao vivo",
+   "words": [
+    {
+     "word": "ao",
+     "start": 16.92,
+     "end": 17.2
+    },
+    {
+     "word": "vivo",
+     "start": 17.2,
+     "end": 17.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.21,
+   "end": 19.57,
+   "text": "aí, tipo, a notícia",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 18.21,
+     "end": 18.61
+    },
+    {
+     "word": "tipo,",
+     "start": 18.79,
+     "end": 19.07
+    },
+    {
+     "word": "a",
+     "start": 19.13,
+     "end": 19.23
+    },
+    {
+     "word": "notícia",
+     "start": 19.23,
+     "end": 19.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.61,
+   "end": 20.51,
+   "text": "corre rápido, essas",
+   "words": [
+    {
+     "word": "corre",
+     "start": 19.61,
+     "end": 19.89
+    },
+    {
+     "word": "rápido,",
+     "start": 19.89,
+     "end": 20.31
+    },
+    {
+     "word": "essas",
+     "start": 20.43,
+     "end": 20.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.55,
+   "end": 21.57,
+   "text": "coisas, eles evitam",
+   "words": [
+    {
+     "word": "coisas,",
+     "start": 20.55,
+     "end": 20.87
+    },
+    {
+     "word": "eles",
+     "start": 20.93,
+     "end": 21.11
+    },
+    {
+     "word": "evitam",
+     "start": 21.11,
+     "end": 21.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.61,
+   "end": 22.39,
+   "text": "livestream Não",
+   "words": [
+    {
+     "word": "livestream",
+     "start": 21.61,
+     "end": 22.13
+    },
+    {
+     "word": "Não",
+     "start": 22.13,
+     "end": 22.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.43,
+   "end": 23.31,
+   "text": "isso que ele tá falando faz muito",
+   "words": [
+    {
+     "word": "isso",
+     "start": 22.43,
+     "end": 22.57
+    },
+    {
+     "word": "que",
+     "start": 22.57,
+     "end": 22.62
+    },
+    {
+     "word": "ele",
+     "start": 22.62,
+     "end": 22.69
+    },
+    {
+     "word": "tá",
+     "start": 22.69,
+     "end": 22.75
+    },
+    {
+     "word": "falando",
+     "start": 22.75,
+     "end": 22.95
+    },
+    {
+     "word": "faz",
+     "start": 22.95,
+     "end": 23.15
+    },
+    {
+     "word": "muito",
+     "start": 23.15,
+     "end": 23.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.35,
+   "end": 24.17,
+   "text": "sentido, sabe",
+   "words": [
+    {
+     "word": "sentido,",
+     "start": 23.35,
+     "end": 23.71
+    },
+    {
+     "word": "sabe",
+     "start": 24.01,
+     "end": 24.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.21,
+   "end": 24.85,
+   "text": "por que faz sentido?",
+   "words": [
+    {
+     "word": "por",
+     "start": 24.21,
+     "end": 24.37
+    },
+    {
+     "word": "que",
+     "start": 24.37,
+     "end": 24.42
+    },
+    {
+     "word": "faz",
+     "start": 24.42,
+     "end": 24.61
+    },
+    {
+     "word": "sentido?",
+     "start": 24.61,
+     "end": 24.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.89,
+   "end": 25.81,
+   "text": "Porque eles não pegam autorização",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 24.89,
+     "end": 25.05
+    },
+    {
+     "word": "eles",
+     "start": 25.05,
+     "end": 25.21
+    },
+    {
+     "word": "não",
+     "start": 25.21,
+     "end": 25.33
+    },
+    {
+     "word": "pegam",
+     "start": 25.33,
+     "end": 25.53
+    },
+    {
+     "word": "autorização",
+     "start": 25.53,
+     "end": 25.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.85,
+   "end": 26.7,
+   "text": "de ninguém, mano",
+   "words": [
+    {
+     "word": "de",
+     "start": 25.85,
+     "end": 26.07
+    },
+    {
+     "word": "ninguém,",
+     "start": 26.07,
+     "end": 26.29
+    },
+    {
+     "word": "mano",
+     "start": 26.37,
+     "end": 26.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.81,
+   "end": 28.49,
+   "text": "eles não pegam",
+   "words": [
+    {
+     "word": "eles",
+     "start": 27.81,
+     "end": 27.87
+    },
+    {
+     "word": "não",
+     "start": 27.87,
+     "end": 28.01
+    },
+    {
+     "word": "pegam",
+     "start": 28.01,
+     "end": 28.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.53,
+   "end": 29.52,
+   "text": "autorização de ninguém",
+   "words": [
+    {
+     "word": "autorização",
+     "start": 28.53,
+     "end": 28.83
+    },
+    {
+     "word": "de",
+     "start": 28.83,
+     "end": 29.05
+    },
+    {
+     "word": "ninguém",
+     "start": 29.05,
+     "end": 29.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.09,
+   "end": 31.41,
+   "text": "Salve Gabi Peixe",
+   "words": [
+    {
+     "word": "Salve",
+     "start": 30.09,
+     "end": 30.61
+    },
+    {
+     "word": "Gabi",
+     "start": 30.61,
+     "end": 31.05
+    },
+    {
+     "word": "Peixe",
+     "start": 31.05,
+     "end": 31.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.45,
+   "end": 32.17,
+   "text": "primeira vez aqui",
+   "words": [
+    {
+     "word": "primeira",
+     "start": 31.45,
+     "end": 31.75
+    },
+    {
+     "word": "vez",
+     "start": 31.75,
+     "end": 32.01
+    },
+    {
+     "word": "aqui",
+     "start": 32.01,
+     "end": 32.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.21,
+   "end": 33.29,
+   "text": "Mandando LivePix",
+   "words": [
+    {
+     "word": "Mandando",
+     "start": 32.21,
+     "end": 32.61
+    },
+    {
+     "word": "LivePix",
+     "start": 32.61,
+     "end": 33.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.33,
+   "end": 34.45,
+   "text": "Cara, não tem como",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 33.33,
+     "end": 33.91
+    },
+    {
+     "word": "não",
+     "start": 34.05,
+     "end": 34.11
+    },
+    {
+     "word": "tem",
+     "start": 34.11,
+     "end": 34.27
+    },
+    {
+     "word": "como",
+     "start": 34.27,
+     "end": 34.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.49,
+   "end": 35.31,
+   "text": "você de repente",
+   "words": [
+    {
+     "word": "você",
+     "start": 34.49,
+     "end": 34.81
+    },
+    {
+     "word": "de",
+     "start": 34.81,
+     "end": 35.01
+    },
+    {
+     "word": "repente",
+     "start": 35.01,
+     "end": 35.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.35,
+   "end": 36.35,
+   "text": "pegar essa live",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 35.35,
+     "end": 35.73
+    },
+    {
+     "word": "essa",
+     "start": 35.73,
+     "end": 36.03
+    },
+    {
+     "word": "live",
+     "start": 36.03,
+     "end": 36.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.39,
+   "end": 37.09,
+   "text": "E fazer",
+   "words": [
+    {
+     "word": "E",
+     "start": 36.39,
+     "end": 36.75
+    },
+    {
+     "word": "fazer",
+     "start": 36.75,
+     "end": 37.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.13,
+   "end": 37.89,
+   "text": "uma ediçãozinha ali",
+   "words": [
+    {
+     "word": "uma",
+     "start": 37.13,
+     "end": 37.25
+    },
+    {
+     "word": "ediçãozinha",
+     "start": 37.25,
+     "end": 37.77
+    },
+    {
+     "word": "ali",
+     "start": 37.77,
+     "end": 37.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.93,
+   "end": 39.82,
+   "text": "Básica mesmo Pega",
+   "words": [
+    {
+     "word": "Básica",
+     "start": 37.93,
+     "end": 38.57
+    },
+    {
+     "word": "mesmo",
+     "start": 38.57,
+     "end": 38.85
+    },
+    {
+     "word": "Pega",
+     "start": 38.85,
+     "end": 39.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.86,
+   "end": 40.86,
+   "text": "ali vocês chegando",
+   "words": [
+    {
+     "word": "ali",
+     "start": 39.86,
+     "end": 40.02
+    },
+    {
+     "word": "vocês",
+     "start": 40.02,
+     "end": 40.42
+    },
+    {
+     "word": "chegando",
+     "start": 40.42,
+     "end": 40.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.9,
+   "end": 42.04,
+   "text": "aí no local Depois",
+   "words": [
+    {
+     "word": "aí",
+     "start": 40.9,
+     "end": 41.02
+    },
+    {
+     "word": "no",
+     "start": 41.02,
+     "end": 41.12
+    },
+    {
+     "word": "local",
+     "start": 41.12,
+     "end": 41.52
+    },
+    {
+     "word": "Depois",
+     "start": 41.52,
+     "end": 42.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.08,
+   "end": 43.39,
+   "text": "ela dando",
+   "words": [
+    {
+     "word": "ela",
+     "start": 42.08,
+     "end": 42.34
+    },
+    {
+     "word": "dando",
+     "start": 42.34,
+     "end": 43.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.61,
+   "end": 44.33,
+   "text": "as instruções ali",
+   "words": [
+    {
+     "word": "as",
+     "start": 43.61,
+     "end": 43.79
+    },
+    {
+     "word": "instruções",
+     "start": 43.79,
+     "end": 44.19
+    },
+    {
+     "word": "ali",
+     "start": 44.19,
+     "end": 44.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.37,
+   "end": 45.19,
+   "text": "pra vocês De como",
+   "words": [
+    {
+     "word": "pra",
+     "start": 44.37,
+     "end": 44.51
+    },
+    {
+     "word": "vocês",
+     "start": 44.51,
+     "end": 44.85
+    },
+    {
+     "word": "De",
+     "start": 44.85,
+     "end": 45.05
+    },
+    {
+     "word": "como",
+     "start": 45.05,
+     "end": 45.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.23,
+   "end": 46.04,
+   "text": "que anda no",
+   "words": [
+    {
+     "word": "que",
+     "start": 45.23,
+     "end": 45.35
+    },
+    {
+     "word": "anda",
+     "start": 45.35,
+     "end": 45.51
+    },
+    {
+     "word": "no",
+     "start": 45.51,
+     "end": 46.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.29,
+   "end": 47.57,
+   "text": "negócio lá Depois",
+   "words": [
+    {
+     "word": "negócio",
+     "start": 46.29,
+     "end": 47.05
+    },
+    {
+     "word": "lá",
+     "start": 47.05,
+     "end": 47.33
+    },
+    {
+     "word": "Depois",
+     "start": 47.33,
+     "end": 47.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.61,
+   "end": 48.33,
+   "text": "vocês andando",
+   "words": [
+    {
+     "word": "vocês",
+     "start": 47.61,
+     "end": 47.97
+    },
+    {
+     "word": "andando",
+     "start": 47.97,
+     "end": 48.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.37,
+   "end": 49.88,
+   "text": "na floresta",
+   "words": [
+    {
+     "word": "na",
+     "start": 48.37,
+     "end": 48.65
+    },
+    {
+     "word": "floresta",
+     "start": 48.65,
+     "end": 49.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.09,
+   "end": 51.63,
+   "text": "E manda pra eles",
+   "words": [
+    {
+     "word": "E",
+     "start": 50.09,
+     "end": 50.63
+    },
+    {
+     "word": "manda",
+     "start": 50.63,
+     "end": 51.17
+    },
+    {
+     "word": "pra",
+     "start": 51.17,
+     "end": 51.31
+    },
+    {
+     "word": "eles",
+     "start": 51.31,
+     "end": 51.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.67,
+   "end": 53.16,
+   "text": "Tipo, finge que é um vídeo",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 51.67,
+     "end": 52.13
+    },
+    {
+     "word": "finge",
+     "start": 52.54,
+     "end": 52.8
+    },
+    {
+     "word": "que",
+     "start": 52.8,
+     "end": 52.88
+    },
+    {
+     "word": "é",
+     "start": 52.88,
+     "end": 52.94
+    },
+    {
+     "word": "um",
+     "start": 52.94,
+     "end": 53.02
+    },
+    {
+     "word": "vídeo",
+     "start": 53.02,
+     "end": 53.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.2,
+   "end": 54.14,
+   "text": "no YouTube mesmo Faz",
+   "words": [
+    {
+     "word": "no",
+     "start": 53.2,
+     "end": 53.32
+    },
+    {
+     "word": "YouTube",
+     "start": 53.32,
+     "end": 53.56
+    },
+    {
+     "word": "mesmo",
+     "start": 53.56,
+     "end": 53.92
+    },
+    {
+     "word": "Faz",
+     "start": 53.92,
+     "end": 54.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.18,
+   "end": 54.86,
+   "text": "uma ediçãozinha ali",
+   "words": [
+    {
+     "word": "uma",
+     "start": 54.18,
+     "end": 54.32
+    },
+    {
+     "word": "ediçãozinha",
+     "start": 54.32,
+     "end": 54.76
+    },
+    {
+     "word": "ali",
+     "start": 54.76,
+     "end": 54.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.9,
+   "end": 56.28,
+   "text": "qualquer E é isso",
+   "words": [
+    {
+     "word": "qualquer",
+     "start": 54.9,
+     "end": 55.3
+    },
+    {
+     "word": "E",
+     "start": 55.3,
+     "end": 55.84
+    },
+    {
+     "word": "é",
+     "start": 56.12,
+     "end": 56.18
+    },
+    {
+     "word": "isso",
+     "start": 56.18,
+     "end": 56.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.32,
+   "end": 57.61,
+   "text": "daí, mano Não",
+   "words": [
+    {
+     "word": "daí,",
+     "start": 56.32,
+     "end": 56.54
+    },
+    {
+     "word": "mano",
+     "start": 56.62,
+     "end": 56.78
+    },
+    {
+     "word": "Não",
+     "start": 56.78,
+     "end": 57.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.14,
+   "end": 58.86,
+   "text": "eu acho que é isso aí",
+   "words": [
+    {
+     "word": "eu",
+     "start": 58.14,
+     "end": 58.26
+    },
+    {
+     "word": "acho",
+     "start": 58.26,
+     "end": 58.46
+    },
+    {
+     "word": "que",
+     "start": 58.46,
+     "end": 58.58
+    },
+    {
+     "word": "é",
+     "start": 58.58,
+     "end": 58.66
+    },
+    {
+     "word": "isso",
+     "start": 58.66,
+     "end": 58.8
+    },
+    {
+     "word": "aí",
+     "start": 58.8,
+     "end": 58.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.9,
+   "end": 60.39,
+   "text": "que o Guerreiro falou mesmo Ele",
+   "words": [
+    {
+     "word": "que",
+     "start": 58.9,
+     "end": 59.02
+    },
+    {
+     "word": "o",
+     "start": 59.02,
+     "end": 59.1
+    },
+    {
+     "word": "Guerreiro",
+     "start": 59.1,
+     "end": 59.32
+    },
+    {
+     "word": "falou",
+     "start": 59.32,
+     "end": 59.54
+    },
+    {
+     "word": "mesmo",
+     "start": 59.54,
+     "end": 59.82
+    },
+    {
+     "word": "Ele",
+     "start": 59.82,
+     "end": 60.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.55,
+   "end": 65.02,
+   "text": "mandou 10 reais",
+   "words": [
+    {
+     "word": "mandou",
+     "start": 63.55,
+     "end": 63.99
+    },
+    {
+     "word": "10",
+     "start": 63.99,
+     "end": 64.31
+    },
+    {
+     "word": "reais",
+     "start": 64.31,
+     "end": 65.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.07,
+   "end": 66.33,
+   "text": "Meu marido que morou",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 65.07,
+     "end": 65.49
+    },
+    {
+     "word": "marido",
+     "start": 65.49,
+     "end": 65.91
+    },
+    {
+     "word": "que",
+     "start": 65.91,
+     "end": 66.07
+    },
+    {
+     "word": "morou",
+     "start": 66.07,
+     "end": 66.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.37,
+   "end": 67.71,
+   "text": "5 anos no Japão",
+   "words": [
+    {
+     "word": "5",
+     "start": 66.37,
+     "end": 66.81
+    },
+    {
+     "word": "anos",
+     "start": 66.81,
+     "end": 67.17
+    },
+    {
+     "word": "no",
+     "start": 67.17,
+     "end": 67.33
+    },
+    {
+     "word": "Japão",
+     "start": 67.33,
+     "end": 67.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.75,
+   "end": 68.91,
+   "text": "e estudou sobre leis",
+   "words": [
+    {
+     "word": "e",
+     "start": 67.75,
+     "end": 67.93
+    },
+    {
+     "word": "estudou",
+     "start": 67.93,
+     "end": 68.31
+    },
+    {
+     "word": "sobre",
+     "start": 68.31,
+     "end": 68.57
+    },
+    {
+     "word": "leis",
+     "start": 68.57,
+     "end": 68.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.95,
+   "end": 69.77,
+   "text": "disse que não vai",
+   "words": [
+    {
+     "word": "disse",
+     "start": 68.95,
+     "end": 69.23
+    },
+    {
+     "word": "que",
+     "start": 69.23,
+     "end": 69.49
+    },
+    {
+     "word": "não",
+     "start": 69.49,
+     "end": 69.63
+    },
+    {
+     "word": "vai",
+     "start": 69.63,
+     "end": 69.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.81,
+   "end": 71.25,
+   "text": "dar nada pra vocês",
+   "words": [
+    {
+     "word": "dar",
+     "start": 69.81,
+     "end": 70.01
+    },
+    {
+     "word": "nada",
+     "start": 70.01,
+     "end": 70.37
+    },
+    {
+     "word": "pra",
+     "start": 70.37,
+     "end": 70.57
+    },
+    {
+     "word": "vocês",
+     "start": 70.57,
+     "end": 71.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.29,
+   "end": 72.8,
+   "text": "Pode ficar em paz",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 71.29,
+     "end": 71.63
+    },
+    {
+     "word": "ficar",
+     "start": 71.63,
+     "end": 71.97
+    },
+    {
+     "word": "em",
+     "start": 71.97,
+     "end": 72.17
+    },
+    {
+     "word": "paz",
+     "start": 72.17,
+     "end": 72.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.25,
+   "end": 74.11,
+   "text": "Crime é essa tua",
+   "words": [
+    {
+     "word": "Crime",
+     "start": 73.25,
+     "end": 73.57
+    },
+    {
+     "word": "é",
+     "start": 73.57,
+     "end": 73.83
+    },
+    {
+     "word": "essa",
+     "start": 73.83,
+     "end": 73.95
+    },
+    {
+     "word": "tua",
+     "start": 73.95,
+     "end": 74.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.15,
+   "end": 75.2,
+   "text": "blusa feia",
+   "words": [
+    {
+     "word": "blusa",
+     "start": 74.15,
+     "end": 74.57
+    },
+    {
+     "word": "feia",
+     "start": 74.57,
+     "end": 75.2
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

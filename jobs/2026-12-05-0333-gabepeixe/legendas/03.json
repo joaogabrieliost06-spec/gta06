@@ -1,0 +1,1270 @@
+{
+ "segments": [
+  {
+   "start": 0.14,
+   "end": 0.74,
+   "text": "que trancou um gato",
+   "words": [
+    {
+     "word": "que",
+     "start": 0.14,
+     "end": 0.24
+    },
+    {
+     "word": "trancou",
+     "start": 0.24,
+     "end": 0.42
+    },
+    {
+     "word": "um",
+     "start": 0.42,
+     "end": 0.62
+    },
+    {
+     "word": "gato",
+     "start": 0.62,
+     "end": 0.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.78,
+   "end": 1.87,
+   "text": "no carro ali, cara",
+   "words": [
+    {
+     "word": "no",
+     "start": 0.78,
+     "end": 0.92
+    },
+    {
+     "word": "carro",
+     "start": 0.92,
+     "end": 1.18
+    },
+    {
+     "word": "ali,",
+     "start": 1.18,
+     "end": 1.36
+    },
+    {
+     "word": "cara",
+     "start": 1.48,
+     "end": 1.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.26,
+   "end": 2.8,
+   "text": "é normal, viado",
+   "words": [
+    {
+     "word": "é",
+     "start": 2.26,
+     "end": 2.28
+    },
+    {
+     "word": "normal,",
+     "start": 2.28,
+     "end": 2.56
+    },
+    {
+     "word": "viado",
+     "start": 2.64,
+     "end": 2.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.84,
+   "end": 3.42,
+   "text": "É normal?",
+   "words": [
+    {
+     "word": "É",
+     "start": 2.84,
+     "end": 3.08
+    },
+    {
+     "word": "normal?",
+     "start": 3.08,
+     "end": 3.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.46,
+   "end": 4.1,
+   "text": "Gato e cachorro",
+   "words": [
+    {
+     "word": "Gato",
+     "start": 3.46,
+     "end": 3.72
+    },
+    {
+     "word": "e",
+     "start": 3.72,
+     "end": 3.84
+    },
+    {
+     "word": "cachorro",
+     "start": 3.84,
+     "end": 4.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.14,
+   "end": 5.14,
+   "text": "eles deixam o carro ligado no ar",
+   "words": [
+    {
+     "word": "eles",
+     "start": 4.14,
+     "end": 4.24
+    },
+    {
+     "word": "deixam",
+     "start": 4.24,
+     "end": 4.4
+    },
+    {
+     "word": "o",
+     "start": 4.4,
+     "end": 4.48
+    },
+    {
+     "word": "carro",
+     "start": 4.48,
+     "end": 4.6
+    },
+    {
+     "word": "ligado",
+     "start": 4.6,
+     "end": 4.94
+    },
+    {
+     "word": "no",
+     "start": 4.94,
+     "end": 5.06
+    },
+    {
+     "word": "ar",
+     "start": 5.06,
+     "end": 5.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.18,
+   "end": 6.14,
+   "text": "-condicionado e sai",
+   "words": [
+    {
+     "word": "-condicionado",
+     "start": 5.18,
+     "end": 5.68
+    },
+    {
+     "word": "e",
+     "start": 5.68,
+     "end": 5.8
+    },
+    {
+     "word": "sai",
+     "start": 5.8,
+     "end": 6.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.18,
+   "end": 7.44,
+   "text": "fora Isso no Brasil",
+   "words": [
+    {
+     "word": "fora",
+     "start": 6.18,
+     "end": 6.44
+    },
+    {
+     "word": "Isso",
+     "start": 6.44,
+     "end": 7.08
+    },
+    {
+     "word": "no",
+     "start": 7.08,
+     "end": 7.22
+    },
+    {
+     "word": "Brasil",
+     "start": 7.22,
+     "end": 7.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.48,
+   "end": 8.4,
+   "text": "é crime Não",
+   "words": [
+    {
+     "word": "é",
+     "start": 7.48,
+     "end": 7.62
+    },
+    {
+     "word": "crime",
+     "start": 7.62,
+     "end": 7.88
+    },
+    {
+     "word": "Não",
+     "start": 7.88,
+     "end": 8.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.44,
+   "end": 9.08,
+   "text": "é que é de Brasil ninguém",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.44,
+     "end": 8.56
+    },
+    {
+     "word": "que",
+     "start": 8.56,
+     "end": 8.64
+    },
+    {
+     "word": "é",
+     "start": 8.64,
+     "end": 8.72
+    },
+    {
+     "word": "de",
+     "start": 8.72,
+     "end": 8.78
+    },
+    {
+     "word": "Brasil",
+     "start": 8.78,
+     "end": 8.92
+    },
+    {
+     "word": "ninguém",
+     "start": 8.92,
+     "end": 9.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.12,
+   "end": 10.46,
+   "text": "vai roubar aquele vidro ali É",
+   "words": [
+    {
+     "word": "vai",
+     "start": 9.12,
+     "end": 9.2
+    },
+    {
+     "word": "roubar",
+     "start": 9.2,
+     "end": 9.38
+    },
+    {
+     "word": "aquele",
+     "start": 9.38,
+     "end": 9.6
+    },
+    {
+     "word": "vidro",
+     "start": 9.6,
+     "end": 9.78
+    },
+    {
+     "word": "ali",
+     "start": 9.78,
+     "end": 9.94
+    },
+    {
+     "word": "É",
+     "start": 9.94,
+     "end": 10.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.5,
+   "end": 11.18,
+   "text": "no Brasil é crime",
+   "words": [
+    {
+     "word": "no",
+     "start": 10.5,
+     "end": 10.64
+    },
+    {
+     "word": "Brasil",
+     "start": 10.64,
+     "end": 10.88
+    },
+    {
+     "word": "é",
+     "start": 10.88,
+     "end": 11.04
+    },
+    {
+     "word": "crime",
+     "start": 11.04,
+     "end": 11.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.22,
+   "end": 12.94,
+   "text": "É de No Brasil é crime",
+   "words": [
+    {
+     "word": "É",
+     "start": 11.22,
+     "end": 11.5
+    },
+    {
+     "word": "de",
+     "start": 11.5,
+     "end": 12.14
+    },
+    {
+     "word": "No",
+     "start": 12.14,
+     "end": 12.3
+    },
+    {
+     "word": "Brasil",
+     "start": 12.3,
+     "end": 12.6
+    },
+    {
+     "word": "é",
+     "start": 12.6,
+     "end": 12.76
+    },
+    {
+     "word": "crime",
+     "start": 12.76,
+     "end": 12.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.98,
+   "end": 14.61,
+   "text": "É de boa, é de boa Tá",
+   "words": [
+    {
+     "word": "É",
+     "start": 12.98,
+     "end": 13.2
+    },
+    {
+     "word": "de",
+     "start": 13.2,
+     "end": 13.36
+    },
+    {
+     "word": "boa,",
+     "start": 13.36,
+     "end": 13.46
+    },
+    {
+     "word": "é",
+     "start": 13.46,
+     "end": 13.6
+    },
+    {
+     "word": "de",
+     "start": 13.6,
+     "end": 13.66
+    },
+    {
+     "word": "boa",
+     "start": 13.66,
+     "end": 13.9
+    },
+    {
+     "word": "Tá",
+     "start": 13.9,
+     "end": 14.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.29,
+   "end": 17.89,
+   "text": "aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 17.29,
+     "end": 17.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.58,
+   "end": 24.18,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 23.58,
+     "end": 24.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.36,
+   "end": 25.5,
+   "text": "Sentimento de culpa",
+   "words": [
+    {
+     "word": "Sentimento",
+     "start": 24.36,
+     "end": 24.94
+    },
+    {
+     "word": "de",
+     "start": 24.94,
+     "end": 25.1
+    },
+    {
+     "word": "culpa",
+     "start": 25.1,
+     "end": 25.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.54,
+   "end": 26.23,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 25.54,
+     "end": 26.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.98,
+   "end": 27.48,
+   "text": "gato, pera aí também",
+   "words": [
+    {
+     "word": "gato,",
+     "start": 26.98,
+     "end": 27.04
+    },
+    {
+     "word": "pera",
+     "start": 27.14,
+     "end": 27.28
+    },
+    {
+     "word": "aí",
+     "start": 27.28,
+     "end": 27.38
+    },
+    {
+     "word": "também",
+     "start": 27.38,
+     "end": 27.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.52,
+   "end": 28.08,
+   "text": "Tô zoando Tô zoando",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 27.52,
+     "end": 27.62
+    },
+    {
+     "word": "zoando",
+     "start": 27.62,
+     "end": 27.84
+    },
+    {
+     "word": "Tô",
+     "start": 27.84,
+     "end": 28.0
+    },
+    {
+     "word": "zoando",
+     "start": 28.0,
+     "end": 28.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.12,
+   "end": 28.91,
+   "text": "tô achando",
+   "words": [
+    {
+     "word": "tô",
+     "start": 28.12,
+     "end": 28.28
+    },
+    {
+     "word": "achando",
+     "start": 28.28,
+     "end": 28.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.16,
+   "end": 30.72,
+   "text": "não, o cara falou",
+   "words": [
+    {
+     "word": "não,",
+     "start": 30.16,
+     "end": 30.24
+    },
+    {
+     "word": "o",
+     "start": 30.26,
+     "end": 30.38
+    },
+    {
+     "word": "cara",
+     "start": 30.38,
+     "end": 30.52
+    },
+    {
+     "word": "falou",
+     "start": 30.52,
+     "end": 30.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.76,
+   "end": 31.38,
+   "text": "que é de boa",
+   "words": [
+    {
+     "word": "que",
+     "start": 30.76,
+     "end": 30.88
+    },
+    {
+     "word": "é",
+     "start": 30.88,
+     "end": 31.0
+    },
+    {
+     "word": "de",
+     "start": 31.0,
+     "end": 31.14
+    },
+    {
+     "word": "boa",
+     "start": 31.14,
+     "end": 31.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.42,
+   "end": 32.38,
+   "text": "pô Os caras estavam",
+   "words": [
+    {
+     "word": "pô",
+     "start": 31.42,
+     "end": 31.56
+    },
+    {
+     "word": "Os",
+     "start": 31.56,
+     "end": 32.1
+    },
+    {
+     "word": "caras",
+     "start": 32.1,
+     "end": 32.26
+    },
+    {
+     "word": "estavam",
+     "start": 32.26,
+     "end": 32.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.42,
+   "end": 33.58,
+   "text": "falando que se tiver",
+   "words": [
+    {
+     "word": "falando",
+     "start": 32.42,
+     "end": 32.64
+    },
+    {
+     "word": "que",
+     "start": 32.64,
+     "end": 32.74
+    },
+    {
+     "word": "se",
+     "start": 32.74,
+     "end": 32.82
+    },
+    {
+     "word": "tiver",
+     "start": 32.82,
+     "end": 33.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.62,
+   "end": 34.14,
+   "text": "algum acidente",
+   "words": [
+    {
+     "word": "algum",
+     "start": 33.62,
+     "end": 33.8
+    },
+    {
+     "word": "acidente",
+     "start": 33.8,
+     "end": 34.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.18,
+   "end": 35.2,
+   "text": "ao vivo, pode dar",
+   "words": [
+    {
+     "word": "ao",
+     "start": 34.18,
+     "end": 34.6
+    },
+    {
+     "word": "vivo,",
+     "start": 34.6,
+     "end": 34.86
+    },
+    {
+     "word": "pode",
+     "start": 34.9,
+     "end": 35.12
+    },
+    {
+     "word": "dar",
+     "start": 35.12,
+     "end": 35.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.24,
+   "end": 35.8,
+   "text": "ruim, tá ligado",
+   "words": [
+    {
+     "word": "ruim,",
+     "start": 35.24,
+     "end": 35.46
+    },
+    {
+     "word": "tá",
+     "start": 35.54,
+     "end": 35.6
+    },
+    {
+     "word": "ligado",
+     "start": 35.6,
+     "end": 35.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.84,
+   "end": 36.76,
+   "text": "Porque, tipo assim",
+   "words": [
+    {
+     "word": "Porque,",
+     "start": 35.84,
+     "end": 36.24
+    },
+    {
+     "word": "tipo",
+     "start": 36.46,
+     "end": 36.56
+    },
+    {
+     "word": "assim",
+     "start": 36.56,
+     "end": 36.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.8,
+   "end": 37.58,
+   "text": "todo mundo A grande",
+   "words": [
+    {
+     "word": "todo",
+     "start": 36.8,
+     "end": 36.9
+    },
+    {
+     "word": "mundo",
+     "start": 36.9,
+     "end": 37.1
+    },
+    {
+     "word": "A",
+     "start": 37.1,
+     "end": 37.5
+    },
+    {
+     "word": "grande",
+     "start": 37.5,
+     "end": 37.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.62,
+   "end": 39.54,
+   "text": "realidade é que eles",
+   "words": [
+    {
+     "word": "realidade",
+     "start": 37.62,
+     "end": 37.96
+    },
+    {
+     "word": "é",
+     "start": 37.96,
+     "end": 38.72
+    },
+    {
+     "word": "que",
+     "start": 38.72,
+     "end": 38.98
+    },
+    {
+     "word": "eles",
+     "start": 38.98,
+     "end": 39.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.58,
+   "end": 40.14,
+   "text": "viram a gente ali",
+   "words": [
+    {
+     "word": "viram",
+     "start": 39.58,
+     "end": 39.8
+    },
+    {
+     "word": "a",
+     "start": 39.8,
+     "end": 39.86
+    },
+    {
+     "word": "gente",
+     "start": 39.86,
+     "end": 40.0
+    },
+    {
+     "word": "ali",
+     "start": 40.0,
+     "end": 40.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.18,
+   "end": 41.1,
+   "text": "gravando, mas todo",
+   "words": [
+    {
+     "word": "gravando,",
+     "start": 40.18,
+     "end": 40.8
+    },
+    {
+     "word": "mas",
+     "start": 40.9,
+     "end": 40.98
+    },
+    {
+     "word": "todo",
+     "start": 40.98,
+     "end": 41.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.14,
+   "end": 41.86,
+   "text": "mundo tá filmando",
+   "words": [
+    {
+     "word": "mundo",
+     "start": 41.14,
+     "end": 41.26
+    },
+    {
+     "word": "tá",
+     "start": 41.26,
+     "end": 41.38
+    },
+    {
+     "word": "filmando",
+     "start": 41.38,
+     "end": 41.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.9,
+   "end": 42.59,
+   "text": "fazendo vídeo e tá",
+   "words": [
+    {
+     "word": "fazendo",
+     "start": 41.9,
+     "end": 42.12
+    },
+    {
+     "word": "vídeo",
+     "start": 42.12,
+     "end": 42.46
+    },
+    {
+     "word": "e",
+     "start": 42.46,
+     "end": 42.54
+    },
+    {
+     "word": "tá",
+     "start": 42.54,
+     "end": 42.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.62,
+   "end": 43.39,
+   "text": "mec, pô",
+   "words": [
+    {
+     "word": "mec,",
+     "start": 42.62,
+     "end": 42.84
+    },
+    {
+     "word": "pô",
+     "start": 43.0,
+     "end": 43.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.58,
+   "end": 44.82,
+   "text": "Só que eles embaçaram na gente",
+   "words": [
+    {
+     "word": "Só",
+     "start": 43.58,
+     "end": 43.7
+    },
+    {
+     "word": "que",
+     "start": 43.7,
+     "end": 43.8
+    },
+    {
+     "word": "eles",
+     "start": 43.8,
+     "end": 43.94
+    },
+    {
+     "word": "embaçaram",
+     "start": 43.94,
+     "end": 44.4
+    },
+    {
+     "word": "na",
+     "start": 44.4,
+     "end": 44.56
+    },
+    {
+     "word": "gente",
+     "start": 44.56,
+     "end": 44.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.86,
+   "end": 45.6,
+   "text": "foi naquela hora que eu falei",
+   "words": [
+    {
+     "word": "foi",
+     "start": 44.86,
+     "end": 44.96
+    },
+    {
+     "word": "naquela",
+     "start": 44.96,
+     "end": 45.2
+    },
+    {
+     "word": "hora",
+     "start": 45.2,
+     "end": 45.32
+    },
+    {
+     "word": "que",
+     "start": 45.32,
+     "end": 45.42
+    },
+    {
+     "word": "eu",
+     "start": 45.42,
+     "end": 45.47
+    },
+    {
+     "word": "falei",
+     "start": 45.47,
+     "end": 45.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.64,
+   "end": 46.48,
+   "text": "Lembra, estagiário? Que eu falei assim",
+   "words": [
+    {
+     "word": "Lembra,",
+     "start": 45.64,
+     "end": 45.78
+    },
+    {
+     "word": "estagiário?",
+     "start": 45.82,
+     "end": 46.1
+    },
+    {
+     "word": "Que",
+     "start": 46.18,
+     "end": 46.23
+    },
+    {
+     "word": "eu",
+     "start": 46.23,
+     "end": 46.28
+    },
+    {
+     "word": "falei",
+     "start": 46.28,
+     "end": 46.36
+    },
+    {
+     "word": "assim",
+     "start": 46.36,
+     "end": 46.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.52,
+   "end": 47.32,
+   "text": "eu falei, cara, o cara veio olhar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 46.52,
+     "end": 46.54
+    },
+    {
+     "word": "falei,",
+     "start": 46.54,
+     "end": 46.64
+    },
+    {
+     "word": "cara,",
+     "start": 46.7,
+     "end": 46.8
+    },
+    {
+     "word": "o",
+     "start": 46.88,
+     "end": 46.93
+    },
+    {
+     "word": "cara",
+     "start": 46.93,
+     "end": 47.02
+    },
+    {
+     "word": "veio",
+     "start": 47.02,
+     "end": 47.16
+    },
+    {
+     "word": "olhar",
+     "start": 47.16,
+     "end": 47.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.36,
+   "end": 48.04,
+   "text": "você firme. Não",
+   "words": [
+    {
+     "word": "você",
+     "start": 47.36,
+     "end": 47.58
+    },
+    {
+     "word": "firme.",
+     "start": 47.58,
+     "end": 47.72
+    },
+    {
+     "word": "Não",
+     "start": 47.74,
+     "end": 48.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.1,
+   "end": 48.82,
+   "text": "naquela hora eu lembro",
+   "words": [
+    {
+     "word": "naquela",
+     "start": 48.1,
+     "end": 48.24
+    },
+    {
+     "word": "hora",
+     "start": 48.24,
+     "end": 48.34
+    },
+    {
+     "word": "eu",
+     "start": 48.34,
+     "end": 48.44
+    },
+    {
+     "word": "lembro",
+     "start": 48.44,
+     "end": 48.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.86,
+   "end": 49.5,
+   "text": "E aí eu virei",
+   "words": [
+    {
+     "word": "E",
+     "start": 48.86,
+     "end": 49.02
+    },
+    {
+     "word": "aí",
+     "start": 49.02,
+     "end": 49.12
+    },
+    {
+     "word": "eu",
+     "start": 49.12,
+     "end": 49.22
+    },
+    {
+     "word": "virei",
+     "start": 49.22,
+     "end": 49.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.54,
+   "end": 50.39,
+   "text": "até o telefone, ele",
+   "words": [
+    {
+     "word": "até",
+     "start": 49.54,
+     "end": 49.7
+    },
+    {
+     "word": "o",
+     "start": 49.7,
+     "end": 49.76
+    },
+    {
+     "word": "telefone,",
+     "start": 49.76,
+     "end": 50.22
+    },
+    {
+     "word": "ele",
+     "start": 50.34,
+     "end": 50.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.4,
+   "end": 51.52,
+   "text": "viu firme que tava",
+   "words": [
+    {
+     "word": "viu",
+     "start": 50.4,
+     "end": 50.64
+    },
+    {
+     "word": "firme",
+     "start": 50.64,
+     "end": 51.34
+    },
+    {
+     "word": "que",
+     "start": 51.34,
+     "end": 51.44
+    },
+    {
+     "word": "tava",
+     "start": 51.44,
+     "end": 51.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.56,
+   "end": 52.17,
+   "text": "rolando live, tá",
+   "words": [
+    {
+     "word": "rolando",
+     "start": 51.56,
+     "end": 51.82
+    },
+    {
+     "word": "live,",
+     "start": 51.82,
+     "end": 52.0
+    },
+    {
+     "word": "tá",
+     "start": 52.12,
+     "end": 52.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.16,
+   "end": 52.76,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 52.16,
+     "end": 52.76
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
