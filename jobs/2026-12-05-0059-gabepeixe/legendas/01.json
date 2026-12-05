@@ -1,0 +1,1004 @@
+{
+ "segments": [
+  {
+   "start": 0.71,
+   "end": 1.61,
+   "text": "Oitenta km",
+   "words": [
+    {
+     "word": "Oitenta",
+     "start": 0.71,
+     "end": 1.15
+    },
+    {
+     "word": "km",
+     "start": 1.15,
+     "end": 1.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.65,
+   "end": 2.25,
+   "text": "quanto é?",
+   "words": [
+    {
+     "word": "quanto",
+     "start": 1.65,
+     "end": 1.83
+    },
+    {
+     "word": "é?",
+     "start": 1.83,
+     "end": 2.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.57,
+   "end": 3.72,
+   "text": "Paguei dezesseis mil",
+   "words": [
+    {
+     "word": "Paguei",
+     "start": 2.57,
+     "end": 2.97
+    },
+    {
+     "word": "dezesseis",
+     "start": 2.97,
+     "end": 3.31
+    },
+    {
+     "word": "mil",
+     "start": 3.31,
+     "end": 3.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.76,
+   "end": 5.42,
+   "text": "moleque",
+   "words": [
+    {
+     "word": "moleque",
+     "start": 4.76,
+     "end": 5.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.46,
+   "end": 6.32,
+   "text": "é patinete, não",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.46,
+     "end": 5.58
+    },
+    {
+     "word": "patinete,",
+     "start": 5.58,
+     "end": 5.88
+    },
+    {
+     "word": "não",
+     "start": 5.98,
+     "end": 6.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.36,
+   "end": 7.04,
+   "text": "é patinete pica",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.36,
+     "end": 6.38
+    },
+    {
+     "word": "patinete",
+     "start": 6.38,
+     "end": 6.74
+    },
+    {
+     "word": "pica",
+     "start": 6.74,
+     "end": 7.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.08,
+   "end": 7.9,
+   "text": "mesmo, é os patinete",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 7.08,
+     "end": 7.28
+    },
+    {
+     "word": "é",
+     "start": 7.44,
+     "end": 7.49
+    },
+    {
+     "word": "os",
+     "start": 7.49,
+     "end": 7.58
+    },
+    {
+     "word": "patinete",
+     "start": 7.58,
+     "end": 7.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.94,
+   "end": 9.04,
+   "text": "que ficou famosão",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.94,
+     "end": 8.12
+    },
+    {
+     "word": "ficou",
+     "start": 8.12,
+     "end": 8.64
+    },
+    {
+     "word": "famosão",
+     "start": 8.64,
+     "end": 9.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.08,
+   "end": 10.13,
+   "text": "um tempão atrás no TikTok",
+   "words": [
+    {
+     "word": "um",
+     "start": 9.08,
+     "end": 9.2
+    },
+    {
+     "word": "tempão",
+     "start": 9.2,
+     "end": 9.34
+    },
+    {
+     "word": "atrás",
+     "start": 9.34,
+     "end": 9.52
+    },
+    {
+     "word": "no",
+     "start": 9.52,
+     "end": 9.64
+    },
+    {
+     "word": "TikTok",
+     "start": 9.64,
+     "end": 10.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.34,
+   "end": 12.0,
+   "text": "tipo, ele pega setenta, oitenta km",
+   "words": [
+    {
+     "word": "tipo,",
+     "start": 10.34,
+     "end": 10.46
+    },
+    {
+     "word": "ele",
+     "start": 10.54,
+     "end": 10.59
+    },
+    {
+     "word": "pega",
+     "start": 10.59,
+     "end": 10.8
+    },
+    {
+     "word": "setenta,",
+     "start": 10.8,
+     "end": 11.16
+    },
+    {
+     "word": "oitenta",
+     "start": 11.24,
+     "end": 11.46
+    },
+    {
+     "word": "km",
+     "start": 11.46,
+     "end": 12.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.04,
+   "end": 13.51,
+   "text": "caiu, se fudeu",
+   "words": [
+    {
+     "word": "caiu,",
+     "start": 12.04,
+     "end": 12.6
+    },
+    {
+     "word": "se",
+     "start": 12.74,
+     "end": 12.88
+    },
+    {
+     "word": "fudeu",
+     "start": 12.88,
+     "end": 13.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.8,
+   "end": 14.4,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 13.8,
+     "end": 13.88
+    },
+    {
+     "word": "ligado?",
+     "start": 13.88,
+     "end": 14.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.6,
+   "end": 16.45,
+   "text": "É maneirinho",
+   "words": [
+    {
+     "word": "É",
+     "start": 15.6,
+     "end": 15.8
+    },
+    {
+     "word": "maneirinho",
+     "start": 15.8,
+     "end": 16.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.68,
+   "end": 17.18,
+   "text": "mas tem também",
+   "words": [
+    {
+     "word": "mas",
+     "start": 16.68,
+     "end": 16.86
+    },
+    {
+     "word": "tem",
+     "start": 16.86,
+     "end": 17.02
+    },
+    {
+     "word": "também",
+     "start": 17.02,
+     "end": 17.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.22,
+   "end": 17.71,
+   "text": "no Brasil, ele",
+   "words": [
+    {
+     "word": "no",
+     "start": 17.22,
+     "end": 17.34
+    },
+    {
+     "word": "Brasil,",
+     "start": 17.34,
+     "end": 17.54
+    },
+    {
+     "word": "ele",
+     "start": 17.66,
+     "end": 17.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.74,
+   "end": 18.34,
+   "text": "é elétrico",
+   "words": [
+    {
+     "word": "é",
+     "start": 17.74,
+     "end": 17.88
+    },
+    {
+     "word": "elétrico",
+     "start": 17.88,
+     "end": 18.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.73,
+   "end": 19.41,
+   "text": "tomar o nosso monstro aqui",
+   "words": [
+    {
+     "word": "tomar",
+     "start": 18.73,
+     "end": 18.77
+    },
+    {
+     "word": "o",
+     "start": 18.77,
+     "end": 18.85
+    },
+    {
+     "word": "nosso",
+     "start": 18.85,
+     "end": 18.97
+    },
+    {
+     "word": "monstro",
+     "start": 18.97,
+     "end": 19.21
+    },
+    {
+     "word": "aqui",
+     "start": 19.21,
+     "end": 19.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.45,
+   "end": 20.1,
+   "text": "paisagem",
+   "words": [
+    {
+     "word": "paisagem",
+     "start": 19.45,
+     "end": 20.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.65,
+   "end": 21.35,
+   "text": "Minha paisagem tá",
+   "words": [
+    {
+     "word": "Minha",
+     "start": 20.65,
+     "end": 20.93
+    },
+    {
+     "word": "paisagem",
+     "start": 20.93,
+     "end": 21.27
+    },
+    {
+     "word": "tá",
+     "start": 21.27,
+     "end": 21.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.39,
+   "end": 21.93,
+   "text": "com o nosso monstro",
+   "words": [
+    {
+     "word": "com",
+     "start": 21.39,
+     "end": 21.51
+    },
+    {
+     "word": "o",
+     "start": 21.51,
+     "end": 21.59
+    },
+    {
+     "word": "nosso",
+     "start": 21.59,
+     "end": 21.69
+    },
+    {
+     "word": "monstro",
+     "start": 21.69,
+     "end": 21.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.97,
+   "end": 22.45,
+   "text": "aqui, a paisagem",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 21.97,
+     "end": 22.07
+    },
+    {
+     "word": "a",
+     "start": 22.17,
+     "end": 22.22
+    },
+    {
+     "word": "paisagem",
+     "start": 22.22,
+     "end": 22.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.49,
+   "end": 23.19,
+   "text": "é com ele mesmo",
+   "words": [
+    {
+     "word": "é",
+     "start": 22.49,
+     "end": 22.57
+    },
+    {
+     "word": "com",
+     "start": 22.57,
+     "end": 22.63
+    },
+    {
+     "word": "ele",
+     "start": 22.63,
+     "end": 22.77
+    },
+    {
+     "word": "mesmo",
+     "start": 22.77,
+     "end": 23.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.23,
+   "end": 24.07,
+   "text": "Vai se fuder",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 23.23,
+     "end": 23.39
+    },
+    {
+     "word": "se",
+     "start": 23.39,
+     "end": 23.63
+    },
+    {
+     "word": "fuder",
+     "start": 23.63,
+     "end": 24.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.11,
+   "end": 24.77,
+   "text": "Como é que o Brabox",
+   "words": [
+    {
+     "word": "Como",
+     "start": 24.11,
+     "end": 24.25
+    },
+    {
+     "word": "é",
+     "start": 24.25,
+     "end": 24.3
+    },
+    {
+     "word": "que",
+     "start": 24.3,
+     "end": 24.35
+    },
+    {
+     "word": "o",
+     "start": 24.35,
+     "end": 24.43
+    },
+    {
+     "word": "Brabox",
+     "start": 24.43,
+     "end": 24.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.81,
+   "end": 26.04,
+   "text": "Sabe o que o Brabox faz?",
+   "words": [
+    {
+     "word": "Sabe",
+     "start": 24.81,
+     "end": 25.15
+    },
+    {
+     "word": "o",
+     "start": 25.15,
+     "end": 25.2
+    },
+    {
+     "word": "que",
+     "start": 25.2,
+     "end": 25.25
+    },
+    {
+     "word": "o",
+     "start": 25.25,
+     "end": 25.31
+    },
+    {
+     "word": "Brabox",
+     "start": 25.31,
+     "end": 25.55
+    },
+    {
+     "word": "faz?",
+     "start": 25.55,
+     "end": 26.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.11,
+   "end": 26.81,
+   "text": "Ele fica botando",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 26.11,
+     "end": 26.39
+    },
+    {
+     "word": "fica",
+     "start": 26.39,
+     "end": 26.59
+    },
+    {
+     "word": "botando",
+     "start": 26.59,
+     "end": 26.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.85,
+   "end": 28.21,
+   "text": "os outros pra carregar a live",
+   "words": [
+    {
+     "word": "os",
+     "start": 26.85,
+     "end": 26.93
+    },
+    {
+     "word": "outros",
+     "start": 26.93,
+     "end": 27.01
+    },
+    {
+     "word": "pra",
+     "start": 27.01,
+     "end": 27.07
+    },
+    {
+     "word": "carregar",
+     "start": 27.07,
+     "end": 27.45
+    },
+    {
+     "word": "a",
+     "start": 27.45,
+     "end": 27.95
+    },
+    {
+     "word": "live",
+     "start": 27.95,
+     "end": 28.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.25,
+   "end": 29.13,
+   "text": "aí ele vai no banheiro, ele",
+   "words": [
+    {
+     "word": "aí",
+     "start": 28.25,
+     "end": 28.35
+    },
+    {
+     "word": "ele",
+     "start": 28.35,
+     "end": 28.45
+    },
+    {
+     "word": "vai",
+     "start": 28.45,
+     "end": 28.57
+    },
+    {
+     "word": "no",
+     "start": 28.57,
+     "end": 28.67
+    },
+    {
+     "word": "banheiro,",
+     "start": 28.67,
+     "end": 28.97
+    },
+    {
+     "word": "ele",
+     "start": 29.07,
+     "end": 29.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.17,
+   "end": 30.13,
+   "text": "tava só mijando, só que ele fica",
+   "words": [
+    {
+     "word": "tava",
+     "start": 29.17,
+     "end": 29.31
+    },
+    {
+     "word": "só",
+     "start": 29.31,
+     "end": 29.47
+    },
+    {
+     "word": "mijando,",
+     "start": 29.47,
+     "end": 29.79
+    },
+    {
+     "word": "só",
+     "start": 29.85,
+     "end": 29.91
+    },
+    {
+     "word": "que",
+     "start": 29.91,
+     "end": 30.01
+    },
+    {
+     "word": "ele",
+     "start": 30.01,
+     "end": 30.06
+    },
+    {
+     "word": "fica",
+     "start": 30.06,
+     "end": 30.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.17,
+   "end": 30.91,
+   "text": "roletando rios",
+   "words": [
+    {
+     "word": "roletando",
+     "start": 30.17,
+     "end": 30.53
+    },
+    {
+     "word": "rios",
+     "start": 30.53,
+     "end": 30.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.95,
+   "end": 31.69,
+   "text": "mexendo no telefone",
+   "words": [
+    {
+     "word": "mexendo",
+     "start": 30.95,
+     "end": 31.17
+    },
+    {
+     "word": "no",
+     "start": 31.17,
+     "end": 31.27
+    },
+    {
+     "word": "telefone",
+     "start": 31.27,
+     "end": 31.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.73,
+   "end": 32.95,
+   "text": "trocando ideia",
+   "words": [
+    {
+     "word": "trocando",
+     "start": 31.73,
+     "end": 31.97
+    },
+    {
+     "word": "ideia",
+     "start": 31.97,
+     "end": 32.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.99,
+   "end": 33.71,
+   "text": "respondendo não sei",
+   "words": [
+    {
+     "word": "respondendo",
+     "start": 32.99,
+     "end": 33.47
+    },
+    {
+     "word": "não",
+     "start": 33.47,
+     "end": 33.59
+    },
+    {
+     "word": "sei",
+     "start": 33.59,
+     "end": 33.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.75,
+   "end": 34.21,
+   "text": "quem",
+   "words": [
+    {
+     "word": "quem",
+     "start": 33.75,
+     "end": 34.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.25,
+   "end": 35.41,
+   "text": "Eu mijei, o Yuri",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 34.25,
+     "end": 34.47
+    },
+    {
+     "word": "mijei,",
+     "start": 34.47,
+     "end": 34.95
+    },
+    {
+     "word": "o",
+     "start": 35.15,
+     "end": 35.29
+    },
+    {
+     "word": "Yuri",
+     "start": 35.29,
+     "end": 35.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.45,
+   "end": 36.47,
+   "text": "mijou, já voltou",
+   "words": [
+    {
+     "word": "mijou,",
+     "start": 35.45,
+     "end": 35.79
+    },
+    {
+     "word": "já",
+     "start": 35.85,
+     "end": 35.93
+    },
+    {
+     "word": "voltou",
+     "start": 35.93,
+     "end": 36.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.51,
+   "end": 37.11,
+   "text": "e ele tá",
+   "words": [
+    {
+     "word": "e",
+     "start": 36.51,
+     "end": 36.81
+    },
+    {
+     "word": "ele",
+     "start": 36.81,
+     "end": 36.97
+    },
+    {
+     "word": "tá",
+     "start": 36.97,
+     "end": 37.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.15,
+   "end": 37.69,
+   "text": "lá no banheiro",
+   "words": [
+    {
+     "word": "lá",
+     "start": 37.15,
+     "end": 37.25
+    },
+    {
+     "word": "no",
+     "start": 37.25,
+     "end": 37.35
+    },
+    {
+     "word": "banheiro",
+     "start": 37.35,
+     "end": 37.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.73,
+   "end": 38.88,
+   "text": "porque ele não tá cagando, tá?",
+   "words": [
+    {
+     "word": "porque",
+     "start": 37.73,
+     "end": 37.83
+    },
+    {
+     "word": "ele",
+     "start": 37.83,
+     "end": 37.91
+    },
+    {
+     "word": "não",
+     "start": 37.91,
+     "end": 38.01
+    },
+    {
+     "word": "tá",
+     "start": 38.01,
+     "end": 38.13
+    },
+    {
+     "word": "cagando,",
+     "start": 38.13,
+     "end": 38.49
+    },
+    {
+     "word": "tá?",
+     "start": 38.57,
+     "end": 38.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.12,
+   "end": 39.99,
+   "text": "Não tá cagando",
+   "words": [
+    {
+     "word": "Não",
+     "start": 39.12,
+     "end": 39.32
+    },
+    {
+     "word": "tá",
+     "start": 39.32,
+     "end": 39.42
+    },
+    {
+     "word": "cagando",
+     "start": 39.42,
+     "end": 39.99
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

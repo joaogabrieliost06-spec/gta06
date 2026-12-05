@@ -1,0 +1,1106 @@
+{
+ "segments": [
+  {
+   "start": 0.49,
+   "end": 1.13,
+   "text": "Aí tem um bagulho",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 0.49,
+     "end": 0.71
+    },
+    {
+     "word": "tem",
+     "start": 0.71,
+     "end": 0.85
+    },
+    {
+     "word": "um",
+     "start": 0.85,
+     "end": 0.97
+    },
+    {
+     "word": "bagulho",
+     "start": 0.97,
+     "end": 1.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.17,
+   "end": 2.07,
+   "text": "aqui, ó, Mishima",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 1.17,
+     "end": 1.29
+    },
+    {
+     "word": "ó,",
+     "start": 1.37,
+     "end": 1.42
+    },
+    {
+     "word": "Mishima",
+     "start": 1.43,
+     "end": 2.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.11,
+   "end": 2.89,
+   "text": "400 metros",
+   "words": [
+    {
+     "word": "400",
+     "start": 2.11,
+     "end": 2.39
+    },
+    {
+     "word": "metros",
+     "start": 2.39,
+     "end": 2.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.93,
+   "end": 3.84,
+   "text": "de Skywalk",
+   "words": [
+    {
+     "word": "de",
+     "start": 2.93,
+     "end": 3.23
+    },
+    {
+     "word": "Skywalk",
+     "start": 3.23,
+     "end": 3.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.14,
+   "end": 5.14,
+   "text": "esse Mishima aqui",
+   "words": [
+    {
+     "word": "esse",
+     "start": 4.14,
+     "end": 4.52
+    },
+    {
+     "word": "Mishima",
+     "start": 4.52,
+     "end": 4.98
+    },
+    {
+     "word": "aqui",
+     "start": 4.98,
+     "end": 5.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.18,
+   "end": 5.7,
+   "text": "é um, é",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.18,
+     "end": 5.34
+    },
+    {
+     "word": "um,",
+     "start": 5.34,
+     "end": 5.48
+    },
+    {
+     "word": "é",
+     "start": 5.6,
+     "end": 5.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.74,
+   "end": 7.24,
+   "text": "a ponte, né, são",
+   "words": [
+    {
+     "word": "a",
+     "start": 5.74,
+     "end": 6.28
+    },
+    {
+     "word": "ponte,",
+     "start": 6.28,
+     "end": 6.56
+    },
+    {
+     "word": "né,",
+     "start": 6.66,
+     "end": 6.72
+    },
+    {
+     "word": "são",
+     "start": 6.92,
+     "end": 7.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.28,
+   "end": 8.38,
+   "text": "400 metros de ponte",
+   "words": [
+    {
+     "word": "400",
+     "start": 7.28,
+     "end": 7.66
+    },
+    {
+     "word": "metros",
+     "start": 7.66,
+     "end": 8.06
+    },
+    {
+     "word": "de",
+     "start": 8.06,
+     "end": 8.22
+    },
+    {
+     "word": "ponte",
+     "start": 8.22,
+     "end": 8.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.42,
+   "end": 9.35,
+   "text": "suspensa, onde",
+   "words": [
+    {
+     "word": "suspensa,",
+     "start": 8.42,
+     "end": 9.06
+    },
+    {
+     "word": "onde",
+     "start": 9.3,
+     "end": 9.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.38,
+   "end": 10.44,
+   "text": "ou você passa",
+   "words": [
+    {
+     "word": "ou",
+     "start": 9.38,
+     "end": 9.96
+    },
+    {
+     "word": "você",
+     "start": 9.96,
+     "end": 10.2
+    },
+    {
+     "word": "passa",
+     "start": 10.2,
+     "end": 10.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.48,
+   "end": 10.94,
+   "text": "por aqui ou você",
+   "words": [
+    {
+     "word": "por",
+     "start": 10.48,
+     "end": 10.64
+    },
+    {
+     "word": "aqui",
+     "start": 10.64,
+     "end": 10.76
+    },
+    {
+     "word": "ou",
+     "start": 10.76,
+     "end": 10.86
+    },
+    {
+     "word": "você",
+     "start": 10.86,
+     "end": 10.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.98,
+   "end": 11.65,
+   "text": "não passa",
+   "words": [
+    {
+     "word": "não",
+     "start": 10.98,
+     "end": 11.1
+    },
+    {
+     "word": "passa",
+     "start": 11.1,
+     "end": 11.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.28,
+   "end": 13.51,
+   "text": "não tem que fazer medo",
+   "words": [
+    {
+     "word": "não",
+     "start": 12.28,
+     "end": 12.36
+    },
+    {
+     "word": "tem",
+     "start": 12.36,
+     "end": 12.48
+    },
+    {
+     "word": "que",
+     "start": 12.48,
+     "end": 12.58
+    },
+    {
+     "word": "fazer",
+     "start": 12.58,
+     "end": 12.76
+    },
+    {
+     "word": "medo",
+     "start": 12.76,
+     "end": 13.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.07,
+   "end": 15.86,
+   "text": "de altura",
+   "words": [
+    {
+     "word": "de",
+     "start": 15.07,
+     "end": 15.25
+    },
+    {
+     "word": "altura",
+     "start": 15.25,
+     "end": 15.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.83,
+   "end": 17.89,
+   "text": "Você passa por aqui",
+   "words": [
+    {
+     "word": "Você",
+     "start": 16.83,
+     "end": 17.19
+    },
+    {
+     "word": "passa",
+     "start": 17.19,
+     "end": 17.55
+    },
+    {
+     "word": "por",
+     "start": 17.55,
+     "end": 17.77
+    },
+    {
+     "word": "aqui",
+     "start": 17.77,
+     "end": 17.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.93,
+   "end": 18.72,
+   "text": "ou você não",
+   "words": [
+    {
+     "word": "ou",
+     "start": 17.93,
+     "end": 18.03
+    },
+    {
+     "word": "você",
+     "start": 18.03,
+     "end": 18.21
+    },
+    {
+     "word": "não",
+     "start": 18.21,
+     "end": 18.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.38,
+   "end": 20.12,
+   "text": "Moleque, mas",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 19.38,
+     "end": 20.0
+    },
+    {
+     "word": "mas",
+     "start": 20.06,
+     "end": 20.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.16,
+   "end": 21.02,
+   "text": "é passado aqui",
+   "words": [
+    {
+     "word": "é",
+     "start": 20.16,
+     "end": 20.36
+    },
+    {
+     "word": "passado",
+     "start": 20.36,
+     "end": 20.82
+    },
+    {
+     "word": "aqui",
+     "start": 20.82,
+     "end": 21.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.06,
+   "end": 22.53,
+   "text": "o bagulho Então, se você tem",
+   "words": [
+    {
+     "word": "o",
+     "start": 21.06,
+     "end": 21.16
+    },
+    {
+     "word": "bagulho",
+     "start": 21.16,
+     "end": 21.48
+    },
+    {
+     "word": "Então,",
+     "start": 21.48,
+     "end": 21.9
+    },
+    {
+     "word": "se",
+     "start": 22.13,
+     "end": 22.27
+    },
+    {
+     "word": "você",
+     "start": 22.27,
+     "end": 22.33
+    },
+    {
+     "word": "tem",
+     "start": 22.33,
+     "end": 22.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.57,
+   "end": 23.44,
+   "text": "medo de altura",
+   "words": [
+    {
+     "word": "medo",
+     "start": 22.57,
+     "end": 22.75
+    },
+    {
+     "word": "de",
+     "start": 22.75,
+     "end": 22.85
+    },
+    {
+     "word": "altura",
+     "start": 22.85,
+     "end": 23.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.96,
+   "end": 24.67,
+   "text": "tá lascado",
+   "words": [
+    {
+     "word": "tá",
+     "start": 23.96,
+     "end": 24.16
+    },
+    {
+     "word": "lascado",
+     "start": 24.16,
+     "end": 24.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.71,
+   "end": 25.82,
+   "text": "Diga aí",
+   "words": [
+    {
+     "word": "Diga",
+     "start": 24.71,
+     "end": 25.31
+    },
+    {
+     "word": "aí",
+     "start": 25.31,
+     "end": 25.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.87,
+   "end": 27.37,
+   "text": "mano, não tem como",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 26.87,
+     "end": 27.09
+    },
+    {
+     "word": "não",
+     "start": 27.17,
+     "end": 27.23
+    },
+    {
+     "word": "tem",
+     "start": 27.23,
+     "end": 27.28
+    },
+    {
+     "word": "como",
+     "start": 27.28,
+     "end": 27.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.41,
+   "end": 28.26,
+   "text": "cair aqui não, viado",
+   "words": [
+    {
+     "word": "cair",
+     "start": 27.41,
+     "end": 27.55
+    },
+    {
+     "word": "aqui",
+     "start": 27.55,
+     "end": 27.65
+    },
+    {
+     "word": "não,",
+     "start": 27.65,
+     "end": 27.77
+    },
+    {
+     "word": "viado",
+     "start": 27.83,
+     "end": 28.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.26,
+   "end": 29.92,
+   "text": "Viado, o tamanho",
+   "words": [
+    {
+     "word": "Viado,",
+     "start": 29.26,
+     "end": 29.62
+    },
+    {
+     "word": "o",
+     "start": 29.72,
+     "end": 29.78
+    },
+    {
+     "word": "tamanho",
+     "start": 29.78,
+     "end": 29.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.96,
+   "end": 30.74,
+   "text": "dessa porra aqui",
+   "words": [
+    {
+     "word": "dessa",
+     "start": 29.96,
+     "end": 30.16
+    },
+    {
+     "word": "porra",
+     "start": 30.16,
+     "end": 30.54
+    },
+    {
+     "word": "aqui",
+     "start": 30.54,
+     "end": 30.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.78,
+   "end": 31.65,
+   "text": "mano É",
+   "words": [
+    {
+     "word": "mano",
+     "start": 30.78,
+     "end": 30.9
+    },
+    {
+     "word": "É",
+     "start": 30.9,
+     "end": 31.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.69,
+   "end": 32.33,
+   "text": "aí são quatro, né",
+   "words": [
+    {
+     "word": "aí",
+     "start": 31.69,
+     "end": 31.75
+    },
+    {
+     "word": "são",
+     "start": 31.75,
+     "end": 31.85
+    },
+    {
+     "word": "quatro,",
+     "start": 31.85,
+     "end": 32.21
+    },
+    {
+     "word": "né",
+     "start": 32.27,
+     "end": 32.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.37,
+   "end": 33.36,
+   "text": "É, mano",
+   "words": [
+    {
+     "word": "É,",
+     "start": 32.37,
+     "end": 32.87
+    },
+    {
+     "word": "mano",
+     "start": 32.99,
+     "end": 33.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.03,
+   "end": 35.05,
+   "text": "É incaível aqui",
+   "words": [
+    {
+     "word": "É",
+     "start": 34.03,
+     "end": 34.39
+    },
+    {
+     "word": "incaível",
+     "start": 34.39,
+     "end": 34.75
+    },
+    {
+     "word": "aqui",
+     "start": 34.75,
+     "end": 35.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.09,
+   "end": 36.41,
+   "text": "mas balança Moleque",
+   "words": [
+    {
+     "word": "mas",
+     "start": 35.09,
+     "end": 35.19
+    },
+    {
+     "word": "balança",
+     "start": 35.19,
+     "end": 35.67
+    },
+    {
+     "word": "Moleque",
+     "start": 35.67,
+     "end": 36.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.45,
+   "end": 37.45,
+   "text": "balança pra caralho",
+   "words": [
+    {
+     "word": "balança",
+     "start": 36.45,
+     "end": 36.75
+    },
+    {
+     "word": "pra",
+     "start": 36.75,
+     "end": 36.95
+    },
+    {
+     "word": "caralho",
+     "start": 36.95,
+     "end": 37.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.49,
+   "end": 38.49,
+   "text": "O viado balança",
+   "words": [
+    {
+     "word": "O",
+     "start": 37.49,
+     "end": 37.61
+    },
+    {
+     "word": "viado",
+     "start": 37.61,
+     "end": 37.99
+    },
+    {
+     "word": "balança",
+     "start": 37.99,
+     "end": 38.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.53,
+   "end": 40.12,
+   "text": "muito, mano Ou",
+   "words": [
+    {
+     "word": "muito,",
+     "start": 38.53,
+     "end": 39.05
+    },
+    {
+     "word": "mano",
+     "start": 39.09,
+     "end": 39.39
+    },
+    {
+     "word": "Ou",
+     "start": 39.39,
+     "end": 40.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.18,
+   "end": 41.51,
+   "text": "isso que não entra só na ponta, tá?",
+   "words": [
+    {
+     "word": "isso",
+     "start": 40.18,
+     "end": 40.3
+    },
+    {
+     "word": "que",
+     "start": 40.3,
+     "end": 40.36
+    },
+    {
+     "word": "não",
+     "start": 40.36,
+     "end": 40.42
+    },
+    {
+     "word": "entra",
+     "start": 40.42,
+     "end": 40.54
+    },
+    {
+     "word": "só",
+     "start": 40.54,
+     "end": 40.68
+    },
+    {
+     "word": "na",
+     "start": 40.68,
+     "end": 40.8
+    },
+    {
+     "word": "ponta,",
+     "start": 40.8,
+     "end": 41.16
+    },
+    {
+     "word": "tá?",
+     "start": 41.18,
+     "end": 41.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.59,
+   "end": 43.16,
+   "text": "Que isso, mané",
+   "words": [
+    {
+     "word": "Que",
+     "start": 41.59,
+     "end": 41.77
+    },
+    {
+     "word": "isso,",
+     "start": 41.77,
+     "end": 42.43
+    },
+    {
+     "word": "mané",
+     "start": 42.61,
+     "end": 43.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.64,
+   "end": 44.94,
+   "text": "Que isso Mano, me",
+   "words": [
+    {
+     "word": "Que",
+     "start": 43.64,
+     "end": 44.08
+    },
+    {
+     "word": "isso",
+     "start": 44.08,
+     "end": 44.46
+    },
+    {
+     "word": "Mano,",
+     "start": 44.46,
+     "end": 44.8
+    },
+    {
+     "word": "me",
+     "start": 44.86,
+     "end": 44.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.98,
+   "end": 45.73,
+   "text": "empresta Deixa eu só",
+   "words": [
+    {
+     "word": "empresta",
+     "start": 44.98,
+     "end": 45.32
+    },
+    {
+     "word": "Deixa",
+     "start": 45.32,
+     "end": 45.56
+    },
+    {
+     "word": "eu",
+     "start": 45.56,
+     "end": 45.68
+    },
+    {
+     "word": "só",
+     "start": 45.68,
+     "end": 45.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.76,
+   "end": 46.3,
+   "text": "pegar minha câmera",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 45.76,
+     "end": 45.96
+    },
+    {
+     "word": "minha",
+     "start": 45.96,
+     "end": 46.1
+    },
+    {
+     "word": "câmera",
+     "start": 46.1,
+     "end": 46.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.34,
+   "end": 47.43,
+   "text": "Segura aqui rapidão",
+   "words": [
+    {
+     "word": "Segura",
+     "start": 46.34,
+     "end": 46.64
+    },
+    {
+     "word": "aqui",
+     "start": 46.64,
+     "end": 46.76
+    },
+    {
+     "word": "rapidão",
+     "start": 46.76,
+     "end": 47.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.25,
+   "end": 49.03,
+   "text": "Segura aqui, mãe Vai",
+   "words": [
+    {
+     "word": "Segura",
+     "start": 48.25,
+     "end": 48.61
+    },
+    {
+     "word": "aqui,",
+     "start": 48.61,
+     "end": 48.75
+    },
+    {
+     "word": "mãe",
+     "start": 48.75,
+     "end": 48.89
+    },
+    {
+     "word": "Vai",
+     "start": 48.89,
+     "end": 49.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.07,
+   "end": 50.41,
+   "text": "filmando aí Que eu vou só pegar minha câmera",
+   "words": [
+    {
+     "word": "filmando",
+     "start": 49.07,
+     "end": 49.43
+    },
+    {
+     "word": "aí",
+     "start": 49.43,
+     "end": 49.51
+    },
+    {
+     "word": "Que",
+     "start": 49.51,
+     "end": 49.57
+    },
+    {
+     "word": "eu",
+     "start": 49.57,
+     "end": 49.65
+    },
+    {
+     "word": "vou",
+     "start": 49.65,
+     "end": 49.73
+    },
+    {
+     "word": "só",
+     "start": 49.73,
+     "end": 49.83
+    },
+    {
+     "word": "pegar",
+     "start": 49.83,
+     "end": 50.05
+    },
+    {
+     "word": "minha",
+     "start": 50.05,
+     "end": 50.19
+    },
+    {
+     "word": "câmera",
+     "start": 50.19,
+     "end": 50.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.45,
+   "end": 50.97,
+   "text": "Pra tentar bater",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 50.45,
+     "end": 50.65
+    },
+    {
+     "word": "tentar",
+     "start": 50.65,
+     "end": 50.81
+    },
+    {
+     "word": "bater",
+     "start": 50.81,
+     "end": 50.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.01,
+   "end": 52.02,
+   "text": "uma foto ali, mano",
+   "words": [
+    {
+     "word": "uma",
+     "start": 51.01,
+     "end": 51.17
+    },
+    {
+     "word": "foto",
+     "start": 51.17,
+     "end": 51.45
+    },
+    {
+     "word": "ali,",
+     "start": 51.45,
+     "end": 51.61
+    },
+    {
+     "word": "mano",
+     "start": 51.65,
+     "end": 52.02
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

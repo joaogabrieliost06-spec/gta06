@@ -1,0 +1,1011 @@
+{
+ "segments": [
+  {
+   "start": 0.59,
+   "end": 1.39,
+   "text": "Mano, que absurdo",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.59,
+     "end": 0.81
+    },
+    {
+     "word": "que",
+     "start": 0.81,
+     "end": 0.99
+    },
+    {
+     "word": "absurdo",
+     "start": 0.99,
+     "end": 1.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.43,
+   "end": 2.24,
+   "text": "isso aqui, cara",
+   "words": [
+    {
+     "word": "isso",
+     "start": 1.43,
+     "end": 1.55
+    },
+    {
+     "word": "aqui,",
+     "start": 1.55,
+     "end": 1.73
+    },
+    {
+     "word": "cara",
+     "start": 1.85,
+     "end": 2.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.75,
+   "end": 4.33,
+   "text": "cara, tô feliz Mano, que eu fiquei",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 2.75,
+     "end": 2.95
+    },
+    {
+     "word": "tô",
+     "start": 3.05,
+     "end": 3.17
+    },
+    {
+     "word": "feliz",
+     "start": 3.17,
+     "end": 3.53
+    },
+    {
+     "word": "Mano,",
+     "start": 3.53,
+     "end": 3.97
+    },
+    {
+     "word": "que",
+     "start": 4.01,
+     "end": 4.13
+    },
+    {
+     "word": "eu",
+     "start": 4.13,
+     "end": 4.21
+    },
+    {
+     "word": "fiquei",
+     "start": 4.21,
+     "end": 4.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.37,
+   "end": 5.01,
+   "text": "com medo de vir",
+   "words": [
+    {
+     "word": "com",
+     "start": 4.37,
+     "end": 4.59
+    },
+    {
+     "word": "medo",
+     "start": 4.59,
+     "end": 4.75
+    },
+    {
+     "word": "de",
+     "start": 4.75,
+     "end": 4.89
+    },
+    {
+     "word": "vir",
+     "start": 4.89,
+     "end": 5.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.05,
+   "end": 5.73,
+   "text": "aqui duas horas",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 5.05,
+     "end": 5.21
+    },
+    {
+     "word": "duas",
+     "start": 5.21,
+     "end": 5.47
+    },
+    {
+     "word": "horas",
+     "start": 5.47,
+     "end": 5.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.77,
+   "end": 6.47,
+   "text": "e a conexão não",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.77,
+     "end": 5.89
+    },
+    {
+     "word": "a",
+     "start": 5.89,
+     "end": 5.97
+    },
+    {
+     "word": "conexão",
+     "start": 5.97,
+     "end": 6.37
+    },
+    {
+     "word": "não",
+     "start": 6.37,
+     "end": 6.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.51,
+   "end": 7.34,
+   "text": "funcionar",
+   "words": [
+    {
+     "word": "funcionar",
+     "start": 6.51,
+     "end": 7.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.41,
+   "end": 9.92,
+   "text": "De dar ruim, tá",
+   "words": [
+    {
+     "word": "De",
+     "start": 8.41,
+     "end": 8.81
+    },
+    {
+     "word": "dar",
+     "start": 8.81,
+     "end": 9.21
+    },
+    {
+     "word": "ruim,",
+     "start": 9.21,
+     "end": 9.53
+    },
+    {
+     "word": "tá",
+     "start": 9.87,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.95,
+   "end": 10.55,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 9.95,
+     "end": 10.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.79,
+   "end": 11.43,
+   "text": "Então assim, eu fiquei com medo",
+   "words": [
+    {
+     "word": "Então",
+     "start": 10.79,
+     "end": 10.95
+    },
+    {
+     "word": "assim,",
+     "start": 10.95,
+     "end": 11.05
+    },
+    {
+     "word": "eu",
+     "start": 11.11,
+     "end": 11.17
+    },
+    {
+     "word": "fiquei",
+     "start": 11.17,
+     "end": 11.23
+    },
+    {
+     "word": "com",
+     "start": 11.23,
+     "end": 11.33
+    },
+    {
+     "word": "medo",
+     "start": 11.33,
+     "end": 11.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.47,
+   "end": 12.01,
+   "text": "de a conexão não",
+   "words": [
+    {
+     "word": "de",
+     "start": 11.47,
+     "end": 11.53
+    },
+    {
+     "word": "a",
+     "start": 11.53,
+     "end": 11.59
+    },
+    {
+     "word": "conexão",
+     "start": 11.59,
+     "end": 11.91
+    },
+    {
+     "word": "não",
+     "start": 11.91,
+     "end": 12.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.05,
+   "end": 13.56,
+   "text": "funcionar E da gente",
+   "words": [
+    {
+     "word": "funcionar",
+     "start": 12.05,
+     "end": 12.59
+    },
+    {
+     "word": "E",
+     "start": 12.59,
+     "end": 13.05
+    },
+    {
+     "word": "da",
+     "start": 13.3,
+     "end": 13.42
+    },
+    {
+     "word": "gente",
+     "start": 13.42,
+     "end": 13.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.6,
+   "end": 14.42,
+   "text": "ter o bagulho todo",
+   "words": [
+    {
+     "word": "ter",
+     "start": 13.6,
+     "end": 13.82
+    },
+    {
+     "word": "o",
+     "start": 13.82,
+     "end": 13.98
+    },
+    {
+     "word": "bagulho",
+     "start": 13.98,
+     "end": 14.3
+    },
+    {
+     "word": "todo",
+     "start": 14.3,
+     "end": 14.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.46,
+   "end": 15.84,
+   "text": "nublado, viado, tá ligado?",
+   "words": [
+    {
+     "word": "nublado,",
+     "start": 14.46,
+     "end": 14.92
+    },
+    {
+     "word": "viado,",
+     "start": 15.02,
+     "end": 15.28
+    },
+    {
+     "word": "tá",
+     "start": 15.48,
+     "end": 15.54
+    },
+    {
+     "word": "ligado?",
+     "start": 15.54,
+     "end": 15.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.88,
+   "end": 16.88,
+   "text": "Porque eu nem sabia que na verdade",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 15.88,
+     "end": 15.96
+    },
+    {
+     "word": "eu",
+     "start": 15.96,
+     "end": 16.18
+    },
+    {
+     "word": "nem",
+     "start": 16.18,
+     "end": 16.28
+    },
+    {
+     "word": "sabia",
+     "start": 16.28,
+     "end": 16.54
+    },
+    {
+     "word": "que",
+     "start": 16.54,
+     "end": 16.64
+    },
+    {
+     "word": "na",
+     "start": 16.64,
+     "end": 16.72
+    },
+    {
+     "word": "verdade",
+     "start": 16.72,
+     "end": 16.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.92,
+   "end": 17.48,
+   "text": "que o Monte Fuji",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.92,
+     "end": 17.08
+    },
+    {
+     "word": "o",
+     "start": 17.08,
+     "end": 17.13
+    },
+    {
+     "word": "Monte",
+     "start": 17.13,
+     "end": 17.22
+    },
+    {
+     "word": "Fuji",
+     "start": 17.22,
+     "end": 17.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.52,
+   "end": 18.51,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 17.52,
+     "end": 18.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.95,
+   "end": 20.01,
+   "text": "sem meme. Eu não",
+   "words": [
+    {
+     "word": "sem",
+     "start": 18.95,
+     "end": 19.23
+    },
+    {
+     "word": "meme.",
+     "start": 19.23,
+     "end": 19.43
+    },
+    {
+     "word": "Eu",
+     "start": 19.43,
+     "end": 19.93
+    },
+    {
+     "word": "não",
+     "start": 19.93,
+     "end": 20.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.05,
+   "end": 20.67,
+   "text": "sabia que o Monte",
+   "words": [
+    {
+     "word": "sabia",
+     "start": 20.05,
+     "end": 20.33
+    },
+    {
+     "word": "que",
+     "start": 20.33,
+     "end": 20.45
+    },
+    {
+     "word": "o",
+     "start": 20.45,
+     "end": 20.53
+    },
+    {
+     "word": "Monte",
+     "start": 20.53,
+     "end": 20.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.71,
+   "end": 21.91,
+   "text": "Fuji era aqui",
+   "words": [
+    {
+     "word": "Fuji",
+     "start": 20.71,
+     "end": 21.09
+    },
+    {
+     "word": "era",
+     "start": 21.09,
+     "end": 21.75
+    },
+    {
+     "word": "aqui",
+     "start": 21.75,
+     "end": 21.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.95,
+   "end": 22.56,
+   "text": "do lado",
+   "words": [
+    {
+     "word": "do",
+     "start": 21.95,
+     "end": 22.07
+    },
+    {
+     "word": "lado",
+     "start": 22.07,
+     "end": 22.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.24,
+   "end": 24.03,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 23.24,
+     "end": 23.46
+    },
+    {
+     "word": "ligado?",
+     "start": 23.46,
+     "end": 24.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.11,
+   "end": 25.71,
+   "text": "Eu achei que ele",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 24.11,
+     "end": 24.35
+    },
+    {
+     "word": "achei",
+     "start": 24.35,
+     "end": 24.65
+    },
+    {
+     "word": "que",
+     "start": 24.65,
+     "end": 24.95
+    },
+    {
+     "word": "ele",
+     "start": 24.95,
+     "end": 25.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.75,
+   "end": 27.62,
+   "text": "era, ele era, eu",
+   "words": [
+    {
+     "word": "era,",
+     "start": 25.75,
+     "end": 25.97
+    },
+    {
+     "word": "ele",
+     "start": 26.15,
+     "end": 26.39
+    },
+    {
+     "word": "era,",
+     "start": 26.39,
+     "end": 26.63
+    },
+    {
+     "word": "eu",
+     "start": 26.89,
+     "end": 27.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.29,
+   "end": 28.77,
+   "text": "achei que o Monte",
+   "words": [
+    {
+     "word": "achei",
+     "start": 28.29,
+     "end": 28.47
+    },
+    {
+     "word": "que",
+     "start": 28.47,
+     "end": 28.59
+    },
+    {
+     "word": "o",
+     "start": 28.59,
+     "end": 28.65
+    },
+    {
+     "word": "Monte",
+     "start": 28.65,
+     "end": 28.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.81,
+   "end": 29.76,
+   "text": "Fuji ele era",
+   "words": [
+    {
+     "word": "Fuji",
+     "start": 28.81,
+     "end": 29.07
+    },
+    {
+     "word": "ele",
+     "start": 29.07,
+     "end": 29.25
+    },
+    {
+     "word": "era",
+     "start": 29.25,
+     "end": 29.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.63,
+   "end": 31.19,
+   "text": "Não era aqui",
+   "words": [
+    {
+     "word": "Não",
+     "start": 30.63,
+     "end": 30.95
+    },
+    {
+     "word": "era",
+     "start": 30.95,
+     "end": 31.09
+    },
+    {
+     "word": "aqui",
+     "start": 31.09,
+     "end": 31.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.23,
+   "end": 32.03,
+   "text": "próximo, tá ligado?",
+   "words": [
+    {
+     "word": "próximo,",
+     "start": 31.23,
+     "end": 31.59
+    },
+    {
+     "word": "tá",
+     "start": 31.71,
+     "end": 31.76
+    },
+    {
+     "word": "ligado?",
+     "start": 31.76,
+     "end": 32.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.07,
+   "end": 33.25,
+   "text": "Que a gente só ia ver a cabecinha",
+   "words": [
+    {
+     "word": "Que",
+     "start": 32.07,
+     "end": 32.09
+    },
+    {
+     "word": "a",
+     "start": 32.09,
+     "end": 32.17
+    },
+    {
+     "word": "gente",
+     "start": 32.17,
+     "end": 32.23
+    },
+    {
+     "word": "só",
+     "start": 32.23,
+     "end": 32.35
+    },
+    {
+     "word": "ia",
+     "start": 32.35,
+     "end": 32.45
+    },
+    {
+     "word": "ver",
+     "start": 32.45,
+     "end": 32.59
+    },
+    {
+     "word": "a",
+     "start": 32.59,
+     "end": 32.89
+    },
+    {
+     "word": "cabecinha",
+     "start": 32.89,
+     "end": 33.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.29,
+   "end": 34.01,
+   "text": "dele de longe",
+   "words": [
+    {
+     "word": "dele",
+     "start": 33.29,
+     "end": 33.45
+    },
+    {
+     "word": "de",
+     "start": 33.45,
+     "end": 33.79
+    },
+    {
+     "word": "longe",
+     "start": 33.79,
+     "end": 34.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.05,
+   "end": 34.65,
+   "text": "A minha ideia era",
+   "words": [
+    {
+     "word": "A",
+     "start": 34.05,
+     "end": 34.29
+    },
+    {
+     "word": "minha",
+     "start": 34.29,
+     "end": 34.39
+    },
+    {
+     "word": "ideia",
+     "start": 34.39,
+     "end": 34.55
+    },
+    {
+     "word": "era",
+     "start": 34.55,
+     "end": 34.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.69,
+   "end": 35.35,
+   "text": "vir nesse bagulho",
+   "words": [
+    {
+     "word": "vir",
+     "start": 34.69,
+     "end": 34.83
+    },
+    {
+     "word": "nesse",
+     "start": 34.83,
+     "end": 35.03
+    },
+    {
+     "word": "bagulho",
+     "start": 35.03,
+     "end": 35.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.39,
+   "end": 36.41,
+   "text": "aqui Ter as trilhas",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 35.39,
+     "end": 35.57
+    },
+    {
+     "word": "Ter",
+     "start": 35.57,
+     "end": 35.81
+    },
+    {
+     "word": "as",
+     "start": 35.81,
+     "end": 36.01
+    },
+    {
+     "word": "trilhas",
+     "start": 36.01,
+     "end": 36.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.45,
+   "end": 36.93,
+   "text": "fazer um conteúdo",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 36.45,
+     "end": 36.59
+    },
+    {
+     "word": "um",
+     "start": 36.59,
+     "end": 36.69
+    },
+    {
+     "word": "conteúdo",
+     "start": 36.69,
+     "end": 36.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.97,
+   "end": 37.45,
+   "text": "aqui com vocês",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 36.97,
+     "end": 37.15
+    },
+    {
+     "word": "com",
+     "start": 37.15,
+     "end": 37.25
+    },
+    {
+     "word": "vocês",
+     "start": 37.25,
+     "end": 37.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.49,
+   "end": 38.31,
+   "text": "diferente no Japão",
+   "words": [
+    {
+     "word": "diferente",
+     "start": 37.49,
+     "end": 37.77
+    },
+    {
+     "word": "no",
+     "start": 37.77,
+     "end": 37.97
+    },
+    {
+     "word": "Japão",
+     "start": 37.97,
+     "end": 38.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.35,
+   "end": 39.21,
+   "text": "Mas olha o tamanho",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 38.35,
+     "end": 38.81
+    },
+    {
+     "word": "olha",
+     "start": 38.89,
+     "end": 39.03
+    },
+    {
+     "word": "o",
+     "start": 39.03,
+     "end": 39.13
+    },
+    {
+     "word": "tamanho",
+     "start": 39.13,
+     "end": 39.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.25,
+   "end": 39.93,
+   "text": "dessa ponte aqui",
+   "words": [
+    {
+     "word": "dessa",
+     "start": 39.25,
+     "end": 39.43
+    },
+    {
+     "word": "ponte",
+     "start": 39.43,
+     "end": 39.75
+    },
+    {
+     "word": "aqui",
+     "start": 39.75,
+     "end": 39.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.97,
+   "end": 40.57,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 39.97,
+     "end": 40.57
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
