@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Bazabo, estagiário, Yuri, Monte Fuji, Japão, casaco, lona do circo, Wally, Jornal Nacional, mandou 10 reais, chat, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:22", "fim": "0:02:11", "titulo": "EU TÔ BEM VESTIDO, VOCÊS QUE NÃO ENTENDEM"},
+  {"id": "02", "inicio": "0:10:26", "fim": "0:11:08", "titulo": "QUEM É ESSE MENDIGO NO COBERTOR?"},
+  {"id": "03", "inicio": "0:13:10", "fim": "0:13:57", "titulo": "O MONTE FUJI É IGUAL A..."},
+  {"id": "04", "inicio": "0:15:35", "fim": "0:16:19", "titulo": "PEGOU A LONA DO CIRCO PRA FAZER CASACO"},
+  {"id": "05", "inicio": "0:17:34", "fim": "0:18:36", "titulo": "FANTASIA DE WALLY"}
+ ]
+}
