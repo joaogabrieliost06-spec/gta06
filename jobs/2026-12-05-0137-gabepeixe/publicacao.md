@@ -1,8 +1,8 @@
 # Cortes: Gabepeixe, IRL no Japão dia 2 (05/12/2026, bloco das 01:37 UTC)
 
-## 01: Comprou relógio falsificado no Japão
-- **Título:** "COMPROU RELÓGIO FALSIFICADO NO JAPÃO" ⌚ Gabepeixe
-- **Descrição:** A galera descobre que a compra de ontem era falsificada e o chat não perdoa. Créditos: Gabepeixe – https://kick.com/gabepeixe
+## 01: Comprou moletom falsificado no Japão
+- **Título:** "COMPROU MOLETOM FALSIFICADO NO JAPÃO" 👕 Gabepeixe
+- **Descrição:** Depois de falar de relógio e Receita Federal, a galera descobre que o moletom comprado ontem era falsificado. Créditos: Gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #irl #cortesdelive #shorts
 - **Thumbnail:** Gabi rindo + texto "FALSIFICADO?"
 
