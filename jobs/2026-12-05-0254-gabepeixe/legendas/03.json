@@ -1,0 +1,736 @@
+{
+ "segments": [
+  {
+   "start": 0.75,
+   "end": 1.84,
+   "text": "A gente passou por aqui?",
+   "words": [
+    {
+     "word": "A",
+     "start": 0.75,
+     "end": 0.95
+    },
+    {
+     "word": "gente",
+     "start": 0.95,
+     "end": 1.0
+    },
+    {
+     "word": "passou",
+     "start": 1.0,
+     "end": 1.21
+    },
+    {
+     "word": "por",
+     "start": 1.21,
+     "end": 1.41
+    },
+    {
+     "word": "aqui?",
+     "start": 1.41,
+     "end": 1.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.36,
+   "end": 3.45,
+   "text": "Tô sentindo",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 2.36,
+     "end": 2.57
+    },
+    {
+     "word": "sentindo",
+     "start": 2.57,
+     "end": 3.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.8,
+   "end": 5.15,
+   "text": "um cheirinho de fritura, mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 3.8,
+     "end": 3.86
+    },
+    {
+     "word": "cheirinho",
+     "start": 3.86,
+     "end": 4.12
+    },
+    {
+     "word": "de",
+     "start": 4.12,
+     "end": 4.2
+    },
+    {
+     "word": "fritura,",
+     "start": 4.2,
+     "end": 4.7
+    },
+    {
+     "word": "mano",
+     "start": 4.74,
+     "end": 5.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.81,
+   "end": 6.73,
+   "text": "Nossa, o solzinho",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 5.81,
+     "end": 6.37
+    },
+    {
+     "word": "o",
+     "start": 6.43,
+     "end": 6.49
+    },
+    {
+     "word": "solzinho",
+     "start": 6.49,
+     "end": 6.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.77,
+   "end": 7.54,
+   "text": "aqui bate legal",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 6.77,
+     "end": 6.91
+    },
+    {
+     "word": "bate",
+     "start": 6.91,
+     "end": 7.11
+    },
+    {
+     "word": "legal",
+     "start": 7.11,
+     "end": 7.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.58,
+   "end": 8.76,
+   "text": "Mano, estava um frio",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 7.58,
+     "end": 8.24
+    },
+    {
+     "word": "estava",
+     "start": 8.26,
+     "end": 8.4
+    },
+    {
+     "word": "um",
+     "start": 8.4,
+     "end": 8.58
+    },
+    {
+     "word": "frio",
+     "start": 8.58,
+     "end": 8.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.8,
+   "end": 9.28,
+   "text": "da porra ali",
+   "words": [
+    {
+     "word": "da",
+     "start": 8.8,
+     "end": 8.9
+    },
+    {
+     "word": "porra",
+     "start": 8.9,
+     "end": 9.2
+    },
+    {
+     "word": "ali",
+     "start": 9.2,
+     "end": 9.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.32,
+   "end": 10.36,
+   "text": "de baixo Mano, frião",
+   "words": [
+    {
+     "word": "de",
+     "start": 9.32,
+     "end": 9.42
+    },
+    {
+     "word": "baixo",
+     "start": 9.42,
+     "end": 9.58
+    },
+    {
+     "word": "Mano,",
+     "start": 9.58,
+     "end": 10.0
+    },
+    {
+     "word": "frião",
+     "start": 10.1,
+     "end": 10.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.4,
+   "end": 11.17,
+   "text": "Quando",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 10.4,
+     "end": 11.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.48,
+   "end": 12.12,
+   "text": "pega esse solzinho",
+   "words": [
+    {
+     "word": "pega",
+     "start": 11.48,
+     "end": 11.72
+    },
+    {
+     "word": "esse",
+     "start": 11.72,
+     "end": 11.84
+    },
+    {
+     "word": "solzinho",
+     "start": 11.84,
+     "end": 12.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.16,
+   "end": 12.86,
+   "text": "fica gostosinho",
+   "words": [
+    {
+     "word": "fica",
+     "start": 12.16,
+     "end": 12.28
+    },
+    {
+     "word": "gostosinho",
+     "start": 12.28,
+     "end": 12.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.9,
+   "end": 13.5,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 12.9,
+     "end": 13.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.46,
+   "end": 19.42,
+   "text": "tudo organizadinho",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 18.46,
+     "end": 18.58
+    },
+    {
+     "word": "organizadinho",
+     "start": 18.58,
+     "end": 19.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.46,
+   "end": 20.65,
+   "text": "Os caras botam tudo",
+   "words": [
+    {
+     "word": "Os",
+     "start": 19.46,
+     "end": 19.84
+    },
+    {
+     "word": "caras",
+     "start": 20.15,
+     "end": 20.33
+    },
+    {
+     "word": "botam",
+     "start": 20.33,
+     "end": 20.57
+    },
+    {
+     "word": "tudo",
+     "start": 20.57,
+     "end": 20.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.69,
+   "end": 21.73,
+   "text": "separadinho, cara",
+   "words": [
+    {
+     "word": "separadinho,",
+     "start": 20.69,
+     "end": 21.47
+    },
+    {
+     "word": "cara",
+     "start": 21.51,
+     "end": 21.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.77,
+   "end": 23.56,
+   "text": "De verdade mesmo Ó",
+   "words": [
+    {
+     "word": "De",
+     "start": 21.77,
+     "end": 22.21
+    },
+    {
+     "word": "verdade",
+     "start": 22.21,
+     "end": 22.49
+    },
+    {
+     "word": "mesmo",
+     "start": 22.49,
+     "end": 22.85
+    },
+    {
+     "word": "Ó",
+     "start": 22.85,
+     "end": 23.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.85,
+   "end": 25.33,
+   "text": "aqui eu acho",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 24.85,
+     "end": 25.13
+    },
+    {
+     "word": "eu",
+     "start": 25.13,
+     "end": 25.25
+    },
+    {
+     "word": "acho",
+     "start": 25.25,
+     "end": 25.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.37,
+   "end": 26.66,
+   "text": "que é a tirolesa",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.37,
+     "end": 25.47
+    },
+    {
+     "word": "é",
+     "start": 25.47,
+     "end": 25.55
+    },
+    {
+     "word": "a",
+     "start": 25.55,
+     "end": 25.75
+    },
+    {
+     "word": "tirolesa",
+     "start": 25.75,
+     "end": 26.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.98,
+   "end": 27.91,
+   "text": "né Pô",
+   "words": [
+    {
+     "word": "né",
+     "start": 26.98,
+     "end": 27.08
+    },
+    {
+     "word": "Pô",
+     "start": 27.08,
+     "end": 27.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.23,
+   "end": 28.87,
+   "text": "no Japão os caras",
+   "words": [
+    {
+     "word": "no",
+     "start": 28.23,
+     "end": 28.31
+    },
+    {
+     "word": "Japão",
+     "start": 28.31,
+     "end": 28.59
+    },
+    {
+     "word": "os",
+     "start": 28.59,
+     "end": 28.71
+    },
+    {
+     "word": "caras",
+     "start": 28.71,
+     "end": 28.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.91,
+   "end": 29.63,
+   "text": "são realmente muito",
+   "words": [
+    {
+     "word": "são",
+     "start": 28.91,
+     "end": 29.07
+    },
+    {
+     "word": "realmente",
+     "start": 29.07,
+     "end": 29.43
+    },
+    {
+     "word": "muito",
+     "start": 29.43,
+     "end": 29.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.67,
+   "end": 30.25,
+   "text": "educados, muito",
+   "words": [
+    {
+     "word": "educados,",
+     "start": 29.67,
+     "end": 30.07
+    },
+    {
+     "word": "muito",
+     "start": 30.19,
+     "end": 30.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.29,
+   "end": 31.62,
+   "text": "organizados Para",
+   "words": [
+    {
+     "word": "organizados",
+     "start": 30.29,
+     "end": 30.93
+    },
+    {
+     "word": "Para",
+     "start": 30.93,
+     "end": 31.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.03,
+   "end": 34.23,
+   "text": "a gente é um choque cultural",
+   "words": [
+    {
+     "word": "a",
+     "start": 33.03,
+     "end": 33.13
+    },
+    {
+     "word": "gente",
+     "start": 33.13,
+     "end": 33.25
+    },
+    {
+     "word": "é",
+     "start": 33.25,
+     "end": 33.37
+    },
+    {
+     "word": "um",
+     "start": 33.37,
+     "end": 33.49
+    },
+    {
+     "word": "choque",
+     "start": 33.49,
+     "end": 33.77
+    },
+    {
+     "word": "cultural",
+     "start": 33.77,
+     "end": 34.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.27,
+   "end": 34.87,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 34.27,
+     "end": 34.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.11,
+   "end": 35.73,
+   "text": "Positivo, né?",
+   "words": [
+    {
+     "word": "Positivo,",
+     "start": 35.11,
+     "end": 35.51
+    },
+    {
+     "word": "né?",
+     "start": 35.59,
+     "end": 35.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.77,
+   "end": 36.29,
+   "text": "Ó",
+   "words": [
+    {
+     "word": "Ó",
+     "start": 35.77,
+     "end": 36.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.33,
+   "end": 36.79,
+   "text": "do meu ponto",
+   "words": [
+    {
+     "word": "do",
+     "start": 36.33,
+     "end": 36.55
+    },
+    {
+     "word": "meu",
+     "start": 36.55,
+     "end": 36.65
+    },
+    {
+     "word": "ponto",
+     "start": 36.65,
+     "end": 36.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.83,
+   "end": 37.43,
+   "text": "de vista",
+   "words": [
+    {
+     "word": "de",
+     "start": 36.83,
+     "end": 36.95
+    },
+    {
+     "word": "vista",
+     "start": 36.95,
+     "end": 37.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.2,
+   "end": 40.16,
+   "text": "Realmente os caras",
+   "words": [
+    {
+     "word": "Realmente",
+     "start": 39.2,
+     "end": 39.84
+    },
+    {
+     "word": "os",
+     "start": 39.84,
+     "end": 40.0
+    },
+    {
+     "word": "caras",
+     "start": 40.0,
+     "end": 40.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.2,
+   "end": 41.71,
+   "text": "são muito bem",
+   "words": [
+    {
+     "word": "são",
+     "start": 40.2,
+     "end": 40.48
+    },
+    {
+     "word": "muito",
+     "start": 40.48,
+     "end": 41.14
+    },
+    {
+     "word": "bem",
+     "start": 41.14,
+     "end": 41.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.03,
+   "end": 43.25,
+   "text": "estruturadinhos",
+   "words": [
+    {
+     "word": "estruturadinhos",
+     "start": 42.03,
+     "end": 43.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.29,
+   "end": 43.89,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 43.29,
+     "end": 43.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.25,
+   "end": 44.9,
+   "text": "Organizadinhos",
+   "words": [
+    {
+     "word": "Organizadinhos",
+     "start": 44.25,
+     "end": 44.9
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
