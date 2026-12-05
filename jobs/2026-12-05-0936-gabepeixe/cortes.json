@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Yuri, Stag, estagiário, Copacabana, Ano Novo, fogos, sushi, tempurá, salmão, picanha, hambúrguer, javali, jacaré, preá, cavalo, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:12", "fim": "0:01:37", "titulo": "BRASILEIRO É FELIZ COM NADA"},
+  {"id": "02", "inicio": "0:02:28", "fim": "0:03:38", "titulo": "OS FOGOS E OS BICHINHOS"},
+  {"id": "03", "inicio": "0:09:09", "fim": "0:10:22", "titulo": "PEDIR CARNE EM LUGAR DE PEIXE NÃO FAZ SENTIDO"},
+  {"id": "04", "inicio": "0:14:16", "fim": "0:15:28", "titulo": "INVENTARAM O FOGO PRA COMER PEIXE CRU?"},
+  {"id": "05", "inicio": "0:15:29", "fim": "0:16:41", "titulo": "INVENTAR O AVIÃO E IR DE CAVALO"}
+ ]
+}
