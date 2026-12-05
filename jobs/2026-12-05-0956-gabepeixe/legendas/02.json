@@ -1,0 +1,1816 @@
+{
+ "segments": [
+  {
+   "start": 0.65,
+   "end": 1.29,
+   "text": "Esse carro, placa",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 0.65,
+     "end": 0.79
+    },
+    {
+     "word": "carro,",
+     "start": 0.79,
+     "end": 1.05
+    },
+    {
+     "word": "placa",
+     "start": 1.17,
+     "end": 1.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.33,
+   "end": 1.98,
+   "text": "amarela",
+   "words": [
+    {
+     "word": "amarela",
+     "start": 1.33,
+     "end": 1.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.21,
+   "end": 3.31,
+   "text": "ele, o imposto dele",
+   "words": [
+    {
+     "word": "ele,",
+     "start": 2.21,
+     "end": 2.37
+    },
+    {
+     "word": "o",
+     "start": 2.65,
+     "end": 2.77
+    },
+    {
+     "word": "imposto",
+     "start": 2.77,
+     "end": 3.15
+    },
+    {
+     "word": "dele",
+     "start": 3.15,
+     "end": 3.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.35,
+   "end": 4.08,
+   "text": "é menor",
+   "words": [
+    {
+     "word": "é",
+     "start": 3.35,
+     "end": 3.51
+    },
+    {
+     "word": "menor",
+     "start": 3.51,
+     "end": 4.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.36,
+   "end": 5.42,
+   "text": "por ele ser menos",
+   "words": [
+    {
+     "word": "por",
+     "start": 4.36,
+     "end": 4.48
+    },
+    {
+     "word": "ele",
+     "start": 4.48,
+     "end": 4.62
+    },
+    {
+     "word": "ser",
+     "start": 4.62,
+     "end": 4.88
+    },
+    {
+     "word": "menos",
+     "start": 4.88,
+     "end": 5.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.46,
+   "end": 6.23,
+   "text": "cilindrada",
+   "words": [
+    {
+     "word": "cilindrada",
+     "start": 5.46,
+     "end": 6.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.91,
+   "end": 7.49,
+   "text": "é",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.91,
+     "end": 7.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.53,
+   "end": 8.13,
+   "text": "o",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.53,
+     "end": 8.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.37,
+   "end": 8.95,
+   "text": "seguro também",
+   "words": [
+    {
+     "word": "seguro",
+     "start": 8.37,
+     "end": 8.73
+    },
+    {
+     "word": "também",
+     "start": 8.73,
+     "end": 8.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.99,
+   "end": 10.3,
+   "text": "é muito mais baixo",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.99,
+     "end": 9.25
+    },
+    {
+     "word": "muito",
+     "start": 9.25,
+     "end": 9.57
+    },
+    {
+     "word": "mais",
+     "start": 9.57,
+     "end": 9.75
+    },
+    {
+     "word": "baixo",
+     "start": 9.75,
+     "end": 10.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.44,
+   "end": 14.9,
+   "text": "ele é um carro que consome muito",
+   "words": [
+    {
+     "word": "ele",
+     "start": 13.44,
+     "end": 13.54
+    },
+    {
+     "word": "é",
+     "start": 13.54,
+     "end": 13.62
+    },
+    {
+     "word": "um",
+     "start": 13.62,
+     "end": 13.68
+    },
+    {
+     "word": "carro",
+     "start": 13.68,
+     "end": 13.88
+    },
+    {
+     "word": "que",
+     "start": 13.88,
+     "end": 14.04
+    },
+    {
+     "word": "consome",
+     "start": 14.04,
+     "end": 14.52
+    },
+    {
+     "word": "muito",
+     "start": 14.52,
+     "end": 14.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.94,
+   "end": 15.58,
+   "text": "muito pouca",
+   "words": [
+    {
+     "word": "muito",
+     "start": 14.94,
+     "end": 15.26
+    },
+    {
+     "word": "pouca",
+     "start": 15.26,
+     "end": 15.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.62,
+   "end": 16.25,
+   "text": "gasolina",
+   "words": [
+    {
+     "word": "gasolina",
+     "start": 15.62,
+     "end": 16.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.41,
+   "end": 17.03,
+   "text": "pouquíssima gasolina",
+   "words": [
+    {
+     "word": "pouquíssima",
+     "start": 16.41,
+     "end": 16.79
+    },
+    {
+     "word": "gasolina",
+     "start": 16.79,
+     "end": 17.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.07,
+   "end": 17.85,
+   "text": "Viado, mas o carro",
+   "words": [
+    {
+     "word": "Viado,",
+     "start": 17.07,
+     "end": 17.39
+    },
+    {
+     "word": "mas",
+     "start": 17.43,
+     "end": 17.55
+    },
+    {
+     "word": "o",
+     "start": 17.55,
+     "end": 17.69
+    },
+    {
+     "word": "carro",
+     "start": 17.69,
+     "end": 17.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.89,
+   "end": 18.85,
+   "text": "não pega 100 km",
+   "words": [
+    {
+     "word": "não",
+     "start": 17.89,
+     "end": 18.05
+    },
+    {
+     "word": "pega",
+     "start": 18.05,
+     "end": 18.33
+    },
+    {
+     "word": "100",
+     "start": 18.33,
+     "end": 18.67
+    },
+    {
+     "word": "km",
+     "start": 18.67,
+     "end": 18.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.89,
+   "end": 19.97,
+   "text": "por hora, viu, não",
+   "words": [
+    {
+     "word": "por",
+     "start": 18.89,
+     "end": 19.19
+    },
+    {
+     "word": "hora,",
+     "start": 19.19,
+     "end": 19.35
+    },
+    {
+     "word": "viu,",
+     "start": 19.43,
+     "end": 19.55
+    },
+    {
+     "word": "não",
+     "start": 19.81,
+     "end": 19.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.01,
+   "end": 20.93,
+   "text": "pega, pega, mas ele",
+   "words": [
+    {
+     "word": "pega,",
+     "start": 20.01,
+     "end": 20.19
+    },
+    {
+     "word": "pega,",
+     "start": 20.29,
+     "end": 20.51
+    },
+    {
+     "word": "mas",
+     "start": 20.67,
+     "end": 20.81
+    },
+    {
+     "word": "ele",
+     "start": 20.81,
+     "end": 20.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.97,
+   "end": 22.26,
+   "text": "chora, mas pega",
+   "words": [
+    {
+     "word": "chora,",
+     "start": 20.97,
+     "end": 21.27
+    },
+    {
+     "word": "mas",
+     "start": 21.63,
+     "end": 21.77
+    },
+    {
+     "word": "pega",
+     "start": 21.77,
+     "end": 22.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.78,
+   "end": 24.54,
+   "text": "ele grita Mano",
+   "words": [
+    {
+     "word": "ele",
+     "start": 23.78,
+     "end": 23.96
+    },
+    {
+     "word": "grita",
+     "start": 23.96,
+     "end": 24.34
+    },
+    {
+     "word": "Mano",
+     "start": 24.34,
+     "end": 24.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.58,
+   "end": 25.6,
+   "text": "se eu pego, moro",
+   "words": [
+    {
+     "word": "se",
+     "start": 24.58,
+     "end": 24.76
+    },
+    {
+     "word": "eu",
+     "start": 24.76,
+     "end": 24.92
+    },
+    {
+     "word": "pego,",
+     "start": 24.92,
+     "end": 25.2
+    },
+    {
+     "word": "moro",
+     "start": 25.32,
+     "end": 25.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.64,
+   "end": 26.14,
+   "text": "no Japão com",
+   "words": [
+    {
+     "word": "no",
+     "start": 25.64,
+     "end": 25.78
+    },
+    {
+     "word": "Japão",
+     "start": 25.78,
+     "end": 26.06
+    },
+    {
+     "word": "com",
+     "start": 26.06,
+     "end": 26.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.18,
+   "end": 27.21,
+   "text": "uma estrada dessa",
+   "words": [
+    {
+     "word": "uma",
+     "start": 26.18,
+     "end": 26.32
+    },
+    {
+     "word": "estrada",
+     "start": 26.32,
+     "end": 26.6
+    },
+    {
+     "word": "dessa",
+     "start": 26.6,
+     "end": 27.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.65,
+   "end": 28.15,
+   "text": "e eu não ando",
+   "words": [
+    {
+     "word": "e",
+     "start": 27.65,
+     "end": 27.75
+    },
+    {
+     "word": "eu",
+     "start": 27.75,
+     "end": 27.87
+    },
+    {
+     "word": "não",
+     "start": 27.87,
+     "end": 27.97
+    },
+    {
+     "word": "ando",
+     "start": 27.97,
+     "end": 28.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.19,
+   "end": 29.03,
+   "text": "a menos de 200",
+   "words": [
+    {
+     "word": "a",
+     "start": 28.19,
+     "end": 28.27
+    },
+    {
+     "word": "menos",
+     "start": 28.27,
+     "end": 28.53
+    },
+    {
+     "word": "de",
+     "start": 28.53,
+     "end": 28.67
+    },
+    {
+     "word": "200",
+     "start": 28.67,
+     "end": 29.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.07,
+   "end": 30.26,
+   "text": "eu me mato, velho",
+   "words": [
+    {
+     "word": "eu",
+     "start": 29.07,
+     "end": 29.21
+    },
+    {
+     "word": "me",
+     "start": 29.21,
+     "end": 29.29
+    },
+    {
+     "word": "mato,",
+     "start": 29.29,
+     "end": 29.53
+    },
+    {
+     "word": "velho",
+     "start": 29.61,
+     "end": 30.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.88,
+   "end": 31.91,
+   "text": "eu me, mano",
+   "words": [
+    {
+     "word": "eu",
+     "start": 30.88,
+     "end": 30.98
+    },
+    {
+     "word": "me,",
+     "start": 30.98,
+     "end": 31.14
+    },
+    {
+     "word": "mano",
+     "start": 31.3,
+     "end": 31.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.58,
+   "end": 33.61,
+   "text": "se eu tenho um carro que eu",
+   "words": [
+    {
+     "word": "se",
+     "start": 32.58,
+     "end": 32.74
+    },
+    {
+     "word": "eu",
+     "start": 32.74,
+     "end": 32.84
+    },
+    {
+     "word": "tenho",
+     "start": 32.84,
+     "end": 33.04
+    },
+    {
+     "word": "um",
+     "start": 33.04,
+     "end": 33.2
+    },
+    {
+     "word": "carro",
+     "start": 33.2,
+     "end": 33.42
+    },
+    {
+     "word": "que",
+     "start": 33.42,
+     "end": 33.56
+    },
+    {
+     "word": "eu",
+     "start": 33.56,
+     "end": 33.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.62,
+   "end": 34.28,
+   "text": "não posso andar",
+   "words": [
+    {
+     "word": "não",
+     "start": 33.62,
+     "end": 33.7
+    },
+    {
+     "word": "posso",
+     "start": 33.7,
+     "end": 33.96
+    },
+    {
+     "word": "andar",
+     "start": 33.96,
+     "end": 34.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.32,
+   "end": 35.74,
+   "text": "mané, que até a Savon bota 200",
+   "words": [
+    {
+     "word": "mané,",
+     "start": 34.32,
+     "end": 34.46
+    },
+    {
+     "word": "que",
+     "start": 34.52,
+     "end": 34.57
+    },
+    {
+     "word": "até",
+     "start": 34.57,
+     "end": 34.72
+    },
+    {
+     "word": "a",
+     "start": 34.72,
+     "end": 34.9
+    },
+    {
+     "word": "Savon",
+     "start": 34.9,
+     "end": 35.22
+    },
+    {
+     "word": "bota",
+     "start": 35.22,
+     "end": 35.48
+    },
+    {
+     "word": "200",
+     "start": 35.48,
+     "end": 35.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.78,
+   "end": 36.82,
+   "text": "km sem acelerar ela",
+   "words": [
+    {
+     "word": "km",
+     "start": 35.78,
+     "end": 36.04
+    },
+    {
+     "word": "sem",
+     "start": 36.04,
+     "end": 36.28
+    },
+    {
+     "word": "acelerar",
+     "start": 36.28,
+     "end": 36.64
+    },
+    {
+     "word": "ela",
+     "start": 36.64,
+     "end": 36.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.86,
+   "end": 37.46,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 36.86,
+     "end": 37.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.01,
+   "end": 39.05,
+   "text": "Boa, mais chorando",
+   "words": [
+    {
+     "word": "Boa,",
+     "start": 38.01,
+     "end": 38.43
+    },
+    {
+     "word": "mais",
+     "start": 38.45,
+     "end": 38.61
+    },
+    {
+     "word": "chorando",
+     "start": 38.61,
+     "end": 39.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.09,
+   "end": 40.47,
+   "text": "né? Não, mais chorando",
+   "words": [
+    {
+     "word": "né?",
+     "start": 39.09,
+     "end": 39.11
+    },
+    {
+     "word": "Não,",
+     "start": 39.29,
+     "end": 39.53
+    },
+    {
+     "word": "mais",
+     "start": 39.75,
+     "end": 39.97
+    },
+    {
+     "word": "chorando",
+     "start": 39.97,
+     "end": 40.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.51,
+   "end": 41.37,
+   "text": "mas, pô, pelo menos",
+   "words": [
+    {
+     "word": "mas,",
+     "start": 40.51,
+     "end": 40.61
+    },
+    {
+     "word": "pô,",
+     "start": 40.83,
+     "end": 40.97
+    },
+    {
+     "word": "pelo",
+     "start": 41.07,
+     "end": 41.31
+    },
+    {
+     "word": "menos",
+     "start": 41.31,
+     "end": 41.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.41,
+   "end": 42.01,
+   "text": "150",
+   "words": [
+    {
+     "word": "150",
+     "start": 41.41,
+     "end": 42.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.26,
+   "end": 43.14,
+   "text": "Se eu andar 150",
+   "words": [
+    {
+     "word": "Se",
+     "start": 42.26,
+     "end": 42.52
+    },
+    {
+     "word": "eu",
+     "start": 42.52,
+     "end": 42.6
+    },
+    {
+     "word": "andar",
+     "start": 42.6,
+     "end": 42.68
+    },
+    {
+     "word": "150",
+     "start": 42.68,
+     "end": 43.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.18,
+   "end": 44.21,
+   "text": "pelo menos",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 43.18,
+     "end": 43.62
+    },
+    {
+     "word": "menos",
+     "start": 43.62,
+     "end": 44.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.63,
+   "end": 45.53,
+   "text": "me mata, viado",
+   "words": [
+    {
+     "word": "me",
+     "start": 44.63,
+     "end": 44.81
+    },
+    {
+     "word": "mata,",
+     "start": 44.81,
+     "end": 45.05
+    },
+    {
+     "word": "viado",
+     "start": 45.15,
+     "end": 45.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.57,
+   "end": 46.43,
+   "text": "Com um asfalto desse",
+   "words": [
+    {
+     "word": "Com",
+     "start": 45.57,
+     "end": 45.75
+    },
+    {
+     "word": "um",
+     "start": 45.75,
+     "end": 45.85
+    },
+    {
+     "word": "asfalto",
+     "start": 45.85,
+     "end": 46.21
+    },
+    {
+     "word": "desse",
+     "start": 46.21,
+     "end": 46.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.47,
+   "end": 47.45,
+   "text": "aqui, mano, cê",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 46.47,
+     "end": 46.73
+    },
+    {
+     "word": "mano,",
+     "start": 46.85,
+     "end": 46.95
+    },
+    {
+     "word": "cê",
+     "start": 47.15,
+     "end": 47.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.49,
+   "end": 48.58,
+   "text": "é louco, viado",
+   "words": [
+    {
+     "word": "é",
+     "start": 47.49,
+     "end": 47.69
+    },
+    {
+     "word": "louco,",
+     "start": 47.69,
+     "end": 47.93
+    },
+    {
+     "word": "viado",
+     "start": 48.07,
+     "end": 48.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.87,
+   "end": 50.33,
+   "text": "Andando no 0 .6",
+   "words": [
+    {
+     "word": "Andando",
+     "start": 48.87,
+     "end": 49.19
+    },
+    {
+     "word": "no",
+     "start": 49.19,
+     "end": 49.33
+    },
+    {
+     "word": "0",
+     "start": 49.33,
+     "end": 49.57
+    },
+    {
+     "word": ".6",
+     "start": 49.57,
+     "end": 50.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.37,
+   "end": 52.03,
+   "text": "parece que tô andando na Honda",
+   "words": [
+    {
+     "word": "parece",
+     "start": 50.37,
+     "end": 50.49
+    },
+    {
+     "word": "que",
+     "start": 50.49,
+     "end": 50.63
+    },
+    {
+     "word": "tô",
+     "start": 50.63,
+     "end": 50.71
+    },
+    {
+     "word": "andando",
+     "start": 50.71,
+     "end": 50.97
+    },
+    {
+     "word": "na",
+     "start": 50.97,
+     "end": 51.25
+    },
+    {
+     "word": "Honda",
+     "start": 51.25,
+     "end": 52.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.07,
+   "end": 53.03,
+   "text": "sem cilindrada",
+   "words": [
+    {
+     "word": "sem",
+     "start": 52.07,
+     "end": 52.39
+    },
+    {
+     "word": "cilindrada",
+     "start": 52.39,
+     "end": 53.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.07,
+   "end": 53.61,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 53.07,
+     "end": 53.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.65,
+   "end": 54.3,
+   "text": "Reguelando",
+   "words": [
+    {
+     "word": "Reguelando",
+     "start": 53.65,
+     "end": 54.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.8,
+   "end": 55.75,
+   "text": "Mas aí que tá",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 54.8,
+     "end": 55.04
+    },
+    {
+     "word": "aí",
+     "start": 55.04,
+     "end": 55.16
+    },
+    {
+     "word": "que",
+     "start": 55.16,
+     "end": 55.32
+    },
+    {
+     "word": "tá",
+     "start": 55.32,
+     "end": 55.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.55,
+   "end": 57.85,
+   "text": "O meu carro, eu",
+   "words": [
+    {
+     "word": "O",
+     "start": 56.55,
+     "end": 56.87
+    },
+    {
+     "word": "meu",
+     "start": 56.87,
+     "end": 57.05
+    },
+    {
+     "word": "carro,",
+     "start": 57.05,
+     "end": 57.43
+    },
+    {
+     "word": "eu",
+     "start": 57.59,
+     "end": 57.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.89,
+   "end": 58.93,
+   "text": "nunca peguei pista",
+   "words": [
+    {
+     "word": "nunca",
+     "start": 57.89,
+     "end": 58.09
+    },
+    {
+     "word": "peguei",
+     "start": 58.09,
+     "end": 58.43
+    },
+    {
+     "word": "pista",
+     "start": 58.43,
+     "end": 58.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.97,
+   "end": 59.81,
+   "text": "Esse aqui, o sem",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 58.97,
+     "end": 59.23
+    },
+    {
+     "word": "aqui,",
+     "start": 59.23,
+     "end": 59.41
+    },
+    {
+     "word": "o",
+     "start": 59.51,
+     "end": 59.65
+    },
+    {
+     "word": "sem",
+     "start": 59.65,
+     "end": 59.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.85,
+   "end": 60.72,
+   "text": "cilindrada",
+   "words": [
+    {
+     "word": "cilindrada",
+     "start": 59.85,
+     "end": 60.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.36,
+   "end": 63.24,
+   "text": "Porque tu tem outro",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 62.36,
+     "end": 62.64
+    },
+    {
+     "word": "tu",
+     "start": 62.64,
+     "end": 62.78
+    },
+    {
+     "word": "tem",
+     "start": 62.78,
+     "end": 62.92
+    },
+    {
+     "word": "outro",
+     "start": 62.92,
+     "end": 63.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.28,
+   "end": 64.05,
+   "text": "pô. É",
+   "words": [
+    {
+     "word": "pô.",
+     "start": 63.28,
+     "end": 63.4
+    },
+    {
+     "word": "É",
+     "start": 63.64,
+     "end": 64.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.68,
+   "end": 66.1,
+   "text": "mas eu comprei ele",
+   "words": [
+    {
+     "word": "mas",
+     "start": 64.68,
+     "end": 64.86
+    },
+    {
+     "word": "eu",
+     "start": 64.86,
+     "end": 65.58
+    },
+    {
+     "word": "comprei",
+     "start": 65.58,
+     "end": 65.94
+    },
+    {
+     "word": "ele",
+     "start": 65.94,
+     "end": 66.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.14,
+   "end": 67.02,
+   "text": "pra andar na cidade",
+   "words": [
+    {
+     "word": "pra",
+     "start": 66.14,
+     "end": 66.38
+    },
+    {
+     "word": "andar",
+     "start": 66.38,
+     "end": 66.58
+    },
+    {
+     "word": "na",
+     "start": 66.58,
+     "end": 66.8
+    },
+    {
+     "word": "cidade",
+     "start": 66.8,
+     "end": 67.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.06,
+   "end": 68.0,
+   "text": "Tu deve ter vendido",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 67.06,
+     "end": 67.08
+    },
+    {
+     "word": "deve",
+     "start": 67.08,
+     "end": 67.32
+    },
+    {
+     "word": "ter",
+     "start": 67.32,
+     "end": 67.48
+    },
+    {
+     "word": "vendido",
+     "start": 67.48,
+     "end": 68.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.04,
+   "end": 68.54,
+   "text": "ou tu não vendeu",
+   "words": [
+    {
+     "word": "ou",
+     "start": 68.04,
+     "end": 68.18
+    },
+    {
+     "word": "tu",
+     "start": 68.18,
+     "end": 68.26
+    },
+    {
+     "word": "não",
+     "start": 68.26,
+     "end": 68.4
+    },
+    {
+     "word": "vendeu",
+     "start": 68.4,
+     "end": 68.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.58,
+   "end": 69.06,
+   "text": "outro, porque",
+   "words": [
+    {
+     "word": "outro,",
+     "start": 68.58,
+     "end": 68.86
+    },
+    {
+     "word": "porque",
+     "start": 68.94,
+     "end": 69.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.1,
+   "end": 70.04,
+   "text": "provavelmente você",
+   "words": [
+    {
+     "word": "provavelmente",
+     "start": 69.1,
+     "end": 69.62
+    },
+    {
+     "word": "você",
+     "start": 69.62,
+     "end": 70.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.08,
+   "end": 71.78,
+   "text": "tem a sua esposa",
+   "words": [
+    {
+     "word": "tem",
+     "start": 70.08,
+     "end": 71.24
+    },
+    {
+     "word": "a",
+     "start": 71.24,
+     "end": 71.36
+    },
+    {
+     "word": "sua",
+     "start": 71.36,
+     "end": 71.44
+    },
+    {
+     "word": "esposa",
+     "start": 71.44,
+     "end": 71.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.82,
+   "end": 72.48,
+   "text": "Às você tem",
+   "words": [
+    {
+     "word": "Às",
+     "start": 71.82,
+     "end": 72.1
+    },
+    {
+     "word": "você",
+     "start": 72.1,
+     "end": 72.24
+    },
+    {
+     "word": "tem",
+     "start": 72.24,
+     "end": 72.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.52,
+   "end": 73.0,
+   "text": "que usar os dois",
+   "words": [
+    {
+     "word": "que",
+     "start": 72.52,
+     "end": 72.62
+    },
+    {
+     "word": "usar",
+     "start": 72.62,
+     "end": 72.78
+    },
+    {
+     "word": "os",
+     "start": 72.78,
+     "end": 72.92
+    },
+    {
+     "word": "dois",
+     "start": 72.92,
+     "end": 73.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.04,
+   "end": 74.13,
+   "text": "carros, ou porque",
+   "words": [
+    {
+     "word": "carros,",
+     "start": 73.04,
+     "end": 73.52
+    },
+    {
+     "word": "ou",
+     "start": 73.69,
+     "end": 74.03
+    },
+    {
+     "word": "porque",
+     "start": 74.03,
+     "end": 74.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.17,
+   "end": 75.02,
+   "text": "provavelmente você sabe que não vai",
+   "words": [
+    {
+     "word": "provavelmente",
+     "start": 74.17,
+     "end": 74.51
+    },
+    {
+     "word": "você",
+     "start": 74.51,
+     "end": 74.61
+    },
+    {
+     "word": "sabe",
+     "start": 74.61,
+     "end": 74.79
+    },
+    {
+     "word": "que",
+     "start": 74.79,
+     "end": 74.91
+    },
+    {
+     "word": "não",
+     "start": 74.91,
+     "end": 74.97
+    },
+    {
+     "word": "vai",
+     "start": 74.97,
+     "end": 75.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.05,
+   "end": 76.08,
+   "text": "ganhar nada do",
+   "words": [
+    {
+     "word": "ganhar",
+     "start": 75.05,
+     "end": 75.25
+    },
+    {
+     "word": "nada",
+     "start": 75.25,
+     "end": 75.57
+    },
+    {
+     "word": "do",
+     "start": 75.57,
+     "end": 76.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.65,
+   "end": 77.75,
+   "text": "carro agora. Não, ela usa, ela",
+   "words": [
+    {
+     "word": "carro",
+     "start": 76.65,
+     "end": 76.85
+    },
+    {
+     "word": "agora.",
+     "start": 76.85,
+     "end": 77.07
+    },
+    {
+     "word": "Não,",
+     "start": 77.09,
+     "end": 77.17
+    },
+    {
+     "word": "ela",
+     "start": 77.23,
+     "end": 77.37
+    },
+    {
+     "word": "usa,",
+     "start": 77.37,
+     "end": 77.63
+    },
+    {
+     "word": "ela",
+     "start": 77.69,
+     "end": 77.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.79,
+   "end": 78.59,
+   "text": "usa. Então provavelmente",
+   "words": [
+    {
+     "word": "usa.",
+     "start": 77.79,
+     "end": 77.93
+    },
+    {
+     "word": "Então",
+     "start": 78.15,
+     "end": 78.35
+    },
+    {
+     "word": "provavelmente",
+     "start": 78.35,
+     "end": 78.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.63,
+   "end": 79.19,
+   "text": "é porque ela usa",
+   "words": [
+    {
+     "word": "é",
+     "start": 78.63,
+     "end": 78.69
+    },
+    {
+     "word": "porque",
+     "start": 78.69,
+     "end": 78.81
+    },
+    {
+     "word": "ela",
+     "start": 78.81,
+     "end": 78.97
+    },
+    {
+     "word": "usa",
+     "start": 78.97,
+     "end": 79.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.23,
+   "end": 79.93,
+   "text": "às vezes, então você",
+   "words": [
+    {
+     "word": "às",
+     "start": 79.23,
+     "end": 79.39
+    },
+    {
+     "word": "vezes,",
+     "start": 79.39,
+     "end": 79.59
+    },
+    {
+     "word": "então",
+     "start": 79.69,
+     "end": 79.81
+    },
+    {
+     "word": "você",
+     "start": 79.81,
+     "end": 79.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.97,
+   "end": 80.65,
+   "text": "divide, vezes você",
+   "words": [
+    {
+     "word": "divide,",
+     "start": 79.97,
+     "end": 80.31
+    },
+    {
+     "word": "vezes",
+     "start": 80.55,
+     "end": 80.6
+    },
+    {
+     "word": "você",
+     "start": 80.6,
+     "end": 80.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.69,
+   "end": 81.9,
+   "text": "sai, ela sai, né?",
+   "words": [
+    {
+     "word": "sai,",
+     "start": 80.69,
+     "end": 80.97
+    },
+    {
+     "word": "ela",
+     "start": 81.05,
+     "end": 81.13
+    },
+    {
+     "word": "sai,",
+     "start": 81.13,
+     "end": 81.49
+    },
+    {
+     "word": "né?",
+     "start": 81.59,
+     "end": 81.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.48,
+   "end": 83.21,
+   "text": "Faz sentido, porque",
+   "words": [
+    {
+     "word": "Faz",
+     "start": 82.48,
+     "end": 82.72
+    },
+    {
+     "word": "sentido,",
+     "start": 82.72,
+     "end": 83.02
+    },
+    {
+     "word": "porque",
+     "start": 83.16,
+     "end": 83.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.22,
+   "end": 84.17,
+   "text": "eu fico pensando",
+   "words": [
+    {
+     "word": "eu",
+     "start": 83.22,
+     "end": 83.32
+    },
+    {
+     "word": "fico",
+     "start": 83.32,
+     "end": 83.44
+    },
+    {
+     "word": "pensando",
+     "start": 83.44,
+     "end": 84.17
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

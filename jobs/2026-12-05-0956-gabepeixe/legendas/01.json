@@ -1,0 +1,1577 @@
+{
+ "segments": [
+  {
+   "start": 0.71,
+   "end": 1.21,
+   "text": "Não, baratinho",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 0.71,
+     "end": 0.79
+    },
+    {
+     "word": "baratinho",
+     "start": 0.91,
+     "end": 1.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.25,
+   "end": 1.91,
+   "text": "tipo, você acha",
+   "words": [
+    {
+     "word": "tipo,",
+     "start": 1.25,
+     "end": 1.39
+    },
+    {
+     "word": "você",
+     "start": 1.55,
+     "end": 1.81
+    },
+    {
+     "word": "acha",
+     "start": 1.81,
+     "end": 1.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.95,
+   "end": 2.41,
+   "text": "que é quanto?",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.95,
+     "end": 2.05
+    },
+    {
+     "word": "é",
+     "start": 2.05,
+     "end": 2.13
+    },
+    {
+     "word": "quanto?",
+     "start": 2.13,
+     "end": 2.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.45,
+   "end": 3.13,
+   "text": "Você acha que é quanto?",
+   "words": [
+    {
+     "word": "Você",
+     "start": 2.45,
+     "end": 2.55
+    },
+    {
+     "word": "acha",
+     "start": 2.55,
+     "end": 2.67
+    },
+    {
+     "word": "que",
+     "start": 2.67,
+     "end": 2.77
+    },
+    {
+     "word": "é",
+     "start": 2.77,
+     "end": 2.85
+    },
+    {
+     "word": "quanto?",
+     "start": 2.85,
+     "end": 3.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.17,
+   "end": 4.49,
+   "text": "Esse carro novo aqui, zero, fala",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 3.17,
+     "end": 3.21
+    },
+    {
+     "word": "carro",
+     "start": 3.21,
+     "end": 3.43
+    },
+    {
+     "word": "novo",
+     "start": 3.43,
+     "end": 3.65
+    },
+    {
+     "word": "aqui,",
+     "start": 3.65,
+     "end": 3.79
+    },
+    {
+     "word": "zero,",
+     "start": 3.91,
+     "end": 4.13
+    },
+    {
+     "word": "fala",
+     "start": 4.35,
+     "end": 4.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.53,
+   "end": 5.53,
+   "text": "pra mim van aí?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 4.53,
+     "end": 4.67
+    },
+    {
+     "word": "mim",
+     "start": 4.67,
+     "end": 4.75
+    },
+    {
+     "word": "van",
+     "start": 4.93,
+     "end": 5.21
+    },
+    {
+     "word": "aí?",
+     "start": 5.21,
+     "end": 5.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.57,
+   "end": 6.39,
+   "text": "Essa, essa imaginha",
+   "words": [
+    {
+     "word": "Essa,",
+     "start": 5.57,
+     "end": 5.77
+    },
+    {
+     "word": "essa",
+     "start": 5.77,
+     "end": 6.01
+    },
+    {
+     "word": "imaginha",
+     "start": 6.01,
+     "end": 6.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.43,
+   "end": 7.53,
+   "text": "aí Tá, essa",
+   "words": [
+    {
+     "word": "aí",
+     "start": 6.43,
+     "end": 6.67
+    },
+    {
+     "word": "Tá,",
+     "start": 6.79,
+     "end": 7.23
+    },
+    {
+     "word": "essa",
+     "start": 7.41,
+     "end": 7.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.57,
+   "end": 8.89,
+   "text": "Seiscenta cilindrada, tá?",
+   "words": [
+    {
+     "word": "Seiscenta",
+     "start": 7.57,
+     "end": 7.99
+    },
+    {
+     "word": "cilindrada,",
+     "start": 7.99,
+     "end": 8.45
+    },
+    {
+     "word": "tá?",
+     "start": 8.59,
+     "end": 8.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.93,
+   "end": 10.09,
+   "text": "Não é nem, não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 8.93,
+     "end": 9.01
+    },
+    {
+     "word": "é",
+     "start": 9.01,
+     "end": 9.13
+    },
+    {
+     "word": "nem,",
+     "start": 9.13,
+     "end": 9.43
+    },
+    {
+     "word": "não",
+     "start": 9.83,
+     "end": 10.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.13,
+   "end": 10.63,
+   "text": "é nem um ponto",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.13,
+     "end": 10.23
+    },
+    {
+     "word": "nem",
+     "start": 10.23,
+     "end": 10.37
+    },
+    {
+     "word": "um",
+     "start": 10.37,
+     "end": 10.47
+    },
+    {
+     "word": "ponto",
+     "start": 10.47,
+     "end": 10.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.67,
+   "end": 12.08,
+   "text": "zero, é menos Esse",
+   "words": [
+    {
+     "word": "zero,",
+     "start": 10.67,
+     "end": 10.91
+    },
+    {
+     "word": "é",
+     "start": 10.99,
+     "end": 11.05
+    },
+    {
+     "word": "menos",
+     "start": 11.05,
+     "end": 11.33
+    },
+    {
+     "word": "Esse",
+     "start": 11.33,
+     "end": 12.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.42,
+   "end": 14.32,
+   "text": "aí da frente também",
+   "words": [
+    {
+     "word": "aí",
+     "start": 13.42,
+     "end": 13.54
+    },
+    {
+     "word": "da",
+     "start": 13.54,
+     "end": 13.62
+    },
+    {
+     "word": "frente",
+     "start": 13.62,
+     "end": 13.84
+    },
+    {
+     "word": "também",
+     "start": 13.84,
+     "end": 14.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.36,
+   "end": 15.71,
+   "text": "e Suzuki aí?",
+   "words": [
+    {
+     "word": "e",
+     "start": 14.36,
+     "end": 14.58
+    },
+    {
+     "word": "Suzuki",
+     "start": 14.58,
+     "end": 14.88
+    },
+    {
+     "word": "aí?",
+     "start": 14.88,
+     "end": 15.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.93,
+   "end": 19.67,
+   "text": "Pô, seiscenta",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 18.93,
+     "end": 19.03
+    },
+    {
+     "word": "seiscenta",
+     "start": 19.43,
+     "end": 19.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.71,
+   "end": 20.99,
+   "text": "cilindrada, moleque",
+   "words": [
+    {
+     "word": "cilindrada,",
+     "start": 19.71,
+     "end": 20.15
+    },
+    {
+     "word": "moleque",
+     "start": 20.52,
+     "end": 20.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.23,
+   "end": 22.27,
+   "text": "calma, seiscentas",
+   "words": [
+    {
+     "word": "calma,",
+     "start": 21.23,
+     "end": 21.45
+    },
+    {
+     "word": "seiscentas",
+     "start": 21.65,
+     "end": 22.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.31,
+   "end": 24.08,
+   "text": "cilindradas, Eu",
+   "words": [
+    {
+     "word": "cilindradas,",
+     "start": 22.31,
+     "end": 22.99
+    },
+    {
+     "word": "Eu",
+     "start": 23.37,
+     "end": 24.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.51,
+   "end": 26.56,
+   "text": "tenho um carro, eu",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 25.51,
+     "end": 25.67
+    },
+    {
+     "word": "um",
+     "start": 25.67,
+     "end": 25.79
+    },
+    {
+     "word": "carro,",
+     "start": 25.79,
+     "end": 25.93
+    },
+    {
+     "word": "eu",
+     "start": 26.28,
+     "end": 26.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.6,
+   "end": 27.2,
+   "text": "tenho um carro de seiscenta",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 26.6,
+     "end": 26.74
+    },
+    {
+     "word": "um",
+     "start": 26.74,
+     "end": 26.82
+    },
+    {
+     "word": "carro",
+     "start": 26.82,
+     "end": 26.94
+    },
+    {
+     "word": "de",
+     "start": 26.94,
+     "end": 27.04
+    },
+    {
+     "word": "seiscenta",
+     "start": 27.04,
+     "end": 27.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.24,
+   "end": 27.97,
+   "text": "cilindradas",
+   "words": [
+    {
+     "word": "cilindradas",
+     "start": 27.24,
+     "end": 27.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.85,
+   "end": 29.69,
+   "text": "eu tenho um carro desse, um carro",
+   "words": [
+    {
+     "word": "eu",
+     "start": 28.85,
+     "end": 28.91
+    },
+    {
+     "word": "tenho",
+     "start": 28.91,
+     "end": 28.99
+    },
+    {
+     "word": "um",
+     "start": 28.99,
+     "end": 29.07
+    },
+    {
+     "word": "carro",
+     "start": 29.07,
+     "end": 29.21
+    },
+    {
+     "word": "desse,",
+     "start": 29.21,
+     "end": 29.41
+    },
+    {
+     "word": "um",
+     "start": 29.45,
+     "end": 29.53
+    },
+    {
+     "word": "carro",
+     "start": 29.53,
+     "end": 29.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.73,
+   "end": 30.56,
+   "text": "normalzinho",
+   "words": [
+    {
+     "word": "normalzinho",
+     "start": 29.73,
+     "end": 30.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.61,
+   "end": 32.69,
+   "text": "Mano, esse carro",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 31.61,
+     "end": 32.19
+    },
+    {
+     "word": "esse",
+     "start": 32.19,
+     "end": 32.51
+    },
+    {
+     "word": "carro",
+     "start": 32.51,
+     "end": 32.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.73,
+   "end": 34.19,
+   "text": "de seiscenta cilindrada, eu chuto",
+   "words": [
+    {
+     "word": "de",
+     "start": 32.73,
+     "end": 32.85
+    },
+    {
+     "word": "seiscenta",
+     "start": 32.85,
+     "end": 33.13
+    },
+    {
+     "word": "cilindrada,",
+     "start": 33.13,
+     "end": 33.63
+    },
+    {
+     "word": "eu",
+     "start": 33.83,
+     "end": 33.89
+    },
+    {
+     "word": "chuto",
+     "start": 33.89,
+     "end": 34.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.23,
+   "end": 35.16,
+   "text": "aí que é uns",
+   "words": [
+    {
+     "word": "aí",
+     "start": 34.23,
+     "end": 34.39
+    },
+    {
+     "word": "que",
+     "start": 34.39,
+     "end": 34.55
+    },
+    {
+     "word": "é",
+     "start": 34.55,
+     "end": 34.65
+    },
+    {
+     "word": "uns",
+     "start": 34.65,
+     "end": 35.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.39,
+   "end": 39.63,
+   "text": "sete mil dólares",
+   "words": [
+    {
+     "word": "sete",
+     "start": 38.39,
+     "end": 39.13
+    },
+    {
+     "word": "mil",
+     "start": 39.13,
+     "end": 39.29
+    },
+    {
+     "word": "dólares",
+     "start": 39.29,
+     "end": 39.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.67,
+   "end": 40.5,
+   "text": "Sete",
+   "words": [
+    {
+     "word": "Sete",
+     "start": 39.67,
+     "end": 40.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.61,
+   "end": 42.25,
+   "text": "mil dólares?",
+   "words": [
+    {
+     "word": "mil",
+     "start": 41.61,
+     "end": 41.75
+    },
+    {
+     "word": "dólares?",
+     "start": 41.75,
+     "end": 42.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.29,
+   "end": 43.46,
+   "text": "É Novo, zero?",
+   "words": [
+    {
+     "word": "É",
+     "start": 42.29,
+     "end": 42.41
+    },
+    {
+     "word": "Novo,",
+     "start": 42.41,
+     "end": 42.89
+    },
+    {
+     "word": "zero?",
+     "start": 43.03,
+     "end": 43.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.51,
+   "end": 46.87,
+   "text": "600 cilindradas sim",
+   "words": [
+    {
+     "word": "600",
+     "start": 45.51,
+     "end": 45.95
+    },
+    {
+     "word": "cilindradas",
+     "start": 45.95,
+     "end": 46.39
+    },
+    {
+     "word": "sim",
+     "start": 46.39,
+     "end": 46.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.91,
+   "end": 47.98,
+   "text": "0 .6 sim",
+   "words": [
+    {
+     "word": "0",
+     "start": 46.91,
+     "end": 47.01
+    },
+    {
+     "word": ".6",
+     "start": 47.01,
+     "end": 47.49
+    },
+    {
+     "word": "sim",
+     "start": 47.49,
+     "end": 47.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.15,
+   "end": 51.13,
+   "text": "Então não passa",
+   "words": [
+    {
+     "word": "Então",
+     "start": 50.15,
+     "end": 50.75
+    },
+    {
+     "word": "não",
+     "start": 50.75,
+     "end": 50.95
+    },
+    {
+     "word": "passa",
+     "start": 50.95,
+     "end": 51.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.17,
+   "end": 52.34,
+   "text": "de 15 Dou",
+   "words": [
+    {
+     "word": "de",
+     "start": 51.17,
+     "end": 51.31
+    },
+    {
+     "word": "15",
+     "start": 51.31,
+     "end": 51.59
+    },
+    {
+     "word": "Dou",
+     "start": 51.59,
+     "end": 52.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.47,
+   "end": 53.48,
+   "text": "o dobro no máximo",
+   "words": [
+    {
+     "word": "o",
+     "start": 52.47,
+     "end": 52.61
+    },
+    {
+     "word": "dobro",
+     "start": 52.61,
+     "end": 52.81
+    },
+    {
+     "word": "no",
+     "start": 52.81,
+     "end": 52.93
+    },
+    {
+     "word": "máximo",
+     "start": 52.93,
+     "end": 53.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.52,
+   "end": 54.56,
+   "text": "Não tem como ser",
+   "words": [
+    {
+     "word": "Não",
+     "start": 53.52,
+     "end": 54.02
+    },
+    {
+     "word": "tem",
+     "start": 54.02,
+     "end": 54.22
+    },
+    {
+     "word": "como",
+     "start": 54.22,
+     "end": 54.46
+    },
+    {
+     "word": "ser",
+     "start": 54.46,
+     "end": 54.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.6,
+   "end": 55.08,
+   "text": "mais de",
+   "words": [
+    {
+     "word": "mais",
+     "start": 54.6,
+     "end": 54.82
+    },
+    {
+     "word": "de",
+     "start": 54.82,
+     "end": 55.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.12,
+   "end": 55.82,
+   "text": "Papo reto, posso",
+   "words": [
+    {
+     "word": "Papo",
+     "start": 55.12,
+     "end": 55.4
+    },
+    {
+     "word": "reto,",
+     "start": 55.4,
+     "end": 55.6
+    },
+    {
+     "word": "posso",
+     "start": 55.64,
+     "end": 55.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.86,
+   "end": 56.92,
+   "text": "lançar a braba agora?",
+   "words": [
+    {
+     "word": "lançar",
+     "start": 55.86,
+     "end": 56.16
+    },
+    {
+     "word": "a",
+     "start": 56.16,
+     "end": 56.3
+    },
+    {
+     "word": "braba",
+     "start": 56.3,
+     "end": 56.5
+    },
+    {
+     "word": "agora?",
+     "start": 56.5,
+     "end": 56.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.96,
+   "end": 57.65,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 56.96,
+     "end": 57.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.61,
+   "end": 59.85,
+   "text": "tia da minha namorada",
+   "words": [
+    {
+     "word": "tia",
+     "start": 58.61,
+     "end": 58.87
+    },
+    {
+     "word": "da",
+     "start": 58.87,
+     "end": 58.97
+    },
+    {
+     "word": "minha",
+     "start": 58.97,
+     "end": 59.09
+    },
+    {
+     "word": "namorada",
+     "start": 59.09,
+     "end": 59.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.89,
+   "end": 60.91,
+   "text": "Comprou um zero",
+   "words": [
+    {
+     "word": "Comprou",
+     "start": 59.89,
+     "end": 60.49
+    },
+    {
+     "word": "um",
+     "start": 60.49,
+     "end": 60.63
+    },
+    {
+     "word": "zero",
+     "start": 60.63,
+     "end": 60.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.95,
+   "end": 61.85,
+   "text": "um Hondinha 600",
+   "words": [
+    {
+     "word": "um",
+     "start": 60.95,
+     "end": 60.99
+    },
+    {
+     "word": "Hondinha",
+     "start": 60.99,
+     "end": 61.47
+    },
+    {
+     "word": "600",
+     "start": 61.47,
+     "end": 61.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.89,
+   "end": 62.82,
+   "text": "cilindradas",
+   "words": [
+    {
+     "word": "cilindradas",
+     "start": 61.89,
+     "end": 62.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.81,
+   "end": 65.17,
+   "text": "pagou 2 ,5 2",
+   "words": [
+    {
+     "word": "pagou",
+     "start": 63.81,
+     "end": 64.25
+    },
+    {
+     "word": "2",
+     "start": 64.25,
+     "end": 64.43
+    },
+    {
+     "word": ",5",
+     "start": 64.43,
+     "end": 64.67
+    },
+    {
+     "word": "2",
+     "start": 64.67,
+     "end": 65.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.21,
+   "end": 65.85,
+   "text": "milhões e meio",
+   "words": [
+    {
+     "word": "milhões",
+     "start": 65.21,
+     "end": 65.45
+    },
+    {
+     "word": "e",
+     "start": 65.45,
+     "end": 65.67
+    },
+    {
+     "word": "meio",
+     "start": 65.67,
+     "end": 65.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.89,
+   "end": 67.7,
+   "text": "ou seja Ué",
+   "words": [
+    {
+     "word": "ou",
+     "start": 65.89,
+     "end": 66.43
+    },
+    {
+     "word": "seja",
+     "start": 66.43,
+     "end": 66.69
+    },
+    {
+     "word": "Ué",
+     "start": 66.69,
+     "end": 67.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.14,
+   "end": 71.21,
+   "text": "então acertei, Fian",
+   "words": [
+    {
+     "word": "então",
+     "start": 70.14,
+     "end": 70.22
+    },
+    {
+     "word": "acertei,",
+     "start": 70.22,
+     "end": 70.76
+    },
+    {
+     "word": "Fian",
+     "start": 70.8,
+     "end": 71.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.6,
+   "end": 72.31,
+   "text": "falou quanto?",
+   "words": [
+    {
+     "word": "falou",
+     "start": 71.6,
+     "end": 71.82
+    },
+    {
+     "word": "quanto?",
+     "start": 71.82,
+     "end": 72.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.71,
+   "end": 73.65,
+   "text": "Tipo assim, tinha",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 72.71,
+     "end": 73.07
+    },
+    {
+     "word": "assim,",
+     "start": 73.07,
+     "end": 73.29
+    },
+    {
+     "word": "tinha",
+     "start": 73.51,
+     "end": 73.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.69,
+   "end": 74.79,
+   "text": "falado 7 mil dólares",
+   "words": [
+    {
+     "word": "falado",
+     "start": 73.69,
+     "end": 73.95
+    },
+    {
+     "word": "7",
+     "start": 73.95,
+     "end": 74.23
+    },
+    {
+     "word": "mil",
+     "start": 74.23,
+     "end": 74.47
+    },
+    {
+     "word": "dólares",
+     "start": 74.47,
+     "end": 74.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.83,
+   "end": 75.83,
+   "text": "Ah, 7 mil dólares",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 74.83,
+     "end": 75.07
+    },
+    {
+     "word": "7",
+     "start": 75.21,
+     "end": 75.37
+    },
+    {
+     "word": "mil",
+     "start": 75.37,
+     "end": 75.53
+    },
+    {
+     "word": "dólares",
+     "start": 75.53,
+     "end": 75.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.87,
+   "end": 76.91,
+   "text": "tá 2 milhões",
+   "words": [
+    {
+     "word": "tá",
+     "start": 75.87,
+     "end": 75.95
+    },
+    {
+     "word": "2",
+     "start": 75.95,
+     "end": 76.69
+    },
+    {
+     "word": "milhões",
+     "start": 76.69,
+     "end": 76.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.95,
+   "end": 77.87,
+   "text": "e meio dá 60",
+   "words": [
+    {
+     "word": "e",
+     "start": 76.95,
+     "end": 77.17
+    },
+    {
+     "word": "meio",
+     "start": 77.17,
+     "end": 77.31
+    },
+    {
+     "word": "dá",
+     "start": 77.31,
+     "end": 77.49
+    },
+    {
+     "word": "60",
+     "start": 77.49,
+     "end": 77.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.91,
+   "end": 78.61,
+   "text": "e pouca mil Depois",
+   "words": [
+    {
+     "word": "e",
+     "start": 77.91,
+     "end": 78.05
+    },
+    {
+     "word": "pouca",
+     "start": 78.05,
+     "end": 78.23
+    },
+    {
+     "word": "mil",
+     "start": 78.23,
+     "end": 78.35
+    },
+    {
+     "word": "Depois",
+     "start": 78.35,
+     "end": 78.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.65,
+   "end": 79.81,
+   "text": "eu dobrei pra 14",
+   "words": [
+    {
+     "word": "eu",
+     "start": 78.65,
+     "end": 78.85
+    },
+    {
+     "word": "dobrei",
+     "start": 78.85,
+     "end": 79.11
+    },
+    {
+     "word": "pra",
+     "start": 79.11,
+     "end": 79.19
+    },
+    {
+     "word": "14",
+     "start": 79.19,
+     "end": 79.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.85,
+   "end": 80.61,
+   "text": "15 mil dólares",
+   "words": [
+    {
+     "word": "15",
+     "start": 79.85,
+     "end": 80.15
+    },
+    {
+     "word": "mil",
+     "start": 80.15,
+     "end": 80.37
+    },
+    {
+     "word": "dólares",
+     "start": 80.37,
+     "end": 80.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.65,
+   "end": 81.34,
+   "text": "Dá mais ou menos",
+   "words": [
+    {
+     "word": "Dá",
+     "start": 80.65,
+     "end": 80.81
+    },
+    {
+     "word": "mais",
+     "start": 80.81,
+     "end": 81.23
+    },
+    {
+     "word": "ou",
+     "start": 81.23,
+     "end": 81.29
+    },
+    {
+     "word": "menos",
+     "start": 81.29,
+     "end": 81.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.37,
+   "end": 82.24,
+   "text": "isso Mas",
+   "words": [
+    {
+     "word": "isso",
+     "start": 81.37,
+     "end": 81.61
+    },
+    {
+     "word": "Mas",
+     "start": 81.61,
+     "end": 82.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.29,
+   "end": 84.05,
+   "text": "você pagaria isso",
+   "words": [
+    {
+     "word": "você",
+     "start": 83.29,
+     "end": 83.41
+    },
+    {
+     "word": "pagaria",
+     "start": 83.41,
+     "end": 83.83
+    },
+    {
+     "word": "isso",
+     "start": 83.83,
+     "end": 84.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.09,
+   "end": 84.79,
+   "text": "nesse carrinho aí?",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 84.09,
+     "end": 84.31
+    },
+    {
+     "word": "carrinho",
+     "start": 84.31,
+     "end": 84.65
+    },
+    {
+     "word": "aí?",
+     "start": 84.65,
+     "end": 84.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.83,
+   "end": 85.86,
+   "text": "600 cilindrada?",
+   "words": [
+    {
+     "word": "600",
+     "start": 84.83,
+     "end": 85.03
+    },
+    {
+     "word": "cilindrada?",
+     "start": 85.03,
+     "end": 85.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.91,
+   "end": 86.95,
+   "text": "Mano, nem se fosse",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 85.91,
+     "end": 86.31
+    },
+    {
+     "word": "nem",
+     "start": 86.47,
+     "end": 86.61
+    },
+    {
+     "word": "se",
+     "start": 86.61,
+     "end": 86.79
+    },
+    {
+     "word": "fosse",
+     "start": 86.79,
+     "end": 86.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.99,
+   "end": 87.87,
+   "text": "30 mil reais eu",
+   "words": [
+    {
+     "word": "30",
+     "start": 86.99,
+     "end": 87.19
+    },
+    {
+     "word": "mil",
+     "start": 87.19,
+     "end": 87.39
+    },
+    {
+     "word": "reais",
+     "start": 87.39,
+     "end": 87.65
+    },
+    {
+     "word": "eu",
+     "start": 87.65,
+     "end": 87.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 87.91,
+   "end": 88.49,
+   "text": "compraria um carro",
+   "words": [
+    {
+     "word": "compraria",
+     "start": 87.91,
+     "end": 88.39
+    },
+    {
+     "word": "um",
+     "start": 88.39,
+     "end": 88.44
+    },
+    {
+     "word": "carro",
+     "start": 88.44,
+     "end": 88.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 88.51,
+   "end": 89.11,
+   "text": "desse",
+   "words": [
+    {
+     "word": "desse",
+     "start": 88.51,
+     "end": 89.11
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

@@ -1,0 +1,2081 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 0.86,
+   "text": "Não, eles não iam",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 0.2,
+     "end": 0.5
+    },
+    {
+     "word": "eles",
+     "start": 0.5,
+     "end": 0.64
+    },
+    {
+     "word": "não",
+     "start": 0.64,
+     "end": 0.78
+    },
+    {
+     "word": "iam",
+     "start": 0.78,
+     "end": 0.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.9,
+   "end": 2.14,
+   "text": "chegar lá o Brabox",
+   "words": [
+    {
+     "word": "chegar",
+     "start": 0.9,
+     "end": 1.16
+    },
+    {
+     "word": "lá",
+     "start": 1.16,
+     "end": 1.3
+    },
+    {
+     "word": "o",
+     "start": 1.6,
+     "end": 1.78
+    },
+    {
+     "word": "Brabox",
+     "start": 1.78,
+     "end": 2.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.18,
+   "end": 2.68,
+   "text": "falou assim, mano",
+   "words": [
+    {
+     "word": "falou",
+     "start": 2.18,
+     "end": 2.32
+    },
+    {
+     "word": "assim,",
+     "start": 2.32,
+     "end": 2.44
+    },
+    {
+     "word": "mano",
+     "start": 2.52,
+     "end": 2.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.72,
+   "end": 3.18,
+   "text": "se você não quiser",
+   "words": [
+    {
+     "word": "se",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "word": "você",
+     "start": 2.88,
+     "end": 3.0
+    },
+    {
+     "word": "não",
+     "start": 3.0,
+     "end": 3.06
+    },
+    {
+     "word": "quiser",
+     "start": 3.06,
+     "end": 3.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.22,
+   "end": 3.82,
+   "text": "ir de boa",
+   "words": [
+    {
+     "word": "ir",
+     "start": 3.22,
+     "end": 3.36
+    },
+    {
+     "word": "de",
+     "start": 3.36,
+     "end": 3.66
+    },
+    {
+     "word": "boa",
+     "start": 3.66,
+     "end": 3.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.86,
+   "end": 4.4,
+   "text": "mas só ajuda",
+   "words": [
+    {
+     "word": "mas",
+     "start": 3.86,
+     "end": 4.02
+    },
+    {
+     "word": "só",
+     "start": 4.02,
+     "end": 4.18
+    },
+    {
+     "word": "ajuda",
+     "start": 4.18,
+     "end": 4.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.44,
+   "end": 5.1,
+   "text": "a nós a chegar",
+   "words": [
+    {
+     "word": "a",
+     "start": 4.44,
+     "end": 4.58
+    },
+    {
+     "word": "nós",
+     "start": 4.58,
+     "end": 4.72
+    },
+    {
+     "word": "a",
+     "start": 4.72,
+     "end": 4.88
+    },
+    {
+     "word": "chegar",
+     "start": 4.88,
+     "end": 5.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.14,
+   "end": 7.15,
+   "text": "lá de metrô Mano",
+   "words": [
+    {
+     "word": "lá",
+     "start": 5.14,
+     "end": 5.42
+    },
+    {
+     "word": "de",
+     "start": 5.42,
+     "end": 5.92
+    },
+    {
+     "word": "metrô",
+     "start": 5.92,
+     "end": 6.32
+    },
+    {
+     "word": "Mano",
+     "start": 6.32,
+     "end": 7.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.28,
+   "end": 7.83,
+   "text": "é impossível, não",
+   "words": [
+    {
+     "word": "é",
+     "start": 7.28,
+     "end": 7.3
+    },
+    {
+     "word": "impossível,",
+     "start": 7.3,
+     "end": 7.72
+    },
+    {
+     "word": "não",
+     "start": 7.78,
+     "end": 7.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.86,
+   "end": 8.49,
+   "text": "tinha como Se eu",
+   "words": [
+    {
+     "word": "tinha",
+     "start": 7.86,
+     "end": 8.0
+    },
+    {
+     "word": "como",
+     "start": 8.0,
+     "end": 8.22
+    },
+    {
+     "word": "Se",
+     "start": 8.22,
+     "end": 8.44
+    },
+    {
+     "word": "eu",
+     "start": 8.44,
+     "end": 8.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.52,
+   "end": 8.98,
+   "text": "soltasse eles",
+   "words": [
+    {
+     "word": "soltasse",
+     "start": 8.52,
+     "end": 8.84
+    },
+    {
+     "word": "eles",
+     "start": 8.84,
+     "end": 8.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.02,
+   "end": 9.86,
+   "text": "no metrô e falasse",
+   "words": [
+    {
+     "word": "no",
+     "start": 9.02,
+     "end": 9.14
+    },
+    {
+     "word": "metrô",
+     "start": 9.14,
+     "end": 9.44
+    },
+    {
+     "word": "e",
+     "start": 9.44,
+     "end": 9.54
+    },
+    {
+     "word": "falasse",
+     "start": 9.54,
+     "end": 9.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.9,
+   "end": 10.78,
+   "text": "a cal, tipo, pega",
+   "words": [
+    {
+     "word": "a",
+     "start": 9.9,
+     "end": 10.08
+    },
+    {
+     "word": "cal,",
+     "start": 10.08,
+     "end": 10.24
+    },
+    {
+     "word": "tipo,",
+     "start": 10.38,
+     "end": 10.46
+    },
+    {
+     "word": "pega",
+     "start": 10.66,
+     "end": 10.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.82,
+   "end": 11.76,
+   "text": "esse, depois você",
+   "words": [
+    {
+     "word": "esse,",
+     "start": 10.82,
+     "end": 11.22
+    },
+    {
+     "word": "depois",
+     "start": 11.4,
+     "end": 11.66
+    },
+    {
+     "word": "você",
+     "start": 11.66,
+     "end": 11.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.8,
+   "end": 12.5,
+   "text": "pega aqui, vai",
+   "words": [
+    {
+     "word": "pega",
+     "start": 11.8,
+     "end": 12.0
+    },
+    {
+     "word": "aqui,",
+     "start": 12.0,
+     "end": 12.2
+    },
+    {
+     "word": "vai",
+     "start": 12.36,
+     "end": 12.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.54,
+   "end": 13.25,
+   "text": "na 1, vai",
+   "words": [
+    {
+     "word": "na",
+     "start": 12.54,
+     "end": 12.92
+    },
+    {
+     "word": "1,",
+     "start": 12.92,
+     "end": 13.12
+    },
+    {
+     "word": "vai",
+     "start": 13.2,
+     "end": 13.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.28,
+   "end": 13.91,
+   "text": "na 2",
+   "words": [
+    {
+     "word": "na",
+     "start": 13.28,
+     "end": 13.38
+    },
+    {
+     "word": "2",
+     "start": 13.38,
+     "end": 13.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.16,
+   "end": 14.84,
+   "text": "Eles não iam chegar",
+   "words": [
+    {
+     "word": "Eles",
+     "start": 14.16,
+     "end": 14.48
+    },
+    {
+     "word": "não",
+     "start": 14.48,
+     "end": 14.62
+    },
+    {
+     "word": "iam",
+     "start": 14.62,
+     "end": 14.68
+    },
+    {
+     "word": "chegar",
+     "start": 14.68,
+     "end": 14.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.88,
+   "end": 16.03,
+   "text": "lá nunca E",
+   "words": [
+    {
+     "word": "lá",
+     "start": 14.88,
+     "end": 15.04
+    },
+    {
+     "word": "nunca",
+     "start": 15.04,
+     "end": 15.3
+    },
+    {
+     "word": "E",
+     "start": 15.3,
+     "end": 16.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.19,
+   "end": 16.97,
+   "text": "ia acabar o jogo",
+   "words": [
+    {
+     "word": "ia",
+     "start": 16.19,
+     "end": 16.31
+    },
+    {
+     "word": "acabar",
+     "start": 16.31,
+     "end": 16.53
+    },
+    {
+     "word": "o",
+     "start": 16.53,
+     "end": 16.71
+    },
+    {
+     "word": "jogo",
+     "start": 16.71,
+     "end": 16.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.01,
+   "end": 18.15,
+   "text": "eles iam estar... É porque metrô",
+   "words": [
+    {
+     "word": "eles",
+     "start": 17.01,
+     "end": 17.21
+    },
+    {
+     "word": "iam",
+     "start": 17.21,
+     "end": 17.41
+    },
+    {
+     "word": "estar...",
+     "start": 17.41,
+     "end": 17.77
+    },
+    {
+     "word": "É",
+     "start": 17.77,
+     "end": 17.82
+    },
+    {
+     "word": "porque",
+     "start": 17.82,
+     "end": 17.87
+    },
+    {
+     "word": "metrô",
+     "start": 17.87,
+     "end": 18.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.19,
+   "end": 18.83,
+   "text": "é padrão, você tem",
+   "words": [
+    {
+     "word": "é",
+     "start": 18.19,
+     "end": 18.29
+    },
+    {
+     "word": "padrão,",
+     "start": 18.29,
+     "end": 18.61
+    },
+    {
+     "word": "você",
+     "start": 18.73,
+     "end": 18.78
+    },
+    {
+     "word": "tem",
+     "start": 18.78,
+     "end": 18.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.85,
+   "end": 19.59,
+   "text": "que sair, você pega",
+   "words": [
+    {
+     "word": "que",
+     "start": 18.85,
+     "end": 18.93
+    },
+    {
+     "word": "sair,",
+     "start": 18.93,
+     "end": 19.11
+    },
+    {
+     "word": "você",
+     "start": 19.23,
+     "end": 19.37
+    },
+    {
+     "word": "pega",
+     "start": 19.37,
+     "end": 19.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.63,
+   "end": 20.77,
+   "text": "o metrô pra um lugar, aí depois",
+   "words": [
+    {
+     "word": "o",
+     "start": 19.63,
+     "end": 19.73
+    },
+    {
+     "word": "metrô",
+     "start": 19.73,
+     "end": 19.95
+    },
+    {
+     "word": "pra",
+     "start": 19.95,
+     "end": 20.07
+    },
+    {
+     "word": "um",
+     "start": 20.07,
+     "end": 20.13
+    },
+    {
+     "word": "lugar,",
+     "start": 20.13,
+     "end": 20.39
+    },
+    {
+     "word": "aí",
+     "start": 20.57,
+     "end": 20.62
+    },
+    {
+     "word": "depois",
+     "start": 20.62,
+     "end": 20.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.81,
+   "end": 22.03,
+   "text": "troca de linha, vai",
+   "words": [
+    {
+     "word": "troca",
+     "start": 20.81,
+     "end": 21.15
+    },
+    {
+     "word": "de",
+     "start": 21.15,
+     "end": 21.31
+    },
+    {
+     "word": "linha,",
+     "start": 21.31,
+     "end": 21.55
+    },
+    {
+     "word": "vai",
+     "start": 21.97,
+     "end": 22.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.07,
+   "end": 22.93,
+   "text": "pra outro É assim",
+   "words": [
+    {
+     "word": "pra",
+     "start": 22.07,
+     "end": 22.23
+    },
+    {
+     "word": "outro",
+     "start": 22.23,
+     "end": 22.57
+    },
+    {
+     "word": "É",
+     "start": 22.57,
+     "end": 22.85
+    },
+    {
+     "word": "assim",
+     "start": 22.85,
+     "end": 22.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.97,
+   "end": 24.37,
+   "text": "que é do de metrô Se você",
+   "words": [
+    {
+     "word": "que",
+     "start": 22.97,
+     "end": 23.11
+    },
+    {
+     "word": "é",
+     "start": 23.11,
+     "end": 23.17
+    },
+    {
+     "word": "do",
+     "start": 23.17,
+     "end": 23.23
+    },
+    {
+     "word": "de",
+     "start": 23.23,
+     "end": 23.33
+    },
+    {
+     "word": "metrô",
+     "start": 23.33,
+     "end": 23.69
+    },
+    {
+     "word": "Se",
+     "start": 23.69,
+     "end": 24.19
+    },
+    {
+     "word": "você",
+     "start": 24.19,
+     "end": 24.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.41,
+   "end": 25.25,
+   "text": "não conhece o lugar",
+   "words": [
+    {
+     "word": "não",
+     "start": 24.41,
+     "end": 24.55
+    },
+    {
+     "word": "conhece",
+     "start": 24.55,
+     "end": 24.97
+    },
+    {
+     "word": "o",
+     "start": 24.97,
+     "end": 25.07
+    },
+    {
+     "word": "lugar",
+     "start": 25.07,
+     "end": 25.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.29,
+   "end": 26.03,
+   "text": "ou não tá acostumado",
+   "words": [
+    {
+     "word": "ou",
+     "start": 25.29,
+     "end": 25.45
+    },
+    {
+     "word": "não",
+     "start": 25.45,
+     "end": 25.59
+    },
+    {
+     "word": "tá",
+     "start": 25.59,
+     "end": 25.77
+    },
+    {
+     "word": "acostumado",
+     "start": 25.77,
+     "end": 26.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.07,
+   "end": 26.71,
+   "text": "a andar de metrô",
+   "words": [
+    {
+     "word": "a",
+     "start": 26.07,
+     "end": 26.15
+    },
+    {
+     "word": "andar",
+     "start": 26.15,
+     "end": 26.2
+    },
+    {
+     "word": "de",
+     "start": 26.2,
+     "end": 26.33
+    },
+    {
+     "word": "metrô",
+     "start": 26.33,
+     "end": 26.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.75,
+   "end": 27.51,
+   "text": "acabou Só que",
+   "words": [
+    {
+     "word": "acabou",
+     "start": 26.75,
+     "end": 26.99
+    },
+    {
+     "word": "Só",
+     "start": 26.99,
+     "end": 27.39
+    },
+    {
+     "word": "que",
+     "start": 27.39,
+     "end": 27.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.55,
+   "end": 28.17,
+   "text": "pelo que eu entendi",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 27.55,
+     "end": 27.81
+    },
+    {
+     "word": "que",
+     "start": 27.81,
+     "end": 27.93
+    },
+    {
+     "word": "eu",
+     "start": 27.93,
+     "end": 28.01
+    },
+    {
+     "word": "entendi",
+     "start": 28.01,
+     "end": 28.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.21,
+   "end": 29.23,
+   "text": "eu tô de japonês",
+   "words": [
+    {
+     "word": "eu",
+     "start": 28.21,
+     "end": 28.35
+    },
+    {
+     "word": "tô",
+     "start": 28.35,
+     "end": 28.49
+    },
+    {
+     "word": "de",
+     "start": 28.49,
+     "end": 28.67
+    },
+    {
+     "word": "japonês",
+     "start": 28.67,
+     "end": 29.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.27,
+   "end": 30.27,
+   "text": "né parada é",
+   "words": [
+    {
+     "word": "né",
+     "start": 29.27,
+     "end": 29.37
+    },
+    {
+     "word": "parada",
+     "start": 29.75,
+     "end": 30.15
+    },
+    {
+     "word": "é",
+     "start": 30.15,
+     "end": 30.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.31,
+   "end": 31.03,
+   "text": "que aqui você tem",
+   "words": [
+    {
+     "word": "que",
+     "start": 30.31,
+     "end": 30.35
+    },
+    {
+     "word": "aqui",
+     "start": 30.35,
+     "end": 30.57
+    },
+    {
+     "word": "você",
+     "start": 30.57,
+     "end": 30.89
+    },
+    {
+     "word": "tem",
+     "start": 30.89,
+     "end": 31.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.07,
+   "end": 31.73,
+   "text": "que andar muito",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.07,
+     "end": 31.19
+    },
+    {
+     "word": "andar",
+     "start": 31.19,
+     "end": 31.39
+    },
+    {
+     "word": "muito",
+     "start": 31.39,
+     "end": 31.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.77,
+   "end": 33.66,
+   "text": "E é interligado",
+   "words": [
+    {
+     "word": "E",
+     "start": 31.77,
+     "end": 32.01
+    },
+    {
+     "word": "é",
+     "start": 32.35,
+     "end": 32.53
+    },
+    {
+     "word": "interligado",
+     "start": 32.74,
+     "end": 33.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.7,
+   "end": 34.6,
+   "text": "em muita coisa Tipo",
+   "words": [
+    {
+     "word": "em",
+     "start": 33.7,
+     "end": 33.84
+    },
+    {
+     "word": "muita",
+     "start": 33.84,
+     "end": 34.02
+    },
+    {
+     "word": "coisa",
+     "start": 34.02,
+     "end": 34.32
+    },
+    {
+     "word": "Tipo",
+     "start": 34.32,
+     "end": 34.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.64,
+   "end": 35.1,
+   "text": "assim, não é igual",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 34.64,
+     "end": 34.74
+    },
+    {
+     "word": "não",
+     "start": 34.84,
+     "end": 34.89
+    },
+    {
+     "word": "é",
+     "start": 34.89,
+     "end": 34.98
+    },
+    {
+     "word": "igual",
+     "start": 34.98,
+     "end": 35.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.14,
+   "end": 35.74,
+   "text": "no Brasil que você",
+   "words": [
+    {
+     "word": "no",
+     "start": 35.14,
+     "end": 35.28
+    },
+    {
+     "word": "Brasil",
+     "start": 35.28,
+     "end": 35.54
+    },
+    {
+     "word": "que",
+     "start": 35.54,
+     "end": 35.68
+    },
+    {
+     "word": "você",
+     "start": 35.68,
+     "end": 35.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.78,
+   "end": 36.6,
+   "text": "chega lá no metrô",
+   "words": [
+    {
+     "word": "chega",
+     "start": 35.78,
+     "end": 36.04
+    },
+    {
+     "word": "lá",
+     "start": 36.04,
+     "end": 36.16
+    },
+    {
+     "word": "no",
+     "start": 36.16,
+     "end": 36.28
+    },
+    {
+     "word": "metrô",
+     "start": 36.28,
+     "end": 36.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.64,
+   "end": 37.81,
+   "text": "As placas",
+   "words": [
+    {
+     "word": "As",
+     "start": 36.64,
+     "end": 37.1
+    },
+    {
+     "word": "placas",
+     "start": 37.41,
+     "end": 37.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.85,
+   "end": 38.8,
+   "text": "gigantescas",
+   "words": [
+    {
+     "word": "gigantescas",
+     "start": 37.85,
+     "end": 38.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.49,
+   "end": 40.33,
+   "text": "Você pega pra",
+   "words": [
+    {
+     "word": "Você",
+     "start": 39.49,
+     "end": 39.85
+    },
+    {
+     "word": "pega",
+     "start": 39.85,
+     "end": 40.23
+    },
+    {
+     "word": "pra",
+     "start": 40.23,
+     "end": 40.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.37,
+   "end": 41.27,
+   "text": "um lugar Aí você",
+   "words": [
+    {
+     "word": "um",
+     "start": 40.37,
+     "end": 40.43
+    },
+    {
+     "word": "lugar",
+     "start": 40.43,
+     "end": 40.77
+    },
+    {
+     "word": "Aí",
+     "start": 40.77,
+     "end": 41.19
+    },
+    {
+     "word": "você",
+     "start": 41.19,
+     "end": 41.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.31,
+   "end": 42.3,
+   "text": "faz a",
+   "words": [
+    {
+     "word": "faz",
+     "start": 41.31,
+     "end": 41.57
+    },
+    {
+     "word": "a",
+     "start": 41.57,
+     "end": 42.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.55,
+   "end": 43.47,
+   "text": "transferência",
+   "words": [
+    {
+     "word": "transferência",
+     "start": 42.55,
+     "end": 43.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.51,
+   "end": 44.59,
+   "text": "De sair de",
+   "words": [
+    {
+     "word": "De",
+     "start": 43.51,
+     "end": 43.67
+    },
+    {
+     "word": "sair",
+     "start": 43.67,
+     "end": 44.41
+    },
+    {
+     "word": "de",
+     "start": 44.41,
+     "end": 44.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.63,
+   "end": 45.53,
+   "text": "uma estação",
+   "words": [
+    {
+     "word": "uma",
+     "start": 44.63,
+     "end": 45.19
+    },
+    {
+     "word": "estação",
+     "start": 45.19,
+     "end": 45.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.57,
+   "end": 46.64,
+   "text": "pra outra É",
+   "words": [
+    {
+     "word": "pra",
+     "start": 45.57,
+     "end": 45.69
+    },
+    {
+     "word": "outra",
+     "start": 45.69,
+     "end": 45.97
+    },
+    {
+     "word": "É",
+     "start": 45.97,
+     "end": 46.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.11,
+   "end": 49.71,
+   "text": "que eu não sei",
+   "words": [
+    {
+     "word": "que",
+     "start": 48.11,
+     "end": 48.19
+    },
+    {
+     "word": "eu",
+     "start": 48.34,
+     "end": 49.2
+    },
+    {
+     "word": "não",
+     "start": 49.47,
+     "end": 49.55
+    },
+    {
+     "word": "sei",
+     "start": 49.55,
+     "end": 49.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.75,
+   "end": 50.23,
+   "text": "Eu esqueci",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 49.75,
+     "end": 49.97
+    },
+    {
+     "word": "esqueci",
+     "start": 49.97,
+     "end": 50.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.27,
+   "end": 50.97,
+   "text": "em português É",
+   "words": [
+    {
+     "word": "em",
+     "start": 50.27,
+     "end": 50.37
+    },
+    {
+     "word": "português",
+     "start": 50.37,
+     "end": 50.81
+    },
+    {
+     "word": "É",
+     "start": 50.81,
+     "end": 50.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.01,
+   "end": 52.04,
+   "text": "que aqui é Norikai",
+   "words": [
+    {
+     "word": "que",
+     "start": 51.01,
+     "end": 51.11
+    },
+    {
+     "word": "aqui",
+     "start": 51.11,
+     "end": 51.25
+    },
+    {
+     "word": "é",
+     "start": 51.25,
+     "end": 51.31
+    },
+    {
+     "word": "Norikai",
+     "start": 51.31,
+     "end": 52.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.39,
+   "end": 53.08,
+   "text": "Quando",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 52.39,
+     "end": 53.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.39,
+   "end": 56.21,
+   "text": "você sai de um trem Você precisa",
+   "words": [
+    {
+     "word": "você",
+     "start": 54.39,
+     "end": 54.57
+    },
+    {
+     "word": "sai",
+     "start": 54.57,
+     "end": 54.71
+    },
+    {
+     "word": "de",
+     "start": 54.71,
+     "end": 54.83
+    },
+    {
+     "word": "um",
+     "start": 54.83,
+     "end": 54.93
+    },
+    {
+     "word": "trem",
+     "start": 54.93,
+     "end": 55.27
+    },
+    {
+     "word": "Você",
+     "start": 55.27,
+     "end": 55.71
+    },
+    {
+     "word": "precisa",
+     "start": 56.05,
+     "end": 56.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.25,
+   "end": 56.83,
+   "text": "pegar uma outra",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 56.25,
+     "end": 56.47
+    },
+    {
+     "word": "uma",
+     "start": 56.47,
+     "end": 56.61
+    },
+    {
+     "word": "outra",
+     "start": 56.61,
+     "end": 56.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.87,
+   "end": 57.89,
+   "text": "linha de trem",
+   "words": [
+    {
+     "word": "linha",
+     "start": 56.87,
+     "end": 57.15
+    },
+    {
+     "word": "de",
+     "start": 57.15,
+     "end": 57.37
+    },
+    {
+     "word": "trem",
+     "start": 57.77,
+     "end": 57.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.93,
+   "end": 59.14,
+   "text": "Pra pegar mais",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 57.93,
+     "end": 58.35
+    },
+    {
+     "word": "pegar",
+     "start": 58.35,
+     "end": 58.77
+    },
+    {
+     "word": "mais",
+     "start": 58.77,
+     "end": 59.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.18,
+   "end": 60.92,
+   "text": "Pra mim é só",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 59.18,
+     "end": 59.68
+    },
+    {
+     "word": "mim",
+     "start": 59.68,
+     "end": 60.66
+    },
+    {
+     "word": "é",
+     "start": 60.66,
+     "end": 60.76
+    },
+    {
+     "word": "só",
+     "start": 60.76,
+     "end": 60.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.96,
+   "end": 61.5,
+   "text": "fazer a troca",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 60.96,
+     "end": 61.24
+    },
+    {
+     "word": "a",
+     "start": 61.24,
+     "end": 61.36
+    },
+    {
+     "word": "troca",
+     "start": 61.36,
+     "end": 61.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.54,
+   "end": 62.51,
+   "text": "de dinheiro Ou",
+   "words": [
+    {
+     "word": "de",
+     "start": 61.54,
+     "end": 61.64
+    },
+    {
+     "word": "dinheiro",
+     "start": 61.64,
+     "end": 61.74
+    },
+    {
+     "word": "Ou",
+     "start": 61.74,
+     "end": 62.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.73,
+   "end": 64.38,
+   "text": "baldeação",
+   "words": [
+    {
+     "word": "baldeação",
+     "start": 62.73,
+     "end": 64.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.51,
+   "end": 66.47,
+   "text": "Fazer a baldeação",
+   "words": [
+    {
+     "word": "Fazer",
+     "start": 65.51,
+     "end": 65.95
+    },
+    {
+     "word": "a",
+     "start": 65.95,
+     "end": 66.03
+    },
+    {
+     "word": "baldeação",
+     "start": 66.03,
+     "end": 66.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.51,
+   "end": 67.34,
+   "text": "Aqui",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 66.51,
+     "end": 67.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.55,
+   "end": 68.05,
+   "text": "você tem",
+   "words": [
+    {
+     "word": "você",
+     "start": 67.55,
+     "end": 67.95
+    },
+    {
+     "word": "tem",
+     "start": 67.95,
+     "end": 68.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.09,
+   "end": 68.73,
+   "text": "que andar, às vezes",
+   "words": [
+    {
+     "word": "que",
+     "start": 68.09,
+     "end": 68.21
+    },
+    {
+     "word": "andar,",
+     "start": 68.21,
+     "end": 68.39
+    },
+    {
+     "word": "às",
+     "start": 68.55,
+     "end": 68.65
+    },
+    {
+     "word": "vezes",
+     "start": 68.65,
+     "end": 68.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.77,
+   "end": 70.03,
+   "text": "a baldeação demora",
+   "words": [
+    {
+     "word": "a",
+     "start": 68.77,
+     "end": 68.89
+    },
+    {
+     "word": "baldeação",
+     "start": 68.89,
+     "end": 69.63
+    },
+    {
+     "word": "demora",
+     "start": 69.63,
+     "end": 70.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.07,
+   "end": 70.75,
+   "text": "sei lá, 10 minutos",
+   "words": [
+    {
+     "word": "sei",
+     "start": 70.07,
+     "end": 70.17
+    },
+    {
+     "word": "lá,",
+     "start": 70.17,
+     "end": 70.27
+    },
+    {
+     "word": "10",
+     "start": 70.39,
+     "end": 70.51
+    },
+    {
+     "word": "minutos",
+     "start": 70.51,
+     "end": 70.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.79,
+   "end": 71.64,
+   "text": "andando Que",
+   "words": [
+    {
+     "word": "andando",
+     "start": 70.79,
+     "end": 71.11
+    },
+    {
+     "word": "Que",
+     "start": 71.11,
+     "end": 71.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.96,
+   "end": 73.26,
+   "text": "é muito grande",
+   "words": [
+    {
+     "word": "é",
+     "start": 71.96,
+     "end": 72.56
+    },
+    {
+     "word": "muito",
+     "start": 72.8,
+     "end": 72.98
+    },
+    {
+     "word": "grande",
+     "start": 72.98,
+     "end": 73.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.3,
+   "end": 73.9,
+   "text": "a linha",
+   "words": [
+    {
+     "word": "a",
+     "start": 73.3,
+     "end": 73.42
+    },
+    {
+     "word": "linha",
+     "start": 73.42,
+     "end": 73.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.31,
+   "end": 76.17,
+   "text": "Tipo ontem, pô",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 75.31,
+     "end": 75.71
+    },
+    {
+     "word": "ontem,",
+     "start": 75.71,
+     "end": 75.99
+    },
+    {
+     "word": "pô",
+     "start": 75.99,
+     "end": 76.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.21,
+   "end": 76.89,
+   "text": "ontem a gente teve",
+   "words": [
+    {
+     "word": "ontem",
+     "start": 76.21,
+     "end": 76.55
+    },
+    {
+     "word": "a",
+     "start": 76.55,
+     "end": 76.6
+    },
+    {
+     "word": "gente",
+     "start": 76.6,
+     "end": 76.67
+    },
+    {
+     "word": "teve",
+     "start": 76.67,
+     "end": 76.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.93,
+   "end": 77.51,
+   "text": "uma baldeação que",
+   "words": [
+    {
+     "word": "uma",
+     "start": 76.93,
+     "end": 77.07
+    },
+    {
+     "word": "baldeação",
+     "start": 77.07,
+     "end": 77.45
+    },
+    {
+     "word": "que",
+     "start": 77.45,
+     "end": 77.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.55,
+   "end": 78.25,
+   "text": "a gente fez Demorou",
+   "words": [
+    {
+     "word": "a",
+     "start": 77.55,
+     "end": 77.61
+    },
+    {
+     "word": "gente",
+     "start": 77.61,
+     "end": 77.69
+    },
+    {
+     "word": "fez",
+     "start": 77.69,
+     "end": 77.91
+    },
+    {
+     "word": "Demorou",
+     "start": 77.91,
+     "end": 78.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.29,
+   "end": 79.5,
+   "text": "11 minutos andando",
+   "words": [
+    {
+     "word": "11",
+     "start": 78.29,
+     "end": 78.53
+    },
+    {
+     "word": "minutos",
+     "start": 78.53,
+     "end": 78.87
+    },
+    {
+     "word": "andando",
+     "start": 78.87,
+     "end": 79.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.01,
+   "end": 84.11,
+   "text": "São várias entradas",
+   "words": [
+    {
+     "word": "São",
+     "start": 83.01,
+     "end": 83.37
+    },
+    {
+     "word": "várias",
+     "start": 83.37,
+     "end": 83.63
+    },
+    {
+     "word": "entradas",
+     "start": 83.63,
+     "end": 84.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.15,
+   "end": 85.33,
+   "text": "tipo muita entrada",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 84.15,
+     "end": 84.37
+    },
+    {
+     "word": "muita",
+     "start": 84.65,
+     "end": 85.01
+    },
+    {
+     "word": "entrada",
+     "start": 85.01,
+     "end": 85.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.37,
+   "end": 87.01,
+   "text": "Tem, sei lá, 11",
+   "words": [
+    {
+     "word": "Tem,",
+     "start": 85.37,
+     "end": 85.83
+    },
+    {
+     "word": "sei",
+     "start": 86.07,
+     "end": 86.17
+    },
+    {
+     "word": "lá,",
+     "start": 86.17,
+     "end": 86.35
+    },
+    {
+     "word": "11",
+     "start": 86.79,
+     "end": 87.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.05,
+   "end": 87.81,
+   "text": "entradas pra você",
+   "words": [
+    {
+     "word": "entradas",
+     "start": 87.05,
+     "end": 87.51
+    },
+    {
+     "word": "pra",
+     "start": 87.51,
+     "end": 87.65
+    },
+    {
+     "word": "você",
+     "start": 87.65,
+     "end": 87.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.85,
+   "end": 88.45,
+   "text": "Se você pegar",
+   "words": [
+    {
+     "word": "Se",
+     "start": 87.85,
+     "end": 87.99
+    },
+    {
+     "word": "você",
+     "start": 87.99,
+     "end": 88.19
+    },
+    {
+     "word": "pegar",
+     "start": 88.19,
+     "end": 88.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 88.49,
+   "end": 89.21,
+   "text": "errada, você vai",
+   "words": [
+    {
+     "word": "errada,",
+     "start": 88.49,
+     "end": 88.83
+    },
+    {
+     "word": "você",
+     "start": 88.93,
+     "end": 89.13
+    },
+    {
+     "word": "vai",
+     "start": 89.13,
+     "end": 89.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 89.25,
+   "end": 90.1,
+   "text": "pegar um trem",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 89.25,
+     "end": 89.59
+    },
+    {
+     "word": "um",
+     "start": 89.59,
+     "end": 89.71
+    },
+    {
+     "word": "trem",
+     "start": 89.71,
+     "end": 90.1
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
