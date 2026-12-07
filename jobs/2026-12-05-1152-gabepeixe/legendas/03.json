@@ -1,0 +1,1310 @@
+{
+ "segments": [
+  {
+   "start": 0.3,
+   "end": 1.3,
+   "text": "Tá aqui, puta que pariu",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 0.3,
+     "end": 0.52
+    },
+    {
+     "word": "aqui,",
+     "start": 0.52,
+     "end": 0.78
+    },
+    {
+     "word": "puta",
+     "start": 0.78,
+     "end": 0.869
+    },
+    {
+     "word": "que",
+     "start": 0.869,
+     "end": 0.94
+    },
+    {
+     "word": "pariu",
+     "start": 0.94,
+     "end": 1.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.34,
+   "end": 2.67,
+   "text": "filha da puta, mano",
+   "words": [
+    {
+     "word": "filha",
+     "start": 1.34,
+     "end": 1.5
+    },
+    {
+     "word": "da",
+     "start": 1.5,
+     "end": 1.64
+    },
+    {
+     "word": "puta,",
+     "start": 1.64,
+     "end": 2.2
+    },
+    {
+     "word": "mano",
+     "start": 2.32,
+     "end": 2.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.76,
+   "end": 3.97,
+   "text": "aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 2.76,
+     "end": 3.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.52,
+   "end": 5.61,
+   "text": "galera, ó Pra quem",
+   "words": [
+    {
+     "word": "galera,",
+     "start": 4.52,
+     "end": 4.7
+    },
+    {
+     "word": "ó",
+     "start": 4.8,
+     "end": 4.86
+    },
+    {
+     "word": "Pra",
+     "start": 4.86,
+     "end": 5.36
+    },
+    {
+     "word": "quem",
+     "start": 5.51,
+     "end": 5.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.65,
+   "end": 6.91,
+   "text": "falou que não ia ter o rolê noturno",
+   "words": [
+    {
+     "word": "falou",
+     "start": 5.65,
+     "end": 5.85
+    },
+    {
+     "word": "que",
+     "start": 5.85,
+     "end": 5.95
+    },
+    {
+     "word": "não",
+     "start": 5.95,
+     "end": 6.05
+    },
+    {
+     "word": "ia",
+     "start": 6.05,
+     "end": 6.13
+    },
+    {
+     "word": "ter",
+     "start": 6.13,
+     "end": 6.25
+    },
+    {
+     "word": "o",
+     "start": 6.25,
+     "end": 6.33
+    },
+    {
+     "word": "rolê",
+     "start": 6.33,
+     "end": 6.49
+    },
+    {
+     "word": "noturno",
+     "start": 6.49,
+     "end": 6.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.95,
+   "end": 7.49,
+   "text": "aí, ó Tem",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 6.95,
+     "end": 7.07
+    },
+    {
+     "word": "ó",
+     "start": 7.13,
+     "end": 7.21
+    },
+    {
+     "word": "Tem",
+     "start": 7.21,
+     "end": 7.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.53,
+   "end": 8.92,
+   "text": "o rolê noturno, pai",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.53,
+     "end": 7.71
+    },
+    {
+     "word": "rolê",
+     "start": 7.71,
+     "end": 7.93
+    },
+    {
+     "word": "noturno,",
+     "start": 7.93,
+     "end": 8.45
+    },
+    {
+     "word": "pai",
+     "start": 8.51,
+     "end": 8.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.46,
+   "end": 10.88,
+   "text": "Aí, ó Vocês falam",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 9.46,
+     "end": 10.04
+    },
+    {
+     "word": "ó",
+     "start": 10.14,
+     "end": 10.24
+    },
+    {
+     "word": "Vocês",
+     "start": 10.24,
+     "end": 10.6
+    },
+    {
+     "word": "falam",
+     "start": 10.6,
+     "end": 10.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.92,
+   "end": 12.28,
+   "text": "ah, mas tem que ver a noite, ó Como é",
+   "words": [
+    {
+     "word": "ah,",
+     "start": 10.92,
+     "end": 10.96
+    },
+    {
+     "word": "mas",
+     "start": 10.98,
+     "end": 11.1
+    },
+    {
+     "word": "tem",
+     "start": 11.1,
+     "end": 11.2
+    },
+    {
+     "word": "que",
+     "start": 11.2,
+     "end": 11.3
+    },
+    {
+     "word": "ver",
+     "start": 11.3,
+     "end": 11.42
+    },
+    {
+     "word": "a",
+     "start": 11.42,
+     "end": 11.54
+    },
+    {
+     "word": "noite,",
+     "start": 11.54,
+     "end": 11.74
+    },
+    {
+     "word": "ó",
+     "start": 11.84,
+     "end": 11.9
+    },
+    {
+     "word": "Como",
+     "start": 11.9,
+     "end": 12.06
+    },
+    {
+     "word": "é",
+     "start": 12.06,
+     "end": 12.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.32,
+   "end": 12.806,
+   "text": "a cidade à",
+   "words": [
+    {
+     "word": "a",
+     "start": 12.32,
+     "end": 12.46
+    },
+    {
+     "word": "cidade",
+     "start": 12.46,
+     "end": 12.756
+    },
+    {
+     "word": "à",
+     "start": 12.756,
+     "end": 12.806
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.84,
+   "end": 13.3,
+   "text": "a cidade de",
+   "words": [
+    {
+     "word": "a",
+     "start": 12.84,
+     "end": 12.96
+    },
+    {
+     "word": "cidade",
+     "start": 12.96,
+     "end": 13.16
+    },
+    {
+     "word": "de",
+     "start": 13.16,
+     "end": 13.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.34,
+   "end": 14.1,
+   "text": "a noite aqui é diferente",
+   "words": [
+    {
+     "word": "a",
+     "start": 13.34,
+     "end": 13.38
+    },
+    {
+     "word": "noite",
+     "start": 13.38,
+     "end": 13.54
+    },
+    {
+     "word": "aqui",
+     "start": 13.54,
+     "end": 13.7
+    },
+    {
+     "word": "é",
+     "start": 13.7,
+     "end": 13.78
+    },
+    {
+     "word": "diferente",
+     "start": 13.78,
+     "end": 14.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.14,
+   "end": 15.84,
+   "text": "Voltada É que vou",
+   "words": [
+    {
+     "word": "Voltada",
+     "start": 14.14,
+     "end": 14.44
+    },
+    {
+     "word": "É",
+     "start": 14.44,
+     "end": 14.78
+    },
+    {
+     "word": "que",
+     "start": 14.86,
+     "end": 15.0
+    },
+    {
+     "word": "vou",
+     "start": 15.26,
+     "end": 15.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.88,
+   "end": 16.45,
+   "text": "te falar",
+   "words": [
+    {
+     "word": "te",
+     "start": 15.88,
+     "end": 15.96
+    },
+    {
+     "word": "falar",
+     "start": 15.96,
+     "end": 16.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.49,
+   "end": 17.94,
+   "text": "Alguém passou mal aí",
+   "words": [
+    {
+     "word": "Alguém",
+     "start": 16.49,
+     "end": 17.09
+    },
+    {
+     "word": "passou",
+     "start": 17.09,
+     "end": 17.29
+    },
+    {
+     "word": "mal",
+     "start": 17.29,
+     "end": 17.51
+    },
+    {
+     "word": "aí",
+     "start": 17.51,
+     "end": 17.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.95,
+   "end": 20.0,
+   "text": "Eita, porra",
+   "words": [
+    {
+     "word": "Eita,",
+     "start": 18.95,
+     "end": 19.27
+    },
+    {
+     "word": "porra",
+     "start": 19.45,
+     "end": 20.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.38,
+   "end": 21.94,
+   "text": "Tipo assim, lembra",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 20.38,
+     "end": 20.96
+    },
+    {
+     "word": "assim,",
+     "start": 20.96,
+     "end": 21.1
+    },
+    {
+     "word": "lembra",
+     "start": 21.22,
+     "end": 21.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.98,
+   "end": 22.46,
+   "text": "um pouquinho Nova",
+   "words": [
+    {
+     "word": "um",
+     "start": 21.98,
+     "end": 22.08
+    },
+    {
+     "word": "pouquinho",
+     "start": 22.08,
+     "end": 22.3
+    },
+    {
+     "word": "Nova",
+     "start": 22.3,
+     "end": 22.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.5,
+   "end": 23.69,
+   "text": "York Não",
+   "words": [
+    {
+     "word": "York",
+     "start": 22.5,
+     "end": 22.84
+    },
+    {
+     "word": "Não",
+     "start": 22.84,
+     "end": 23.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.26,
+   "end": 25.46,
+   "text": "eu não sei É meio foda falar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 24.26,
+     "end": 24.36
+    },
+    {
+     "word": "não",
+     "start": 24.36,
+     "end": 24.46
+    },
+    {
+     "word": "sei",
+     "start": 24.46,
+     "end": 24.62
+    },
+    {
+     "word": "É",
+     "start": 24.62,
+     "end": 24.88
+    },
+    {
+     "word": "meio",
+     "start": 24.88,
+     "end": 25.04
+    },
+    {
+     "word": "foda",
+     "start": 25.04,
+     "end": 25.32
+    },
+    {
+     "word": "falar",
+     "start": 25.32,
+     "end": 25.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.5,
+   "end": 26.23,
+   "text": "isso, mas tipo",
+   "words": [
+    {
+     "word": "isso,",
+     "start": 25.5,
+     "end": 25.66
+    },
+    {
+     "word": "mas",
+     "start": 25.68,
+     "end": 25.82
+    },
+    {
+     "word": "tipo",
+     "start": 25.82,
+     "end": 26.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.18,
+   "end": 28.06,
+   "text": "Alguém chapou o côco",
+   "words": [
+    {
+     "word": "Alguém",
+     "start": 27.18,
+     "end": 27.5
+    },
+    {
+     "word": "chapou",
+     "start": 27.5,
+     "end": 27.82
+    },
+    {
+     "word": "o",
+     "start": 27.82,
+     "end": 27.96
+    },
+    {
+     "word": "côco",
+     "start": 27.96,
+     "end": 28.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.1,
+   "end": 29.45,
+   "text": "aí, viu, pai Pô",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 28.1,
+     "end": 28.32
+    },
+    {
+     "word": "viu,",
+     "start": 28.38,
+     "end": 28.5
+    },
+    {
+     "word": "pai",
+     "start": 28.56,
+     "end": 28.72
+    },
+    {
+     "word": "Pô",
+     "start": 28.72,
+     "end": 29.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.99,
+   "end": 31.67,
+   "text": "cidade muda",
+   "words": [
+    {
+     "word": "cidade",
+     "start": 30.99,
+     "end": 31.17
+    },
+    {
+     "word": "muda",
+     "start": 31.17,
+     "end": 31.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.71,
+   "end": 33.4,
+   "text": "maneirinho, pá Vamos",
+   "words": [
+    {
+     "word": "maneirinho,",
+     "start": 31.71,
+     "end": 32.17
+    },
+    {
+     "word": "pá",
+     "start": 32.29,
+     "end": 32.53
+    },
+    {
+     "word": "Vamos",
+     "start": 32.53,
+     "end": 33.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.03,
+   "end": 34.59,
+   "text": "entrar nessa porra",
+   "words": [
+    {
+     "word": "entrar",
+     "start": 34.03,
+     "end": 34.19
+    },
+    {
+     "word": "nessa",
+     "start": 34.19,
+     "end": 34.33
+    },
+    {
+     "word": "porra",
+     "start": 34.33,
+     "end": 34.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.63,
+   "end": 35.23,
+   "text": "aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 34.63,
+     "end": 35.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.54,
+   "end": 36.53,
+   "text": "Vamos entrar assim",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 35.54,
+     "end": 35.88
+    },
+    {
+     "word": "entrar",
+     "start": 35.88,
+     "end": 36.04
+    },
+    {
+     "word": "assim",
+     "start": 36.04,
+     "end": 36.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.6,
+   "end": 38.41,
+   "text": "O que é isso",
+   "words": [
+    {
+     "word": "O",
+     "start": 37.6,
+     "end": 37.92
+    },
+    {
+     "word": "que",
+     "start": 37.97,
+     "end": 38.03
+    },
+    {
+     "word": "é",
+     "start": 38.03,
+     "end": 38.19
+    },
+    {
+     "word": "isso",
+     "start": 38.19,
+     "end": 38.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.45,
+   "end": 39.05,
+   "text": "cara?",
+   "words": [
+    {
+     "word": "cara?",
+     "start": 38.45,
+     "end": 39.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.49,
+   "end": 39.95,
+   "text": "Moleque, muita",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 39.49,
+     "end": 39.73
+    },
+    {
+     "word": "muita",
+     "start": 39.85,
+     "end": 39.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.99,
+   "end": 40.95,
+   "text": "informação, calma",
+   "words": [
+    {
+     "word": "informação,",
+     "start": 39.99,
+     "end": 40.47
+    },
+    {
+     "word": "calma",
+     "start": 40.67,
+     "end": 40.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.99,
+   "end": 42.67,
+   "text": "eu tô buguei, travou",
+   "words": [
+    {
+     "word": "eu",
+     "start": 40.99,
+     "end": 41.07
+    },
+    {
+     "word": "tô",
+     "start": 41.07,
+     "end": 41.12
+    },
+    {
+     "word": "buguei,",
+     "start": 41.12,
+     "end": 42.31
+    },
+    {
+     "word": "travou",
+     "start": 42.37,
+     "end": 42.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.71,
+   "end": 43.31,
+   "text": "o shape",
+   "words": [
+    {
+     "word": "o",
+     "start": 42.71,
+     "end": 42.87
+    },
+    {
+     "word": "shape",
+     "start": 42.87,
+     "end": 43.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.86,
+   "end": 45.21,
+   "text": "moleque, olha o Japão, viado",
+   "words": [
+    {
+     "word": "moleque,",
+     "start": 43.86,
+     "end": 44.02
+    },
+    {
+     "word": "olha",
+     "start": 44.08,
+     "end": 44.14
+    },
+    {
+     "word": "o",
+     "start": 44.14,
+     "end": 44.24
+    },
+    {
+     "word": "Japão,",
+     "start": 44.24,
+     "end": 44.64
+    },
+    {
+     "word": "viado",
+     "start": 44.74,
+     "end": 45.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.81,
+   "end": 46.37,
+   "text": "é, realmente é",
+   "words": [
+    {
+     "word": "é,",
+     "start": 45.81,
+     "end": 45.87
+    },
+    {
+     "word": "realmente",
+     "start": 45.97,
+     "end": 46.25
+    },
+    {
+     "word": "é",
+     "start": 46.25,
+     "end": 46.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.41,
+   "end": 47.52,
+   "text": "o, caralho",
+   "words": [
+    {
+     "word": "o,",
+     "start": 46.41,
+     "end": 46.49
+    },
+    {
+     "word": "caralho",
+     "start": 46.57,
+     "end": 47.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.73,
+   "end": 50.51,
+   "text": "com certeza, esse",
+   "words": [
+    {
+     "word": "com",
+     "start": 49.73,
+     "end": 49.89
+    },
+    {
+     "word": "certeza,",
+     "start": 49.89,
+     "end": 50.17
+    },
+    {
+     "word": "esse",
+     "start": 50.43,
+     "end": 50.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.55,
+   "end": 52.07,
+   "text": "beco aqui, esse beco",
+   "words": [
+    {
+     "word": "beco",
+     "start": 50.55,
+     "end": 50.85
+    },
+    {
+     "word": "aqui,",
+     "start": 50.85,
+     "end": 51.03
+    },
+    {
+     "word": "esse",
+     "start": 51.29,
+     "end": 51.79
+    },
+    {
+     "word": "beco",
+     "start": 51.79,
+     "end": 52.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.11,
+   "end": 52.85,
+   "text": "aqui tá bem, mano",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 52.11,
+     "end": 52.25
+    },
+    {
+     "word": "tá",
+     "start": 52.25,
+     "end": 52.41
+    },
+    {
+     "word": "bem,",
+     "start": 52.41,
+     "end": 52.59
+    },
+    {
+     "word": "mano",
+     "start": 52.75,
+     "end": 52.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.89,
+   "end": 53.59,
+   "text": "aqui tava lotado",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 52.89,
+     "end": 53.01
+    },
+    {
+     "word": "tava",
+     "start": 53.01,
+     "end": 53.17
+    },
+    {
+     "word": "lotado",
+     "start": 53.17,
+     "end": 53.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.63,
+   "end": 54.39,
+   "text": "com aqueles bagulhos",
+   "words": [
+    {
+     "word": "com",
+     "start": 53.63,
+     "end": 53.79
+    },
+    {
+     "word": "aqueles",
+     "start": 53.79,
+     "end": 54.05
+    },
+    {
+     "word": "bagulhos",
+     "start": 54.05,
+     "end": 54.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.43,
+   "end": 55.03,
+   "text": "de idols",
+   "words": [
+    {
+     "word": "de",
+     "start": 54.43,
+     "end": 54.55
+    },
+    {
+     "word": "idols",
+     "start": 54.55,
+     "end": 55.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.17,
+   "end": 56.68,
+   "text": "lembra",
+   "words": [
+    {
+     "word": "lembra",
+     "start": 55.17,
+     "end": 56.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.53,
+   "end": 60.2,
+   "text": "Ruka, Ruka, Ruka",
+   "words": [
+    {
+     "word": "Ruka,",
+     "start": 57.53,
+     "end": 57.81
+    },
+    {
+     "word": "Ruka,",
+     "start": 58.01,
+     "end": 58.47
+    },
+    {
+     "word": "Ruka",
+     "start": 58.83,
+     "end": 60.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.47,
+   "end": 62.35,
+   "text": "moleque, vou pesquisar esse",
+   "words": [
+    {
+     "word": "moleque,",
+     "start": 61.47,
+     "end": 61.71
+    },
+    {
+     "word": "vou",
+     "start": 61.79,
+     "end": 61.89
+    },
+    {
+     "word": "pesquisar",
+     "start": 61.89,
+     "end": 62.25
+    },
+    {
+     "word": "esse",
+     "start": 62.25,
+     "end": 62.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.39,
+   "end": 62.99,
+   "text": "lugar",
+   "words": [
+    {
+     "word": "lugar",
+     "start": 62.39,
+     "end": 62.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.61,
+   "end": 64.4,
+   "text": "e eu vou tirar uma foto, deixa eu",
+   "words": [
+    {
+     "word": "e",
+     "start": 63.61,
+     "end": 63.63
+    },
+    {
+     "word": "eu",
+     "start": 63.63,
+     "end": 63.71
+    },
+    {
+     "word": "vou",
+     "start": 63.71,
+     "end": 63.76
+    },
+    {
+     "word": "tirar",
+     "start": 63.76,
+     "end": 63.95
+    },
+    {
+     "word": "uma",
+     "start": 63.95,
+     "end": 64.09
+    },
+    {
+     "word": "foto,",
+     "start": 64.09,
+     "end": 64.21
+    },
+    {
+     "word": "deixa",
+     "start": 64.25,
+     "end": 64.35
+    },
+    {
+     "word": "eu",
+     "start": 64.35,
+     "end": 64.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.43,
+   "end": 65.22,
+   "text": "tirar uma foto dele",
+   "words": [
+    {
+     "word": "tirar",
+     "start": 64.43,
+     "end": 64.53
+    },
+    {
+     "word": "uma",
+     "start": 64.53,
+     "end": 64.63
+    },
+    {
+     "word": "foto",
+     "start": 64.63,
+     "end": 64.77
+    },
+    {
+     "word": "dele",
+     "start": 64.77,
+     "end": 65.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.88,
+   "end": 66.89,
+   "text": "tirar",
+   "words": [
+    {
+     "word": "tirar",
+     "start": 65.88,
+     "end": 66.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.31,
+   "end": 71.08,
+   "text": "uma foto dele",
+   "words": [
+    {
+     "word": "uma",
+     "start": 70.31,
+     "end": 70.45
+    },
+    {
+     "word": "foto",
+     "start": 70.45,
+     "end": 70.63
+    },
+    {
+     "word": "dele",
+     "start": 70.63,
+     "end": 71.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.09,
+   "end": 74.2,
+   "text": "é, é, oi, que viado",
+   "words": [
+    {
+     "word": "é,",
+     "start": 72.09,
+     "end": 72.37
+    },
+    {
+     "word": "é,",
+     "start": 72.37,
+     "end": 72.83
+    },
+    {
+     "word": "oi,",
+     "start": 72.83,
+     "end": 73.51
+    },
+    {
+     "word": "que",
+     "start": 73.63,
+     "end": 73.68
+    },
+    {
+     "word": "viado",
+     "start": 73.68,
+     "end": 74.2
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
