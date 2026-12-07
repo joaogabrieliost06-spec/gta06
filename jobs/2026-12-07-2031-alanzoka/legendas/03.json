@@ -1,0 +1,990 @@
+{
+ "segments": [
+  {
+   "start": 1.1,
+   "end": 2.38,
+   "text": "É, galera, mago não",
+   "words": [
+    {
+     "word": "É,",
+     "start": 1.1,
+     "end": 1.42
+    },
+    {
+     "word": "galera,",
+     "start": 1.62,
+     "end": 1.82
+    },
+    {
+     "word": "mago",
+     "start": 2.0,
+     "end": 2.28
+    },
+    {
+     "word": "não",
+     "start": 2.28,
+     "end": 2.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.42,
+   "end": 3.04,
+   "text": "dá, mano, não",
+   "words": [
+    {
+     "word": "dá,",
+     "start": 2.42,
+     "end": 2.62
+    },
+    {
+     "word": "mano,",
+     "start": 2.76,
+     "end": 2.84
+    },
+    {
+     "word": "não",
+     "start": 2.9,
+     "end": 3.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.08,
+   "end": 3.98,
+   "text": "é o Next Stage",
+   "words": [
+    {
+     "word": "é",
+     "start": 3.08,
+     "end": 3.22
+    },
+    {
+     "word": "o",
+     "start": 3.22,
+     "end": 3.34
+    },
+    {
+     "word": "Next",
+     "start": 3.34,
+     "end": 3.52
+    },
+    {
+     "word": "Stage",
+     "start": 3.52,
+     "end": 3.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.02,
+   "end": 4.62,
+   "text": "cara",
+   "words": [
+    {
+     "word": "cara",
+     "start": 4.02,
+     "end": 4.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.22,
+   "end": 7.41,
+   "text": "Next Stage é",
+   "words": [
+    {
+     "word": "Next",
+     "start": 6.22,
+     "end": 6.52
+    },
+    {
+     "word": "Stage",
+     "start": 6.52,
+     "end": 6.9
+    },
+    {
+     "word": "é",
+     "start": 6.9,
+     "end": 7.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.77,
+   "end": 11.03,
+   "text": "Next Stage, velho",
+   "words": [
+    {
+     "word": "Next",
+     "start": 9.77,
+     "end": 10.29
+    },
+    {
+     "word": "Stage,",
+     "start": 10.29,
+     "end": 10.63
+    },
+    {
+     "word": "velho",
+     "start": 10.73,
+     "end": 11.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.07,
+   "end": 11.67,
+   "text": "não dá não, mano",
+   "words": [
+    {
+     "word": "não",
+     "start": 11.07,
+     "end": 11.23
+    },
+    {
+     "word": "dá",
+     "start": 11.23,
+     "end": 11.33
+    },
+    {
+     "word": "não,",
+     "start": 11.33,
+     "end": 11.49
+    },
+    {
+     "word": "mano",
+     "start": 11.59,
+     "end": 11.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.71,
+   "end": 13.08,
+   "text": "Puta que pariu",
+   "words": [
+    {
+     "word": "Puta",
+     "start": 11.71,
+     "end": 12.23
+    },
+    {
+     "word": "que",
+     "start": 12.23,
+     "end": 12.39
+    },
+    {
+     "word": "pariu",
+     "start": 12.39,
+     "end": 13.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.11,
+   "end": 14.91,
+   "text": "Procure pistas",
+   "words": [
+    {
+     "word": "Procure",
+     "start": 14.11,
+     "end": 14.47
+    },
+    {
+     "word": "pistas",
+     "start": 14.47,
+     "end": 14.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.95,
+   "end": 15.43,
+   "text": "localização",
+   "words": [
+    {
+     "word": "localização",
+     "start": 14.95,
+     "end": 15.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.47,
+   "end": 16.07,
+   "text": "da terra",
+   "words": [
+    {
+     "word": "da",
+     "start": 15.47,
+     "end": 15.77
+    },
+    {
+     "word": "terra",
+     "start": 15.77,
+     "end": 16.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.11,
+   "end": 16.95,
+   "text": "biblioteca do Forte",
+   "words": [
+    {
+     "word": "biblioteca",
+     "start": 16.11,
+     "end": 16.57
+    },
+    {
+     "word": "do",
+     "start": 16.57,
+     "end": 16.71
+    },
+    {
+     "word": "Forte",
+     "start": 16.71,
+     "end": 16.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.99,
+   "end": 18.03,
+   "text": "Mágico, encontre",
+   "words": [
+    {
+     "word": "Mágico,",
+     "start": 16.99,
+     "end": 17.45
+    },
+    {
+     "word": "encontre",
+     "start": 17.45,
+     "end": 18.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.07,
+   "end": 18.53,
+   "text": "onde os magos",
+   "words": [
+    {
+     "word": "onde",
+     "start": 18.07,
+     "end": 18.19
+    },
+    {
+     "word": "os",
+     "start": 18.19,
+     "end": 18.39
+    },
+    {
+     "word": "magos",
+     "start": 18.39,
+     "end": 18.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.57,
+   "end": 19.29,
+   "text": "da Irmandade da Mão",
+   "words": [
+    {
+     "word": "da",
+     "start": 18.57,
+     "end": 18.67
+    },
+    {
+     "word": "Irmandade",
+     "start": 18.67,
+     "end": 19.05
+    },
+    {
+     "word": "da",
+     "start": 19.05,
+     "end": 19.17
+    },
+    {
+     "word": "Mão",
+     "start": 19.17,
+     "end": 19.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.33,
+   "end": 20.13,
+   "text": "esconderam o Talismã",
+   "words": [
+    {
+     "word": "esconderam",
+     "start": 19.33,
+     "end": 19.79
+    },
+    {
+     "word": "o",
+     "start": 19.79,
+     "end": 19.87
+    },
+    {
+     "word": "Talismã",
+     "start": 19.87,
+     "end": 20.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.17,
+   "end": 20.77,
+   "text": "da Terra, roube",
+   "words": [
+    {
+     "word": "da",
+     "start": 20.17,
+     "end": 20.31
+    },
+    {
+     "word": "Terra,",
+     "start": 20.31,
+     "end": 20.51
+    },
+    {
+     "word": "roube",
+     "start": 20.59,
+     "end": 20.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.81,
+   "end": 21.61,
+   "text": "o Talismã da Terra",
+   "words": [
+    {
+     "word": "o",
+     "start": 20.81,
+     "end": 20.89
+    },
+    {
+     "word": "Talismã",
+     "start": 20.89,
+     "end": 21.21
+    },
+    {
+     "word": "da",
+     "start": 21.21,
+     "end": 21.31
+    },
+    {
+     "word": "Terra",
+     "start": 21.31,
+     "end": 21.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.65,
+   "end": 22.17,
+   "text": "enquanto explora",
+   "words": [
+    {
+     "word": "enquanto",
+     "start": 21.65,
+     "end": 21.91
+    },
+    {
+     "word": "explora",
+     "start": 21.91,
+     "end": 22.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.21,
+   "end": 23.15,
+   "text": "o Forte, aproveite pra ganhar",
+   "words": [
+    {
+     "word": "o",
+     "start": 22.21,
+     "end": 22.33
+    },
+    {
+     "word": "Forte,",
+     "start": 22.33,
+     "end": 22.55
+    },
+    {
+     "word": "aproveite",
+     "start": 22.57,
+     "end": 22.93
+    },
+    {
+     "word": "pra",
+     "start": 22.93,
+     "end": 23.05
+    },
+    {
+     "word": "ganhar",
+     "start": 23.05,
+     "end": 23.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.19,
+   "end": 24.12,
+   "text": "um dinheirinho",
+   "words": [
+    {
+     "word": "um",
+     "start": 23.19,
+     "end": 23.33
+    },
+    {
+     "word": "dinheirinho",
+     "start": 23.33,
+     "end": 24.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.62,
+   "end": 25.46,
+   "text": "Há uma entrada secreta",
+   "words": [
+    {
+     "word": "Há",
+     "start": 24.62,
+     "end": 24.704
+    },
+    {
+     "word": "uma",
+     "start": 24.704,
+     "end": 24.816
+    },
+    {
+     "word": "entrada",
+     "start": 24.816,
+     "end": 25.04
+    },
+    {
+     "word": "secreta",
+     "start": 25.04,
+     "end": 25.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.5,
+   "end": 26.6,
+   "text": "pros esgotos embaixo",
+   "words": [
+    {
+     "word": "pros",
+     "start": 25.5,
+     "end": 25.74
+    },
+    {
+     "word": "esgotos",
+     "start": 25.74,
+     "end": 26.3
+    },
+    {
+     "word": "embaixo",
+     "start": 26.3,
+     "end": 26.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.64,
+   "end": 27.48,
+   "text": "das torres mágicas",
+   "words": [
+    {
+     "word": "das",
+     "start": 26.64,
+     "end": 26.88
+    },
+    {
+     "word": "torres",
+     "start": 26.88,
+     "end": 27.16
+    },
+    {
+     "word": "mágicas",
+     "start": 27.16,
+     "end": 27.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.52,
+   "end": 28.12,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 27.52,
+     "end": 28.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.82,
+   "end": 33.73,
+   "text": "comprei nada, mano",
+   "words": [
+    {
+     "word": "comprei",
+     "start": 32.82,
+     "end": 32.98
+    },
+    {
+     "word": "nada,",
+     "start": 32.98,
+     "end": 33.22
+    },
+    {
+     "word": "mano",
+     "start": 33.34,
+     "end": 33.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.23,
+   "end": 34.73,
+   "text": "é bom mesmo, não",
+   "words": [
+    {
+     "word": "é",
+     "start": 34.23,
+     "end": 34.29
+    },
+    {
+     "word": "bom",
+     "start": 34.29,
+     "end": 34.47
+    },
+    {
+     "word": "mesmo,",
+     "start": 34.47,
+     "end": 34.67
+    },
+    {
+     "word": "não",
+     "start": 34.67,
+     "end": 34.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.77,
+   "end": 35.55,
+   "text": "precisa de dinheiro",
+   "words": [
+    {
+     "word": "precisa",
+     "start": 34.77,
+     "end": 34.93
+    },
+    {
+     "word": "de",
+     "start": 34.93,
+     "end": 35.09
+    },
+    {
+     "word": "dinheiro",
+     "start": 35.09,
+     "end": 35.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.59,
+   "end": 37.91,
+   "text": "né, vamos falar a verdade No jogo, né, na vida real",
+   "words": [
+    {
+     "word": "né,",
+     "start": 35.59,
+     "end": 35.63
+    },
+    {
+     "word": "vamos",
+     "start": 35.67,
+     "end": 35.77
+    },
+    {
+     "word": "falar",
+     "start": 35.77,
+     "end": 35.97
+    },
+    {
+     "word": "a",
+     "start": 35.97,
+     "end": 36.07
+    },
+    {
+     "word": "verdade",
+     "start": 36.07,
+     "end": 36.39
+    },
+    {
+     "word": "No",
+     "start": 36.39,
+     "end": 36.89
+    },
+    {
+     "word": "jogo,",
+     "start": 37.17,
+     "end": 37.43
+    },
+    {
+     "word": "né,",
+     "start": 37.53,
+     "end": 37.58
+    },
+    {
+     "word": "na",
+     "start": 37.58,
+     "end": 37.65
+    },
+    {
+     "word": "vida",
+     "start": 37.65,
+     "end": 37.77
+    },
+    {
+     "word": "real",
+     "start": 37.77,
+     "end": 37.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.95,
+   "end": 38.41,
+   "text": "eu preciso, quem",
+   "words": [
+    {
+     "word": "eu",
+     "start": 37.95,
+     "end": 38.03
+    },
+    {
+     "word": "preciso,",
+     "start": 38.03,
+     "end": 38.27
+    },
+    {
+     "word": "quem",
+     "start": 38.35,
+     "end": 38.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.45,
+   "end": 39.17,
+   "text": "quiser fazer um pix",
+   "words": [
+    {
+     "word": "quiser",
+     "start": 38.45,
+     "end": 38.59
+    },
+    {
+     "word": "fazer",
+     "start": 38.59,
+     "end": 38.77
+    },
+    {
+     "word": "um",
+     "start": 38.77,
+     "end": 38.89
+    },
+    {
+     "word": "pix",
+     "start": 38.89,
+     "end": 39.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.21,
+   "end": 40.46,
+   "text": "mano, é nós. Cara",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 39.21,
+     "end": 39.29
+    },
+    {
+     "word": "é",
+     "start": 39.33,
+     "end": 39.45
+    },
+    {
+     "word": "nós.",
+     "start": 39.45,
+     "end": 39.73
+    },
+    {
+     "word": "Cara",
+     "start": 39.73,
+     "end": 40.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.21,
+   "end": 57.93,
+   "text": "que mago bom, hein",
+   "words": [
+    {
+     "word": "que",
+     "start": 57.21,
+     "end": 57.29
+    },
+    {
+     "word": "mago",
+     "start": 57.29,
+     "end": 57.53
+    },
+    {
+     "word": "bom,",
+     "start": 57.53,
+     "end": 57.73
+    },
+    {
+     "word": "hein",
+     "start": 57.73,
+     "end": 57.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.97,
+   "end": 58.57,
+   "text": "hein, mano",
+   "words": [
+    {
+     "word": "hein,",
+     "start": 57.97,
+     "end": 58.07
+    },
+    {
+     "word": "mano",
+     "start": 58.13,
+     "end": 58.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.95,
+   "end": 62.24,
+   "text": "maguinho Toma",
+   "words": [
+    {
+     "word": "maguinho",
+     "start": 60.95,
+     "end": 61.25
+    },
+    {
+     "word": "Toma",
+     "start": 61.25,
+     "end": 62.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.28,
+   "end": 63.01,
+   "text": "seu noob",
+   "words": [
+    {
+     "word": "seu",
+     "start": 62.28,
+     "end": 62.44
+    },
+    {
+     "word": "noob",
+     "start": 62.44,
+     "end": 63.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.19,
+   "end": 65.15,
+   "text": "Primeiro mago já",
+   "words": [
+    {
+     "word": "Primeiro",
+     "start": 64.19,
+     "end": 64.85
+    },
+    {
+     "word": "mago",
+     "start": 64.85,
+     "end": 65.07
+    },
+    {
+     "word": "já",
+     "start": 65.07,
+     "end": 65.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.19,
+   "end": 66.24,
+   "text": "mamou, velho",
+   "words": [
+    {
+     "word": "mamou,",
+     "start": 65.19,
+     "end": 65.63
+    },
+    {
+     "word": "velho",
+     "start": 65.63,
+     "end": 66.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.41,
+   "end": 77.15,
+   "text": "Segundo mago já",
+   "words": [
+    {
+     "word": "Segundo",
+     "start": 76.41,
+     "end": 76.79
+    },
+    {
+     "word": "mago",
+     "start": 76.79,
+     "end": 77.07
+    },
+    {
+     "word": "já",
+     "start": 77.07,
+     "end": 77.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.19,
+   "end": 78.3,
+   "text": "mamou também, mano",
+   "words": [
+    {
+     "word": "mamou",
+     "start": 77.19,
+     "end": 77.51
+    },
+    {
+     "word": "também,",
+     "start": 77.51,
+     "end": 77.79
+    },
+    {
+     "word": "mano",
+     "start": 77.81,
+     "end": 78.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.31,
+   "end": 81.42,
+   "text": "Isso daqui é",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 80.31,
+     "end": 80.63
+    },
+    {
+     "word": "daqui",
+     "start": 80.63,
+     "end": 81.37
+    },
+    {
+     "word": "é",
+     "start": 81.37,
+     "end": 81.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.45,
+   "end": 82.22,
+   "text": "uma armadilha",
+   "words": [
+    {
+     "word": "uma",
+     "start": 81.45,
+     "end": 81.57
+    },
+    {
+     "word": "armadilha",
+     "start": 81.57,
+     "end": 82.22
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
