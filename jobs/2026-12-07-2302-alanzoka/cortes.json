@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Thief Gold, Alexa, Spotify, alavanca, Wolverine, backtracking, coliseu, Imperador, GTA, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:03:42", "fim": "0:04:35", "titulo": "ALEXA, APAGAR TODAS AS LUZES"},
+  {"id": "02", "inicio": "0:08:20", "fim": "0:09:15", "titulo": "POR QUE EU MATEI O CARA?"},
+  {"id": "03", "inicio": "0:09:55", "fim": "0:11:05", "titulo": "CLARAMENTE EU PULEI, MANO"},
+  {"id": "04", "inicio": "0:11:30", "fim": "0:12:40", "titulo": "ACHEI UMA ALAVANCA, NÃO PERGUNTO PRA QUÊ"},
+  {"id": "05", "inicio": "0:14:02", "fim": "0:15:12", "titulo": "POR ISSO QUE EU GOSTO DE WOLVERINE"}
+ ]
+}
