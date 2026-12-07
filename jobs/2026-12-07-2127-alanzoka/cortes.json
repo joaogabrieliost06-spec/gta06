@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Siri, torre dos magos, torre da água, torre do ar, talismã, chave, chaves, guardas, desmaiar, banho, papai, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:30", "fim": "0:02:32", "titulo": "PAPAI, QUERO TOMAR BANHO!"},
+  {"id": "02", "inicio": "0:02:32", "fim": "0:03:45", "titulo": "COMO EU ENTRO NA TORRE DOS MAGOS NO FIFA?"},
+  {"id": "03", "inicio": "0:08:15", "fim": "0:09:45", "titulo": "PEDI AJUDA PRA SIRI NO THIEF"},
+  {"id": "04", "inicio": "0:12:50", "fim": "0:14:00", "titulo": "ENTREI NA TORRE ERRADA O TEMPO TODO"}
+ ]
+}
