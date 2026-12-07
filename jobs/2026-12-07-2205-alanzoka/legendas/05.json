@@ -1,0 +1,443 @@
+{
+ "segments": [
+  {
+   "start": 2.96,
+   "end": 4.14,
+   "text": "É aqui, é aqui",
+   "words": [
+    {
+     "word": "É",
+     "start": 2.96,
+     "end": 3.28
+    },
+    {
+     "word": "aqui,",
+     "start": 3.28,
+     "end": 3.48
+    },
+    {
+     "word": "é",
+     "start": 3.62,
+     "end": 3.78
+    },
+    {
+     "word": "aqui",
+     "start": 3.78,
+     "end": 4.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.18,
+   "end": 5.66,
+   "text": "tem que ser, chave",
+   "words": [
+    {
+     "word": "tem",
+     "start": 4.18,
+     "end": 4.42
+    },
+    {
+     "word": "que",
+     "start": 4.42,
+     "end": 4.54
+    },
+    {
+     "word": "ser,",
+     "start": 4.54,
+     "end": 4.72
+    },
+    {
+     "word": "chave",
+     "start": 4.82,
+     "end": 5.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.7,
+   "end": 6.3,
+   "text": "do ar, falei",
+   "words": [
+    {
+     "word": "do",
+     "start": 5.7,
+     "end": 5.82
+    },
+    {
+     "word": "ar,",
+     "start": 5.82,
+     "end": 6.06
+    },
+    {
+     "word": "falei",
+     "start": 6.18,
+     "end": 6.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.34,
+   "end": 7.27,
+   "text": "que era chave do ar",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.34,
+     "end": 6.44
+    },
+    {
+     "word": "era",
+     "start": 6.44,
+     "end": 6.54
+    },
+    {
+     "word": "chave",
+     "start": 6.54,
+     "end": 6.78
+    },
+    {
+     "word": "do",
+     "start": 6.78,
+     "end": 6.88
+    },
+    {
+     "word": "ar",
+     "start": 6.88,
+     "end": 7.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.23,
+   "end": 10.88,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 10.23,
+     "end": 10.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.25,
+   "end": 11.81,
+   "text": "que legal, agora",
+   "words": [
+    {
+     "word": "que",
+     "start": 11.25,
+     "end": 11.43
+    },
+    {
+     "word": "legal,",
+     "start": 11.43,
+     "end": 11.63
+    },
+    {
+     "word": "agora",
+     "start": 11.75,
+     "end": 11.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.85,
+   "end": 13.26,
+   "text": "a gente só vai ter que voltar tudo",
+   "words": [
+    {
+     "word": "a",
+     "start": 11.85,
+     "end": 11.95
+    },
+    {
+     "word": "gente",
+     "start": 11.95,
+     "end": 12.01
+    },
+    {
+     "word": "só",
+     "start": 12.01,
+     "end": 12.15
+    },
+    {
+     "word": "vai",
+     "start": 12.15,
+     "end": 12.25
+    },
+    {
+     "word": "ter",
+     "start": 12.25,
+     "end": 12.35
+    },
+    {
+     "word": "que",
+     "start": 12.35,
+     "end": 12.45
+    },
+    {
+     "word": "voltar",
+     "start": 12.45,
+     "end": 12.65
+    },
+    {
+     "word": "tudo",
+     "start": 12.65,
+     "end": 13.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.5,
+   "end": 24.57,
+   "text": "coisa rápida",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 23.5,
+     "end": 23.7
+    },
+    {
+     "word": "rápida",
+     "start": 23.7,
+     "end": 24.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.1,
+   "end": 28.74,
+   "text": "agora vai ser 3",
+   "words": [
+    {
+     "word": "agora",
+     "start": 28.1,
+     "end": 28.26
+    },
+    {
+     "word": "vai",
+     "start": 28.26,
+     "end": 28.38
+    },
+    {
+     "word": "ser",
+     "start": 28.38,
+     "end": 28.5
+    },
+    {
+     "word": "3",
+     "start": 28.5,
+     "end": 28.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.78,
+   "end": 29.68,
+   "text": "horas voltando",
+   "words": [
+    {
+     "word": "horas",
+     "start": 28.78,
+     "end": 29.1
+    },
+    {
+     "word": "voltando",
+     "start": 29.1,
+     "end": 29.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.72,
+   "end": 30.59,
+   "text": "chat, que",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 29.72,
+     "end": 30.08
+    },
+    {
+     "word": "que",
+     "start": 30.24,
+     "end": 30.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.34,
+   "end": 34.43,
+   "text": "bagulho aqui tem",
+   "words": [
+    {
+     "word": "bagulho",
+     "start": 33.34,
+     "end": 33.74
+    },
+    {
+     "word": "aqui",
+     "start": 33.74,
+     "end": 33.96
+    },
+    {
+     "word": "tem",
+     "start": 33.96,
+     "end": 34.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.45,
+   "end": 40.76,
+   "text": "relaxa, pô, relaxa",
+   "words": [
+    {
+     "word": "relaxa,",
+     "start": 39.45,
+     "end": 39.87
+    },
+    {
+     "word": "pô,",
+     "start": 39.95,
+     "end": 40.05
+    },
+    {
+     "word": "relaxa",
+     "start": 40.07,
+     "end": 40.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.46,
+   "end": 42.98,
+   "text": "é bom fazer",
+   "words": [
+    {
+     "word": "é",
+     "start": 42.46,
+     "end": 42.6
+    },
+    {
+     "word": "bom",
+     "start": 42.6,
+     "end": 42.74
+    },
+    {
+     "word": "fazer",
+     "start": 42.74,
+     "end": 42.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.02,
+   "end": 43.96,
+   "text": "um backtracking, né",
+   "words": [
+    {
+     "word": "um",
+     "start": 43.02,
+     "end": 43.12
+    },
+    {
+     "word": "backtracking,",
+     "start": 43.12,
+     "end": 43.74
+    },
+    {
+     "word": "né",
+     "start": 43.9,
+     "end": 43.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.0,
+   "end": 44.68,
+   "text": "a gente já costuma",
+   "words": [
+    {
+     "word": "a",
+     "start": 44.0,
+     "end": 44.04
+    },
+    {
+     "word": "gente",
+     "start": 44.04,
+     "end": 44.12
+    },
+    {
+     "word": "já",
+     "start": 44.12,
+     "end": 44.26
+    },
+    {
+     "word": "costuma",
+     "start": 44.26,
+     "end": 44.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.72,
+   "end": 46.47,
+   "text": "pro Super Metroid",
+   "words": [
+    {
+     "word": "pro",
+     "start": 44.72,
+     "end": 45.08
+    },
+    {
+     "word": "Super",
+     "start": 45.08,
+     "end": 45.76
+    },
+    {
+     "word": "Metroid",
+     "start": 45.76,
+     "end": 46.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.73,
+   "end": 48.82,
+   "text": "pro Castlevania",
+   "words": [
+    {
+     "word": "pro",
+     "start": 47.73,
+     "end": 47.89
+    },
+    {
+     "word": "Castlevania",
+     "start": 47.89,
+     "end": 48.82
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
