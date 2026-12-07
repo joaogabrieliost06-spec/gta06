@@ -1,0 +1,823 @@
+{
+ "segments": [
+  {
+   "start": 2.83,
+   "end": 3.43,
+   "text": "Cara, eu só preciso",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 2.83,
+     "end": 3.09
+    },
+    {
+     "word": "eu",
+     "start": 3.13,
+     "end": 3.19
+    },
+    {
+     "word": "só",
+     "start": 3.19,
+     "end": 3.29
+    },
+    {
+     "word": "preciso",
+     "start": 3.29,
+     "end": 3.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.47,
+   "end": 4.96,
+   "text": "de 100 reais, opa",
+   "words": [
+    {
+     "word": "de",
+     "start": 3.47,
+     "end": 3.73
+    },
+    {
+     "word": "100",
+     "start": 3.73,
+     "end": 3.97
+    },
+    {
+     "word": "reais,",
+     "start": 3.97,
+     "end": 4.25
+    },
+    {
+     "word": "opa",
+     "start": 4.39,
+     "end": 4.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.57,
+   "end": 6.95,
+   "text": "já era, maravilha",
+   "words": [
+    {
+     "word": "já",
+     "start": 5.57,
+     "end": 5.79
+    },
+    {
+     "word": "era,",
+     "start": 5.79,
+     "end": 5.95
+    },
+    {
+     "word": "maravilha",
+     "start": 6.15,
+     "end": 6.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.99,
+   "end": 7.69,
+   "text": "bom, conseguimos",
+   "words": [
+    {
+     "word": "bom,",
+     "start": 6.99,
+     "end": 7.19
+    },
+    {
+     "word": "conseguimos",
+     "start": 7.27,
+     "end": 7.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.73,
+   "end": 8.46,
+   "text": "dinheiro, dá pra gente dar",
+   "words": [
+    {
+     "word": "dinheiro,",
+     "start": 7.73,
+     "end": 8.03
+    },
+    {
+     "word": "dá",
+     "start": 8.17,
+     "end": 8.23
+    },
+    {
+     "word": "pra",
+     "start": 8.23,
+     "end": 8.33
+    },
+    {
+     "word": "gente",
+     "start": 8.33,
+     "end": 8.41
+    },
+    {
+     "word": "dar",
+     "start": 8.41,
+     "end": 8.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.49,
+   "end": 9.29,
+   "text": "uma explorada ainda",
+   "words": [
+    {
+     "word": "uma",
+     "start": 8.49,
+     "end": 8.57
+    },
+    {
+     "word": "explorada",
+     "start": 8.57,
+     "end": 9.07
+    },
+    {
+     "word": "ainda",
+     "start": 9.07,
+     "end": 9.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.33,
+   "end": 10.13,
+   "text": "né, porque a gente ainda vai ter",
+   "words": [
+    {
+     "word": "né,",
+     "start": 9.33,
+     "end": 9.39
+    },
+    {
+     "word": "porque",
+     "start": 9.43,
+     "end": 9.53
+    },
+    {
+     "word": "a",
+     "start": 9.53,
+     "end": 9.63
+    },
+    {
+     "word": "gente",
+     "start": 9.63,
+     "end": 9.71
+    },
+    {
+     "word": "ainda",
+     "start": 9.71,
+     "end": 9.91
+    },
+    {
+     "word": "vai",
+     "start": 9.91,
+     "end": 10.03
+    },
+    {
+     "word": "ter",
+     "start": 10.03,
+     "end": 10.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.17,
+   "end": 11.04,
+   "text": "que subir, né",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.17,
+     "end": 10.25
+    },
+    {
+     "word": "subir,",
+     "start": 10.25,
+     "end": 10.61
+    },
+    {
+     "word": "né",
+     "start": 10.69,
+     "end": 11.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.79,
+   "end": 12.69,
+   "text": "mas pelo menos já",
+   "words": [
+    {
+     "word": "mas",
+     "start": 11.79,
+     "end": 12.15
+    },
+    {
+     "word": "pelo",
+     "start": 12.15,
+     "end": 12.47
+    },
+    {
+     "word": "menos",
+     "start": 12.47,
+     "end": 12.59
+    },
+    {
+     "word": "já",
+     "start": 12.59,
+     "end": 12.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.73,
+   "end": 13.35,
+   "text": "conseguimos essa",
+   "words": [
+    {
+     "word": "conseguimos",
+     "start": 12.73,
+     "end": 13.19
+    },
+    {
+     "word": "essa",
+     "start": 13.19,
+     "end": 13.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.39,
+   "end": 14.1,
+   "text": "missão",
+   "words": [
+    {
+     "word": "missão",
+     "start": 13.39,
+     "end": 14.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.34,
+   "end": 15.0,
+   "text": "tem banho no farelo",
+   "words": [
+    {
+     "word": "tem",
+     "start": 14.34,
+     "end": 14.48
+    },
+    {
+     "word": "banho",
+     "start": 14.48,
+     "end": 14.66
+    },
+    {
+     "word": "no",
+     "start": 14.66,
+     "end": 14.76
+    },
+    {
+     "word": "farelo",
+     "start": 14.76,
+     "end": 15.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.04,
+   "end": 16.09,
+   "text": "hoje sim, já, tio",
+   "words": [
+    {
+     "word": "hoje",
+     "start": 15.04,
+     "end": 15.2
+    },
+    {
+     "word": "sim,",
+     "start": 15.2,
+     "end": 15.44
+    },
+    {
+     "word": "já,",
+     "start": 15.58,
+     "end": 15.64
+    },
+    {
+     "word": "tio",
+     "start": 15.74,
+     "end": 16.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.18,
+   "end": 16.94,
+   "text": "agora já voltamos",
+   "words": [
+    {
+     "word": "agora",
+     "start": 16.18,
+     "end": 16.4
+    },
+    {
+     "word": "já",
+     "start": 16.4,
+     "end": 16.58
+    },
+    {
+     "word": "voltamos",
+     "start": 16.58,
+     "end": 16.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.98,
+   "end": 17.95,
+   "text": "ao padrão, né",
+   "words": [
+    {
+     "word": "ao",
+     "start": 16.98,
+     "end": 17.14
+    },
+    {
+     "word": "padrão,",
+     "start": 17.14,
+     "end": 17.54
+    },
+    {
+     "word": "né",
+     "start": 17.64,
+     "end": 17.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.49,
+   "end": 19.97,
+   "text": "já voltamos",
+   "words": [
+    {
+     "word": "já",
+     "start": 19.49,
+     "end": 19.63
+    },
+    {
+     "word": "voltamos",
+     "start": 19.63,
+     "end": 19.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.01,
+   "end": 20.71,
+   "text": "ao padrão, banho",
+   "words": [
+    {
+     "word": "ao",
+     "start": 20.01,
+     "end": 20.21
+    },
+    {
+     "word": "padrão,",
+     "start": 20.21,
+     "end": 20.53
+    },
+    {
+     "word": "banho",
+     "start": 20.59,
+     "end": 20.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.75,
+   "end": 21.49,
+   "text": "no farelo, jogo",
+   "words": [
+    {
+     "word": "no",
+     "start": 20.75,
+     "end": 20.87
+    },
+    {
+     "word": "farelo,",
+     "start": 20.87,
+     "end": 21.29
+    },
+    {
+     "word": "jogo",
+     "start": 21.39,
+     "end": 21.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.53,
+   "end": 23.02,
+   "text": "de Fall Guys e",
+   "words": [
+    {
+     "word": "de",
+     "start": 21.53,
+     "end": 21.69
+    },
+    {
+     "word": "Fall",
+     "start": 21.69,
+     "end": 22.07
+    },
+    {
+     "word": "Guys",
+     "start": 22.07,
+     "end": 22.45
+    },
+    {
+     "word": "e",
+     "start": 22.45,
+     "end": 23.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.39,
+   "end": 32.91,
+   "text": "Calma, eu peguei um monte",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 32.39,
+     "end": 32.53
+    },
+    {
+     "word": "eu",
+     "start": 32.57,
+     "end": 32.67
+    },
+    {
+     "word": "peguei",
+     "start": 32.67,
+     "end": 32.77
+    },
+    {
+     "word": "um",
+     "start": 32.77,
+     "end": 32.83
+    },
+    {
+     "word": "monte",
+     "start": 32.83,
+     "end": 32.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.95,
+   "end": 33.79,
+   "text": "de chave, uma chave",
+   "words": [
+    {
+     "word": "de",
+     "start": 32.95,
+     "end": 33.07
+    },
+    {
+     "word": "chave,",
+     "start": 33.07,
+     "end": 33.29
+    },
+    {
+     "word": "uma",
+     "start": 33.33,
+     "end": 33.55
+    },
+    {
+     "word": "chave",
+     "start": 33.55,
+     "end": 33.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.83,
+   "end": 34.53,
+   "text": "com certeza abre",
+   "words": [
+    {
+     "word": "com",
+     "start": 33.83,
+     "end": 33.97
+    },
+    {
+     "word": "certeza",
+     "start": 33.97,
+     "end": 34.29
+    },
+    {
+     "word": "abre",
+     "start": 34.29,
+     "end": 34.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.57,
+   "end": 35.17,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 34.57,
+     "end": 35.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.9,
+   "end": 36.5,
+   "text": "falei",
+   "words": [
+    {
+     "word": "falei",
+     "start": 35.9,
+     "end": 36.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.22,
+   "end": 39.22,
+   "text": "será aqui é onde eu tenho que fugir",
+   "words": [
+    {
+     "word": "será",
+     "start": 38.22,
+     "end": 38.34
+    },
+    {
+     "word": "aqui",
+     "start": 38.34,
+     "end": 38.52
+    },
+    {
+     "word": "é",
+     "start": 38.52,
+     "end": 38.57
+    },
+    {
+     "word": "onde",
+     "start": 38.57,
+     "end": 38.66
+    },
+    {
+     "word": "eu",
+     "start": 38.66,
+     "end": 38.74
+    },
+    {
+     "word": "tenho",
+     "start": 38.74,
+     "end": 38.82
+    },
+    {
+     "word": "que",
+     "start": 38.82,
+     "end": 38.92
+    },
+    {
+     "word": "fugir",
+     "start": 38.92,
+     "end": 39.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.26,
+   "end": 40.33,
+   "text": "pelo esgoto, mano",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 39.26,
+     "end": 39.4
+    },
+    {
+     "word": "esgoto,",
+     "start": 39.4,
+     "end": 39.82
+    },
+    {
+     "word": "mano",
+     "start": 39.96,
+     "end": 40.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.64,
+   "end": 41.62,
+   "text": "pelo esgoto, escape",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 40.64,
+     "end": 40.78
+    },
+    {
+     "word": "esgoto,",
+     "start": 40.78,
+     "end": 41.28
+    },
+    {
+     "word": "escape",
+     "start": 41.42,
+     "end": 41.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.66,
+   "end": 42.66,
+   "text": "das toas, não falou",
+   "words": [
+    {
+     "word": "das",
+     "start": 41.66,
+     "end": 41.98
+    },
+    {
+     "word": "toas,",
+     "start": 41.98,
+     "end": 42.3
+    },
+    {
+     "word": "não",
+     "start": 42.4,
+     "end": 42.45
+    },
+    {
+     "word": "falou",
+     "start": 42.45,
+     "end": 42.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.7,
+   "end": 43.58,
+   "text": "exatamente da onde",
+   "words": [
+    {
+     "word": "exatamente",
+     "start": 42.7,
+     "end": 43.08
+    },
+    {
+     "word": "da",
+     "start": 43.08,
+     "end": 43.28
+    },
+    {
+     "word": "onde",
+     "start": 43.28,
+     "end": 43.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.62,
+   "end": 44.22,
+   "text": "né, mas",
+   "words": [
+    {
+     "word": "né,",
+     "start": 43.62,
+     "end": 43.66
+    },
+    {
+     "word": "mas",
+     "start": 43.7,
+     "end": 44.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.09,
+   "end": 50.67,
+   "text": "Tem ninguém aqui",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 50.09,
+     "end": 50.37
+    },
+    {
+     "word": "ninguém",
+     "start": 50.37,
+     "end": 50.53
+    },
+    {
+     "word": "aqui",
+     "start": 50.53,
+     "end": 50.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.71,
+   "end": 51.89,
+   "text": "não, tio. gritando porque",
+   "words": [
+    {
+     "word": "não,",
+     "start": 50.71,
+     "end": 50.83
+    },
+    {
+     "word": "tio.",
+     "start": 50.93,
+     "end": 51.01
+    },
+    {
+     "word": "gritando",
+     "start": 51.17,
+     "end": 51.51
+    },
+    {
+     "word": "porque",
+     "start": 51.51,
+     "end": 51.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.93,
+   "end": 53.0,
+   "text": "porra, fica quieto",
+   "words": [
+    {
+     "word": "porra,",
+     "start": 51.93,
+     "end": 52.15
+    },
+    {
+     "word": "fica",
+     "start": 52.27,
+     "end": 52.35
+    },
+    {
+     "word": "quieto",
+     "start": 52.35,
+     "end": 53.0
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
