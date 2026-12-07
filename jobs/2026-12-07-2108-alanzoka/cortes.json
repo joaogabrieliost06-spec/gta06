@@ -1,0 +1,11 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, talismã, talismã da terra, torre, torre da água, magos, mago, guarda, guardas, chave, level design, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:00", "fim": "0:02:00", "titulo": "NÃO ERA O TALISMÃ DA TERRA?"},
+  {"id": "02", "inicio": "0:03:55", "fim": "0:05:00", "titulo": "NÃO SABIA QUE TINHA MAIS GUARDA"},
+  {"id": "03", "inicio": "0:07:28", "fim": "0:08:40", "titulo": "O GUARDA É CEGO?"},
+  {"id": "04", "inicio": "0:17:44", "fim": "0:18:35", "titulo": "BATI O RECORDE NESSA MISSÃO"}
+ ]
+}
