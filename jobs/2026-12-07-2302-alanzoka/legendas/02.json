@@ -1,0 +1,379 @@
+{
+ "segments": [
+  {
+   "start": 3.66,
+   "end": 4.16,
+   "text": "Mano, por que",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 3.66,
+     "end": 3.96
+    },
+    {
+     "word": "por",
+     "start": 3.98,
+     "end": 4.1
+    },
+    {
+     "word": "que",
+     "start": 4.1,
+     "end": 4.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.2,
+   "end": 4.8,
+   "text": "que tem?",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.2,
+     "end": 4.34
+    },
+    {
+     "word": "tem?",
+     "start": 4.34,
+     "end": 4.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.19,
+   "end": 6.41,
+   "text": "Vai roubar meu fôlego?",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 5.19,
+     "end": 5.43
+    },
+    {
+     "word": "roubar",
+     "start": 5.43,
+     "end": 5.63
+    },
+    {
+     "word": "meu",
+     "start": 5.63,
+     "end": 5.79
+    },
+    {
+     "word": "fôlego?",
+     "start": 5.79,
+     "end": 6.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.45,
+   "end": 6.91,
+   "text": "que é isso? Vai me beijar",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.45,
+     "end": 6.49
+    },
+    {
+     "word": "é",
+     "start": 6.49,
+     "end": 6.55
+    },
+    {
+     "word": "isso?",
+     "start": 6.55,
+     "end": 6.6
+    },
+    {
+     "word": "Vai",
+     "start": 6.61,
+     "end": 6.67
+    },
+    {
+     "word": "me",
+     "start": 6.67,
+     "end": 6.77
+    },
+    {
+     "word": "beijar",
+     "start": 6.77,
+     "end": 6.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.95,
+   "end": 8.2,
+   "text": "na boca, velho?",
+   "words": [
+    {
+     "word": "na",
+     "start": 6.95,
+     "end": 7.07
+    },
+    {
+     "word": "boca,",
+     "start": 7.07,
+     "end": 7.43
+    },
+    {
+     "word": "velho?",
+     "start": 7.49,
+     "end": 8.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.9,
+   "end": 12.5,
+   "text": "Impossível",
+   "words": [
+    {
+     "word": "Impossível",
+     "start": 11.9,
+     "end": 12.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.35,
+   "end": 15.97,
+   "text": "Cara, jogo é muito",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 15.35,
+     "end": 15.59
+    },
+    {
+     "word": "jogo",
+     "start": 15.71,
+     "end": 15.79
+    },
+    {
+     "word": "é",
+     "start": 15.79,
+     "end": 15.87
+    },
+    {
+     "word": "muito",
+     "start": 15.87,
+     "end": 15.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.01,
+   "end": 17.06,
+   "text": "mal feito Cara",
+   "words": [
+    {
+     "word": "mal",
+     "start": 16.01,
+     "end": 16.17
+    },
+    {
+     "word": "feito",
+     "start": 16.17,
+     "end": 16.51
+    },
+    {
+     "word": "Cara",
+     "start": 16.51,
+     "end": 17.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.23,
+   "end": 23.95,
+   "text": "por que que eu matei o cara?",
+   "words": [
+    {
+     "word": "por",
+     "start": 23.23,
+     "end": 23.25
+    },
+    {
+     "word": "que",
+     "start": 23.25,
+     "end": 23.31
+    },
+    {
+     "word": "que",
+     "start": 23.31,
+     "end": 23.41
+    },
+    {
+     "word": "eu",
+     "start": 23.41,
+     "end": 23.47
+    },
+    {
+     "word": "matei",
+     "start": 23.47,
+     "end": 23.73
+    },
+    {
+     "word": "o",
+     "start": 23.73,
+     "end": 23.78
+    },
+    {
+     "word": "cara?",
+     "start": 23.78,
+     "end": 23.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.99,
+   "end": 24.45,
+   "text": "Não sei, velho",
+   "words": [
+    {
+     "word": "Não",
+     "start": 23.99,
+     "end": 24.07
+    },
+    {
+     "word": "sei,",
+     "start": 24.07,
+     "end": 24.25
+    },
+    {
+     "word": "velho",
+     "start": 24.35,
+     "end": 24.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.49,
+   "end": 25.48,
+   "text": "psicopata Eu",
+   "words": [
+    {
+     "word": "psicopata",
+     "start": 24.49,
+     "end": 25.01
+    },
+    {
+     "word": "Eu",
+     "start": 25.01,
+     "end": 25.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.01,
+   "end": 28.02,
+   "text": "acho que eu dei load",
+   "words": [
+    {
+     "word": "acho",
+     "start": 27.01,
+     "end": 27.13
+    },
+    {
+     "word": "que",
+     "start": 27.13,
+     "end": 27.21
+    },
+    {
+     "word": "eu",
+     "start": 27.21,
+     "end": 27.29
+    },
+    {
+     "word": "dei",
+     "start": 27.29,
+     "end": 27.45
+    },
+    {
+     "word": "load",
+     "start": 27.45,
+     "end": 28.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.27,
+   "end": 43.87,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 43.27,
+     "end": 43.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.31,
+   "end": 50.76,
+   "text": "que é isso, velho? Me",
+   "words": [
+    {
+     "word": "que",
+     "start": 49.31,
+     "end": 49.37
+    },
+    {
+     "word": "é",
+     "start": 49.37,
+     "end": 49.42
+    },
+    {
+     "word": "isso,",
+     "start": 49.42,
+     "end": 49.53
+    },
+    {
+     "word": "velho?",
+     "start": 49.53,
+     "end": 50.07
+    },
+    {
+     "word": "Me",
+     "start": 50.07,
+     "end": 50.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.07,
+   "end": 52.0,
+   "text": "tiltou, mano",
+   "words": [
+    {
+     "word": "tiltou,",
+     "start": 51.07,
+     "end": 51.59
+    },
+    {
+     "word": "mano",
+     "start": 51.65,
+     "end": 52.0
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
