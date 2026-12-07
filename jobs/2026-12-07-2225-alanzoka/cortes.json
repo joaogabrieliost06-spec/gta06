@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Thief Gold, mago, magos, torre do fogo, chave do fogo, parkour, save scum, Netflix, Spotify, plaquetas, tesouro, Nextage, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:40", "fim": "0:01:08", "titulo": "EU SOU UM MAGO E NÃO SOU BURRO"},
+  {"id": "02", "inicio": "0:08:05", "fim": "0:09:00", "titulo": "HOJE EM DIA A GENTE QUER TUDO NA MÃO"},
+  {"id": "03", "inicio": "0:11:30", "fim": "0:12:25", "titulo": "MEU DEUS, EU FIZ UM PARKOUR!"},
+  {"id": "04", "inicio": "0:13:00", "fim": "0:13:56", "titulo": "EU SOU UM INCOMPETENTE BURRO"},
+  {"id": "05", "inicio": "0:16:48", "fim": "0:18:15", "titulo": "ESSE JOGO É MAL FEITO, MAL FEITO"}
+ ]
+}
