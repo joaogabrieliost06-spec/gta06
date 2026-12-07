@@ -1,0 +1,559 @@
+{
+ "segments": [
+  {
+   "start": 1.45,
+   "end": 2.55,
+   "text": "Tem uma porta abre",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 1.45,
+     "end": 1.67
+    },
+    {
+     "word": "uma",
+     "start": 1.67,
+     "end": 1.79
+    },
+    {
+     "word": "porta",
+     "start": 1.79,
+     "end": 2.13
+    },
+    {
+     "word": "abre",
+     "start": 2.13,
+     "end": 2.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.59,
+   "end": 3.25,
+   "text": "mano, será que eu preciso trazer",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 2.59,
+     "end": 2.69
+    },
+    {
+     "word": "será",
+     "start": 2.77,
+     "end": 2.85
+    },
+    {
+     "word": "que",
+     "start": 2.85,
+     "end": 2.93
+    },
+    {
+     "word": "eu",
+     "start": 2.93,
+     "end": 2.99
+    },
+    {
+     "word": "preciso",
+     "start": 2.99,
+     "end": 3.07
+    },
+    {
+     "word": "trazer",
+     "start": 3.07,
+     "end": 3.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.29,
+   "end": 4.01,
+   "text": "o corpo do mago",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.29,
+     "end": 3.39
+    },
+    {
+     "word": "corpo",
+     "start": 3.39,
+     "end": 3.59
+    },
+    {
+     "word": "do",
+     "start": 3.59,
+     "end": 3.71
+    },
+    {
+     "word": "mago",
+     "start": 3.71,
+     "end": 4.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.05,
+   "end": 4.65,
+   "text": "aqui?",
+   "words": [
+    {
+     "word": "aqui?",
+     "start": 4.05,
+     "end": 4.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.73,
+   "end": 7.39,
+   "text": "Eu não lembro",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 6.73,
+     "end": 6.99
+    },
+    {
+     "word": "não",
+     "start": 6.99,
+     "end": 7.09
+    },
+    {
+     "word": "lembro",
+     "start": 7.09,
+     "end": 7.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.43,
+   "end": 8.5,
+   "text": "o que o jogo falou",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.43,
+     "end": 7.53
+    },
+    {
+     "word": "que",
+     "start": 7.53,
+     "end": 7.58
+    },
+    {
+     "word": "o",
+     "start": 7.58,
+     "end": 7.71
+    },
+    {
+     "word": "jogo",
+     "start": 7.71,
+     "end": 7.87
+    },
+    {
+     "word": "falou",
+     "start": 7.87,
+     "end": 8.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.66,
+   "end": 12.3,
+   "text": "o jogo falou alguma",
+   "words": [
+    {
+     "word": "o",
+     "start": 11.66,
+     "end": 11.82
+    },
+    {
+     "word": "jogo",
+     "start": 11.82,
+     "end": 11.96
+    },
+    {
+     "word": "falou",
+     "start": 11.96,
+     "end": 12.14
+    },
+    {
+     "word": "alguma",
+     "start": 12.14,
+     "end": 12.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.34,
+   "end": 13.52,
+   "text": "coisa, que os guardas não podiam entrar",
+   "words": [
+    {
+     "word": "coisa,",
+     "start": 12.34,
+     "end": 12.58
+    },
+    {
+     "word": "que",
+     "start": 12.68,
+     "end": 12.73
+    },
+    {
+     "word": "os",
+     "start": 12.73,
+     "end": 12.8
+    },
+    {
+     "word": "guardas",
+     "start": 12.8,
+     "end": 13.06
+    },
+    {
+     "word": "não",
+     "start": 13.06,
+     "end": 13.18
+    },
+    {
+     "word": "podiam",
+     "start": 13.18,
+     "end": 13.4
+    },
+    {
+     "word": "entrar",
+     "start": 13.4,
+     "end": 13.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.56,
+   "end": 14.18,
+   "text": "nas torres, mas",
+   "words": [
+    {
+     "word": "nas",
+     "start": 13.56,
+     "end": 13.82
+    },
+    {
+     "word": "torres,",
+     "start": 13.82,
+     "end": 14.06
+    },
+    {
+     "word": "mas",
+     "start": 14.1,
+     "end": 14.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.22,
+   "end": 15.55,
+   "text": "os magos, velho",
+   "words": [
+    {
+     "word": "os",
+     "start": 14.22,
+     "end": 14.42
+    },
+    {
+     "word": "magos,",
+     "start": 14.42,
+     "end": 14.94
+    },
+    {
+     "word": "velho",
+     "start": 15.02,
+     "end": 15.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.43,
+   "end": 20.49,
+   "text": "isso aqui é a torre da água, não é?",
+   "words": [
+    {
+     "word": "isso",
+     "start": 19.43,
+     "end": 19.53
+    },
+    {
+     "word": "aqui",
+     "start": 19.53,
+     "end": 19.61
+    },
+    {
+     "word": "é",
+     "start": 19.61,
+     "end": 19.66
+    },
+    {
+     "word": "a",
+     "start": 19.66,
+     "end": 19.75
+    },
+    {
+     "word": "torre",
+     "start": 19.75,
+     "end": 19.93
+    },
+    {
+     "word": "da",
+     "start": 19.93,
+     "end": 20.03
+    },
+    {
+     "word": "água,",
+     "start": 20.03,
+     "end": 20.27
+    },
+    {
+     "word": "não",
+     "start": 20.39,
+     "end": 20.44
+    },
+    {
+     "word": "é?",
+     "start": 20.44,
+     "end": 20.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.51,
+   "end": 21.37,
+   "text": "Tá inundada a torre",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 20.51,
+     "end": 20.57
+    },
+    {
+     "word": "inundada",
+     "start": 20.57,
+     "end": 21.09
+    },
+    {
+     "word": "a",
+     "start": 21.09,
+     "end": 21.23
+    },
+    {
+     "word": "torre",
+     "start": 21.23,
+     "end": 21.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.41,
+   "end": 22.2,
+   "text": "da água, mano?",
+   "words": [
+    {
+     "word": "da",
+     "start": 21.41,
+     "end": 21.51
+    },
+    {
+     "word": "água,",
+     "start": 21.51,
+     "end": 21.75
+    },
+    {
+     "word": "mano?",
+     "start": 21.83,
+     "end": 22.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.61,
+   "end": 29.86,
+   "text": "Olha lá",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 28.61,
+     "end": 28.79
+    },
+    {
+     "word": "lá",
+     "start": 28.79,
+     "end": 29.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.49,
+   "end": 50.22,
+   "text": "a torre da água tá selada, pô",
+   "words": [
+    {
+     "word": "a",
+     "start": 48.49,
+     "end": 48.53
+    },
+    {
+     "word": "torre",
+     "start": 48.53,
+     "end": 48.65
+    },
+    {
+     "word": "da",
+     "start": 48.65,
+     "end": 48.73
+    },
+    {
+     "word": "água",
+     "start": 48.73,
+     "end": 48.87
+    },
+    {
+     "word": "tá",
+     "start": 48.87,
+     "end": 49.01
+    },
+    {
+     "word": "selada,",
+     "start": 49.01,
+     "end": 49.57
+    },
+    {
+     "word": "pô",
+     "start": 49.69,
+     "end": 50.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.4,
+   "end": 57.0,
+   "text": "hum",
+   "words": [
+    {
+     "word": "hum",
+     "start": 56.4,
+     "end": 57.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.37,
+   "end": 61.64,
+   "text": "bom, GG, né?",
+   "words": [
+    {
+     "word": "bom,",
+     "start": 60.37,
+     "end": 60.63
+    },
+    {
+     "word": "GG,",
+     "start": 60.87,
+     "end": 61.15
+    },
+    {
+     "word": "né?",
+     "start": 61.29,
+     "end": 61.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.5,
+   "end": 69.14,
+   "text": "Ó, cada uma",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 68.5,
+     "end": 68.6
+    },
+    {
+     "word": "cada",
+     "start": 68.76,
+     "end": 69.0
+    },
+    {
+     "word": "uma",
+     "start": 69.0,
+     "end": 69.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.18,
+   "end": 69.92,
+   "text": "das torres contém",
+   "words": [
+    {
+     "word": "das",
+     "start": 69.18,
+     "end": 69.38
+    },
+    {
+     "word": "torres",
+     "start": 69.38,
+     "end": 69.66
+    },
+    {
+     "word": "contém",
+     "start": 69.66,
+     "end": 69.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.96,
+   "end": 71.11,
+   "text": "a chave de outra",
+   "words": [
+    {
+     "word": "a",
+     "start": 69.96,
+     "end": 70.1
+    },
+    {
+     "word": "chave",
+     "start": 70.1,
+     "end": 70.36
+    },
+    {
+     "word": "de",
+     "start": 70.36,
+     "end": 70.52
+    },
+    {
+     "word": "outra",
+     "start": 70.52,
+     "end": 71.11
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
