@@ -1,0 +1,469 @@
+{
+ "segments": [
+  {
+   "start": 3.67,
+   "end": 4.17,
+   "text": "burro, velho",
+   "words": [
+    {
+     "word": "burro,",
+     "start": 3.67,
+     "end": 3.99
+    },
+    {
+     "word": "velho",
+     "start": 4.11,
+     "end": 4.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.21,
+   "end": 5.24,
+   "text": "Me estressa",
+   "words": [
+    {
+     "word": "Me",
+     "start": 4.21,
+     "end": 4.27
+    },
+    {
+     "word": "estressa",
+     "start": 4.27,
+     "end": 5.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.71,
+   "end": 6.37,
+   "text": "Mano, eu salvei",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 5.71,
+     "end": 5.99
+    },
+    {
+     "word": "eu",
+     "start": 5.99,
+     "end": 6.07
+    },
+    {
+     "word": "salvei",
+     "start": 6.07,
+     "end": 6.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.41,
+   "end": 7.34,
+   "text": "o jogo? Eu nem lembro",
+   "words": [
+    {
+     "word": "o",
+     "start": 6.41,
+     "end": 6.43
+    },
+    {
+     "word": "jogo?",
+     "start": 6.43,
+     "end": 6.63
+    },
+    {
+     "word": "Eu",
+     "start": 6.73,
+     "end": 6.78
+    },
+    {
+     "word": "nem",
+     "start": 6.78,
+     "end": 6.87
+    },
+    {
+     "word": "lembro",
+     "start": 6.87,
+     "end": 7.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.56,
+   "end": 9.16,
+   "text": "Meu Deus",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 8.56,
+     "end": 8.7
+    },
+    {
+     "word": "Deus",
+     "start": 8.7,
+     "end": 9.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.77,
+   "end": 14.59,
+   "text": "Cara, a única coisa",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 13.77,
+     "end": 14.05
+    },
+    {
+     "word": "a",
+     "start": 14.17,
+     "end": 14.25
+    },
+    {
+     "word": "única",
+     "start": 14.25,
+     "end": 14.41
+    },
+    {
+     "word": "coisa",
+     "start": 14.41,
+     "end": 14.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.63,
+   "end": 15.69,
+   "text": "que eu tenho que fazer nesse jogo",
+   "words": [
+    {
+     "word": "que",
+     "start": 14.63,
+     "end": 14.73
+    },
+    {
+     "word": "eu",
+     "start": 14.73,
+     "end": 14.79
+    },
+    {
+     "word": "tenho",
+     "start": 14.79,
+     "end": 14.87
+    },
+    {
+     "word": "que",
+     "start": 14.87,
+     "end": 14.97
+    },
+    {
+     "word": "fazer",
+     "start": 14.97,
+     "end": 15.13
+    },
+    {
+     "word": "nesse",
+     "start": 15.13,
+     "end": 15.33
+    },
+    {
+     "word": "jogo",
+     "start": 15.33,
+     "end": 15.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.73,
+   "end": 16.44,
+   "text": "é",
+   "words": [
+    {
+     "word": "é",
+     "start": 15.73,
+     "end": 16.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.15,
+   "end": 20.27,
+   "text": "salvar o jogo, mano",
+   "words": [
+    {
+     "word": "salvar",
+     "start": 19.15,
+     "end": 19.49
+    },
+    {
+     "word": "o",
+     "start": 19.49,
+     "end": 19.65
+    },
+    {
+     "word": "jogo,",
+     "start": 19.65,
+     "end": 19.91
+    },
+    {
+     "word": "mano",
+     "start": 20.03,
+     "end": 20.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.31,
+   "end": 21.2,
+   "text": "E eu esqueço",
+   "words": [
+    {
+     "word": "E",
+     "start": 20.31,
+     "end": 20.43
+    },
+    {
+     "word": "eu",
+     "start": 20.43,
+     "end": 20.51
+    },
+    {
+     "word": "esqueço",
+     "start": 20.51,
+     "end": 21.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.81,
+   "end": 31.27,
+   "text": "Que rolezinho",
+   "words": [
+    {
+     "word": "Que",
+     "start": 30.81,
+     "end": 30.97
+    },
+    {
+     "word": "rolezinho",
+     "start": 30.97,
+     "end": 31.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.31,
+   "end": 32.36,
+   "text": "no shopping, sabe?",
+   "words": [
+    {
+     "word": "no",
+     "start": 31.31,
+     "end": 31.47
+    },
+    {
+     "word": "shopping,",
+     "start": 31.47,
+     "end": 31.79
+    },
+    {
+     "word": "sabe?",
+     "start": 31.87,
+     "end": 32.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.46,
+   "end": 42.22,
+   "text": "Os seus?",
+   "words": [
+    {
+     "word": "Os",
+     "start": 41.46,
+     "end": 41.7
+    },
+    {
+     "word": "seus?",
+     "start": 41.7,
+     "end": 42.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.26,
+   "end": 43.06,
+   "text": "Eu nem fui muito",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 42.26,
+     "end": 42.38
+    },
+    {
+     "word": "nem",
+     "start": 42.38,
+     "end": 42.5
+    },
+    {
+     "word": "fui",
+     "start": 42.5,
+     "end": 42.86
+    },
+    {
+     "word": "muito",
+     "start": 42.86,
+     "end": 43.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.1,
+   "end": 43.74,
+   "text": "no shopping esses",
+   "words": [
+    {
+     "word": "no",
+     "start": 43.1,
+     "end": 43.24
+    },
+    {
+     "word": "shopping",
+     "start": 43.24,
+     "end": 43.58
+    },
+    {
+     "word": "esses",
+     "start": 43.58,
+     "end": 43.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.78,
+   "end": 44.54,
+   "text": "tempos, não",
+   "words": [
+    {
+     "word": "tempos,",
+     "start": 43.78,
+     "end": 44.2
+    },
+    {
+     "word": "não",
+     "start": 44.24,
+     "end": 44.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.92,
+   "end": 48.31,
+   "text": "Eu acho, não lembro",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 46.92,
+     "end": 47.24
+    },
+    {
+     "word": "acho,",
+     "start": 47.24,
+     "end": 47.5
+    },
+    {
+     "word": "não",
+     "start": 47.58,
+     "end": 47.66
+    },
+    {
+     "word": "lembro",
+     "start": 47.66,
+     "end": 48.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.3,
+   "end": 51.96,
+   "text": "Mano, eu quase me",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 51.3,
+     "end": 51.62
+    },
+    {
+     "word": "eu",
+     "start": 51.72,
+     "end": 51.77
+    },
+    {
+     "word": "quase",
+     "start": 51.77,
+     "end": 51.88
+    },
+    {
+     "word": "me",
+     "start": 51.88,
+     "end": 51.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.0,
+   "end": 52.84,
+   "text": "joguei no penhasco",
+   "words": [
+    {
+     "word": "joguei",
+     "start": 52.0,
+     "end": 52.3
+    },
+    {
+     "word": "no",
+     "start": 52.3,
+     "end": 52.35
+    },
+    {
+     "word": "penhasco",
+     "start": 52.35,
+     "end": 52.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.88,
+   "end": 53.48,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 52.88,
+     "end": 53.48
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
