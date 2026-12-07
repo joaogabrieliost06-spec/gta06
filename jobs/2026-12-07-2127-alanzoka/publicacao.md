@@ -6,11 +6,11 @@
 - **Hashtags:** #alanzoka #thief #papai #cortesdelive #shorts
 - **Thumbnail:** Alan rindo + texto "QUERO BANHO!"
 
-## 02: Como eu entro na torre dos magos no FIFA?
-- **Título:** "COMO EU ENTRO NA TORRE DOS MAGOS NO FIFA?" 🤔 alanzoka
-- **Descrição:** Perdido no Thief, o Alan tenta pedir ajuda pro assistente de voz, que entende "FIFA". Créditos: alanzoka – https://www.twitch.tv/alanzoka
-- **Hashtags:** #alanzoka #thief #fifa #cortesdelive #shorts
-- **Thumbnail:** Alan + texto "FIFA?"
+## 02: Perguntei pro ChatGPT como passar da missão
+- **Título:** "PERGUNTEI PRO CHATGPT COMO PASSAR DA MISSÃO" 🤔 alanzoka
+- **Descrição:** Perdido no Thief, o Alan apela pro ChatGPT por voz pra descobrir como entrar nas torres dos magos. Créditos: alanzoka – https://www.twitch.tv/alanzoka
+- **Hashtags:** #alanzoka #thief #chatgpt #cortesdelive #shorts
+- **Thumbnail:** Alan + texto "SOCORRO GPT"
 
 ## 03: Pedi ajuda pra Siri no Thief
 - **Título:** "PEDI AJUDA PRA SIRI NO THIEF" 📱 alanzoka
