@@ -1,0 +1,619 @@
+{
+ "segments": [
+  {
+   "start": 4.88,
+   "end": 5.78,
+   "text": "Meu Deus, eu fiz",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 4.88,
+     "end": 5.24
+    },
+    {
+     "word": "Deus,",
+     "start": 5.24,
+     "end": 5.5
+    },
+    {
+     "word": "eu",
+     "start": 5.62,
+     "end": 5.67
+    },
+    {
+     "word": "fiz",
+     "start": 5.67,
+     "end": 5.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.82,
+   "end": 7.35,
+   "text": "um parkour, meu Deus",
+   "words": [
+    {
+     "word": "um",
+     "start": 5.82,
+     "end": 5.92
+    },
+    {
+     "word": "parkour,",
+     "start": 5.92,
+     "end": 6.38
+    },
+    {
+     "word": "meu",
+     "start": 6.54,
+     "end": 6.78
+    },
+    {
+     "word": "Deus",
+     "start": 6.78,
+     "end": 7.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.71,
+   "end": 8.64,
+   "text": "meu Deus",
+   "words": [
+    {
+     "word": "meu",
+     "start": 7.71,
+     "end": 8.03
+    },
+    {
+     "word": "Deus",
+     "start": 8.03,
+     "end": 8.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.01,
+   "end": 9.92,
+   "text": "meu Deus",
+   "words": [
+    {
+     "word": "meu",
+     "start": 9.01,
+     "end": 9.37
+    },
+    {
+     "word": "Deus",
+     "start": 9.37,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.96,
+   "end": 12.56,
+   "text": "um",
+   "words": [
+    {
+     "word": "um",
+     "start": 11.96,
+     "end": 12.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.31,
+   "end": 15.21,
+   "text": "parkour insano",
+   "words": [
+    {
+     "word": "parkour",
+     "start": 14.31,
+     "end": 14.69
+    },
+    {
+     "word": "insano",
+     "start": 14.69,
+     "end": 15.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.25,
+   "end": 16.93,
+   "text": "velho, me salvou",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 15.25,
+     "end": 15.49
+    },
+    {
+     "word": "me",
+     "start": 15.94,
+     "end": 16.1
+    },
+    {
+     "word": "salvou",
+     "start": 16.1,
+     "end": 16.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.58,
+   "end": 20.23,
+   "text": "Pronto, onde é",
+   "words": [
+    {
+     "word": "Pronto,",
+     "start": 19.58,
+     "end": 20.02
+    },
+    {
+     "word": "onde",
+     "start": 20.1,
+     "end": 20.18
+    },
+    {
+     "word": "é",
+     "start": 20.18,
+     "end": 20.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.22,
+   "end": 21.24,
+   "text": "que a torre",
+   "words": [
+    {
+     "word": "que",
+     "start": 20.22,
+     "end": 20.32
+    },
+    {
+     "word": "a",
+     "start": 20.32,
+     "end": 20.48
+    },
+    {
+     "word": "torre",
+     "start": 20.48,
+     "end": 21.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.28,
+   "end": 21.96,
+   "text": "do fogo?",
+   "words": [
+    {
+     "word": "do",
+     "start": 21.28,
+     "end": 21.38
+    },
+    {
+     "word": "fogo?",
+     "start": 21.38,
+     "end": 21.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.0,
+   "end": 23.77,
+   "text": "É lá na esquerdinha",
+   "words": [
+    {
+     "word": "É",
+     "start": 22.0,
+     "end": 22.26
+    },
+    {
+     "word": "lá",
+     "start": 22.26,
+     "end": 22.32
+    },
+    {
+     "word": "na",
+     "start": 22.32,
+     "end": 22.64
+    },
+    {
+     "word": "esquerdinha",
+     "start": 22.64,
+     "end": 23.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.88,
+   "end": 25.62,
+   "text": "a gente vem aqui",
+   "words": [
+    {
+     "word": "a",
+     "start": 24.88,
+     "end": 25.04
+    },
+    {
+     "word": "gente",
+     "start": 25.04,
+     "end": 25.16
+    },
+    {
+     "word": "vem",
+     "start": 25.16,
+     "end": 25.36
+    },
+    {
+     "word": "aqui",
+     "start": 25.36,
+     "end": 25.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.66,
+   "end": 26.56,
+   "text": "mete uma esquerdinha",
+   "words": [
+    {
+     "word": "mete",
+     "start": 25.66,
+     "end": 25.8
+    },
+    {
+     "word": "uma",
+     "start": 25.8,
+     "end": 25.94
+    },
+    {
+     "word": "esquerdinha",
+     "start": 25.94,
+     "end": 26.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.6,
+   "end": 27.22,
+   "text": "pra ser a torre",
+   "words": [
+    {
+     "word": "pra",
+     "start": 26.6,
+     "end": 26.8
+    },
+    {
+     "word": "ser",
+     "start": 26.8,
+     "end": 26.98
+    },
+    {
+     "word": "a",
+     "start": 26.98,
+     "end": 27.1
+    },
+    {
+     "word": "torre",
+     "start": 27.1,
+     "end": 27.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.26,
+   "end": 28.41,
+   "text": "do fogo aqui, né?",
+   "words": [
+    {
+     "word": "do",
+     "start": 27.26,
+     "end": 27.38
+    },
+    {
+     "word": "fogo",
+     "start": 27.38,
+     "end": 27.72
+    },
+    {
+     "word": "aqui,",
+     "start": 27.72,
+     "end": 27.98
+    },
+    {
+     "word": "né?",
+     "start": 28.04,
+     "end": 28.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.68,
+   "end": 31.6,
+   "text": "Cara, última torre",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 30.68,
+     "end": 30.92
+    },
+    {
+     "word": "última",
+     "start": 31.08,
+     "end": 31.26
+    },
+    {
+     "word": "torre",
+     "start": 31.26,
+     "end": 31.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.64,
+   "end": 33.33,
+   "text": "essa missão é um cu, viu?",
+   "words": [
+    {
+     "word": "essa",
+     "start": 31.64,
+     "end": 31.72
+    },
+    {
+     "word": "missão",
+     "start": 31.72,
+     "end": 31.96
+    },
+    {
+     "word": "é",
+     "start": 31.96,
+     "end": 32.08
+    },
+    {
+     "word": "um",
+     "start": 32.08,
+     "end": 32.6
+    },
+    {
+     "word": "cu,",
+     "start": 32.6,
+     "end": 32.9
+    },
+    {
+     "word": "viu?",
+     "start": 32.98,
+     "end": 33.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.57,
+   "end": 36.48,
+   "text": "Pariu, velho",
+   "words": [
+    {
+     "word": "Pariu,",
+     "start": 35.57,
+     "end": 35.93
+    },
+    {
+     "word": "velho",
+     "start": 36.01,
+     "end": 36.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.63,
+   "end": 37.21,
+   "text": "tô muito curioso",
+   "words": [
+    {
+     "word": "tô",
+     "start": 36.63,
+     "end": 36.77
+    },
+    {
+     "word": "muito",
+     "start": 36.77,
+     "end": 36.95
+    },
+    {
+     "word": "curioso",
+     "start": 36.95,
+     "end": 37.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.25,
+   "end": 37.71,
+   "text": "pra ver o tempo",
+   "words": [
+    {
+     "word": "pra",
+     "start": 37.25,
+     "end": 37.31
+    },
+    {
+     "word": "ver",
+     "start": 37.31,
+     "end": 37.41
+    },
+    {
+     "word": "o",
+     "start": 37.41,
+     "end": 37.51
+    },
+    {
+     "word": "tempo",
+     "start": 37.51,
+     "end": 37.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.75,
+   "end": 38.67,
+   "text": "que o jogo vai falar que eu fiquei",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.75,
+     "end": 37.91
+    },
+    {
+     "word": "o",
+     "start": 37.91,
+     "end": 37.99
+    },
+    {
+     "word": "jogo",
+     "start": 37.99,
+     "end": 38.11
+    },
+    {
+     "word": "vai",
+     "start": 38.11,
+     "end": 38.23
+    },
+    {
+     "word": "falar",
+     "start": 38.23,
+     "end": 38.39
+    },
+    {
+     "word": "que",
+     "start": 38.39,
+     "end": 38.49
+    },
+    {
+     "word": "eu",
+     "start": 38.49,
+     "end": 38.57
+    },
+    {
+     "word": "fiquei",
+     "start": 38.57,
+     "end": 38.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.71,
+   "end": 39.88,
+   "text": "nessa missão",
+   "words": [
+    {
+     "word": "nessa",
+     "start": 38.71,
+     "end": 38.93
+    },
+    {
+     "word": "missão",
+     "start": 38.93,
+     "end": 39.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.11,
+   "end": 43.74,
+   "text": "Ai, mano, na moral",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 42.11,
+     "end": 42.47
+    },
+    {
+     "word": "mano,",
+     "start": 42.65,
+     "end": 42.83
+    },
+    {
+     "word": "na",
+     "start": 42.89,
+     "end": 43.03
+    },
+    {
+     "word": "moral",
+     "start": 43.03,
+     "end": 43.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.57,
+   "end": 51.57,
+   "text": "duas horas e meia",
+   "words": [
+    {
+     "word": "duas",
+     "start": 50.57,
+     "end": 50.83
+    },
+    {
+     "word": "horas",
+     "start": 50.83,
+     "end": 51.13
+    },
+    {
+     "word": "e",
+     "start": 51.13,
+     "end": 51.33
+    },
+    {
+     "word": "meia",
+     "start": 51.33,
+     "end": 51.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.61,
+   "end": 52.36,
+   "text": "na missão",
+   "words": [
+    {
+     "word": "na",
+     "start": 51.61,
+     "end": 51.73
+    },
+    {
+     "word": "missão",
+     "start": 51.73,
+     "end": 52.36
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

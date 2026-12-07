@@ -1,0 +1,691 @@
+{
+ "segments": [
+  {
+   "start": 4.87,
+   "end": 6.33,
+   "text": "Esse jogo é mal feito, mal feito",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 4.87,
+     "end": 5.03
+    },
+    {
+     "word": "jogo",
+     "start": 5.03,
+     "end": 5.11
+    },
+    {
+     "word": "é",
+     "start": 5.11,
+     "end": 5.17
+    },
+    {
+     "word": "mal",
+     "start": 5.17,
+     "end": 5.35
+    },
+    {
+     "word": "feito,",
+     "start": 5.35,
+     "end": 5.63
+    },
+    {
+     "word": "mal",
+     "start": 5.77,
+     "end": 5.97
+    },
+    {
+     "word": "feito",
+     "start": 5.97,
+     "end": 6.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.37,
+   "end": 7.0,
+   "text": "mal feito",
+   "words": [
+    {
+     "word": "mal",
+     "start": 6.37,
+     "end": 6.49
+    },
+    {
+     "word": "feito",
+     "start": 6.49,
+     "end": 7.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.81,
+   "end": 9.62,
+   "text": "feito, feito",
+   "words": [
+    {
+     "word": "feito,",
+     "start": 8.81,
+     "end": 9.05
+    },
+    {
+     "word": "feito",
+     "start": 9.27,
+     "end": 9.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.85,
+   "end": 18.63,
+   "text": "cara, se é o jogo mais mal",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 17.85,
+     "end": 17.95
+    },
+    {
+     "word": "se",
+     "start": 17.99,
+     "end": 18.13
+    },
+    {
+     "word": "é",
+     "start": 18.13,
+     "end": 18.18
+    },
+    {
+     "word": "o",
+     "start": 18.18,
+     "end": 18.23
+    },
+    {
+     "word": "jogo",
+     "start": 18.23,
+     "end": 18.37
+    },
+    {
+     "word": "mais",
+     "start": 18.37,
+     "end": 18.53
+    },
+    {
+     "word": "mal",
+     "start": 18.53,
+     "end": 18.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.67,
+   "end": 19.49,
+   "text": "feito, já joguei na minha vida",
+   "words": [
+    {
+     "word": "feito,",
+     "start": 18.67,
+     "end": 18.85
+    },
+    {
+     "word": "já",
+     "start": 18.91,
+     "end": 18.96
+    },
+    {
+     "word": "joguei",
+     "start": 18.96,
+     "end": 19.15
+    },
+    {
+     "word": "na",
+     "start": 19.15,
+     "end": 19.21
+    },
+    {
+     "word": "minha",
+     "start": 19.21,
+     "end": 19.29
+    },
+    {
+     "word": "vida",
+     "start": 19.29,
+     "end": 19.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.53,
+   "end": 20.13,
+   "text": "talvez",
+   "words": [
+    {
+     "word": "talvez",
+     "start": 19.53,
+     "end": 20.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.41,
+   "end": 34.86,
+   "text": "Chave do tesouro!",
+   "words": [
+    {
+     "word": "Chave",
+     "start": 33.41,
+     "end": 33.73
+    },
+    {
+     "word": "do",
+     "start": 33.73,
+     "end": 33.85
+    },
+    {
+     "word": "tesouro!",
+     "start": 33.85,
+     "end": 34.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.87,
+   "end": 37.59,
+   "text": "Onde a vida?",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 36.87,
+     "end": 37.184
+    },
+    {
+     "word": "a",
+     "start": 37.184,
+     "end": 37.31
+    },
+    {
+     "word": "vida?",
+     "start": 37.31,
+     "end": 37.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.63,
+   "end": 38.36,
+   "text": "Onde a vida?",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 37.63,
+     "end": 37.787
+    },
+    {
+     "word": "a",
+     "start": 37.787,
+     "end": 37.85
+    },
+    {
+     "word": "vida?",
+     "start": 37.85,
+     "end": 38.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.92,
+   "end": 42.58,
+   "text": "Quem está fazendo",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 41.92,
+     "end": 42.24
+    },
+    {
+     "word": "está",
+     "start": 42.24,
+     "end": 42.32
+    },
+    {
+     "word": "fazendo",
+     "start": 42.32,
+     "end": 42.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.62,
+   "end": 43.33,
+   "text": "aqui, tio?",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 42.62,
+     "end": 42.84
+    },
+    {
+     "word": "tio?",
+     "start": 42.98,
+     "end": 43.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.4,
+   "end": 44.0,
+   "text": "Sai!",
+   "words": [
+    {
+     "word": "Sai!",
+     "start": 43.4,
+     "end": 44.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.03,
+   "end": 56.8,
+   "text": "Caralho, mano",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 56.03,
+     "end": 56.35
+    },
+    {
+     "word": "mano",
+     "start": 56.45,
+     "end": 56.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.95,
+   "end": 57.84,
+   "text": "loucura",
+   "words": [
+    {
+     "word": "loucura",
+     "start": 56.95,
+     "end": 57.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.15,
+   "end": 63.06,
+   "text": "não dá dano de queda",
+   "words": [
+    {
+     "word": "não",
+     "start": 62.15,
+     "end": 62.23
+    },
+    {
+     "word": "dá",
+     "start": 62.23,
+     "end": 62.35
+    },
+    {
+     "word": "dano",
+     "start": 62.35,
+     "end": 62.53
+    },
+    {
+     "word": "de",
+     "start": 62.53,
+     "end": 62.59
+    },
+    {
+     "word": "queda",
+     "start": 62.59,
+     "end": 63.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.4,
+   "end": 64.63,
+   "text": "Nextage. Meu",
+   "words": [
+    {
+     "word": "Nextage.",
+     "start": 63.4,
+     "end": 63.74
+    },
+    {
+     "word": "Meu",
+     "start": 64.02,
+     "end": 64.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.72,
+   "end": 69.35,
+   "text": "Deus, mano",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 68.72,
+     "end": 68.86
+    },
+    {
+     "word": "mano",
+     "start": 68.96,
+     "end": 69.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.18,
+   "end": 72.86,
+   "text": "Cara, a gente teve",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 72.18,
+     "end": 72.42
+    },
+    {
+     "word": "a",
+     "start": 72.48,
+     "end": 72.53
+    },
+    {
+     "word": "gente",
+     "start": 72.53,
+     "end": 72.64
+    },
+    {
+     "word": "teve",
+     "start": 72.64,
+     "end": 72.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.9,
+   "end": 73.88,
+   "text": "que usar artefatos",
+   "words": [
+    {
+     "word": "que",
+     "start": 72.9,
+     "end": 73.02
+    },
+    {
+     "word": "usar",
+     "start": 73.02,
+     "end": 73.2
+    },
+    {
+     "word": "artefatos",
+     "start": 73.2,
+     "end": 73.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.92,
+   "end": 74.52,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 73.92,
+     "end": 74.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.78,
+   "end": 78.98,
+   "text": "Já a gente vai pegar o tesouro",
+   "words": [
+    {
+     "word": "Já",
+     "start": 77.78,
+     "end": 77.96
+    },
+    {
+     "word": "a",
+     "start": 77.96,
+     "end": 78.04
+    },
+    {
+     "word": "gente",
+     "start": 78.04,
+     "end": 78.12
+    },
+    {
+     "word": "vai",
+     "start": 78.12,
+     "end": 78.24
+    },
+    {
+     "word": "pegar",
+     "start": 78.24,
+     "end": 78.44
+    },
+    {
+     "word": "o",
+     "start": 78.44,
+     "end": 78.54
+    },
+    {
+     "word": "tesouro",
+     "start": 78.54,
+     "end": 78.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.02,
+   "end": 79.92,
+   "text": "Eu, particularmente",
+   "words": [
+    {
+     "word": "Eu,",
+     "start": 79.02,
+     "end": 79.22
+    },
+    {
+     "word": "particularmente",
+     "start": 79.24,
+     "end": 79.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.96,
+   "end": 80.78,
+   "text": "não acredito, tá?",
+   "words": [
+    {
+     "word": "não",
+     "start": 79.96,
+     "end": 80.02
+    },
+    {
+     "word": "acredito,",
+     "start": 80.02,
+     "end": 80.48
+    },
+    {
+     "word": "tá?",
+     "start": 80.58,
+     "end": 80.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.82,
+   "end": 81.42,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 80.82,
+     "end": 81.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.2,
+   "end": 82.84,
+   "text": "sei vocês",
+   "words": [
+    {
+     "word": "sei",
+     "start": 82.2,
+     "end": 82.36
+    },
+    {
+     "word": "vocês",
+     "start": 82.36,
+     "end": 82.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.88,
+   "end": 83.74,
+   "text": "A gente ainda vai ter que fugir",
+   "words": [
+    {
+     "word": "A",
+     "start": 82.88,
+     "end": 82.96
+    },
+    {
+     "word": "gente",
+     "start": 82.96,
+     "end": 83.04
+    },
+    {
+     "word": "ainda",
+     "start": 83.04,
+     "end": 83.16
+    },
+    {
+     "word": "vai",
+     "start": 83.16,
+     "end": 83.24
+    },
+    {
+     "word": "ter",
+     "start": 83.24,
+     "end": 83.34
+    },
+    {
+     "word": "que",
+     "start": 83.34,
+     "end": 83.42
+    },
+    {
+     "word": "fugir",
+     "start": 83.42,
+     "end": 83.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.78,
+   "end": 84.32,
+   "text": "do jogo, tá?",
+   "words": [
+    {
+     "word": "do",
+     "start": 83.78,
+     "end": 83.86
+    },
+    {
+     "word": "jogo,",
+     "start": 83.86,
+     "end": 84.1
+    },
+    {
+     "word": "tá?",
+     "start": 84.24,
+     "end": 84.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.36,
+   "end": 85.13,
+   "text": "Não se esqueça",
+   "words": [
+    {
+     "word": "Não",
+     "start": 84.36,
+     "end": 84.4
+    },
+    {
+     "word": "se",
+     "start": 84.4,
+     "end": 84.52
+    },
+    {
+     "word": "esqueça",
+     "start": 84.52,
+     "end": 85.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.65,
+   "end": 86.4,
+   "text": "Fugir do mapa",
+   "words": [
+    {
+     "word": "Fugir",
+     "start": 85.65,
+     "end": 85.87
+    },
+    {
+     "word": "do",
+     "start": 85.87,
+     "end": 85.95
+    },
+    {
+     "word": "mapa",
+     "start": 85.95,
+     "end": 86.4
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
