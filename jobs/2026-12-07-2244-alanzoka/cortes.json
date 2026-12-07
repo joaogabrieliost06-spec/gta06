@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Thief Gold, The Dark Project, anais, Guardiões, cidade perdida, talismã, dinossauro, academia, live, YouTube, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:55", "fim": "0:03:22", "titulo": "1H14 RAPIDINHO, NEM DEU TEMPO"},
+  {"id": "02", "inicio": "0:07:27", "fim": "0:08:05", "titulo": "EU ESQUECI QUE TAVA EM LIVE"},
+  {"id": "03", "inicio": "0:10:05", "fim": "0:11:10", "titulo": "VÃO FALAR DOS ANAIS DO ALAN"},
+  {"id": "04", "inicio": "0:13:22", "fim": "0:14:18", "titulo": "EU SOU MUITO BURRO, ESQUEÇO DE SALVAR"},
+  {"id": "05", "inicio": "0:16:15", "fim": "0:17:40", "titulo": "TEMOS DINOSSAURO, MANO"}
+ ]
+}
