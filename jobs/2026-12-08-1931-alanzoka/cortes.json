@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Garrett, martelita, Martelo, talismã do ar, High Priest, sumo sacerdote, capela, biblioteca, cofre, cozinha, quick save, load, guarda, alarme, invasor, pirata, Xerex, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:02:00",
+   "fim": "0:03:20",
+   "titulo": "EU JOGAVA ESSE JOGO PIRATA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:00",
+   "fim": "0:06:20",
+   "titulo": "DESMAIA, VELHO!"
+  },
+  {
+   "id": "03",
+   "inicio": "0:06:35",
+   "fim": "0:07:58",
+   "titulo": "TODO MUNDO ME VIU"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:55",
+   "fim": "0:18:20",
+   "titulo": "EU JÁ VIM AQUI"
+  },
+  {
+   "id": "05",
+   "inicio": "0:18:43",
+   "fim": "0:19:50",
+   "titulo": "EU APERTEI O ALARME"
+  }
+ ]
+}
