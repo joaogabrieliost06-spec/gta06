@@ -1,0 +1,609 @@
+{
+ "segments": [
+  {
+   "start": 4.56,
+   "end": 5.54,
+   "text": "Eu sou o Xerex",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 4.56,
+     "end": 4.84
+    },
+    {
+     "word": "sou",
+     "start": 4.84,
+     "end": 5.02
+    },
+    {
+     "word": "o",
+     "start": 5.02,
+     "end": 5.2
+    },
+    {
+     "word": "Xerex",
+     "start": 5.2,
+     "end": 5.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.58,
+   "end": 6.42,
+   "text": "que porra é Xerex",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.58,
+     "end": 5.66
+    },
+    {
+     "word": "porra",
+     "start": 5.66,
+     "end": 5.86
+    },
+    {
+     "word": "é",
+     "start": 5.86,
+     "end": 5.91
+    },
+    {
+     "word": "Xerex",
+     "start": 5.91,
+     "end": 6.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.46,
+   "end": 7.06,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 6.46,
+     "end": 7.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.2,
+   "end": 11.72,
+   "text": "não sei que porra",
+   "words": [
+    {
+     "word": "não",
+     "start": 11.2,
+     "end": 11.36
+    },
+    {
+     "word": "sei",
+     "start": 11.36,
+     "end": 11.46
+    },
+    {
+     "word": "que",
+     "start": 11.46,
+     "end": 11.56
+    },
+    {
+     "word": "porra",
+     "start": 11.56,
+     "end": 11.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.76,
+   "end": 12.73,
+   "text": "é Xerex, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 11.76,
+     "end": 11.8
+    },
+    {
+     "word": "Xerex,",
+     "start": 11.8,
+     "end": 12.24
+    },
+    {
+     "word": "mano",
+     "start": 12.32,
+     "end": 12.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.88,
+   "end": 15.09,
+   "text": "Xerex, mano, o",
+   "words": [
+    {
+     "word": "Xerex,",
+     "start": 13.88,
+     "end": 14.7
+    },
+    {
+     "word": "mano,",
+     "start": 14.8,
+     "end": 14.92
+    },
+    {
+     "word": "o",
+     "start": 15.04,
+     "end": 15.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.08,
+   "end": 16.12,
+   "text": "que que é Xerex",
+   "words": [
+    {
+     "word": "que",
+     "start": 15.08,
+     "end": 15.1
+    },
+    {
+     "word": "que",
+     "start": 15.1,
+     "end": 15.2
+    },
+    {
+     "word": "é",
+     "start": 15.2,
+     "end": 15.3
+    },
+    {
+     "word": "Xerex",
+     "start": 15.3,
+     "end": 16.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.16,
+   "end": 16.76,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 16.16,
+     "end": 16.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.55,
+   "end": 19.26,
+   "text": "Xerex",
+   "words": [
+    {
+     "word": "Xerex",
+     "start": 17.55,
+     "end": 19.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.04,
+   "end": 21.17,
+   "text": "é o Xerex",
+   "words": [
+    {
+     "word": "é",
+     "start": 20.04,
+     "end": 20.16
+    },
+    {
+     "word": "o",
+     "start": 20.16,
+     "end": 20.28
+    },
+    {
+     "word": "Xerex",
+     "start": 20.28,
+     "end": 21.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.37,
+   "end": 23.92,
+   "text": "eu não sei o que é",
+   "words": [
+    {
+     "word": "eu",
+     "start": 23.37,
+     "end": 23.47
+    },
+    {
+     "word": "não",
+     "start": 23.47,
+     "end": 23.57
+    },
+    {
+     "word": "sei",
+     "start": 23.57,
+     "end": 23.67
+    },
+    {
+     "word": "o",
+     "start": 23.67,
+     "end": 23.79
+    },
+    {
+     "word": "que",
+     "start": 23.79,
+     "end": 23.87
+    },
+    {
+     "word": "é",
+     "start": 23.87,
+     "end": 23.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.95,
+   "end": 24.96,
+   "text": "o Xerex, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.95,
+     "end": 24.01
+    },
+    {
+     "word": "Xerex,",
+     "start": 24.01,
+     "end": 24.51
+    },
+    {
+     "word": "mano",
+     "start": 24.61,
+     "end": 24.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.71,
+   "end": 30.23,
+   "text": "é, chat, vamos",
+   "words": [
+    {
+     "word": "é,",
+     "start": 29.71,
+     "end": 29.87
+    },
+    {
+     "word": "chat,",
+     "start": 29.95,
+     "end": 30.05
+    },
+    {
+     "word": "vamos",
+     "start": 30.13,
+     "end": 30.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.27,
+   "end": 31.3,
+   "text": "de Thief mesmo, dar",
+   "words": [
+    {
+     "word": "de",
+     "start": 30.27,
+     "end": 30.43
+    },
+    {
+     "word": "Thief",
+     "start": 30.43,
+     "end": 30.71
+    },
+    {
+     "word": "mesmo,",
+     "start": 30.71,
+     "end": 30.99
+    },
+    {
+     "word": "dar",
+     "start": 31.25,
+     "end": 31.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.31,
+   "end": 31.77,
+   "text": "um grau, depois",
+   "words": [
+    {
+     "word": "um",
+     "start": 31.31,
+     "end": 31.41
+    },
+    {
+     "word": "grau,",
+     "start": 31.41,
+     "end": 31.63
+    },
+    {
+     "word": "depois",
+     "start": 31.67,
+     "end": 31.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.81,
+   "end": 32.95,
+   "text": "nós vamos pro Marathon, mano",
+   "words": [
+    {
+     "word": "nós",
+     "start": 31.81,
+     "end": 31.97
+    },
+    {
+     "word": "vamos",
+     "start": 31.97,
+     "end": 32.15
+    },
+    {
+     "word": "pro",
+     "start": 32.15,
+     "end": 32.31
+    },
+    {
+     "word": "Marathon,",
+     "start": 32.31,
+     "end": 32.71
+    },
+    {
+     "word": "mano",
+     "start": 32.81,
+     "end": 32.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.99,
+   "end": 33.89,
+   "text": "será que alguém quer jogar Marathon",
+   "words": [
+    {
+     "word": "será",
+     "start": 32.99,
+     "end": 33.05
+    },
+    {
+     "word": "que",
+     "start": 33.05,
+     "end": 33.15
+    },
+    {
+     "word": "alguém",
+     "start": 33.15,
+     "end": 33.31
+    },
+    {
+     "word": "quer",
+     "start": 33.31,
+     "end": 33.39
+    },
+    {
+     "word": "jogar",
+     "start": 33.39,
+     "end": 33.55
+    },
+    {
+     "word": "Marathon",
+     "start": 33.55,
+     "end": 33.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.93,
+   "end": 34.76,
+   "text": "comigo, mano",
+   "words": [
+    {
+     "word": "comigo,",
+     "start": 33.93,
+     "end": 34.23
+    },
+    {
+     "word": "mano",
+     "start": 34.41,
+     "end": 34.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.16,
+   "end": 42.16,
+   "text": "chat, vamos mijar, tá, se vocês",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 41.16,
+     "end": 41.32
+    },
+    {
+     "word": "vamos",
+     "start": 41.36,
+     "end": 41.48
+    },
+    {
+     "word": "mijar,",
+     "start": 41.48,
+     "end": 41.76
+    },
+    {
+     "word": "tá,",
+     "start": 41.86,
+     "end": 41.92
+    },
+    {
+     "word": "se",
+     "start": 42.02,
+     "end": 42.08
+    },
+    {
+     "word": "vocês",
+     "start": 42.08,
+     "end": 42.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.2,
+   "end": 43.11,
+   "text": "permitirem",
+   "words": [
+    {
+     "word": "permitirem",
+     "start": 42.2,
+     "end": 43.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.05,
+   "end": 44.87,
+   "text": "é o gato usando",
+   "words": [
+    {
+     "word": "é",
+     "start": 44.05,
+     "end": 44.21
+    },
+    {
+     "word": "o",
+     "start": 44.21,
+     "end": 44.39
+    },
+    {
+     "word": "gato",
+     "start": 44.39,
+     "end": 44.65
+    },
+    {
+     "word": "usando",
+     "start": 44.65,
+     "end": 44.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.91,
+   "end": 45.72,
+   "text": "o Claude",
+   "words": [
+    {
+     "word": "o",
+     "start": 44.91,
+     "end": 45.07
+    },
+    {
+     "word": "Claude",
+     "start": 45.07,
+     "end": 45.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.05,
+   "end": 47.86,
+   "text": "vamos",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 47.05,
+     "end": 47.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.66,
+   "end": 52.39,
+   "text": "mijar, chat, que eu",
+   "words": [
+    {
+     "word": "mijar,",
+     "start": 51.66,
+     "end": 51.92
+    },
+    {
+     "word": "chat,",
+     "start": 52.0,
+     "end": 52.18
+    },
+    {
+     "word": "que",
+     "start": 52.24,
+     "end": 52.34
+    },
+    {
+     "word": "eu",
+     "start": 52.34,
+     "end": 52.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.42,
+   "end": 54.13,
+   "text": "bebi muito água",
+   "words": [
+    {
+     "word": "bebi",
+     "start": 52.42,
+     "end": 52.7
+    },
+    {
+     "word": "muito",
+     "start": 52.7,
+     "end": 52.98
+    },
+    {
+     "word": "água",
+     "start": 52.98,
+     "end": 54.13
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
