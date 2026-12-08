@@ -1,0 +1,656 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.77,
+   "text": "Essa eu paguei, você",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "eu",
+     "start": 0.18,
+     "end": 0.3
+    },
+    {
+     "word": "paguei,",
+     "start": 0.3,
+     "end": 0.66
+    },
+    {
+     "word": "você",
+     "start": 0.72,
+     "end": 0.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.76,
+   "end": 1.77,
+   "text": "pega lá tua, cara",
+   "words": [
+    {
+     "word": "pega",
+     "start": 0.76,
+     "end": 0.98
+    },
+    {
+     "word": "lá",
+     "start": 0.98,
+     "end": 1.1
+    },
+    {
+     "word": "tua,",
+     "start": 1.1,
+     "end": 1.38
+    },
+    {
+     "word": "cara",
+     "start": 1.42,
+     "end": 1.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.8,
+   "end": 3.38,
+   "text": "quer fazer merda",
+   "words": [
+    {
+     "word": "quer",
+     "start": 2.8,
+     "end": 2.92
+    },
+    {
+     "word": "fazer",
+     "start": 2.92,
+     "end": 3.14
+    },
+    {
+     "word": "merda",
+     "start": 3.14,
+     "end": 3.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.42,
+   "end": 5.39,
+   "text": "aqui no Japão, pai?",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 3.42,
+     "end": 3.56
+    },
+    {
+     "word": "no",
+     "start": 3.56,
+     "end": 3.72
+    },
+    {
+     "word": "Japão,",
+     "start": 3.72,
+     "end": 4.96
+    },
+    {
+     "word": "pai?",
+     "start": 5.02,
+     "end": 5.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.74,
+   "end": 9.42,
+   "text": "Não é aí não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 8.74,
+     "end": 8.94
+    },
+    {
+     "word": "é",
+     "start": 8.94,
+     "end": 9.08
+    },
+    {
+     "word": "aí",
+     "start": 9.08,
+     "end": 9.22
+    },
+    {
+     "word": "não",
+     "start": 9.22,
+     "end": 9.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.46,
+   "end": 10.65,
+   "text": "bichão Tem aí?",
+   "words": [
+    {
+     "word": "bichão",
+     "start": 9.46,
+     "end": 9.72
+    },
+    {
+     "word": "Tem",
+     "start": 9.72,
+     "end": 10.16
+    },
+    {
+     "word": "aí?",
+     "start": 10.16,
+     "end": 10.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.19,
+   "end": 13.06,
+   "text": "Pago O",
+   "words": [
+    {
+     "word": "Pago",
+     "start": 12.19,
+     "end": 12.47
+    },
+    {
+     "word": "O",
+     "start": 12.47,
+     "end": 13.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.91,
+   "end": 15.79,
+   "text": "cara queria roubar a minha coca",
+   "words": [
+    {
+     "word": "cara",
+     "start": 14.91,
+     "end": 14.99
+    },
+    {
+     "word": "queria",
+     "start": 14.99,
+     "end": 15.17
+    },
+    {
+     "word": "roubar",
+     "start": 15.17,
+     "end": 15.43
+    },
+    {
+     "word": "a",
+     "start": 15.43,
+     "end": 15.55
+    },
+    {
+     "word": "minha",
+     "start": 15.55,
+     "end": 15.6
+    },
+    {
+     "word": "coca",
+     "start": 15.6,
+     "end": 15.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.83,
+   "end": 17.45,
+   "text": "que eu paguei pra botar pra pagar",
+   "words": [
+    {
+     "word": "que",
+     "start": 15.83,
+     "end": 15.93
+    },
+    {
+     "word": "eu",
+     "start": 15.93,
+     "end": 15.99
+    },
+    {
+     "word": "paguei",
+     "start": 15.99,
+     "end": 16.31
+    },
+    {
+     "word": "pra",
+     "start": 16.31,
+     "end": 16.45
+    },
+    {
+     "word": "botar",
+     "start": 16.45,
+     "end": 17.11
+    },
+    {
+     "word": "pra",
+     "start": 17.11,
+     "end": 17.21
+    },
+    {
+     "word": "pagar",
+     "start": 17.21,
+     "end": 17.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.49,
+   "end": 18.99,
+   "text": "É brincadeira, é só",
+   "words": [
+    {
+     "word": "É",
+     "start": 17.49,
+     "end": 18.01
+    },
+    {
+     "word": "brincadeira,",
+     "start": 18.09,
+     "end": 18.69
+    },
+    {
+     "word": "é",
+     "start": 18.79,
+     "end": 18.84
+    },
+    {
+     "word": "só",
+     "start": 18.84,
+     "end": 18.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.03,
+   "end": 19.63,
+   "text": "coringada mesmo",
+   "words": [
+    {
+     "word": "coringada",
+     "start": 19.03,
+     "end": 19.41
+    },
+    {
+     "word": "mesmo",
+     "start": 19.41,
+     "end": 19.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.67,
+   "end": 20.38,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 19.67,
+     "end": 20.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.45,
+   "end": 26.33,
+   "text": "tu gostou mesmo, tá",
+   "words": [
+    {
+     "word": "tu",
+     "start": 25.45,
+     "end": 25.51
+    },
+    {
+     "word": "gostou",
+     "start": 25.51,
+     "end": 25.85
+    },
+    {
+     "word": "mesmo,",
+     "start": 25.85,
+     "end": 26.05
+    },
+    {
+     "word": "tá",
+     "start": 26.27,
+     "end": 26.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.37,
+   "end": 26.87,
+   "text": "no mesmo kit",
+   "words": [
+    {
+     "word": "no",
+     "start": 26.37,
+     "end": 26.49
+    },
+    {
+     "word": "mesmo",
+     "start": 26.49,
+     "end": 26.65
+    },
+    {
+     "word": "kit",
+     "start": 26.65,
+     "end": 26.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.91,
+   "end": 27.45,
+   "text": "que o meu, pô",
+   "words": [
+    {
+     "word": "que",
+     "start": 26.91,
+     "end": 27.03
+    },
+    {
+     "word": "o",
+     "start": 27.03,
+     "end": 27.11
+    },
+    {
+     "word": "meu,",
+     "start": 27.11,
+     "end": 27.25
+    },
+    {
+     "word": "pô",
+     "start": 27.29,
+     "end": 27.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.49,
+   "end": 29.08,
+   "text": "O franguinho, o pão",
+   "words": [
+    {
+     "word": "O",
+     "start": 27.49,
+     "end": 27.93
+    },
+    {
+     "word": "franguinho,",
+     "start": 28.08,
+     "end": 28.52
+    },
+    {
+     "word": "o",
+     "start": 28.66,
+     "end": 28.71
+    },
+    {
+     "word": "pão",
+     "start": 28.71,
+     "end": 29.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.12,
+   "end": 30.71,
+   "text": "não tem aí a coquinha Só",
+   "words": [
+    {
+     "word": "não",
+     "start": 29.12,
+     "end": 29.24
+    },
+    {
+     "word": "tem",
+     "start": 29.24,
+     "end": 29.42
+    },
+    {
+     "word": "aí",
+     "start": 29.42,
+     "end": 29.58
+    },
+    {
+     "word": "a",
+     "start": 29.58,
+     "end": 29.66
+    },
+    {
+     "word": "coquinha",
+     "start": 29.66,
+     "end": 30.04
+    },
+    {
+     "word": "Só",
+     "start": 30.04,
+     "end": 30.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.1,
+   "end": 34.06,
+   "text": "não tô muito ali em cima, galera",
+   "words": [
+    {
+     "word": "não",
+     "start": 33.1,
+     "end": 33.18
+    },
+    {
+     "word": "tô",
+     "start": 33.18,
+     "end": 33.28
+    },
+    {
+     "word": "muito",
+     "start": 33.28,
+     "end": 33.46
+    },
+    {
+     "word": "ali",
+     "start": 33.46,
+     "end": 33.58
+    },
+    {
+     "word": "em",
+     "start": 33.58,
+     "end": 33.7
+    },
+    {
+     "word": "cima,",
+     "start": 33.7,
+     "end": 33.82
+    },
+    {
+     "word": "galera",
+     "start": 33.92,
+     "end": 34.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.1,
+   "end": 34.64,
+   "text": "pra mulher não",
+   "words": [
+    {
+     "word": "pra",
+     "start": 34.1,
+     "end": 34.18
+    },
+    {
+     "word": "mulher",
+     "start": 34.18,
+     "end": 34.56
+    },
+    {
+     "word": "não",
+     "start": 34.56,
+     "end": 34.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.68,
+   "end": 35.8,
+   "text": "reclamar, pô Tá",
+   "words": [
+    {
+     "word": "reclamar,",
+     "start": 34.68,
+     "end": 35.12
+    },
+    {
+     "word": "pô",
+     "start": 35.14,
+     "end": 35.48
+    },
+    {
+     "word": "Tá",
+     "start": 35.66,
+     "end": 35.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.84,
+   "end": 36.48,
+   "text": "ligado? Pra ela não ficar",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 35.84,
+     "end": 36.08
+    },
+    {
+     "word": "Pra",
+     "start": 36.16,
+     "end": 36.21
+    },
+    {
+     "word": "ela",
+     "start": 36.21,
+     "end": 36.3
+    },
+    {
+     "word": "não",
+     "start": 36.3,
+     "end": 36.38
+    },
+    {
+     "word": "ficar",
+     "start": 36.38,
+     "end": 36.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.52,
+   "end": 37.12,
+   "text": "chateada, ela não",
+   "words": [
+    {
+     "word": "chateada,",
+     "start": 36.52,
+     "end": 36.9
+    },
+    {
+     "word": "ela",
+     "start": 36.96,
+     "end": 37.06
+    },
+    {
+     "word": "não",
+     "start": 37.06,
+     "end": 37.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.16,
+   "end": 37.62,
+   "text": "mandar a gente parar",
+   "words": [
+    {
+     "word": "mandar",
+     "start": 37.16,
+     "end": 37.3
+    },
+    {
+     "word": "a",
+     "start": 37.3,
+     "end": 37.38
+    },
+    {
+     "word": "gente",
+     "start": 37.38,
+     "end": 37.48
+    },
+    {
+     "word": "parar",
+     "start": 37.48,
+     "end": 37.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.66,
+   "end": 38.29,
+   "text": "de filmar",
+   "words": [
+    {
+     "word": "de",
+     "start": 37.66,
+     "end": 37.76
+    },
+    {
+     "word": "filmar",
+     "start": 37.76,
+     "end": 38.29
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
