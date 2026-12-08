@@ -1,0 +1,568 @@
+{
+ "segments": [
+  {
+   "start": 0.59,
+   "end": 1.33,
+   "text": "Porra, essa cadeira",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 0.59,
+     "end": 0.93
+    },
+    {
+     "word": "essa",
+     "start": 0.93,
+     "end": 1.05
+    },
+    {
+     "word": "cadeira",
+     "start": 1.05,
+     "end": 1.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.37,
+   "end": 2.23,
+   "text": "aqui na frente é bem mais",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 1.37,
+     "end": 1.49
+    },
+    {
+     "word": "na",
+     "start": 1.49,
+     "end": 1.59
+    },
+    {
+     "word": "frente",
+     "start": 1.59,
+     "end": 1.85
+    },
+    {
+     "word": "é",
+     "start": 1.85,
+     "end": 1.97
+    },
+    {
+     "word": "bem",
+     "start": 1.97,
+     "end": 2.11
+    },
+    {
+     "word": "mais",
+     "start": 2.11,
+     "end": 2.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.27,
+   "end": 3.05,
+   "text": "confortável, hein",
+   "words": [
+    {
+     "word": "confortável,",
+     "start": 2.27,
+     "end": 2.91
+    },
+    {
+     "word": "hein",
+     "start": 2.91,
+     "end": 3.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.09,
+   "end": 3.69,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 3.09,
+     "end": 3.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.59,
+   "end": 5.19,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 4.59,
+     "end": 5.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.84,
+   "end": 6.64,
+   "text": "nosso paizão tá bem",
+   "words": [
+    {
+     "word": "nosso",
+     "start": 5.84,
+     "end": 6.0
+    },
+    {
+     "word": "paizão",
+     "start": 6.0,
+     "end": 6.4
+    },
+    {
+     "word": "tá",
+     "start": 6.4,
+     "end": 6.52
+    },
+    {
+     "word": "bem",
+     "start": 6.52,
+     "end": 6.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.68,
+   "end": 7.63,
+   "text": "instalado aqui",
+   "words": [
+    {
+     "word": "instalado",
+     "start": 6.68,
+     "end": 7.18
+    },
+    {
+     "word": "aqui",
+     "start": 7.18,
+     "end": 7.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.84,
+   "end": 9.83,
+   "text": "Nossa, que show!",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 8.84,
+     "end": 9.02
+    },
+    {
+     "word": "que",
+     "start": 9.06,
+     "end": 9.22
+    },
+    {
+     "word": "show!",
+     "start": 9.22,
+     "end": 9.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.88,
+   "end": 10.56,
+   "text": "A vista é linda",
+   "words": [
+    {
+     "word": "A",
+     "start": 9.88,
+     "end": 10.04
+    },
+    {
+     "word": "vista",
+     "start": 10.04,
+     "end": 10.24
+    },
+    {
+     "word": "é",
+     "start": 10.24,
+     "end": 10.4
+    },
+    {
+     "word": "linda",
+     "start": 10.4,
+     "end": 10.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.6,
+   "end": 11.2,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 10.6,
+     "end": 11.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.54,
+   "end": 13.14,
+   "text": "Nosso paizão tá",
+   "words": [
+    {
+     "word": "Nosso",
+     "start": 12.54,
+     "end": 12.84
+    },
+    {
+     "word": "paizão",
+     "start": 12.84,
+     "end": 13.08
+    },
+    {
+     "word": "tá",
+     "start": 13.08,
+     "end": 13.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.18,
+   "end": 14.27,
+   "text": "demais A",
+   "words": [
+    {
+     "word": "demais",
+     "start": 13.18,
+     "end": 13.52
+    },
+    {
+     "word": "A",
+     "start": 13.52,
+     "end": 14.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.12,
+   "end": 16.86,
+   "text": "vista é muito bonita",
+   "words": [
+    {
+     "word": "vista",
+     "start": 16.12,
+     "end": 16.32
+    },
+    {
+     "word": "é",
+     "start": 16.32,
+     "end": 16.42
+    },
+    {
+     "word": "muito",
+     "start": 16.42,
+     "end": 16.58
+    },
+    {
+     "word": "bonita",
+     "start": 16.58,
+     "end": 16.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.9,
+   "end": 17.61,
+   "text": "mesmo, mano",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 16.9,
+     "end": 17.14
+    },
+    {
+     "word": "mano",
+     "start": 17.16,
+     "end": 17.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.07,
+   "end": 18.63,
+   "text": "é muito doido",
+   "words": [
+    {
+     "word": "é",
+     "start": 18.07,
+     "end": 18.19
+    },
+    {
+     "word": "muito",
+     "start": 18.19,
+     "end": 18.39
+    },
+    {
+     "word": "doido",
+     "start": 18.39,
+     "end": 18.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.67,
+   "end": 19.47,
+   "text": "natureza é uma pica",
+   "words": [
+    {
+     "word": "natureza",
+     "start": 18.67,
+     "end": 19.05
+    },
+    {
+     "word": "é",
+     "start": 19.05,
+     "end": 19.13
+    },
+    {
+     "word": "uma",
+     "start": 19.13,
+     "end": 19.18
+    },
+    {
+     "word": "pica",
+     "start": 19.18,
+     "end": 19.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.51,
+   "end": 20.11,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 19.51,
+     "end": 20.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.28,
+   "end": 26.24,
+   "text": "O que vocês mandam de pergunta aí",
+   "words": [
+    {
+     "word": "O",
+     "start": 25.28,
+     "end": 25.4
+    },
+    {
+     "word": "que",
+     "start": 25.4,
+     "end": 25.45
+    },
+    {
+     "word": "vocês",
+     "start": 25.45,
+     "end": 25.58
+    },
+    {
+     "word": "mandam",
+     "start": 25.58,
+     "end": 25.8
+    },
+    {
+     "word": "de",
+     "start": 25.8,
+     "end": 25.88
+    },
+    {
+     "word": "pergunta",
+     "start": 25.88,
+     "end": 26.14
+    },
+    {
+     "word": "aí",
+     "start": 26.14,
+     "end": 26.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.28,
+   "end": 27.17,
+   "text": "pra gente? Fala aí",
+   "words": [
+    {
+     "word": "pra",
+     "start": 26.28,
+     "end": 26.36
+    },
+    {
+     "word": "gente?",
+     "start": 26.36,
+     "end": 26.54
+    },
+    {
+     "word": "Fala",
+     "start": 26.64,
+     "end": 26.78
+    },
+    {
+     "word": "aí",
+     "start": 26.78,
+     "end": 27.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.68,
+   "end": 29.42,
+   "text": "vou responder vocês",
+   "words": [
+    {
+     "word": "vou",
+     "start": 28.68,
+     "end": 28.8
+    },
+    {
+     "word": "responder",
+     "start": 28.8,
+     "end": 29.12
+    },
+    {
+     "word": "vocês",
+     "start": 29.12,
+     "end": 29.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.46,
+   "end": 30.22,
+   "text": "tô com os dois chatos aqui na",
+   "words": [
+    {
+     "word": "tô",
+     "start": 29.46,
+     "end": 29.54
+    },
+    {
+     "word": "com",
+     "start": 29.54,
+     "end": 29.66
+    },
+    {
+     "word": "os",
+     "start": 29.66,
+     "end": 29.74
+    },
+    {
+     "word": "dois",
+     "start": 29.74,
+     "end": 29.82
+    },
+    {
+     "word": "chatos",
+     "start": 29.82,
+     "end": 30.02
+    },
+    {
+     "word": "aqui",
+     "start": 30.02,
+     "end": 30.16
+    },
+    {
+     "word": "na",
+     "start": 30.16,
+     "end": 30.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.26,
+   "end": 30.91,
+   "text": "minha mão O",
+   "words": [
+    {
+     "word": "minha",
+     "start": 30.26,
+     "end": 30.36
+    },
+    {
+     "word": "mão",
+     "start": 30.36,
+     "end": 30.56
+    },
+    {
+     "word": "O",
+     "start": 30.56,
+     "end": 30.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.95,
+   "end": 32.12,
+   "text": "que vocês tiverem saber da viagem?",
+   "words": [
+    {
+     "word": "que",
+     "start": 30.95,
+     "end": 30.99
+    },
+    {
+     "word": "vocês",
+     "start": 30.99,
+     "end": 31.07
+    },
+    {
+     "word": "tiverem",
+     "start": 31.07,
+     "end": 31.23
+    },
+    {
+     "word": "saber",
+     "start": 31.23,
+     "end": 31.45
+    },
+    {
+     "word": "da",
+     "start": 31.45,
+     "end": 31.57
+    },
+    {
+     "word": "viagem?",
+     "start": 31.57,
+     "end": 32.12
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
