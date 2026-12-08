@@ -1,0 +1,816 @@
+{
+ "segments": [
+  {
+   "start": 0.33,
+   "end": 1.4,
+   "text": "Olha isso, olha isso",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 0.33,
+     "end": 0.57
+    },
+    {
+     "word": "isso,",
+     "start": 0.57,
+     "end": 0.77
+    },
+    {
+     "word": "olha",
+     "start": 0.85,
+     "end": 0.95
+    },
+    {
+     "word": "isso",
+     "start": 0.95,
+     "end": 1.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.25,
+   "end": 3.13,
+   "text": "o que? Ele vai descer",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.25,
+     "end": 2.35
+    },
+    {
+     "word": "que?",
+     "start": 2.35,
+     "end": 2.41
+    },
+    {
+     "word": "Ele",
+     "start": 2.61,
+     "end": 2.77
+    },
+    {
+     "word": "vai",
+     "start": 2.77,
+     "end": 2.87
+    },
+    {
+     "word": "descer",
+     "start": 2.87,
+     "end": 3.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.17,
+   "end": 3.77,
+   "text": "ó, fica olhando descer",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 3.17,
+     "end": 3.21
+    },
+    {
+     "word": "fica",
+     "start": 3.25,
+     "end": 3.33
+    },
+    {
+     "word": "olhando",
+     "start": 3.33,
+     "end": 3.49
+    },
+    {
+     "word": "descer",
+     "start": 3.49,
+     "end": 3.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.81,
+   "end": 5.46,
+   "text": "Meu misericórdia",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 3.81,
+     "end": 4.39
+    },
+    {
+     "word": "misericórdia",
+     "start": 4.39,
+     "end": 5.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.19,
+   "end": 7.95,
+   "text": "Mano, aquilo ali, eu",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 7.19,
+     "end": 7.51
+    },
+    {
+     "word": "aquilo",
+     "start": 7.69,
+     "end": 7.75
+    },
+    {
+     "word": "ali,",
+     "start": 7.75,
+     "end": 7.85
+    },
+    {
+     "word": "eu",
+     "start": 7.85,
+     "end": 7.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.99,
+   "end": 8.49,
+   "text": "não vou, não Ele",
+   "words": [
+    {
+     "word": "não",
+     "start": 7.99,
+     "end": 8.03
+    },
+    {
+     "word": "vou,",
+     "start": 8.03,
+     "end": 8.15
+    },
+    {
+     "word": "não",
+     "start": 8.21,
+     "end": 8.31
+    },
+    {
+     "word": "Ele",
+     "start": 8.31,
+     "end": 8.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.53,
+   "end": 9.17,
+   "text": "para, ele te",
+   "words": [
+    {
+     "word": "para,",
+     "start": 8.53,
+     "end": 8.89
+    },
+    {
+     "word": "ele",
+     "start": 9.01,
+     "end": 9.09
+    },
+    {
+     "word": "te",
+     "start": 9.09,
+     "end": 9.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.21,
+   "end": 10.82,
+   "text": "dá um sustinho Não",
+   "words": [
+    {
+     "word": "dá",
+     "start": 9.21,
+     "end": 9.33
+    },
+    {
+     "word": "um",
+     "start": 9.33,
+     "end": 9.45
+    },
+    {
+     "word": "sustinho",
+     "start": 9.45,
+     "end": 10.03
+    },
+    {
+     "word": "Não",
+     "start": 10.03,
+     "end": 10.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.67,
+   "end": 12.33,
+   "text": "e moral, isso aqui",
+   "words": [
+    {
+     "word": "e",
+     "start": 11.67,
+     "end": 11.75
+    },
+    {
+     "word": "moral,",
+     "start": 11.75,
+     "end": 11.99
+    },
+    {
+     "word": "isso",
+     "start": 12.13,
+     "end": 12.21
+    },
+    {
+     "word": "aqui",
+     "start": 12.21,
+     "end": 12.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.37,
+   "end": 13.03,
+   "text": "é minha ansiedade",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.37,
+     "end": 12.41
+    },
+    {
+     "word": "minha",
+     "start": 12.41,
+     "end": 12.57
+    },
+    {
+     "word": "ansiedade",
+     "start": 12.57,
+     "end": 13.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.07,
+   "end": 13.67,
+   "text": "eu vou infartar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 13.07,
+     "end": 13.11
+    },
+    {
+     "word": "vou",
+     "start": 13.11,
+     "end": 13.19
+    },
+    {
+     "word": "infartar",
+     "start": 13.19,
+     "end": 13.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.71,
+   "end": 14.31,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 13.71,
+     "end": 14.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.73,
+   "end": 15.69,
+   "text": "Mano Olha isso",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 14.73,
+     "end": 15.05
+    },
+    {
+     "word": "Olha",
+     "start": 15.05,
+     "end": 15.33
+    },
+    {
+     "word": "isso",
+     "start": 15.33,
+     "end": 15.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.73,
+   "end": 16.31,
+   "text": "bicho",
+   "words": [
+    {
+     "word": "bicho",
+     "start": 15.73,
+     "end": 16.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.35,
+   "end": 17.19,
+   "text": "Mano, não dá",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 16.35,
+     "end": 16.67
+    },
+    {
+     "word": "não",
+     "start": 16.97,
+     "end": 17.09
+    },
+    {
+     "word": "dá",
+     "start": 17.09,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.23,
+   "end": 17.75,
+   "text": "pra ver pra onde",
+   "words": [
+    {
+     "word": "pra",
+     "start": 17.23,
+     "end": 17.39
+    },
+    {
+     "word": "ver",
+     "start": 17.39,
+     "end": 17.55
+    },
+    {
+     "word": "pra",
+     "start": 17.55,
+     "end": 17.69
+    },
+    {
+     "word": "onde",
+     "start": 17.69,
+     "end": 17.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.79,
+   "end": 18.51,
+   "text": "que tá indo, velho",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.79,
+     "end": 17.93
+    },
+    {
+     "word": "tá",
+     "start": 17.93,
+     "end": 18.01
+    },
+    {
+     "word": "indo,",
+     "start": 18.01,
+     "end": 18.27
+    },
+    {
+     "word": "velho",
+     "start": 18.35,
+     "end": 18.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.55,
+   "end": 19.71,
+   "text": "caralho Quem vai",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 18.55,
+     "end": 19.03
+    },
+    {
+     "word": "Quem",
+     "start": 19.03,
+     "end": 19.41
+    },
+    {
+     "word": "vai",
+     "start": 19.41,
+     "end": 19.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.75,
+   "end": 20.35,
+   "text": "olhar",
+   "words": [
+    {
+     "word": "olhar",
+     "start": 19.75,
+     "end": 20.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.03,
+   "end": 24.17,
+   "text": "Nossa, tu teria coragem",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 22.03,
+     "end": 22.35
+    },
+    {
+     "word": "tu",
+     "start": 22.35,
+     "end": 22.67
+    },
+    {
+     "word": "teria",
+     "start": 22.67,
+     "end": 23.73
+    },
+    {
+     "word": "coragem",
+     "start": 23.73,
+     "end": 24.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.21,
+   "end": 24.81,
+   "text": "de ir?",
+   "words": [
+    {
+     "word": "de",
+     "start": 24.21,
+     "end": 24.31
+    },
+    {
+     "word": "ir?",
+     "start": 24.31,
+     "end": 24.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.85,
+   "end": 25.69,
+   "text": "vamos, vamos junto",
+   "words": [
+    {
+     "word": "vamos,",
+     "start": 24.85,
+     "end": 24.93
+    },
+    {
+     "word": "vamos",
+     "start": 25.01,
+     "end": 25.31
+    },
+    {
+     "word": "junto",
+     "start": 25.31,
+     "end": 25.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.73,
+   "end": 26.36,
+   "text": "tu gosta?",
+   "words": [
+    {
+     "word": "tu",
+     "start": 25.73,
+     "end": 25.89
+    },
+    {
+     "word": "gosta?",
+     "start": 25.89,
+     "end": 26.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.83,
+   "end": 29.05,
+   "text": "Mano, é que o bagulho, o bagulho",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 27.83,
+     "end": 27.95
+    },
+    {
+     "word": "é",
+     "start": 28.01,
+     "end": 28.06
+    },
+    {
+     "word": "que",
+     "start": 28.06,
+     "end": 28.13
+    },
+    {
+     "word": "o",
+     "start": 28.13,
+     "end": 28.18
+    },
+    {
+     "word": "bagulho,",
+     "start": 28.18,
+     "end": 28.49
+    },
+    {
+     "word": "o",
+     "start": 28.63,
+     "end": 28.87
+    },
+    {
+     "word": "bagulho",
+     "start": 28.87,
+     "end": 29.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.09,
+   "end": 29.93,
+   "text": "sobe na vertical",
+   "words": [
+    {
+     "word": "sobe",
+     "start": 29.09,
+     "end": 29.31
+    },
+    {
+     "word": "na",
+     "start": 29.31,
+     "end": 29.45
+    },
+    {
+     "word": "vertical",
+     "start": 29.45,
+     "end": 29.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.97,
+   "end": 30.57,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 29.97,
+     "end": 30.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.23,
+   "end": 31.99,
+   "text": "ele sobe reto",
+   "words": [
+    {
+     "word": "ele",
+     "start": 31.23,
+     "end": 31.39
+    },
+    {
+     "word": "sobe",
+     "start": 31.39,
+     "end": 31.69
+    },
+    {
+     "word": "reto",
+     "start": 31.69,
+     "end": 31.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.03,
+   "end": 33.57,
+   "text": "Sobe reto, sobe",
+   "words": [
+    {
+     "word": "Sobe",
+     "start": 32.03,
+     "end": 32.53
+    },
+    {
+     "word": "reto,",
+     "start": 32.53,
+     "end": 32.77
+    },
+    {
+     "word": "sobe",
+     "start": 32.77,
+     "end": 33.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.61,
+   "end": 34.21,
+   "text": "reto",
+   "words": [
+    {
+     "word": "reto",
+     "start": 33.61,
+     "end": 34.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.01,
+   "end": 36.47,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 36.01,
+     "end": 36.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.51,
+   "end": 37.15,
+   "text": "essa é a montanha",
+   "words": [
+    {
+     "word": "essa",
+     "start": 36.51,
+     "end": 36.73
+    },
+    {
+     "word": "é",
+     "start": 36.73,
+     "end": 36.81
+    },
+    {
+     "word": "a",
+     "start": 36.81,
+     "end": 36.87
+    },
+    {
+     "word": "montanha",
+     "start": 36.87,
+     "end": 37.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.19,
+   "end": 38.63,
+   "text": "não tem como ir com isso. Juro",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.19,
+     "end": 37.23
+    },
+    {
+     "word": "tem",
+     "start": 37.23,
+     "end": 37.37
+    },
+    {
+     "word": "como",
+     "start": 37.37,
+     "end": 37.49
+    },
+    {
+     "word": "ir",
+     "start": 37.49,
+     "end": 37.628
+    },
+    {
+     "word": "com",
+     "start": 37.628,
+     "end": 37.813
+    },
+    {
+     "word": "isso.",
+     "start": 37.813,
+     "end": 38.09
+    },
+    {
+     "word": "Juro",
+     "start": 38.47,
+     "end": 38.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.67,
+   "end": 39.19,
+   "text": "por Deus, não tem",
+   "words": [
+    {
+     "word": "por",
+     "start": 38.67,
+     "end": 38.83
+    },
+    {
+     "word": "Deus,",
+     "start": 38.83,
+     "end": 38.95
+    },
+    {
+     "word": "não",
+     "start": 39.03,
+     "end": 39.09
+    },
+    {
+     "word": "tem",
+     "start": 39.09,
+     "end": 39.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.23,
+   "end": 39.83,
+   "text": "ir com isso",
+   "words": [
+    {
+     "word": "ir",
+     "start": 39.23,
+     "end": 39.285
+    },
+    {
+     "word": "com",
+     "start": 39.285,
+     "end": 39.359
+    },
+    {
+     "word": "isso",
+     "start": 39.359,
+     "end": 39.83
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
