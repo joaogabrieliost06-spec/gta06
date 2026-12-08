@@ -1,0 +1,1171 @@
+{
+ "segments": [
+  {
+   "start": 0.39,
+   "end": 1.73,
+   "text": "Ali tem aqui",
+   "words": [
+    {
+     "word": "Ali",
+     "start": 0.39,
+     "end": 1.19
+    },
+    {
+     "word": "tem",
+     "start": 1.51,
+     "end": 1.67
+    },
+    {
+     "word": "aqui",
+     "start": 1.67,
+     "end": 1.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.77,
+   "end": 2.85,
+   "text": "um drift legal, pé",
+   "words": [
+    {
+     "word": "um",
+     "start": 1.77,
+     "end": 1.87
+    },
+    {
+     "word": "drift",
+     "start": 1.87,
+     "end": 2.05
+    },
+    {
+     "word": "legal,",
+     "start": 2.05,
+     "end": 2.45
+    },
+    {
+     "word": "pé",
+     "start": 2.59,
+     "end": 2.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.89,
+   "end": 3.8,
+   "text": "de montanha",
+   "words": [
+    {
+     "word": "de",
+     "start": 2.89,
+     "end": 3.03
+    },
+    {
+     "word": "montanha",
+     "start": 3.03,
+     "end": 3.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.15,
+   "end": 5.83,
+   "text": "a gente tem",
+   "words": [
+    {
+     "word": "a",
+     "start": 5.15,
+     "end": 5.51
+    },
+    {
+     "word": "gente",
+     "start": 5.51,
+     "end": 5.69
+    },
+    {
+     "word": "tem",
+     "start": 5.69,
+     "end": 5.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.87,
+   "end": 6.59,
+   "text": "que ir aonde?",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.87,
+     "end": 5.97
+    },
+    {
+     "word": "ir",
+     "start": 5.97,
+     "end": 6.11
+    },
+    {
+     "word": "aonde?",
+     "start": 6.11,
+     "end": 6.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.63,
+   "end": 9.1,
+   "text": "no touge, no touge",
+   "words": [
+    {
+     "word": "no",
+     "start": 6.63,
+     "end": 6.981
+    },
+    {
+     "word": "touge,",
+     "start": 6.981,
+     "end": 7.798
+    },
+    {
+     "word": "no",
+     "start": 7.798,
+     "end": 8.149
+    },
+    {
+     "word": "touge",
+     "start": 8.149,
+     "end": 9.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.58,
+   "end": 13.26,
+   "text": "Coringa, escuta",
+   "words": [
+    {
+     "word": "Coringa,",
+     "start": 9.58,
+     "end": 12.44
+    },
+    {
+     "word": "escuta",
+     "start": 12.62,
+     "end": 13.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.3,
+   "end": 13.92,
+   "text": "o que ele falou",
+   "words": [
+    {
+     "word": "o",
+     "start": 13.3,
+     "end": 13.5
+    },
+    {
+     "word": "que",
+     "start": 13.5,
+     "end": 13.6
+    },
+    {
+     "word": "ele",
+     "start": 13.6,
+     "end": 13.72
+    },
+    {
+     "word": "falou",
+     "start": 13.72,
+     "end": 13.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.96,
+   "end": 14.91,
+   "text": "aqui tem",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 13.96,
+     "end": 14.2
+    },
+    {
+     "word": "tem",
+     "start": 14.2,
+     "end": 14.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.13,
+   "end": 15.73,
+   "text": "que ir no touge",
+   "words": [
+    {
+     "word": "que",
+     "start": 15.13,
+     "end": 15.29
+    },
+    {
+     "word": "ir",
+     "start": 15.29,
+     "end": 15.34
+    },
+    {
+     "word": "no",
+     "start": 15.34,
+     "end": 15.41
+    },
+    {
+     "word": "touge",
+     "start": 15.41,
+     "end": 15.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.77,
+   "end": 16.95,
+   "text": "o que tem",
+   "words": [
+    {
+     "word": "o",
+     "start": 15.77,
+     "end": 16.33
+    },
+    {
+     "word": "que",
+     "start": 16.57,
+     "end": 16.69
+    },
+    {
+     "word": "tem",
+     "start": 16.69,
+     "end": 16.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.99,
+   "end": 18.31,
+   "text": "que aonde a gente tem que ir? no touge",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.99,
+     "end": 17.15
+    },
+    {
+     "word": "aonde",
+     "start": 17.15,
+     "end": 17.27
+    },
+    {
+     "word": "a",
+     "start": 17.27,
+     "end": 17.35
+    },
+    {
+     "word": "gente",
+     "start": 17.35,
+     "end": 17.45
+    },
+    {
+     "word": "tem",
+     "start": 17.45,
+     "end": 17.59
+    },
+    {
+     "word": "que",
+     "start": 17.59,
+     "end": 17.69
+    },
+    {
+     "word": "ir?",
+     "start": 17.69,
+     "end": 17.81
+    },
+    {
+     "word": "no",
+     "start": 17.93,
+     "end": 18.07
+    },
+    {
+     "word": "touge",
+     "start": 18.07,
+     "end": 18.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.35,
+   "end": 19.33,
+   "text": "de montanha, legal",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.35,
+     "end": 18.47
+    },
+    {
+     "word": "montanha,",
+     "start": 18.47,
+     "end": 18.95
+    },
+    {
+     "word": "legal",
+     "start": 19.03,
+     "end": 19.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.37,
+   "end": 20.55,
+   "text": "você spawnou aí?",
+   "words": [
+    {
+     "word": "você",
+     "start": 19.37,
+     "end": 19.77
+    },
+    {
+     "word": "spawnou",
+     "start": 19.77,
+     "end": 20.33
+    },
+    {
+     "word": "aí?",
+     "start": 20.33,
+     "end": 20.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.59,
+   "end": 23.12,
+   "text": "Tudo bem, cara?",
+   "words": [
+    {
+     "word": "Tudo",
+     "start": 20.59,
+     "end": 22.41
+    },
+    {
+     "word": "bem,",
+     "start": 22.41,
+     "end": 22.63
+    },
+    {
+     "word": "cara?",
+     "start": 22.63,
+     "end": 23.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.65,
+   "end": 24.47,
+   "text": "Onde que a gente tem",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 23.65,
+     "end": 24.01
+    },
+    {
+     "word": "que",
+     "start": 24.01,
+     "end": 24.15
+    },
+    {
+     "word": "a",
+     "start": 24.15,
+     "end": 24.27
+    },
+    {
+     "word": "gente",
+     "start": 24.27,
+     "end": 24.42
+    },
+    {
+     "word": "tem",
+     "start": 24.42,
+     "end": 24.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.45,
+   "end": 24.97,
+   "text": "que ir?",
+   "words": [
+    {
+     "word": "que",
+     "start": 24.45,
+     "end": 24.57
+    },
+    {
+     "word": "ir?",
+     "start": 24.57,
+     "end": 24.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.01,
+   "end": 26.11,
+   "text": "No touge? Touge?",
+   "words": [
+    {
+     "word": "No",
+     "start": 25.01,
+     "end": 25.15
+    },
+    {
+     "word": "touge?",
+     "start": 25.15,
+     "end": 25.57
+    },
+    {
+     "word": "Touge?",
+     "start": 25.57,
+     "end": 26.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.15,
+   "end": 26.95,
+   "text": "o que é isso?",
+   "words": [
+    {
+     "word": "o",
+     "start": 26.15,
+     "end": 26.39
+    },
+    {
+     "word": "que",
+     "start": 26.39,
+     "end": 26.44
+    },
+    {
+     "word": "é",
+     "start": 26.44,
+     "end": 26.51
+    },
+    {
+     "word": "isso?",
+     "start": 26.51,
+     "end": 26.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.99,
+   "end": 27.47,
+   "text": "Lá em Gunma, não",
+   "words": [
+    {
+     "word": "Lá",
+     "start": 26.99,
+     "end": 27.05
+    },
+    {
+     "word": "em",
+     "start": 27.05,
+     "end": 27.21
+    },
+    {
+     "word": "Gunma,",
+     "start": 27.21,
+     "end": 27.39
+    },
+    {
+     "word": "não",
+     "start": 27.39,
+     "end": 27.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.51,
+   "end": 28.49,
+   "text": "é? Gunma tem, não tem",
+   "words": [
+    {
+     "word": "é?",
+     "start": 27.51,
+     "end": 27.63
+    },
+    {
+     "word": "Gunma",
+     "start": 27.93,
+     "end": 28.11
+    },
+    {
+     "word": "tem,",
+     "start": 28.11,
+     "end": 28.27
+    },
+    {
+     "word": "não",
+     "start": 28.33,
+     "end": 28.39
+    },
+    {
+     "word": "tem",
+     "start": 28.39,
+     "end": 28.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.53,
+   "end": 29.21,
+   "text": "ainda mas é",
+   "words": [
+    {
+     "word": "ainda",
+     "start": 28.53,
+     "end": 28.79
+    },
+    {
+     "word": "mas",
+     "start": 28.79,
+     "end": 29.09
+    },
+    {
+     "word": "é",
+     "start": 29.09,
+     "end": 29.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.25,
+   "end": 29.93,
+   "text": "o que? Mas",
+   "words": [
+    {
+     "word": "o",
+     "start": 29.25,
+     "end": 29.37
+    },
+    {
+     "word": "que?",
+     "start": 29.37,
+     "end": 29.47
+    },
+    {
+     "word": "Mas",
+     "start": 29.47,
+     "end": 29.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.97,
+   "end": 31.13,
+   "text": "no dia de semana",
+   "words": [
+    {
+     "word": "no",
+     "start": 29.97,
+     "end": 30.57
+    },
+    {
+     "word": "dia",
+     "start": 30.57,
+     "end": 30.62
+    },
+    {
+     "word": "de",
+     "start": 30.62,
+     "end": 30.75
+    },
+    {
+     "word": "semana",
+     "start": 30.75,
+     "end": 31.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.17,
+   "end": 33.33,
+   "text": "tem uma montanha",
+   "words": [
+    {
+     "word": "tem",
+     "start": 31.17,
+     "end": 32.39
+    },
+    {
+     "word": "uma",
+     "start": 32.39,
+     "end": 33.01
+    },
+    {
+     "word": "montanha",
+     "start": 33.01,
+     "end": 33.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.37,
+   "end": 34.27,
+   "text": "lá que você chama Akagi",
+   "words": [
+    {
+     "word": "lá",
+     "start": 33.37,
+     "end": 33.47
+    },
+    {
+     "word": "que",
+     "start": 33.47,
+     "end": 33.57
+    },
+    {
+     "word": "você",
+     "start": 33.57,
+     "end": 33.65
+    },
+    {
+     "word": "chama",
+     "start": 33.65,
+     "end": 33.85
+    },
+    {
+     "word": "Akagi",
+     "start": 33.85,
+     "end": 34.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.31,
+   "end": 34.91,
+   "text": "É o que?",
+   "words": [
+    {
+     "word": "É",
+     "start": 34.31,
+     "end": 34.45
+    },
+    {
+     "word": "o",
+     "start": 34.45,
+     "end": 34.53
+    },
+    {
+     "word": "que?",
+     "start": 34.53,
+     "end": 34.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.07,
+   "end": 35.67,
+   "text": "é o que?",
+   "words": [
+    {
+     "word": "é",
+     "start": 35.07,
+     "end": 35.13
+    },
+    {
+     "word": "o",
+     "start": 35.13,
+     "end": 35.23
+    },
+    {
+     "word": "que?",
+     "start": 35.23,
+     "end": 35.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.73,
+   "end": 37.11,
+   "text": "É legal, é legal",
+   "words": [
+    {
+     "word": "É",
+     "start": 35.73,
+     "end": 35.93
+    },
+    {
+     "word": "legal,",
+     "start": 35.93,
+     "end": 36.17
+    },
+    {
+     "word": "é",
+     "start": 36.33,
+     "end": 36.59
+    },
+    {
+     "word": "legal",
+     "start": 36.59,
+     "end": 37.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.15,
+   "end": 38.01,
+   "text": "É legal, Mas",
+   "words": [
+    {
+     "word": "É",
+     "start": 37.15,
+     "end": 37.33
+    },
+    {
+     "word": "legal,",
+     "start": 37.33,
+     "end": 37.67
+    },
+    {
+     "word": "Mas",
+     "start": 37.87,
+     "end": 38.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.05,
+   "end": 38.77,
+   "text": "é legal, né?",
+   "words": [
+    {
+     "word": "é",
+     "start": 38.05,
+     "end": 38.19
+    },
+    {
+     "word": "legal,",
+     "start": 38.19,
+     "end": 38.43
+    },
+    {
+     "word": "né?",
+     "start": 38.55,
+     "end": 38.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.81,
+   "end": 39.42,
+   "text": "É legal",
+   "words": [
+    {
+     "word": "É",
+     "start": 38.81,
+     "end": 38.97
+    },
+    {
+     "word": "legal",
+     "start": 38.97,
+     "end": 39.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.65,
+   "end": 41.82,
+   "text": "Eu tô junto, cara",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 40.65,
+     "end": 40.81
+    },
+    {
+     "word": "tô",
+     "start": 40.81,
+     "end": 40.87
+    },
+    {
+     "word": "junto,",
+     "start": 40.87,
+     "end": 41.35
+    },
+    {
+     "word": "cara",
+     "start": 41.49,
+     "end": 41.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.87,
+   "end": 42.45,
+   "text": "tô junto, cara",
+   "words": [
+    {
+     "word": "tô",
+     "start": 41.87,
+     "end": 42.09
+    },
+    {
+     "word": "junto,",
+     "start": 42.09,
+     "end": 42.25
+    },
+    {
+     "word": "cara",
+     "start": 42.39,
+     "end": 42.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.49,
+   "end": 43.03,
+   "text": "Que dia que é?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 42.49,
+     "end": 42.61
+    },
+    {
+     "word": "dia",
+     "start": 42.61,
+     "end": 42.79
+    },
+    {
+     "word": "que",
+     "start": 42.79,
+     "end": 42.95
+    },
+    {
+     "word": "é?",
+     "start": 42.95,
+     "end": 43.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.07,
+   "end": 43.67,
+   "text": "tem?",
+   "words": [
+    {
+     "word": "tem?",
+     "start": 43.07,
+     "end": 43.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.93,
+   "end": 45.23,
+   "text": "Sexta? Sexta -feira?",
+   "words": [
+    {
+     "word": "Sexta?",
+     "start": 43.93,
+     "end": 44.29
+    },
+    {
+     "word": "Sexta",
+     "start": 44.37,
+     "end": 44.73
+    },
+    {
+     "word": "-feira?",
+     "start": 44.73,
+     "end": 45.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.27,
+   "end": 46.25,
+   "text": "Sexta -feira, sexta",
+   "words": [
+    {
+     "word": "Sexta",
+     "start": 45.27,
+     "end": 45.61
+    },
+    {
+     "word": "-feira,",
+     "start": 45.61,
+     "end": 45.83
+    },
+    {
+     "word": "sexta",
+     "start": 45.89,
+     "end": 46.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.29,
+   "end": 47.21,
+   "text": "-feira. mas dia de semana",
+   "words": [
+    {
+     "word": "-feira.",
+     "start": 46.29,
+     "end": 46.47
+    },
+    {
+     "word": "mas",
+     "start": 46.75,
+     "end": 46.83
+    },
+    {
+     "word": "dia",
+     "start": 46.83,
+     "end": 46.97
+    },
+    {
+     "word": "de",
+     "start": 46.97,
+     "end": 47.05
+    },
+    {
+     "word": "semana",
+     "start": 47.05,
+     "end": 47.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.25,
+   "end": 47.87,
+   "text": "também tem",
+   "words": [
+    {
+     "word": "também",
+     "start": 47.25,
+     "end": 47.45
+    },
+    {
+     "word": "tem",
+     "start": 47.45,
+     "end": 47.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.91,
+   "end": 48.51,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 47.91,
+     "end": 48.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.42,
+   "end": 50.03,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 49.42,
+     "end": 50.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.68,
+   "end": 51.8,
+   "text": "É drift legal, né?",
+   "words": [
+    {
+     "word": "É",
+     "start": 50.68,
+     "end": 50.86
+    },
+    {
+     "word": "drift",
+     "start": 50.86,
+     "end": 51.08
+    },
+    {
+     "word": "legal,",
+     "start": 51.08,
+     "end": 51.46
+    },
+    {
+     "word": "né?",
+     "start": 51.58,
+     "end": 51.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.84,
+   "end": 52.47,
+   "text": "É legal",
+   "words": [
+    {
+     "word": "É",
+     "start": 51.84,
+     "end": 52.0
+    },
+    {
+     "word": "legal",
+     "start": 52.0,
+     "end": 52.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.62,
+   "end": 53.85,
+   "text": "Legal, legal",
+   "words": [
+    {
+     "word": "Legal,",
+     "start": 52.62,
+     "end": 52.98
+    },
+    {
+     "word": "legal",
+     "start": 53.3,
+     "end": 53.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.94,
+   "end": 54.54,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 53.94,
+     "end": 54.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.82,
+   "end": 56.0,
+   "text": "Aí, Drift legal",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 54.82,
+     "end": 55.08
+    },
+    {
+     "word": "Drift",
+     "start": 55.34,
+     "end": 55.64
+    },
+    {
+     "word": "legal",
+     "start": 55.64,
+     "end": 56.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.04,
+   "end": 56.91,
+   "text": "o cara tá arrastando",
+   "words": [
+    {
+     "word": "o",
+     "start": 56.04,
+     "end": 56.06
+    },
+    {
+     "word": "cara",
+     "start": 56.06,
+     "end": 56.16
+    },
+    {
+     "word": "tá",
+     "start": 56.16,
+     "end": 56.28
+    },
+    {
+     "word": "arrastando",
+     "start": 56.28,
+     "end": 56.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.2,
+   "end": 57.81,
+   "text": "Vambora",
+   "words": [
+    {
+     "word": "Vambora",
+     "start": 57.2,
+     "end": 57.81
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

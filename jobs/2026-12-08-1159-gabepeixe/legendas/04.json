@@ -1,0 +1,1030 @@
+{
+ "segments": [
+  {
+   "start": 0.04,
+   "end": 0.68,
+   "text": "Pô, isso aqui não",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 0.04,
+     "end": 0.3
+    },
+    {
+     "word": "isso",
+     "start": 0.36,
+     "end": 0.5
+    },
+    {
+     "word": "aqui",
+     "start": 0.5,
+     "end": 0.62
+    },
+    {
+     "word": "não",
+     "start": 0.62,
+     "end": 0.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.72,
+   "end": 1.22,
+   "text": "tem nada de terror",
+   "words": [
+    {
+     "word": "tem",
+     "start": 0.72,
+     "end": 0.78
+    },
+    {
+     "word": "nada",
+     "start": 0.78,
+     "end": 0.9
+    },
+    {
+     "word": "de",
+     "start": 0.9,
+     "end": 1.02
+    },
+    {
+     "word": "terror",
+     "start": 1.02,
+     "end": 1.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.26,
+   "end": 2.33,
+   "text": "não, viu bicho",
+   "words": [
+    {
+     "word": "não,",
+     "start": 1.26,
+     "end": 1.48
+    },
+    {
+     "word": "viu",
+     "start": 1.56,
+     "end": 1.74
+    },
+    {
+     "word": "bicho",
+     "start": 1.74,
+     "end": 2.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.67,
+   "end": 3.33,
+   "text": "Caralho Tem",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 2.67,
+     "end": 3.03
+    },
+    {
+     "word": "Tem",
+     "start": 3.03,
+     "end": 3.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.37,
+   "end": 4.54,
+   "text": "uma noite, viado",
+   "words": [
+    {
+     "word": "uma",
+     "start": 3.37,
+     "end": 3.61
+    },
+    {
+     "word": "noite,",
+     "start": 3.61,
+     "end": 3.97
+    },
+    {
+     "word": "viado",
+     "start": 4.07,
+     "end": 4.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.58,
+   "end": 6.04,
+   "text": "Gigante Tá fechado?",
+   "words": [
+    {
+     "word": "Gigante",
+     "start": 4.58,
+     "end": 5.28
+    },
+    {
+     "word": "Tá",
+     "start": 5.28,
+     "end": 5.42
+    },
+    {
+     "word": "fechado?",
+     "start": 5.42,
+     "end": 6.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.08,
+   "end": 6.66,
+   "text": "Tá fechado",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 6.08,
+     "end": 6.24
+    },
+    {
+     "word": "fechado",
+     "start": 6.24,
+     "end": 6.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.7,
+   "end": 7.44,
+   "text": "Ô, vai abrir",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 6.7,
+     "end": 7.0
+    },
+    {
+     "word": "vai",
+     "start": 7.16,
+     "end": 7.36
+    },
+    {
+     "word": "abrir",
+     "start": 7.36,
+     "end": 7.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.48,
+   "end": 8.5,
+   "text": "esse cofre O cofre?",
+   "words": [
+    {
+     "word": "esse",
+     "start": 7.48,
+     "end": 7.64
+    },
+    {
+     "word": "cofre",
+     "start": 7.64,
+     "end": 7.84
+    },
+    {
+     "word": "O",
+     "start": 7.84,
+     "end": 8.02
+    },
+    {
+     "word": "cofre?",
+     "start": 8.02,
+     "end": 8.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.54,
+   "end": 9.55,
+   "text": "Que isso, cara",
+   "words": [
+    {
+     "word": "Que",
+     "start": 8.54,
+     "end": 8.7
+    },
+    {
+     "word": "isso,",
+     "start": 8.7,
+     "end": 9.3
+    },
+    {
+     "word": "cara",
+     "start": 9.5,
+     "end": 9.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.58,
+   "end": 10.35,
+   "text": "É um hotel?",
+   "words": [
+    {
+     "word": "É",
+     "start": 9.58,
+     "end": 9.68
+    },
+    {
+     "word": "um",
+     "start": 9.68,
+     "end": 9.78
+    },
+    {
+     "word": "hotel?",
+     "start": 9.78,
+     "end": 10.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.11,
+   "end": 11.91,
+   "text": "É um hotel Não",
+   "words": [
+    {
+     "word": "É",
+     "start": 11.11,
+     "end": 11.37
+    },
+    {
+     "word": "um",
+     "start": 11.37,
+     "end": 11.42
+    },
+    {
+     "word": "hotel",
+     "start": 11.42,
+     "end": 11.69
+    },
+    {
+     "word": "Não",
+     "start": 11.69,
+     "end": 11.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.95,
+   "end": 12.53,
+   "text": "vai abrir esse cofre",
+   "words": [
+    {
+     "word": "vai",
+     "start": 11.95,
+     "end": 12.05
+    },
+    {
+     "word": "abrir",
+     "start": 12.05,
+     "end": 12.19
+    },
+    {
+     "word": "esse",
+     "start": 12.19,
+     "end": 12.31
+    },
+    {
+     "word": "cofre",
+     "start": 12.31,
+     "end": 12.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.57,
+   "end": 13.23,
+   "text": "Cadê, mano?",
+   "words": [
+    {
+     "word": "Cadê,",
+     "start": 12.57,
+     "end": 13.07
+    },
+    {
+     "word": "mano?",
+     "start": 13.13,
+     "end": 13.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.27,
+   "end": 13.97,
+   "text": "Esse lugar aqui",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 13.27,
+     "end": 13.39
+    },
+    {
+     "word": "lugar",
+     "start": 13.39,
+     "end": 13.67
+    },
+    {
+     "word": "aqui",
+     "start": 13.67,
+     "end": 13.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.01,
+   "end": 15.25,
+   "text": "ó Moleque, isso aqui",
+   "words": [
+    {
+     "word": "ó",
+     "start": 14.01,
+     "end": 14.43
+    },
+    {
+     "word": "Moleque,",
+     "start": 14.43,
+     "end": 14.91
+    },
+    {
+     "word": "isso",
+     "start": 14.97,
+     "end": 15.11
+    },
+    {
+     "word": "aqui",
+     "start": 15.11,
+     "end": 15.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.29,
+   "end": 15.93,
+   "text": "vai ser pica a",
+   "words": [
+    {
+     "word": "vai",
+     "start": 15.29,
+     "end": 15.33
+    },
+    {
+     "word": "ser",
+     "start": 15.33,
+     "end": 15.59
+    },
+    {
+     "word": "pica",
+     "start": 15.59,
+     "end": 15.81
+    },
+    {
+     "word": "a",
+     "start": 15.81,
+     "end": 15.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.97,
+   "end": 16.92,
+   "text": "fazer então Mano",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 15.97,
+     "end": 16.21
+    },
+    {
+     "word": "então",
+     "start": 16.21,
+     "end": 16.45
+    },
+    {
+     "word": "Mano",
+     "start": 16.45,
+     "end": 16.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.07,
+   "end": 19.37,
+   "text": "Tem até um cofre que nunca",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 18.07,
+     "end": 18.27
+    },
+    {
+     "word": "até",
+     "start": 18.27,
+     "end": 18.41
+    },
+    {
+     "word": "um",
+     "start": 18.41,
+     "end": 18.57
+    },
+    {
+     "word": "cofre",
+     "start": 18.57,
+     "end": 18.85
+    },
+    {
+     "word": "que",
+     "start": 18.85,
+     "end": 18.95
+    },
+    {
+     "word": "nunca",
+     "start": 18.95,
+     "end": 19.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.41,
+   "end": 20.16,
+   "text": "foi aberto",
+   "words": [
+    {
+     "word": "foi",
+     "start": 19.41,
+     "end": 19.65
+    },
+    {
+     "word": "aberto",
+     "start": 19.65,
+     "end": 20.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.29,
+   "end": 23.09,
+   "text": "Moleque, a gente vai fazer",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 22.29,
+     "end": 22.65
+    },
+    {
+     "word": "a",
+     "start": 22.69,
+     "end": 22.81
+    },
+    {
+     "word": "gente",
+     "start": 22.81,
+     "end": 22.87
+    },
+    {
+     "word": "vai",
+     "start": 22.87,
+     "end": 23.01
+    },
+    {
+     "word": "fazer",
+     "start": 23.01,
+     "end": 23.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.13,
+   "end": 23.91,
+   "text": "um rolê sábado, mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 23.13,
+     "end": 23.21
+    },
+    {
+     "word": "rolê",
+     "start": 23.21,
+     "end": 23.41
+    },
+    {
+     "word": "sábado,",
+     "start": 23.41,
+     "end": 23.65
+    },
+    {
+     "word": "mano",
+     "start": 23.65,
+     "end": 23.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.95,
+   "end": 24.81,
+   "text": "que eu tô falando com os meninos aqui",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.95,
+     "end": 23.97
+    },
+    {
+     "word": "eu",
+     "start": 23.97,
+     "end": 24.07
+    },
+    {
+     "word": "tô",
+     "start": 24.07,
+     "end": 24.12
+    },
+    {
+     "word": "falando",
+     "start": 24.12,
+     "end": 24.31
+    },
+    {
+     "word": "com",
+     "start": 24.31,
+     "end": 24.39
+    },
+    {
+     "word": "os",
+     "start": 24.39,
+     "end": 24.47
+    },
+    {
+     "word": "meninos",
+     "start": 24.47,
+     "end": 24.69
+    },
+    {
+     "word": "aqui",
+     "start": 24.69,
+     "end": 24.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.85,
+   "end": 25.95,
+   "text": "Eles estão",
+   "words": [
+    {
+     "word": "Eles",
+     "start": 24.85,
+     "end": 25.51
+    },
+    {
+     "word": "estão",
+     "start": 25.51,
+     "end": 25.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.99,
+   "end": 27.28,
+   "text": "disponíveis no sábado",
+   "words": [
+    {
+     "word": "disponíveis",
+     "start": 25.99,
+     "end": 26.43
+    },
+    {
+     "word": "no",
+     "start": 26.43,
+     "end": 26.71
+    },
+    {
+     "word": "sábado",
+     "start": 26.71,
+     "end": 27.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.83,
+   "end": 28.58,
+   "text": "Não, não vou, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 27.83,
+     "end": 28.19
+    },
+    {
+     "word": "não",
+     "start": 28.21,
+     "end": 28.35
+    },
+    {
+     "word": "vou,",
+     "start": 28.35,
+     "end": 28.43
+    },
+    {
+     "word": "não",
+     "start": 28.53,
+     "end": 28.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.61,
+   "end": 29.33,
+   "text": "vou Não tem perigo",
+   "words": [
+    {
+     "word": "vou",
+     "start": 28.61,
+     "end": 28.79
+    },
+    {
+     "word": "Não",
+     "start": 28.79,
+     "end": 29.07
+    },
+    {
+     "word": "tem",
+     "start": 29.07,
+     "end": 29.23
+    },
+    {
+     "word": "perigo",
+     "start": 29.23,
+     "end": 29.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.37,
+   "end": 30.43,
+   "text": "Não tem perigo",
+   "words": [
+    {
+     "word": "Não",
+     "start": 29.37,
+     "end": 30.01
+    },
+    {
+     "word": "tem",
+     "start": 30.01,
+     "end": 30.13
+    },
+    {
+     "word": "perigo",
+     "start": 30.13,
+     "end": 30.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.47,
+   "end": 31.63,
+   "text": "o noticiário",
+   "words": [
+    {
+     "word": "o",
+     "start": 30.47,
+     "end": 30.99
+    },
+    {
+     "word": "noticiário",
+     "start": 30.99,
+     "end": 31.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.67,
+   "end": 32.34,
+   "text": "que saiu lá",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.67,
+     "end": 31.75
+    },
+    {
+     "word": "saiu",
+     "start": 31.75,
+     "end": 31.97
+    },
+    {
+     "word": "lá",
+     "start": 31.97,
+     "end": 32.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.81,
+   "end": 33.41,
+   "text": "Que sério?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 32.81,
+     "end": 33.13
+    },
+    {
+     "word": "sério?",
+     "start": 33.13,
+     "end": 33.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.45,
+   "end": 34.28,
+   "text": "Que isso, mano?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 33.45,
+     "end": 33.57
+    },
+    {
+     "word": "isso,",
+     "start": 33.57,
+     "end": 33.81
+    },
+    {
+     "word": "mano?",
+     "start": 33.97,
+     "end": 34.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.85,
+   "end": 35.89,
+   "text": "Puta que pariu",
+   "words": [
+    {
+     "word": "Puta",
+     "start": 34.85,
+     "end": 35.17
+    },
+    {
+     "word": "que",
+     "start": 35.17,
+     "end": 35.31
+    },
+    {
+     "word": "pariu",
+     "start": 35.31,
+     "end": 35.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.93,
+   "end": 36.53,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 35.93,
+     "end": 36.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.27,
+   "end": 37.91,
+   "text": "Mano, imagina só",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 37.27,
+     "end": 37.59
+    },
+    {
+     "word": "imagina",
+     "start": 37.61,
+     "end": 37.83
+    },
+    {
+     "word": "só",
+     "start": 37.83,
+     "end": 37.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.95,
+   "end": 38.41,
+   "text": "a noite, velho",
+   "words": [
+    {
+     "word": "a",
+     "start": 37.95,
+     "end": 38.03
+    },
+    {
+     "word": "noite,",
+     "start": 38.03,
+     "end": 38.17
+    },
+    {
+     "word": "velho",
+     "start": 38.31,
+     "end": 38.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.45,
+   "end": 39.38,
+   "text": "Perigoso, perigoso",
+   "words": [
+    {
+     "word": "Perigoso,",
+     "start": 38.45,
+     "end": 38.67
+    },
+    {
+     "word": "perigoso",
+     "start": 38.75,
+     "end": 39.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.67,
+   "end": 41.06,
+   "text": "É um corpo?",
+   "words": [
+    {
+     "word": "É",
+     "start": 39.67,
+     "end": 39.79
+    },
+    {
+     "word": "um",
+     "start": 39.79,
+     "end": 40.17
+    },
+    {
+     "word": "corpo?",
+     "start": 40.17,
+     "end": 41.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.44,
+   "end": 41.94,
+   "text": "Vem lá o",
+   "words": [
+    {
+     "word": "Vem",
+     "start": 41.44,
+     "end": 41.76
+    },
+    {
+     "word": "lá",
+     "start": 41.76,
+     "end": 41.86
+    },
+    {
+     "word": "o",
+     "start": 41.86,
+     "end": 41.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.98,
+   "end": 42.71,
+   "text": "que é, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 41.98,
+     "end": 42.04
+    },
+    {
+     "word": "é,",
+     "start": 42.04,
+     "end": 42.28
+    },
+    {
+     "word": "mano",
+     "start": 42.34,
+     "end": 42.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.8,
+   "end": 43.86,
+   "text": "Tem um corpo que tá fechado",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 42.8,
+     "end": 42.92
+    },
+    {
+     "word": "um",
+     "start": 42.92,
+     "end": 43.02
+    },
+    {
+     "word": "corpo",
+     "start": 43.02,
+     "end": 43.24
+    },
+    {
+     "word": "que",
+     "start": 43.24,
+     "end": 43.32
+    },
+    {
+     "word": "tá",
+     "start": 43.32,
+     "end": 43.4
+    },
+    {
+     "word": "fechado",
+     "start": 43.4,
+     "end": 43.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.9,
+   "end": 44.59,
+   "text": "lá, velho",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 43.9,
+     "end": 44.02
+    },
+    {
+     "word": "velho",
+     "start": 44.12,
+     "end": 44.59
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
