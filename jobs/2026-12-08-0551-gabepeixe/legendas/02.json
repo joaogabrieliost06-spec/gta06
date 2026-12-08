@@ -1,0 +1,803 @@
+{
+ "segments": [
+  {
+   "start": 0.89,
+   "end": 2.71,
+   "text": "aqui é garlic",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 0.89,
+     "end": 2.39
+    },
+    {
+     "word": "é",
+     "start": 2.39,
+     "end": 2.49
+    },
+    {
+     "word": "garlic",
+     "start": 2.49,
+     "end": 2.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.75,
+   "end": 3.93,
+   "text": "sauce, steak sauce",
+   "words": [
+    {
+     "word": "sauce,",
+     "start": 2.75,
+     "end": 3.09
+    },
+    {
+     "word": "steak",
+     "start": 3.31,
+     "end": 3.59
+    },
+    {
+     "word": "sauce",
+     "start": 3.59,
+     "end": 3.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.97,
+   "end": 6.11,
+   "text": "da casa, onion sauce",
+   "words": [
+    {
+     "word": "da",
+     "start": 3.97,
+     "end": 4.59
+    },
+    {
+     "word": "casa,",
+     "start": 4.93,
+     "end": 5.51
+    },
+    {
+     "word": "onion",
+     "start": 5.63,
+     "end": 5.85
+    },
+    {
+     "word": "sauce",
+     "start": 5.85,
+     "end": 6.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.15,
+   "end": 7.76,
+   "text": "que é de cebola",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.15,
+     "end": 6.37
+    },
+    {
+     "word": "é",
+     "start": 6.37,
+     "end": 6.42
+    },
+    {
+     "word": "de",
+     "start": 6.42,
+     "end": 6.63
+    },
+    {
+     "word": "cebola",
+     "start": 6.63,
+     "end": 7.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.31,
+   "end": 9.49,
+   "text": "Eu quero o garlic",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 8.31,
+     "end": 8.57
+    },
+    {
+     "word": "quero",
+     "start": 8.57,
+     "end": 8.89
+    },
+    {
+     "word": "o",
+     "start": 8.89,
+     "end": 9.25
+    },
+    {
+     "word": "garlic",
+     "start": 9.25,
+     "end": 9.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.53,
+   "end": 10.17,
+   "text": "que é de alho",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.53,
+     "end": 9.79
+    },
+    {
+     "word": "é",
+     "start": 9.79,
+     "end": 9.84
+    },
+    {
+     "word": "de",
+     "start": 9.84,
+     "end": 9.93
+    },
+    {
+     "word": "alho",
+     "start": 9.93,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.21,
+   "end": 11.32,
+   "text": "por favor",
+   "words": [
+    {
+     "word": "por",
+     "start": 10.21,
+     "end": 10.67
+    },
+    {
+     "word": "favor",
+     "start": 10.67,
+     "end": 11.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.11,
+   "end": 13.15,
+   "text": "fries, maionese",
+   "words": [
+    {
+     "word": "fries,",
+     "start": 12.11,
+     "end": 12.39
+    },
+    {
+     "word": "maionese",
+     "start": 12.51,
+     "end": 13.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.19,
+   "end": 14.56,
+   "text": "ketchup",
+   "words": [
+    {
+     "word": "ketchup",
+     "start": 13.19,
+     "end": 14.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.81,
+   "end": 15.73,
+   "text": "maionese ou no",
+   "words": [
+    {
+     "word": "maionese",
+     "start": 14.81,
+     "end": 15.17
+    },
+    {
+     "word": "ou",
+     "start": 15.17,
+     "end": 15.59
+    },
+    {
+     "word": "no",
+     "start": 15.59,
+     "end": 15.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.77,
+   "end": 16.42,
+   "text": "sauce?",
+   "words": [
+    {
+     "word": "sauce?",
+     "start": 15.77,
+     "end": 16.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.77,
+   "end": 17.54,
+   "text": "Maionese",
+   "words": [
+    {
+     "word": "Maionese",
+     "start": 16.77,
+     "end": 17.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.61,
+   "end": 19.71,
+   "text": "E dá pra você",
+   "words": [
+    {
+     "word": "E",
+     "start": 18.61,
+     "end": 19.13
+    },
+    {
+     "word": "dá",
+     "start": 19.13,
+     "end": 19.37
+    },
+    {
+     "word": "pra",
+     "start": 19.37,
+     "end": 19.51
+    },
+    {
+     "word": "você",
+     "start": 19.51,
+     "end": 19.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.75,
+   "end": 21.23,
+   "text": "pedir mac and cheese",
+   "words": [
+    {
+     "word": "pedir",
+     "start": 19.75,
+     "end": 20.01
+    },
+    {
+     "word": "mac",
+     "start": 20.01,
+     "end": 20.83
+    },
+    {
+     "word": "and",
+     "start": 20.83,
+     "end": 21.03
+    },
+    {
+     "word": "cheese",
+     "start": 21.03,
+     "end": 21.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.27,
+   "end": 22.35,
+   "text": "se quiser Top, mac",
+   "words": [
+    {
+     "word": "se",
+     "start": 21.27,
+     "end": 21.43
+    },
+    {
+     "word": "quiser",
+     "start": 21.43,
+     "end": 21.83
+    },
+    {
+     "word": "Top,",
+     "start": 21.83,
+     "end": 22.11
+    },
+    {
+     "word": "mac",
+     "start": 22.29,
+     "end": 22.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.39,
+   "end": 23.32,
+   "text": "and cheese eu tô dentro",
+   "words": [
+    {
+     "word": "and",
+     "start": 22.39,
+     "end": 22.51
+    },
+    {
+     "word": "cheese",
+     "start": 22.51,
+     "end": 22.63
+    },
+    {
+     "word": "eu",
+     "start": 22.63,
+     "end": 22.77
+    },
+    {
+     "word": "tô",
+     "start": 22.77,
+     "end": 22.82
+    },
+    {
+     "word": "dentro",
+     "start": 22.82,
+     "end": 23.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.57,
+   "end": 25.05,
+   "text": "Legal",
+   "words": [
+    {
+     "word": "Legal",
+     "start": 24.57,
+     "end": 25.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.09,
+   "end": 27.91,
+   "text": "É isso, tá aqui",
+   "words": [
+    {
+     "word": "É",
+     "start": 25.09,
+     "end": 26.09
+    },
+    {
+     "word": "isso,",
+     "start": 26.09,
+     "end": 27.35
+    },
+    {
+     "word": "tá",
+     "start": 27.57,
+     "end": 27.67
+    },
+    {
+     "word": "aqui",
+     "start": 27.67,
+     "end": 27.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.95,
+   "end": 29.12,
+   "text": "próximo",
+   "words": [
+    {
+     "word": "próximo",
+     "start": 27.95,
+     "end": 29.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.93,
+   "end": 30.91,
+   "text": "aqui é o nome também, tem esse?",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 29.93,
+     "end": 30.03
+    },
+    {
+     "word": "é",
+     "start": 30.03,
+     "end": 30.11
+    },
+    {
+     "word": "o",
+     "start": 30.11,
+     "end": 30.17
+    },
+    {
+     "word": "nome",
+     "start": 30.17,
+     "end": 30.29
+    },
+    {
+     "word": "também,",
+     "start": 30.29,
+     "end": 30.45
+    },
+    {
+     "word": "tem",
+     "start": 30.53,
+     "end": 30.63
+    },
+    {
+     "word": "esse?",
+     "start": 30.63,
+     "end": 30.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.95,
+   "end": 31.55,
+   "text": "Mano, vocês estão",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 30.95,
+     "end": 31.31
+    },
+    {
+     "word": "vocês",
+     "start": 31.33,
+     "end": 31.47
+    },
+    {
+     "word": "estão",
+     "start": 31.47,
+     "end": 31.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.59,
+   "end": 32.42,
+   "text": "com o mic aí?",
+   "words": [
+    {
+     "word": "com",
+     "start": 31.59,
+     "end": 31.75
+    },
+    {
+     "word": "o",
+     "start": 31.75,
+     "end": 31.83
+    },
+    {
+     "word": "mic",
+     "start": 31.83,
+     "end": 31.95
+    },
+    {
+     "word": "aí?",
+     "start": 31.95,
+     "end": 32.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.51,
+   "end": 33.34,
+   "text": "Tá com o mic aí?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 32.51,
+     "end": 32.57
+    },
+    {
+     "word": "com",
+     "start": 32.57,
+     "end": 32.75
+    },
+    {
+     "word": "o",
+     "start": 32.75,
+     "end": 32.89
+    },
+    {
+     "word": "mic",
+     "start": 32.89,
+     "end": 32.94
+    },
+    {
+     "word": "aí?",
+     "start": 32.94,
+     "end": 33.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.23,
+   "end": 34.97,
+   "text": "o que eu vou mandar no",
+   "words": [
+    {
+     "word": "o",
+     "start": 34.23,
+     "end": 34.59
+    },
+    {
+     "word": "que",
+     "start": 34.59,
+     "end": 34.64
+    },
+    {
+     "word": "eu",
+     "start": 34.64,
+     "end": 34.69
+    },
+    {
+     "word": "vou",
+     "start": 34.69,
+     "end": 34.75
+    },
+    {
+     "word": "mandar",
+     "start": 34.75,
+     "end": 34.89
+    },
+    {
+     "word": "no",
+     "start": 34.89,
+     "end": 34.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.01,
+   "end": 35.89,
+   "text": "chat aí agora, chat",
+   "words": [
+    {
+     "word": "chat",
+     "start": 35.01,
+     "end": 35.19
+    },
+    {
+     "word": "aí",
+     "start": 35.19,
+     "end": 35.31
+    },
+    {
+     "word": "agora,",
+     "start": 35.31,
+     "end": 35.51
+    },
+    {
+     "word": "chat",
+     "start": 35.63,
+     "end": 35.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.93,
+   "end": 36.73,
+   "text": "Ninguém trouxe o mic não?",
+   "words": [
+    {
+     "word": "Ninguém",
+     "start": 35.93,
+     "end": 35.99
+    },
+    {
+     "word": "trouxe",
+     "start": 35.99,
+     "end": 36.25
+    },
+    {
+     "word": "o",
+     "start": 36.25,
+     "end": 36.35
+    },
+    {
+     "word": "mic",
+     "start": 36.35,
+     "end": 36.41
+    },
+    {
+     "word": "não?",
+     "start": 36.41,
+     "end": 36.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.77,
+   "end": 37.66,
+   "text": "o microfone?",
+   "words": [
+    {
+     "word": "o",
+     "start": 36.77,
+     "end": 36.81
+    },
+    {
+     "word": "microfone?",
+     "start": 36.81,
+     "end": 37.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.49,
+   "end": 39.52,
+   "text": "miczinho de celular?",
+   "words": [
+    {
+     "word": "miczinho",
+     "start": 38.49,
+     "end": 38.85
+    },
+    {
+     "word": "de",
+     "start": 38.85,
+     "end": 38.97
+    },
+    {
+     "word": "celular?",
+     "start": 38.97,
+     "end": 39.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.31,
+   "end": 40.89,
+   "text": "Quer pedir",
+   "words": [
+    {
+     "word": "Quer",
+     "start": 40.31,
+     "end": 40.67
+    },
+    {
+     "word": "pedir",
+     "start": 40.67,
+     "end": 40.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.93,
+   "end": 42.08,
+   "text": "o lapelinho?",
+   "words": [
+    {
+     "word": "o",
+     "start": 40.93,
+     "end": 41.29
+    },
+    {
+     "word": "lapelinho?",
+     "start": 41.29,
+     "end": 42.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.71,
+   "end": 44.52,
+   "text": "filé mignon?",
+   "words": [
+    {
+     "word": "filé",
+     "start": 43.71,
+     "end": 44.07
+    },
+    {
+     "word": "mignon?",
+     "start": 44.07,
+     "end": 44.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.69,
+   "end": 45.62,
+   "text": "O filé mignon?",
+   "words": [
+    {
+     "word": "O",
+     "start": 44.69,
+     "end": 45.05
+    },
+    {
+     "word": "filé",
+     "start": 45.05,
+     "end": 45.21
+    },
+    {
+     "word": "mignon?",
+     "start": 45.21,
+     "end": 45.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.33,
+   "end": 49.7,
+   "text": "Eu quero o maior",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 48.33,
+     "end": 48.69
+    },
+    {
+     "word": "quero",
+     "start": 48.69,
+     "end": 49.05
+    },
+    {
+     "word": "o",
+     "start": 49.05,
+     "end": 49.23
+    },
+    {
+     "word": "maior",
+     "start": 49.23,
+     "end": 49.7
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
