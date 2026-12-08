@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Olho, catedral, caveira, claustro, Cloister Gate, portão do claustro, monstro, fantasma, flash bomb, flecha, elevador, quick save, Foolish Mortals, Marathon, Kingdom Come, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:02:45",
+   "fim": "0:04:00",
+   "titulo": "MORRI PRA CAVEIRA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:28",
+   "fim": "0:06:58",
+   "titulo": "ELES SELARAM A PORTA"
+  },
+  {
+   "id": "03",
+   "inicio": "0:08:25",
+   "fim": "0:09:55",
+   "titulo": "ESSA MISSÃO TÁ INSANAMENTE DIFÍCIL"
+  },
+  {
+   "id": "04",
+   "inicio": "0:11:35",
+   "fim": "0:13:05",
+   "titulo": "SEGURA A PORTA"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:36",
+   "fim": "0:19:06",
+   "titulo": "O ELEVADOR NÃO FUNCIONA"
+  }
+ ]
+}
