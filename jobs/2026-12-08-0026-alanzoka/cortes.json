@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Sherlock Holmes, Harry Potter, Kindle, cacetete, flauta, cofre, talismã, Dark Project, Tarnished Mirror, GG, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:20", "fim": "0:02:05", "titulo": "SOU UM VICIADO DESGRAÇADO EM VIDEOGAME"},
+  {"id": "02", "inicio": "0:02:45", "fim": "0:03:32", "titulo": "VOCÊS NÃO TANKAM MEU MOVE"},
+  {"id": "03", "inicio": "0:06:10", "fim": "0:06:50", "titulo": "ESPADA PRA QUÊ? EU VOU DE CACETETE"},
+  {"id": "04", "inicio": "0:14:28", "fim": "0:15:45", "titulo": "FIZ TUDO ISSO SÓ PRA PEGAR DINHEIRO"},
+  {"id": "05", "inicio": "0:17:13", "fim": "0:18:05", "titulo": "GG, AMANHÃ A GENTE CONTINUA"}
+ ]
+}
