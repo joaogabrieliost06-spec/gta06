@@ -1,0 +1,1453 @@
+{
+ "segments": [
+  {
+   "start": 0.65,
+   "end": 1.41,
+   "text": "Moleque, tá bonito",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 0.65,
+     "end": 0.99
+    },
+    {
+     "word": "tá",
+     "start": 1.11,
+     "end": 1.16
+    },
+    {
+     "word": "bonito",
+     "start": 1.16,
+     "end": 1.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.45,
+   "end": 2.46,
+   "text": "pra caralho, velho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 1.45,
+     "end": 1.67
+    },
+    {
+     "word": "caralho,",
+     "start": 1.67,
+     "end": 2.01
+    },
+    {
+     "word": "velho",
+     "start": 2.09,
+     "end": 2.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.69,
+   "end": 4.73,
+   "text": "um vulcão?",
+   "words": [
+    {
+     "word": "um",
+     "start": 3.69,
+     "end": 4.09
+    },
+    {
+     "word": "vulcão?",
+     "start": 4.09,
+     "end": 4.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.77,
+   "end": 5.93,
+   "text": "É um vulcão",
+   "words": [
+    {
+     "word": "É",
+     "start": 4.77,
+     "end": 5.17
+    },
+    {
+     "word": "um",
+     "start": 5.17,
+     "end": 5.22
+    },
+    {
+     "word": "vulcão",
+     "start": 5.22,
+     "end": 5.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.97,
+   "end": 7.32,
+   "text": "que tá",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.97,
+     "end": 6.19
+    },
+    {
+     "word": "tá",
+     "start": 6.19,
+     "end": 7.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.57,
+   "end": 8.56,
+   "text": "Tá adormecido",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 7.57,
+     "end": 7.97
+    },
+    {
+     "word": "adormecido",
+     "start": 7.97,
+     "end": 8.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.23,
+   "end": 10.57,
+   "text": "Há quanto tempo já?",
+   "words": [
+    {
+     "word": "Há",
+     "start": 9.23,
+     "end": 9.63
+    },
+    {
+     "word": "quanto",
+     "start": 9.63,
+     "end": 9.85
+    },
+    {
+     "word": "tempo",
+     "start": 9.85,
+     "end": 10.15
+    },
+    {
+     "word": "já?",
+     "start": 10.15,
+     "end": 10.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.61,
+   "end": 11.09,
+   "text": "Trezentos anos",
+   "words": [
+    {
+     "word": "Trezentos",
+     "start": 10.61,
+     "end": 11.01
+    },
+    {
+     "word": "anos",
+     "start": 11.01,
+     "end": 11.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.13,
+   "end": 12.19,
+   "text": "adormecido era",
+   "words": [
+    {
+     "word": "adormecido",
+     "start": 11.13,
+     "end": 11.63
+    },
+    {
+     "word": "era",
+     "start": 12.05,
+     "end": 12.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.23,
+   "end": 12.91,
+   "text": "pra ele entrado",
+   "words": [
+    {
+     "word": "pra",
+     "start": 12.23,
+     "end": 12.35
+    },
+    {
+     "word": "ele",
+     "start": 12.35,
+     "end": 12.55
+    },
+    {
+     "word": "entrado",
+     "start": 12.55,
+     "end": 12.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.95,
+   "end": 13.59,
+   "text": "em erupção A última",
+   "words": [
+    {
+     "word": "em",
+     "start": 12.95,
+     "end": 13.05
+    },
+    {
+     "word": "erupção",
+     "start": 13.05,
+     "end": 13.29
+    },
+    {
+     "word": "A",
+     "start": 13.29,
+     "end": 13.39
+    },
+    {
+     "word": "última",
+     "start": 13.39,
+     "end": 13.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.63,
+   "end": 15.1,
+   "text": "erupção foi em 1907",
+   "words": [
+    {
+     "word": "erupção",
+     "start": 13.63,
+     "end": 13.97
+    },
+    {
+     "word": "foi",
+     "start": 13.97,
+     "end": 14.13
+    },
+    {
+     "word": "em",
+     "start": 14.13,
+     "end": 14.27
+    },
+    {
+     "word": "1907",
+     "start": 14.27,
+     "end": 15.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.65,
+   "end": 16.53,
+   "text": "Era pra ele ter",
+   "words": [
+    {
+     "word": "Era",
+     "start": 15.65,
+     "end": 16.05
+    },
+    {
+     "word": "pra",
+     "start": 16.05,
+     "end": 16.29
+    },
+    {
+     "word": "ele",
+     "start": 16.29,
+     "end": 16.43
+    },
+    {
+     "word": "ter",
+     "start": 16.43,
+     "end": 16.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.57,
+   "end": 17.11,
+   "text": "entrado em erupção",
+   "words": [
+    {
+     "word": "entrado",
+     "start": 16.57,
+     "end": 16.73
+    },
+    {
+     "word": "em",
+     "start": 16.73,
+     "end": 16.87
+    },
+    {
+     "word": "erupção",
+     "start": 16.87,
+     "end": 17.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.15,
+   "end": 18.2,
+   "text": "há 30 anos atrás",
+   "words": [
+    {
+     "word": "há",
+     "start": 17.15,
+     "end": 17.31
+    },
+    {
+     "word": "30",
+     "start": 17.31,
+     "end": 17.47
+    },
+    {
+     "word": "anos",
+     "start": 17.47,
+     "end": 17.67
+    },
+    {
+     "word": "atrás",
+     "start": 17.67,
+     "end": 18.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.31,
+   "end": 19.25,
+   "text": "1807, perdão",
+   "words": [
+    {
+     "word": "1807,",
+     "start": 18.31,
+     "end": 18.99
+    },
+    {
+     "word": "perdão",
+     "start": 19.03,
+     "end": 19.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.29,
+   "end": 20.43,
+   "text": "Basicamente, quando",
+   "words": [
+    {
+     "word": "Basicamente,",
+     "start": 19.29,
+     "end": 19.91
+    },
+    {
+     "word": "quando",
+     "start": 20.11,
+     "end": 20.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.47,
+   "end": 22.05,
+   "text": "ele entrar em erupção Aqui",
+   "words": [
+    {
+     "word": "ele",
+     "start": 20.47,
+     "end": 20.57
+    },
+    {
+     "word": "entrar",
+     "start": 20.57,
+     "end": 20.77
+    },
+    {
+     "word": "em",
+     "start": 20.77,
+     "end": 20.85
+    },
+    {
+     "word": "erupção",
+     "start": 20.85,
+     "end": 21.19
+    },
+    {
+     "word": "Aqui",
+     "start": 21.19,
+     "end": 22.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.09,
+   "end": 23.03,
+   "text": "provavelmente vai",
+   "words": [
+    {
+     "word": "provavelmente",
+     "start": 22.09,
+     "end": 22.53
+    },
+    {
+     "word": "vai",
+     "start": 22.53,
+     "end": 23.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.07,
+   "end": 24.03,
+   "text": "dar",
+   "words": [
+    {
+     "word": "dar",
+     "start": 23.07,
+     "end": 24.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.07,
+   "end": 25.31,
+   "text": "1 .707 Você",
+   "words": [
+    {
+     "word": "1",
+     "start": 24.07,
+     "end": 24.27
+    },
+    {
+     "word": ".707",
+     "start": 24.27,
+     "end": 25.17
+    },
+    {
+     "word": "Você",
+     "start": 25.17,
+     "end": 25.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.35,
+   "end": 26.11,
+   "text": "acha, velho?",
+   "words": [
+    {
+     "word": "acha,",
+     "start": 25.35,
+     "end": 25.67
+    },
+    {
+     "word": "velho?",
+     "start": 25.79,
+     "end": 26.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.15,
+   "end": 27.74,
+   "text": "Espero que não seja hoje Não",
+   "words": [
+    {
+     "word": "Espero",
+     "start": 26.15,
+     "end": 26.21
+    },
+    {
+     "word": "que",
+     "start": 26.21,
+     "end": 26.33
+    },
+    {
+     "word": "não",
+     "start": 26.33,
+     "end": 26.43
+    },
+    {
+     "word": "seja",
+     "start": 26.43,
+     "end": 26.57
+    },
+    {
+     "word": "hoje",
+     "start": 26.57,
+     "end": 26.85
+    },
+    {
+     "word": "Não",
+     "start": 26.85,
+     "end": 27.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.06,
+   "end": 28.54,
+   "text": "se também entrar",
+   "words": [
+    {
+     "word": "se",
+     "start": 28.06,
+     "end": 28.18
+    },
+    {
+     "word": "também",
+     "start": 28.18,
+     "end": 28.36
+    },
+    {
+     "word": "entrar",
+     "start": 28.36,
+     "end": 28.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.58,
+   "end": 29.34,
+   "text": "hoje aqui, pode dar",
+   "words": [
+    {
+     "word": "hoje",
+     "start": 28.58,
+     "end": 28.84
+    },
+    {
+     "word": "aqui,",
+     "start": 28.84,
+     "end": 29.04
+    },
+    {
+     "word": "pode",
+     "start": 29.12,
+     "end": 29.24
+    },
+    {
+     "word": "dar",
+     "start": 29.24,
+     "end": 29.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.38,
+   "end": 30.28,
+   "text": "Deus Liga pra todo",
+   "words": [
+    {
+     "word": "Deus",
+     "start": 29.38,
+     "end": 29.54
+    },
+    {
+     "word": "Liga",
+     "start": 29.54,
+     "end": 30.02
+    },
+    {
+     "word": "pra",
+     "start": 30.02,
+     "end": 30.14
+    },
+    {
+     "word": "todo",
+     "start": 30.14,
+     "end": 30.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.32,
+   "end": 30.82,
+   "text": "mundo e se despede",
+   "words": [
+    {
+     "word": "mundo",
+     "start": 30.32,
+     "end": 30.42
+    },
+    {
+     "word": "e",
+     "start": 30.42,
+     "end": 30.52
+    },
+    {
+     "word": "se",
+     "start": 30.52,
+     "end": 30.57
+    },
+    {
+     "word": "despede",
+     "start": 30.57,
+     "end": 30.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.86,
+   "end": 32.36,
+   "text": "Não, pera, se entrar",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 30.86,
+     "end": 31.62
+    },
+    {
+     "word": "pera,",
+     "start": 31.76,
+     "end": 31.9
+    },
+    {
+     "word": "se",
+     "start": 31.98,
+     "end": 32.14
+    },
+    {
+     "word": "entrar",
+     "start": 32.14,
+     "end": 32.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.4,
+   "end": 33.26,
+   "text": "em erupção Com",
+   "words": [
+    {
+     "word": "em",
+     "start": 32.4,
+     "end": 32.54
+    },
+    {
+     "word": "erupção",
+     "start": 32.54,
+     "end": 33.0
+    },
+    {
+     "word": "Com",
+     "start": 33.0,
+     "end": 33.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.3,
+   "end": 33.92,
+   "text": "a distância que",
+   "words": [
+    {
+     "word": "a",
+     "start": 33.3,
+     "end": 33.36
+    },
+    {
+     "word": "distância",
+     "start": 33.36,
+     "end": 33.8
+    },
+    {
+     "word": "que",
+     "start": 33.8,
+     "end": 33.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.96,
+   "end": 34.46,
+   "text": "a gente tá ali",
+   "words": [
+    {
+     "word": "a",
+     "start": 33.96,
+     "end": 34.04
+    },
+    {
+     "word": "gente",
+     "start": 34.04,
+     "end": 34.16
+    },
+    {
+     "word": "tá",
+     "start": 34.16,
+     "end": 34.32
+    },
+    {
+     "word": "ali",
+     "start": 34.32,
+     "end": 34.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.5,
+   "end": 35.07,
+   "text": "Então você vai",
+   "words": [
+    {
+     "word": "Então",
+     "start": 34.5,
+     "end": 34.78
+    },
+    {
+     "word": "você",
+     "start": 34.78,
+     "end": 35.02
+    },
+    {
+     "word": "vai",
+     "start": 35.02,
+     "end": 35.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.1,
+   "end": 35.97,
+   "text": "correr pra trás?",
+   "words": [
+    {
+     "word": "correr",
+     "start": 35.1,
+     "end": 35.34
+    },
+    {
+     "word": "pra",
+     "start": 35.34,
+     "end": 35.48
+    },
+    {
+     "word": "trás?",
+     "start": 35.48,
+     "end": 35.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.04,
+   "end": 37.04,
+   "text": "Pelo chat GPT",
+   "words": [
+    {
+     "word": "Pelo",
+     "start": 36.04,
+     "end": 36.24
+    },
+    {
+     "word": "chat",
+     "start": 36.24,
+     "end": 36.5
+    },
+    {
+     "word": "GPT",
+     "start": 36.5,
+     "end": 37.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.08,
+   "end": 38.49,
+   "text": "chega lá em Tóquio",
+   "words": [
+    {
+     "word": "chega",
+     "start": 37.08,
+     "end": 37.58
+    },
+    {
+     "word": "lá",
+     "start": 37.58,
+     "end": 37.74
+    },
+    {
+     "word": "em",
+     "start": 37.74,
+     "end": 37.9
+    },
+    {
+     "word": "Tóquio",
+     "start": 37.9,
+     "end": 38.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.77,
+   "end": 39.75,
+   "text": "Mais que morto mesmo",
+   "words": [
+    {
+     "word": "Mais",
+     "start": 38.77,
+     "end": 39.27
+    },
+    {
+     "word": "que",
+     "start": 39.27,
+     "end": 39.41
+    },
+    {
+     "word": "morto",
+     "start": 39.41,
+     "end": 39.69
+    },
+    {
+     "word": "mesmo",
+     "start": 39.69,
+     "end": 39.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.79,
+   "end": 40.39,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 39.79,
+     "end": 40.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.09,
+   "end": 42.15,
+   "text": "De cuspir lava",
+   "words": [
+    {
+     "word": "De",
+     "start": 41.09,
+     "end": 41.49
+    },
+    {
+     "word": "cuspir",
+     "start": 41.49,
+     "end": 41.95
+    },
+    {
+     "word": "lava",
+     "start": 41.95,
+     "end": 42.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.19,
+   "end": 43.01,
+   "text": "lá em Tóquio?",
+   "words": [
+    {
+     "word": "lá",
+     "start": 42.19,
+     "end": 42.35
+    },
+    {
+     "word": "em",
+     "start": 42.35,
+     "end": 42.57
+    },
+    {
+     "word": "Tóquio?",
+     "start": 42.57,
+     "end": 43.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.05,
+   "end": 43.55,
+   "text": "Não, as cinzas",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 43.05,
+     "end": 43.35
+    },
+    {
+     "word": "as",
+     "start": 43.45,
+     "end": 43.5
+    },
+    {
+     "word": "cinzas",
+     "start": 43.5,
+     "end": 43.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.59,
+   "end": 44.19,
+   "text": "vulcânicas vão",
+   "words": [
+    {
+     "word": "vulcânicas",
+     "start": 43.59,
+     "end": 44.03
+    },
+    {
+     "word": "vão",
+     "start": 44.03,
+     "end": 44.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.23,
+   "end": 44.79,
+   "text": "chegar em Tóquio",
+   "words": [
+    {
+     "word": "chegar",
+     "start": 44.23,
+     "end": 44.43
+    },
+    {
+     "word": "em",
+     "start": 44.43,
+     "end": 44.55
+    },
+    {
+     "word": "Tóquio",
+     "start": 44.55,
+     "end": 44.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.83,
+   "end": 45.77,
+   "text": "O ar vai ficar",
+   "words": [
+    {
+     "word": "O",
+     "start": 44.83,
+     "end": 45.39
+    },
+    {
+     "word": "ar",
+     "start": 45.39,
+     "end": 45.57
+    },
+    {
+     "word": "vai",
+     "start": 45.57,
+     "end": 45.67
+    },
+    {
+     "word": "ficar",
+     "start": 45.67,
+     "end": 45.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.81,
+   "end": 46.78,
+   "text": "irrespirável",
+   "words": [
+    {
+     "word": "irrespirável",
+     "start": 45.81,
+     "end": 46.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.01,
+   "end": 48.74,
+   "text": "Tem",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 48.01,
+     "end": 48.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.11,
+   "end": 51.95,
+   "text": "uma, tem uma lenda",
+   "words": [
+    {
+     "word": "uma,",
+     "start": 50.11,
+     "end": 50.45
+    },
+    {
+     "word": "tem",
+     "start": 50.63,
+     "end": 51.21
+    },
+    {
+     "word": "uma",
+     "start": 51.21,
+     "end": 51.39
+    },
+    {
+     "word": "lenda",
+     "start": 51.39,
+     "end": 51.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.99,
+   "end": 53.39,
+   "text": "aqui Que vai ter",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 51.99,
+     "end": 52.29
+    },
+    {
+     "word": "Que",
+     "start": 52.29,
+     "end": 52.83
+    },
+    {
+     "word": "vai",
+     "start": 53.11,
+     "end": 53.31
+    },
+    {
+     "word": "ter",
+     "start": 53.31,
+     "end": 53.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.43,
+   "end": 54.41,
+   "text": "um grande terremoto",
+   "words": [
+    {
+     "word": "um",
+     "start": 53.43,
+     "end": 53.55
+    },
+    {
+     "word": "grande",
+     "start": 53.55,
+     "end": 53.79
+    },
+    {
+     "word": "terremoto",
+     "start": 53.79,
+     "end": 54.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.45,
+   "end": 55.85,
+   "text": "Já passou já",
+   "words": [
+    {
+     "word": "Já",
+     "start": 54.45,
+     "end": 54.79
+    },
+    {
+     "word": "passou",
+     "start": 54.79,
+     "end": 55.67
+    },
+    {
+     "word": "já",
+     "start": 55.67,
+     "end": 55.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.89,
+   "end": 57.11,
+   "text": "o período Trinta",
+   "words": [
+    {
+     "word": "o",
+     "start": 55.89,
+     "end": 56.07
+    },
+    {
+     "word": "período",
+     "start": 56.07,
+     "end": 56.41
+    },
+    {
+     "word": "Trinta",
+     "start": 56.41,
+     "end": 57.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.15,
+   "end": 57.75,
+   "text": "anos",
+   "words": [
+    {
+     "word": "anos",
+     "start": 57.15,
+     "end": 57.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.97,
+   "end": 58.77,
+   "text": "Passou o período",
+   "words": [
+    {
+     "word": "Passou",
+     "start": 57.97,
+     "end": 58.45
+    },
+    {
+     "word": "o",
+     "start": 58.45,
+     "end": 58.55
+    },
+    {
+     "word": "período",
+     "start": 58.55,
+     "end": 58.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.81,
+   "end": 59.99,
+   "text": "Quando tem esse",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 58.81,
+     "end": 59.67
+    },
+    {
+     "word": "tem",
+     "start": 59.67,
+     "end": 59.89
+    },
+    {
+     "word": "esse",
+     "start": 59.89,
+     "end": 59.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.03,
+   "end": 61.31,
+   "text": "terremoto, é esse",
+   "words": [
+    {
+     "word": "terremoto,",
+     "start": 60.03,
+     "end": 60.63
+    },
+    {
+     "word": "é",
+     "start": 60.81,
+     "end": 61.11
+    },
+    {
+     "word": "esse",
+     "start": 61.11,
+     "end": 61.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.35,
+   "end": 62.23,
+   "text": "terremoto que vai",
+   "words": [
+    {
+     "word": "terremoto",
+     "start": 61.35,
+     "end": 61.89
+    },
+    {
+     "word": "que",
+     "start": 61.89,
+     "end": 62.09
+    },
+    {
+     "word": "vai",
+     "start": 62.09,
+     "end": 62.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.27,
+   "end": 63.95,
+   "text": "acordar o Fuji. Vai",
+   "words": [
+    {
+     "word": "acordar",
+     "start": 62.27,
+     "end": 62.69
+    },
+    {
+     "word": "o",
+     "start": 62.69,
+     "end": 62.85
+    },
+    {
+     "word": "Fuji.",
+     "start": 62.85,
+     "end": 63.55
+    },
+    {
+     "word": "Vai",
+     "start": 63.73,
+     "end": 63.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.99,
+   "end": 64.75,
+   "text": "partir o Japão",
+   "words": [
+    {
+     "word": "partir",
+     "start": 63.99,
+     "end": 64.39
+    },
+    {
+     "word": "o",
+     "start": 64.39,
+     "end": 64.49
+    },
+    {
+     "word": "Japão",
+     "start": 64.49,
+     "end": 64.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.79,
+   "end": 65.4,
+   "text": "no meio",
+   "words": [
+    {
+     "word": "no",
+     "start": 64.79,
+     "end": 64.87
+    },
+    {
+     "word": "meio",
+     "start": 64.87,
+     "end": 65.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.05,
+   "end": 67.25,
+   "text": "Que legal pra morar",
+   "words": [
+    {
+     "word": "Que",
+     "start": 66.05,
+     "end": 66.49
+    },
+    {
+     "word": "legal",
+     "start": 66.49,
+     "end": 66.83
+    },
+    {
+     "word": "pra",
+     "start": 66.83,
+     "end": 67.01
+    },
+    {
+     "word": "morar",
+     "start": 67.01,
+     "end": 67.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.29,
+   "end": 67.89,
+   "text": "aqui, hein?",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 67.29,
+     "end": 67.41
+    },
+    {
+     "word": "hein?",
+     "start": 67.49,
+     "end": 67.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.51,
+   "end": 69.19,
+   "text": "Espero que eu more",
+   "words": [
+    {
+     "word": "Espero",
+     "start": 68.51,
+     "end": 68.83
+    },
+    {
+     "word": "que",
+     "start": 68.83,
+     "end": 68.95
+    },
+    {
+     "word": "eu",
+     "start": 68.95,
+     "end": 69.05
+    },
+    {
+     "word": "more",
+     "start": 69.05,
+     "end": 69.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.23,
+   "end": 70.65,
+   "text": "do lado contrário",
+   "words": [
+    {
+     "word": "do",
+     "start": 69.23,
+     "end": 69.35
+    },
+    {
+     "word": "lado",
+     "start": 69.35,
+     "end": 69.57
+    },
+    {
+     "word": "contrário",
+     "start": 69.57,
+     "end": 70.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.69,
+   "end": 71.32,
+   "text": "do Fuji",
+   "words": [
+    {
+     "word": "do",
+     "start": 70.69,
+     "end": 70.79
+    },
+    {
+     "word": "Fuji",
+     "start": 70.79,
+     "end": 71.32
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
