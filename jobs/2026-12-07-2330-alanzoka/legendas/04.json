@@ -1,0 +1,951 @@
+{
+ "segments": [
+  {
+   "start": 3.47,
+   "end": 4.13,
+   "text": "Qual que o segredo",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 3.47,
+     "end": 3.63
+    },
+    {
+     "word": "que",
+     "start": 3.63,
+     "end": 3.75
+    },
+    {
+     "word": "o",
+     "start": 3.75,
+     "end": 3.81
+    },
+    {
+     "word": "segredo",
+     "start": 3.81,
+     "end": 4.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.17,
+   "end": 5.51,
+   "text": "aqui? É pular pra frente",
+   "words": [
+    {
+     "word": "aqui?",
+     "start": 4.17,
+     "end": 4.35
+    },
+    {
+     "word": "É",
+     "start": 4.45,
+     "end": 4.5
+    },
+    {
+     "word": "pular",
+     "start": 4.5,
+     "end": 4.71
+    },
+    {
+     "word": "pra",
+     "start": 4.71,
+     "end": 4.91
+    },
+    {
+     "word": "frente",
+     "start": 4.91,
+     "end": 5.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.55,
+   "end": 6.15,
+   "text": "Aí",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 5.55,
+     "end": 6.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.19,
+   "end": 6.81,
+   "text": "Agora nós pulamos",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 6.19,
+     "end": 6.47
+    },
+    {
+     "word": "nós",
+     "start": 6.47,
+     "end": 6.63
+    },
+    {
+     "word": "pulamos",
+     "start": 6.63,
+     "end": 6.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.85,
+   "end": 7.31,
+   "text": "na diagonal",
+   "words": [
+    {
+     "word": "na",
+     "start": 6.85,
+     "end": 6.97
+    },
+    {
+     "word": "diagonal",
+     "start": 6.97,
+     "end": 7.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.35,
+   "end": 8.34,
+   "text": "Aí, cara!",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 7.35,
+     "end": 7.59
+    },
+    {
+     "word": "cara!",
+     "start": 7.81,
+     "end": 8.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.01,
+   "end": 9.64,
+   "text": "Aí!",
+   "words": [
+    {
+     "word": "Aí!",
+     "start": 9.01,
+     "end": 9.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.45,
+   "end": 11.17,
+   "text": "Eu tenho que tacar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 10.45,
+     "end": 10.85
+    },
+    {
+     "word": "tenho",
+     "start": 10.85,
+     "end": 10.97
+    },
+    {
+     "word": "que",
+     "start": 10.97,
+     "end": 11.05
+    },
+    {
+     "word": "tacar",
+     "start": 11.05,
+     "end": 11.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.21,
+   "end": 11.93,
+   "text": "água de fogo aqui",
+   "words": [
+    {
+     "word": "água",
+     "start": 11.21,
+     "end": 11.41
+    },
+    {
+     "word": "de",
+     "start": 11.41,
+     "end": 11.55
+    },
+    {
+     "word": "fogo",
+     "start": 11.55,
+     "end": 11.79
+    },
+    {
+     "word": "aqui",
+     "start": 11.79,
+     "end": 11.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.97,
+   "end": 13.23,
+   "text": "eu acho, né? Pra apagar o fogo",
+   "words": [
+    {
+     "word": "eu",
+     "start": 11.97,
+     "end": 12.05
+    },
+    {
+     "word": "acho,",
+     "start": 12.05,
+     "end": 12.21
+    },
+    {
+     "word": "né?",
+     "start": 12.29,
+     "end": 12.37
+    },
+    {
+     "word": "Pra",
+     "start": 12.45,
+     "end": 12.57
+    },
+    {
+     "word": "apagar",
+     "start": 12.57,
+     "end": 12.89
+    },
+    {
+     "word": "o",
+     "start": 12.89,
+     "end": 12.999
+    },
+    {
+     "word": "fogo",
+     "start": 12.999,
+     "end": 13.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.27,
+   "end": 14.02,
+   "text": "primeiro. Ah",
+   "words": [
+    {
+     "word": "primeiro.",
+     "start": 13.27,
+     "end": 13.57
+    },
+    {
+     "word": "Ah",
+     "start": 13.69,
+     "end": 14.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.54,
+   "end": 15.23,
+   "text": "não tenho",
+   "words": [
+    {
+     "word": "não",
+     "start": 14.54,
+     "end": 14.72
+    },
+    {
+     "word": "tenho",
+     "start": 14.72,
+     "end": 15.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.37,
+   "end": 17.62,
+   "text": "Só pegar, só pegar",
+   "words": [
+    {
+     "word": "Só",
+     "start": 16.37,
+     "end": 16.59
+    },
+    {
+     "word": "pegar,",
+     "start": 16.59,
+     "end": 16.83
+    },
+    {
+     "word": "só",
+     "start": 16.97,
+     "end": 17.11
+    },
+    {
+     "word": "pegar",
+     "start": 17.11,
+     "end": 17.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.71,
+   "end": 21.0,
+   "text": "Poção de velocidade",
+   "words": [
+    {
+     "word": "Poção",
+     "start": 19.71,
+     "end": 20.05
+    },
+    {
+     "word": "de",
+     "start": 20.05,
+     "end": 20.19
+    },
+    {
+     "word": "velocidade",
+     "start": 20.19,
+     "end": 21.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.23,
+   "end": 23.42,
+   "text": "Ah, eu entendi tudo",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 21.23,
+     "end": 21.63
+    },
+    {
+     "word": "eu",
+     "start": 21.83,
+     "end": 22.11
+    },
+    {
+     "word": "entendi",
+     "start": 22.11,
+     "end": 22.65
+    },
+    {
+     "word": "tudo",
+     "start": 22.65,
+     "end": 23.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.79,
+   "end": 24.73,
+   "text": "Agora tudo faz",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 23.79,
+     "end": 24.19
+    },
+    {
+     "word": "tudo",
+     "start": 24.19,
+     "end": 24.51
+    },
+    {
+     "word": "faz",
+     "start": 24.51,
+     "end": 24.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.77,
+   "end": 25.43,
+   "text": "sentido na",
+   "words": [
+    {
+     "word": "sentido",
+     "start": 24.77,
+     "end": 25.27
+    },
+    {
+     "word": "na",
+     "start": 25.27,
+     "end": 25.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.47,
+   "end": 26.07,
+   "text": "minha carreira",
+   "words": [
+    {
+     "word": "minha",
+     "start": 25.47,
+     "end": 25.59
+    },
+    {
+     "word": "carreira",
+     "start": 25.59,
+     "end": 26.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.11,
+   "end": 26.71,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 26.11,
+     "end": 26.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.07,
+   "end": 31.05,
+   "text": "Chat, a gente só",
+   "words": [
+    {
+     "word": "Chat,",
+     "start": 30.07,
+     "end": 30.35
+    },
+    {
+     "word": "a",
+     "start": 30.65,
+     "end": 30.87
+    },
+    {
+     "word": "gente",
+     "start": 30.87,
+     "end": 30.95
+    },
+    {
+     "word": "só",
+     "start": 30.95,
+     "end": 31.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.09,
+   "end": 32.01,
+   "text": "precisa ir embora",
+   "words": [
+    {
+     "word": "precisa",
+     "start": 31.09,
+     "end": 31.37
+    },
+    {
+     "word": "ir",
+     "start": 31.37,
+     "end": 31.71
+    },
+    {
+     "word": "embora",
+     "start": 31.71,
+     "end": 32.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.05,
+   "end": 33.12,
+   "text": "da cidade perdida",
+   "words": [
+    {
+     "word": "da",
+     "start": 32.05,
+     "end": 32.19
+    },
+    {
+     "word": "cidade",
+     "start": 32.19,
+     "end": 32.39
+    },
+    {
+     "word": "perdida",
+     "start": 32.39,
+     "end": 33.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.68,
+   "end": 34.87,
+   "text": "Como nós faz isso?",
+   "words": [
+    {
+     "word": "Como",
+     "start": 33.68,
+     "end": 33.94
+    },
+    {
+     "word": "nós",
+     "start": 33.94,
+     "end": 34.14
+    },
+    {
+     "word": "faz",
+     "start": 34.14,
+     "end": 34.34
+    },
+    {
+     "word": "isso?",
+     "start": 34.34,
+     "end": 34.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.13,
+   "end": 35.75,
+   "text": "Mano, eu vou gastar",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 35.13,
+     "end": 35.41
+    },
+    {
+     "word": "eu",
+     "start": 35.41,
+     "end": 35.49
+    },
+    {
+     "word": "vou",
+     "start": 35.49,
+     "end": 35.59
+    },
+    {
+     "word": "gastar",
+     "start": 35.59,
+     "end": 35.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.79,
+   "end": 36.31,
+   "text": "meu quick save",
+   "words": [
+    {
+     "word": "meu",
+     "start": 35.79,
+     "end": 35.91
+    },
+    {
+     "word": "quick",
+     "start": 35.91,
+     "end": 36.05
+    },
+    {
+     "word": "save",
+     "start": 36.05,
+     "end": 36.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.35,
+   "end": 37.28,
+   "text": "Gastei, foda -se",
+   "words": [
+    {
+     "word": "Gastei,",
+     "start": 36.35,
+     "end": 36.65
+    },
+    {
+     "word": "foda",
+     "start": 36.71,
+     "end": 36.91
+    },
+    {
+     "word": "-se",
+     "start": 36.91,
+     "end": 37.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.75,
+   "end": 39.31,
+   "text": "Eu vou gastar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 38.75,
+     "end": 38.97
+    },
+    {
+     "word": "vou",
+     "start": 38.97,
+     "end": 39.07
+    },
+    {
+     "word": "gastar",
+     "start": 39.07,
+     "end": 39.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.35,
+   "end": 40.89,
+   "text": "uma poção de velocidade e sair",
+   "words": [
+    {
+     "word": "uma",
+     "start": 39.35,
+     "end": 39.47
+    },
+    {
+     "word": "poção",
+     "start": 39.47,
+     "end": 39.75
+    },
+    {
+     "word": "de",
+     "start": 39.75,
+     "end": 39.89
+    },
+    {
+     "word": "velocidade",
+     "start": 39.89,
+     "end": 40.39
+    },
+    {
+     "word": "e",
+     "start": 40.39,
+     "end": 40.73
+    },
+    {
+     "word": "sair",
+     "start": 40.73,
+     "end": 40.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.93,
+   "end": 41.61,
+   "text": "correndo e pular",
+   "words": [
+    {
+     "word": "correndo",
+     "start": 40.93,
+     "end": 41.29
+    },
+    {
+     "word": "e",
+     "start": 41.29,
+     "end": 41.39
+    },
+    {
+     "word": "pular",
+     "start": 41.39,
+     "end": 41.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.65,
+   "end": 42.32,
+   "text": "ali. Eu acho que é isso que",
+   "words": [
+    {
+     "word": "ali.",
+     "start": 41.65,
+     "end": 41.81
+    },
+    {
+     "word": "Eu",
+     "start": 41.85,
+     "end": 41.91
+    },
+    {
+     "word": "acho",
+     "start": 41.91,
+     "end": 42.03
+    },
+    {
+     "word": "que",
+     "start": 42.03,
+     "end": 42.11
+    },
+    {
+     "word": "é",
+     "start": 42.11,
+     "end": 42.17
+    },
+    {
+     "word": "isso",
+     "start": 42.17,
+     "end": 42.27
+    },
+    {
+     "word": "que",
+     "start": 42.27,
+     "end": 42.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.35,
+   "end": 43.22,
+   "text": "nós precisamos",
+   "words": [
+    {
+     "word": "nós",
+     "start": 42.35,
+     "end": 42.45
+    },
+    {
+     "word": "precisamos",
+     "start": 42.45,
+     "end": 43.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.64,
+   "end": 53.12,
+   "text": "Oh, oh, oh! Poção de",
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 51.64,
+     "end": 51.98
+    },
+    {
+     "word": "oh,",
+     "start": 52.08,
+     "end": 52.22
+    },
+    {
+     "word": "oh!",
+     "start": 52.22,
+     "end": 52.6
+    },
+    {
+     "word": "Poção",
+     "start": 52.6,
+     "end": 52.973
+    },
+    {
+     "word": "de",
+     "start": 52.973,
+     "end": 53.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.16,
+   "end": 53.78,
+   "text": "velocidade, Nextage",
+   "words": [
+    {
+     "word": "velocidade,",
+     "start": 53.16,
+     "end": 53.54
+    },
+    {
+     "word": "Nextage",
+     "start": 53.68,
+     "end": 53.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.82,
+   "end": 54.42,
+   "text": "stage",
+   "words": [
+    {
+     "word": "stage",
+     "start": 53.82,
+     "end": 54.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.96,
+   "end": 58.5,
+   "text": "era isso Era isso",
+   "words": [
+    {
+     "word": "era",
+     "start": 56.96,
+     "end": 57.06
+    },
+    {
+     "word": "isso",
+     "start": 57.06,
+     "end": 57.78
+    },
+    {
+     "word": "Era",
+     "start": 57.78,
+     "end": 58.14
+    },
+    {
+     "word": "isso",
+     "start": 58.14,
+     "end": 58.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.54,
+   "end": 59.46,
+   "text": "que nós precisava",
+   "words": [
+    {
+     "word": "que",
+     "start": 58.54,
+     "end": 58.68
+    },
+    {
+     "word": "nós",
+     "start": 58.68,
+     "end": 58.8
+    },
+    {
+     "word": "precisava",
+     "start": 58.8,
+     "end": 59.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.5,
+   "end": 60.59,
+   "text": "baby Meu",
+   "words": [
+    {
+     "word": "baby",
+     "start": 59.5,
+     "end": 59.88
+    },
+    {
+     "word": "Meu",
+     "start": 59.88,
+     "end": 60.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.06,
+   "end": 61.83,
+   "text": "Deus, onde é que eu tô?",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 61.06,
+     "end": 61.16
+    },
+    {
+     "word": "onde",
+     "start": 61.2,
+     "end": 61.26
+    },
+    {
+     "word": "é",
+     "start": 61.26,
+     "end": 61.31
+    },
+    {
+     "word": "que",
+     "start": 61.31,
+     "end": 61.38
+    },
+    {
+     "word": "eu",
+     "start": 61.38,
+     "end": 61.48
+    },
+    {
+     "word": "tô?",
+     "start": 61.48,
+     "end": 61.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.92,
+   "end": 63.83,
+   "text": "Tô muito rápido",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 62.92,
+     "end": 63.14
+    },
+    {
+     "word": "muito",
+     "start": 63.14,
+     "end": 63.24
+    },
+    {
+     "word": "rápido",
+     "start": 63.24,
+     "end": 63.83
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

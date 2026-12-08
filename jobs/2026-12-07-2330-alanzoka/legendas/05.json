@@ -1,0 +1,916 @@
+{
+ "segments": [
+  {
+   "start": 2.79,
+   "end": 3.53,
+   "text": "Cara, é foda esse",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 2.79,
+     "end": 3.07
+    },
+    {
+     "word": "é",
+     "start": 3.11,
+     "end": 3.23
+    },
+    {
+     "word": "foda",
+     "start": 3.23,
+     "end": 3.41
+    },
+    {
+     "word": "esse",
+     "start": 3.41,
+     "end": 3.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.57,
+   "end": 4.28,
+   "text": "jogo, mano",
+   "words": [
+    {
+     "word": "jogo,",
+     "start": 3.57,
+     "end": 3.79
+    },
+    {
+     "word": "mano",
+     "start": 3.91,
+     "end": 4.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.11,
+   "end": 6.03,
+   "text": "essas missões aqui",
+   "words": [
+    {
+     "word": "essas",
+     "start": 5.11,
+     "end": 5.35
+    },
+    {
+     "word": "missões",
+     "start": 5.35,
+     "end": 5.83
+    },
+    {
+     "word": "aqui",
+     "start": 5.83,
+     "end": 6.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.07,
+   "end": 6.89,
+   "text": "as missões do early",
+   "words": [
+    {
+     "word": "as",
+     "start": 6.07,
+     "end": 6.25
+    },
+    {
+     "word": "missões",
+     "start": 6.25,
+     "end": 6.61
+    },
+    {
+     "word": "do",
+     "start": 6.61,
+     "end": 6.73
+    },
+    {
+     "word": "early",
+     "start": 6.73,
+     "end": 6.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.93,
+   "end": 7.85,
+   "text": "game, as primeiras 8",
+   "words": [
+    {
+     "word": "game,",
+     "start": 6.93,
+     "end": 7.17
+    },
+    {
+     "word": "as",
+     "start": 7.29,
+     "end": 7.34
+    },
+    {
+     "word": "primeiras",
+     "start": 7.34,
+     "end": 7.65
+    },
+    {
+     "word": "8",
+     "start": 7.65,
+     "end": 7.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.89,
+   "end": 8.84,
+   "text": "missões é boa",
+   "words": [
+    {
+     "word": "missões",
+     "start": 7.89,
+     "end": 8.23
+    },
+    {
+     "word": "é",
+     "start": 8.23,
+     "end": 8.33
+    },
+    {
+     "word": "boa",
+     "start": 8.33,
+     "end": 8.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.46,
+   "end": 10.3,
+   "text": "tá, essas daqui são",
+   "words": [
+    {
+     "word": "tá,",
+     "start": 9.46,
+     "end": 9.6
+    },
+    {
+     "word": "essas",
+     "start": 9.6,
+     "end": 9.82
+    },
+    {
+     "word": "daqui",
+     "start": 9.82,
+     "end": 10.14
+    },
+    {
+     "word": "são",
+     "start": 10.14,
+     "end": 10.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.34,
+   "end": 11.3,
+   "text": "as piores missões já",
+   "words": [
+    {
+     "word": "as",
+     "start": 10.34,
+     "end": 10.48
+    },
+    {
+     "word": "piores",
+     "start": 10.48,
+     "end": 10.8
+    },
+    {
+     "word": "missões",
+     "start": 10.8,
+     "end": 11.14
+    },
+    {
+     "word": "já",
+     "start": 11.14,
+     "end": 11.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.34,
+   "end": 12.26,
+   "text": "feitas na história",
+   "words": [
+    {
+     "word": "feitas",
+     "start": 11.34,
+     "end": 11.78
+    },
+    {
+     "word": "na",
+     "start": 11.78,
+     "end": 11.92
+    },
+    {
+     "word": "história",
+     "start": 11.92,
+     "end": 12.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.3,
+   "end": 13.1,
+   "text": "dos videogames",
+   "words": [
+    {
+     "word": "dos",
+     "start": 12.3,
+     "end": 12.5
+    },
+    {
+     "word": "videogames",
+     "start": 12.5,
+     "end": 13.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.14,
+   "end": 13.74,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 13.14,
+     "end": 13.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.2,
+   "end": 16.17,
+   "text": "eu tenho que falar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 15.2,
+     "end": 15.32
+    },
+    {
+     "word": "tenho",
+     "start": 15.32,
+     "end": 15.5
+    },
+    {
+     "word": "que",
+     "start": 15.5,
+     "end": 15.64
+    },
+    {
+     "word": "falar",
+     "start": 15.64,
+     "end": 16.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.24,
+   "end": 17.19,
+   "text": "alguém tem que falar, tá",
+   "words": [
+    {
+     "word": "alguém",
+     "start": 16.24,
+     "end": 16.48
+    },
+    {
+     "word": "tem",
+     "start": 16.48,
+     "end": 16.68
+    },
+    {
+     "word": "que",
+     "start": 16.68,
+     "end": 16.76
+    },
+    {
+     "word": "falar,",
+     "start": 16.76,
+     "end": 17.0
+    },
+    {
+     "word": "tá",
+     "start": 17.14,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.18,
+   "end": 17.78,
+   "text": "ligado",
+   "words": [
+    {
+     "word": "ligado",
+     "start": 17.18,
+     "end": 17.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.93,
+   "end": 18.97,
+   "text": "são missões rasas",
+   "words": [
+    {
+     "word": "são",
+     "start": 17.93,
+     "end": 18.05
+    },
+    {
+     "word": "missões",
+     "start": 18.05,
+     "end": 18.33
+    },
+    {
+     "word": "rasas",
+     "start": 18.33,
+     "end": 18.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.01,
+   "end": 19.61,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 19.01,
+     "end": 19.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.21,
+   "end": 24.81,
+   "text": "você",
+   "words": [
+    {
+     "word": "você",
+     "start": 24.21,
+     "end": 24.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.17,
+   "end": 28.03,
+   "text": "não sabe pra onde",
+   "words": [
+    {
+     "word": "não",
+     "start": 27.17,
+     "end": 27.57
+    },
+    {
+     "word": "sabe",
+     "start": 27.57,
+     "end": 27.83
+    },
+    {
+     "word": "pra",
+     "start": 27.83,
+     "end": 27.95
+    },
+    {
+     "word": "onde",
+     "start": 27.95,
+     "end": 28.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.07,
+   "end": 29.24,
+   "text": "você ir, tá ligado",
+   "words": [
+    {
+     "word": "você",
+     "start": 28.07,
+     "end": 28.31
+    },
+    {
+     "word": "ir,",
+     "start": 28.31,
+     "end": 28.45
+    },
+    {
+     "word": "tá",
+     "start": 28.53,
+     "end": 28.61
+    },
+    {
+     "word": "ligado",
+     "start": 28.61,
+     "end": 29.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.84,
+   "end": 30.57,
+   "text": "é, não",
+   "words": [
+    {
+     "word": "é,",
+     "start": 29.84,
+     "end": 29.94
+    },
+    {
+     "word": "não",
+     "start": 30.16,
+     "end": 30.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.33,
+   "end": 37.76,
+   "text": "sei voltar, cara, eu",
+   "words": [
+    {
+     "word": "sei",
+     "start": 36.33,
+     "end": 36.47
+    },
+    {
+     "word": "voltar,",
+     "start": 36.47,
+     "end": 37.01
+    },
+    {
+     "word": "cara,",
+     "start": 37.35,
+     "end": 37.57
+    },
+    {
+     "word": "eu",
+     "start": 37.71,
+     "end": 37.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.79,
+   "end": 38.73,
+   "text": "não sei voltar esse",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.79,
+     "end": 37.89
+    },
+    {
+     "word": "sei",
+     "start": 37.89,
+     "end": 38.05
+    },
+    {
+     "word": "voltar",
+     "start": 38.05,
+     "end": 38.47
+    },
+    {
+     "word": "esse",
+     "start": 38.47,
+     "end": 38.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.77,
+   "end": 39.51,
+   "text": "mapa desse jogo",
+   "words": [
+    {
+     "word": "mapa",
+     "start": 38.77,
+     "end": 39.01
+    },
+    {
+     "word": "desse",
+     "start": 39.01,
+     "end": 39.27
+    },
+    {
+     "word": "jogo",
+     "start": 39.27,
+     "end": 39.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.55,
+   "end": 40.44,
+   "text": "aqui, cara",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 39.55,
+     "end": 39.79
+    },
+    {
+     "word": "cara",
+     "start": 39.97,
+     "end": 40.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.78,
+   "end": 43.58,
+   "text": "errei ainda a porra",
+   "words": [
+    {
+     "word": "errei",
+     "start": 42.78,
+     "end": 43.12
+    },
+    {
+     "word": "ainda",
+     "start": 43.12,
+     "end": 43.34
+    },
+    {
+     "word": "a",
+     "start": 43.34,
+     "end": 43.46
+    },
+    {
+     "word": "porra",
+     "start": 43.46,
+     "end": 43.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.62,
+   "end": 44.37,
+   "text": "da flecha",
+   "words": [
+    {
+     "word": "da",
+     "start": 43.62,
+     "end": 43.7
+    },
+    {
+     "word": "flecha",
+     "start": 43.7,
+     "end": 44.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.88,
+   "end": 56.6,
+   "text": "nossa, eu tô andando",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 55.88,
+     "end": 56.1
+    },
+    {
+     "word": "eu",
+     "start": 56.34,
+     "end": 56.4
+    },
+    {
+     "word": "tô",
+     "start": 56.4,
+     "end": 56.45
+    },
+    {
+     "word": "andando",
+     "start": 56.45,
+     "end": 56.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.64,
+   "end": 57.57,
+   "text": "em círculos",
+   "words": [
+    {
+     "word": "em",
+     "start": 56.64,
+     "end": 56.82
+    },
+    {
+     "word": "círculos",
+     "start": 56.82,
+     "end": 57.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.71,
+   "end": 62.43,
+   "text": "Siri, me fala",
+   "words": [
+    {
+     "word": "Siri,",
+     "start": 61.71,
+     "end": 61.93
+    },
+    {
+     "word": "me",
+     "start": 62.01,
+     "end": 62.15
+    },
+    {
+     "word": "fala",
+     "start": 62.15,
+     "end": 62.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.47,
+   "end": 63.41,
+   "text": "favor, como que sai",
+   "words": [
+    {
+     "word": "favor,",
+     "start": 62.47,
+     "end": 62.69
+    },
+    {
+     "word": "como",
+     "start": 62.77,
+     "end": 62.99
+    },
+    {
+     "word": "que",
+     "start": 62.99,
+     "end": 63.17
+    },
+    {
+     "word": "sai",
+     "start": 63.17,
+     "end": 63.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.45,
+   "end": 64.93,
+   "text": "da cidade perdida",
+   "words": [
+    {
+     "word": "da",
+     "start": 63.45,
+     "end": 63.71
+    },
+    {
+     "word": "cidade",
+     "start": 63.71,
+     "end": 64.23
+    },
+    {
+     "word": "perdida",
+     "start": 64.23,
+     "end": 64.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.97,
+   "end": 66.23,
+   "text": "mano, no jogo Thief",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 64.97,
+     "end": 65.15
+    },
+    {
+     "word": "no",
+     "start": 65.51,
+     "end": 65.65
+    },
+    {
+     "word": "jogo",
+     "start": 65.65,
+     "end": 65.91
+    },
+    {
+     "word": "Thief",
+     "start": 65.91,
+     "end": 66.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.27,
+   "end": 67.7,
+   "text": "de 2004, É",
+   "words": [
+    {
+     "word": "de",
+     "start": 66.27,
+     "end": 66.47
+    },
+    {
+     "word": "2004,",
+     "start": 66.47,
+     "end": 67.05
+    },
+    {
+     "word": "É",
+     "start": 67.05,
+     "end": 67.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.08,
+   "end": 72.66,
+   "text": "uma dor de cabeça",
+   "words": [
+    {
+     "word": "uma",
+     "start": 72.08,
+     "end": 72.12
+    },
+    {
+     "word": "dor",
+     "start": 72.12,
+     "end": 72.24
+    },
+    {
+     "word": "de",
+     "start": 72.24,
+     "end": 72.34
+    },
+    {
+     "word": "cabeça",
+     "start": 72.34,
+     "end": 72.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.7,
+   "end": 73.2,
+   "text": "de tão perdido",
+   "words": [
+    {
+     "word": "de",
+     "start": 72.7,
+     "end": 72.82
+    },
+    {
+     "word": "tão",
+     "start": 72.82,
+     "end": 72.94
+    },
+    {
+     "word": "perdido",
+     "start": 72.94,
+     "end": 73.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.24,
+   "end": 74.09,
+   "text": "que eu tô, velho",
+   "words": [
+    {
+     "word": "que",
+     "start": 73.24,
+     "end": 73.34
+    },
+    {
+     "word": "eu",
+     "start": 73.34,
+     "end": 73.44
+    },
+    {
+     "word": "tô,",
+     "start": 73.44,
+     "end": 73.54
+    },
+    {
+     "word": "velho",
+     "start": 73.64,
+     "end": 74.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.81,
+   "end": 76.27,
+   "text": "Tô andando",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 75.81,
+     "end": 76.15
+    },
+    {
+     "word": "andando",
+     "start": 76.15,
+     "end": 76.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.31,
+   "end": 77.3,
+   "text": "em círculos, eu não",
+   "words": [
+    {
+     "word": "em",
+     "start": 76.31,
+     "end": 76.49
+    },
+    {
+     "word": "círculos,",
+     "start": 76.49,
+     "end": 76.93
+    },
+    {
+     "word": "eu",
+     "start": 77.13,
+     "end": 77.25
+    },
+    {
+     "word": "não",
+     "start": 77.25,
+     "end": 77.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.31,
+   "end": 78.02,
+   "text": "sei voltar",
+   "words": [
+    {
+     "word": "sei",
+     "start": 77.31,
+     "end": 77.47
+    },
+    {
+     "word": "voltar",
+     "start": 77.47,
+     "end": 78.02
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

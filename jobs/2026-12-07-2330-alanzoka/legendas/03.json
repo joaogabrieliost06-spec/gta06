@@ -1,0 +1,799 @@
+{
+ "segments": [
+  {
+   "start": 0.27,
+   "end": 1.22,
+   "text": "Que bizarro isso",
+   "words": [
+    {
+     "word": "Que",
+     "start": 0.27,
+     "end": 0.45
+    },
+    {
+     "word": "bizarro",
+     "start": 0.45,
+     "end": 0.81
+    },
+    {
+     "word": "isso",
+     "start": 0.81,
+     "end": 1.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.84,
+   "end": 3.92,
+   "text": "eu tô passando aqui",
+   "words": [
+    {
+     "word": "eu",
+     "start": 2.84,
+     "end": 3.0
+    },
+    {
+     "word": "tô",
+     "start": 3.0,
+     "end": 3.12
+    },
+    {
+     "word": "passando",
+     "start": 3.12,
+     "end": 3.58
+    },
+    {
+     "word": "aqui",
+     "start": 3.58,
+     "end": 3.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.96,
+   "end": 5.1,
+   "text": "cara, ninguém no mundo deve ter",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 3.96,
+     "end": 4.1
+    },
+    {
+     "word": "ninguém",
+     "start": 4.2,
+     "end": 4.4
+    },
+    {
+     "word": "no",
+     "start": 4.4,
+     "end": 4.6
+    },
+    {
+     "word": "mundo",
+     "start": 4.6,
+     "end": 4.82
+    },
+    {
+     "word": "deve",
+     "start": 4.82,
+     "end": 5.0
+    },
+    {
+     "word": "ter",
+     "start": 5.0,
+     "end": 5.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.14,
+   "end": 5.85,
+   "text": "passado",
+   "words": [
+    {
+     "word": "passado",
+     "start": 5.14,
+     "end": 5.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.41,
+   "end": 17.97,
+   "text": "Caralho, quem",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 17.41,
+     "end": 17.81
+    },
+    {
+     "word": "quem",
+     "start": 17.89,
+     "end": 17.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.01,
+   "end": 18.75,
+   "text": "que inventou luz",
+   "words": [
+    {
+     "word": "que",
+     "start": 18.01,
+     "end": 18.17
+    },
+    {
+     "word": "inventou",
+     "start": 18.17,
+     "end": 18.61
+    },
+    {
+     "word": "luz",
+     "start": 18.61,
+     "end": 18.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.79,
+   "end": 19.33,
+   "text": "automática",
+   "words": [
+    {
+     "word": "automática",
+     "start": 18.79,
+     "end": 19.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.37,
+   "end": 20.49,
+   "text": "numa cidade perdida",
+   "words": [
+    {
+     "word": "numa",
+     "start": 19.37,
+     "end": 19.57
+    },
+    {
+     "word": "cidade",
+     "start": 19.57,
+     "end": 19.93
+    },
+    {
+     "word": "perdida",
+     "start": 19.93,
+     "end": 20.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.53,
+   "end": 22.25,
+   "text": "de 1440 antes",
+   "words": [
+    {
+     "word": "de",
+     "start": 20.53,
+     "end": 21.15
+    },
+    {
+     "word": "1440",
+     "start": 21.15,
+     "end": 22.07
+    },
+    {
+     "word": "antes",
+     "start": 22.07,
+     "end": 22.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.29,
+   "end": 22.96,
+   "text": "de Cristo?",
+   "words": [
+    {
+     "word": "de",
+     "start": 22.29,
+     "end": 22.47
+    },
+    {
+     "word": "Cristo?",
+     "start": 22.47,
+     "end": 22.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.03,
+   "end": 24.51,
+   "text": "Fala pra mim, quem",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 23.03,
+     "end": 23.43
+    },
+    {
+     "word": "pra",
+     "start": 23.43,
+     "end": 23.63
+    },
+    {
+     "word": "mim,",
+     "start": 23.63,
+     "end": 23.75
+    },
+    {
+     "word": "quem",
+     "start": 23.91,
+     "end": 24.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.55,
+   "end": 25.21,
+   "text": "que teve essa ideia",
+   "words": [
+    {
+     "word": "que",
+     "start": 24.55,
+     "end": 24.57
+    },
+    {
+     "word": "teve",
+     "start": 24.57,
+     "end": 24.67
+    },
+    {
+     "word": "essa",
+     "start": 24.67,
+     "end": 24.81
+    },
+    {
+     "word": "ideia",
+     "start": 24.81,
+     "end": 25.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.25,
+   "end": 25.85,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 25.25,
+     "end": 25.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.45,
+   "end": 42.75,
+   "text": "Oxa, não faz sentido",
+   "words": [
+    {
+     "word": "Oxa,",
+     "start": 41.45,
+     "end": 41.85
+    },
+    {
+     "word": "não",
+     "start": 41.89,
+     "end": 42.05
+    },
+    {
+     "word": "faz",
+     "start": 42.05,
+     "end": 42.23
+    },
+    {
+     "word": "sentido",
+     "start": 42.23,
+     "end": 42.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.79,
+   "end": 43.39,
+   "text": "cara",
+   "words": [
+    {
+     "word": "cara",
+     "start": 42.79,
+     "end": 43.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.97,
+   "end": 47.93,
+   "text": "Nem no GTA 6",
+   "words": [
+    {
+     "word": "Nem",
+     "start": 46.97,
+     "end": 47.37
+    },
+    {
+     "word": "no",
+     "start": 47.37,
+     "end": 47.49
+    },
+    {
+     "word": "GTA",
+     "start": 47.49,
+     "end": 47.69
+    },
+    {
+     "word": "6",
+     "start": 47.69,
+     "end": 47.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.97,
+   "end": 49.0,
+   "text": "tem... Isso!",
+   "words": [
+    {
+     "word": "tem...",
+     "start": 47.97,
+     "end": 48.31
+    },
+    {
+     "word": "Isso!",
+     "start": 48.31,
+     "end": 49.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.63,
+   "end": 53.41,
+   "text": "Nem no GTA 6",
+   "words": [
+    {
+     "word": "Nem",
+     "start": 52.63,
+     "end": 52.77
+    },
+    {
+     "word": "no",
+     "start": 52.77,
+     "end": 52.91
+    },
+    {
+     "word": "GTA",
+     "start": 52.91,
+     "end": 53.09
+    },
+    {
+     "word": "6",
+     "start": 53.09,
+     "end": 53.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.45,
+   "end": 54.78,
+   "text": "tem luz automática",
+   "words": [
+    {
+     "word": "tem",
+     "start": 53.45,
+     "end": 53.61
+    },
+    {
+     "word": "luz",
+     "start": 53.61,
+     "end": 53.83
+    },
+    {
+     "word": "automática",
+     "start": 53.83,
+     "end": 54.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.62,
+   "end": 65.22,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 64.62,
+     "end": 65.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.18,
+   "end": 66.71,
+   "text": "Meu Deus, eu não",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 66.18,
+     "end": 66.42
+    },
+    {
+     "word": "Deus,",
+     "start": 66.42,
+     "end": 66.52
+    },
+    {
+     "word": "eu",
+     "start": 66.58,
+     "end": 66.66
+    },
+    {
+     "word": "não",
+     "start": 66.66,
+     "end": 66.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.7,
+   "end": 67.24,
+   "text": "morri, graças",
+   "words": [
+    {
+     "word": "morri,",
+     "start": 66.7,
+     "end": 67.04
+    },
+    {
+     "word": "graças",
+     "start": 67.08,
+     "end": 67.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.28,
+   "end": 67.88,
+   "text": "a Deus",
+   "words": [
+    {
+     "word": "a",
+     "start": 67.28,
+     "end": 67.4
+    },
+    {
+     "word": "Deus",
+     "start": 67.4,
+     "end": 67.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.38,
+   "end": 69.98,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 69.38,
+     "end": 69.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.34,
+   "end": 71.36,
+   "text": "gameplay feia",
+   "words": [
+    {
+     "word": "gameplay",
+     "start": 70.34,
+     "end": 70.58
+    },
+    {
+     "word": "feia",
+     "start": 70.58,
+     "end": 71.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.4,
+   "end": 72.97,
+   "text": "velho. Gameplay feia, mano",
+   "words": [
+    {
+     "word": "velho.",
+     "start": 71.4,
+     "end": 71.52
+    },
+    {
+     "word": "Gameplay",
+     "start": 71.74,
+     "end": 71.98
+    },
+    {
+     "word": "feia,",
+     "start": 71.98,
+     "end": 72.58
+    },
+    {
+     "word": "mano",
+     "start": 72.62,
+     "end": 72.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.23,
+   "end": 75.71,
+   "text": "Mas, cara, o",
+   "words": [
+    {
+     "word": "Mas,",
+     "start": 75.23,
+     "end": 75.37
+    },
+    {
+     "word": "cara,",
+     "start": 75.51,
+     "end": 75.56
+    },
+    {
+     "word": "o",
+     "start": 75.65,
+     "end": 75.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.75,
+   "end": 76.21,
+   "text": "que importa é",
+   "words": [
+    {
+     "word": "que",
+     "start": 75.75,
+     "end": 75.87
+    },
+    {
+     "word": "importa",
+     "start": 75.87,
+     "end": 76.13
+    },
+    {
+     "word": "é",
+     "start": 76.13,
+     "end": 76.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.25,
+   "end": 77.08,
+   "text": "que tá no certo",
+   "words": [
+    {
+     "word": "que",
+     "start": 76.25,
+     "end": 76.31
+    },
+    {
+     "word": "tá",
+     "start": 76.31,
+     "end": 76.39
+    },
+    {
+     "word": "no",
+     "start": 76.39,
+     "end": 76.51
+    },
+    {
+     "word": "certo",
+     "start": 76.51,
+     "end": 77.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.81,
+   "end": 79.58,
+   "text": "Tá ligado? Tem coisa que não",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 78.81,
+     "end": 78.91
+    },
+    {
+     "word": "ligado?",
+     "start": 78.91,
+     "end": 79.05
+    },
+    {
+     "word": "Tem",
+     "start": 79.13,
+     "end": 79.21
+    },
+    {
+     "word": "coisa",
+     "start": 79.21,
+     "end": 79.41
+    },
+    {
+     "word": "que",
+     "start": 79.41,
+     "end": 79.53
+    },
+    {
+     "word": "não",
+     "start": 79.53,
+     "end": 79.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.61,
+   "end": 80.41,
+   "text": "precisa ser bonita",
+   "words": [
+    {
+     "word": "precisa",
+     "start": 79.61,
+     "end": 79.71
+    },
+    {
+     "word": "ser",
+     "start": 79.71,
+     "end": 79.89
+    },
+    {
+     "word": "bonita",
+     "start": 79.89,
+     "end": 80.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.45,
+   "end": 81.27,
+   "text": "mano. Tem coisa que tem",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 80.45,
+     "end": 80.49
+    },
+    {
+     "word": "Tem",
+     "start": 80.61,
+     "end": 80.71
+    },
+    {
+     "word": "coisa",
+     "start": 80.71,
+     "end": 80.95
+    },
+    {
+     "word": "que",
+     "start": 80.95,
+     "end": 81.13
+    },
+    {
+     "word": "tem",
+     "start": 81.13,
+     "end": 81.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.31,
+   "end": 82.13,
+   "text": "que ser funcional",
+   "words": [
+    {
+     "word": "que",
+     "start": 81.31,
+     "end": 81.39
+    },
+    {
+     "word": "ser",
+     "start": 81.39,
+     "end": 81.51
+    },
+    {
+     "word": "funcional",
+     "start": 81.51,
+     "end": 82.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.17,
+   "end": 82.63,
+   "text": "A minha gameplay",
+   "words": [
+    {
+     "word": "A",
+     "start": 82.17,
+     "end": 82.21
+    },
+    {
+     "word": "minha",
+     "start": 82.21,
+     "end": 82.33
+    },
+    {
+     "word": "gameplay",
+     "start": 82.33,
+     "end": 82.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.67,
+   "end": 83.52,
+   "text": "é funcional",
+   "words": [
+    {
+     "word": "é",
+     "start": 82.67,
+     "end": 82.81
+    },
+    {
+     "word": "funcional",
+     "start": 82.81,
+     "end": 83.52
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
