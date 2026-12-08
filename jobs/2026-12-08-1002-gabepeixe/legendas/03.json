@@ -1,0 +1,1040 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.19,
+   "text": "Bom dia, bom dia, tropa",
+   "words": [
+    {
+     "word": "Bom",
+     "start": 0.0,
+     "end": 3.35
+    },
+    {
+     "word": "dia,",
+     "start": 3.35,
+     "end": 3.55
+    },
+    {
+     "word": "bom",
+     "start": 3.69,
+     "end": 3.74
+    },
+    {
+     "word": "dia,",
+     "start": 3.74,
+     "end": 3.89
+    },
+    {
+     "word": "tropa",
+     "start": 4.01,
+     "end": 4.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.23,
+   "end": 5.05,
+   "text": "do bom dia você",
+   "words": [
+    {
+     "word": "do",
+     "start": 4.23,
+     "end": 4.31
+    },
+    {
+     "word": "bom",
+     "start": 4.31,
+     "end": 4.53
+    },
+    {
+     "word": "dia",
+     "start": 4.53,
+     "end": 4.71
+    },
+    {
+     "word": "você",
+     "start": 4.87,
+     "end": 5.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.09,
+   "end": 5.75,
+   "text": "que está presente",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.09,
+     "end": 5.23
+    },
+    {
+     "word": "está",
+     "start": 5.23,
+     "end": 5.37
+    },
+    {
+     "word": "presente",
+     "start": 5.37,
+     "end": 5.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.79,
+   "end": 6.77,
+   "text": "nesse recinto Todo",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 5.79,
+     "end": 6.05
+    },
+    {
+     "word": "recinto",
+     "start": 6.05,
+     "end": 6.47
+    },
+    {
+     "word": "Todo",
+     "start": 6.47,
+     "end": 6.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.81,
+   "end": 7.61,
+   "text": "mundo mandando bom",
+   "words": [
+    {
+     "word": "mundo",
+     "start": 6.81,
+     "end": 7.15
+    },
+    {
+     "word": "mandando",
+     "start": 7.15,
+     "end": 7.49
+    },
+    {
+     "word": "bom",
+     "start": 7.49,
+     "end": 7.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.65,
+   "end": 8.29,
+   "text": "dia nesse chat",
+   "words": [
+    {
+     "word": "dia",
+     "start": 7.65,
+     "end": 7.81
+    },
+    {
+     "word": "nesse",
+     "start": 7.81,
+     "end": 7.99
+    },
+    {
+     "word": "chat",
+     "start": 7.99,
+     "end": 8.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.33,
+   "end": 9.59,
+   "text": "Pô, tá bonitão aqui",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 8.33,
+     "end": 8.85
+    },
+    {
+     "word": "tá",
+     "start": 8.91,
+     "end": 8.96
+    },
+    {
+     "word": "bonitão",
+     "start": 8.96,
+     "end": 9.41
+    },
+    {
+     "word": "aqui",
+     "start": 9.41,
+     "end": 9.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.63,
+   "end": 10.73,
+   "text": "a imagem Tá, tá",
+   "words": [
+    {
+     "word": "a",
+     "start": 9.63,
+     "end": 9.77
+    },
+    {
+     "word": "imagem",
+     "start": 9.77,
+     "end": 10.11
+    },
+    {
+     "word": "Tá,",
+     "start": 10.11,
+     "end": 10.51
+    },
+    {
+     "word": "tá",
+     "start": 10.51,
+     "end": 10.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.77,
+   "end": 11.9,
+   "text": "bonito É",
+   "words": [
+    {
+     "word": "bonito",
+     "start": 10.77,
+     "end": 10.93
+    },
+    {
+     "word": "É",
+     "start": 11.33,
+     "end": 11.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.13,
+   "end": 15.15,
+   "text": "tá meio nublado, né?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 14.13,
+     "end": 14.23
+    },
+    {
+     "word": "meio",
+     "start": 14.23,
+     "end": 14.39
+    },
+    {
+     "word": "nublado,",
+     "start": 14.39,
+     "end": 14.79
+    },
+    {
+     "word": "né?",
+     "start": 14.81,
+     "end": 15.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.19,
+   "end": 16.37,
+   "text": "Não, dos prédios",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 15.19,
+     "end": 15.25
+    },
+    {
+     "word": "dos",
+     "start": 15.45,
+     "end": 15.65
+    },
+    {
+     "word": "prédios",
+     "start": 15.65,
+     "end": 16.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.41,
+   "end": 17.01,
+   "text": "e tal",
+   "words": [
+    {
+     "word": "e",
+     "start": 16.41,
+     "end": 16.57
+    },
+    {
+     "word": "tal",
+     "start": 16.57,
+     "end": 17.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.17,
+   "end": 18.29,
+   "text": "Aqui você não costuma ver prédio",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 17.17,
+     "end": 17.41
+    },
+    {
+     "word": "você",
+     "start": 17.41,
+     "end": 17.53
+    },
+    {
+     "word": "não",
+     "start": 17.53,
+     "end": 17.61
+    },
+    {
+     "word": "costuma",
+     "start": 17.61,
+     "end": 17.85
+    },
+    {
+     "word": "ver",
+     "start": 17.85,
+     "end": 17.99
+    },
+    {
+     "word": "prédio",
+     "start": 17.99,
+     "end": 18.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.33,
+   "end": 18.93,
+   "text": "né, pai?",
+   "words": [
+    {
+     "word": "né,",
+     "start": 18.33,
+     "end": 18.41
+    },
+    {
+     "word": "pai?",
+     "start": 18.45,
+     "end": 18.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.55,
+   "end": 21.25,
+   "text": "Morou no mato, né?",
+   "words": [
+    {
+     "word": "Morou",
+     "start": 20.55,
+     "end": 20.71
+    },
+    {
+     "word": "no",
+     "start": 20.71,
+     "end": 20.79
+    },
+    {
+     "word": "mato,",
+     "start": 20.79,
+     "end": 21.07
+    },
+    {
+     "word": "né?",
+     "start": 21.11,
+     "end": 21.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.29,
+   "end": 21.91,
+   "text": "É, é verdade",
+   "words": [
+    {
+     "word": "É,",
+     "start": 21.29,
+     "end": 21.45
+    },
+    {
+     "word": "é",
+     "start": 21.47,
+     "end": 21.59
+    },
+    {
+     "word": "verdade",
+     "start": 21.59,
+     "end": 21.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.95,
+   "end": 23.19,
+   "text": "Morou no mato, só casinha prédios",
+   "words": [
+    {
+     "word": "Morou",
+     "start": 21.95,
+     "end": 22.47
+    },
+    {
+     "word": "no",
+     "start": 22.47,
+     "end": 22.55
+    },
+    {
+     "word": "mato,",
+     "start": 22.55,
+     "end": 22.65
+    },
+    {
+     "word": "só",
+     "start": 22.81,
+     "end": 22.87
+    },
+    {
+     "word": "casinha",
+     "start": 22.87,
+     "end": 23.05
+    },
+    {
+     "word": "prédios",
+     "start": 23.05,
+     "end": 23.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.23,
+   "end": 24.23,
+   "text": "grandes, assim, eu não vejo nada",
+   "words": [
+    {
+     "word": "grandes,",
+     "start": 23.23,
+     "end": 23.49
+    },
+    {
+     "word": "assim,",
+     "start": 23.59,
+     "end": 23.71
+    },
+    {
+     "word": "eu",
+     "start": 23.73,
+     "end": 23.81
+    },
+    {
+     "word": "não",
+     "start": 23.81,
+     "end": 23.87
+    },
+    {
+     "word": "vejo",
+     "start": 23.87,
+     "end": 24.05
+    },
+    {
+     "word": "nada",
+     "start": 24.05,
+     "end": 24.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.27,
+   "end": 25.39,
+   "text": "mas eu acho",
+   "words": [
+    {
+     "word": "mas",
+     "start": 24.27,
+     "end": 25.25
+    },
+    {
+     "word": "eu",
+     "start": 25.25,
+     "end": 25.3
+    },
+    {
+     "word": "acho",
+     "start": 25.3,
+     "end": 25.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.43,
+   "end": 26.07,
+   "text": "que você morar mais",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.43,
+     "end": 25.47
+    },
+    {
+     "word": "você",
+     "start": 25.47,
+     "end": 25.65
+    },
+    {
+     "word": "morar",
+     "start": 25.65,
+     "end": 25.91
+    },
+    {
+     "word": "mais",
+     "start": 25.91,
+     "end": 26.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.11,
+   "end": 27.49,
+   "text": "inteiro, assim, quase não vê",
+   "words": [
+    {
+     "word": "inteiro,",
+     "start": 26.11,
+     "end": 26.37
+    },
+    {
+     "word": "assim,",
+     "start": 26.45,
+     "end": 26.71
+    },
+    {
+     "word": "quase",
+     "start": 26.97,
+     "end": 27.21
+    },
+    {
+     "word": "não",
+     "start": 27.21,
+     "end": 27.39
+    },
+    {
+     "word": "vê",
+     "start": 27.39,
+     "end": 27.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.53,
+   "end": 28.55,
+   "text": "prédio Não",
+   "words": [
+    {
+     "word": "prédio",
+     "start": 27.53,
+     "end": 28.13
+    },
+    {
+     "word": "Não",
+     "start": 28.13,
+     "end": 28.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.59,
+   "end": 29.57,
+   "text": "tem prédio, assim",
+   "words": [
+    {
+     "word": "tem",
+     "start": 28.59,
+     "end": 28.75
+    },
+    {
+     "word": "prédio,",
+     "start": 28.75,
+     "end": 29.11
+    },
+    {
+     "word": "assim",
+     "start": 29.11,
+     "end": 29.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.61,
+   "end": 30.37,
+   "text": "grande, não Não, então",
+   "words": [
+    {
+     "word": "grande,",
+     "start": 29.61,
+     "end": 29.73
+    },
+    {
+     "word": "não",
+     "start": 29.85,
+     "end": 29.9
+    },
+    {
+     "word": "Não,",
+     "start": 29.9,
+     "end": 30.09
+    },
+    {
+     "word": "então",
+     "start": 30.15,
+     "end": 30.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.41,
+   "end": 32.11,
+   "text": "É exatamente todo",
+   "words": [
+    {
+     "word": "É",
+     "start": 30.41,
+     "end": 30.95
+    },
+    {
+     "word": "exatamente",
+     "start": 31.29,
+     "end": 31.85
+    },
+    {
+     "word": "todo",
+     "start": 31.85,
+     "end": 32.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.15,
+   "end": 33.15,
+   "text": "mundo que vem pra São Paulo",
+   "words": [
+    {
+     "word": "mundo",
+     "start": 32.15,
+     "end": 32.29
+    },
+    {
+     "word": "que",
+     "start": 32.29,
+     "end": 32.41
+    },
+    {
+     "word": "vem",
+     "start": 32.41,
+     "end": 32.51
+    },
+    {
+     "word": "pra",
+     "start": 32.51,
+     "end": 32.63
+    },
+    {
+     "word": "São",
+     "start": 32.63,
+     "end": 32.81
+    },
+    {
+     "word": "Paulo",
+     "start": 32.81,
+     "end": 33.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.19,
+   "end": 33.91,
+   "text": "caralho Olha o tamanho",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 33.19,
+     "end": 33.63
+    },
+    {
+     "word": "Olha",
+     "start": 33.63,
+     "end": 33.71
+    },
+    {
+     "word": "o",
+     "start": 33.71,
+     "end": 33.79
+    },
+    {
+     "word": "tamanho",
+     "start": 33.79,
+     "end": 33.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.95,
+   "end": 34.45,
+   "text": "dos prédios",
+   "words": [
+    {
+     "word": "dos",
+     "start": 33.95,
+     "end": 34.13
+    },
+    {
+     "word": "prédios",
+     "start": 34.13,
+     "end": 34.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.49,
+   "end": 35.09,
+   "text": "é exatamente assim",
+   "words": [
+    {
+     "word": "é",
+     "start": 34.49,
+     "end": 34.59
+    },
+    {
+     "word": "exatamente",
+     "start": 34.59,
+     "end": 34.83
+    },
+    {
+     "word": "assim",
+     "start": 34.83,
+     "end": 35.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.13,
+   "end": 35.73,
+   "text": "meu",
+   "words": [
+    {
+     "word": "meu",
+     "start": 35.13,
+     "end": 35.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.29,
+   "end": 37.06,
+   "text": "Caipira, né?",
+   "words": [
+    {
+     "word": "Caipira,",
+     "start": 36.29,
+     "end": 36.61
+    },
+    {
+     "word": "né?",
+     "start": 36.69,
+     "end": 37.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.61,
+   "end": 38.93,
+   "text": "É Chico Bento",
+   "words": [
+    {
+     "word": "É",
+     "start": 37.61,
+     "end": 37.73
+    },
+    {
+     "word": "Chico",
+     "start": 37.73,
+     "end": 38.41
+    },
+    {
+     "word": "Bento",
+     "start": 38.41,
+     "end": 38.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.97,
+   "end": 40.16,
+   "text": "no shopping",
+   "words": [
+    {
+     "word": "no",
+     "start": 38.97,
+     "end": 39.33
+    },
+    {
+     "word": "shopping",
+     "start": 39.33,
+     "end": 40.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.63,
+   "end": 42.39,
+   "text": "jamais chamaria",
+   "words": [
+    {
+     "word": "jamais",
+     "start": 41.63,
+     "end": 42.05
+    },
+    {
+     "word": "chamaria",
+     "start": 42.05,
+     "end": 42.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.43,
+   "end": 43.2,
+   "text": "de caipira",
+   "words": [
+    {
+     "word": "de",
+     "start": 42.43,
+     "end": 42.55
+    },
+    {
+     "word": "caipira",
+     "start": 42.55,
+     "end": 43.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.71,
+   "end": 45.17,
+   "text": "Alguém aqui chamou",
+   "words": [
+    {
+     "word": "Alguém",
+     "start": 43.71,
+     "end": 44.39
+    },
+    {
+     "word": "aqui",
+     "start": 44.39,
+     "end": 44.59
+    },
+    {
+     "word": "chamou",
+     "start": 44.59,
+     "end": 45.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.21,
+   "end": 46.04,
+   "text": "alguém de caipira?",
+   "words": [
+    {
+     "word": "alguém",
+     "start": 45.21,
+     "end": 45.33
+    },
+    {
+     "word": "de",
+     "start": 45.33,
+     "end": 45.41
+    },
+    {
+     "word": "caipira?",
+     "start": 45.41,
+     "end": 46.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.97,
+   "end": 53.62,
+   "text": "Esqueceram o",
+   "words": [
+    {
+     "word": "Esqueceram",
+     "start": 52.97,
+     "end": 53.57
+    },
+    {
+     "word": "o",
+     "start": 53.57,
+     "end": 53.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.65,
+   "end": 54.26,
+   "text": "Coringa?",
+   "words": [
+    {
+     "word": "Coringa?",
+     "start": 53.65,
+     "end": 54.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.33,
+   "end": 55.41,
+   "text": "Mano, Coringa Ele",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 54.33,
+     "end": 54.77
+    },
+    {
+     "word": "Coringa",
+     "start": 54.87,
+     "end": 55.29
+    },
+    {
+     "word": "Ele",
+     "start": 55.29,
+     "end": 55.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.45,
+   "end": 56.61,
+   "text": "literalmente dormiu",
+   "words": [
+    {
+     "word": "literalmente",
+     "start": 55.45,
+     "end": 56.21
+    },
+    {
+     "word": "dormiu",
+     "start": 56.21,
+     "end": 56.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.65,
+   "end": 57.98,
+   "text": "ali Ele tá no lugar do refém hoje",
+   "words": [
+    {
+     "word": "ali",
+     "start": 56.65,
+     "end": 56.73
+    },
+    {
+     "word": "Ele",
+     "start": 56.73,
+     "end": 56.87
+    },
+    {
+     "word": "tá",
+     "start": 56.87,
+     "end": 56.92
+    },
+    {
+     "word": "no",
+     "start": 56.92,
+     "end": 56.99
+    },
+    {
+     "word": "lugar",
+     "start": 56.99,
+     "end": 57.11
+    },
+    {
+     "word": "do",
+     "start": 57.11,
+     "end": 57.23
+    },
+    {
+     "word": "refém",
+     "start": 57.23,
+     "end": 57.53
+    },
+    {
+     "word": "hoje",
+     "start": 57.53,
+     "end": 57.98
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
