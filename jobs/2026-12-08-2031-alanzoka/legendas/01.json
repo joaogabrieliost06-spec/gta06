@@ -1,0 +1,874 @@
+{
+ "segments": [
+  {
+   "start": 4.06,
+   "end": 4.62,
+   "text": "o olho tá ali",
+   "words": [
+    {
+     "word": "o",
+     "start": 4.06,
+     "end": 4.14
+    },
+    {
+     "word": "olho",
+     "start": 4.14,
+     "end": 4.28
+    },
+    {
+     "word": "tá",
+     "start": 4.28,
+     "end": 4.44
+    },
+    {
+     "word": "ali",
+     "start": 4.44,
+     "end": 4.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.66,
+   "end": 5.38,
+   "text": "como é que eu vou pegar aquele",
+   "words": [
+    {
+     "word": "como",
+     "start": 4.66,
+     "end": 4.76
+    },
+    {
+     "word": "é",
+     "start": 4.76,
+     "end": 4.82
+    },
+    {
+     "word": "que",
+     "start": 4.82,
+     "end": 4.9
+    },
+    {
+     "word": "eu",
+     "start": 4.9,
+     "end": 4.95
+    },
+    {
+     "word": "vou",
+     "start": 4.95,
+     "end": 5.0
+    },
+    {
+     "word": "pegar",
+     "start": 5.0,
+     "end": 5.2
+    },
+    {
+     "word": "aquele",
+     "start": 5.2,
+     "end": 5.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.42,
+   "end": 6.15,
+   "text": "olho, mano?",
+   "words": [
+    {
+     "word": "olho,",
+     "start": 5.42,
+     "end": 5.68
+    },
+    {
+     "word": "mano?",
+     "start": 5.76,
+     "end": 6.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.43,
+   "end": 10.33,
+   "text": "Isso, isso",
+   "words": [
+    {
+     "word": "Isso,",
+     "start": 9.43,
+     "end": 9.71
+    },
+    {
+     "word": "isso",
+     "start": 9.93,
+     "end": 10.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.37,
+   "end": 11.2,
+   "text": "a caveirola!",
+   "words": [
+    {
+     "word": "a",
+     "start": 10.37,
+     "end": 10.45
+    },
+    {
+     "word": "caveirola!",
+     "start": 10.45,
+     "end": 11.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.82,
+   "end": 12.46,
+   "text": "Mano, odeio quando",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 11.82,
+     "end": 12.04
+    },
+    {
+     "word": "odeio",
+     "start": 12.12,
+     "end": 12.32
+    },
+    {
+     "word": "quando",
+     "start": 12.32,
+     "end": 12.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.5,
+   "end": 13.16,
+   "text": "eu me transformo",
+   "words": [
+    {
+     "word": "eu",
+     "start": 12.5,
+     "end": 12.56
+    },
+    {
+     "word": "me",
+     "start": 12.56,
+     "end": 12.66
+    },
+    {
+     "word": "transformo",
+     "start": 12.66,
+     "end": 13.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.2,
+   "end": 14.57,
+   "text": "no Marcos Mion, mano",
+   "words": [
+    {
+     "word": "no",
+     "start": 13.2,
+     "end": 13.36
+    },
+    {
+     "word": "Marcos",
+     "start": 13.36,
+     "end": 13.82
+    },
+    {
+     "word": "Mion,",
+     "start": 13.82,
+     "end": 14.1
+    },
+    {
+     "word": "mano",
+     "start": 14.22,
+     "end": 14.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.89,
+   "end": 21.93,
+   "text": "Morri pra caveirola",
+   "words": [
+    {
+     "word": "Morri",
+     "start": 20.89,
+     "end": 21.21
+    },
+    {
+     "word": "pra",
+     "start": 21.21,
+     "end": 21.35
+    },
+    {
+     "word": "caveirola",
+     "start": 21.35,
+     "end": 21.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.97,
+   "end": 22.8,
+   "text": "mano, mano",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 21.97,
+     "end": 22.13
+    },
+    {
+     "word": "mano",
+     "start": 22.15,
+     "end": 22.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.47,
+   "end": 26.51,
+   "text": "a caveirola é insana",
+   "words": [
+    {
+     "word": "a",
+     "start": 25.47,
+     "end": 25.55
+    },
+    {
+     "word": "caveirola",
+     "start": 25.55,
+     "end": 25.97
+    },
+    {
+     "word": "é",
+     "start": 25.97,
+     "end": 26.05
+    },
+    {
+     "word": "insana",
+     "start": 26.05,
+     "end": 26.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.55,
+   "end": 27.36,
+   "text": "Calma",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 26.55,
+     "end": 27.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.88,
+   "end": 31.86,
+   "text": "eu não posso lurar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 30.88,
+     "end": 31.26
+    },
+    {
+     "word": "não",
+     "start": 31.26,
+     "end": 31.38
+    },
+    {
+     "word": "posso",
+     "start": 31.38,
+     "end": 31.64
+    },
+    {
+     "word": "lurar",
+     "start": 31.64,
+     "end": 31.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.9,
+   "end": 32.7,
+   "text": "as caveirola, mano",
+   "words": [
+    {
+     "word": "as",
+     "start": 31.9,
+     "end": 32.06
+    },
+    {
+     "word": "caveirola,",
+     "start": 32.06,
+     "end": 32.52
+    },
+    {
+     "word": "mano",
+     "start": 32.62,
+     "end": 32.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.74,
+   "end": 33.62,
+   "text": "eu tenho que ir na moral sem",
+   "words": [
+    {
+     "word": "eu",
+     "start": 32.74,
+     "end": 32.82
+    },
+    {
+     "word": "tenho",
+     "start": 32.82,
+     "end": 32.9
+    },
+    {
+     "word": "que",
+     "start": 32.9,
+     "end": 33.0
+    },
+    {
+     "word": "ir",
+     "start": 33.0,
+     "end": 33.06
+    },
+    {
+     "word": "na",
+     "start": 33.06,
+     "end": 33.14
+    },
+    {
+     "word": "moral",
+     "start": 33.14,
+     "end": 33.4
+    },
+    {
+     "word": "sem",
+     "start": 33.4,
+     "end": 33.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.66,
+   "end": 34.81,
+   "text": "a caveirola me ver",
+   "words": [
+    {
+     "word": "a",
+     "start": 33.66,
+     "end": 33.78
+    },
+    {
+     "word": "caveirola",
+     "start": 33.78,
+     "end": 34.22
+    },
+    {
+     "word": "me",
+     "start": 34.22,
+     "end": 34.36
+    },
+    {
+     "word": "ver",
+     "start": 34.36,
+     "end": 34.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.81,
+   "end": 39.35,
+   "text": "Caveirola me ver",
+   "words": [
+    {
+     "word": "Caveirola",
+     "start": 38.81,
+     "end": 39.13
+    },
+    {
+     "word": "me",
+     "start": 39.13,
+     "end": 39.25
+    },
+    {
+     "word": "ver",
+     "start": 39.25,
+     "end": 39.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.39,
+   "end": 40.22,
+   "text": "da merda",
+   "words": [
+    {
+     "word": "da",
+     "start": 39.39,
+     "end": 39.53
+    },
+    {
+     "word": "merda",
+     "start": 39.53,
+     "end": 40.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.86,
+   "end": 41.42,
+   "text": "vamos então não",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 40.86,
+     "end": 41.18
+    },
+    {
+     "word": "então",
+     "start": 41.18,
+     "end": 41.34
+    },
+    {
+     "word": "não",
+     "start": 41.34,
+     "end": 41.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.46,
+   "end": 42.35,
+   "text": "matar ninguém",
+   "words": [
+    {
+     "word": "matar",
+     "start": 41.46,
+     "end": 41.7
+    },
+    {
+     "word": "ninguém",
+     "start": 41.7,
+     "end": 42.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.62,
+   "end": 44.53,
+   "text": "passar na tranquilidade O",
+   "words": [
+    {
+     "word": "passar",
+     "start": 42.62,
+     "end": 42.86
+    },
+    {
+     "word": "na",
+     "start": 42.86,
+     "end": 43.0
+    },
+    {
+     "word": "tranquilidade",
+     "start": 43.0,
+     "end": 43.88
+    },
+    {
+     "word": "O",
+     "start": 43.88,
+     "end": 44.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.58,
+   "end": 46.89,
+   "text": "eu peguei? Flecha de musgo",
+   "words": [
+    {
+     "word": "eu",
+     "start": 45.58,
+     "end": 45.64
+    },
+    {
+     "word": "peguei?",
+     "start": 45.64,
+     "end": 45.86
+    },
+    {
+     "word": "Flecha",
+     "start": 45.94,
+     "end": 46.2
+    },
+    {
+     "word": "de",
+     "start": 46.2,
+     "end": 46.36
+    },
+    {
+     "word": "musgo",
+     "start": 46.36,
+     "end": 46.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.97,
+   "end": 50.18,
+   "text": "voltou Tem",
+   "words": [
+    {
+     "word": "voltou",
+     "start": 48.97,
+     "end": 49.51
+    },
+    {
+     "word": "Tem",
+     "start": 49.51,
+     "end": 50.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.71,
+   "end": 51.17,
+   "text": "que ficar na parte",
+   "words": [
+    {
+     "word": "que",
+     "start": 50.71,
+     "end": 50.79
+    },
+    {
+     "word": "ficar",
+     "start": 50.79,
+     "end": 50.85
+    },
+    {
+     "word": "na",
+     "start": 50.85,
+     "end": 50.95
+    },
+    {
+     "word": "parte",
+     "start": 50.95,
+     "end": 51.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.21,
+   "end": 51.89,
+   "text": "de cima, a parte",
+   "words": [
+    {
+     "word": "de",
+     "start": 51.21,
+     "end": 51.43
+    },
+    {
+     "word": "cima,",
+     "start": 51.43,
+     "end": 51.65
+    },
+    {
+     "word": "a",
+     "start": 51.71,
+     "end": 51.81
+    },
+    {
+     "word": "parte",
+     "start": 51.81,
+     "end": 51.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.93,
+   "end": 52.59,
+   "text": "de cima é legal",
+   "words": [
+    {
+     "word": "de",
+     "start": 51.93,
+     "end": 52.03
+    },
+    {
+     "word": "cima",
+     "start": 52.03,
+     "end": 52.15
+    },
+    {
+     "word": "é",
+     "start": 52.15,
+     "end": 52.25
+    },
+    {
+     "word": "legal",
+     "start": 52.25,
+     "end": 52.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.63,
+   "end": 53.23,
+   "text": "eu acho",
+   "words": [
+    {
+     "word": "eu",
+     "start": 52.63,
+     "end": 52.77
+    },
+    {
+     "word": "acho",
+     "start": 52.77,
+     "end": 53.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.1,
+   "end": 54.96,
+   "text": "tá perto do olho",
+   "words": [
+    {
+     "word": "tá",
+     "start": 54.1,
+     "end": 54.26
+    },
+    {
+     "word": "perto",
+     "start": 54.26,
+     "end": 54.52
+    },
+    {
+     "word": "do",
+     "start": 54.52,
+     "end": 54.72
+    },
+    {
+     "word": "olho",
+     "start": 54.72,
+     "end": 54.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.0,
+   "end": 55.67,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 55.0,
+     "end": 55.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.59,
+   "end": 58.24,
+   "text": "óbvio que eu vou precisar de",
+   "words": [
+    {
+     "word": "óbvio",
+     "start": 57.59,
+     "end": 57.83
+    },
+    {
+     "word": "que",
+     "start": 57.83,
+     "end": 57.91
+    },
+    {
+     "word": "eu",
+     "start": 57.91,
+     "end": 57.99
+    },
+    {
+     "word": "vou",
+     "start": 57.99,
+     "end": 58.04
+    },
+    {
+     "word": "precisar",
+     "start": 58.04,
+     "end": 58.19
+    },
+    {
+     "word": "de",
+     "start": 58.19,
+     "end": 58.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.25,
+   "end": 58.91,
+   "text": "uma chave, eu peguei",
+   "words": [
+    {
+     "word": "uma",
+     "start": 58.25,
+     "end": 58.41
+    },
+    {
+     "word": "chave,",
+     "start": 58.41,
+     "end": 58.65
+    },
+    {
+     "word": "eu",
+     "start": 58.67,
+     "end": 58.75
+    },
+    {
+     "word": "peguei",
+     "start": 58.75,
+     "end": 58.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.95,
+   "end": 59.59,
+   "text": "alguma chave nesse",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 58.95,
+     "end": 59.09
+    },
+    {
+     "word": "chave",
+     "start": 59.09,
+     "end": 59.47
+    },
+    {
+     "word": "nesse",
+     "start": 59.47,
+     "end": 59.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.63,
+   "end": 60.23,
+   "text": "jogo",
+   "words": [
+    {
+     "word": "jogo",
+     "start": 59.63,
+     "end": 60.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.98,
+   "end": 65.86,
+   "text": "dá isso aqui pra ninguém abrir",
+   "words": [
+    {
+     "word": "dá",
+     "start": 64.98,
+     "end": 65.12
+    },
+    {
+     "word": "isso",
+     "start": 65.12,
+     "end": 65.24
+    },
+    {
+     "word": "aqui",
+     "start": 65.24,
+     "end": 65.4
+    },
+    {
+     "word": "pra",
+     "start": 65.4,
+     "end": 65.52
+    },
+    {
+     "word": "ninguém",
+     "start": 65.52,
+     "end": 65.7
+    },
+    {
+     "word": "abrir",
+     "start": 65.7,
+     "end": 65.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.9,
+   "end": 66.83,
+   "text": "essa porta Obrigado",
+   "words": [
+    {
+     "word": "essa",
+     "start": 65.9,
+     "end": 66.08
+    },
+    {
+     "word": "porta",
+     "start": 66.08,
+     "end": 66.42
+    },
+    {
+     "word": "Obrigado",
+     "start": 66.42,
+     "end": 66.83
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
