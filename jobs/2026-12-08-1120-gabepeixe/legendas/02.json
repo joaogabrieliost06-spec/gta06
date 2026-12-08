@@ -1,0 +1,688 @@
+{
+ "segments": [
+  {
+   "start": 0.22,
+   "end": 1.28,
+   "text": "Maneirinha, mas sabe",
+   "words": [
+    {
+     "word": "Maneirinha,",
+     "start": 0.22,
+     "end": 0.68
+    },
+    {
+     "word": "mas",
+     "start": 1.02,
+     "end": 1.16
+    },
+    {
+     "word": "sabe",
+     "start": 1.16,
+     "end": 1.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.32,
+   "end": 2.82,
+   "text": "que a gente caiu no conto",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.32,
+     "end": 1.42
+    },
+    {
+     "word": "a",
+     "start": 1.42,
+     "end": 1.54
+    },
+    {
+     "word": "gente",
+     "start": 1.54,
+     "end": 1.72
+    },
+    {
+     "word": "caiu",
+     "start": 1.72,
+     "end": 2.42
+    },
+    {
+     "word": "no",
+     "start": 2.42,
+     "end": 2.56
+    },
+    {
+     "word": "conto",
+     "start": 2.56,
+     "end": 2.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.86,
+   "end": 4.01,
+   "text": "daquela loja, viado",
+   "words": [
+    {
+     "word": "daquela",
+     "start": 2.86,
+     "end": 3.16
+    },
+    {
+     "word": "loja,",
+     "start": 3.16,
+     "end": 3.46
+    },
+    {
+     "word": "viado",
+     "start": 3.56,
+     "end": 4.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.12,
+   "end": 4.74,
+   "text": "aquela loja é muito",
+   "words": [
+    {
+     "word": "aquela",
+     "start": 4.12,
+     "end": 4.3
+    },
+    {
+     "word": "loja",
+     "start": 4.3,
+     "end": 4.52
+    },
+    {
+     "word": "é",
+     "start": 4.52,
+     "end": 4.64
+    },
+    {
+     "word": "muito",
+     "start": 4.64,
+     "end": 4.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.78,
+   "end": 5.41,
+   "text": "pica",
+   "words": [
+    {
+     "word": "pica",
+     "start": 4.78,
+     "end": 5.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.82,
+   "end": 6.72,
+   "text": "ele não quis entrar, a loja",
+   "words": [
+    {
+     "word": "ele",
+     "start": 5.82,
+     "end": 5.9
+    },
+    {
+     "word": "não",
+     "start": 5.9,
+     "end": 6.02
+    },
+    {
+     "word": "quis",
+     "start": 6.02,
+     "end": 6.12
+    },
+    {
+     "word": "entrar,",
+     "start": 6.12,
+     "end": 6.4
+    },
+    {
+     "word": "a",
+     "start": 6.52,
+     "end": 6.58
+    },
+    {
+     "word": "loja",
+     "start": 6.58,
+     "end": 6.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.76,
+   "end": 7.42,
+   "text": "é maneira É",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.76,
+     "end": 6.86
+    },
+    {
+     "word": "maneira",
+     "start": 6.86,
+     "end": 7.14
+    },
+    {
+     "word": "É",
+     "start": 7.14,
+     "end": 7.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.46,
+   "end": 8.14,
+   "text": "maneira, mas acho",
+   "words": [
+    {
+     "word": "maneira,",
+     "start": 7.46,
+     "end": 7.74
+    },
+    {
+     "word": "mas",
+     "start": 7.9,
+     "end": 8.02
+    },
+    {
+     "word": "acho",
+     "start": 8.02,
+     "end": 8.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.18,
+   "end": 8.88,
+   "text": "que só tem ela",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.18,
+     "end": 8.26
+    },
+    {
+     "word": "só",
+     "start": 8.26,
+     "end": 8.4
+    },
+    {
+     "word": "tem",
+     "start": 8.4,
+     "end": 8.6
+    },
+    {
+     "word": "ela",
+     "start": 8.6,
+     "end": 8.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.92,
+   "end": 10.01,
+   "text": "né, também, tipo",
+   "words": [
+    {
+     "word": "né,",
+     "start": 8.92,
+     "end": 8.94
+    },
+    {
+     "word": "também,",
+     "start": 9.04,
+     "end": 9.36
+    },
+    {
+     "word": "tipo",
+     "start": 9.54,
+     "end": 10.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.04,
+   "end": 25.68,
+   "text": "Pô, aqui tem paradas",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 25.04,
+     "end": 25.16
+    },
+    {
+     "word": "aqui",
+     "start": 25.2,
+     "end": 25.28
+    },
+    {
+     "word": "tem",
+     "start": 25.28,
+     "end": 25.36
+    },
+    {
+     "word": "paradas",
+     "start": 25.36,
+     "end": 25.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.72,
+   "end": 26.68,
+   "text": "exatamente para",
+   "words": [
+    {
+     "word": "exatamente",
+     "start": 25.72,
+     "end": 26.48
+    },
+    {
+     "word": "para",
+     "start": 26.48,
+     "end": 26.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.72,
+   "end": 27.71,
+   "text": "o estilo japonês",
+   "words": [
+    {
+     "word": "o",
+     "start": 26.72,
+     "end": 26.78
+    },
+    {
+     "word": "estilo",
+     "start": 26.78,
+     "end": 26.86
+    },
+    {
+     "word": "japonês",
+     "start": 26.86,
+     "end": 27.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.3,
+   "end": 30.04,
+   "text": "aquele já que",
+   "words": [
+    {
+     "word": "aquele",
+     "start": 29.3,
+     "end": 29.7
+    },
+    {
+     "word": "já",
+     "start": 29.7,
+     "end": 29.9
+    },
+    {
+     "word": "que",
+     "start": 29.9,
+     "end": 30.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.08,
+   "end": 31.4,
+   "text": "é pica mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 30.08,
+     "end": 30.96
+    },
+    {
+     "word": "pica",
+     "start": 30.96,
+     "end": 31.3
+    },
+    {
+     "word": "mano",
+     "start": 31.3,
+     "end": 31.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.44,
+   "end": 32.42,
+   "text": "por exemplo",
+   "words": [
+    {
+     "word": "por",
+     "start": 31.44,
+     "end": 32.26
+    },
+    {
+     "word": "exemplo",
+     "start": 32.26,
+     "end": 32.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.46,
+   "end": 33.38,
+   "text": "para gente até mais",
+   "words": [
+    {
+     "word": "para",
+     "start": 32.46,
+     "end": 32.72
+    },
+    {
+     "word": "gente",
+     "start": 32.72,
+     "end": 32.98
+    },
+    {
+     "word": "até",
+     "start": 32.98,
+     "end": 33.22
+    },
+    {
+     "word": "mais",
+     "start": 33.22,
+     "end": 33.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.42,
+   "end": 33.92,
+   "text": "para tudo que fica",
+   "words": [
+    {
+     "word": "para",
+     "start": 33.42,
+     "end": 33.58
+    },
+    {
+     "word": "tudo",
+     "start": 33.58,
+     "end": 33.68
+    },
+    {
+     "word": "que",
+     "start": 33.68,
+     "end": 33.8
+    },
+    {
+     "word": "fica",
+     "start": 33.8,
+     "end": 33.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.96,
+   "end": 34.8,
+   "text": "no rio tem",
+   "words": [
+    {
+     "word": "no",
+     "start": 33.96,
+     "end": 34.06
+    },
+    {
+     "word": "rio",
+     "start": 34.06,
+     "end": 34.36
+    },
+    {
+     "word": "tem",
+     "start": 34.36,
+     "end": 34.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.84,
+   "end": 35.34,
+   "text": "umas parada que",
+   "words": [
+    {
+     "word": "umas",
+     "start": 34.84,
+     "end": 34.96
+    },
+    {
+     "word": "parada",
+     "start": 34.96,
+     "end": 35.2
+    },
+    {
+     "word": "que",
+     "start": 35.2,
+     "end": 35.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.38,
+   "end": 36.62,
+   "text": "é demais velho",
+   "words": [
+    {
+     "word": "é",
+     "start": 35.38,
+     "end": 35.44
+    },
+    {
+     "word": "demais",
+     "start": 35.44,
+     "end": 35.84
+    },
+    {
+     "word": "velho",
+     "start": 35.84,
+     "end": 36.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.66,
+   "end": 37.94,
+   "text": "por exemplo até",
+   "words": [
+    {
+     "word": "por",
+     "start": 36.66,
+     "end": 37.02
+    },
+    {
+     "word": "exemplo",
+     "start": 37.02,
+     "end": 37.84
+    },
+    {
+     "word": "até",
+     "start": 37.84,
+     "end": 37.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.98,
+   "end": 38.81,
+   "text": "um Crocs, ontem eu",
+   "words": [
+    {
+     "word": "um",
+     "start": 37.98,
+     "end": 38.14
+    },
+    {
+     "word": "Crocs,",
+     "start": 38.14,
+     "end": 38.42
+    },
+    {
+     "word": "ontem",
+     "start": 38.42,
+     "end": 38.76
+    },
+    {
+     "word": "eu",
+     "start": 38.76,
+     "end": 38.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.84,
+   "end": 39.44,
+   "text": "fui ver",
+   "words": [
+    {
+     "word": "fui",
+     "start": 38.84,
+     "end": 38.96
+    },
+    {
+     "word": "ver",
+     "start": 38.96,
+     "end": 39.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.36,
+   "end": 41.94,
+   "text": "se eu boto aquilo",
+   "words": [
+    {
+     "word": "se",
+     "start": 41.36,
+     "end": 41.54
+    },
+    {
+     "word": "eu",
+     "start": 41.54,
+     "end": 41.6
+    },
+    {
+     "word": "boto",
+     "start": 41.6,
+     "end": 41.74
+    },
+    {
+     "word": "aquilo",
+     "start": 41.74,
+     "end": 41.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.98,
+   "end": 43.68,
+   "text": "no Brasil, eu vou",
+   "words": [
+    {
+     "word": "no",
+     "start": 41.98,
+     "end": 42.28
+    },
+    {
+     "word": "Brasil,",
+     "start": 42.9,
+     "end": 43.32
+    },
+    {
+     "word": "eu",
+     "start": 43.32,
+     "end": 43.54
+    },
+    {
+     "word": "vou",
+     "start": 43.54,
+     "end": 43.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.72,
+   "end": 44.22,
+   "text": "suar o pé todo",
+   "words": [
+    {
+     "word": "suar",
+     "start": 43.72,
+     "end": 43.96
+    },
+    {
+     "word": "o",
+     "start": 43.96,
+     "end": 44.01
+    },
+    {
+     "word": "pé",
+     "start": 44.01,
+     "end": 44.08
+    },
+    {
+     "word": "todo",
+     "start": 44.08,
+     "end": 44.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.26,
+   "end": 44.86,
+   "text": "dia",
+   "words": [
+    {
+     "word": "dia",
+     "start": 44.26,
+     "end": 44.86
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

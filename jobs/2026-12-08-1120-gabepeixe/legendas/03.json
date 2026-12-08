@@ -1,0 +1,909 @@
+{
+ "segments": [
+  {
+   "start": 1.32,
+   "end": 2.36,
+   "text": "Brabox, você fez",
+   "words": [
+    {
+     "word": "Brabox,",
+     "start": 1.32,
+     "end": 2.0
+    },
+    {
+     "word": "você",
+     "start": 2.08,
+     "end": 2.22
+    },
+    {
+     "word": "fez",
+     "start": 2.22,
+     "end": 2.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.4,
+   "end": 3.3,
+   "text": "a pergunta pra pior",
+   "words": [
+    {
+     "word": "a",
+     "start": 2.4,
+     "end": 2.5
+    },
+    {
+     "word": "pergunta",
+     "start": 2.5,
+     "end": 2.94
+    },
+    {
+     "word": "pra",
+     "start": 2.94,
+     "end": 3.12
+    },
+    {
+     "word": "pior",
+     "start": 3.12,
+     "end": 3.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.34,
+   "end": 4.0,
+   "text": "pessoa possível",
+   "words": [
+    {
+     "word": "pessoa",
+     "start": 3.34,
+     "end": 3.62
+    },
+    {
+     "word": "possível",
+     "start": 3.62,
+     "end": 4.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.04,
+   "end": 4.64,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 4.04,
+     "end": 4.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.15,
+   "end": 5.71,
+   "text": "Brabox, se souber",
+   "words": [
+    {
+     "word": "Brabox,",
+     "start": 5.15,
+     "end": 5.45
+    },
+    {
+     "word": "se",
+     "start": 5.57,
+     "end": 5.62
+    },
+    {
+     "word": "souber",
+     "start": 5.62,
+     "end": 5.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.75,
+   "end": 6.47,
+   "text": "três nomes de Harry",
+   "words": [
+    {
+     "word": "três",
+     "start": 5.75,
+     "end": 5.97
+    },
+    {
+     "word": "nomes",
+     "start": 5.97,
+     "end": 6.27
+    },
+    {
+     "word": "de",
+     "start": 6.27,
+     "end": 6.35
+    },
+    {
+     "word": "Harry",
+     "start": 6.35,
+     "end": 6.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.51,
+   "end": 7.21,
+   "text": "Potter já é muito",
+   "words": [
+    {
+     "word": "Potter",
+     "start": 6.51,
+     "end": 6.73
+    },
+    {
+     "word": "já",
+     "start": 6.73,
+     "end": 6.91
+    },
+    {
+     "word": "é",
+     "start": 6.91,
+     "end": 7.01
+    },
+    {
+     "word": "muito",
+     "start": 7.01,
+     "end": 7.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.25,
+   "end": 7.75,
+   "text": "já começa por aí",
+   "words": [
+    {
+     "word": "já",
+     "start": 7.25,
+     "end": 7.33
+    },
+    {
+     "word": "começa",
+     "start": 7.33,
+     "end": 7.53
+    },
+    {
+     "word": "por",
+     "start": 7.53,
+     "end": 7.67
+    },
+    {
+     "word": "aí",
+     "start": 7.67,
+     "end": 7.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.79,
+   "end": 9.51,
+   "text": "Harry Potter, não, não vale",
+   "words": [
+    {
+     "word": "Harry",
+     "start": 7.79,
+     "end": 8.11
+    },
+    {
+     "word": "Potter,",
+     "start": 8.11,
+     "end": 8.45
+    },
+    {
+     "word": "não,",
+     "start": 8.71,
+     "end": 8.93
+    },
+    {
+     "word": "não",
+     "start": 8.97,
+     "end": 9.09
+    },
+    {
+     "word": "vale",
+     "start": 9.09,
+     "end": 9.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.55,
+   "end": 10.17,
+   "text": "não vale Harry",
+   "words": [
+    {
+     "word": "não",
+     "start": 9.55,
+     "end": 9.83
+    },
+    {
+     "word": "vale",
+     "start": 9.83,
+     "end": 10.05
+    },
+    {
+     "word": "Harry",
+     "start": 10.05,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.21,
+   "end": 10.81,
+   "text": "Potter",
+   "words": [
+    {
+     "word": "Potter",
+     "start": 10.21,
+     "end": 10.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.87,
+   "end": 11.79,
+   "text": "três nomes",
+   "words": [
+    {
+     "word": "três",
+     "start": 10.87,
+     "end": 11.39
+    },
+    {
+     "word": "nomes",
+     "start": 11.39,
+     "end": 11.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.83,
+   "end": 13.37,
+   "text": "três",
+   "words": [
+    {
+     "word": "três",
+     "start": 11.83,
+     "end": 13.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.41,
+   "end": 14.2,
+   "text": "nomes",
+   "words": [
+    {
+     "word": "nomes",
+     "start": 13.41,
+     "end": 14.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.97,
+   "end": 15.57,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 14.97,
+     "end": 15.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.71,
+   "end": 16.25,
+   "text": "sem ser o Harry",
+   "words": [
+    {
+     "word": "sem",
+     "start": 15.71,
+     "end": 15.85
+    },
+    {
+     "word": "ser",
+     "start": 15.85,
+     "end": 16.05
+    },
+    {
+     "word": "o",
+     "start": 16.05,
+     "end": 16.15
+    },
+    {
+     "word": "Harry",
+     "start": 16.15,
+     "end": 16.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.29,
+   "end": 16.89,
+   "text": "Potter",
+   "words": [
+    {
+     "word": "Potter",
+     "start": 16.29,
+     "end": 16.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.13,
+   "end": 18.32,
+   "text": "HP",
+   "words": [
+    {
+     "word": "HP",
+     "start": 17.13,
+     "end": 18.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.0,
+   "end": 19.8,
+   "text": "quem que é HP",
+   "words": [
+    {
+     "word": "quem",
+     "start": 19.0,
+     "end": 19.22
+    },
+    {
+     "word": "que",
+     "start": 19.22,
+     "end": 19.34
+    },
+    {
+     "word": "é",
+     "start": 19.34,
+     "end": 19.39
+    },
+    {
+     "word": "HP",
+     "start": 19.39,
+     "end": 19.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.84,
+   "end": 20.89,
+   "text": "você tá olhando pra cá",
+   "words": [
+    {
+     "word": "você",
+     "start": 19.84,
+     "end": 19.9
+    },
+    {
+     "word": "tá",
+     "start": 19.9,
+     "end": 19.98
+    },
+    {
+     "word": "olhando",
+     "start": 19.98,
+     "end": 20.24
+    },
+    {
+     "word": "pra",
+     "start": 20.24,
+     "end": 20.42
+    },
+    {
+     "word": "cá",
+     "start": 20.42,
+     "end": 20.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.62,
+   "end": 23.41,
+   "text": "Harry Potter",
+   "words": [
+    {
+     "word": "Harry",
+     "start": 22.62,
+     "end": 22.86
+    },
+    {
+     "word": "Potter",
+     "start": 22.86,
+     "end": 23.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.55,
+   "end": 25.45,
+   "text": "para de olhar, para",
+   "words": [
+    {
+     "word": "para",
+     "start": 24.55,
+     "end": 24.71
+    },
+    {
+     "word": "de",
+     "start": 24.71,
+     "end": 24.85
+    },
+    {
+     "word": "olhar,",
+     "start": 24.85,
+     "end": 25.01
+    },
+    {
+     "word": "para",
+     "start": 25.35,
+     "end": 25.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.49,
+   "end": 26.09,
+   "text": "de olhar",
+   "words": [
+    {
+     "word": "de",
+     "start": 25.49,
+     "end": 25.59
+    },
+    {
+     "word": "olhar",
+     "start": 25.59,
+     "end": 26.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.47,
+   "end": 27.28,
+   "text": "não é",
+   "words": [
+    {
+     "word": "não",
+     "start": 26.47,
+     "end": 26.63
+    },
+    {
+     "word": "é",
+     "start": 26.63,
+     "end": 27.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.9,
+   "end": 28.78,
+   "text": "três nomes",
+   "words": [
+    {
+     "word": "três",
+     "start": 27.9,
+     "end": 28.52
+    },
+    {
+     "word": "nomes",
+     "start": 28.52,
+     "end": 28.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.82,
+   "end": 29.92,
+   "text": "de Harry Potter, olha",
+   "words": [
+    {
+     "word": "de",
+     "start": 28.82,
+     "end": 29.1
+    },
+    {
+     "word": "Harry",
+     "start": 29.1,
+     "end": 29.25
+    },
+    {
+     "word": "Potter,",
+     "start": 29.25,
+     "end": 29.32
+    },
+    {
+     "word": "olha",
+     "start": 29.76,
+     "end": 29.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.96,
+   "end": 30.77,
+   "text": "pra câmera",
+   "words": [
+    {
+     "word": "pra",
+     "start": 29.96,
+     "end": 30.16
+    },
+    {
+     "word": "câmera",
+     "start": 30.16,
+     "end": 30.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.68,
+   "end": 32.28,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 31.68,
+     "end": 32.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.09,
+   "end": 34.92,
+   "text": "olha o chat!",
+   "words": [
+    {
+     "word": "olha",
+     "start": 34.09,
+     "end": 34.25
+    },
+    {
+     "word": "o",
+     "start": 34.25,
+     "end": 34.39
+    },
+    {
+     "word": "chat!",
+     "start": 34.39,
+     "end": 34.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.84,
+   "end": 40.36,
+   "text": "tu não sabe a menina o cara",
+   "words": [
+    {
+     "word": "tu",
+     "start": 38.84,
+     "end": 38.92
+    },
+    {
+     "word": "não",
+     "start": 38.92,
+     "end": 39.06
+    },
+    {
+     "word": "sabe",
+     "start": 39.06,
+     "end": 39.3
+    },
+    {
+     "word": "a",
+     "start": 39.3,
+     "end": 39.56
+    },
+    {
+     "word": "menina",
+     "start": 39.56,
+     "end": 39.96
+    },
+    {
+     "word": "o",
+     "start": 39.96,
+     "end": 40.16
+    },
+    {
+     "word": "cara",
+     "start": 40.16,
+     "end": 40.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.4,
+   "end": 41.04,
+   "text": "que é amigo dele",
+   "words": [
+    {
+     "word": "que",
+     "start": 40.4,
+     "end": 40.54
+    },
+    {
+     "word": "é",
+     "start": 40.54,
+     "end": 40.62
+    },
+    {
+     "word": "amigo",
+     "start": 40.62,
+     "end": 40.8
+    },
+    {
+     "word": "dele",
+     "start": 40.8,
+     "end": 41.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.08,
+   "end": 42.31,
+   "text": "o grandão você não",
+   "words": [
+    {
+     "word": "o",
+     "start": 41.08,
+     "end": 41.6
+    },
+    {
+     "word": "grandão",
+     "start": 41.68,
+     "end": 42.12
+    },
+    {
+     "word": "você",
+     "start": 42.12,
+     "end": 42.26
+    },
+    {
+     "word": "não",
+     "start": 42.26,
+     "end": 42.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.34,
+   "end": 43.0,
+   "text": "sabe ninguém cara",
+   "words": [
+    {
+     "word": "sabe",
+     "start": 42.34,
+     "end": 42.46
+    },
+    {
+     "word": "ninguém",
+     "start": 42.46,
+     "end": 42.78
+    },
+    {
+     "word": "cara",
+     "start": 42.78,
+     "end": 43.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.04,
+   "end": 44.14,
+   "text": "o vilão o super",
+   "words": [
+    {
+     "word": "o",
+     "start": 43.04,
+     "end": 43.28
+    },
+    {
+     "word": "vilão",
+     "start": 43.28,
+     "end": 43.72
+    },
+    {
+     "word": "o",
+     "start": 43.72,
+     "end": 43.98
+    },
+    {
+     "word": "super",
+     "start": 43.98,
+     "end": 44.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.18,
+   "end": 45.07,
+   "text": "vilão o",
+   "words": [
+    {
+     "word": "vilão",
+     "start": 44.18,
+     "end": 44.56
+    },
+    {
+     "word": "o",
+     "start": 44.56,
+     "end": 45.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.66,
+   "end": 49.91,
+   "text": "bicho feio moço",
+   "words": [
+    {
+     "word": "bicho",
+     "start": 47.66,
+     "end": 47.92
+    },
+    {
+     "word": "feio",
+     "start": 47.92,
+     "end": 48.3
+    },
+    {
+     "word": "moço",
+     "start": 48.3,
+     "end": 49.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.95,
+   "end": 50.47,
+   "text": "ele tá olhando",
+   "words": [
+    {
+     "word": "ele",
+     "start": 49.95,
+     "end": 50.15
+    },
+    {
+     "word": "tá",
+     "start": 50.15,
+     "end": 50.27
+    },
+    {
+     "word": "olhando",
+     "start": 50.27,
+     "end": 50.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.51,
+   "end": 51.43,
+   "text": "o nome desiste velho",
+   "words": [
+    {
+     "word": "o",
+     "start": 50.51,
+     "end": 50.61
+    },
+    {
+     "word": "nome",
+     "start": 50.61,
+     "end": 50.81
+    },
+    {
+     "word": "desiste",
+     "start": 50.81,
+     "end": 51.23
+    },
+    {
+     "word": "velho",
+     "start": 51.23,
+     "end": 51.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.47,
+   "end": 52.25,
+   "text": "nunca viu por isso",
+   "words": [
+    {
+     "word": "nunca",
+     "start": 51.47,
+     "end": 51.77
+    },
+    {
+     "word": "viu",
+     "start": 51.77,
+     "end": 51.97
+    },
+    {
+     "word": "por",
+     "start": 51.97,
+     "end": 52.19
+    },
+    {
+     "word": "isso",
+     "start": 52.19,
+     "end": 52.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.29,
+   "end": 52.89,
+   "text": "que eu falei",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.29,
+     "end": 52.37
+    },
+    {
+     "word": "eu",
+     "start": 52.37,
+     "end": 52.43
+    },
+    {
+     "word": "falei",
+     "start": 52.43,
+     "end": 52.89
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

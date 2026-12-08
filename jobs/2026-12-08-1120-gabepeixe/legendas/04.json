@@ -1,0 +1,734 @@
+{
+ "segments": [
+  {
+   "start": 0.91,
+   "end": 2.04,
+   "text": "Me fala",
+   "words": [
+    {
+     "word": "Me",
+     "start": 0.91,
+     "end": 1.35
+    },
+    {
+     "word": "fala",
+     "start": 1.35,
+     "end": 2.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.47,
+   "end": 3.99,
+   "text": "qual que é o nome do filme?",
+   "words": [
+    {
+     "word": "qual",
+     "start": 2.47,
+     "end": 2.63
+    },
+    {
+     "word": "que",
+     "start": 2.63,
+     "end": 2.77
+    },
+    {
+     "word": "é",
+     "start": 2.77,
+     "end": 2.83
+    },
+    {
+     "word": "o",
+     "start": 2.83,
+     "end": 2.89
+    },
+    {
+     "word": "nome",
+     "start": 2.89,
+     "end": 3.09
+    },
+    {
+     "word": "do",
+     "start": 3.09,
+     "end": 3.31
+    },
+    {
+     "word": "filme?",
+     "start": 3.31,
+     "end": 3.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.03,
+   "end": 5.04,
+   "text": "Chegou no último assim que eu",
+   "words": [
+    {
+     "word": "Chegou",
+     "start": 4.03,
+     "end": 4.29
+    },
+    {
+     "word": "no",
+     "start": 4.29,
+     "end": 4.39
+    },
+    {
+     "word": "último",
+     "start": 4.39,
+     "end": 4.63
+    },
+    {
+     "word": "assim",
+     "start": 4.63,
+     "end": 4.85
+    },
+    {
+     "word": "que",
+     "start": 4.85,
+     "end": 4.99
+    },
+    {
+     "word": "eu",
+     "start": 4.99,
+     "end": 5.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.07,
+   "end": 5.71,
+   "text": "falei, caralho",
+   "words": [
+    {
+     "word": "falei,",
+     "start": 5.07,
+     "end": 5.17
+    },
+    {
+     "word": "caralho",
+     "start": 5.29,
+     "end": 5.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.75,
+   "end": 7.41,
+   "text": "agora ela tá gostando, qual que",
+   "words": [
+    {
+     "word": "agora",
+     "start": 5.75,
+     "end": 5.91
+    },
+    {
+     "word": "ela",
+     "start": 5.91,
+     "end": 6.01
+    },
+    {
+     "word": "tá",
+     "start": 6.01,
+     "end": 6.09
+    },
+    {
+     "word": "gostando,",
+     "start": 6.09,
+     "end": 6.57
+    },
+    {
+     "word": "qual",
+     "start": 6.99,
+     "end": 7.25
+    },
+    {
+     "word": "que",
+     "start": 7.25,
+     "end": 7.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.45,
+   "end": 8.43,
+   "text": "é o nome dessa menina mesmo?",
+   "words": [
+    {
+     "word": "é",
+     "start": 7.45,
+     "end": 7.49
+    },
+    {
+     "word": "o",
+     "start": 7.49,
+     "end": 7.54
+    },
+    {
+     "word": "nome",
+     "start": 7.54,
+     "end": 7.63
+    },
+    {
+     "word": "dessa",
+     "start": 7.63,
+     "end": 7.83
+    },
+    {
+     "word": "menina",
+     "start": 7.83,
+     "end": 8.13
+    },
+    {
+     "word": "mesmo?",
+     "start": 8.13,
+     "end": 8.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.47,
+   "end": 9.23,
+   "text": "É a Hermione",
+   "words": [
+    {
+     "word": "É",
+     "start": 8.47,
+     "end": 8.59
+    },
+    {
+     "word": "a",
+     "start": 8.59,
+     "end": 8.71
+    },
+    {
+     "word": "Hermione",
+     "start": 8.71,
+     "end": 9.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.27,
+   "end": 10.59,
+   "text": "cara, qual",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 9.27,
+     "end": 9.35
+    },
+    {
+     "word": "qual",
+     "start": 9.66,
+     "end": 10.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.63,
+   "end": 11.99,
+   "text": "que é o nome do quinto filme",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.63,
+     "end": 10.77
+    },
+    {
+     "word": "é",
+     "start": 10.77,
+     "end": 10.85
+    },
+    {
+     "word": "o",
+     "start": 10.85,
+     "end": 10.9
+    },
+    {
+     "word": "nome",
+     "start": 10.9,
+     "end": 11.11
+    },
+    {
+     "word": "do",
+     "start": 11.11,
+     "end": 11.37
+    },
+    {
+     "word": "quinto",
+     "start": 11.37,
+     "end": 11.79
+    },
+    {
+     "word": "filme",
+     "start": 11.79,
+     "end": 11.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.03,
+   "end": 12.82,
+   "text": "do Harry Potter?",
+   "words": [
+    {
+     "word": "do",
+     "start": 12.03,
+     "end": 12.13
+    },
+    {
+     "word": "Harry",
+     "start": 12.13,
+     "end": 12.31
+    },
+    {
+     "word": "Potter?",
+     "start": 12.31,
+     "end": 12.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.96,
+   "end": 14.96,
+   "text": "Pedra Filosofal",
+   "words": [
+    {
+     "word": "Pedra",
+     "start": 13.96,
+     "end": 14.26
+    },
+    {
+     "word": "Filosofal",
+     "start": 14.26,
+     "end": 14.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.0,
+   "end": 16.54,
+   "text": "Câmara Secreta, aí",
+   "words": [
+    {
+     "word": "Câmara",
+     "start": 15.0,
+     "end": 15.24
+    },
+    {
+     "word": "Secreta,",
+     "start": 15.24,
+     "end": 16.04
+    },
+    {
+     "word": "aí",
+     "start": 16.48,
+     "end": 16.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.58,
+   "end": 17.64,
+   "text": "vamos de Cálice",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 16.58,
+     "end": 16.9
+    },
+    {
+     "word": "de",
+     "start": 16.9,
+     "end": 17.22
+    },
+    {
+     "word": "Cálice",
+     "start": 17.22,
+     "end": 17.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.68,
+   "end": 19.04,
+   "text": "de Fogo, Prisioneiro",
+   "words": [
+    {
+     "word": "de",
+     "start": 17.68,
+     "end": 17.84
+    },
+    {
+     "word": "Fogo,",
+     "start": 17.84,
+     "end": 18.3
+    },
+    {
+     "word": "Prisioneiro",
+     "start": 18.5,
+     "end": 19.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.08,
+   "end": 19.93,
+   "text": "de Azkaban",
+   "words": [
+    {
+     "word": "de",
+     "start": 19.08,
+     "end": 19.18
+    },
+    {
+     "word": "Azkaban",
+     "start": 19.18,
+     "end": 19.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.04,
+   "end": 22.65,
+   "text": "Relíquias da Morte",
+   "words": [
+    {
+     "word": "Relíquias",
+     "start": 20.04,
+     "end": 21.88
+    },
+    {
+     "word": "da",
+     "start": 21.88,
+     "end": 22.06
+    },
+    {
+     "word": "Morte",
+     "start": 22.06,
+     "end": 22.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.57,
+   "end": 24.24,
+   "text": "Sério mesmo?",
+   "words": [
+    {
+     "word": "Sério",
+     "start": 23.57,
+     "end": 23.79
+    },
+    {
+     "word": "mesmo?",
+     "start": 23.79,
+     "end": 24.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.95,
+   "end": 26.01,
+   "text": "Pedra Filosofal",
+   "words": [
+    {
+     "word": "Pedra",
+     "start": 24.95,
+     "end": 25.43
+    },
+    {
+     "word": "Filosofal",
+     "start": 25.43,
+     "end": 26.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.05,
+   "end": 26.89,
+   "text": "Câmara Secreta",
+   "words": [
+    {
+     "word": "Câmara",
+     "start": 26.05,
+     "end": 26.37
+    },
+    {
+     "word": "Secreta",
+     "start": 26.37,
+     "end": 26.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.93,
+   "end": 28.05,
+   "text": "Prisioneiro de Azkaban, Cálice",
+   "words": [
+    {
+     "word": "Prisioneiro",
+     "start": 26.93,
+     "end": 27.25
+    },
+    {
+     "word": "de",
+     "start": 27.25,
+     "end": 27.31
+    },
+    {
+     "word": "Azkaban,",
+     "start": 27.31,
+     "end": 27.69
+    },
+    {
+     "word": "Cálice",
+     "start": 27.87,
+     "end": 28.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.09,
+   "end": 29.31,
+   "text": "de Fogo, Ordem",
+   "words": [
+    {
+     "word": "de",
+     "start": 28.09,
+     "end": 28.21
+    },
+    {
+     "word": "Fogo,",
+     "start": 28.21,
+     "end": 28.53
+    },
+    {
+     "word": "Ordem",
+     "start": 28.85,
+     "end": 29.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.35,
+   "end": 30.95,
+   "text": "da Fênix, aí vem",
+   "words": [
+    {
+     "word": "da",
+     "start": 29.35,
+     "end": 29.53
+    },
+    {
+     "word": "Fênix,",
+     "start": 29.53,
+     "end": 30.21
+    },
+    {
+     "word": "aí",
+     "start": 30.47,
+     "end": 30.83
+    },
+    {
+     "word": "vem",
+     "start": 30.83,
+     "end": 30.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.99,
+   "end": 32.05,
+   "text": "o Príncipe",
+   "words": [
+    {
+     "word": "o",
+     "start": 30.99,
+     "end": 31.23
+    },
+    {
+     "word": "Príncipe",
+     "start": 31.23,
+     "end": 32.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.09,
+   "end": 32.57,
+   "text": "Pô, não sei",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 32.09,
+     "end": 32.45
+    },
+    {
+     "word": "não",
+     "start": 32.47,
+     "end": 32.52
+    },
+    {
+     "word": "sei",
+     "start": 32.52,
+     "end": 32.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.61,
+   "end": 33.81,
+   "text": "o quê, Príncipe",
+   "words": [
+    {
+     "word": "o",
+     "start": 32.61,
+     "end": 32.65
+    },
+    {
+     "word": "quê,",
+     "start": 32.65,
+     "end": 32.71
+    },
+    {
+     "word": "Príncipe",
+     "start": 32.89,
+     "end": 33.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.85,
+   "end": 34.61,
+   "text": "Relíquias da Morte 1",
+   "words": [
+    {
+     "word": "Relíquias",
+     "start": 33.85,
+     "end": 34.09
+    },
+    {
+     "word": "da",
+     "start": 34.09,
+     "end": 34.21
+    },
+    {
+     "word": "Morte",
+     "start": 34.21,
+     "end": 34.45
+    },
+    {
+     "word": "1",
+     "start": 34.45,
+     "end": 34.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.65,
+   "end": 35.72,
+   "text": "e 2",
+   "words": [
+    {
+     "word": "e",
+     "start": 34.65,
+     "end": 34.97
+    },
+    {
+     "word": "2",
+     "start": 34.97,
+     "end": 35.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.76,
+   "end": 38.64,
+   "text": "Enigma do Príncipe",
+   "words": [
+    {
+     "word": "Enigma",
+     "start": 37.76,
+     "end": 38.2
+    },
+    {
+     "word": "do",
+     "start": 38.2,
+     "end": 38.34
+    },
+    {
+     "word": "Príncipe",
+     "start": 38.34,
+     "end": 38.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.68,
+   "end": 39.48,
+   "text": "Enigma do Príncipe",
+   "words": [
+    {
+     "word": "Enigma",
+     "start": 38.68,
+     "end": 39.02
+    },
+    {
+     "word": "do",
+     "start": 39.02,
+     "end": 39.18
+    },
+    {
+     "word": "Príncipe",
+     "start": 39.18,
+     "end": 39.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.52,
+   "end": 40.12,
+   "text": "é",
+   "words": [
+    {
+     "word": "é",
+     "start": 39.52,
+     "end": 40.12
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
