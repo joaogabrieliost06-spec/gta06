@@ -1,0 +1,1214 @@
+{
+ "segments": [
+  {
+   "start": 0.17,
+   "end": 1.07,
+   "text": "Já lembrando, tá?",
+   "words": [
+    {
+     "word": "Já",
+     "start": 0.17,
+     "end": 0.51
+    },
+    {
+     "word": "lembrando,",
+     "start": 0.51,
+     "end": 0.93
+    },
+    {
+     "word": "tá?",
+     "start": 0.97,
+     "end": 1.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.11,
+   "end": 1.75,
+   "text": "A brincadeira é",
+   "words": [
+    {
+     "word": "A",
+     "start": 1.11,
+     "end": 1.23
+    },
+    {
+     "word": "brincadeira",
+     "start": 1.23,
+     "end": 1.69
+    },
+    {
+     "word": "é",
+     "start": 1.69,
+     "end": 1.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.79,
+   "end": 2.99,
+   "text": "por eliminação Ok",
+   "words": [
+    {
+     "word": "por",
+     "start": 1.79,
+     "end": 1.91
+    },
+    {
+     "word": "eliminação",
+     "start": 1.91,
+     "end": 2.53
+    },
+    {
+     "word": "Ok",
+     "start": 2.53,
+     "end": 2.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.03,
+   "end": 3.92,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 3.03,
+     "end": 3.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.01,
+   "end": 5.35,
+   "text": "gente acabou de abrir um espaço",
+   "words": [
+    {
+     "word": "gente",
+     "start": 4.01,
+     "end": 4.11
+    },
+    {
+     "word": "acabou",
+     "start": 4.11,
+     "end": 4.41
+    },
+    {
+     "word": "de",
+     "start": 4.41,
+     "end": 4.59
+    },
+    {
+     "word": "abrir",
+     "start": 4.59,
+     "end": 4.81
+    },
+    {
+     "word": "um",
+     "start": 4.81,
+     "end": 4.97
+    },
+    {
+     "word": "espaço",
+     "start": 4.97,
+     "end": 5.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.39,
+   "end": 7.41,
+   "text": "e a gente vai",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.39,
+     "end": 5.95
+    },
+    {
+     "word": "a",
+     "start": 6.23,
+     "end": 6.37
+    },
+    {
+     "word": "gente",
+     "start": 6.37,
+     "end": 6.63
+    },
+    {
+     "word": "vai",
+     "start": 6.63,
+     "end": 7.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.45,
+   "end": 8.25,
+   "text": "fazer um show",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 7.45,
+     "end": 7.81
+    },
+    {
+     "word": "um",
+     "start": 7.81,
+     "end": 7.97
+    },
+    {
+     "word": "show",
+     "start": 7.97,
+     "end": 8.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.29,
+   "end": 9.36,
+   "text": "de sertanejo",
+   "words": [
+    {
+     "word": "de",
+     "start": 8.29,
+     "end": 8.47
+    },
+    {
+     "word": "sertanejo",
+     "start": 8.47,
+     "end": 9.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.15,
+   "end": 11.33,
+   "text": "Cada um tem",
+   "words": [
+    {
+     "word": "Cada",
+     "start": 10.15,
+     "end": 10.71
+    },
+    {
+     "word": "um",
+     "start": 10.71,
+     "end": 10.95
+    },
+    {
+     "word": "tem",
+     "start": 10.95,
+     "end": 11.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.37,
+   "end": 12.17,
+   "text": "que falar quem",
+   "words": [
+    {
+     "word": "que",
+     "start": 11.37,
+     "end": 11.49
+    },
+    {
+     "word": "falar",
+     "start": 11.49,
+     "end": 11.75
+    },
+    {
+     "word": "quem",
+     "start": 11.75,
+     "end": 12.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.21,
+   "end": 13.67,
+   "text": "cantaria no teu show",
+   "words": [
+    {
+     "word": "cantaria",
+     "start": 12.21,
+     "end": 12.87
+    },
+    {
+     "word": "no",
+     "start": 12.87,
+     "end": 13.27
+    },
+    {
+     "word": "teu",
+     "start": 13.27,
+     "end": 13.45
+    },
+    {
+     "word": "show",
+     "start": 13.45,
+     "end": 13.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.71,
+   "end": 14.55,
+   "text": "de sertanejo do teu",
+   "words": [
+    {
+     "word": "de",
+     "start": 13.71,
+     "end": 13.85
+    },
+    {
+     "word": "sertanejo",
+     "start": 13.85,
+     "end": 14.33
+    },
+    {
+     "word": "do",
+     "start": 14.33,
+     "end": 14.47
+    },
+    {
+     "word": "teu",
+     "start": 14.47,
+     "end": 14.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.59,
+   "end": 15.59,
+   "text": "espaço O pior",
+   "words": [
+    {
+     "word": "espaço",
+     "start": 14.59,
+     "end": 14.97
+    },
+    {
+     "word": "O",
+     "start": 14.97,
+     "end": 15.29
+    },
+    {
+     "word": "pior",
+     "start": 15.29,
+     "end": 15.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.63,
+   "end": 16.76,
+   "text": "é que o chat votar",
+   "words": [
+    {
+     "word": "é",
+     "start": 15.63,
+     "end": 15.81
+    },
+    {
+     "word": "que",
+     "start": 15.81,
+     "end": 15.86
+    },
+    {
+     "word": "o",
+     "start": 15.86,
+     "end": 15.95
+    },
+    {
+     "word": "chat",
+     "start": 15.95,
+     "end": 16.11
+    },
+    {
+     "word": "votar",
+     "start": 16.11,
+     "end": 16.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.04,
+   "end": 17.84,
+   "text": "tá fora da rodada",
+   "words": [
+    {
+     "word": "tá",
+     "start": 17.04,
+     "end": 17.14
+    },
+    {
+     "word": "fora",
+     "start": 17.14,
+     "end": 17.44
+    },
+    {
+     "word": "da",
+     "start": 17.44,
+     "end": 17.58
+    },
+    {
+     "word": "rodada",
+     "start": 17.58,
+     "end": 17.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.88,
+   "end": 18.86,
+   "text": "e nós vamos pro próximo Pô",
+   "words": [
+    {
+     "word": "e",
+     "start": 17.88,
+     "end": 17.98
+    },
+    {
+     "word": "nós",
+     "start": 17.98,
+     "end": 18.06
+    },
+    {
+     "word": "vamos",
+     "start": 18.06,
+     "end": 18.22
+    },
+    {
+     "word": "pro",
+     "start": 18.22,
+     "end": 18.34
+    },
+    {
+     "word": "próximo",
+     "start": 18.34,
+     "end": 18.52
+    },
+    {
+     "word": "Pô",
+     "start": 18.52,
+     "end": 18.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.9,
+   "end": 19.98,
+   "text": "mas sertanejo?",
+   "words": [
+    {
+     "word": "mas",
+     "start": 18.9,
+     "end": 18.94
+    },
+    {
+     "word": "sertanejo?",
+     "start": 18.94,
+     "end": 19.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.02,
+   "end": 20.76,
+   "text": "É a primeira rodada",
+   "words": [
+    {
+     "word": "É",
+     "start": 20.02,
+     "end": 20.12
+    },
+    {
+     "word": "a",
+     "start": 20.12,
+     "end": 20.17
+    },
+    {
+     "word": "primeira",
+     "start": 20.17,
+     "end": 20.38
+    },
+    {
+     "word": "rodada",
+     "start": 20.38,
+     "end": 20.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.8,
+   "end": 21.68,
+   "text": "Primeira rodada, primeira",
+   "words": [
+    {
+     "word": "Primeira",
+     "start": 20.8,
+     "end": 21.18
+    },
+    {
+     "word": "rodada,",
+     "start": 21.18,
+     "end": 21.54
+    },
+    {
+     "word": "primeira",
+     "start": 21.54,
+     "end": 21.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.72,
+   "end": 23.04,
+   "text": "rodada Tá bom Quem",
+   "words": [
+    {
+     "word": "rodada",
+     "start": 21.72,
+     "end": 22.1
+    },
+    {
+     "word": "Tá",
+     "start": 22.1,
+     "end": 22.5
+    },
+    {
+     "word": "bom",
+     "start": 22.5,
+     "end": 22.76
+    },
+    {
+     "word": "Quem",
+     "start": 22.76,
+     "end": 23.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.08,
+   "end": 23.64,
+   "text": "quer começar?",
+   "words": [
+    {
+     "word": "quer",
+     "start": 23.08,
+     "end": 23.24
+    },
+    {
+     "word": "começar?",
+     "start": 23.24,
+     "end": 23.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.68,
+   "end": 24.28,
+   "text": "Eu posso?",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 23.68,
+     "end": 23.72
+    },
+    {
+     "word": "posso?",
+     "start": 23.72,
+     "end": 24.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.38,
+   "end": 25.55,
+   "text": "Começa Eu",
+   "words": [
+    {
+     "word": "Começa",
+     "start": 24.38,
+     "end": 24.84
+    },
+    {
+     "word": "Eu",
+     "start": 24.84,
+     "end": 25.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.8,
+   "end": 27.43,
+   "text": "coloquei Gusttavo",
+   "words": [
+    {
+     "word": "coloquei",
+     "start": 25.8,
+     "end": 26.68
+    },
+    {
+     "word": "Gusttavo",
+     "start": 26.93,
+     "end": 27.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.47,
+   "end": 28.81,
+   "text": "Lima Eu coloco",
+   "words": [
+    {
+     "word": "Lima",
+     "start": 27.47,
+     "end": 27.71
+    },
+    {
+     "word": "Eu",
+     "start": 27.71,
+     "end": 28.29
+    },
+    {
+     "word": "coloco",
+     "start": 28.29,
+     "end": 28.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.85,
+   "end": 30.2,
+   "text": "Henrique e Juliano",
+   "words": [
+    {
+     "word": "Henrique",
+     "start": 28.85,
+     "end": 29.41
+    },
+    {
+     "word": "e",
+     "start": 29.41,
+     "end": 29.55
+    },
+    {
+     "word": "Juliano",
+     "start": 29.55,
+     "end": 30.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.32,
+   "end": 31.68,
+   "text": "Eu coloco Matheus",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 30.32,
+     "end": 30.82
+    },
+    {
+     "word": "coloco",
+     "start": 30.82,
+     "end": 31.26
+    },
+    {
+     "word": "Matheus",
+     "start": 31.26,
+     "end": 31.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.72,
+   "end": 32.37,
+   "text": "Kauan",
+   "words": [
+    {
+     "word": "Kauan",
+     "start": 31.72,
+     "end": 32.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.1,
+   "end": 34.38,
+   "text": "Eu coloco o João",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 33.1,
+     "end": 33.6
+    },
+    {
+     "word": "coloco",
+     "start": 33.6,
+     "end": 34.1
+    },
+    {
+     "word": "o",
+     "start": 34.1,
+     "end": 34.3
+    },
+    {
+     "word": "João",
+     "start": 34.3,
+     "end": 34.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.42,
+   "end": 35.05,
+   "text": "Gomes",
+   "words": [
+    {
+     "word": "Gomes",
+     "start": 34.42,
+     "end": 35.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.32,
+   "end": 36.92,
+   "text": "é bom",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.32,
+     "end": 36.5
+    },
+    {
+     "word": "bom",
+     "start": 36.5,
+     "end": 36.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.46,
+   "end": 38.02,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 37.46,
+     "end": 38.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.06,
+   "end": 38.81,
+   "text": "João Gomes",
+   "words": [
+    {
+     "word": "João",
+     "start": 38.06,
+     "end": 38.4
+    },
+    {
+     "word": "Gomes",
+     "start": 38.4,
+     "end": 38.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.48,
+   "end": 40.09,
+   "text": "Porra",
+   "words": [
+    {
+     "word": "Porra",
+     "start": 39.48,
+     "end": 40.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.17,
+   "end": 42.12,
+   "text": "Tá de sacanagem, né?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 41.17,
+     "end": 41.47
+    },
+    {
+     "word": "de",
+     "start": 41.47,
+     "end": 41.59
+    },
+    {
+     "word": "sacanagem,",
+     "start": 41.59,
+     "end": 41.97
+    },
+    {
+     "word": "né?",
+     "start": 42.07,
+     "end": 42.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.11,
+   "end": 42.93,
+   "text": "O Gabi já perdeu",
+   "words": [
+    {
+     "word": "O",
+     "start": 42.11,
+     "end": 42.15
+    },
+    {
+     "word": "Gabi",
+     "start": 42.15,
+     "end": 42.27
+    },
+    {
+     "word": "já",
+     "start": 42.27,
+     "end": 42.35
+    },
+    {
+     "word": "perdeu",
+     "start": 42.35,
+     "end": 42.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.97,
+   "end": 43.57,
+   "text": "Será?",
+   "words": [
+    {
+     "word": "Será?",
+     "start": 42.97,
+     "end": 43.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.51,
+   "end": 46.19,
+   "text": "É, forró, João",
+   "words": [
+    {
+     "word": "É,",
+     "start": 45.51,
+     "end": 45.65
+    },
+    {
+     "word": "forró,",
+     "start": 45.69,
+     "end": 45.95
+    },
+    {
+     "word": "João",
+     "start": 46.13,
+     "end": 46.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.23,
+   "end": 46.91,
+   "text": "forró, mano",
+   "words": [
+    {
+     "word": "forró,",
+     "start": 46.23,
+     "end": 46.63
+    },
+    {
+     "word": "mano",
+     "start": 46.65,
+     "end": 46.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.95,
+   "end": 47.57,
+   "text": "Parabéns, Gabi",
+   "words": [
+    {
+     "word": "Parabéns,",
+     "start": 46.95,
+     "end": 47.31
+    },
+    {
+     "word": "Gabi",
+     "start": 47.35,
+     "end": 47.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.61,
+   "end": 48.64,
+   "text": "Perdeu, fora",
+   "words": [
+    {
+     "word": "Perdeu,",
+     "start": 47.61,
+     "end": 47.91
+    },
+    {
+     "word": "fora",
+     "start": 48.27,
+     "end": 48.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.73,
+   "end": 49.81,
+   "text": "Puta que pariu",
+   "words": [
+    {
+     "word": "Puta",
+     "start": 48.73,
+     "end": 49.09
+    },
+    {
+     "word": "que",
+     "start": 49.09,
+     "end": 49.25
+    },
+    {
+     "word": "pariu",
+     "start": 49.25,
+     "end": 49.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.85,
+   "end": 50.45,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 49.85,
+     "end": 50.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.75,
+   "end": 51.59,
+   "text": "Também vou lá saber",
+   "words": [
+    {
+     "word": "Também",
+     "start": 50.75,
+     "end": 51.11
+    },
+    {
+     "word": "vou",
+     "start": 51.11,
+     "end": 51.25
+    },
+    {
+     "word": "lá",
+     "start": 51.25,
+     "end": 51.35
+    },
+    {
+     "word": "saber",
+     "start": 51.35,
+     "end": 51.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.63,
+   "end": 52.23,
+   "text": "se ele canta",
+   "words": [
+    {
+     "word": "se",
+     "start": 51.63,
+     "end": 51.77
+    },
+    {
+     "word": "ele",
+     "start": 51.77,
+     "end": 51.87
+    },
+    {
+     "word": "canta",
+     "start": 51.87,
+     "end": 52.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.27,
+   "end": 52.83,
+   "text": "ou se ele não",
+   "words": [
+    {
+     "word": "ou",
+     "start": 52.27,
+     "end": 52.43
+    },
+    {
+     "word": "se",
+     "start": 52.43,
+     "end": 52.48
+    },
+    {
+     "word": "ele",
+     "start": 52.48,
+     "end": 52.57
+    },
+    {
+     "word": "não",
+     "start": 52.57,
+     "end": 52.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.87,
+   "end": 53.47,
+   "text": "canta",
+   "words": [
+    {
+     "word": "canta",
+     "start": 52.87,
+     "end": 53.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.67,
+   "end": 54.94,
+   "text": "Puta que pariu",
+   "words": [
+    {
+     "word": "Puta",
+     "start": 53.67,
+     "end": 54.03
+    },
+    {
+     "word": "que",
+     "start": 54.03,
+     "end": 54.17
+    },
+    {
+     "word": "pariu",
+     "start": 54.17,
+     "end": 54.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.81,
+   "end": 56.63,
+   "text": "Mano, apesar de",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 55.81,
+     "end": 56.17
+    },
+    {
+     "word": "apesar",
+     "start": 56.25,
+     "end": 56.51
+    },
+    {
+     "word": "de",
+     "start": 56.51,
+     "end": 56.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.67,
+   "end": 57.43,
+   "text": "que, assim, ia ser",
+   "words": [
+    {
+     "word": "que,",
+     "start": 56.67,
+     "end": 56.83
+    },
+    {
+     "word": "assim,",
+     "start": 56.87,
+     "end": 57.13
+    },
+    {
+     "word": "ia",
+     "start": 57.25,
+     "end": 57.33
+    },
+    {
+     "word": "ser",
+     "start": 57.33,
+     "end": 57.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.47,
+   "end": 58.03,
+   "text": "uma disputa",
+   "words": [
+    {
+     "word": "uma",
+     "start": 57.47,
+     "end": 57.63
+    },
+    {
+     "word": "disputa",
+     "start": 57.63,
+     "end": 58.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.07,
+   "end": 59.02,
+   "text": "do caralho, tá?",
+   "words": [
+    {
+     "word": "do",
+     "start": 58.07,
+     "end": 58.17
+    },
+    {
+     "word": "caralho,",
+     "start": 58.17,
+     "end": 58.63
+    },
+    {
+     "word": "tá?",
+     "start": 58.71,
+     "end": 59.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.39,
+   "end": 60.0,
+   "text": "Mas",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 59.39,
+     "end": 60.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.12,
+   "end": 61.8,
+   "text": "Mas... Então aí",
+   "words": [
+    {
+     "word": "Mas...",
+     "start": 61.12,
+     "end": 61.48
+    },
+    {
+     "word": "Então",
+     "start": 61.48,
+     "end": 61.62
+    },
+    {
+     "word": "aí",
+     "start": 61.62,
+     "end": 61.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.84,
+   "end": 62.71,
+   "text": "meu camarada",
+   "words": [
+    {
+     "word": "meu",
+     "start": 61.84,
+     "end": 61.9
+    },
+    {
+     "word": "camarada",
+     "start": 61.9,
+     "end": 62.71
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

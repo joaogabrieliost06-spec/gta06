@@ -1,0 +1,838 @@
+{
+ "segments": [
+  {
+   "start": 0.07,
+   "end": 0.59,
+   "text": "Quem quer começar?",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 0.07,
+     "end": 0.17
+    },
+    {
+     "word": "quer",
+     "start": 0.17,
+     "end": 0.27
+    },
+    {
+     "word": "começar?",
+     "start": 0.27,
+     "end": 0.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.63,
+   "end": 2.24,
+   "text": "Eu começo, churrascaria",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.63,
+     "end": 0.99
+    },
+    {
+     "word": "começo,",
+     "start": 0.99,
+     "end": 1.31
+    },
+    {
+     "word": "churrascaria",
+     "start": 1.43,
+     "end": 2.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.57,
+   "end": 4.61,
+   "text": "Churrascaria, beleza, mas ó",
+   "words": [
+    {
+     "word": "Churrascaria,",
+     "start": 3.57,
+     "end": 3.95
+    },
+    {
+     "word": "beleza,",
+     "start": 4.03,
+     "end": 4.21
+    },
+    {
+     "word": "mas",
+     "start": 4.37,
+     "end": 4.49
+    },
+    {
+     "word": "ó",
+     "start": 4.49,
+     "end": 4.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.65,
+   "end": 5.26,
+   "text": "É o que eu",
+   "words": [
+    {
+     "word": "É",
+     "start": 4.65,
+     "end": 5.09
+    },
+    {
+     "word": "o",
+     "start": 5.09,
+     "end": 5.15
+    },
+    {
+     "word": "que",
+     "start": 5.15,
+     "end": 5.21
+    },
+    {
+     "word": "eu",
+     "start": 5.21,
+     "end": 5.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.27,
+   "end": 5.99,
+   "text": "falei, a brincadeira",
+   "words": [
+    {
+     "word": "falei,",
+     "start": 5.27,
+     "end": 5.47
+    },
+    {
+     "word": "a",
+     "start": 5.53,
+     "end": 5.59
+    },
+    {
+     "word": "brincadeira",
+     "start": 5.59,
+     "end": 5.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.03,
+   "end": 6.86,
+   "text": "eu conto isso",
+   "words": [
+    {
+     "word": "eu",
+     "start": 6.03,
+     "end": 6.13
+    },
+    {
+     "word": "conto",
+     "start": 6.13,
+     "end": 6.31
+    },
+    {
+     "word": "isso",
+     "start": 6.31,
+     "end": 6.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.01,
+   "end": 8.29,
+   "text": "Um tanto de empresa",
+   "words": [
+    {
+     "word": "Um",
+     "start": 7.01,
+     "end": 7.39
+    },
+    {
+     "word": "tanto",
+     "start": 7.39,
+     "end": 7.67
+    },
+    {
+     "word": "de",
+     "start": 7.67,
+     "end": 7.87
+    },
+    {
+     "word": "empresa",
+     "start": 7.87,
+     "end": 8.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.33,
+   "end": 9.15,
+   "text": "um tanto de funcionário Tá",
+   "words": [
+    {
+     "word": "um",
+     "start": 8.33,
+     "end": 8.41
+    },
+    {
+     "word": "tanto",
+     "start": 8.41,
+     "end": 8.55
+    },
+    {
+     "word": "de",
+     "start": 8.55,
+     "end": 8.67
+    },
+    {
+     "word": "funcionário",
+     "start": 8.67,
+     "end": 9.07
+    },
+    {
+     "word": "Tá",
+     "start": 9.07,
+     "end": 9.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.19,
+   "end": 9.91,
+   "text": "saindo da empresa",
+   "words": [
+    {
+     "word": "saindo",
+     "start": 9.19,
+     "end": 9.39
+    },
+    {
+     "word": "da",
+     "start": 9.39,
+     "end": 9.51
+    },
+    {
+     "word": "empresa",
+     "start": 9.51,
+     "end": 9.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.95,
+   "end": 11.15,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 9.95,
+     "end": 10.49
+    },
+    {
+     "word": "ligado?",
+     "start": 10.6,
+     "end": 11.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.27,
+   "end": 11.89,
+   "text": "Você vai abrir",
+   "words": [
+    {
+     "word": "Você",
+     "start": 11.27,
+     "end": 11.59
+    },
+    {
+     "word": "vai",
+     "start": 11.59,
+     "end": 11.75
+    },
+    {
+     "word": "abrir",
+     "start": 11.75,
+     "end": 11.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.93,
+   "end": 12.53,
+   "text": "uma churrascaria",
+   "words": [
+    {
+     "word": "uma",
+     "start": 11.93,
+     "end": 11.97
+    },
+    {
+     "word": "churrascaria",
+     "start": 11.97,
+     "end": 12.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.57,
+   "end": 13.3,
+   "text": "né? Beleza",
+   "words": [
+    {
+     "word": "né?",
+     "start": 12.57,
+     "end": 12.65
+    },
+    {
+     "word": "Beleza",
+     "start": 12.77,
+     "end": 13.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.91,
+   "end": 15.91,
+   "text": "Brabox vai abrir",
+   "words": [
+    {
+     "word": "Brabox",
+     "start": 14.91,
+     "end": 15.29
+    },
+    {
+     "word": "vai",
+     "start": 15.29,
+     "end": 15.53
+    },
+    {
+     "word": "abrir",
+     "start": 15.53,
+     "end": 15.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.95,
+   "end": 17.5,
+   "text": "um self-service",
+   "words": [
+    {
+     "word": "um",
+     "start": 15.95,
+     "end": 16.55
+    },
+    {
+     "word": "self-service",
+     "start": 16.55,
+     "end": 17.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.79,
+   "end": 21.48,
+   "text": "Viado",
+   "words": [
+    {
+     "word": "Viado",
+     "start": 20.79,
+     "end": 21.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.18,
+   "end": 26.74,
+   "text": "Como é que",
+   "words": [
+    {
+     "word": "Como",
+     "start": 26.18,
+     "end": 26.56
+    },
+    {
+     "word": "é",
+     "start": 26.56,
+     "end": 26.66
+    },
+    {
+     "word": "que",
+     "start": 26.66,
+     "end": 26.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.78,
+   "end": 27.85,
+   "text": "o bagulho? Desculpa",
+   "words": [
+    {
+     "word": "o",
+     "start": 26.78,
+     "end": 26.86
+    },
+    {
+     "word": "bagulho?",
+     "start": 26.86,
+     "end": 27.08
+    },
+    {
+     "word": "Desculpa",
+     "start": 27.22,
+     "end": 27.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.4,
+   "end": 30.45,
+   "text": "Não é, mano",
+   "words": [
+    {
+     "word": "Não",
+     "start": 29.4,
+     "end": 29.78
+    },
+    {
+     "word": "é,",
+     "start": 29.78,
+     "end": 29.88
+    },
+    {
+     "word": "mano",
+     "start": 30.02,
+     "end": 30.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.15,
+   "end": 32.78,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 32.15,
+     "end": 32.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.74,
+   "end": 45.71,
+   "text": "abrir um serviço",
+   "words": [
+    {
+     "word": "abrir",
+     "start": 43.74,
+     "end": 44.24
+    },
+    {
+     "word": "um",
+     "start": 44.24,
+     "end": 44.6
+    },
+    {
+     "word": "serviço",
+     "start": 44.6,
+     "end": 45.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.12,
+   "end": 50.68,
+   "text": "Ele é",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 48.12,
+     "end": 50.46
+    },
+    {
+     "word": "é",
+     "start": 50.46,
+     "end": 50.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.72,
+   "end": 51.58,
+   "text": "muito burro, vai",
+   "words": [
+    {
+     "word": "muito",
+     "start": 50.72,
+     "end": 50.8
+    },
+    {
+     "word": "burro,",
+     "start": 50.92,
+     "end": 51.38
+    },
+    {
+     "word": "vai",
+     "start": 51.38,
+     "end": 51.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.62,
+   "end": 53.42,
+   "text": "tomar no cu, ele",
+   "words": [
+    {
+     "word": "tomar",
+     "start": 51.62,
+     "end": 51.96
+    },
+    {
+     "word": "no",
+     "start": 51.96,
+     "end": 52.38
+    },
+    {
+     "word": "cu,",
+     "start": 52.38,
+     "end": 53.2
+    },
+    {
+     "word": "ele",
+     "start": 53.2,
+     "end": 53.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.46,
+   "end": 55.27,
+   "text": "falou serviço",
+   "words": [
+    {
+     "word": "falou",
+     "start": 53.46,
+     "end": 53.78
+    },
+    {
+     "word": "serviço",
+     "start": 53.78,
+     "end": 55.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.6,
+   "end": 67.24,
+   "text": "Mano, a gente vai",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 66.6,
+     "end": 67.0
+    },
+    {
+     "word": "a",
+     "start": 67.0,
+     "end": 67.08
+    },
+    {
+     "word": "gente",
+     "start": 67.08,
+     "end": 67.14
+    },
+    {
+     "word": "vai",
+     "start": 67.14,
+     "end": 67.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.28,
+   "end": 68.14,
+   "text": "seguir a brincadeira, vai",
+   "words": [
+    {
+     "word": "seguir",
+     "start": 67.28,
+     "end": 67.5
+    },
+    {
+     "word": "a",
+     "start": 67.5,
+     "end": 67.64
+    },
+    {
+     "word": "brincadeira,",
+     "start": 67.64,
+     "end": 68.06
+    },
+    {
+     "word": "vai",
+     "start": 68.06,
+     "end": 68.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.18,
+   "end": 68.85,
+   "text": "ficar assim",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 68.18,
+     "end": 68.38
+    },
+    {
+     "word": "assim",
+     "start": 68.38,
+     "end": 68.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.6,
+   "end": 70.96,
+   "text": "Beleza, ele vai",
+   "words": [
+    {
+     "word": "Beleza,",
+     "start": 69.6,
+     "end": 70.0
+    },
+    {
+     "word": "ele",
+     "start": 70.0,
+     "end": 70.4
+    },
+    {
+     "word": "vai",
+     "start": 70.4,
+     "end": 70.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.0,
+   "end": 72.447,
+   "text": "abrir um self-service",
+   "words": [
+    {
+     "word": "abrir",
+     "start": 71.0,
+     "end": 71.3
+    },
+    {
+     "word": "um",
+     "start": 71.3,
+     "end": 71.42
+    },
+    {
+     "word": "self-service",
+     "start": 71.42,
+     "end": 72.447
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.487,
+   "end": 73.513,
+   "text": "Self-service",
+   "words": [
+    {
+     "word": "Self-service",
+     "start": 72.487,
+     "end": 73.513
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.553,
+   "end": 74.86,
+   "text": "Self-service",
+   "words": [
+    {
+     "word": "Self-service",
+     "start": 73.553,
+     "end": 74.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.9,
+   "end": 75.8,
+   "text": "Ele vai abrir um self-service",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 74.9,
+     "end": 75.02
+    },
+    {
+     "word": "vai",
+     "start": 75.02,
+     "end": 75.14
+    },
+    {
+     "word": "abrir",
+     "start": 75.14,
+     "end": 75.3
+    },
+    {
+     "word": "um",
+     "start": 75.3,
+     "end": 75.42
+    },
+    {
+     "word": "self-service",
+     "start": 75.42,
+     "end": 75.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.84,
+   "end": 76.57,
+   "text": "Mano, eu vejo que ele foi",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 75.84,
+     "end": 76.06
+    },
+    {
+     "word": "eu",
+     "start": 76.12,
+     "end": 76.22
+    },
+    {
+     "word": "vejo",
+     "start": 76.22,
+     "end": 76.36
+    },
+    {
+     "word": "que",
+     "start": 76.36,
+     "end": 76.42
+    },
+    {
+     "word": "ele",
+     "start": 76.42,
+     "end": 76.52
+    },
+    {
+     "word": "foi",
+     "start": 76.52,
+     "end": 76.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.6,
+   "end": 77.22,
+   "text": "mais difícil",
+   "words": [
+    {
+     "word": "mais",
+     "start": 76.6,
+     "end": 76.78
+    },
+    {
+     "word": "difícil",
+     "start": 76.78,
+     "end": 77.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.26,
+   "end": 77.72,
+   "text": "Filha da",
+   "words": [
+    {
+     "word": "Filha",
+     "start": 77.26,
+     "end": 77.56
+    },
+    {
+     "word": "da",
+     "start": 77.56,
+     "end": 77.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.76,
+   "end": 78.77,
+   "text": "puta",
+   "words": [
+    {
+     "word": "puta",
+     "start": 77.76,
+     "end": 78.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.0,
+   "end": 79.6,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 79.0,
+     "end": 79.6
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
