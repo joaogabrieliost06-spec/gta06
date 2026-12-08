@@ -1,0 +1,1064 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.64,
+   "text": "Tipo assim, já foi",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "assim,",
+     "start": 0.18,
+     "end": 0.32
+    },
+    {
+     "word": "já",
+     "start": 0.4,
+     "end": 0.5
+    },
+    {
+     "word": "foi",
+     "start": 0.5,
+     "end": 0.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.68,
+   "end": 1.72,
+   "text": "por uma linha",
+   "words": [
+    {
+     "word": "por",
+     "start": 0.68,
+     "end": 0.82
+    },
+    {
+     "word": "uma",
+     "start": 0.82,
+     "end": 1.42
+    },
+    {
+     "word": "linha",
+     "start": 1.42,
+     "end": 1.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.76,
+   "end": 3.11,
+   "text": "que vocês estão",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.76,
+     "end": 1.92
+    },
+    {
+     "word": "vocês",
+     "start": 1.92,
+     "end": 2.14
+    },
+    {
+     "word": "estão",
+     "start": 2.14,
+     "end": 3.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.17,
+   "end": 3.96,
+   "text": "É socar?",
+   "words": [
+    {
+     "word": "É",
+     "start": 3.17,
+     "end": 3.33
+    },
+    {
+     "word": "socar?",
+     "start": 3.33,
+     "end": 3.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.06,
+   "end": 5.14,
+   "text": "Não, não é socar",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 4.06,
+     "end": 4.36
+    },
+    {
+     "word": "não",
+     "start": 4.44,
+     "end": 4.54
+    },
+    {
+     "word": "é",
+     "start": 4.54,
+     "end": 4.66
+    },
+    {
+     "word": "socar",
+     "start": 4.66,
+     "end": 5.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.18,
+   "end": 6.61,
+   "text": "acho que o Brabox já falou do",
+   "words": [
+    {
+     "word": "acho",
+     "start": 5.18,
+     "end": 5.32
+    },
+    {
+     "word": "que",
+     "start": 5.32,
+     "end": 5.4
+    },
+    {
+     "word": "o",
+     "start": 5.4,
+     "end": 5.48
+    },
+    {
+     "word": "Brabox",
+     "start": 5.48,
+     "end": 5.66
+    },
+    {
+     "word": "já",
+     "start": 5.66,
+     "end": 5.8
+    },
+    {
+     "word": "falou",
+     "start": 5.8,
+     "end": 6.02
+    },
+    {
+     "word": "do",
+     "start": 6.02,
+     "end": 6.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.34,
+   "end": 11.95,
+   "text": "Bater",
+   "words": [
+    {
+     "word": "Bater",
+     "start": 11.34,
+     "end": 11.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.06,
+   "end": 14.21,
+   "text": "Também não é bater",
+   "words": [
+    {
+     "word": "Também",
+     "start": 13.06,
+     "end": 13.54
+    },
+    {
+     "word": "não",
+     "start": 13.54,
+     "end": 13.62
+    },
+    {
+     "word": "é",
+     "start": 13.62,
+     "end": 13.7
+    },
+    {
+     "word": "bater",
+     "start": 13.7,
+     "end": 14.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.15,
+   "end": 27.14,
+   "text": "Eu preciso de",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 26.15,
+     "end": 26.59
+    },
+    {
+     "word": "preciso",
+     "start": 26.59,
+     "end": 27.09
+    },
+    {
+     "word": "de",
+     "start": 27.09,
+     "end": 27.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.17,
+   "end": 27.81,
+   "text": "uma agulha",
+   "words": [
+    {
+     "word": "uma",
+     "start": 27.17,
+     "end": 27.37
+    },
+    {
+     "word": "agulha",
+     "start": 27.37,
+     "end": 27.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.85,
+   "end": 28.72,
+   "text": "pra tibitar?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 27.85,
+     "end": 27.99
+    },
+    {
+     "word": "tibitar?",
+     "start": 27.99,
+     "end": 28.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.72,
+   "end": 31.08,
+   "text": "Cara, você pode usar",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 29.72,
+     "end": 30.2
+    },
+    {
+     "word": "você",
+     "start": 30.28,
+     "end": 30.48
+    },
+    {
+     "word": "pode",
+     "start": 30.48,
+     "end": 30.92
+    },
+    {
+     "word": "usar",
+     "start": 30.92,
+     "end": 31.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.12,
+   "end": 32.18,
+   "text": "uma agulha pra tibitar",
+   "words": [
+    {
+     "word": "uma",
+     "start": 31.12,
+     "end": 31.28
+    },
+    {
+     "word": "agulha",
+     "start": 31.28,
+     "end": 31.52
+    },
+    {
+     "word": "pra",
+     "start": 31.52,
+     "end": 31.62
+    },
+    {
+     "word": "tibitar",
+     "start": 31.62,
+     "end": 32.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.22,
+   "end": 34.01,
+   "text": "Então é tatuagem",
+   "words": [
+    {
+     "word": "Então",
+     "start": 32.22,
+     "end": 32.72
+    },
+    {
+     "word": "é",
+     "start": 32.72,
+     "end": 33.16
+    },
+    {
+     "word": "tatuagem",
+     "start": 33.16,
+     "end": 34.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.1,
+   "end": 35.58,
+   "text": "Não, não é tatuagem",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 34.1,
+     "end": 34.56
+    },
+    {
+     "word": "não",
+     "start": 34.74,
+     "end": 35.08
+    },
+    {
+     "word": "é",
+     "start": 35.08,
+     "end": 35.26
+    },
+    {
+     "word": "tatuagem",
+     "start": 35.26,
+     "end": 35.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.62,
+   "end": 36.95,
+   "text": "tibitar Não",
+   "words": [
+    {
+     "word": "tibitar",
+     "start": 35.62,
+     "end": 36.02
+    },
+    {
+     "word": "Não",
+     "start": 36.02,
+     "end": 36.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.28,
+   "end": 39.31,
+   "text": "é vacina também",
+   "words": [
+    {
+     "word": "é",
+     "start": 38.28,
+     "end": 38.42
+    },
+    {
+     "word": "vacina",
+     "start": 38.42,
+     "end": 38.78
+    },
+    {
+     "word": "também",
+     "start": 38.78,
+     "end": 39.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.56,
+   "end": 40.51,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 39.56,
+     "end": 40.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.12,
+   "end": 41.66,
+   "text": "Falei que era",
+   "words": [
+    {
+     "word": "Falei",
+     "start": 41.12,
+     "end": 41.54
+    },
+    {
+     "word": "que",
+     "start": 41.54,
+     "end": 41.6
+    },
+    {
+     "word": "era",
+     "start": 41.6,
+     "end": 41.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.7,
+   "end": 42.89,
+   "text": "difícil, velho Não",
+   "words": [
+    {
+     "word": "difícil,",
+     "start": 41.7,
+     "end": 42.06
+    },
+    {
+     "word": "velho",
+     "start": 42.12,
+     "end": 42.44
+    },
+    {
+     "word": "Não",
+     "start": 42.44,
+     "end": 42.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.88,
+   "end": 46.32,
+   "text": "você pode usar",
+   "words": [
+    {
+     "word": "você",
+     "start": 44.88,
+     "end": 45.1
+    },
+    {
+     "word": "pode",
+     "start": 45.1,
+     "end": 45.44
+    },
+    {
+     "word": "usar",
+     "start": 45.44,
+     "end": 46.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.36,
+   "end": 47.73,
+   "text": "uma agulha Também",
+   "words": [
+    {
+     "word": "uma",
+     "start": 46.36,
+     "end": 46.52
+    },
+    {
+     "word": "agulha",
+     "start": 46.52,
+     "end": 46.88
+    },
+    {
+     "word": "Também",
+     "start": 46.88,
+     "end": 47.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.46,
+   "end": 49.06,
+   "text": "posso não usar",
+   "words": [
+    {
+     "word": "posso",
+     "start": 48.46,
+     "end": 48.72
+    },
+    {
+     "word": "não",
+     "start": 48.72,
+     "end": 48.86
+    },
+    {
+     "word": "usar",
+     "start": 48.86,
+     "end": 49.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.1,
+   "end": 50.23,
+   "text": "nenhum objeto Também",
+   "words": [
+    {
+     "word": "nenhum",
+     "start": 49.1,
+     "end": 49.3
+    },
+    {
+     "word": "objeto",
+     "start": 49.3,
+     "end": 49.72
+    },
+    {
+     "word": "Também",
+     "start": 49.72,
+     "end": 50.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.77,
+   "end": 51.47,
+   "text": "você pode não usar",
+   "words": [
+    {
+     "word": "você",
+     "start": 50.77,
+     "end": 50.93
+    },
+    {
+     "word": "pode",
+     "start": 50.93,
+     "end": 51.19
+    },
+    {
+     "word": "não",
+     "start": 51.19,
+     "end": 51.35
+    },
+    {
+     "word": "usar",
+     "start": 51.35,
+     "end": 51.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.51,
+   "end": 52.83,
+   "text": "nenhum objeto Só",
+   "words": [
+    {
+     "word": "nenhum",
+     "start": 51.51,
+     "end": 51.73
+    },
+    {
+     "word": "objeto",
+     "start": 51.73,
+     "end": 52.21
+    },
+    {
+     "word": "Só",
+     "start": 52.39,
+     "end": 52.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.87,
+   "end": 54.28,
+   "text": "que a relevância",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.87,
+     "end": 53.13
+    },
+    {
+     "word": "a",
+     "start": 53.13,
+     "end": 53.77
+    },
+    {
+     "word": "relevância",
+     "start": 53.86,
+     "end": 54.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.32,
+   "end": 54.88,
+   "text": "dá de maneiras",
+   "words": [
+    {
+     "word": "dá",
+     "start": 54.32,
+     "end": 54.48
+    },
+    {
+     "word": "de",
+     "start": 54.48,
+     "end": 54.58
+    },
+    {
+     "word": "maneiras",
+     "start": 54.58,
+     "end": 54.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.92,
+   "end": 55.57,
+   "text": "diferentes, tá",
+   "words": [
+    {
+     "word": "diferentes,",
+     "start": 54.92,
+     "end": 55.36
+    },
+    {
+     "word": "tá",
+     "start": 55.52,
+     "end": 55.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.6,
+   "end": 56.2,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 55.6,
+     "end": 56.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.35,
+   "end": 57.13,
+   "text": "É melhor usando",
+   "words": [
+    {
+     "word": "É",
+     "start": 56.35,
+     "end": 56.55
+    },
+    {
+     "word": "melhor",
+     "start": 56.55,
+     "end": 56.81
+    },
+    {
+     "word": "usando",
+     "start": 56.81,
+     "end": 57.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.17,
+   "end": 58.0,
+   "text": "um objeto",
+   "words": [
+    {
+     "word": "um",
+     "start": 57.17,
+     "end": 57.37
+    },
+    {
+     "word": "objeto",
+     "start": 57.37,
+     "end": 58.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.59,
+   "end": 60.83,
+   "text": "Não, é, aí depende",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 58.59,
+     "end": 58.77
+    },
+    {
+     "word": "é,",
+     "start": 59.11,
+     "end": 59.23
+    },
+    {
+     "word": "aí",
+     "start": 59.47,
+     "end": 60.23
+    },
+    {
+     "word": "depende",
+     "start": 60.23,
+     "end": 60.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.87,
+   "end": 61.85,
+   "text": "né? Eu acho que é melhor você usar",
+   "words": [
+    {
+     "word": "né?",
+     "start": 60.87,
+     "end": 60.91
+    },
+    {
+     "word": "Eu",
+     "start": 61.03,
+     "end": 61.11
+    },
+    {
+     "word": "acho",
+     "start": 61.11,
+     "end": 61.23
+    },
+    {
+     "word": "que",
+     "start": 61.23,
+     "end": 61.33
+    },
+    {
+     "word": "é",
+     "start": 61.33,
+     "end": 61.39
+    },
+    {
+     "word": "melhor",
+     "start": 61.39,
+     "end": 61.57
+    },
+    {
+     "word": "você",
+     "start": 61.57,
+     "end": 61.71
+    },
+    {
+     "word": "usar",
+     "start": 61.71,
+     "end": 61.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.89,
+   "end": 62.7,
+   "text": "uma agulha",
+   "words": [
+    {
+     "word": "uma",
+     "start": 61.89,
+     "end": 62.03
+    },
+    {
+     "word": "agulha",
+     "start": 62.03,
+     "end": 62.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.8,
+   "end": 70.2,
+   "text": "Não sei se especificamente",
+   "words": [
+    {
+     "word": "Não",
+     "start": 68.8,
+     "end": 68.94
+    },
+    {
+     "word": "sei",
+     "start": 68.94,
+     "end": 69.02
+    },
+    {
+     "word": "se",
+     "start": 69.02,
+     "end": 69.24
+    },
+    {
+     "word": "especificamente",
+     "start": 69.42,
+     "end": 70.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.24,
+   "end": 71.0,
+   "text": "usar uma agulha",
+   "words": [
+    {
+     "word": "usar",
+     "start": 70.24,
+     "end": 70.44
+    },
+    {
+     "word": "uma",
+     "start": 70.44,
+     "end": 70.58
+    },
+    {
+     "word": "agulha",
+     "start": 70.58,
+     "end": 71.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.04,
+   "end": 71.71,
+   "text": "assim, é",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 71.04,
+     "end": 71.16
+    },
+    {
+     "word": "é",
+     "start": 71.34,
+     "end": 71.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.38,
+   "end": 73.21,
+   "text": "furar",
+   "words": [
+    {
+     "word": "furar",
+     "start": 72.38,
+     "end": 73.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.55,
+   "end": 74.61,
+   "text": "Não, não é furar",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 73.55,
+     "end": 73.75
+    },
+    {
+     "word": "não",
+     "start": 73.83,
+     "end": 73.93
+    },
+    {
+     "word": "é",
+     "start": 73.93,
+     "end": 74.05
+    },
+    {
+     "word": "furar",
+     "start": 74.05,
+     "end": 74.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.65,
+   "end": 75.49,
+   "text": "Eu, depois que você",
+   "words": [
+    {
+     "word": "Eu,",
+     "start": 74.65,
+     "end": 74.67
+    },
+    {
+     "word": "depois",
+     "start": 75.01,
+     "end": 75.23
+    },
+    {
+     "word": "que",
+     "start": 75.23,
+     "end": 75.39
+    },
+    {
+     "word": "você",
+     "start": 75.39,
+     "end": 75.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.53,
+   "end": 76.24,
+   "text": "souber a palavra, eu",
+   "words": [
+    {
+     "word": "souber",
+     "start": 75.53,
+     "end": 75.75
+    },
+    {
+     "word": "a",
+     "start": 75.75,
+     "end": 75.83
+    },
+    {
+     "word": "palavra,",
+     "start": 75.83,
+     "end": 76.03
+    },
+    {
+     "word": "eu",
+     "start": 76.19,
+     "end": 76.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.21,
+   "end": 76.93,
+   "text": "vou até, se tiver",
+   "words": [
+    {
+     "word": "vou",
+     "start": 76.21,
+     "end": 76.27
+    },
+    {
+     "word": "até,",
+     "start": 76.27,
+     "end": 76.51
+    },
+    {
+     "word": "se",
+     "start": 76.65,
+     "end": 76.85
+    },
+    {
+     "word": "tiver",
+     "start": 76.85,
+     "end": 76.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.97,
+   "end": 77.59,
+   "text": "alguma dúvida aí",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 76.97,
+     "end": 77.15
+    },
+    {
+     "word": "dúvida",
+     "start": 77.15,
+     "end": 77.51
+    },
+    {
+     "word": "aí",
+     "start": 77.51,
+     "end": 77.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.63,
+   "end": 78.24,
+   "text": "se alguém",
+   "words": [
+    {
+     "word": "se",
+     "start": 77.63,
+     "end": 77.73
+    },
+    {
+     "word": "alguém",
+     "start": 77.73,
+     "end": 78.24
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
