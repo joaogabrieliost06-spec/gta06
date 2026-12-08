@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Coringa, estagiário, Japão, Monte Fuji, túnel, trânsito, terremoto, Starlink, café, pingado, gema mole, pãozinho, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:06:30", "fim": "0:07:25", "titulo": "EU TE CONHECI DE CABELO AZUL"},
+  {"id": "02", "inicio": "0:08:40", "fim": "0:09:40", "titulo": "VAMOS PARAR PRA COMER, PÔ"},
+  {"id": "03", "inicio": "0:10:02", "fim": "0:11:10", "titulo": "TERREMOTO NO JAPÃO E NINGUÉM SENTIU"},
+  {"id": "04", "inicio": "0:12:45", "fim": "0:13:50", "titulo": "VOCÊ É MUITO GROSSEIRO, VELHO"},
+  {"id": "05", "inicio": "0:16:40", "fim": "0:17:35", "titulo": "EU DEVIA GANHAR UM TÍTULO POR VIAGEM"}
+ ]
+}
