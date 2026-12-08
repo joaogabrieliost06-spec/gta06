@@ -1,0 +1,991 @@
+{
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 2.61,
+   "text": "aqui, isso aqui é famosão, viado",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 1.0,
+     "end": 1.16
+    },
+    {
+     "word": "isso",
+     "start": 1.3,
+     "end": 1.38
+    },
+    {
+     "word": "aqui",
+     "start": 1.38,
+     "end": 1.48
+    },
+    {
+     "word": "é",
+     "start": 1.48,
+     "end": 1.54
+    },
+    {
+     "word": "famosão,",
+     "start": 1.54,
+     "end": 2.0
+    },
+    {
+     "word": "viado",
+     "start": 2.1,
+     "end": 2.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.01,
+   "end": 4.93,
+   "text": "É esse Lawson aqui",
+   "words": [
+    {
+     "word": "É",
+     "start": 4.01,
+     "end": 4.19
+    },
+    {
+     "word": "esse",
+     "start": 4.19,
+     "end": 4.37
+    },
+    {
+     "word": "Lawson",
+     "start": 4.37,
+     "end": 4.69
+    },
+    {
+     "word": "aqui",
+     "start": 4.69,
+     "end": 4.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.97,
+   "end": 5.83,
+   "text": "mano. É o maior famoso",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 4.97,
+     "end": 5.05
+    },
+    {
+     "word": "É",
+     "start": 5.11,
+     "end": 5.17
+    },
+    {
+     "word": "o",
+     "start": 5.17,
+     "end": 5.23
+    },
+    {
+     "word": "maior",
+     "start": 5.23,
+     "end": 5.29
+    },
+    {
+     "word": "famoso",
+     "start": 5.29,
+     "end": 5.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.87,
+   "end": 6.47,
+   "text": "De",
+   "words": [
+    {
+     "word": "De",
+     "start": 5.87,
+     "end": 6.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.67,
+   "end": 8.65,
+   "text": "lá pra cá, hein?",
+   "words": [
+    {
+     "word": "lá",
+     "start": 7.67,
+     "end": 7.81
+    },
+    {
+     "word": "pra",
+     "start": 7.81,
+     "end": 7.99
+    },
+    {
+     "word": "cá,",
+     "start": 7.99,
+     "end": 8.25
+    },
+    {
+     "word": "hein?",
+     "start": 8.39,
+     "end": 8.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.69,
+   "end": 9.29,
+   "text": "Aham",
+   "words": [
+    {
+     "word": "Aham",
+     "start": 8.69,
+     "end": 9.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.98,
+   "end": 11.92,
+   "text": "Exatamente isso que tá todo mundo",
+   "words": [
+    {
+     "word": "Exatamente",
+     "start": 10.98,
+     "end": 11.3
+    },
+    {
+     "word": "isso",
+     "start": 11.3,
+     "end": 11.54
+    },
+    {
+     "word": "que",
+     "start": 11.54,
+     "end": 11.59
+    },
+    {
+     "word": "tá",
+     "start": 11.59,
+     "end": 11.68
+    },
+    {
+     "word": "todo",
+     "start": 11.68,
+     "end": 11.82
+    },
+    {
+     "word": "mundo",
+     "start": 11.82,
+     "end": 11.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.96,
+   "end": 12.72,
+   "text": "fazendo, ó. Por causa desse",
+   "words": [
+    {
+     "word": "fazendo,",
+     "start": 11.96,
+     "end": 12.24
+    },
+    {
+     "word": "ó.",
+     "start": 12.26,
+     "end": 12.38
+    },
+    {
+     "word": "Por",
+     "start": 12.42,
+     "end": 12.5
+    },
+    {
+     "word": "causa",
+     "start": 12.5,
+     "end": 12.58
+    },
+    {
+     "word": "desse",
+     "start": 12.58,
+     "end": 12.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.76,
+   "end": 13.54,
+   "text": "Lawson aqui, ó",
+   "words": [
+    {
+     "word": "Lawson",
+     "start": 12.76,
+     "end": 13.02
+    },
+    {
+     "word": "aqui,",
+     "start": 13.02,
+     "end": 13.16
+    },
+    {
+     "word": "ó",
+     "start": 13.24,
+     "end": 13.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.96,
+   "end": 15.6,
+   "text": "Esse ponto aqui",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 14.96,
+     "end": 15.28
+    },
+    {
+     "word": "ponto",
+     "start": 15.28,
+     "end": 15.48
+    },
+    {
+     "word": "aqui",
+     "start": 15.48,
+     "end": 15.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.64,
+   "end": 16.75,
+   "text": "é famoso. parece o Lawson",
+   "words": [
+    {
+     "word": "é",
+     "start": 15.64,
+     "end": 15.78
+    },
+    {
+     "word": "famoso.",
+     "start": 15.78,
+     "end": 15.88
+    },
+    {
+     "word": "parece",
+     "start": 15.92,
+     "end": 16.02
+    },
+    {
+     "word": "o",
+     "start": 16.02,
+     "end": 16.2
+    },
+    {
+     "word": "Lawson",
+     "start": 16.2,
+     "end": 16.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.94,
+   "end": 17.65,
+   "text": "É isso",
+   "words": [
+    {
+     "word": "É",
+     "start": 16.94,
+     "end": 17.14
+    },
+    {
+     "word": "isso",
+     "start": 17.14,
+     "end": 17.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.33,
+   "end": 19.01,
+   "text": "Pô, que merda?",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 18.33,
+     "end": 18.57
+    },
+    {
+     "word": "que",
+     "start": 18.59,
+     "end": 18.64
+    },
+    {
+     "word": "merda?",
+     "start": 18.64,
+     "end": 19.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.05,
+   "end": 19.51,
+   "text": "Que que é Lawson?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 19.05,
+     "end": 19.15
+    },
+    {
+     "word": "que",
+     "start": 19.15,
+     "end": 19.21
+    },
+    {
+     "word": "é",
+     "start": 19.21,
+     "end": 19.29
+    },
+    {
+     "word": "Lawson?",
+     "start": 19.29,
+     "end": 19.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.55,
+   "end": 20.78,
+   "text": "Tira a foto no estabelecimento?",
+   "words": [
+    {
+     "word": "Tira",
+     "start": 19.55,
+     "end": 19.65
+    },
+    {
+     "word": "a",
+     "start": 19.65,
+     "end": 19.77
+    },
+    {
+     "word": "foto",
+     "start": 19.77,
+     "end": 19.89
+    },
+    {
+     "word": "no",
+     "start": 19.89,
+     "end": 19.99
+    },
+    {
+     "word": "estabelecimento?",
+     "start": 19.99,
+     "end": 20.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.85,
+   "end": 21.74,
+   "text": "Não, mas",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 20.85,
+     "end": 21.05
+    },
+    {
+     "word": "mas",
+     "start": 21.13,
+     "end": 21.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.16,
+   "end": 23.0,
+   "text": "É isso, viado",
+   "words": [
+    {
+     "word": "É",
+     "start": 22.16,
+     "end": 22.48
+    },
+    {
+     "word": "isso,",
+     "start": 22.48,
+     "end": 22.72
+    },
+    {
+     "word": "viado",
+     "start": 22.82,
+     "end": 23.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.04,
+   "end": 23.84,
+   "text": "Mas o que é Lawson?",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 23.04,
+     "end": 23.16
+    },
+    {
+     "word": "o",
+     "start": 23.16,
+     "end": 23.26
+    },
+    {
+     "word": "que",
+     "start": 23.26,
+     "end": 23.36
+    },
+    {
+     "word": "é",
+     "start": 23.36,
+     "end": 23.42
+    },
+    {
+     "word": "Lawson?",
+     "start": 23.42,
+     "end": 23.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.88,
+   "end": 24.75,
+   "text": "Essa porra aqui",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 23.88,
+     "end": 24.1
+    },
+    {
+     "word": "porra",
+     "start": 24.1,
+     "end": 24.34
+    },
+    {
+     "word": "aqui",
+     "start": 24.34,
+     "end": 24.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.92,
+   "end": 29.23,
+   "text": "Essa porra me pega",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 27.92,
+     "end": 28.24
+    },
+    {
+     "word": "porra",
+     "start": 28.24,
+     "end": 28.56
+    },
+    {
+     "word": "me",
+     "start": 28.56,
+     "end": 28.7
+    },
+    {
+     "word": "pega",
+     "start": 28.7,
+     "end": 29.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.03,
+   "end": 30.9,
+   "text": "Tira a foto numa",
+   "words": [
+    {
+     "word": "Tira",
+     "start": 30.03,
+     "end": 30.29
+    },
+    {
+     "word": "a",
+     "start": 30.29,
+     "end": 30.39
+    },
+    {
+     "word": "foto",
+     "start": 30.39,
+     "end": 30.49
+    },
+    {
+     "word": "numa",
+     "start": 30.49,
+     "end": 30.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.11,
+   "end": 31.71,
+   "text": "conveniência",
+   "words": [
+    {
+     "word": "conveniência",
+     "start": 31.11,
+     "end": 31.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.96,
+   "end": 32.54,
+   "text": "É porque ela",
+   "words": [
+    {
+     "word": "É",
+     "start": 31.96,
+     "end": 32.26
+    },
+    {
+     "word": "porque",
+     "start": 32.26,
+     "end": 32.44
+    },
+    {
+     "word": "ela",
+     "start": 32.44,
+     "end": 32.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.58,
+   "end": 33.29,
+   "text": "é muito famosa, ela",
+   "words": [
+    {
+     "word": "é",
+     "start": 32.58,
+     "end": 32.66
+    },
+    {
+     "word": "muito",
+     "start": 32.66,
+     "end": 32.84
+    },
+    {
+     "word": "famosa,",
+     "start": 32.84,
+     "end": 33.16
+    },
+    {
+     "word": "ela",
+     "start": 33.24,
+     "end": 33.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.32,
+   "end": 34.02,
+   "text": "é hypadaça",
+   "words": [
+    {
+     "word": "é",
+     "start": 33.32,
+     "end": 33.42
+    },
+    {
+     "word": "hypadaça",
+     "start": 33.42,
+     "end": 34.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.06,
+   "end": 35.41,
+   "text": "foto vira... Não, tipo assim",
+   "words": [
+    {
+     "word": "foto",
+     "start": 34.06,
+     "end": 34.16
+    },
+    {
+     "word": "vira...",
+     "start": 34.16,
+     "end": 34.48
+    },
+    {
+     "word": "Não,",
+     "start": 34.48,
+     "end": 34.72
+    },
+    {
+     "word": "tipo",
+     "start": 34.82,
+     "end": 34.92
+    },
+    {
+     "word": "assim",
+     "start": 34.92,
+     "end": 35.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.74,
+   "end": 36.95,
+   "text": "é hypada esse pico",
+   "words": [
+    {
+     "word": "é",
+     "start": 35.74,
+     "end": 35.84
+    },
+    {
+     "word": "hypada",
+     "start": 35.84,
+     "end": 36.2
+    },
+    {
+     "word": "esse",
+     "start": 36.2,
+     "end": 36.38
+    },
+    {
+     "word": "pico",
+     "start": 36.38,
+     "end": 36.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.67,
+   "end": 38.19,
+   "text": "Aqui que é",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 37.67,
+     "end": 37.99
+    },
+    {
+     "word": "que",
+     "start": 37.99,
+     "end": 38.13
+    },
+    {
+     "word": "é",
+     "start": 38.13,
+     "end": 38.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.23,
+   "end": 39.75,
+   "text": "o tal da Lawson",
+   "words": [
+    {
+     "word": "o",
+     "start": 38.23,
+     "end": 38.29
+    },
+    {
+     "word": "tal",
+     "start": 38.29,
+     "end": 38.43
+    },
+    {
+     "word": "da",
+     "start": 38.43,
+     "end": 38.65
+    },
+    {
+     "word": "Lawson",
+     "start": 38.65,
+     "end": 39.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.79,
+   "end": 40.37,
+   "text": "É, tira a foto",
+   "words": [
+    {
+     "word": "É,",
+     "start": 39.79,
+     "end": 39.93
+    },
+    {
+     "word": "tira",
+     "start": 40.01,
+     "end": 40.19
+    },
+    {
+     "word": "a",
+     "start": 40.19,
+     "end": 40.27
+    },
+    {
+     "word": "foto",
+     "start": 40.27,
+     "end": 40.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.41,
+   "end": 41.3,
+   "text": "numa conveniência",
+   "words": [
+    {
+     "word": "numa",
+     "start": 40.41,
+     "end": 40.57
+    },
+    {
+     "word": "conveniência",
+     "start": 40.57,
+     "end": 41.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.81,
+   "end": 62.63,
+   "text": "Moleque, mas assim",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 61.81,
+     "end": 62.11
+    },
+    {
+     "word": "mas",
+     "start": 62.21,
+     "end": 62.29
+    },
+    {
+     "word": "assim",
+     "start": 62.29,
+     "end": 62.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.67,
+   "end": 63.15,
+   "text": "tem que ser muito",
+   "words": [
+    {
+     "word": "tem",
+     "start": 62.67,
+     "end": 62.77
+    },
+    {
+     "word": "que",
+     "start": 62.77,
+     "end": 62.82
+    },
+    {
+     "word": "ser",
+     "start": 62.82,
+     "end": 62.97
+    },
+    {
+     "word": "muito",
+     "start": 62.97,
+     "end": 63.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.19,
+   "end": 63.97,
+   "text": "focado e o Lawson",
+   "words": [
+    {
+     "word": "focado",
+     "start": 63.19,
+     "end": 63.61
+    },
+    {
+     "word": "e",
+     "start": 63.61,
+     "end": 63.73
+    },
+    {
+     "word": "o",
+     "start": 63.73,
+     "end": 63.81
+    },
+    {
+     "word": "Lawson",
+     "start": 63.81,
+     "end": 63.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.01,
+   "end": 64.78,
+   "text": "nem aparece",
+   "words": [
+    {
+     "word": "nem",
+     "start": 64.01,
+     "end": 64.17
+    },
+    {
+     "word": "aparece",
+     "start": 64.17,
+     "end": 64.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.63,
+   "end": 66.37,
+   "text": "Esse maluco aqui",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 65.63,
+     "end": 65.93
+    },
+    {
+     "word": "maluco",
+     "start": 65.93,
+     "end": 66.23
+    },
+    {
+     "word": "aqui",
+     "start": 66.23,
+     "end": 66.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.41,
+   "end": 66.99,
+   "text": "dá fim, ó",
+   "words": [
+    {
+     "word": "dá",
+     "start": 66.41,
+     "end": 66.55
+    },
+    {
+     "word": "fim,",
+     "start": 66.55,
+     "end": 66.81
+    },
+    {
+     "word": "ó",
+     "start": 66.83,
+     "end": 66.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.03,
+   "end": 67.49,
+   "text": "Não pega lá",
+   "words": [
+    {
+     "word": "Não",
+     "start": 67.03,
+     "end": 67.29
+    },
+    {
+     "word": "pega",
+     "start": 67.29,
+     "end": 67.43
+    },
+    {
+     "word": "lá",
+     "start": 67.43,
+     "end": 67.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.53,
+   "end": 68.34,
+   "text": "nem fudendo, né",
+   "words": [
+    {
+     "word": "nem",
+     "start": 67.53,
+     "end": 67.65
+    },
+    {
+     "word": "fudendo,",
+     "start": 67.65,
+     "end": 67.97
+    },
+    {
+     "word": "né",
+     "start": 68.01,
+     "end": 68.34
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
