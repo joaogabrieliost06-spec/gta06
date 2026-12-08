@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Brabox, Coringa, Stag, Yuri, Giovanni, Davi, Gusttavo Lima, Henrique e Juliano, Matheus e Kauan, João Gomes, self-service",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:02:31",
+   "fim": "0:03:34",
+   "titulo": "O SHOW SERTANEJO DOS SONHOS"
+  },
+  {
+   "id": "02",
+   "inicio": "0:04:17",
+   "fim": "0:05:20",
+   "titulo": "COMPREI REMÉDIO PRA VOCÊS"
+  },
+  {
+   "id": "03",
+   "inicio": "0:06:47",
+   "fim": "0:08:07",
+   "titulo": "O BRABOX VAI ABRIR UM SELF-SERVICE"
+  },
+  {
+   "id": "04",
+   "inicio": "0:08:53",
+   "fim": "0:09:44",
+   "titulo": "EU NÃO ENTENDI A BRINCADEIRA"
+  }
+ ]
+}
