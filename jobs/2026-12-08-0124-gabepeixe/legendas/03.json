@@ -1,0 +1,958 @@
+{
+ "segments": [
+  {
+   "start": 0.71,
+   "end": 1.23,
+   "text": "Olha esse carrinho",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 0.71,
+     "end": 0.91
+    },
+    {
+     "word": "esse",
+     "start": 0.91,
+     "end": 1.05
+    },
+    {
+     "word": "carrinho",
+     "start": 1.05,
+     "end": 1.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.27,
+   "end": 2.32,
+   "text": "que maneirinho também, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.27,
+     "end": 1.35
+    },
+    {
+     "word": "maneirinho",
+     "start": 1.35,
+     "end": 1.69
+    },
+    {
+     "word": "também,",
+     "start": 1.69,
+     "end": 1.85
+    },
+    {
+     "word": "mano",
+     "start": 1.95,
+     "end": 2.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.4,
+   "end": 3.98,
+   "text": "o que me pega",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.4,
+     "end": 3.54
+    },
+    {
+     "word": "que",
+     "start": 3.54,
+     "end": 3.64
+    },
+    {
+     "word": "me",
+     "start": 3.64,
+     "end": 3.76
+    },
+    {
+     "word": "pega",
+     "start": 3.76,
+     "end": 3.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.02,
+   "end": 4.52,
+   "text": "muito, mano",
+   "words": [
+    {
+     "word": "muito,",
+     "start": 4.02,
+     "end": 4.36
+    },
+    {
+     "word": "mano",
+     "start": 4.44,
+     "end": 4.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.56,
+   "end": 5.28,
+   "text": "é quando eu não tenho bagulho",
+   "words": [
+    {
+     "word": "é",
+     "start": 4.56,
+     "end": 4.64
+    },
+    {
+     "word": "quando",
+     "start": 4.64,
+     "end": 4.78
+    },
+    {
+     "word": "eu",
+     "start": 4.78,
+     "end": 4.86
+    },
+    {
+     "word": "não",
+     "start": 4.86,
+     "end": 4.94
+    },
+    {
+     "word": "tenho",
+     "start": 4.94,
+     "end": 5.02
+    },
+    {
+     "word": "bagulho",
+     "start": 5.02,
+     "end": 5.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.32,
+   "end": 6.08,
+   "text": "pra segurar, mano Eu",
+   "words": [
+    {
+     "word": "pra",
+     "start": 5.32,
+     "end": 5.44
+    },
+    {
+     "word": "segurar,",
+     "start": 5.44,
+     "end": 5.88
+    },
+    {
+     "word": "mano",
+     "start": 5.9,
+     "end": 6.0
+    },
+    {
+     "word": "Eu",
+     "start": 6.0,
+     "end": 6.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.12,
+   "end": 6.6,
+   "text": "fui numa montanha",
+   "words": [
+    {
+     "word": "fui",
+     "start": 6.12,
+     "end": 6.22
+    },
+    {
+     "word": "numa",
+     "start": 6.22,
+     "end": 6.32
+    },
+    {
+     "word": "montanha",
+     "start": 6.32,
+     "end": 6.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.64,
+   "end": 7.22,
+   "text": "-russa que não tinha",
+   "words": [
+    {
+     "word": "-russa",
+     "start": 6.64,
+     "end": 6.86
+    },
+    {
+     "word": "que",
+     "start": 6.86,
+     "end": 6.96
+    },
+    {
+     "word": "não",
+     "start": 6.96,
+     "end": 7.06
+    },
+    {
+     "word": "tinha",
+     "start": 7.06,
+     "end": 7.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.26,
+   "end": 8.3,
+   "text": "bagulho pra segurar",
+   "words": [
+    {
+     "word": "bagulho",
+     "start": 7.26,
+     "end": 7.94
+    },
+    {
+     "word": "pra",
+     "start": 7.94,
+     "end": 8.04
+    },
+    {
+     "word": "segurar",
+     "start": 8.04,
+     "end": 8.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.34,
+   "end": 9.34,
+   "text": "no peito Aí não",
+   "words": [
+    {
+     "word": "no",
+     "start": 8.34,
+     "end": 8.48
+    },
+    {
+     "word": "peito",
+     "start": 8.48,
+     "end": 8.86
+    },
+    {
+     "word": "Aí",
+     "start": 8.86,
+     "end": 9.26
+    },
+    {
+     "word": "não",
+     "start": 9.26,
+     "end": 9.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.38,
+   "end": 10.07,
+   "text": "dá não, mano",
+   "words": [
+    {
+     "word": "dá",
+     "start": 9.38,
+     "end": 9.5
+    },
+    {
+     "word": "não,",
+     "start": 9.5,
+     "end": 9.68
+    },
+    {
+     "word": "mano",
+     "start": 9.68,
+     "end": 10.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.89,
+   "end": 12.13,
+   "text": "Tipo, a que era",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 10.89,
+     "end": 11.35
+    },
+    {
+     "word": "a",
+     "start": 11.39,
+     "end": 11.71
+    },
+    {
+     "word": "que",
+     "start": 11.71,
+     "end": 12.05
+    },
+    {
+     "word": "era",
+     "start": 12.05,
+     "end": 12.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.17,
+   "end": 12.95,
+   "text": "rápida lá, o",
+   "words": [
+    {
+     "word": "rápida",
+     "start": 12.17,
+     "end": 12.59
+    },
+    {
+     "word": "lá,",
+     "start": 12.59,
+     "end": 12.77
+    },
+    {
+     "word": "o",
+     "start": 12.89,
+     "end": 12.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.99,
+   "end": 13.82,
+   "text": "que eu fiquei pá",
+   "words": [
+    {
+     "word": "que",
+     "start": 12.99,
+     "end": 13.05
+    },
+    {
+     "word": "eu",
+     "start": 13.05,
+     "end": 13.13
+    },
+    {
+     "word": "fiquei",
+     "start": 13.13,
+     "end": 13.33
+    },
+    {
+     "word": "pá",
+     "start": 13.33,
+     "end": 13.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.08,
+   "end": 15.3,
+   "text": "é que ela era mais rápida E você",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.08,
+     "end": 14.12
+    },
+    {
+     "word": "que",
+     "start": 14.12,
+     "end": 14.22
+    },
+    {
+     "word": "ela",
+     "start": 14.22,
+     "end": 14.32
+    },
+    {
+     "word": "era",
+     "start": 14.32,
+     "end": 14.44
+    },
+    {
+     "word": "mais",
+     "start": 14.44,
+     "end": 14.76
+    },
+    {
+     "word": "rápida",
+     "start": 14.76,
+     "end": 15.12
+    },
+    {
+     "word": "E",
+     "start": 15.12,
+     "end": 15.2
+    },
+    {
+     "word": "você",
+     "start": 15.2,
+     "end": 15.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.34,
+   "end": 16.39,
+   "text": "não tinha como segurar aqui, tá",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.34,
+     "end": 15.48
+    },
+    {
+     "word": "tinha",
+     "start": 15.48,
+     "end": 15.6
+    },
+    {
+     "word": "como",
+     "start": 15.6,
+     "end": 15.76
+    },
+    {
+     "word": "segurar",
+     "start": 15.76,
+     "end": 16.12
+    },
+    {
+     "word": "aqui,",
+     "start": 16.12,
+     "end": 16.26
+    },
+    {
+     "word": "tá",
+     "start": 16.34,
+     "end": 16.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.38,
+   "end": 16.99,
+   "text": "ligado, Yuri?",
+   "words": [
+    {
+     "word": "ligado,",
+     "start": 16.38,
+     "end": 16.58
+    },
+    {
+     "word": "Yuri?",
+     "start": 16.62,
+     "end": 16.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.73,
+   "end": 18.25,
+   "text": "Tipo, no",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 17.73,
+     "end": 18.01
+    },
+    {
+     "word": "no",
+     "start": 18.01,
+     "end": 18.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.29,
+   "end": 18.89,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 18.29,
+     "end": 18.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.72,
+   "end": 21.52,
+   "text": "tem nada de câmera",
+   "words": [
+    {
+     "word": "tem",
+     "start": 20.72,
+     "end": 20.88
+    },
+    {
+     "word": "nada",
+     "start": 20.88,
+     "end": 21.08
+    },
+    {
+     "word": "de",
+     "start": 21.08,
+     "end": 21.22
+    },
+    {
+     "word": "câmera",
+     "start": 21.22,
+     "end": 21.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.56,
+   "end": 22.45,
+   "text": "drone",
+   "words": [
+    {
+     "word": "drone",
+     "start": 21.56,
+     "end": 22.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.07,
+   "end": 26.56,
+   "text": "Drone, o resto pode",
+   "words": [
+    {
+     "word": "Drone,",
+     "start": 25.07,
+     "end": 25.35
+    },
+    {
+     "word": "o",
+     "start": 25.37,
+     "end": 25.65
+    },
+    {
+     "word": "resto",
+     "start": 25.73,
+     "end": 26.01
+    },
+    {
+     "word": "pode",
+     "start": 26.01,
+     "end": 26.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.84,
+   "end": 27.44,
+   "text": "Moleque",
+   "words": [
+    {
+     "word": "Moleque",
+     "start": 26.84,
+     "end": 27.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.67,
+   "end": 28.49,
+   "text": "se essa câmera",
+   "words": [
+    {
+     "word": "se",
+     "start": 27.67,
+     "end": 27.91
+    },
+    {
+     "word": "essa",
+     "start": 27.91,
+     "end": 28.13
+    },
+    {
+     "word": "câmera",
+     "start": 28.13,
+     "end": 28.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.53,
+   "end": 29.57,
+   "text": "passar aqui, tu come",
+   "words": [
+    {
+     "word": "passar",
+     "start": 28.53,
+     "end": 28.97
+    },
+    {
+     "word": "aqui,",
+     "start": 28.97,
+     "end": 29.25
+    },
+    {
+     "word": "tu",
+     "start": 29.33,
+     "end": 29.39
+    },
+    {
+     "word": "come",
+     "start": 29.39,
+     "end": 29.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.61,
+   "end": 30.58,
+   "text": "o meu cu, viado",
+   "words": [
+    {
+     "word": "o",
+     "start": 29.61,
+     "end": 29.73
+    },
+    {
+     "word": "meu",
+     "start": 29.73,
+     "end": 29.83
+    },
+    {
+     "word": "cu,",
+     "start": 29.83,
+     "end": 30.01
+    },
+    {
+     "word": "viado",
+     "start": 30.11,
+     "end": 30.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.32,
+   "end": 32.09,
+   "text": "Papo reto?",
+   "words": [
+    {
+     "word": "Papo",
+     "start": 31.32,
+     "end": 31.6
+    },
+    {
+     "word": "reto?",
+     "start": 31.6,
+     "end": 32.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.46,
+   "end": 33.86,
+   "text": "Não, não, papo reto",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 32.46,
+     "end": 32.74
+    },
+    {
+     "word": "não,",
+     "start": 33.18,
+     "end": 33.38
+    },
+    {
+     "word": "papo",
+     "start": 33.48,
+     "end": 33.68
+    },
+    {
+     "word": "reto",
+     "start": 33.68,
+     "end": 33.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.9,
+   "end": 34.42,
+   "text": "não Pega na",
+   "words": [
+    {
+     "word": "não",
+     "start": 33.9,
+     "end": 34.04
+    },
+    {
+     "word": "Pega",
+     "start": 34.04,
+     "end": 34.36
+    },
+    {
+     "word": "na",
+     "start": 34.36,
+     "end": 34.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.46,
+   "end": 35.38,
+   "text": "minha mão Não, vou",
+   "words": [
+    {
+     "word": "minha",
+     "start": 34.46,
+     "end": 34.6
+    },
+    {
+     "word": "mão",
+     "start": 34.6,
+     "end": 34.8
+    },
+    {
+     "word": "Não,",
+     "start": 34.8,
+     "end": 35.18
+    },
+    {
+     "word": "vou",
+     "start": 35.3,
+     "end": 35.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.42,
+   "end": 36.5,
+   "text": "pegar na Vamos ali pagar o bagulho",
+   "words": [
+    {
+     "word": "pegar",
+     "start": 35.42,
+     "end": 35.6
+    },
+    {
+     "word": "na",
+     "start": 35.6,
+     "end": 35.66
+    },
+    {
+     "word": "Vamos",
+     "start": 35.66,
+     "end": 35.72
+    },
+    {
+     "word": "ali",
+     "start": 35.72,
+     "end": 35.88
+    },
+    {
+     "word": "pagar",
+     "start": 35.88,
+     "end": 36.06
+    },
+    {
+     "word": "o",
+     "start": 36.06,
+     "end": 36.2
+    },
+    {
+     "word": "bagulho",
+     "start": 36.2,
+     "end": 36.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.54,
+   "end": 37.08,
+   "text": "vamos?",
+   "words": [
+    {
+     "word": "vamos?",
+     "start": 36.54,
+     "end": 37.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.12,
+   "end": 37.72,
+   "text": "Vamos",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 37.12,
+     "end": 37.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.59,
+   "end": 40.15,
+   "text": "Não, é ele",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 39.59,
+     "end": 39.87
+    },
+    {
+     "word": "é",
+     "start": 39.97,
+     "end": 40.05
+    },
+    {
+     "word": "ele",
+     "start": 40.05,
+     "end": 40.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.19,
+   "end": 40.67,
+   "text": "que tem que pagar",
+   "words": [
+    {
+     "word": "que",
+     "start": 40.19,
+     "end": 40.27
+    },
+    {
+     "word": "tem",
+     "start": 40.27,
+     "end": 40.35
+    },
+    {
+     "word": "que",
+     "start": 40.35,
+     "end": 40.4
+    },
+    {
+     "word": "pagar",
+     "start": 40.4,
+     "end": 40.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.71,
+   "end": 41.88,
+   "text": "ô, Coringa. Vai",
+   "words": [
+    {
+     "word": "ô,",
+     "start": 40.71,
+     "end": 40.73
+    },
+    {
+     "word": "Coringa.",
+     "start": 40.81,
+     "end": 41.11
+    },
+    {
+     "word": "Vai",
+     "start": 41.11,
+     "end": 41.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.13,
+   "end": 42.91,
+   "text": "pagar teu bagulho",
+   "words": [
+    {
+     "word": "pagar",
+     "start": 42.13,
+     "end": 42.45
+    },
+    {
+     "word": "teu",
+     "start": 42.45,
+     "end": 42.59
+    },
+    {
+     "word": "bagulho",
+     "start": 42.59,
+     "end": 42.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.95,
+   "end": 45.08,
+   "text": "lá Ah, quer dizer",
+   "words": [
+    {
+     "word": "lá",
+     "start": 42.95,
+     "end": 43.11
+    },
+    {
+     "word": "Ah,",
+     "start": 43.42,
+     "end": 43.96
+    },
+    {
+     "word": "quer",
+     "start": 44.31,
+     "end": 44.59
+    },
+    {
+     "word": "dizer",
+     "start": 44.59,
+     "end": 45.08
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

@@ -1,0 +1,1211 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 0.76,
+   "text": "Mano, tu tá",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.2,
+     "end": 0.54
+    },
+    {
+     "word": "tu",
+     "start": 0.6,
+     "end": 0.68
+    },
+    {
+     "word": "tá",
+     "start": 0.68,
+     "end": 0.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.8,
+   "end": 1.52,
+   "text": "com cagaço?",
+   "words": [
+    {
+     "word": "com",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "word": "cagaço?",
+     "start": 0.96,
+     "end": 1.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.56,
+   "end": 2.34,
+   "text": "É de boa, essa",
+   "words": [
+    {
+     "word": "É",
+     "start": 1.56,
+     "end": 1.64
+    },
+    {
+     "word": "de",
+     "start": 1.64,
+     "end": 1.86
+    },
+    {
+     "word": "boa,",
+     "start": 1.86,
+     "end": 2.1
+    },
+    {
+     "word": "essa",
+     "start": 2.2,
+     "end": 2.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.38,
+   "end": 3.06,
+   "text": "é, moleque",
+   "words": [
+    {
+     "word": "é,",
+     "start": 2.38,
+     "end": 2.48
+    },
+    {
+     "word": "moleque",
+     "start": 2.74,
+     "end": 3.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.1,
+   "end": 4.04,
+   "text": "comparada da Disney",
+   "words": [
+    {
+     "word": "comparada",
+     "start": 3.1,
+     "end": 3.4
+    },
+    {
+     "word": "da",
+     "start": 3.4,
+     "end": 3.54
+    },
+    {
+     "word": "Disney",
+     "start": 3.54,
+     "end": 4.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.08,
+   "end": 4.74,
+   "text": "mano, eu juro",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 4.08,
+     "end": 4.48
+    },
+    {
+     "word": "eu",
+     "start": 4.62,
+     "end": 4.67
+    },
+    {
+     "word": "juro",
+     "start": 4.67,
+     "end": 4.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.78,
+   "end": 6.08,
+   "text": "por Deus, eu sou cagão pra caralho",
+   "words": [
+    {
+     "word": "por",
+     "start": 4.78,
+     "end": 4.88
+    },
+    {
+     "word": "Deus,",
+     "start": 4.88,
+     "end": 5.0
+    },
+    {
+     "word": "eu",
+     "start": 5.08,
+     "end": 5.14
+    },
+    {
+     "word": "sou",
+     "start": 5.14,
+     "end": 5.22
+    },
+    {
+     "word": "cagão",
+     "start": 5.22,
+     "end": 5.58
+    },
+    {
+     "word": "pra",
+     "start": 5.58,
+     "end": 5.74
+    },
+    {
+     "word": "caralho",
+     "start": 5.74,
+     "end": 6.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.12,
+   "end": 7.25,
+   "text": "não gosto de montanha -russa",
+   "words": [
+    {
+     "word": "não",
+     "start": 6.12,
+     "end": 6.22
+    },
+    {
+     "word": "gosto",
+     "start": 6.22,
+     "end": 6.44
+    },
+    {
+     "word": "de",
+     "start": 6.44,
+     "end": 6.5
+    },
+    {
+     "word": "montanha",
+     "start": 6.5,
+     "end": 6.74
+    },
+    {
+     "word": "-russa",
+     "start": 6.74,
+     "end": 7.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.42,
+   "end": 8.68,
+   "text": "essa é pinto",
+   "words": [
+    {
+     "word": "essa",
+     "start": 7.42,
+     "end": 7.74
+    },
+    {
+     "word": "é",
+     "start": 7.74,
+     "end": 8.08
+    },
+    {
+     "word": "pinto",
+     "start": 8.08,
+     "end": 8.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.72,
+   "end": 9.82,
+   "text": "comparada àquela",
+   "words": [
+    {
+     "word": "comparada",
+     "start": 8.72,
+     "end": 9.56
+    },
+    {
+     "word": "àquela",
+     "start": 9.56,
+     "end": 9.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.86,
+   "end": 10.36,
+   "text": "outra, porque essa",
+   "words": [
+    {
+     "word": "outra,",
+     "start": 9.86,
+     "end": 10.06
+    },
+    {
+     "word": "porque",
+     "start": 10.16,
+     "end": 10.26
+    },
+    {
+     "word": "essa",
+     "start": 10.26,
+     "end": 10.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.4,
+   "end": 11.57,
+   "text": "é muito mais devagar",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.4,
+     "end": 10.52
+    },
+    {
+     "word": "muito",
+     "start": 10.52,
+     "end": 10.84
+    },
+    {
+     "word": "mais",
+     "start": 10.84,
+     "end": 10.98
+    },
+    {
+     "word": "devagar",
+     "start": 10.98,
+     "end": 11.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.18,
+   "end": 13.5,
+   "text": "Devagar? Ela é mais devagar",
+   "words": [
+    {
+     "word": "Devagar?",
+     "start": 12.18,
+     "end": 12.46
+    },
+    {
+     "word": "Ela",
+     "start": 12.66,
+     "end": 12.86
+    },
+    {
+     "word": "é",
+     "start": 12.86,
+     "end": 12.94
+    },
+    {
+     "word": "mais",
+     "start": 12.94,
+     "end": 13.12
+    },
+    {
+     "word": "devagar",
+     "start": 13.12,
+     "end": 13.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.54,
+   "end": 14.21,
+   "text": "mano, tem uma lá que é",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 13.54,
+     "end": 13.6
+    },
+    {
+     "word": "tem",
+     "start": 13.72,
+     "end": 13.78
+    },
+    {
+     "word": "uma",
+     "start": 13.78,
+     "end": 13.92
+    },
+    {
+     "word": "lá",
+     "start": 13.92,
+     "end": 14.06
+    },
+    {
+     "word": "que",
+     "start": 14.06,
+     "end": 14.16
+    },
+    {
+     "word": "é",
+     "start": 14.16,
+     "end": 14.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.24,
+   "end": 15.16,
+   "text": "a mais rápida, tipo",
+   "words": [
+    {
+     "word": "a",
+     "start": 14.24,
+     "end": 14.3
+    },
+    {
+     "word": "mais",
+     "start": 14.3,
+     "end": 14.44
+    },
+    {
+     "word": "rápida,",
+     "start": 14.44,
+     "end": 14.82
+    },
+    {
+     "word": "tipo",
+     "start": 14.94,
+     "end": 15.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.2,
+   "end": 15.74,
+   "text": "ela fizeram",
+   "words": [
+    {
+     "word": "ela",
+     "start": 15.2,
+     "end": 15.28
+    },
+    {
+     "word": "fizeram",
+     "start": 15.28,
+     "end": 15.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.78,
+   "end": 16.72,
+   "text": "uma nova, que ela",
+   "words": [
+    {
+     "word": "uma",
+     "start": 15.78,
+     "end": 15.86
+    },
+    {
+     "word": "nova,",
+     "start": 15.86,
+     "end": 16.18
+    },
+    {
+     "word": "que",
+     "start": 16.59,
+     "end": 16.67
+    },
+    {
+     "word": "ela",
+     "start": 16.67,
+     "end": 16.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.75,
+   "end": 17.63,
+   "text": "vai muito, moleque",
+   "words": [
+    {
+     "word": "vai",
+     "start": 16.75,
+     "end": 16.95
+    },
+    {
+     "word": "muito,",
+     "start": 16.95,
+     "end": 17.21
+    },
+    {
+     "word": "moleque",
+     "start": 17.33,
+     "end": 17.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.67,
+   "end": 18.89,
+   "text": "você fica desesperado, velho",
+   "words": [
+    {
+     "word": "você",
+     "start": 17.67,
+     "end": 17.75
+    },
+    {
+     "word": "fica",
+     "start": 17.75,
+     "end": 17.95
+    },
+    {
+     "word": "desesperado,",
+     "start": 17.95,
+     "end": 18.53
+    },
+    {
+     "word": "velho",
+     "start": 18.59,
+     "end": 18.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.93,
+   "end": 19.49,
+   "text": "e não tem um bagulho",
+   "words": [
+    {
+     "word": "e",
+     "start": 18.93,
+     "end": 18.99
+    },
+    {
+     "word": "não",
+     "start": 18.99,
+     "end": 19.09
+    },
+    {
+     "word": "tem",
+     "start": 19.09,
+     "end": 19.23
+    },
+    {
+     "word": "um",
+     "start": 19.23,
+     "end": 19.31
+    },
+    {
+     "word": "bagulho",
+     "start": 19.31,
+     "end": 19.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.53,
+   "end": 20.05,
+   "text": "pra segurar aqui",
+   "words": [
+    {
+     "word": "pra",
+     "start": 19.53,
+     "end": 19.63
+    },
+    {
+     "word": "segurar",
+     "start": 19.63,
+     "end": 19.97
+    },
+    {
+     "word": "aqui",
+     "start": 19.97,
+     "end": 20.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.09,
+   "end": 21.01,
+   "text": "pra você, vai cair",
+   "words": [
+    {
+     "word": "pra",
+     "start": 20.09,
+     "end": 20.21
+    },
+    {
+     "word": "você,",
+     "start": 20.21,
+     "end": 20.37
+    },
+    {
+     "word": "vai",
+     "start": 20.49,
+     "end": 20.67
+    },
+    {
+     "word": "cair",
+     "start": 20.67,
+     "end": 21.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.05,
+   "end": 21.65,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 21.05,
+     "end": 21.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.02,
+   "end": 23.02,
+   "text": "é desesperador, papo",
+   "words": [
+    {
+     "word": "é",
+     "start": 22.02,
+     "end": 22.08
+    },
+    {
+     "word": "desesperador,",
+     "start": 22.08,
+     "end": 22.66
+    },
+    {
+     "word": "papo",
+     "start": 22.8,
+     "end": 23.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.06,
+   "end": 23.58,
+   "text": "reto, é papo",
+   "words": [
+    {
+     "word": "reto,",
+     "start": 23.06,
+     "end": 23.22
+    },
+    {
+     "word": "é",
+     "start": 23.32,
+     "end": 23.37
+    },
+    {
+     "word": "papo",
+     "start": 23.37,
+     "end": 23.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.62,
+   "end": 24.67,
+   "text": "de, de, de",
+   "words": [
+    {
+     "word": "de,",
+     "start": 23.62,
+     "end": 23.78
+    },
+    {
+     "word": "de,",
+     "start": 23.8,
+     "end": 24.04
+    },
+    {
+     "word": "de",
+     "start": 24.08,
+     "end": 24.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.11,
+   "end": 26.03,
+   "text": "dar errado, tá ligado?",
+   "words": [
+    {
+     "word": "dar",
+     "start": 25.11,
+     "end": 25.23
+    },
+    {
+     "word": "errado,",
+     "start": 25.23,
+     "end": 25.49
+    },
+    {
+     "word": "tá",
+     "start": 25.59,
+     "end": 25.65
+    },
+    {
+     "word": "ligado?",
+     "start": 25.65,
+     "end": 26.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.07,
+   "end": 27.57,
+   "text": "A sensação que eu tive é que era o meu último dia",
+   "words": [
+    {
+     "word": "A",
+     "start": 26.07,
+     "end": 26.35
+    },
+    {
+     "word": "sensação",
+     "start": 26.35,
+     "end": 26.63
+    },
+    {
+     "word": "que",
+     "start": 26.63,
+     "end": 26.75
+    },
+    {
+     "word": "eu",
+     "start": 26.75,
+     "end": 26.81
+    },
+    {
+     "word": "tive",
+     "start": 26.81,
+     "end": 26.95
+    },
+    {
+     "word": "é",
+     "start": 26.95,
+     "end": 27.03
+    },
+    {
+     "word": "que",
+     "start": 27.03,
+     "end": 27.11
+    },
+    {
+     "word": "era",
+     "start": 27.11,
+     "end": 27.17
+    },
+    {
+     "word": "o",
+     "start": 27.17,
+     "end": 27.27
+    },
+    {
+     "word": "meu",
+     "start": 27.27,
+     "end": 27.32
+    },
+    {
+     "word": "último",
+     "start": 27.32,
+     "end": 27.43
+    },
+    {
+     "word": "dia",
+     "start": 27.43,
+     "end": 27.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.61,
+   "end": 28.7,
+   "text": "de vida Ah",
+   "words": [
+    {
+     "word": "de",
+     "start": 27.61,
+     "end": 27.75
+    },
+    {
+     "word": "vida",
+     "start": 27.75,
+     "end": 27.95
+    },
+    {
+     "word": "Ah",
+     "start": 27.95,
+     "end": 28.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.55,
+   "end": 32.6,
+   "text": "tu não vai ter medo disso",
+   "words": [
+    {
+     "word": "tu",
+     "start": 31.55,
+     "end": 31.61
+    },
+    {
+     "word": "não",
+     "start": 31.61,
+     "end": 31.69
+    },
+    {
+     "word": "vai",
+     "start": 31.69,
+     "end": 31.77
+    },
+    {
+     "word": "ter",
+     "start": 31.77,
+     "end": 31.89
+    },
+    {
+     "word": "medo",
+     "start": 31.89,
+     "end": 32.07
+    },
+    {
+     "word": "disso",
+     "start": 32.07,
+     "end": 32.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.3,
+   "end": 36.25,
+   "text": "Pode só assistir?",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 35.3,
+     "end": 35.58
+    },
+    {
+     "word": "só",
+     "start": 35.58,
+     "end": 35.7
+    },
+    {
+     "word": "assistir?",
+     "start": 35.7,
+     "end": 36.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.89,
+   "end": 37.92,
+   "text": "Não, tem que ir",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 36.89,
+     "end": 37.17
+    },
+    {
+     "word": "tem",
+     "start": 37.29,
+     "end": 37.41
+    },
+    {
+     "word": "que",
+     "start": 37.41,
+     "end": 37.55
+    },
+    {
+     "word": "ir",
+     "start": 37.55,
+     "end": 37.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.42,
+   "end": 40.38,
+   "text": "Tem que ir, irmão",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 39.42,
+     "end": 39.7
+    },
+    {
+     "word": "que",
+     "start": 39.7,
+     "end": 39.82
+    },
+    {
+     "word": "ir,",
+     "start": 39.82,
+     "end": 39.98
+    },
+    {
+     "word": "irmão",
+     "start": 40.02,
+     "end": 40.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.42,
+   "end": 41.59,
+   "text": "Você tá vivendo a experiência",
+   "words": [
+    {
+     "word": "Você",
+     "start": 40.42,
+     "end": 40.58
+    },
+    {
+     "word": "tá",
+     "start": 40.58,
+     "end": 40.63
+    },
+    {
+     "word": "vivendo",
+     "start": 40.63,
+     "end": 40.86
+    },
+    {
+     "word": "a",
+     "start": 40.86,
+     "end": 40.92
+    },
+    {
+     "word": "experiência",
+     "start": 40.92,
+     "end": 41.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.68,
+   "end": 44.3,
+   "text": "Mano, o Japão",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 43.68,
+     "end": 43.96
+    },
+    {
+     "word": "o",
+     "start": 44.04,
+     "end": 44.09
+    },
+    {
+     "word": "Japão",
+     "start": 44.09,
+     "end": 44.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.34,
+   "end": 44.94,
+   "text": "é lugar mais seguro",
+   "words": [
+    {
+     "word": "é",
+     "start": 44.34,
+     "end": 44.42
+    },
+    {
+     "word": "lugar",
+     "start": 44.42,
+     "end": 44.56
+    },
+    {
+     "word": "mais",
+     "start": 44.56,
+     "end": 44.7
+    },
+    {
+     "word": "seguro",
+     "start": 44.7,
+     "end": 44.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.98,
+   "end": 45.74,
+   "text": "do mundo. Não tem perigo",
+   "words": [
+    {
+     "word": "do",
+     "start": 44.98,
+     "end": 45.1
+    },
+    {
+     "word": "mundo.",
+     "start": 45.1,
+     "end": 45.28
+    },
+    {
+     "word": "Não",
+     "start": 45.38,
+     "end": 45.43
+    },
+    {
+     "word": "tem",
+     "start": 45.43,
+     "end": 45.48
+    },
+    {
+     "word": "perigo",
+     "start": 45.48,
+     "end": 45.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.78,
+   "end": 46.77,
+   "text": "que isso aí dá ruim, velho",
+   "words": [
+    {
+     "word": "que",
+     "start": 45.78,
+     "end": 45.82
+    },
+    {
+     "word": "isso",
+     "start": 45.82,
+     "end": 45.92
+    },
+    {
+     "word": "aí",
+     "start": 45.92,
+     "end": 45.98
+    },
+    {
+     "word": "dá",
+     "start": 45.98,
+     "end": 46.06
+    },
+    {
+     "word": "ruim,",
+     "start": 46.06,
+     "end": 46.24
+    },
+    {
+     "word": "velho",
+     "start": 46.3,
+     "end": 46.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.8,
+   "end": 48.51,
+   "text": "Tô mentindo?",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 47.8,
+     "end": 47.94
+    },
+    {
+     "word": "mentindo?",
+     "start": 47.94,
+     "end": 48.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.81,
+   "end": 51.7,
+   "text": "Moleque, do jeito que caras são",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 50.81,
+     "end": 51.05
+    },
+    {
+     "word": "do",
+     "start": 51.09,
+     "end": 51.15
+    },
+    {
+     "word": "jeito",
+     "start": 51.15,
+     "end": 51.29
+    },
+    {
+     "word": "que",
+     "start": 51.29,
+     "end": 51.47
+    },
+    {
+     "word": "caras",
+     "start": 51.47,
+     "end": 51.65
+    },
+    {
+     "word": "são",
+     "start": 51.65,
+     "end": 51.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.73,
+   "end": 52.33,
+   "text": "certinhos, qual",
+   "words": [
+    {
+     "word": "certinhos,",
+     "start": 51.73,
+     "end": 52.15
+    },
+    {
+     "word": "qual",
+     "start": 52.27,
+     "end": 52.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.37,
+   "end": 53.29,
+   "text": "que é chance de não ter apertado",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.37,
+     "end": 52.43
+    },
+    {
+     "word": "é",
+     "start": 52.43,
+     "end": 52.51
+    },
+    {
+     "word": "chance",
+     "start": 52.51,
+     "end": 52.65
+    },
+    {
+     "word": "de",
+     "start": 52.65,
+     "end": 52.83
+    },
+    {
+     "word": "não",
+     "start": 52.83,
+     "end": 52.93
+    },
+    {
+     "word": "ter",
+     "start": 52.93,
+     "end": 53.01
+    },
+    {
+     "word": "apertado",
+     "start": 53.01,
+     "end": 53.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.33,
+   "end": 54.16,
+   "text": "uma porca aí?",
+   "words": [
+    {
+     "word": "uma",
+     "start": 53.33,
+     "end": 53.45
+    },
+    {
+     "word": "porca",
+     "start": 53.45,
+     "end": 53.81
+    },
+    {
+     "word": "aí?",
+     "start": 53.81,
+     "end": 54.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.25,
+   "end": 55.85,
+   "text": "Difícil",
+   "words": [
+    {
+     "word": "Difícil",
+     "start": 55.25,
+     "end": 55.85
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
