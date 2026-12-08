@@ -1,0 +1,684 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.8,
+   "text": "Legal, tá pegando",
+   "words": [
+    {
+     "word": "Legal,",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": "tá",
+     "start": 0.5,
+     "end": 0.56
+    },
+    {
+     "word": "pegando",
+     "start": 0.56,
+     "end": 0.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.84,
+   "end": 2.15,
+   "text": "o jeito, tá",
+   "words": [
+    {
+     "word": "o",
+     "start": 0.84,
+     "end": 0.92
+    },
+    {
+     "word": "jeito,",
+     "start": 0.92,
+     "end": 1.16
+    },
+    {
+     "word": "tá",
+     "start": 1.4,
+     "end": 2.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.91,
+   "end": 3.49,
+   "text": "pegando o jeito",
+   "words": [
+    {
+     "word": "pegando",
+     "start": 2.91,
+     "end": 3.19
+    },
+    {
+     "word": "o",
+     "start": 3.19,
+     "end": 3.31
+    },
+    {
+     "word": "jeito",
+     "start": 3.31,
+     "end": 3.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.53,
+   "end": 4.16,
+   "text": "gostei",
+   "words": [
+    {
+     "word": "gostei",
+     "start": 3.53,
+     "end": 4.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.16,
+   "end": 11.37,
+   "text": "quer no meio ainda?",
+   "words": [
+    {
+     "word": "quer",
+     "start": 10.16,
+     "end": 10.4
+    },
+    {
+     "word": "no",
+     "start": 10.4,
+     "end": 10.52
+    },
+    {
+     "word": "meio",
+     "start": 10.52,
+     "end": 10.82
+    },
+    {
+     "word": "ainda?",
+     "start": 10.82,
+     "end": 11.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.52,
+   "end": 14.46,
+   "text": "Moleque, se você",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 13.52,
+     "end": 13.86
+    },
+    {
+     "word": "se",
+     "start": 14.18,
+     "end": 14.32
+    },
+    {
+     "word": "você",
+     "start": 14.32,
+     "end": 14.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.5,
+   "end": 15.94,
+   "text": "acertar o vai ser campeão da Kings",
+   "words": [
+    {
+     "word": "acertar",
+     "start": 14.5,
+     "end": 14.88
+    },
+    {
+     "word": "o",
+     "start": 14.88,
+     "end": 15.04
+    },
+    {
+     "word": "vai",
+     "start": 15.3,
+     "end": 15.42
+    },
+    {
+     "word": "ser",
+     "start": 15.42,
+     "end": 15.52
+    },
+    {
+     "word": "campeão",
+     "start": 15.52,
+     "end": 15.78
+    },
+    {
+     "word": "da",
+     "start": 15.78,
+     "end": 15.84
+    },
+    {
+     "word": "Kings",
+     "start": 15.84,
+     "end": 15.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.98,
+   "end": 16.58,
+   "text": "League",
+   "words": [
+    {
+     "word": "League",
+     "start": 15.98,
+     "end": 16.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.32,
+   "end": 22.16,
+   "text": "Valeu, valeu, valeu",
+   "words": [
+    {
+     "word": "Valeu,",
+     "start": 21.32,
+     "end": 21.66
+    },
+    {
+     "word": "valeu,",
+     "start": 21.68,
+     "end": 21.92
+    },
+    {
+     "word": "valeu",
+     "start": 21.92,
+     "end": 22.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.2,
+   "end": 22.85,
+   "text": "tô",
+   "words": [
+    {
+     "word": "tô",
+     "start": 22.2,
+     "end": 22.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.17,
+   "end": 23.85,
+   "text": "ok Já foi",
+   "words": [
+    {
+     "word": "ok",
+     "start": 23.17,
+     "end": 23.41
+    },
+    {
+     "word": "Já",
+     "start": 23.41,
+     "end": 23.75
+    },
+    {
+     "word": "foi",
+     "start": 23.75,
+     "end": 23.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.89,
+   "end": 24.62,
+   "text": "na Xuriquê?",
+   "words": [
+    {
+     "word": "na",
+     "start": 23.89,
+     "end": 23.99
+    },
+    {
+     "word": "Xuriquê?",
+     "start": 23.99,
+     "end": 24.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.85,
+   "end": 25.63,
+   "text": "Ok, vamos aqui",
+   "words": [
+    {
+     "word": "Ok,",
+     "start": 24.85,
+     "end": 25.19
+    },
+    {
+     "word": "vamos",
+     "start": 25.35,
+     "end": 25.45
+    },
+    {
+     "word": "aqui",
+     "start": 25.45,
+     "end": 25.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.67,
+   "end": 26.27,
+   "text": "vamos aqui",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 25.67,
+     "end": 25.79
+    },
+    {
+     "word": "aqui",
+     "start": 25.79,
+     "end": 26.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.26,
+   "end": 29.86,
+   "text": "Prego",
+   "words": [
+    {
+     "word": "Prego",
+     "start": 29.26,
+     "end": 29.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.38,
+   "end": 30.98,
+   "text": "Prego",
+   "words": [
+    {
+     "word": "Prego",
+     "start": 30.38,
+     "end": 30.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.12,
+   "end": 35.87,
+   "text": "senhor tá",
+   "words": [
+    {
+     "word": "senhor",
+     "start": 31.12,
+     "end": 35.48
+    },
+    {
+     "word": "tá",
+     "start": 35.75,
+     "end": 35.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.91,
+   "end": 36.53,
+   "text": "no dourado",
+   "words": [
+    {
+     "word": "no",
+     "start": 35.91,
+     "end": 36.01
+    },
+    {
+     "word": "dourado",
+     "start": 36.01,
+     "end": 36.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.57,
+   "end": 37.22,
+   "text": "é impossível, tá",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.57,
+     "end": 36.73
+    },
+    {
+     "word": "impossível,",
+     "start": 36.73,
+     "end": 37.13
+    },
+    {
+     "word": "tá",
+     "start": 37.17,
+     "end": 37.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.23,
+   "end": 38.05,
+   "text": "papai no dourado, é impossível",
+   "words": [
+    {
+     "word": "papai",
+     "start": 37.23,
+     "end": 37.43
+    },
+    {
+     "word": "no",
+     "start": 37.43,
+     "end": 37.53
+    },
+    {
+     "word": "dourado,",
+     "start": 37.53,
+     "end": 37.71
+    },
+    {
+     "word": "é",
+     "start": 37.73,
+     "end": 37.85
+    },
+    {
+     "word": "impossível",
+     "start": 37.85,
+     "end": 38.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.09,
+   "end": 38.69,
+   "text": "Não, né",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 38.09,
+     "end": 38.43
+    },
+    {
+     "word": "né",
+     "start": 38.61,
+     "end": 38.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.73,
+   "end": 40.02,
+   "text": "é impossível, sabe o que é foda?",
+   "words": [
+    {
+     "word": "é",
+     "start": 38.73,
+     "end": 38.83
+    },
+    {
+     "word": "impossível,",
+     "start": 38.83,
+     "end": 38.97
+    },
+    {
+     "word": "sabe",
+     "start": 39.03,
+     "end": 39.21
+    },
+    {
+     "word": "o",
+     "start": 39.21,
+     "end": 39.31
+    },
+    {
+     "word": "que",
+     "start": 39.31,
+     "end": 39.36
+    },
+    {
+     "word": "é",
+     "start": 39.36,
+     "end": 39.47
+    },
+    {
+     "word": "foda?",
+     "start": 39.47,
+     "end": 40.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.07,
+   "end": 40.55,
+   "text": "É impossível ela",
+   "words": [
+    {
+     "word": "É",
+     "start": 40.07,
+     "end": 40.17
+    },
+    {
+     "word": "impossível",
+     "start": 40.17,
+     "end": 40.43
+    },
+    {
+     "word": "ela",
+     "start": 40.43,
+     "end": 40.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.59,
+   "end": 41.13,
+   "text": "parar aqui, ó",
+   "words": [
+    {
+     "word": "parar",
+     "start": 40.59,
+     "end": 40.83
+    },
+    {
+     "word": "aqui,",
+     "start": 40.83,
+     "end": 41.01
+    },
+    {
+     "word": "ó",
+     "start": 41.07,
+     "end": 41.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.17,
+   "end": 42.18,
+   "text": "um para aqui e vai parar",
+   "words": [
+    {
+     "word": "um",
+     "start": 41.17,
+     "end": 41.23
+    },
+    {
+     "word": "para",
+     "start": 41.23,
+     "end": 41.39
+    },
+    {
+     "word": "aqui",
+     "start": 41.39,
+     "end": 41.55
+    },
+    {
+     "word": "e",
+     "start": 41.55,
+     "end": 41.63
+    },
+    {
+     "word": "vai",
+     "start": 41.63,
+     "end": 41.69
+    },
+    {
+     "word": "parar",
+     "start": 41.69,
+     "end": 42.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.51,
+   "end": 44.09,
+   "text": "Vamos lá",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 43.51,
+     "end": 43.87
+    },
+    {
+     "word": "lá",
+     "start": 43.87,
+     "end": 44.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.13,
+   "end": 46.27,
+   "text": "no fundo, mano",
+   "words": [
+    {
+     "word": "no",
+     "start": 44.13,
+     "end": 45.87
+    },
+    {
+     "word": "fundo,",
+     "start": 45.87,
+     "end": 46.13
+    },
+    {
+     "word": "mano",
+     "start": 46.21,
+     "end": 46.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.31,
+   "end": 46.77,
+   "text": "Agora que eu",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 46.31,
+     "end": 46.45
+    },
+    {
+     "word": "que",
+     "start": 46.45,
+     "end": 46.67
+    },
+    {
+     "word": "eu",
+     "start": 46.67,
+     "end": 46.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.81,
+   "end": 47.31,
+   "text": "o fundo é passar",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.81,
+     "end": 46.85
+    },
+    {
+     "word": "fundo",
+     "start": 46.85,
+     "end": 47.01
+    },
+    {
+     "word": "é",
+     "start": 47.01,
+     "end": 47.13
+    },
+    {
+     "word": "passar",
+     "start": 47.13,
+     "end": 47.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.35,
+   "end": 47.95,
+   "text": "o dinheiro",
+   "words": [
+    {
+     "word": "o",
+     "start": 47.35,
+     "end": 47.41
+    },
+    {
+     "word": "dinheiro",
+     "start": 47.41,
+     "end": 47.95
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
