@@ -1,0 +1,523 @@
+{
+ "segments": [
+  {
+   "start": 1.82,
+   "end": 2.47,
+   "text": "Ó",
+   "words": [
+    {
+     "word": "Ó",
+     "start": 1.82,
+     "end": 2.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.2,
+   "end": 7.37,
+   "text": "vou pegar daqui primeiro",
+   "words": [
+    {
+     "word": "vou",
+     "start": 6.2,
+     "end": 6.22
+    },
+    {
+     "word": "pegar",
+     "start": 6.22,
+     "end": 6.46
+    },
+    {
+     "word": "daqui",
+     "start": 6.46,
+     "end": 6.66
+    },
+    {
+     "word": "primeiro",
+     "start": 6.66,
+     "end": 7.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.04,
+   "end": 10.71,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 10.04,
+     "end": 10.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.7,
+   "end": 32.3,
+   "text": "nada",
+   "words": [
+    {
+     "word": "nada",
+     "start": 31.7,
+     "end": 32.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.39,
+   "end": 41.06,
+   "text": "meu Deus",
+   "words": [
+    {
+     "word": "meu",
+     "start": 40.39,
+     "end": 40.61
+    },
+    {
+     "word": "Deus",
+     "start": 40.61,
+     "end": 41.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.15,
+   "end": 50.14,
+   "text": "meu Deus",
+   "words": [
+    {
+     "word": "meu",
+     "start": 49.15,
+     "end": 49.51
+    },
+    {
+     "word": "Deus",
+     "start": 49.51,
+     "end": 50.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.75,
+   "end": 52.18,
+   "text": "meu Deus do céu",
+   "words": [
+    {
+     "word": "meu",
+     "start": 50.75,
+     "end": 51.09
+    },
+    {
+     "word": "Deus",
+     "start": 51.09,
+     "end": 51.51
+    },
+    {
+     "word": "do",
+     "start": 51.51,
+     "end": 51.73
+    },
+    {
+     "word": "céu",
+     "start": 51.73,
+     "end": 52.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.5,
+   "end": 53.79,
+   "text": "que desesperador",
+   "words": [
+    {
+     "word": "que",
+     "start": 52.5,
+     "end": 52.74
+    },
+    {
+     "word": "desesperador",
+     "start": 52.74,
+     "end": 53.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.66,
+   "end": 61.31,
+   "text": "moleque",
+   "words": [
+    {
+     "word": "moleque",
+     "start": 60.66,
+     "end": 61.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.59,
+   "end": 72.43,
+   "text": "deu pra viver o bom?",
+   "words": [
+    {
+     "word": "deu",
+     "start": 71.59,
+     "end": 71.69
+    },
+    {
+     "word": "pra",
+     "start": 71.69,
+     "end": 71.81
+    },
+    {
+     "word": "viver",
+     "start": 71.81,
+     "end": 71.99
+    },
+    {
+     "word": "o",
+     "start": 71.99,
+     "end": 72.04
+    },
+    {
+     "word": "bom?",
+     "start": 72.04,
+     "end": 72.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.47,
+   "end": 73.33,
+   "text": "Foi bom, né",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 72.47,
+     "end": 72.71
+    },
+    {
+     "word": "bom,",
+     "start": 72.71,
+     "end": 72.93
+    },
+    {
+     "word": "né",
+     "start": 73.03,
+     "end": 73.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.79,
+   "end": 75.25,
+   "text": "é que o sol não vi nada, eu não consegui fazer",
+   "words": [
+    {
+     "word": "é",
+     "start": 73.79,
+     "end": 73.91
+    },
+    {
+     "word": "que",
+     "start": 73.91,
+     "end": 74.01
+    },
+    {
+     "word": "o",
+     "start": 74.01,
+     "end": 74.09
+    },
+    {
+     "word": "sol",
+     "start": 74.09,
+     "end": 74.14
+    },
+    {
+     "word": "não",
+     "start": 74.14,
+     "end": 74.27
+    },
+    {
+     "word": "vi",
+     "start": 74.27,
+     "end": 74.43
+    },
+    {
+     "word": "nada,",
+     "start": 74.43,
+     "end": 74.69
+    },
+    {
+     "word": "eu",
+     "start": 74.81,
+     "end": 74.86
+    },
+    {
+     "word": "não",
+     "start": 74.86,
+     "end": 74.95
+    },
+    {
+     "word": "consegui",
+     "start": 74.95,
+     "end": 75.17
+    },
+    {
+     "word": "fazer",
+     "start": 75.17,
+     "end": 75.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.29,
+   "end": 76.03,
+   "text": "o react nenhum dessa",
+   "words": [
+    {
+     "word": "o",
+     "start": 75.29,
+     "end": 75.35
+    },
+    {
+     "word": "react",
+     "start": 75.35,
+     "end": 75.55
+    },
+    {
+     "word": "nenhum",
+     "start": 75.55,
+     "end": 75.81
+    },
+    {
+     "word": "dessa",
+     "start": 75.81,
+     "end": 76.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.07,
+   "end": 76.7,
+   "text": "porra",
+   "words": [
+    {
+     "word": "porra",
+     "start": 76.07,
+     "end": 76.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.11,
+   "end": 77.69,
+   "text": "sol do caralho",
+   "words": [
+    {
+     "word": "sol",
+     "start": 77.11,
+     "end": 77.25
+    },
+    {
+     "word": "do",
+     "start": 77.25,
+     "end": 77.39
+    },
+    {
+     "word": "caralho",
+     "start": 77.39,
+     "end": 77.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.73,
+   "end": 78.52,
+   "text": "na minha cara",
+   "words": [
+    {
+     "word": "na",
+     "start": 77.73,
+     "end": 77.83
+    },
+    {
+     "word": "minha",
+     "start": 77.83,
+     "end": 77.97
+    },
+    {
+     "word": "cara",
+     "start": 77.97,
+     "end": 78.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.49,
+   "end": 79.99,
+   "text": "vou reclamar não",
+   "words": [
+    {
+     "word": "vou",
+     "start": 79.49,
+     "end": 79.57
+    },
+    {
+     "word": "reclamar",
+     "start": 79.57,
+     "end": 79.89
+    },
+    {
+     "word": "não",
+     "start": 79.89,
+     "end": 79.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.03,
+   "end": 80.59,
+   "text": "melhor que chuva",
+   "words": [
+    {
+     "word": "melhor",
+     "start": 80.03,
+     "end": 80.15
+    },
+    {
+     "word": "que",
+     "start": 80.15,
+     "end": 80.29
+    },
+    {
+     "word": "chuva",
+     "start": 80.29,
+     "end": 80.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.63,
+   "end": 81.09,
+   "text": "obrigado a Deus",
+   "words": [
+    {
+     "word": "obrigado",
+     "start": 80.63,
+     "end": 80.75
+    },
+    {
+     "word": "a",
+     "start": 80.75,
+     "end": 80.93
+    },
+    {
+     "word": "Deus",
+     "start": 80.93,
+     "end": 81.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.13,
+   "end": 81.75,
+   "text": "pelo solzinho",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 81.13,
+     "end": 81.41
+    },
+    {
+     "word": "solzinho",
+     "start": 81.41,
+     "end": 81.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.79,
+   "end": 82.39,
+   "text": "de hoje",
+   "words": [
+    {
+     "word": "de",
+     "start": 81.79,
+     "end": 81.91
+    },
+    {
+     "word": "hoje",
+     "start": 81.91,
+     "end": 82.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.7,
+   "end": 85.22,
+   "text": "moleque, foi muito",
+   "words": [
+    {
+     "word": "moleque,",
+     "start": 84.7,
+     "end": 84.92
+    },
+    {
+     "word": "foi",
+     "start": 84.94,
+     "end": 85.02
+    },
+    {
+     "word": "muito",
+     "start": 85.02,
+     "end": 85.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.26,
+   "end": 86.23,
+   "text": "rápido, né, mano?",
+   "words": [
+    {
+     "word": "rápido,",
+     "start": 85.26,
+     "end": 85.62
+    },
+    {
+     "word": "né,",
+     "start": 85.7,
+     "end": 85.76
+    },
+    {
+     "word": "mano?",
+     "start": 85.86,
+     "end": 86.23
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

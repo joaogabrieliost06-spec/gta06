@@ -1,0 +1,533 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.96,
+   "text": "Anda pelas ruas",
+   "words": [
+    {
+     "word": "Anda",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": "pelas",
+     "start": 0.24,
+     "end": 0.7
+    },
+    {
+     "word": "ruas",
+     "start": 0.7,
+     "end": 0.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.0,
+   "end": 1.97,
+   "text": "de Tóquio, tá?",
+   "words": [
+    {
+     "word": "de",
+     "start": 1.0,
+     "end": 1.14
+    },
+    {
+     "word": "Tóquio,",
+     "start": 1.14,
+     "end": 1.6
+    },
+    {
+     "word": "tá?",
+     "start": 1.66,
+     "end": 1.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.32,
+   "end": 2.86,
+   "text": "Aliás, nós não",
+   "words": [
+    {
+     "word": "Aliás,",
+     "start": 2.32,
+     "end": 2.68
+    },
+    {
+     "word": "nós",
+     "start": 2.7,
+     "end": 2.78
+    },
+    {
+     "word": "não",
+     "start": 2.78,
+     "end": 2.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.9,
+   "end": 3.42,
+   "text": "estamos em Tóquio",
+   "words": [
+    {
+     "word": "estamos",
+     "start": 2.9,
+     "end": 3.02
+    },
+    {
+     "word": "em",
+     "start": 3.02,
+     "end": 3.14
+    },
+    {
+     "word": "Tóquio",
+     "start": 3.14,
+     "end": 3.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.46,
+   "end": 4.06,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 3.46,
+     "end": 4.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.24,
+   "end": 5.06,
+   "text": "Mano, eu tenho",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 4.24,
+     "end": 4.6
+    },
+    {
+     "word": "eu",
+     "start": 4.6,
+     "end": 4.96
+    },
+    {
+     "word": "tenho",
+     "start": 4.96,
+     "end": 5.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.1,
+   "end": 5.56,
+   "text": "um dilema muito",
+   "words": [
+    {
+     "word": "um",
+     "start": 5.1,
+     "end": 5.22
+    },
+    {
+     "word": "dilema",
+     "start": 5.22,
+     "end": 5.42
+    },
+    {
+     "word": "muito",
+     "start": 5.42,
+     "end": 5.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.6,
+   "end": 6.23,
+   "text": "forte",
+   "words": [
+    {
+     "word": "forte",
+     "start": 5.6,
+     "end": 6.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.48,
+   "end": 7.84,
+   "text": "É melhor um covarde",
+   "words": [
+    {
+     "word": "É",
+     "start": 6.48,
+     "end": 6.84
+    },
+    {
+     "word": "melhor",
+     "start": 6.84,
+     "end": 7.18
+    },
+    {
+     "word": "um",
+     "start": 7.18,
+     "end": 7.4
+    },
+    {
+     "word": "covarde",
+     "start": 7.4,
+     "end": 7.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.88,
+   "end": 8.63,
+   "text": "vivo do que",
+   "words": [
+    {
+     "word": "vivo",
+     "start": 7.88,
+     "end": 8.24
+    },
+    {
+     "word": "do",
+     "start": 8.24,
+     "end": 8.58
+    },
+    {
+     "word": "que",
+     "start": 8.58,
+     "end": 8.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.66,
+   "end": 9.72,
+   "text": "um corajoso morto",
+   "words": [
+    {
+     "word": "um",
+     "start": 8.66,
+     "end": 8.76
+    },
+    {
+     "word": "corajoso",
+     "start": 8.76,
+     "end": 9.24
+    },
+    {
+     "word": "morto",
+     "start": 9.24,
+     "end": 9.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.76,
+   "end": 11.2,
+   "text": "Mas eu tenho um melhor",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 9.76,
+     "end": 10.12
+    },
+    {
+     "word": "eu",
+     "start": 10.12,
+     "end": 10.66
+    },
+    {
+     "word": "tenho",
+     "start": 10.66,
+     "end": 10.86
+    },
+    {
+     "word": "um",
+     "start": 10.86,
+     "end": 11.02
+    },
+    {
+     "word": "melhor",
+     "start": 11.02,
+     "end": 11.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.24,
+   "end": 12.16,
+   "text": "ainda. Não, calma aí, eu ia",
+   "words": [
+    {
+     "word": "ainda.",
+     "start": 11.24,
+     "end": 11.4
+    },
+    {
+     "word": "Não,",
+     "start": 11.44,
+     "end": 11.58
+    },
+    {
+     "word": "calma",
+     "start": 11.62,
+     "end": 11.78
+    },
+    {
+     "word": "aí,",
+     "start": 11.78,
+     "end": 11.9
+    },
+    {
+     "word": "eu",
+     "start": 12.04,
+     "end": 12.09
+    },
+    {
+     "word": "ia",
+     "start": 12.09,
+     "end": 12.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.2,
+   "end": 12.96,
+   "text": "informar melhor",
+   "words": [
+    {
+     "word": "informar",
+     "start": 12.2,
+     "end": 12.6
+    },
+    {
+     "word": "melhor",
+     "start": 12.6,
+     "end": 12.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.0,
+   "end": 13.89,
+   "text": "Calma. Ah, beleza",
+   "words": [
+    {
+     "word": "Calma.",
+     "start": 13.0,
+     "end": 13.24
+    },
+    {
+     "word": "Ah,",
+     "start": 13.34,
+     "end": 13.46
+    },
+    {
+     "word": "beleza",
+     "start": 13.52,
+     "end": 13.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.11,
+   "end": 14.65,
+   "text": "Mas e quando",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 14.11,
+     "end": 14.31
+    },
+    {
+     "word": "e",
+     "start": 14.31,
+     "end": 14.45
+    },
+    {
+     "word": "quando",
+     "start": 14.45,
+     "end": 14.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.69,
+   "end": 15.73,
+   "text": "o covarde tá vivo",
+   "words": [
+    {
+     "word": "o",
+     "start": 14.69,
+     "end": 14.87
+    },
+    {
+     "word": "covarde",
+     "start": 14.87,
+     "end": 15.27
+    },
+    {
+     "word": "tá",
+     "start": 15.27,
+     "end": 15.45
+    },
+    {
+     "word": "vivo",
+     "start": 15.45,
+     "end": 15.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.77,
+   "end": 17.11,
+   "text": "e o corajoso sai",
+   "words": [
+    {
+     "word": "e",
+     "start": 15.77,
+     "end": 16.25
+    },
+    {
+     "word": "o",
+     "start": 16.25,
+     "end": 16.35
+    },
+    {
+     "word": "corajoso",
+     "start": 16.35,
+     "end": 16.93
+    },
+    {
+     "word": "sai",
+     "start": 16.93,
+     "end": 17.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.15,
+   "end": 17.83,
+   "text": "vivasso também",
+   "words": [
+    {
+     "word": "vivasso",
+     "start": 17.15,
+     "end": 17.71
+    },
+    {
+     "word": "também",
+     "start": 17.71,
+     "end": 17.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.87,
+   "end": 18.78,
+   "text": "em câmera lenta?",
+   "words": [
+    {
+     "word": "em",
+     "start": 17.87,
+     "end": 17.99
+    },
+    {
+     "word": "câmera",
+     "start": 17.99,
+     "end": 18.21
+    },
+    {
+     "word": "lenta?",
+     "start": 18.21,
+     "end": 18.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.38,
+   "end": 20.02,
+   "text": "Ah, é muito maneiro",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 19.38,
+     "end": 19.56
+    },
+    {
+     "word": "é",
+     "start": 19.56,
+     "end": 19.62
+    },
+    {
+     "word": "muito",
+     "start": 19.62,
+     "end": 19.8
+    },
+    {
+     "word": "maneiro",
+     "start": 19.8,
+     "end": 20.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.06,
+   "end": 20.68,
+   "text": "essa montanha-russa",
+   "words": [
+    {
+     "word": "essa",
+     "start": 20.06,
+     "end": 20.18
+    },
+    {
+     "word": "montanha-russa",
+     "start": 20.18,
+     "end": 20.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.72,
+   "end": 21.32,
+   "text": "galera",
+   "words": [
+    {
+     "word": "galera",
+     "start": 20.72,
+     "end": 21.32
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
