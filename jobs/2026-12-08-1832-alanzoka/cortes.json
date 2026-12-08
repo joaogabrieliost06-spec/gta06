@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Edu, Arkheron, Final Fantasy XIV, Bobo Majora, Trubo Majora, Black Mage, nick, Marathon, Golden Idol, Metal Gear, Peace Walker, Steam, Falco, Dino, Rocket League, farpa, Twitch, retrospectiva, Arc Raiders, Shroud, bits, sub, emote, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:40",
+   "fim": "0:02:06",
+   "titulo": "O JOGO FALIU UMA SEMANA DEPOIS"
+  },
+  {
+   "id": "02",
+   "inicio": "0:03:36",
+   "fim": "0:05:05",
+   "titulo": "ROUBARAM MEU NICK NO FINAL FANTASY"
+  },
+  {
+   "id": "03",
+   "inicio": "0:11:50",
+   "fim": "0:13:05",
+   "titulo": "O FALCO É O PIOR JOGADOR DE ROCKET LEAGUE"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:28",
+   "fim": "0:17:44",
+   "titulo": "A MINHA RETROSPECTIVA DA TWITCH 2026"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:45",
+   "fim": "0:19:15",
+   "titulo": "MEUS MAIORES FÃS SÃO BOTS"
+  }
+ ]
+}
