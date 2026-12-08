@@ -1,0 +1,28 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Brabox, Coringa, Stag, Yuri, Giovanni, Davi, tibitar, estancar, agulha",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:10:09",
+   "fim": "0:11:08",
+   "titulo": "NÃO É VOMITAR"
+  },
+  {
+   "id": "02",
+   "inicio": "0:12:02",
+   "fim": "0:13:20",
+   "titulo": "PODE USAR UMA AGULHA"
+  },
+  {
+   "id": "03",
+   "inicio": "0:18:34",
+   "fim": "0:19:29",
+   "titulo": "A PALAVRA ERA ESTANCAR"
+  }
+ ]
+}
