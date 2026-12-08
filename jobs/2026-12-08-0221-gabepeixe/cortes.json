@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Coringa, Giovanni, Japão, Fuji-Q, Naruto, Sai, Boruto, Minato, Kushina, Hokage, Kings League, iene, viado, mano, paizão",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:00:16", "fim": "0:00:56", "titulo": "É GOLPE, RAPAZIADA"},
+  {"id": "02", "inicio": "0:03:24", "fim": "0:04:12", "titulo": "SE ACERTAR, É CAMPEÃO DA KINGS LEAGUE"},
+  {"id": "03", "inicio": "0:07:00", "fim": "0:07:55", "titulo": "FOI QUASE, VIADO!"},
+  {"id": "04", "inicio": "0:10:16", "fim": "0:11:22", "titulo": "TENTEI, GALERA, FOI MAL"},
+  {"id": "05", "inicio": "0:18:28", "fim": "0:19:05", "titulo": "ESSE NÃO É O NARUTO, VIADO"}
+ ]
+}
