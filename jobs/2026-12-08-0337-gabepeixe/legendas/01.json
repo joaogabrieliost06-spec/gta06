@@ -1,0 +1,96 @@
+{
+ "segments": [
+  {
+   "start": 65.81,
+   "end": 66.47,
+   "text": "apertar o botão, tem",
+   "words": [
+    {
+     "word": "apertar",
+     "start": 65.81,
+     "end": 66.05
+    },
+    {
+     "word": "o",
+     "start": 66.05,
+     "end": 66.11
+    },
+    {
+     "word": "botão,",
+     "start": 66.11,
+     "end": 66.37
+    },
+    {
+     "word": "tem",
+     "start": 66.41,
+     "end": 66.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.51,
+   "end": 67.3,
+   "text": "que olhar na tela",
+   "words": [
+    {
+     "word": "que",
+     "start": 66.51,
+     "end": 66.57
+    },
+    {
+     "word": "olhar",
+     "start": 66.57,
+     "end": 66.67
+    },
+    {
+     "word": "na",
+     "start": 66.67,
+     "end": 66.81
+    },
+    {
+     "word": "tela",
+     "start": 66.81,
+     "end": 67.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.53,
+   "end": 68.2,
+   "text": "Segura aqui",
+   "words": [
+    {
+     "word": "Segura",
+     "start": 67.53,
+     "end": 67.81
+    },
+    {
+     "word": "aqui",
+     "start": 67.81,
+     "end": 68.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.31,
+   "end": 68.98,
+   "text": "Segura aqui",
+   "words": [
+    {
+     "word": "Segura",
+     "start": 68.31,
+     "end": 68.59
+    },
+    {
+     "word": "aqui",
+     "start": 68.59,
+     "end": 68.98
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
