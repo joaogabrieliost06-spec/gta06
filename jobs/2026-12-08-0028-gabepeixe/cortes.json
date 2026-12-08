@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, estagiário, Japão, frango, melon pan, melão pão, Gatorade, chocolate, café, água, viralizado, viado, mano, paizão",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:01:55", "fim": "0:02:40", "titulo": "NO JAPÃO O FRANGO É SEMPRE FRESQUINHO"},
+  {"id": "02", "inicio": "0:10:40", "fim": "0:11:23", "titulo": "ESSA ÁGUA NÃO É ÁGUA"},
+  {"id": "03", "inicio": "0:11:23", "fim": "0:12:22", "titulo": "O MELON PAN É VIRALIZADO"},
+  {"id": "04", "inicio": "0:13:29", "fim": "0:14:45", "titulo": "VOU LEVAR 10 CAIXAS DESSE CHOCOLATE"},
+  {"id": "05", "inicio": "0:15:40", "fim": "0:16:40", "titulo": "NÃO TAVA NO CHÃO, VIADO!"}
+ ]
+}
