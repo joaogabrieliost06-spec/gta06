@@ -1,0 +1,12 @@
+{
+ "formato": "vertical", "layout": "auto", "legenda": false, "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Gabi, Brabox, Coringa, Stag, Japão, Monte Fuji, Fuji-Q, montanha-russa, Naruto, Disney, Six Flags, óculos meta, chip, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {"id": "01", "inicio": "0:04:04", "fim": "0:04:45", "titulo": "FECHARAM O PARQUE SÓ PRA GENTE"},
+  {"id": "02", "inicio": "0:09:13", "fim": "0:10:15", "titulo": "PEGAMOS O ÚNICO SOL DO DIA"},
+  {"id": "03", "inicio": "0:12:01", "fim": "0:12:47", "titulo": "MONTANHA-RUSSA SEM ONDE SEGURAR"},
+  {"id": "04", "inicio": "0:13:22", "fim": "0:14:18", "titulo": "EU SOU CAGÃO, NÃO GOSTO DE MONTANHA-RUSSA"},
+  {"id": "05", "inicio": "0:15:27", "fim": "0:16:20", "titulo": "ANIMAL SÓ PODE SE ESTIVER NO COLO"}
+ ]
+}
