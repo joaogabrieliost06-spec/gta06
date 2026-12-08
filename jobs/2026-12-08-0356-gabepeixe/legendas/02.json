@@ -1,0 +1,367 @@
+{
+ "segments": [
+  {
+   "start": 1.77,
+   "end": 2.6,
+   "text": "bora, bora, bora",
+   "words": [
+    {
+     "word": "bora,",
+     "start": 1.77,
+     "end": 1.93
+    },
+    {
+     "word": "bora,",
+     "start": 1.97,
+     "end": 2.25
+    },
+    {
+     "word": "bora",
+     "start": 2.25,
+     "end": 2.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.25,
+   "end": 6.41,
+   "text": "é feriado aqui, vamos",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.25,
+     "end": 5.47
+    },
+    {
+     "word": "feriado",
+     "start": 5.47,
+     "end": 5.83
+    },
+    {
+     "word": "aqui,",
+     "start": 5.83,
+     "end": 6.13
+    },
+    {
+     "word": "vamos",
+     "start": 6.21,
+     "end": 6.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.45,
+   "end": 7.6,
+   "text": "embora, todos prontos?",
+   "words": [
+    {
+     "word": "embora,",
+     "start": 6.45,
+     "end": 6.61
+    },
+    {
+     "word": "todos",
+     "start": 6.63,
+     "end": 6.79
+    },
+    {
+     "word": "prontos?",
+     "start": 6.79,
+     "end": 7.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.93,
+   "end": 11.83,
+   "text": "Olha, feriado de",
+   "words": [
+    {
+     "word": "Olha,",
+     "start": 10.93,
+     "end": 11.33
+    },
+    {
+     "word": "feriado",
+     "start": 11.51,
+     "end": 11.77
+    },
+    {
+     "word": "de",
+     "start": 11.77,
+     "end": 11.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.87,
+   "end": 12.94,
+   "text": "que pra vocês, mano?",
+   "words": [
+    {
+     "word": "que",
+     "start": 11.87,
+     "end": 11.97
+    },
+    {
+     "word": "pra",
+     "start": 11.97,
+     "end": 12.13
+    },
+    {
+     "word": "vocês,",
+     "start": 12.13,
+     "end": 12.41
+    },
+    {
+     "word": "mano?",
+     "start": 12.53,
+     "end": 12.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.01,
+   "end": 14.9,
+   "text": "Feriado de que?",
+   "words": [
+    {
+     "word": "Feriado",
+     "start": 14.01,
+     "end": 14.41
+    },
+    {
+     "word": "de",
+     "start": 14.41,
+     "end": 14.51
+    },
+    {
+     "word": "que?",
+     "start": 14.51,
+     "end": 14.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.99,
+   "end": 15.54,
+   "text": "Feriado de que",
+   "words": [
+    {
+     "word": "Feriado",
+     "start": 14.99,
+     "end": 15.39
+    },
+    {
+     "word": "de",
+     "start": 15.39,
+     "end": 15.49
+    },
+    {
+     "word": "que",
+     "start": 15.49,
+     "end": 15.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.57,
+   "end": 16.49,
+   "text": "pra vocês hoje?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 15.57,
+     "end": 15.69
+    },
+    {
+     "word": "vocês",
+     "start": 15.69,
+     "end": 15.95
+    },
+    {
+     "word": "hoje?",
+     "start": 15.95,
+     "end": 16.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.53,
+   "end": 17.13,
+   "text": "aqui?",
+   "words": [
+    {
+     "word": "aqui?",
+     "start": 16.53,
+     "end": 17.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.6,
+   "end": 26.65,
+   "text": "Ah, padroeira?",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 25.6,
+     "end": 26.0
+    },
+    {
+     "word": "padroeira?",
+     "start": 26.0,
+     "end": 26.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.96,
+   "end": 28.4,
+   "text": "Mas é feriado aqui",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 26.96,
+     "end": 27.36
+    },
+    {
+     "word": "é",
+     "start": 27.36,
+     "end": 27.54
+    },
+    {
+     "word": "feriado",
+     "start": 27.54,
+     "end": 28.02
+    },
+    {
+     "word": "aqui",
+     "start": 28.02,
+     "end": 28.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.44,
+   "end": 29.3,
+   "text": "em São Paulão",
+   "words": [
+    {
+     "word": "em",
+     "start": 28.44,
+     "end": 28.58
+    },
+    {
+     "word": "São",
+     "start": 28.58,
+     "end": 28.7
+    },
+    {
+     "word": "Paulão",
+     "start": 28.7,
+     "end": 29.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.34,
+   "end": 29.88,
+   "text": "aniversário de",
+   "words": [
+    {
+     "word": "aniversário",
+     "start": 29.34,
+     "end": 29.78
+    },
+    {
+     "word": "de",
+     "start": 29.78,
+     "end": 29.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.92,
+   "end": 31.24,
+   "text": "Ah, pô, mas",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 29.92,
+     "end": 30.2
+    },
+    {
+     "word": "pô,",
+     "start": 30.56,
+     "end": 30.74
+    },
+    {
+     "word": "mas",
+     "start": 31.16,
+     "end": 31.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.28,
+   "end": 31.78,
+   "text": "é só pra algumas",
+   "words": [
+    {
+     "word": "é",
+     "start": 31.28,
+     "end": 31.4
+    },
+    {
+     "word": "só",
+     "start": 31.4,
+     "end": 31.54
+    },
+    {
+     "word": "pra",
+     "start": 31.54,
+     "end": 31.64
+    },
+    {
+     "word": "algumas",
+     "start": 31.64,
+     "end": 31.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.82,
+   "end": 32.95,
+   "text": "pessoas, pô",
+   "words": [
+    {
+     "word": "pessoas,",
+     "start": 31.82,
+     "end": 32.3
+    },
+    {
+     "word": "pô",
+     "start": 32.54,
+     "end": 32.95
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
