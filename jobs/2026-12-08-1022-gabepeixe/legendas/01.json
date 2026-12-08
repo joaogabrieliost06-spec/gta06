@@ -1,0 +1,553 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 0.59,
+   "text": "Eu não consigo",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.11,
+     "end": 0.33
+    },
+    {
+     "word": "não",
+     "start": 0.33,
+     "end": 0.39
+    },
+    {
+     "word": "consigo",
+     "start": 0.39,
+     "end": 0.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.63,
+   "end": 1.21,
+   "text": "nem comprar cueca",
+   "words": [
+    {
+     "word": "nem",
+     "start": 0.63,
+     "end": 0.75
+    },
+    {
+     "word": "comprar",
+     "start": 0.75,
+     "end": 0.95
+    },
+    {
+     "word": "cueca",
+     "start": 0.95,
+     "end": 1.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.25,
+   "end": 1.88,
+   "text": "mais hoje",
+   "words": [
+    {
+     "word": "mais",
+     "start": 1.25,
+     "end": 1.41
+    },
+    {
+     "word": "hoje",
+     "start": 1.41,
+     "end": 1.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.34,
+   "end": 3.98,
+   "text": "eu precisaria",
+   "words": [
+    {
+     "word": "eu",
+     "start": 3.34,
+     "end": 3.4
+    },
+    {
+     "word": "precisaria",
+     "start": 3.4,
+     "end": 3.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.02,
+   "end": 4.74,
+   "text": "comprar uma cueca",
+   "words": [
+    {
+     "word": "comprar",
+     "start": 4.02,
+     "end": 4.34
+    },
+    {
+     "word": "uma",
+     "start": 4.34,
+     "end": 4.46
+    },
+    {
+     "word": "cueca",
+     "start": 4.46,
+     "end": 4.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.78,
+   "end": 5.5,
+   "text": "mas aqui não é o lugar",
+   "words": [
+    {
+     "word": "mas",
+     "start": 4.78,
+     "end": 4.86
+    },
+    {
+     "word": "aqui",
+     "start": 4.86,
+     "end": 5.12
+    },
+    {
+     "word": "não",
+     "start": 5.12,
+     "end": 5.26
+    },
+    {
+     "word": "é",
+     "start": 5.26,
+     "end": 5.34
+    },
+    {
+     "word": "o",
+     "start": 5.34,
+     "end": 5.4
+    },
+    {
+     "word": "lugar",
+     "start": 5.4,
+     "end": 5.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.54,
+   "end": 6.49,
+   "text": "pra comprar cueca",
+   "words": [
+    {
+     "word": "pra",
+     "start": 5.54,
+     "end": 5.64
+    },
+    {
+     "word": "comprar",
+     "start": 5.64,
+     "end": 5.84
+    },
+    {
+     "word": "cueca",
+     "start": 5.84,
+     "end": 6.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.84,
+   "end": 10.34,
+   "text": "cueca tem que ser",
+   "words": [
+    {
+     "word": "cueca",
+     "start": 9.84,
+     "end": 10.06
+    },
+    {
+     "word": "tem",
+     "start": 10.06,
+     "end": 10.18
+    },
+    {
+     "word": "que",
+     "start": 10.18,
+     "end": 10.26
+    },
+    {
+     "word": "ser",
+     "start": 10.26,
+     "end": 10.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.38,
+   "end": 11.63,
+   "text": "na Uniqlo",
+   "words": [
+    {
+     "word": "na",
+     "start": 10.38,
+     "end": 10.6
+    },
+    {
+     "word": "Uniqlo",
+     "start": 10.6,
+     "end": 11.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.21,
+   "end": 16.64,
+   "text": "Que loucura",
+   "words": [
+    {
+     "word": "Que",
+     "start": 13.21,
+     "end": 13.51
+    },
+    {
+     "word": "loucura",
+     "start": 13.51,
+     "end": 16.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.82,
+   "end": 17.43,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 16.82,
+     "end": 17.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.94,
+   "end": 18.55,
+   "text": "Senão aqui não tá",
+   "words": [
+    {
+     "word": "Senão",
+     "start": 17.94,
+     "end": 18.22
+    },
+    {
+     "word": "aqui",
+     "start": 18.22,
+     "end": 18.38
+    },
+    {
+     "word": "não",
+     "start": 18.38,
+     "end": 18.5
+    },
+    {
+     "word": "tá",
+     "start": 18.5,
+     "end": 18.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.58,
+   "end": 19.54,
+   "text": "bom não, viu bichão",
+   "words": [
+    {
+     "word": "bom",
+     "start": 18.58,
+     "end": 18.8
+    },
+    {
+     "word": "não,",
+     "start": 18.8,
+     "end": 18.92
+    },
+    {
+     "word": "viu",
+     "start": 19.04,
+     "end": 19.09
+    },
+    {
+     "word": "bichão",
+     "start": 19.09,
+     "end": 19.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.58,
+   "end": 20.51,
+   "text": "tem que sair daqui",
+   "words": [
+    {
+     "word": "tem",
+     "start": 19.58,
+     "end": 19.74
+    },
+    {
+     "word": "que",
+     "start": 19.74,
+     "end": 19.8
+    },
+    {
+     "word": "sair",
+     "start": 19.8,
+     "end": 19.96
+    },
+    {
+     "word": "daqui",
+     "start": 19.96,
+     "end": 20.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.56,
+   "end": 23.6,
+   "text": "Moleque, dá até",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 22.56,
+     "end": 22.96
+    },
+    {
+     "word": "dá",
+     "start": 23.32,
+     "end": 23.46
+    },
+    {
+     "word": "até",
+     "start": 23.46,
+     "end": 23.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.64,
+   "end": 24.44,
+   "text": "preguiça de tirar",
+   "words": [
+    {
+     "word": "preguiça",
+     "start": 23.64,
+     "end": 24.14
+    },
+    {
+     "word": "de",
+     "start": 24.14,
+     "end": 24.24
+    },
+    {
+     "word": "tirar",
+     "start": 24.24,
+     "end": 24.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.48,
+   "end": 25.67,
+   "text": "esse carro, velho",
+   "words": [
+    {
+     "word": "esse",
+     "start": 24.48,
+     "end": 24.66
+    },
+    {
+     "word": "carro,",
+     "start": 24.66,
+     "end": 24.92
+    },
+    {
+     "word": "velho",
+     "start": 24.94,
+     "end": 25.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.85,
+   "end": 27.65,
+   "text": "Volta de Uber",
+   "words": [
+    {
+     "word": "Volta",
+     "start": 26.85,
+     "end": 27.19
+    },
+    {
+     "word": "de",
+     "start": 27.19,
+     "end": 27.37
+    },
+    {
+     "word": "Uber",
+     "start": 27.37,
+     "end": 27.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.69,
+   "end": 28.42,
+   "text": "pra casa",
+   "words": [
+    {
+     "word": "pra",
+     "start": 27.69,
+     "end": 27.87
+    },
+    {
+     "word": "casa",
+     "start": 27.87,
+     "end": 28.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.13,
+   "end": 30.66,
+   "text": "Tô nem zoando Não",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 29.13,
+     "end": 29.53
+    },
+    {
+     "word": "nem",
+     "start": 29.53,
+     "end": 29.63
+    },
+    {
+     "word": "zoando",
+     "start": 29.63,
+     "end": 29.99
+    },
+    {
+     "word": "Não",
+     "start": 29.99,
+     "end": 30.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.19,
+   "end": 32.31,
+   "text": "até vim descer aqui",
+   "words": [
+    {
+     "word": "até",
+     "start": 31.19,
+     "end": 31.39
+    },
+    {
+     "word": "vim",
+     "start": 31.39,
+     "end": 31.83
+    },
+    {
+     "word": "descer",
+     "start": 31.83,
+     "end": 32.21
+    },
+    {
+     "word": "aqui",
+     "start": 32.21,
+     "end": 32.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.35,
+   "end": 32.97,
+   "text": "e pegar o carro",
+   "words": [
+    {
+     "word": "e",
+     "start": 32.35,
+     "end": 32.45
+    },
+    {
+     "word": "pegar",
+     "start": 32.45,
+     "end": 32.61
+    },
+    {
+     "word": "o",
+     "start": 32.61,
+     "end": 32.71
+    },
+    {
+     "word": "carro",
+     "start": 32.71,
+     "end": 32.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.01,
+   "end": 34.14,
+   "text": "puta que o pariu",
+   "words": [
+    {
+     "word": "puta",
+     "start": 33.01,
+     "end": 33.35
+    },
+    {
+     "word": "que",
+     "start": 33.35,
+     "end": 33.55
+    },
+    {
+     "word": "o",
+     "start": 33.55,
+     "end": 33.63
+    },
+    {
+     "word": "pariu",
+     "start": 33.63,
+     "end": 34.14
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

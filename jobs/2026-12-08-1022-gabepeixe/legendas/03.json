@@ -1,0 +1,879 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.38,
+   "text": "Pô, mano, você fez",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 0.0,
+     "end": 0.46
+    },
+    {
+     "word": "mano,",
+     "start": 0.46,
+     "end": 0.66
+    },
+    {
+     "word": "você",
+     "start": 1.0,
+     "end": 1.24
+    },
+    {
+     "word": "fez",
+     "start": 1.24,
+     "end": 1.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.42,
+   "end": 1.96,
+   "text": "a barba?",
+   "words": [
+    {
+     "word": "a",
+     "start": 1.42,
+     "end": 1.54
+    },
+    {
+     "word": "barba?",
+     "start": 1.54,
+     "end": 1.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.0,
+   "end": 3.54,
+   "text": "isso viado, que isso",
+   "words": [
+    {
+     "word": "isso",
+     "start": 2.0,
+     "end": 2.26
+    },
+    {
+     "word": "viado,",
+     "start": 2.26,
+     "end": 2.84
+    },
+    {
+     "word": "que",
+     "start": 3.08,
+     "end": 3.16
+    },
+    {
+     "word": "isso",
+     "start": 3.16,
+     "end": 3.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.58,
+   "end": 5.04,
+   "text": "mano, spawnou",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 3.58,
+     "end": 4.04
+    },
+    {
+     "word": "spawnou",
+     "start": 4.16,
+     "end": 5.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.08,
+   "end": 6.25,
+   "text": "do nada mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 5.08,
+     "end": 5.22
+    },
+    {
+     "word": "nada",
+     "start": 5.22,
+     "end": 5.62
+    },
+    {
+     "word": "mano",
+     "start": 5.62,
+     "end": 6.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.11,
+   "end": 8.4,
+   "text": "pessoal Que",
+   "words": [
+    {
+     "word": "pessoal",
+     "start": 7.11,
+     "end": 7.51
+    },
+    {
+     "word": "Que",
+     "start": 7.51,
+     "end": 8.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.49,
+   "end": 9.19,
+   "text": "isso mano, eu não",
+   "words": [
+    {
+     "word": "isso",
+     "start": 8.49,
+     "end": 8.73
+    },
+    {
+     "word": "mano,",
+     "start": 8.73,
+     "end": 8.95
+    },
+    {
+     "word": "eu",
+     "start": 8.99,
+     "end": 9.09
+    },
+    {
+     "word": "não",
+     "start": 9.09,
+     "end": 9.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.23,
+   "end": 10.34,
+   "text": "sei gravar nada aqui",
+   "words": [
+    {
+     "word": "sei",
+     "start": 9.23,
+     "end": 9.37
+    },
+    {
+     "word": "gravar",
+     "start": 9.37,
+     "end": 9.57
+    },
+    {
+     "word": "nada",
+     "start": 9.57,
+     "end": 9.83
+    },
+    {
+     "word": "aqui",
+     "start": 9.83,
+     "end": 10.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.98,
+   "end": 13.06,
+   "text": "Moleque, fui mijar",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 11.98,
+     "end": 12.38
+    },
+    {
+     "word": "fui",
+     "start": 12.5,
+     "end": 12.74
+    },
+    {
+     "word": "mijar",
+     "start": 12.74,
+     "end": 13.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.1,
+   "end": 14.04,
+   "text": "e o maluco spawnou",
+   "words": [
+    {
+     "word": "e",
+     "start": 13.1,
+     "end": 13.25
+    },
+    {
+     "word": "o",
+     "start": 13.25,
+     "end": 13.3
+    },
+    {
+     "word": "maluco",
+     "start": 13.3,
+     "end": 13.44
+    },
+    {
+     "word": "spawnou",
+     "start": 13.44,
+     "end": 14.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.08,
+   "end": 14.97,
+   "text": "aqui mano",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 14.08,
+     "end": 14.38
+    },
+    {
+     "word": "mano",
+     "start": 14.38,
+     "end": 14.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.97,
+   "end": 16.81,
+   "text": "Como que você veio",
+   "words": [
+    {
+     "word": "Como",
+     "start": 15.97,
+     "end": 16.37
+    },
+    {
+     "word": "que",
+     "start": 16.37,
+     "end": 16.55
+    },
+    {
+     "word": "você",
+     "start": 16.55,
+     "end": 16.63
+    },
+    {
+     "word": "veio",
+     "start": 16.63,
+     "end": 16.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.85,
+   "end": 17.41,
+   "text": "até aqui e como",
+   "words": [
+    {
+     "word": "até",
+     "start": 16.85,
+     "end": 17.03
+    },
+    {
+     "word": "aqui",
+     "start": 17.03,
+     "end": 17.23
+    },
+    {
+     "word": "e",
+     "start": 17.23,
+     "end": 17.31
+    },
+    {
+     "word": "como",
+     "start": 17.31,
+     "end": 17.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.45,
+   "end": 18.54,
+   "text": "você sabia que a gente tava aqui?",
+   "words": [
+    {
+     "word": "você",
+     "start": 17.45,
+     "end": 17.55
+    },
+    {
+     "word": "sabia",
+     "start": 17.55,
+     "end": 17.73
+    },
+    {
+     "word": "que",
+     "start": 17.73,
+     "end": 17.83
+    },
+    {
+     "word": "a",
+     "start": 17.83,
+     "end": 17.93
+    },
+    {
+     "word": "gente",
+     "start": 17.93,
+     "end": 18.08
+    },
+    {
+     "word": "tava",
+     "start": 18.08,
+     "end": 18.13
+    },
+    {
+     "word": "aqui?",
+     "start": 18.13,
+     "end": 18.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.71,
+   "end": 19.51,
+   "text": "Como que veio até",
+   "words": [
+    {
+     "word": "Como",
+     "start": 18.71,
+     "end": 19.11
+    },
+    {
+     "word": "que",
+     "start": 19.11,
+     "end": 19.27
+    },
+    {
+     "word": "veio",
+     "start": 19.27,
+     "end": 19.41
+    },
+    {
+     "word": "até",
+     "start": 19.41,
+     "end": 19.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.55,
+   "end": 20.01,
+   "text": "aqui e como você",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 19.55,
+     "end": 19.73
+    },
+    {
+     "word": "e",
+     "start": 19.73,
+     "end": 19.83
+    },
+    {
+     "word": "como",
+     "start": 19.83,
+     "end": 19.93
+    },
+    {
+     "word": "você",
+     "start": 19.93,
+     "end": 20.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.05,
+   "end": 20.65,
+   "text": "sabia?",
+   "words": [
+    {
+     "word": "sabia?",
+     "start": 20.05,
+     "end": 20.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.21,
+   "end": 22.28,
+   "text": "Em tempo real?",
+   "words": [
+    {
+     "word": "Em",
+     "start": 21.21,
+     "end": 21.61
+    },
+    {
+     "word": "tempo",
+     "start": 21.61,
+     "end": 21.81
+    },
+    {
+     "word": "real?",
+     "start": 21.81,
+     "end": 22.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.33,
+   "end": 23.08,
+   "text": "Tempo real",
+   "words": [
+    {
+     "word": "Tempo",
+     "start": 22.33,
+     "end": 22.63
+    },
+    {
+     "word": "real",
+     "start": 22.63,
+     "end": 23.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.29,
+   "end": 23.97,
+   "text": "Mas eu tava",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 23.29,
+     "end": 23.69
+    },
+    {
+     "word": "eu",
+     "start": 23.69,
+     "end": 23.85
+    },
+    {
+     "word": "tava",
+     "start": 23.85,
+     "end": 23.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.01,
+   "end": 25.23,
+   "text": "17 minutos mano, eu",
+   "words": [
+    {
+     "word": "17",
+     "start": 24.01,
+     "end": 24.37
+    },
+    {
+     "word": "minutos",
+     "start": 24.37,
+     "end": 24.89
+    },
+    {
+     "word": "mano,",
+     "start": 24.89,
+     "end": 25.05
+    },
+    {
+     "word": "eu",
+     "start": 25.07,
+     "end": 25.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.27,
+   "end": 26.45,
+   "text": "corri Você foi",
+   "words": [
+    {
+     "word": "corri",
+     "start": 25.27,
+     "end": 25.55
+    },
+    {
+     "word": "Você",
+     "start": 25.55,
+     "end": 26.19
+    },
+    {
+     "word": "foi",
+     "start": 26.19,
+     "end": 26.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.49,
+   "end": 27.03,
+   "text": "correndo?",
+   "words": [
+    {
+     "word": "correndo?",
+     "start": 26.49,
+     "end": 27.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.07,
+   "end": 27.94,
+   "text": "Eu vim correndo, eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 27.07,
+     "end": 27.23
+    },
+    {
+     "word": "vim",
+     "start": 27.23,
+     "end": 27.41
+    },
+    {
+     "word": "correndo,",
+     "start": 27.41,
+     "end": 27.77
+    },
+    {
+     "word": "eu",
+     "start": 27.89,
+     "end": 27.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.91,
+   "end": 28.98,
+   "text": "tava em 15 mano",
+   "words": [
+    {
+     "word": "tava",
+     "start": 27.91,
+     "end": 28.03
+    },
+    {
+     "word": "em",
+     "start": 28.03,
+     "end": 28.19
+    },
+    {
+     "word": "15",
+     "start": 28.19,
+     "end": 28.39
+    },
+    {
+     "word": "mano",
+     "start": 28.39,
+     "end": 28.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.29,
+   "end": 29.95,
+   "text": "Mas aqui é",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 29.29,
+     "end": 29.73
+    },
+    {
+     "word": "aqui",
+     "start": 29.73,
+     "end": 29.87
+    },
+    {
+     "word": "é",
+     "start": 29.87,
+     "end": 29.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.99,
+   "end": 32.09,
+   "text": "o que? Aqui é Tóquio, vocês",
+   "words": [
+    {
+     "word": "o",
+     "start": 29.99,
+     "end": 30.01
+    },
+    {
+     "word": "que?",
+     "start": 30.01,
+     "end": 30.09
+    },
+    {
+     "word": "Aqui",
+     "start": 30.43,
+     "end": 30.87
+    },
+    {
+     "word": "é",
+     "start": 30.87,
+     "end": 31.05
+    },
+    {
+     "word": "Tóquio,",
+     "start": 31.05,
+     "end": 31.61
+    },
+    {
+     "word": "vocês",
+     "start": 31.61,
+     "end": 32.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.13,
+   "end": 33.03,
+   "text": "estão lá na estação",
+   "words": [
+    {
+     "word": "estão",
+     "start": 32.13,
+     "end": 32.35
+    },
+    {
+     "word": "lá",
+     "start": 32.35,
+     "end": 32.57
+    },
+    {
+     "word": "na",
+     "start": 32.57,
+     "end": 32.69
+    },
+    {
+     "word": "estação",
+     "start": 32.69,
+     "end": 33.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.07,
+   "end": 33.84,
+   "text": "de Tóquio",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.07,
+     "end": 33.21
+    },
+    {
+     "word": "Tóquio",
+     "start": 33.21,
+     "end": 33.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.19,
+   "end": 35.49,
+   "text": "Mas Ginza é",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 34.19,
+     "end": 35.05
+    },
+    {
+     "word": "Ginza",
+     "start": 35.05,
+     "end": 35.43
+    },
+    {
+     "word": "é",
+     "start": 35.43,
+     "end": 35.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.53,
+   "end": 36.92,
+   "text": "o que? Ginza é o quê?",
+   "words": [
+    {
+     "word": "o",
+     "start": 35.53,
+     "end": 35.59
+    },
+    {
+     "word": "que?",
+     "start": 35.59,
+     "end": 35.67
+    },
+    {
+     "word": "Ginza",
+     "start": 35.99,
+     "end": 36.41
+    },
+    {
+     "word": "é",
+     "start": 36.41,
+     "end": 36.51
+    },
+    {
+     "word": "o",
+     "start": 36.51,
+     "end": 36.57
+    },
+    {
+     "word": "quê?",
+     "start": 36.57,
+     "end": 36.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.75,
+   "end": 39.74,
+   "text": "E nós está onde?",
+   "words": [
+    {
+     "word": "E",
+     "start": 38.75,
+     "end": 38.97
+    },
+    {
+     "word": "nós",
+     "start": 38.97,
+     "end": 39.13
+    },
+    {
+     "word": "está",
+     "start": 39.13,
+     "end": 39.25
+    },
+    {
+     "word": "onde?",
+     "start": 39.25,
+     "end": 39.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.05,
+   "end": 42.81,
+   "text": "Mas não está",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 41.05,
+     "end": 41.49
+    },
+    {
+     "word": "não",
+     "start": 41.49,
+     "end": 41.93
+    },
+    {
+     "word": "está",
+     "start": 41.93,
+     "end": 42.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.85,
+   "end": 43.52,
+   "text": "em Ginza",
+   "words": [
+    {
+     "word": "em",
+     "start": 42.85,
+     "end": 42.95
+    },
+    {
+     "word": "Ginza",
+     "start": 42.95,
+     "end": 43.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.97,
+   "end": 45.14,
+   "text": "está perto de Ginza",
+   "words": [
+    {
+     "word": "está",
+     "start": 43.97,
+     "end": 44.11
+    },
+    {
+     "word": "perto",
+     "start": 44.11,
+     "end": 44.43
+    },
+    {
+     "word": "de",
+     "start": 44.43,
+     "end": 44.61
+    },
+    {
+     "word": "Ginza",
+     "start": 44.61,
+     "end": 45.14
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
