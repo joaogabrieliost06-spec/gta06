@@ -1,0 +1,699 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "text": "Verão",
+   "words": [
+    {
+     "word": "Verão",
+     "start": 0.0,
+     "end": 0.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.18,
+   "end": 1.79,
+   "text": "Verão",
+   "words": [
+    {
+     "word": "Verão",
+     "start": 1.18,
+     "end": 1.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.39,
+   "end": 3.15,
+   "text": "Verão anoitece",
+   "words": [
+    {
+     "word": "Verão",
+     "start": 2.39,
+     "end": 2.75
+    },
+    {
+     "word": "anoitece",
+     "start": 2.75,
+     "end": 3.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.19,
+   "end": 4.14,
+   "text": "lá pra umas 7",
+   "words": [
+    {
+     "word": "lá",
+     "start": 3.19,
+     "end": 3.33
+    },
+    {
+     "word": "pra",
+     "start": 3.33,
+     "end": 3.41
+    },
+    {
+     "word": "umas",
+     "start": 3.41,
+     "end": 3.65
+    },
+    {
+     "word": "7",
+     "start": 3.65,
+     "end": 4.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.97,
+   "end": 5.76,
+   "text": "Ah, legal",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 4.97,
+     "end": 5.21
+    },
+    {
+     "word": "legal",
+     "start": 5.35,
+     "end": 5.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.03,
+   "end": 7.05,
+   "text": "Pelo menos uma vez",
+   "words": [
+    {
+     "word": "Pelo",
+     "start": 6.03,
+     "end": 6.39
+    },
+    {
+     "word": "menos",
+     "start": 6.39,
+     "end": 6.65
+    },
+    {
+     "word": "uma",
+     "start": 6.65,
+     "end": 6.87
+    },
+    {
+     "word": "vez",
+     "start": 6.87,
+     "end": 7.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.09,
+   "end": 7.79,
+   "text": "no ano, ele tem",
+   "words": [
+    {
+     "word": "no",
+     "start": 7.09,
+     "end": 7.21
+    },
+    {
+     "word": "ano,",
+     "start": 7.21,
+     "end": 7.37
+    },
+    {
+     "word": "ele",
+     "start": 7.51,
+     "end": 7.59
+    },
+    {
+     "word": "tem",
+     "start": 7.59,
+     "end": 7.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.83,
+   "end": 8.33,
+   "text": "uma temporada",
+   "words": [
+    {
+     "word": "uma",
+     "start": 7.83,
+     "end": 7.93
+    },
+    {
+     "word": "temporada",
+     "start": 7.93,
+     "end": 8.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.37,
+   "end": 9.27,
+   "text": "de anoitecer mais tarde",
+   "words": [
+    {
+     "word": "de",
+     "start": 8.37,
+     "end": 8.53
+    },
+    {
+     "word": "anoitecer",
+     "start": 8.53,
+     "end": 8.93
+    },
+    {
+     "word": "mais",
+     "start": 8.93,
+     "end": 9.11
+    },
+    {
+     "word": "tarde",
+     "start": 9.11,
+     "end": 9.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.31,
+   "end": 9.81,
+   "text": "Sim, só que",
+   "words": [
+    {
+     "word": "Sim,",
+     "start": 9.31,
+     "end": 9.47
+    },
+    {
+     "word": "só",
+     "start": 9.59,
+     "end": 9.75
+    },
+    {
+     "word": "que",
+     "start": 9.75,
+     "end": 9.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.85,
+   "end": 10.58,
+   "text": "é o inferno",
+   "words": [
+    {
+     "word": "é",
+     "start": 9.85,
+     "end": 9.91
+    },
+    {
+     "word": "o",
+     "start": 9.91,
+     "end": 9.96
+    },
+    {
+     "word": "inferno",
+     "start": 9.96,
+     "end": 10.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.9,
+   "end": 11.44,
+   "text": "Por quê?",
+   "words": [
+    {
+     "word": "Por",
+     "start": 10.9,
+     "end": 11.02
+    },
+    {
+     "word": "quê?",
+     "start": 11.02,
+     "end": 11.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.48,
+   "end": 12.06,
+   "text": "O calor daqui",
+   "words": [
+    {
+     "word": "O",
+     "start": 11.48,
+     "end": 11.7
+    },
+    {
+     "word": "calor",
+     "start": 11.7,
+     "end": 11.88
+    },
+    {
+     "word": "daqui",
+     "start": 11.88,
+     "end": 12.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.1,
+   "end": 13.75,
+   "text": "é incrivelmente",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.1,
+     "end": 12.54
+    },
+    {
+     "word": "incrivelmente",
+     "start": 12.85,
+     "end": 13.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.79,
+   "end": 14.54,
+   "text": "horrível",
+   "words": [
+    {
+     "word": "horrível",
+     "start": 13.79,
+     "end": 14.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.75,
+   "end": 15.35,
+   "text": "Sério?",
+   "words": [
+    {
+     "word": "Sério?",
+     "start": 14.75,
+     "end": 15.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.47,
+   "end": 17.24,
+   "text": "É seco e abafado",
+   "words": [
+    {
+     "word": "É",
+     "start": 15.47,
+     "end": 15.75
+    },
+    {
+     "word": "seco",
+     "start": 15.75,
+     "end": 16.37
+    },
+    {
+     "word": "e",
+     "start": 16.37,
+     "end": 16.43
+    },
+    {
+     "word": "abafado",
+     "start": 16.43,
+     "end": 17.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.03,
+   "end": 18.71,
+   "text": "Você sai na rua",
+   "words": [
+    {
+     "word": "Você",
+     "start": 18.03,
+     "end": 18.13
+    },
+    {
+     "word": "sai",
+     "start": 18.13,
+     "end": 18.31
+    },
+    {
+     "word": "na",
+     "start": 18.31,
+     "end": 18.43
+    },
+    {
+     "word": "rua",
+     "start": 18.43,
+     "end": 18.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.75,
+   "end": 19.45,
+   "text": "parece que você tá",
+   "words": [
+    {
+     "word": "parece",
+     "start": 18.75,
+     "end": 18.97
+    },
+    {
+     "word": "que",
+     "start": 18.97,
+     "end": 19.15
+    },
+    {
+     "word": "você",
+     "start": 19.15,
+     "end": 19.25
+    },
+    {
+     "word": "tá",
+     "start": 19.25,
+     "end": 19.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.49,
+   "end": 20.59,
+   "text": "no inferno",
+   "words": [
+    {
+     "word": "no",
+     "start": 19.49,
+     "end": 20.09
+    },
+    {
+     "word": "inferno",
+     "start": 20.09,
+     "end": 20.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.63,
+   "end": 21.77,
+   "text": "Deixa eu te perguntar, Yuri",
+   "words": [
+    {
+     "word": "Deixa",
+     "start": 20.63,
+     "end": 20.83
+    },
+    {
+     "word": "eu",
+     "start": 20.83,
+     "end": 20.99
+    },
+    {
+     "word": "te",
+     "start": 20.99,
+     "end": 21.07
+    },
+    {
+     "word": "perguntar,",
+     "start": 21.07,
+     "end": 21.55
+    },
+    {
+     "word": "Yuri",
+     "start": 21.63,
+     "end": 21.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.81,
+   "end": 22.81,
+   "text": "A gente precisa lá pra comprar esse",
+   "words": [
+    {
+     "word": "A",
+     "start": 21.81,
+     "end": 21.89
+    },
+    {
+     "word": "gente",
+     "start": 21.89,
+     "end": 21.95
+    },
+    {
+     "word": "precisa",
+     "start": 21.95,
+     "end": 22.23
+    },
+    {
+     "word": "lá",
+     "start": 22.23,
+     "end": 22.43
+    },
+    {
+     "word": "pra",
+     "start": 22.43,
+     "end": 22.53
+    },
+    {
+     "word": "comprar",
+     "start": 22.53,
+     "end": 22.73
+    },
+    {
+     "word": "esse",
+     "start": 22.73,
+     "end": 22.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.85,
+   "end": 23.33,
+   "text": "remédio direito",
+   "words": [
+    {
+     "word": "remédio",
+     "start": 22.85,
+     "end": 23.07
+    },
+    {
+     "word": "direito",
+     "start": 23.07,
+     "end": 23.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.37,
+   "end": 24.24,
+   "text": "Não, fiquem aí que eu",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 23.37,
+     "end": 23.53
+    },
+    {
+     "word": "fiquem",
+     "start": 23.65,
+     "end": 23.91
+    },
+    {
+     "word": "aí",
+     "start": 23.91,
+     "end": 24.05
+    },
+    {
+     "word": "que",
+     "start": 24.05,
+     "end": 24.19
+    },
+    {
+     "word": "eu",
+     "start": 24.19,
+     "end": 24.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.27,
+   "end": 24.87,
+   "text": "vou lá",
+   "words": [
+    {
+     "word": "vou",
+     "start": 24.27,
+     "end": 24.39
+    },
+    {
+     "word": "lá",
+     "start": 24.39,
+     "end": 24.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.93,
+   "end": 25.76,
+   "text": "Vou lá com o Giovanni",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 24.93,
+     "end": 25.13
+    },
+    {
+     "word": "lá",
+     "start": 25.13,
+     "end": 25.19
+    },
+    {
+     "word": "com",
+     "start": 25.19,
+     "end": 25.29
+    },
+    {
+     "word": "o",
+     "start": 25.29,
+     "end": 25.34
+    },
+    {
+     "word": "Giovanni",
+     "start": 25.34,
+     "end": 25.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.67,
+   "end": 29.35,
+   "text": "Eu vou lá",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 28.67,
+     "end": 28.93
+    },
+    {
+     "word": "vou",
+     "start": 28.93,
+     "end": 29.27
+    },
+    {
+     "word": "lá",
+     "start": 29.27,
+     "end": 29.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.39,
+   "end": 30.69,
+   "text": "pra mostrar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 29.39,
+     "end": 29.89
+    },
+    {
+     "word": "mostrar",
+     "start": 29.89,
+     "end": 30.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.73,
+   "end": 31.38,
+   "text": "as coisas",
+   "words": [
+    {
+     "word": "as",
+     "start": 30.73,
+     "end": 30.91
+    },
+    {
+     "word": "coisas",
+     "start": 30.91,
+     "end": 31.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.97,
+   "end": 33.46,
+   "text": "Você vai ficar batendo papo",
+   "words": [
+    {
+     "word": "Você",
+     "start": 31.97,
+     "end": 32.33
+    },
+    {
+     "word": "vai",
+     "start": 32.33,
+     "end": 32.51
+    },
+    {
+     "word": "ficar",
+     "start": 32.51,
+     "end": 32.67
+    },
+    {
+     "word": "batendo",
+     "start": 32.67,
+     "end": 32.91
+    },
+    {
+     "word": "papo",
+     "start": 32.91,
+     "end": 33.46
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
