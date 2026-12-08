@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Marathon, Bungie, Arc Raiders, mata-mata, TDM, modo zona, contrato, facção, Arachne, corredor, sniper, shield, headshot, sense, superaquecer, burst, armadura pesada, super corrida, LoL, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:45",
+   "fim": "0:01:30",
+   "titulo": "O CARA DEVE JOGAR TODO DIA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:04:30",
+   "fim": "0:05:35",
+   "titulo": "GANHAMOS DE SNIPER, TRANQUILAÇO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:13:05",
+   "fim": "0:14:30",
+   "titulo": "ARC RAIDERS MORREU PRA MARATHON CORRER"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:00",
+   "fim": "0:17:30",
+   "titulo": "VAI JOGAR OUTRA COISA"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:50",
+   "fim": "0:19:10",
+   "titulo": "POR QUE ESSE PERSONAGEM NÃO CORRE?"
+  }
+ ]
+}
