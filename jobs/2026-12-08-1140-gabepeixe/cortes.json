@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Brabox, Coringa, Stag, Yuri, Giovanni, Davi, Refém, leilão, Skyline, Silvia, drift, CNH, Harry Potter, feijõezinhos de todos os sabores, teste social, Shibuya",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:03:22",
+   "fim": "0:04:41",
+   "titulo": "CARRO QUE TODO MUNDO TEM? NÃO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:39",
+   "fim": "0:06:33",
+   "titulo": "A CARTEIRA DELE CAIU DO CÉU"
+  },
+  {
+   "id": "03",
+   "inicio": "0:08:08",
+   "fim": "0:09:35",
+   "titulo": "A BALA COM GOSTO DE VÔMITO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:11:08",
+   "fim": "0:12:36",
+   "titulo": "TESTE SOCIAL DO CELULAR"
+  }
+ ]
+}
