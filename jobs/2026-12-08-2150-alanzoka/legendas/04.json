@@ -1,0 +1,874 @@
+{
+ "segments": [
+  {
+   "start": 1.62,
+   "end": 2.17,
+   "text": "ali, velho. Onde é que",
+   "words": [
+    {
+     "word": "ali,",
+     "start": 1.62,
+     "end": 1.78
+    },
+    {
+     "word": "velho.",
+     "start": 1.86,
+     "end": 1.91
+    },
+    {
+     "word": "Onde",
+     "start": 1.96,
+     "end": 2.06
+    },
+    {
+     "word": "é",
+     "start": 2.06,
+     "end": 2.12
+    },
+    {
+     "word": "que",
+     "start": 2.12,
+     "end": 2.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.18,
+   "end": 3.14,
+   "text": "a fábrica do tenor",
+   "words": [
+    {
+     "word": "a",
+     "start": 2.18,
+     "end": 2.28
+    },
+    {
+     "word": "fábrica",
+     "start": 2.28,
+     "end": 2.56
+    },
+    {
+     "word": "do",
+     "start": 2.56,
+     "end": 2.7
+    },
+    {
+     "word": "tenor",
+     "start": 2.7,
+     "end": 3.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.18,
+   "end": 3.78,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 3.18,
+     "end": 3.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.27,
+   "end": 6.83,
+   "text": "Mano, a gente não vai",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 6.27,
+     "end": 6.51
+    },
+    {
+     "word": "a",
+     "start": 6.55,
+     "end": 6.6
+    },
+    {
+     "word": "gente",
+     "start": 6.6,
+     "end": 6.65
+    },
+    {
+     "word": "não",
+     "start": 6.65,
+     "end": 6.73
+    },
+    {
+     "word": "vai",
+     "start": 6.73,
+     "end": 6.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.87,
+   "end": 7.35,
+   "text": "zerar esse jogo",
+   "words": [
+    {
+     "word": "zerar",
+     "start": 6.87,
+     "end": 7.05
+    },
+    {
+     "word": "esse",
+     "start": 7.05,
+     "end": 7.19
+    },
+    {
+     "word": "jogo",
+     "start": 7.19,
+     "end": 7.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.39,
+   "end": 8.8,
+   "text": "hoje, cara. Ainda vai faltar",
+   "words": [
+    {
+     "word": "hoje,",
+     "start": 7.39,
+     "end": 7.59
+    },
+    {
+     "word": "cara.",
+     "start": 7.69,
+     "end": 7.77
+    },
+    {
+     "word": "Ainda",
+     "start": 7.81,
+     "end": 7.93
+    },
+    {
+     "word": "vai",
+     "start": 7.93,
+     "end": 8.05
+    },
+    {
+     "word": "faltar",
+     "start": 8.05,
+     "end": 8.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.92,
+   "end": 10.38,
+   "text": "quatro missões",
+   "words": [
+    {
+     "word": "quatro",
+     "start": 8.92,
+     "end": 9.58
+    },
+    {
+     "word": "missões",
+     "start": 9.58,
+     "end": 10.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.42,
+   "end": 11.02,
+   "text": "mano!",
+   "words": [
+    {
+     "word": "mano!",
+     "start": 10.42,
+     "end": 11.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.25,
+   "end": 12.63,
+   "text": "Ah, é aqui a fábrica do tenor",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 11.25,
+     "end": 11.45
+    },
+    {
+     "word": "é",
+     "start": 11.47,
+     "end": 11.53
+    },
+    {
+     "word": "aqui",
+     "start": 11.53,
+     "end": 11.67
+    },
+    {
+     "word": "a",
+     "start": 11.67,
+     "end": 11.77
+    },
+    {
+     "word": "fábrica",
+     "start": 11.77,
+     "end": 12.07
+    },
+    {
+     "word": "do",
+     "start": 12.07,
+     "end": 12.19
+    },
+    {
+     "word": "tenor",
+     "start": 12.19,
+     "end": 12.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.67,
+   "end": 13.27,
+   "text": "Nice",
+   "words": [
+    {
+     "word": "Nice",
+     "start": 12.67,
+     "end": 13.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.57,
+   "end": 14.52,
+   "text": "Então o tenor",
+   "words": [
+    {
+     "word": "Então",
+     "start": 13.57,
+     "end": 13.79
+    },
+    {
+     "word": "o",
+     "start": 13.79,
+     "end": 13.95
+    },
+    {
+     "word": "tenor",
+     "start": 13.95,
+     "end": 14.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.3,
+   "end": 15.92,
+   "text": "Quer dizer, eu acho",
+   "words": [
+    {
+     "word": "Quer",
+     "start": 15.3,
+     "end": 15.44
+    },
+    {
+     "word": "dizer,",
+     "start": 15.44,
+     "end": 15.54
+    },
+    {
+     "word": "eu",
+     "start": 15.68,
+     "end": 15.8
+    },
+    {
+     "word": "acho",
+     "start": 15.8,
+     "end": 15.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.96,
+   "end": 17.19,
+   "text": "que aqui é uma fábrica, né?",
+   "words": [
+    {
+     "word": "que",
+     "start": 15.96,
+     "end": 16.02
+    },
+    {
+     "word": "aqui",
+     "start": 16.02,
+     "end": 16.16
+    },
+    {
+     "word": "é",
+     "start": 16.16,
+     "end": 16.21
+    },
+    {
+     "word": "uma",
+     "start": 16.21,
+     "end": 16.32
+    },
+    {
+     "word": "fábrica,",
+     "start": 16.32,
+     "end": 16.78
+    },
+    {
+     "word": "né?",
+     "start": 16.86,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.61,
+   "end": 19.25,
+   "text": "Cara, claramente",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 18.61,
+     "end": 18.83
+    },
+    {
+     "word": "claramente",
+     "start": 18.93,
+     "end": 19.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.29,
+   "end": 19.91,
+   "text": "é uma fábrica",
+   "words": [
+    {
+     "word": "é",
+     "start": 19.29,
+     "end": 19.41
+    },
+    {
+     "word": "uma",
+     "start": 19.41,
+     "end": 19.49
+    },
+    {
+     "word": "fábrica",
+     "start": 19.49,
+     "end": 19.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.95,
+   "end": 20.55,
+   "text": "Como que eu faço",
+   "words": [
+    {
+     "word": "Como",
+     "start": 19.95,
+     "end": 20.09
+    },
+    {
+     "word": "que",
+     "start": 20.09,
+     "end": 20.21
+    },
+    {
+     "word": "eu",
+     "start": 20.21,
+     "end": 20.29
+    },
+    {
+     "word": "faço",
+     "start": 20.29,
+     "end": 20.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.59,
+   "end": 21.6,
+   "text": "um símbolo do",
+   "words": [
+    {
+     "word": "um",
+     "start": 20.59,
+     "end": 20.75
+    },
+    {
+     "word": "símbolo",
+     "start": 20.75,
+     "end": 21.15
+    },
+    {
+     "word": "do",
+     "start": 21.15,
+     "end": 21.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.27,
+   "end": 24.14,
+   "text": "prazer, velho?",
+   "words": [
+    {
+     "word": "prazer,",
+     "start": 22.27,
+     "end": 23.51
+    },
+    {
+     "word": "velho?",
+     "start": 23.71,
+     "end": 24.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.98,
+   "end": 27.94,
+   "text": "Ele falou que eu consigo fazer",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 26.98,
+     "end": 27.22
+    },
+    {
+     "word": "falou",
+     "start": 27.22,
+     "end": 27.42
+    },
+    {
+     "word": "que",
+     "start": 27.42,
+     "end": 27.52
+    },
+    {
+     "word": "eu",
+     "start": 27.52,
+     "end": 27.58
+    },
+    {
+     "word": "consigo",
+     "start": 27.58,
+     "end": 27.78
+    },
+    {
+     "word": "fazer",
+     "start": 27.78,
+     "end": 27.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.98,
+   "end": 28.88,
+   "text": "um símbolo do prazer",
+   "words": [
+    {
+     "word": "um",
+     "start": 27.98,
+     "end": 28.1
+    },
+    {
+     "word": "símbolo",
+     "start": 28.1,
+     "end": 28.42
+    },
+    {
+     "word": "do",
+     "start": 28.42,
+     "end": 28.54
+    },
+    {
+     "word": "prazer",
+     "start": 28.54,
+     "end": 28.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.92,
+   "end": 30.1,
+   "text": "na fábrica do tenor",
+   "words": [
+    {
+     "word": "na",
+     "start": 28.92,
+     "end": 29.08
+    },
+    {
+     "word": "fábrica",
+     "start": 29.08,
+     "end": 29.52
+    },
+    {
+     "word": "do",
+     "start": 29.52,
+     "end": 29.66
+    },
+    {
+     "word": "tenor",
+     "start": 29.66,
+     "end": 30.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.14,
+   "end": 30.74,
+   "text": "não falou?",
+   "words": [
+    {
+     "word": "não",
+     "start": 30.14,
+     "end": 30.16
+    },
+    {
+     "word": "falou?",
+     "start": 30.16,
+     "end": 30.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.19,
+   "end": 34.91,
+   "text": "Faz um símbolo",
+   "words": [
+    {
+     "word": "Faz",
+     "start": 34.19,
+     "end": 34.51
+    },
+    {
+     "word": "um",
+     "start": 34.51,
+     "end": 34.65
+    },
+    {
+     "word": "símbolo",
+     "start": 34.65,
+     "end": 34.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.95,
+   "end": 35.94,
+   "text": "do prazer, mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 34.95,
+     "end": 35.07
+    },
+    {
+     "word": "prazer,",
+     "start": 35.07,
+     "end": 35.47
+    },
+    {
+     "word": "mano",
+     "start": 35.55,
+     "end": 35.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.77,
+   "end": 49.35,
+   "text": "Não sei como eu",
+   "words": [
+    {
+     "word": "Não",
+     "start": 48.77,
+     "end": 48.93
+    },
+    {
+     "word": "sei",
+     "start": 48.93,
+     "end": 49.07
+    },
+    {
+     "word": "como",
+     "start": 49.07,
+     "end": 49.27
+    },
+    {
+     "word": "eu",
+     "start": 49.27,
+     "end": 49.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.39,
+   "end": 50.01,
+   "text": "faço um símbolo",
+   "words": [
+    {
+     "word": "faço",
+     "start": 49.39,
+     "end": 49.59
+    },
+    {
+     "word": "um",
+     "start": 49.59,
+     "end": 49.73
+    },
+    {
+     "word": "símbolo",
+     "start": 49.73,
+     "end": 50.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.05,
+   "end": 51.08,
+   "text": "do prazer, mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 50.05,
+     "end": 50.15
+    },
+    {
+     "word": "prazer,",
+     "start": 50.15,
+     "end": 50.55
+    },
+    {
+     "word": "mano",
+     "start": 50.69,
+     "end": 51.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.25,
+   "end": 56.85,
+   "text": "Ué",
+   "words": [
+    {
+     "word": "Ué",
+     "start": 56.25,
+     "end": 56.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.37,
+   "end": 64.45,
+   "text": "alguém sabe que é um símbolo",
+   "words": [
+    {
+     "word": "alguém",
+     "start": 63.37,
+     "end": 63.49
+    },
+    {
+     "word": "sabe",
+     "start": 63.49,
+     "end": 63.73
+    },
+    {
+     "word": "que",
+     "start": 63.73,
+     "end": 63.85
+    },
+    {
+     "word": "é",
+     "start": 63.85,
+     "end": 63.9
+    },
+    {
+     "word": "um",
+     "start": 63.9,
+     "end": 64.19
+    },
+    {
+     "word": "símbolo",
+     "start": 64.19,
+     "end": 64.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.49,
+   "end": 65.54,
+   "text": "do prazer, mano?",
+   "words": [
+    {
+     "word": "do",
+     "start": 64.49,
+     "end": 64.59
+    },
+    {
+     "word": "prazer,",
+     "start": 64.59,
+     "end": 64.97
+    },
+    {
+     "word": "mano?",
+     "start": 65.05,
+     "end": 65.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.69,
+   "end": 74.23,
+   "text": "Porque sempre",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 73.69,
+     "end": 73.89
+    },
+    {
+     "word": "sempre",
+     "start": 73.89,
+     "end": 74.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.27,
+   "end": 75.44,
+   "text": "consegue fazer",
+   "words": [
+    {
+     "word": "consegue",
+     "start": 74.27,
+     "end": 74.77
+    },
+    {
+     "word": "fazer",
+     "start": 74.77,
+     "end": 75.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.44,
+   "end": 86.08,
+   "text": "de onde eu entrei",
+   "words": [
+    {
+     "word": "de",
+     "start": 85.44,
+     "end": 85.52
+    },
+    {
+     "word": "onde",
+     "start": 85.52,
+     "end": 85.6
+    },
+    {
+     "word": "eu",
+     "start": 85.6,
+     "end": 85.7
+    },
+    {
+     "word": "entrei",
+     "start": 85.7,
+     "end": 86.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.12,
+   "end": 86.76,
+   "text": "né então aqui eu",
+   "words": [
+    {
+     "word": "né",
+     "start": 86.12,
+     "end": 86.18
+    },
+    {
+     "word": "então",
+     "start": 86.18,
+     "end": 86.44
+    },
+    {
+     "word": "aqui",
+     "start": 86.44,
+     "end": 86.68
+    },
+    {
+     "word": "eu",
+     "start": 86.68,
+     "end": 86.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.8,
+   "end": 87.93,
+   "text": "não vim. OPA",
+   "words": [
+    {
+     "word": "não",
+     "start": 86.8,
+     "end": 86.88
+    },
+    {
+     "word": "vim.",
+     "start": 86.88,
+     "end": 87.18
+    },
+    {
+     "word": "OPA",
+     "start": 87.18,
+     "end": 87.93
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
