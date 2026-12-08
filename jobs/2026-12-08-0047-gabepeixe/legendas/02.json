@@ -1,0 +1,926 @@
+{
+ "segments": [
+  {
+   "start": 7.85,
+   "end": 8.65,
+   "text": "Ah, então o problema",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 7.85,
+     "end": 8.09
+    },
+    {
+     "word": "então",
+     "start": 8.13,
+     "end": 8.25
+    },
+    {
+     "word": "o",
+     "start": 8.25,
+     "end": 8.41
+    },
+    {
+     "word": "problema",
+     "start": 8.41,
+     "end": 8.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.69,
+   "end": 9.29,
+   "text": "é teu",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.69,
+     "end": 8.85
+    },
+    {
+     "word": "teu",
+     "start": 8.85,
+     "end": 9.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.56,
+   "end": 10.09,
+   "text": "vendo? Sabe o que",
+   "words": [
+    {
+     "word": "vendo?",
+     "start": 9.56,
+     "end": 9.72
+    },
+    {
+     "word": "Sabe",
+     "start": 9.76,
+     "end": 9.96
+    },
+    {
+     "word": "o",
+     "start": 9.96,
+     "end": 10.04
+    },
+    {
+     "word": "que",
+     "start": 10.04,
+     "end": 10.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.08,
+   "end": 11.12,
+   "text": "que Stag entre nós?",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.08,
+     "end": 10.2
+    },
+    {
+     "word": "Stag",
+     "start": 10.2,
+     "end": 10.48
+    },
+    {
+     "word": "entre",
+     "start": 10.7,
+     "end": 10.88
+    },
+    {
+     "word": "nós?",
+     "start": 10.88,
+     "end": 11.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.16,
+   "end": 12.02,
+   "text": "Ele já acha que a gente roubou",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 11.16,
+     "end": 11.26
+    },
+    {
+     "word": "já",
+     "start": 11.26,
+     "end": 11.38
+    },
+    {
+     "word": "acha",
+     "start": 11.38,
+     "end": 11.5
+    },
+    {
+     "word": "que",
+     "start": 11.5,
+     "end": 11.58
+    },
+    {
+     "word": "a",
+     "start": 11.58,
+     "end": 11.66
+    },
+    {
+     "word": "gente",
+     "start": 11.66,
+     "end": 11.72
+    },
+    {
+     "word": "roubou",
+     "start": 11.72,
+     "end": 12.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.06,
+   "end": 12.87,
+   "text": "o dinheiro dele",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.06,
+     "end": 12.14
+    },
+    {
+     "word": "dinheiro",
+     "start": 12.14,
+     "end": 12.36
+    },
+    {
+     "word": "dele",
+     "start": 12.36,
+     "end": 12.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.64,
+   "end": 14.36,
+   "text": "Bizarro Mano",
+   "words": [
+    {
+     "word": "Bizarro",
+     "start": 13.64,
+     "end": 13.96
+    },
+    {
+     "word": "Mano",
+     "start": 14.14,
+     "end": 14.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.4,
+   "end": 15.54,
+   "text": "na moral, a mãe de vocês todos vai",
+   "words": [
+    {
+     "word": "na",
+     "start": 14.4,
+     "end": 14.46
+    },
+    {
+     "word": "moral,",
+     "start": 14.46,
+     "end": 14.62
+    },
+    {
+     "word": "a",
+     "start": 14.68,
+     "end": 14.78
+    },
+    {
+     "word": "mãe",
+     "start": 14.78,
+     "end": 14.88
+    },
+    {
+     "word": "de",
+     "start": 14.88,
+     "end": 14.98
+    },
+    {
+     "word": "vocês",
+     "start": 14.98,
+     "end": 15.22
+    },
+    {
+     "word": "todos",
+     "start": 15.22,
+     "end": 15.44
+    },
+    {
+     "word": "vai",
+     "start": 15.44,
+     "end": 15.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.58,
+   "end": 16.26,
+   "text": "morrer se vocês não",
+   "words": [
+    {
+     "word": "morrer",
+     "start": 15.58,
+     "end": 15.84
+    },
+    {
+     "word": "se",
+     "start": 15.84,
+     "end": 15.98
+    },
+    {
+     "word": "vocês",
+     "start": 15.98,
+     "end": 16.16
+    },
+    {
+     "word": "não",
+     "start": 16.16,
+     "end": 16.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.3,
+   "end": 17.24,
+   "text": "me devolverem Mano",
+   "words": [
+    {
+     "word": "me",
+     "start": 16.3,
+     "end": 16.66
+    },
+    {
+     "word": "devolverem",
+     "start": 16.66,
+     "end": 17.04
+    },
+    {
+     "word": "Mano",
+     "start": 17.04,
+     "end": 17.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.28,
+   "end": 18.4,
+   "text": "que porra é? Você tá achando que você tá com a",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.28,
+     "end": 17.36
+    },
+    {
+     "word": "porra",
+     "start": 17.36,
+     "end": 17.54
+    },
+    {
+     "word": "é?",
+     "start": 17.54,
+     "end": 17.64
+    },
+    {
+     "word": "Você",
+     "start": 17.66,
+     "end": 17.72
+    },
+    {
+     "word": "tá",
+     "start": 17.72,
+     "end": 17.78
+    },
+    {
+     "word": "achando",
+     "start": 17.78,
+     "end": 17.98
+    },
+    {
+     "word": "que",
+     "start": 17.98,
+     "end": 18.08
+    },
+    {
+     "word": "você",
+     "start": 18.08,
+     "end": 18.13
+    },
+    {
+     "word": "tá",
+     "start": 18.13,
+     "end": 18.18
+    },
+    {
+     "word": "com",
+     "start": 18.18,
+     "end": 18.32
+    },
+    {
+     "word": "a",
+     "start": 18.32,
+     "end": 18.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.44,
+   "end": 19.2,
+   "text": "Vou rogar a praga",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 18.44,
+     "end": 18.54
+    },
+    {
+     "word": "rogar",
+     "start": 18.54,
+     "end": 18.72
+    },
+    {
+     "word": "a",
+     "start": 18.72,
+     "end": 18.86
+    },
+    {
+     "word": "praga",
+     "start": 18.86,
+     "end": 19.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.24,
+   "end": 20.06,
+   "text": "eu vou fazer um pentagrama",
+   "words": [
+    {
+     "word": "eu",
+     "start": 19.24,
+     "end": 19.26
+    },
+    {
+     "word": "vou",
+     "start": 19.26,
+     "end": 19.34
+    },
+    {
+     "word": "fazer",
+     "start": 19.34,
+     "end": 19.5
+    },
+    {
+     "word": "um",
+     "start": 19.5,
+     "end": 19.58
+    },
+    {
+     "word": "pentagrama",
+     "start": 19.58,
+     "end": 20.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.1,
+   "end": 21.28,
+   "text": "tô falando sério Aí",
+   "words": [
+    {
+     "word": "tô",
+     "start": 20.1,
+     "end": 20.18
+    },
+    {
+     "word": "falando",
+     "start": 20.18,
+     "end": 20.36
+    },
+    {
+     "word": "sério",
+     "start": 20.36,
+     "end": 20.7
+    },
+    {
+     "word": "Aí",
+     "start": 20.82,
+     "end": 21.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.32,
+   "end": 21.82,
+   "text": "só tu que",
+   "words": [
+    {
+     "word": "só",
+     "start": 21.32,
+     "end": 21.48
+    },
+    {
+     "word": "tu",
+     "start": 21.48,
+     "end": 21.62
+    },
+    {
+     "word": "que",
+     "start": 21.62,
+     "end": 21.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.86,
+   "end": 22.76,
+   "text": "A cumba só funciona",
+   "words": [
+    {
+     "word": "A",
+     "start": 21.86,
+     "end": 22.06
+    },
+    {
+     "word": "cumba",
+     "start": 22.06,
+     "end": 22.4
+    },
+    {
+     "word": "só",
+     "start": 22.4,
+     "end": 22.52
+    },
+    {
+     "word": "funciona",
+     "start": 22.52,
+     "end": 22.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.8,
+   "end": 23.76,
+   "text": "contigo O cara tá",
+   "words": [
+    {
+     "word": "contigo",
+     "start": 22.8,
+     "end": 23.0
+    },
+    {
+     "word": "O",
+     "start": 23.0,
+     "end": 23.5
+    },
+    {
+     "word": "cara",
+     "start": 23.5,
+     "end": 23.66
+    },
+    {
+     "word": "tá",
+     "start": 23.66,
+     "end": 23.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.8,
+   "end": 24.56,
+   "text": "achando que ele é o próprio",
+   "words": [
+    {
+     "word": "achando",
+     "start": 23.8,
+     "end": 24.04
+    },
+    {
+     "word": "que",
+     "start": 24.04,
+     "end": 24.14
+    },
+    {
+     "word": "ele",
+     "start": 24.14,
+     "end": 24.24
+    },
+    {
+     "word": "é",
+     "start": 24.24,
+     "end": 24.3
+    },
+    {
+     "word": "o",
+     "start": 24.3,
+     "end": 24.42
+    },
+    {
+     "word": "próprio",
+     "start": 24.42,
+     "end": 24.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.6,
+   "end": 26.02,
+   "text": "Tacafoice. Moleque, eu",
+   "words": [
+    {
+     "word": "Tacafoice.",
+     "start": 24.6,
+     "end": 25.52
+    },
+    {
+     "word": "Moleque,",
+     "start": 25.52,
+     "end": 25.92
+    },
+    {
+     "word": "eu",
+     "start": 25.94,
+     "end": 26.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.06,
+   "end": 27.06,
+   "text": "não tinha 5 mil solta",
+   "words": [
+    {
+     "word": "não",
+     "start": 26.06,
+     "end": 26.2
+    },
+    {
+     "word": "tinha",
+     "start": 26.2,
+     "end": 26.36
+    },
+    {
+     "word": "5",
+     "start": 26.36,
+     "end": 26.52
+    },
+    {
+     "word": "mil",
+     "start": 26.52,
+     "end": 26.72
+    },
+    {
+     "word": "solta",
+     "start": 26.72,
+     "end": 27.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.1,
+   "end": 27.66,
+   "text": "aqui nessa bota",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 27.1,
+     "end": 27.22
+    },
+    {
+     "word": "nessa",
+     "start": 27.22,
+     "end": 27.42
+    },
+    {
+     "word": "bota",
+     "start": 27.42,
+     "end": 27.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.7,
+   "end": 28.55,
+   "text": "nessa bota, nessa bota",
+   "words": [
+    {
+     "word": "nessa",
+     "start": 27.7,
+     "end": 27.88
+    },
+    {
+     "word": "bota,",
+     "start": 27.88,
+     "end": 28.02
+    },
+    {
+     "word": "nessa",
+     "start": 28.04,
+     "end": 28.14
+    },
+    {
+     "word": "bota",
+     "start": 28.14,
+     "end": 28.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.07,
+   "end": 29.71,
+   "text": "Irmão, tu tinha 5",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 29.07,
+     "end": 29.39
+    },
+    {
+     "word": "tu",
+     "start": 29.45,
+     "end": 29.5
+    },
+    {
+     "word": "tinha",
+     "start": 29.5,
+     "end": 29.61
+    },
+    {
+     "word": "5",
+     "start": 29.61,
+     "end": 29.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.75,
+   "end": 30.88,
+   "text": "mil porque eu te dei 5 mil",
+   "words": [
+    {
+     "word": "mil",
+     "start": 29.75,
+     "end": 29.89
+    },
+    {
+     "word": "porque",
+     "start": 29.89,
+     "end": 30.03
+    },
+    {
+     "word": "eu",
+     "start": 30.03,
+     "end": 30.15
+    },
+    {
+     "word": "te",
+     "start": 30.15,
+     "end": 30.21
+    },
+    {
+     "word": "dei",
+     "start": 30.21,
+     "end": 30.35
+    },
+    {
+     "word": "5",
+     "start": 30.35,
+     "end": 30.47
+    },
+    {
+     "word": "mil",
+     "start": 30.47,
+     "end": 30.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.59,
+   "end": 33.64,
+   "text": "Onde? Me fala",
+   "words": [
+    {
+     "word": "Onde?",
+     "start": 32.59,
+     "end": 32.91
+    },
+    {
+     "word": "Me",
+     "start": 32.91,
+     "end": 33.11
+    },
+    {
+     "word": "fala",
+     "start": 33.11,
+     "end": 33.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.71,
+   "end": 34.84,
+   "text": "Mandou 10 reais",
+   "words": [
+    {
+     "word": "Mandou",
+     "start": 33.71,
+     "end": 33.85
+    },
+    {
+     "word": "10",
+     "start": 33.85,
+     "end": 34.25
+    },
+    {
+     "word": "reais",
+     "start": 34.25,
+     "end": 34.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.05,
+   "end": 35.97,
+   "text": "No carro temos",
+   "words": [
+    {
+     "word": "No",
+     "start": 35.05,
+     "end": 35.37
+    },
+    {
+     "word": "carro",
+     "start": 35.37,
+     "end": 35.69
+    },
+    {
+     "word": "temos",
+     "start": 35.69,
+     "end": 35.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.01,
+   "end": 36.81,
+   "text": "um carioca",
+   "words": [
+    {
+     "word": "um",
+     "start": 36.01,
+     "end": 36.33
+    },
+    {
+     "word": "carioca",
+     "start": 36.33,
+     "end": 36.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.85,
+   "end": 37.49,
+   "text": "reclamando",
+   "words": [
+    {
+     "word": "reclamando",
+     "start": 36.85,
+     "end": 37.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.53,
+   "end": 39.36,
+   "text": "um aranhense viado",
+   "words": [
+    {
+     "word": "um",
+     "start": 37.53,
+     "end": 38.09
+    },
+    {
+     "word": "aranhense",
+     "start": 38.09,
+     "end": 38.65
+    },
+    {
+     "word": "viado",
+     "start": 38.65,
+     "end": 39.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.51,
+   "end": 40.03,
+   "text": "um cosplay",
+   "words": [
+    {
+     "word": "um",
+     "start": 39.51,
+     "end": 39.65
+    },
+    {
+     "word": "cosplay",
+     "start": 39.65,
+     "end": 40.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.07,
+   "end": 40.9,
+   "text": "do goleiro",
+   "words": [
+    {
+     "word": "do",
+     "start": 40.07,
+     "end": 40.25
+    },
+    {
+     "word": "goleiro",
+     "start": 40.25,
+     "end": 40.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.45,
+   "end": 44.09,
+   "text": "um brasileiro",
+   "words": [
+    {
+     "word": "um",
+     "start": 43.45,
+     "end": 43.59
+    },
+    {
+     "word": "brasileiro",
+     "start": 43.59,
+     "end": 44.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.13,
+   "end": 45.1,
+   "text": "japonês",
+   "words": [
+    {
+     "word": "japonês",
+     "start": 44.13,
+     "end": 45.1
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

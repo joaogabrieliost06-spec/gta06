@@ -1,0 +1,575 @@
+{
+ "segments": [
+  {
+   "start": 6.0,
+   "end": 6.79,
+   "text": "Bom",
+   "words": [
+    {
+     "word": "Bom",
+     "start": 6.0,
+     "end": 6.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.49,
+   "end": 8.03,
+   "text": "eu não sei",
+   "words": [
+    {
+     "word": "eu",
+     "start": 7.49,
+     "end": 7.79
+    },
+    {
+     "word": "não",
+     "start": 7.79,
+     "end": 7.93
+    },
+    {
+     "word": "sei",
+     "start": 7.93,
+     "end": 8.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.07,
+   "end": 9.49,
+   "text": "do que você tá reclamando a mesma",
+   "words": [
+    {
+     "word": "do",
+     "start": 8.07,
+     "end": 8.17
+    },
+    {
+     "word": "que",
+     "start": 8.17,
+     "end": 8.27
+    },
+    {
+     "word": "você",
+     "start": 8.27,
+     "end": 8.43
+    },
+    {
+     "word": "tá",
+     "start": 8.43,
+     "end": 8.53
+    },
+    {
+     "word": "reclamando",
+     "start": 8.53,
+     "end": 8.87
+    },
+    {
+     "word": "a",
+     "start": 9.19,
+     "end": 9.43
+    },
+    {
+     "word": "mesma",
+     "start": 9.43,
+     "end": 9.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.53,
+   "end": 10.17,
+   "text": "cadeira do que eu",
+   "words": [
+    {
+     "word": "cadeira",
+     "start": 9.53,
+     "end": 9.85
+    },
+    {
+     "word": "do",
+     "start": 9.85,
+     "end": 9.95
+    },
+    {
+     "word": "que",
+     "start": 9.95,
+     "end": 10.07
+    },
+    {
+     "word": "eu",
+     "start": 10.07,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.21,
+   "end": 11.31,
+   "text": "não tô reclamando",
+   "words": [
+    {
+     "word": "não",
+     "start": 10.21,
+     "end": 10.67
+    },
+    {
+     "word": "tô",
+     "start": 10.67,
+     "end": 10.95
+    },
+    {
+     "word": "reclamando",
+     "start": 10.95,
+     "end": 11.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.35,
+   "end": 11.95,
+   "text": "não tô falando",
+   "words": [
+    {
+     "word": "não",
+     "start": 11.35,
+     "end": 11.49
+    },
+    {
+     "word": "tô",
+     "start": 11.49,
+     "end": 11.61
+    },
+    {
+     "word": "falando",
+     "start": 11.61,
+     "end": 11.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.99,
+   "end": 13.44,
+   "text": "conteúdo mesmo não",
+   "words": [
+    {
+     "word": "conteúdo",
+     "start": 11.99,
+     "end": 12.29
+    },
+    {
+     "word": "mesmo",
+     "start": 12.29,
+     "end": 12.57
+    },
+    {
+     "word": "não",
+     "start": 12.57,
+     "end": 13.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.07,
+   "end": 14.92,
+   "text": "faz",
+   "words": [
+    {
+     "word": "faz",
+     "start": 14.07,
+     "end": 14.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.04,
+   "end": 18.74,
+   "text": "coringa ele tá muito",
+   "words": [
+    {
+     "word": "coringa",
+     "start": 18.04,
+     "end": 18.3
+    },
+    {
+     "word": "ele",
+     "start": 18.3,
+     "end": 18.44
+    },
+    {
+     "word": "tá",
+     "start": 18.44,
+     "end": 18.52
+    },
+    {
+     "word": "muito",
+     "start": 18.52,
+     "end": 18.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.78,
+   "end": 21.25,
+   "text": "bem ali mano tá",
+   "words": [
+    {
+     "word": "bem",
+     "start": 18.78,
+     "end": 18.98
+    },
+    {
+     "word": "ali",
+     "start": 18.98,
+     "end": 19.14
+    },
+    {
+     "word": "mano",
+     "start": 19.14,
+     "end": 19.32
+    },
+    {
+     "word": "tá",
+     "start": 19.32,
+     "end": 21.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.52,
+   "end": 23.33,
+   "text": "bem demais velho",
+   "words": [
+    {
+     "word": "bem",
+     "start": 21.52,
+     "end": 22.24
+    },
+    {
+     "word": "demais",
+     "start": 22.24,
+     "end": 22.6
+    },
+    {
+     "word": "velho",
+     "start": 22.6,
+     "end": 23.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.25,
+   "end": 28.49,
+   "text": "calma aí você sabe",
+   "words": [
+    {
+     "word": "calma",
+     "start": 27.25,
+     "end": 27.65
+    },
+    {
+     "word": "aí",
+     "start": 27.65,
+     "end": 27.77
+    },
+    {
+     "word": "você",
+     "start": 27.77,
+     "end": 28.11
+    },
+    {
+     "word": "sabe",
+     "start": 28.35,
+     "end": 28.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.53,
+   "end": 29.79,
+   "text": "que dois três desse",
+   "words": [
+    {
+     "word": "que",
+     "start": 28.53,
+     "end": 28.71
+    },
+    {
+     "word": "dois",
+     "start": 28.71,
+     "end": 29.29
+    },
+    {
+     "word": "três",
+     "start": 29.47,
+     "end": 29.61
+    },
+    {
+     "word": "desse",
+     "start": 29.61,
+     "end": 29.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.83,
+   "end": 30.45,
+   "text": "lixo é teu né",
+   "words": [
+    {
+     "word": "lixo",
+     "start": 29.83,
+     "end": 30.05
+    },
+    {
+     "word": "é",
+     "start": 30.05,
+     "end": 30.21
+    },
+    {
+     "word": "teu",
+     "start": 30.21,
+     "end": 30.31
+    },
+    {
+     "word": "né",
+     "start": 30.31,
+     "end": 30.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.49,
+   "end": 31.83,
+   "text": "esses dois três",
+   "words": [
+    {
+     "word": "esses",
+     "start": 30.49,
+     "end": 31.11
+    },
+    {
+     "word": "dois",
+     "start": 31.39,
+     "end": 31.61
+    },
+    {
+     "word": "três",
+     "start": 31.61,
+     "end": 31.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.87,
+   "end": 33.63,
+   "text": "esses dois três eu",
+   "words": [
+    {
+     "word": "esses",
+     "start": 31.87,
+     "end": 32.43
+    },
+    {
+     "word": "dois",
+     "start": 32.43,
+     "end": 32.77
+    },
+    {
+     "word": "três",
+     "start": 32.77,
+     "end": 33.05
+    },
+    {
+     "word": "eu",
+     "start": 33.05,
+     "end": 33.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.67,
+   "end": 34.13,
+   "text": "e o olho tava",
+   "words": [
+    {
+     "word": "e",
+     "start": 33.67,
+     "end": 33.79
+    },
+    {
+     "word": "o",
+     "start": 33.79,
+     "end": 33.89
+    },
+    {
+     "word": "olho",
+     "start": 33.89,
+     "end": 33.97
+    },
+    {
+     "word": "tava",
+     "start": 33.97,
+     "end": 34.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.17,
+   "end": 34.81,
+   "text": "aí de manhã vendo",
+   "words": [
+    {
+     "word": "aí",
+     "start": 34.17,
+     "end": 34.33
+    },
+    {
+     "word": "de",
+     "start": 34.33,
+     "end": 34.41
+    },
+    {
+     "word": "manhã",
+     "start": 34.41,
+     "end": 34.65
+    },
+    {
+     "word": "vendo",
+     "start": 34.65,
+     "end": 34.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.85,
+   "end": 35.39,
+   "text": "o negócio do carro",
+   "words": [
+    {
+     "word": "o",
+     "start": 34.85,
+     "end": 34.99
+    },
+    {
+     "word": "negócio",
+     "start": 34.99,
+     "end": 35.05
+    },
+    {
+     "word": "do",
+     "start": 35.05,
+     "end": 35.17
+    },
+    {
+     "word": "carro",
+     "start": 35.17,
+     "end": 35.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.43,
+   "end": 36.57,
+   "text": "isso aí é tudo",
+   "words": [
+    {
+     "word": "isso",
+     "start": 35.43,
+     "end": 36.13
+    },
+    {
+     "word": "aí",
+     "start": 36.13,
+     "end": 36.31
+    },
+    {
+     "word": "é",
+     "start": 36.31,
+     "end": 36.43
+    },
+    {
+     "word": "tudo",
+     "start": 36.43,
+     "end": 36.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.61,
+   "end": 37.35,
+   "text": "mano você tá cheio",
+   "words": [
+    {
+     "word": "mano",
+     "start": 36.61,
+     "end": 36.89
+    },
+    {
+     "word": "você",
+     "start": 36.89,
+     "end": 37.07
+    },
+    {
+     "word": "tá",
+     "start": 37.07,
+     "end": 37.17
+    },
+    {
+     "word": "cheio",
+     "start": 37.17,
+     "end": 37.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.39,
+   "end": 39.06,
+   "text": "de caixa de pó",
+   "words": [
+    {
+     "word": "de",
+     "start": 37.39,
+     "end": 37.51
+    },
+    {
+     "word": "caixa",
+     "start": 37.57,
+     "end": 37.77
+    },
+    {
+     "word": "de",
+     "start": 37.77,
+     "end": 37.89
+    },
+    {
+     "word": "pó",
+     "start": 37.89,
+     "end": 39.06
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

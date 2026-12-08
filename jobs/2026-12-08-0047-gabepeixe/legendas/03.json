@@ -1,0 +1,1083 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.36,
+   "text": "Viado, que nojento",
+   "words": [
+    {
+     "word": "Viado,",
+     "start": 0.2,
+     "end": 0.74
+    },
+    {
+     "word": "que",
+     "start": 0.9,
+     "end": 0.96
+    },
+    {
+     "word": "nojento",
+     "start": 0.96,
+     "end": 1.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.4,
+   "end": 2.02,
+   "text": "no carro Dentro",
+   "words": [
+    {
+     "word": "no",
+     "start": 1.4,
+     "end": 1.58
+    },
+    {
+     "word": "carro",
+     "start": 1.58,
+     "end": 1.7
+    },
+    {
+     "word": "Dentro",
+     "start": 1.7,
+     "end": 2.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.06,
+   "end": 2.63,
+   "text": "no carro, o bagulho",
+   "words": [
+    {
+     "word": "no",
+     "start": 2.06,
+     "end": 2.22
+    },
+    {
+     "word": "carro,",
+     "start": 2.22,
+     "end": 2.38
+    },
+    {
+     "word": "o",
+     "start": 2.44,
+     "end": 2.58
+    },
+    {
+     "word": "bagulho",
+     "start": 2.58,
+     "end": 2.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.64,
+   "end": 3.83,
+   "text": "tudo molhou Nossa",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 2.64,
+     "end": 2.78
+    },
+    {
+     "word": "molhou",
+     "start": 2.78,
+     "end": 3.04
+    },
+    {
+     "word": "Nossa",
+     "start": 3.04,
+     "end": 3.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.26,
+   "end": 5.28,
+   "text": "Você sopou o bagulho",
+   "words": [
+    {
+     "word": "Você",
+     "start": 4.26,
+     "end": 4.58
+    },
+    {
+     "word": "sopou",
+     "start": 4.58,
+     "end": 4.9
+    },
+    {
+     "word": "o",
+     "start": 4.9,
+     "end": 5.06
+    },
+    {
+     "word": "bagulho",
+     "start": 5.06,
+     "end": 5.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.32,
+   "end": 6.45,
+   "text": "e se molhou, viado",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.32,
+     "end": 5.42
+    },
+    {
+     "word": "se",
+     "start": 5.42,
+     "end": 5.52
+    },
+    {
+     "word": "molhou,",
+     "start": 5.52,
+     "end": 5.84
+    },
+    {
+     "word": "viado",
+     "start": 5.92,
+     "end": 6.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.8,
+   "end": 7.57,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 6.8,
+     "end": 7.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.8,
+   "end": 8.58,
+   "text": "limpa o lixo aí",
+   "words": [
+    {
+     "word": "limpa",
+     "start": 7.8,
+     "end": 8.18
+    },
+    {
+     "word": "o",
+     "start": 8.18,
+     "end": 8.28
+    },
+    {
+     "word": "lixo",
+     "start": 8.28,
+     "end": 8.46
+    },
+    {
+     "word": "aí",
+     "start": 8.46,
+     "end": 8.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.62,
+   "end": 10.29,
+   "text": "ó Pode jogar onde? Onde pode jogar",
+   "words": [
+    {
+     "word": "ó",
+     "start": 8.62,
+     "end": 8.74
+    },
+    {
+     "word": "Pode",
+     "start": 9.19,
+     "end": 9.51
+    },
+    {
+     "word": "jogar",
+     "start": 9.51,
+     "end": 9.69
+    },
+    {
+     "word": "onde?",
+     "start": 9.69,
+     "end": 9.87
+    },
+    {
+     "word": "Onde",
+     "start": 9.93,
+     "end": 10.01
+    },
+    {
+     "word": "pode",
+     "start": 10.01,
+     "end": 10.15
+    },
+    {
+     "word": "jogar",
+     "start": 10.15,
+     "end": 10.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.33,
+   "end": 10.94,
+   "text": "o lixo aqui?",
+   "words": [
+    {
+     "word": "o",
+     "start": 10.33,
+     "end": 10.47
+    },
+    {
+     "word": "lixo",
+     "start": 10.47,
+     "end": 10.57
+    },
+    {
+     "word": "aqui?",
+     "start": 10.57,
+     "end": 10.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.63,
+   "end": 13.14,
+   "text": "Jogar na sacolinha E",
+   "words": [
+    {
+     "word": "Jogar",
+     "start": 11.63,
+     "end": 11.95
+    },
+    {
+     "word": "na",
+     "start": 11.95,
+     "end": 12.07
+    },
+    {
+     "word": "sacolinha",
+     "start": 12.07,
+     "end": 12.71
+    },
+    {
+     "word": "E",
+     "start": 12.71,
+     "end": 13.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.29,
+   "end": 20.23,
+   "text": "Mano, quem que aumentou isso",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 19.29,
+     "end": 19.61
+    },
+    {
+     "word": "quem",
+     "start": 19.67,
+     "end": 19.75
+    },
+    {
+     "word": "que",
+     "start": 19.75,
+     "end": 19.83
+    },
+    {
+     "word": "aumentou",
+     "start": 19.83,
+     "end": 20.15
+    },
+    {
+     "word": "isso",
+     "start": 20.15,
+     "end": 20.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.27,
+   "end": 21.02,
+   "text": "aqui, viado?",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 20.27,
+     "end": 20.43
+    },
+    {
+     "word": "viado?",
+     "start": 20.57,
+     "end": 21.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.98,
+   "end": 22.54,
+   "text": "Aumentaram ele",
+   "words": [
+    {
+     "word": "Aumentaram",
+     "start": 21.98,
+     "end": 22.28
+    },
+    {
+     "word": "ele",
+     "start": 22.28,
+     "end": 22.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.58,
+   "end": 25.88,
+   "text": "então O que é isso?",
+   "words": [
+    {
+     "word": "então",
+     "start": 22.58,
+     "end": 22.6
+    },
+    {
+     "word": "O",
+     "start": 22.6,
+     "end": 22.76
+    },
+    {
+     "word": "que",
+     "start": 22.76,
+     "end": 23.94
+    },
+    {
+     "word": "é",
+     "start": 24.06,
+     "end": 24.14
+    },
+    {
+     "word": "isso?",
+     "start": 24.38,
+     "end": 25.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.92,
+   "end": 27.41,
+   "text": "Mandaram o bagulho de áudio zoado?",
+   "words": [
+    {
+     "word": "Mandaram",
+     "start": 25.92,
+     "end": 26.1
+    },
+    {
+     "word": "o",
+     "start": 26.1,
+     "end": 26.26
+    },
+    {
+     "word": "bagulho",
+     "start": 26.26,
+     "end": 26.4
+    },
+    {
+     "word": "de",
+     "start": 26.4,
+     "end": 26.52
+    },
+    {
+     "word": "áudio",
+     "start": 26.52,
+     "end": 26.76
+    },
+    {
+     "word": "zoado?",
+     "start": 26.76,
+     "end": 27.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.35,
+   "end": 30.91,
+   "text": "Tiraram foto",
+   "words": [
+    {
+     "word": "Tiraram",
+     "start": 30.35,
+     "end": 30.67
+    },
+    {
+     "word": "foto",
+     "start": 30.67,
+     "end": 30.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.95,
+   "end": 31.61,
+   "text": "de tudo, mas eu",
+   "words": [
+    {
+     "word": "de",
+     "start": 30.95,
+     "end": 31.13
+    },
+    {
+     "word": "tudo,",
+     "start": 31.13,
+     "end": 31.35
+    },
+    {
+     "word": "mas",
+     "start": 31.45,
+     "end": 31.53
+    },
+    {
+     "word": "eu",
+     "start": 31.53,
+     "end": 31.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.65,
+   "end": 32.72,
+   "text": "não tenho nada, pô",
+   "words": [
+    {
+     "word": "não",
+     "start": 31.65,
+     "end": 31.73
+    },
+    {
+     "word": "tenho",
+     "start": 31.73,
+     "end": 31.89
+    },
+    {
+     "word": "nada,",
+     "start": 31.89,
+     "end": 32.15
+    },
+    {
+     "word": "pô",
+     "start": 32.27,
+     "end": 32.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.56,
+   "end": 34.8,
+   "text": "Filha da puta, mano",
+   "words": [
+    {
+     "word": "Filha",
+     "start": 33.56,
+     "end": 33.88
+    },
+    {
+     "word": "da",
+     "start": 33.88,
+     "end": 34.02
+    },
+    {
+     "word": "puta,",
+     "start": 34.02,
+     "end": 34.54
+    },
+    {
+     "word": "mano",
+     "start": 34.7,
+     "end": 34.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.84,
+   "end": 36.48,
+   "text": "X9 mandou 10 reais",
+   "words": [
+    {
+     "word": "X9",
+     "start": 34.84,
+     "end": 35.44
+    },
+    {
+     "word": "mandou",
+     "start": 35.44,
+     "end": 35.92
+    },
+    {
+     "word": "10",
+     "start": 35.92,
+     "end": 36.18
+    },
+    {
+     "word": "reais",
+     "start": 36.18,
+     "end": 36.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.52,
+   "end": 37.1,
+   "text": "Os",
+   "words": [
+    {
+     "word": "Os",
+     "start": 36.52,
+     "end": 37.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.14,
+   "end": 38.12,
+   "text": "cara mexeu em tudo",
+   "words": [
+    {
+     "word": "cara",
+     "start": 37.14,
+     "end": 37.3
+    },
+    {
+     "word": "mexeu",
+     "start": 37.3,
+     "end": 37.7
+    },
+    {
+     "word": "em",
+     "start": 37.7,
+     "end": 37.84
+    },
+    {
+     "word": "tudo",
+     "start": 37.84,
+     "end": 38.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.16,
+   "end": 39.0,
+   "text": "Coringa, Kiko tirou",
+   "words": [
+    {
+     "word": "Coringa,",
+     "start": 38.16,
+     "end": 38.5
+    },
+    {
+     "word": "Kiko",
+     "start": 38.62,
+     "end": 38.78
+    },
+    {
+     "word": "tirou",
+     "start": 38.78,
+     "end": 39.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.04,
+   "end": 39.84,
+   "text": "fotos, girafales",
+   "words": [
+    {
+     "word": "fotos,",
+     "start": 39.04,
+     "end": 39.32
+    },
+    {
+     "word": "girafales",
+     "start": 39.44,
+     "end": 39.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.88,
+   "end": 40.9,
+   "text": "e steg, queria levar",
+   "words": [
+    {
+     "word": "e",
+     "start": 39.88,
+     "end": 40.1
+    },
+    {
+     "word": "steg,",
+     "start": 40.1,
+     "end": 40.38
+    },
+    {
+     "word": "queria",
+     "start": 40.52,
+     "end": 40.68
+    },
+    {
+     "word": "levar",
+     "start": 40.68,
+     "end": 40.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.94,
+   "end": 41.59,
+   "text": "tudo",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 40.94,
+     "end": 41.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.0,
+   "end": 42.6,
+   "text": "Olha",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 42.0,
+     "end": 42.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.83,
+   "end": 43.45,
+   "text": "os cara queriam",
+   "words": [
+    {
+     "word": "os",
+     "start": 42.83,
+     "end": 43.07
+    },
+    {
+     "word": "cara",
+     "start": 43.07,
+     "end": 43.17
+    },
+    {
+     "word": "queriam",
+     "start": 43.17,
+     "end": 43.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.49,
+   "end": 44.47,
+   "text": "roubar meu dinheiro",
+   "words": [
+    {
+     "word": "roubar",
+     "start": 43.49,
+     "end": 43.73
+    },
+    {
+     "word": "meu",
+     "start": 43.73,
+     "end": 43.87
+    },
+    {
+     "word": "dinheiro",
+     "start": 43.87,
+     "end": 44.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.51,
+   "end": 45.8,
+   "text": "cara, safado",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 44.51,
+     "end": 44.67
+    },
+    {
+     "word": "safado",
+     "start": 44.81,
+     "end": 45.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.0,
+   "end": 47.96,
+   "text": "Porra, mano",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 47.0,
+     "end": 47.32
+    },
+    {
+     "word": "mano",
+     "start": 47.66,
+     "end": 47.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.2,
+   "end": 50.22,
+   "text": "O cara quer me extorquir",
+   "words": [
+    {
+     "word": "O",
+     "start": 49.2,
+     "end": 49.34
+    },
+    {
+     "word": "cara",
+     "start": 49.34,
+     "end": 49.4
+    },
+    {
+     "word": "quer",
+     "start": 49.4,
+     "end": 49.5
+    },
+    {
+     "word": "me",
+     "start": 49.5,
+     "end": 49.68
+    },
+    {
+     "word": "extorquir",
+     "start": 49.68,
+     "end": 50.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.26,
+   "end": 50.72,
+   "text": "rapaziada, deixa",
+   "words": [
+    {
+     "word": "rapaziada,",
+     "start": 50.26,
+     "end": 50.54
+    },
+    {
+     "word": "deixa",
+     "start": 50.6,
+     "end": 50.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.76,
+   "end": 51.43,
+   "text": "não, hein",
+   "words": [
+    {
+     "word": "não,",
+     "start": 50.76,
+     "end": 51.02
+    },
+    {
+     "word": "hein",
+     "start": 51.12,
+     "end": 51.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.8,
+   "end": 54.49,
+   "text": "Moleque, é quando eu",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 53.8,
+     "end": 54.08
+    },
+    {
+     "word": "é",
+     "start": 54.1,
+     "end": 54.2
+    },
+    {
+     "word": "quando",
+     "start": 54.2,
+     "end": 54.44
+    },
+    {
+     "word": "eu",
+     "start": 54.44,
+     "end": 54.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.52,
+   "end": 55.24,
+   "text": "cheguei, todo mundo",
+   "words": [
+    {
+     "word": "cheguei,",
+     "start": 54.52,
+     "end": 54.94
+    },
+    {
+     "word": "todo",
+     "start": 54.94,
+     "end": 55.12
+    },
+    {
+     "word": "mundo",
+     "start": 55.12,
+     "end": 55.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.28,
+   "end": 56.16,
+   "text": "me olhou com um sentimento",
+   "words": [
+    {
+     "word": "me",
+     "start": 55.28,
+     "end": 55.42
+    },
+    {
+     "word": "olhou",
+     "start": 55.42,
+     "end": 55.58
+    },
+    {
+     "word": "com",
+     "start": 55.58,
+     "end": 55.72
+    },
+    {
+     "word": "um",
+     "start": 55.72,
+     "end": 55.82
+    },
+    {
+     "word": "sentimento",
+     "start": 55.82,
+     "end": 56.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.2,
+   "end": 57.27,
+   "text": "de culpa, viado",
+   "words": [
+    {
+     "word": "de",
+     "start": 56.2,
+     "end": 56.34
+    },
+    {
+     "word": "culpa,",
+     "start": 56.34,
+     "end": 56.66
+    },
+    {
+     "word": "viado",
+     "start": 56.82,
+     "end": 57.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.47,
+   "end": 57.99,
+   "text": "Todo mundo tá me",
+   "words": [
+    {
+     "word": "Todo",
+     "start": 57.47,
+     "end": 57.65
+    },
+    {
+     "word": "mundo",
+     "start": 57.65,
+     "end": 57.83
+    },
+    {
+     "word": "tá",
+     "start": 57.83,
+     "end": 57.93
+    },
+    {
+     "word": "me",
+     "start": 57.93,
+     "end": 57.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.03,
+   "end": 59.43,
+   "text": "olhando, todo mundo ficou calado e me olhou, mano",
+   "words": [
+    {
+     "word": "olhando,",
+     "start": 58.03,
+     "end": 58.19
+    },
+    {
+     "word": "todo",
+     "start": 58.27,
+     "end": 58.35
+    },
+    {
+     "word": "mundo",
+     "start": 58.35,
+     "end": 58.49
+    },
+    {
+     "word": "ficou",
+     "start": 58.49,
+     "end": 58.65
+    },
+    {
+     "word": "calado",
+     "start": 58.65,
+     "end": 58.93
+    },
+    {
+     "word": "e",
+     "start": 58.93,
+     "end": 58.99
+    },
+    {
+     "word": "me",
+     "start": 58.99,
+     "end": 59.07
+    },
+    {
+     "word": "olhou,",
+     "start": 59.07,
+     "end": 59.27
+    },
+    {
+     "word": "mano",
+     "start": 59.35,
+     "end": 59.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.47,
+   "end": 60.27,
+   "text": "Eu falei, mano, fizeram alguma",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 59.47,
+     "end": 59.55
+    },
+    {
+     "word": "falei,",
+     "start": 59.55,
+     "end": 59.65
+    },
+    {
+     "word": "mano,",
+     "start": 59.75,
+     "end": 59.83
+    },
+    {
+     "word": "fizeram",
+     "start": 59.93,
+     "end": 60.19
+    },
+    {
+     "word": "alguma",
+     "start": 60.19,
+     "end": 60.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.31,
+   "end": 60.91,
+   "text": "coisa",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 60.31,
+     "end": 60.91
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

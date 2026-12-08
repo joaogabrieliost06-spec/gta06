@@ -1,0 +1,633 @@
+{
+ "segments": [
+  {
+   "start": 3.56,
+   "end": 4.64,
+   "text": "Mano, eu já sei",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 3.56,
+     "end": 4.2
+    },
+    {
+     "word": "eu",
+     "start": 4.26,
+     "end": 4.34
+    },
+    {
+     "word": "já",
+     "start": 4.34,
+     "end": 4.48
+    },
+    {
+     "word": "sei",
+     "start": 4.48,
+     "end": 4.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.68,
+   "end": 5.28,
+   "text": "que vocês pegaram",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.68,
+     "end": 4.8
+    },
+    {
+     "word": "vocês",
+     "start": 4.8,
+     "end": 4.92
+    },
+    {
+     "word": "pegaram",
+     "start": 4.92,
+     "end": 5.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.32,
+   "end": 6.72,
+   "text": "alguma coisa minha, tá ligado?",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 5.32,
+     "end": 5.48
+    },
+    {
+     "word": "coisa",
+     "start": 5.48,
+     "end": 5.68
+    },
+    {
+     "word": "minha,",
+     "start": 5.68,
+     "end": 5.96
+    },
+    {
+     "word": "tá",
+     "start": 6.24,
+     "end": 6.36
+    },
+    {
+     "word": "ligado?",
+     "start": 6.36,
+     "end": 6.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.76,
+   "end": 7.56,
+   "text": "Porque inevitavelmente tá",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 6.76,
+     "end": 6.82
+    },
+    {
+     "word": "inevitavelmente",
+     "start": 6.82,
+     "end": 7.48
+    },
+    {
+     "word": "tá",
+     "start": 7.48,
+     "end": 7.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.6,
+   "end": 8.24,
+   "text": "todo me olhando como",
+   "words": [
+    {
+     "word": "todo",
+     "start": 7.6,
+     "end": 7.74
+    },
+    {
+     "word": "me",
+     "start": 7.74,
+     "end": 7.86
+    },
+    {
+     "word": "olhando",
+     "start": 7.86,
+     "end": 8.04
+    },
+    {
+     "word": "como",
+     "start": 8.04,
+     "end": 8.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.28,
+   "end": 9.14,
+   "text": "sentimento de culpa",
+   "words": [
+    {
+     "word": "sentimento",
+     "start": 8.28,
+     "end": 8.64
+    },
+    {
+     "word": "de",
+     "start": 8.64,
+     "end": 8.94
+    },
+    {
+     "word": "culpa",
+     "start": 8.94,
+     "end": 9.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.18,
+   "end": 9.79,
+   "text": "Tomou? O",
+   "words": [
+    {
+     "word": "Tomou?",
+     "start": 9.18,
+     "end": 9.36
+    },
+    {
+     "word": "O",
+     "start": 9.36,
+     "end": 9.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.83,
+   "end": 10.47,
+   "text": "paizão tomou banho",
+   "words": [
+    {
+     "word": "paizão",
+     "start": 9.83,
+     "end": 10.05
+    },
+    {
+     "word": "tomou",
+     "start": 10.05,
+     "end": 10.27
+    },
+    {
+     "word": "banho",
+     "start": 10.27,
+     "end": 10.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.51,
+   "end": 11.47,
+   "text": "Tomou banho?",
+   "words": [
+    {
+     "word": "Tomou",
+     "start": 10.51,
+     "end": 10.85
+    },
+    {
+     "word": "banho?",
+     "start": 10.85,
+     "end": 11.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.51,
+   "end": 12.05,
+   "text": "molhou o cabelo",
+   "words": [
+    {
+     "word": "molhou",
+     "start": 11.51,
+     "end": 11.73
+    },
+    {
+     "word": "o",
+     "start": 11.73,
+     "end": 11.78
+    },
+    {
+     "word": "cabelo",
+     "start": 11.78,
+     "end": 12.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.09,
+   "end": 12.9,
+   "text": "molhou o cabelo",
+   "words": [
+    {
+     "word": "molhou",
+     "start": 12.09,
+     "end": 12.23
+    },
+    {
+     "word": "o",
+     "start": 12.23,
+     "end": 12.29
+    },
+    {
+     "word": "cabelo",
+     "start": 12.29,
+     "end": 12.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.99,
+   "end": 15.61,
+   "text": "Mano, que vocês",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 14.99,
+     "end": 15.39
+    },
+    {
+     "word": "que",
+     "start": 15.41,
+     "end": 15.51
+    },
+    {
+     "word": "vocês",
+     "start": 15.51,
+     "end": 15.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.65,
+   "end": 16.38,
+   "text": "fizeram?",
+   "words": [
+    {
+     "word": "fizeram?",
+     "start": 15.65,
+     "end": 16.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.16,
+   "end": 17.96,
+   "text": "Moleque, todo mundo",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 17.16,
+     "end": 17.56
+    },
+    {
+     "word": "todo",
+     "start": 17.62,
+     "end": 17.78
+    },
+    {
+     "word": "mundo",
+     "start": 17.78,
+     "end": 17.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.0,
+   "end": 18.48,
+   "text": "me olhou como",
+   "words": [
+    {
+     "word": "me",
+     "start": 18.0,
+     "end": 18.16
+    },
+    {
+     "word": "olhou",
+     "start": 18.16,
+     "end": 18.32
+    },
+    {
+     "word": "como",
+     "start": 18.32,
+     "end": 18.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.52,
+   "end": 19.24,
+   "text": "sentimento de culpa",
+   "words": [
+    {
+     "word": "sentimento",
+     "start": 18.52,
+     "end": 18.84
+    },
+    {
+     "word": "de",
+     "start": 18.84,
+     "end": 19.0
+    },
+    {
+     "word": "culpa",
+     "start": 19.0,
+     "end": 19.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.28,
+   "end": 19.88,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 19.28,
+     "end": 19.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.17,
+   "end": 26.13,
+   "text": "Ai, Coringa, queria",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 25.17,
+     "end": 25.39
+    },
+    {
+     "word": "Coringa,",
+     "start": 25.51,
+     "end": 25.99
+    },
+    {
+     "word": "queria",
+     "start": 26.01,
+     "end": 26.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.17,
+   "end": 26.93,
+   "text": "te agradecer",
+   "words": [
+    {
+     "word": "te",
+     "start": 26.17,
+     "end": 26.35
+    },
+    {
+     "word": "agradecer",
+     "start": 26.35,
+     "end": 26.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.97,
+   "end": 28.09,
+   "text": "pelo sorteio de Pix",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 26.97,
+     "end": 27.17
+    },
+    {
+     "word": "sorteio",
+     "start": 27.17,
+     "end": 27.73
+    },
+    {
+     "word": "de",
+     "start": 27.73,
+     "end": 27.85
+    },
+    {
+     "word": "Pix",
+     "start": 27.85,
+     "end": 28.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.13,
+   "end": 29.45,
+   "text": "na live de estreia",
+   "words": [
+    {
+     "word": "na",
+     "start": 28.13,
+     "end": 28.53
+    },
+    {
+     "word": "live",
+     "start": 28.53,
+     "end": 28.87
+    },
+    {
+     "word": "de",
+     "start": 28.87,
+     "end": 29.15
+    },
+    {
+     "word": "estreia",
+     "start": 29.15,
+     "end": 29.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.49,
+   "end": 30.49,
+   "text": "de GTA V",
+   "words": [
+    {
+     "word": "de",
+     "start": 29.49,
+     "end": 29.67
+    },
+    {
+     "word": "GTA",
+     "start": 29.67,
+     "end": 30.09
+    },
+    {
+     "word": "V",
+     "start": 30.09,
+     "end": 30.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.53,
+   "end": 31.69,
+   "text": "Me emocionei",
+   "words": [
+    {
+     "word": "Me",
+     "start": 30.53,
+     "end": 31.07
+    },
+    {
+     "word": "emocionei",
+     "start": 31.07,
+     "end": 31.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.73,
+   "end": 32.66,
+   "text": "ganhando o vídeo",
+   "words": [
+    {
+     "word": "ganhando",
+     "start": 31.73,
+     "end": 32.17
+    },
+    {
+     "word": "o",
+     "start": 32.17,
+     "end": 32.31
+    },
+    {
+     "word": "vídeo",
+     "start": 32.31,
+     "end": 32.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.91,
+   "end": 33.57,
+   "text": "Muito obrigado",
+   "words": [
+    {
+     "word": "Muito",
+     "start": 32.91,
+     "end": 33.13
+    },
+    {
+     "word": "obrigado",
+     "start": 33.13,
+     "end": 33.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.61,
+   "end": 34.61,
+   "text": "pelo grande Pix",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 33.61,
+     "end": 33.93
+    },
+    {
+     "word": "grande",
+     "start": 33.93,
+     "end": 34.25
+    },
+    {
+     "word": "Pix",
+     "start": 34.25,
+     "end": 34.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.65,
+   "end": 35.54,
+   "text": "de um real",
+   "words": [
+    {
+     "word": "de",
+     "start": 34.65,
+     "end": 34.81
+    },
+    {
+     "word": "um",
+     "start": 34.81,
+     "end": 34.93
+    },
+    {
+     "word": "real",
+     "start": 34.93,
+     "end": 35.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.05,
+   "end": 37.38,
+   "text": "Posso te devolver?",
+   "words": [
+    {
+     "word": "Posso",
+     "start": 36.05,
+     "end": 36.35
+    },
+    {
+     "word": "te",
+     "start": 36.35,
+     "end": 36.45
+    },
+    {
+     "word": "devolver?",
+     "start": 36.45,
+     "end": 37.38
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
