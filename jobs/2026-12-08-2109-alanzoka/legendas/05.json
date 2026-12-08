@@ -1,0 +1,1188 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.03,
+   "text": "Bizarro isso, né",
+   "words": [
+    {
+     "word": "Bizarro",
+     "start": 0.0,
+     "end": 0.46
+    },
+    {
+     "word": "isso,",
+     "start": 0.46,
+     "end": 0.64
+    },
+    {
+     "word": "né",
+     "start": 0.7,
+     "end": 1.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.46,
+   "end": 5.28,
+   "text": "fiquei tanto tempo",
+   "words": [
+    {
+     "word": "fiquei",
+     "start": 4.46,
+     "end": 4.76
+    },
+    {
+     "word": "tanto",
+     "start": 4.76,
+     "end": 5.02
+    },
+    {
+     "word": "tempo",
+     "start": 5.02,
+     "end": 5.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.32,
+   "end": 6.39,
+   "text": "preso, mano",
+   "words": [
+    {
+     "word": "preso,",
+     "start": 5.32,
+     "end": 5.94
+    },
+    {
+     "word": "mano",
+     "start": 5.98,
+     "end": 6.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.14,
+   "end": 13.87,
+   "text": "que eu não vi o fantasma do Murus",
+   "words": [
+    {
+     "word": "que",
+     "start": 12.14,
+     "end": 12.26
+    },
+    {
+     "word": "eu",
+     "start": 12.26,
+     "end": 12.31
+    },
+    {
+     "word": "não",
+     "start": 12.31,
+     "end": 12.36
+    },
+    {
+     "word": "vi",
+     "start": 12.36,
+     "end": 12.5
+    },
+    {
+     "word": "o",
+     "start": 12.5,
+     "end": 12.6
+    },
+    {
+     "word": "fantasma",
+     "start": 12.6,
+     "end": 12.98
+    },
+    {
+     "word": "do",
+     "start": 12.98,
+     "end": 13.14
+    },
+    {
+     "word": "Murus",
+     "start": 13.14,
+     "end": 13.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.87,
+   "end": 17.51,
+   "text": "acho que eu vou",
+   "words": [
+    {
+     "word": "acho",
+     "start": 16.87,
+     "end": 17.03
+    },
+    {
+     "word": "que",
+     "start": 17.03,
+     "end": 17.13
+    },
+    {
+     "word": "eu",
+     "start": 17.13,
+     "end": 17.21
+    },
+    {
+     "word": "vou",
+     "start": 17.21,
+     "end": 17.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.55,
+   "end": 19.63,
+   "text": "dar banho no farelo",
+   "words": [
+    {
+     "word": "dar",
+     "start": 17.55,
+     "end": 17.99
+    },
+    {
+     "word": "banho",
+     "start": 17.99,
+     "end": 18.31
+    },
+    {
+     "word": "no",
+     "start": 18.31,
+     "end": 18.57
+    },
+    {
+     "word": "farelo",
+     "start": 18.57,
+     "end": 19.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.67,
+   "end": 20.27,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 19.67,
+     "end": 20.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.45,
+   "end": 20.95,
+   "text": "Infelizmente, mais",
+   "words": [
+    {
+     "word": "Infelizmente,",
+     "start": 20.45,
+     "end": 20.77
+    },
+    {
+     "word": "mais",
+     "start": 20.83,
+     "end": 20.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.99,
+   "end": 21.87,
+   "text": "um dia que eu fiquei preso",
+   "words": [
+    {
+     "word": "um",
+     "start": 20.99,
+     "end": 21.13
+    },
+    {
+     "word": "dia",
+     "start": 21.13,
+     "end": 21.23
+    },
+    {
+     "word": "que",
+     "start": 21.23,
+     "end": 21.35
+    },
+    {
+     "word": "eu",
+     "start": 21.35,
+     "end": 21.4
+    },
+    {
+     "word": "fiquei",
+     "start": 21.4,
+     "end": 21.55
+    },
+    {
+     "word": "preso",
+     "start": 21.55,
+     "end": 21.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.91,
+   "end": 22.55,
+   "text": "numa missão, esse",
+   "words": [
+    {
+     "word": "numa",
+     "start": 21.91,
+     "end": 22.05
+    },
+    {
+     "word": "missão,",
+     "start": 22.05,
+     "end": 22.41
+    },
+    {
+     "word": "esse",
+     "start": 22.47,
+     "end": 22.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.59,
+   "end": 23.11,
+   "text": "jogo eu nunca vou",
+   "words": [
+    {
+     "word": "jogo",
+     "start": 22.59,
+     "end": 22.77
+    },
+    {
+     "word": "eu",
+     "start": 22.77,
+     "end": 22.87
+    },
+    {
+     "word": "nunca",
+     "start": 22.87,
+     "end": 22.99
+    },
+    {
+     "word": "vou",
+     "start": 22.99,
+     "end": 23.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.15,
+   "end": 24.17,
+   "text": "zerar por causa disso, mano Eu fico",
+   "words": [
+    {
+     "word": "zerar",
+     "start": 23.15,
+     "end": 23.37
+    },
+    {
+     "word": "por",
+     "start": 23.37,
+     "end": 23.49
+    },
+    {
+     "word": "causa",
+     "start": 23.49,
+     "end": 23.63
+    },
+    {
+     "word": "disso,",
+     "start": 23.63,
+     "end": 23.85
+    },
+    {
+     "word": "mano",
+     "start": 23.95,
+     "end": 24.01
+    },
+    {
+     "word": "Eu",
+     "start": 24.01,
+     "end": 24.09
+    },
+    {
+     "word": "fico",
+     "start": 24.09,
+     "end": 24.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.21,
+   "end": 24.93,
+   "text": "3 horas preso",
+   "words": [
+    {
+     "word": "3",
+     "start": 24.21,
+     "end": 24.41
+    },
+    {
+     "word": "horas",
+     "start": 24.41,
+     "end": 24.67
+    },
+    {
+     "word": "preso",
+     "start": 24.67,
+     "end": 24.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.97,
+   "end": 26.62,
+   "text": "na porra de uma missão, velho Eu",
+   "words": [
+    {
+     "word": "na",
+     "start": 24.97,
+     "end": 25.07
+    },
+    {
+     "word": "porra",
+     "start": 25.07,
+     "end": 25.25
+    },
+    {
+     "word": "de",
+     "start": 25.25,
+     "end": 25.3
+    },
+    {
+     "word": "uma",
+     "start": 25.3,
+     "end": 25.35
+    },
+    {
+     "word": "missão,",
+     "start": 25.35,
+     "end": 25.67
+    },
+    {
+     "word": "velho",
+     "start": 25.71,
+     "end": 26.09
+    },
+    {
+     "word": "Eu",
+     "start": 26.46,
+     "end": 26.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.66,
+   "end": 27.36,
+   "text": "vou baixar",
+   "words": [
+    {
+     "word": "vou",
+     "start": 26.66,
+     "end": 26.8
+    },
+    {
+     "word": "baixar",
+     "start": 26.8,
+     "end": 27.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.4,
+   "end": 28.34,
+   "text": "o walkthrough e ler",
+   "words": [
+    {
+     "word": "o",
+     "start": 27.4,
+     "end": 27.5
+    },
+    {
+     "word": "walkthrough",
+     "start": 27.5,
+     "end": 27.92
+    },
+    {
+     "word": "e",
+     "start": 27.92,
+     "end": 28.06
+    },
+    {
+     "word": "ler",
+     "start": 28.06,
+     "end": 28.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.38,
+   "end": 28.84,
+   "text": "acho que é só",
+   "words": [
+    {
+     "word": "acho",
+     "start": 28.38,
+     "end": 28.56
+    },
+    {
+     "word": "que",
+     "start": 28.56,
+     "end": 28.66
+    },
+    {
+     "word": "é",
+     "start": 28.66,
+     "end": 28.72
+    },
+    {
+     "word": "só",
+     "start": 28.72,
+     "end": 28.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.88,
+   "end": 29.44,
+   "text": "assim pra eu zerar",
+   "words": [
+    {
+     "word": "assim",
+     "start": 28.88,
+     "end": 29.06
+    },
+    {
+     "word": "pra",
+     "start": 29.06,
+     "end": 29.2
+    },
+    {
+     "word": "eu",
+     "start": 29.2,
+     "end": 29.3
+    },
+    {
+     "word": "zerar",
+     "start": 29.3,
+     "end": 29.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.48,
+   "end": 30.08,
+   "text": "mesmo",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 29.48,
+     "end": 30.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.59,
+   "end": 37.37,
+   "text": "Irmão, eu corri",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 36.59,
+     "end": 36.91
+    },
+    {
+     "word": "eu",
+     "start": 36.99,
+     "end": 37.15
+    },
+    {
+     "word": "corri",
+     "start": 37.15,
+     "end": 37.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.41,
+   "end": 38.33,
+   "text": "de todos os fantasmas",
+   "words": [
+    {
+     "word": "de",
+     "start": 37.41,
+     "end": 37.57
+    },
+    {
+     "word": "todos",
+     "start": 37.57,
+     "end": 37.79
+    },
+    {
+     "word": "os",
+     "start": 37.79,
+     "end": 37.97
+    },
+    {
+     "word": "fantasmas",
+     "start": 37.97,
+     "end": 38.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.37,
+   "end": 39.82,
+   "text": "do jogo, pô Eu",
+   "words": [
+    {
+     "word": "do",
+     "start": 38.37,
+     "end": 38.53
+    },
+    {
+     "word": "jogo,",
+     "start": 38.53,
+     "end": 38.81
+    },
+    {
+     "word": "pô",
+     "start": 38.93,
+     "end": 39.11
+    },
+    {
+     "word": "Eu",
+     "start": 39.11,
+     "end": 39.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.44,
+   "end": 43.8,
+   "text": "vi que eu tenho que pegar o rosário",
+   "words": [
+    {
+     "word": "vi",
+     "start": 42.44,
+     "end": 42.58
+    },
+    {
+     "word": "que",
+     "start": 42.58,
+     "end": 42.68
+    },
+    {
+     "word": "eu",
+     "start": 42.68,
+     "end": 42.76
+    },
+    {
+     "word": "tenho",
+     "start": 42.76,
+     "end": 42.86
+    },
+    {
+     "word": "que",
+     "start": 42.86,
+     "end": 42.94
+    },
+    {
+     "word": "pegar",
+     "start": 42.94,
+     "end": 43.14
+    },
+    {
+     "word": "o",
+     "start": 43.14,
+     "end": 43.26
+    },
+    {
+     "word": "rosário",
+     "start": 43.26,
+     "end": 43.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.84,
+   "end": 44.32,
+   "text": "o rosário eu lembro",
+   "words": [
+    {
+     "word": "o",
+     "start": 43.84,
+     "end": 43.88
+    },
+    {
+     "word": "rosário",
+     "start": 43.88,
+     "end": 44.16
+    },
+    {
+     "word": "eu",
+     "start": 44.16,
+     "end": 44.26
+    },
+    {
+     "word": "lembro",
+     "start": 44.26,
+     "end": 44.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.36,
+   "end": 45.36,
+   "text": "que eu peguei em um baú aqui",
+   "words": [
+    {
+     "word": "que",
+     "start": 44.36,
+     "end": 44.44
+    },
+    {
+     "word": "eu",
+     "start": 44.44,
+     "end": 44.52
+    },
+    {
+     "word": "peguei",
+     "start": 44.52,
+     "end": 44.76
+    },
+    {
+     "word": "em",
+     "start": 44.76,
+     "end": 44.84
+    },
+    {
+     "word": "um",
+     "start": 44.84,
+     "end": 44.92
+    },
+    {
+     "word": "baú",
+     "start": 44.92,
+     "end": 45.16
+    },
+    {
+     "word": "aqui",
+     "start": 45.16,
+     "end": 45.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.4,
+   "end": 46.32,
+   "text": "num andar de cima",
+   "words": [
+    {
+     "word": "num",
+     "start": 45.4,
+     "end": 45.5
+    },
+    {
+     "word": "andar",
+     "start": 45.5,
+     "end": 45.78
+    },
+    {
+     "word": "de",
+     "start": 45.78,
+     "end": 45.96
+    },
+    {
+     "word": "cima",
+     "start": 45.96,
+     "end": 46.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.36,
+   "end": 46.96,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 46.36,
+     "end": 46.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.52,
+   "end": 49.16,
+   "text": "Mas eu tenho",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 48.52,
+     "end": 49.0
+    },
+    {
+     "word": "eu",
+     "start": 49.0,
+     "end": 49.1
+    },
+    {
+     "word": "tenho",
+     "start": 49.1,
+     "end": 49.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.2,
+   "end": 49.8,
+   "text": "que pegar a missão",
+   "words": [
+    {
+     "word": "que",
+     "start": 49.2,
+     "end": 49.28
+    },
+    {
+     "word": "pegar",
+     "start": 49.28,
+     "end": 49.48
+    },
+    {
+     "word": "a",
+     "start": 49.48,
+     "end": 49.6
+    },
+    {
+     "word": "missão",
+     "start": 49.6,
+     "end": 49.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.84,
+   "end": 51.35,
+   "text": "com o Murus antes. Tem",
+   "words": [
+    {
+     "word": "com",
+     "start": 49.84,
+     "end": 50.04
+    },
+    {
+     "word": "o",
+     "start": 50.04,
+     "end": 50.135
+    },
+    {
+     "word": "Murus",
+     "start": 50.135,
+     "end": 50.42
+    },
+    {
+     "word": "antes.",
+     "start": 50.42,
+     "end": 50.72
+    },
+    {
+     "word": "Tem",
+     "start": 50.72,
+     "end": 51.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.22,
+   "end": 55.74,
+   "text": "que pegar a missão",
+   "words": [
+    {
+     "word": "que",
+     "start": 55.22,
+     "end": 55.3
+    },
+    {
+     "word": "pegar",
+     "start": 55.3,
+     "end": 55.46
+    },
+    {
+     "word": "a",
+     "start": 55.46,
+     "end": 55.56
+    },
+    {
+     "word": "missão",
+     "start": 55.56,
+     "end": 55.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.78,
+   "end": 56.52,
+   "text": "com o Murus antes",
+   "words": [
+    {
+     "word": "com",
+     "start": 55.78,
+     "end": 56.0
+    },
+    {
+     "word": "o",
+     "start": 56.0,
+     "end": 56.095
+    },
+    {
+     "word": "Murus",
+     "start": 56.095,
+     "end": 56.38
+    },
+    {
+     "word": "antes",
+     "start": 56.38,
+     "end": 56.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.56,
+   "end": 57.62,
+   "text": "Deixa eu dar um load, calma aí",
+   "words": [
+    {
+     "word": "Deixa",
+     "start": 56.56,
+     "end": 56.68
+    },
+    {
+     "word": "eu",
+     "start": 56.68,
+     "end": 56.78
+    },
+    {
+     "word": "dar",
+     "start": 56.78,
+     "end": 56.86
+    },
+    {
+     "word": "um",
+     "start": 56.86,
+     "end": 56.96
+    },
+    {
+     "word": "load,",
+     "start": 56.96,
+     "end": 57.18
+    },
+    {
+     "word": "calma",
+     "start": 57.3,
+     "end": 57.5
+    },
+    {
+     "word": "aí",
+     "start": 57.5,
+     "end": 57.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.66,
+   "end": 58.71,
+   "text": "chat Calma aí",
+   "words": [
+    {
+     "word": "chat",
+     "start": 57.66,
+     "end": 57.9
+    },
+    {
+     "word": "Calma",
+     "start": 58.18,
+     "end": 58.66
+    },
+    {
+     "word": "aí",
+     "start": 58.66,
+     "end": 58.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.74,
+   "end": 59.48,
+   "text": "na real, calma aí",
+   "words": [
+    {
+     "word": "na",
+     "start": 58.74,
+     "end": 58.82
+    },
+    {
+     "word": "real,",
+     "start": 58.82,
+     "end": 59.08
+    },
+    {
+     "word": "calma",
+     "start": 59.16,
+     "end": 59.36
+    },
+    {
+     "word": "aí",
+     "start": 59.36,
+     "end": 59.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.52,
+   "end": 60.13,
+   "text": "Vou",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 59.52,
+     "end": 60.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.05,
+   "end": 61.75,
+   "text": "dar banho no farelo",
+   "words": [
+    {
+     "word": "dar",
+     "start": 61.05,
+     "end": 61.17
+    },
+    {
+     "word": "banho",
+     "start": 61.17,
+     "end": 61.35
+    },
+    {
+     "word": "no",
+     "start": 61.35,
+     "end": 61.43
+    },
+    {
+     "word": "farelo",
+     "start": 61.43,
+     "end": 61.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.79,
+   "end": 62.39,
+   "text": "Quando",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 61.79,
+     "end": 62.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.04,
+   "end": 64.06,
+   "text": "eu voltar, mano, eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 63.04,
+     "end": 63.2
+    },
+    {
+     "word": "voltar,",
+     "start": 63.2,
+     "end": 63.5
+    },
+    {
+     "word": "mano,",
+     "start": 63.66,
+     "end": 63.84
+    },
+    {
+     "word": "eu",
+     "start": 63.96,
+     "end": 64.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.1,
+   "end": 64.94,
+   "text": "vou voltar",
+   "words": [
+    {
+     "word": "vou",
+     "start": 64.1,
+     "end": 64.34
+    },
+    {
+     "word": "voltar",
+     "start": 64.34,
+     "end": 64.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.98,
+   "end": 66.52,
+   "text": "com o mindset renovado A gente vai",
+   "words": [
+    {
+     "word": "com",
+     "start": 64.98,
+     "end": 65.12
+    },
+    {
+     "word": "o",
+     "start": 65.12,
+     "end": 65.2
+    },
+    {
+     "word": "mindset",
+     "start": 65.2,
+     "end": 65.4
+    },
+    {
+     "word": "renovado",
+     "start": 65.4,
+     "end": 66.16
+    },
+    {
+     "word": "A",
+     "start": 66.16,
+     "end": 66.34
+    },
+    {
+     "word": "gente",
+     "start": 66.34,
+     "end": 66.44
+    },
+    {
+     "word": "vai",
+     "start": 66.44,
+     "end": 66.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.56,
+   "end": 67.14,
+   "text": "terminar essa missão",
+   "words": [
+    {
+     "word": "terminar",
+     "start": 66.56,
+     "end": 66.78
+    },
+    {
+     "word": "essa",
+     "start": 66.78,
+     "end": 66.94
+    },
+    {
+     "word": "missão",
+     "start": 66.94,
+     "end": 67.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.18,
+   "end": 68.13,
+   "text": "e eu vou jogar Marathon",
+   "words": [
+    {
+     "word": "e",
+     "start": 67.18,
+     "end": 67.24
+    },
+    {
+     "word": "eu",
+     "start": 67.24,
+     "end": 67.3
+    },
+    {
+     "word": "vou",
+     "start": 67.3,
+     "end": 67.36
+    },
+    {
+     "word": "jogar",
+     "start": 67.36,
+     "end": 67.54
+    },
+    {
+     "word": "Marathon",
+     "start": 67.54,
+     "end": 68.13
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
