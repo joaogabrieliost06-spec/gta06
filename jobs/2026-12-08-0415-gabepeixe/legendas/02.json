@@ -1,0 +1,555 @@
+{
+ "segments": [
+  {
+   "start": 0.14,
+   "end": 0.78,
+   "text": "Olha, ela não tem",
+   "words": [
+    {
+     "word": "Olha,",
+     "start": 0.14,
+     "end": 0.44
+    },
+    {
+     "word": "ela",
+     "start": 0.56,
+     "end": 0.61
+    },
+    {
+     "word": "não",
+     "start": 0.61,
+     "end": 0.68
+    },
+    {
+     "word": "tem",
+     "start": 0.68,
+     "end": 0.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.82,
+   "end": 1.65,
+   "text": "nem looping",
+   "words": [
+    {
+     "word": "nem",
+     "start": 0.82,
+     "end": 0.96
+    },
+    {
+     "word": "looping",
+     "start": 0.96,
+     "end": 1.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.07,
+   "end": 3.6,
+   "text": "Também acho que ela",
+   "words": [
+    {
+     "word": "Também",
+     "start": 3.07,
+     "end": 3.35
+    },
+    {
+     "word": "acho",
+     "start": 3.35,
+     "end": 3.45
+    },
+    {
+     "word": "que",
+     "start": 3.45,
+     "end": 3.55
+    },
+    {
+     "word": "ela",
+     "start": 3.55,
+     "end": 3.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.63,
+   "end": 4.21,
+   "text": "é fraquíssima",
+   "words": [
+    {
+     "word": "é",
+     "start": 3.63,
+     "end": 3.73
+    },
+    {
+     "word": "fraquíssima",
+     "start": 3.73,
+     "end": 4.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.25,
+   "end": 4.85,
+   "text": "na real",
+   "words": [
+    {
+     "word": "na",
+     "start": 4.25,
+     "end": 4.35
+    },
+    {
+     "word": "real",
+     "start": 4.35,
+     "end": 4.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.08,
+   "end": 5.64,
+   "text": "Cara, seja",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 5.08,
+     "end": 5.28
+    },
+    {
+     "word": "seja",
+     "start": 5.54,
+     "end": 5.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.68,
+   "end": 6.78,
+   "text": "a montanha mais fraca do mundo",
+   "words": [
+    {
+     "word": "a",
+     "start": 5.68,
+     "end": 5.74
+    },
+    {
+     "word": "montanha",
+     "start": 5.74,
+     "end": 5.94
+    },
+    {
+     "word": "mais",
+     "start": 5.94,
+     "end": 6.14
+    },
+    {
+     "word": "fraca",
+     "start": 6.14,
+     "end": 6.42
+    },
+    {
+     "word": "do",
+     "start": 6.42,
+     "end": 6.52
+    },
+    {
+     "word": "mundo",
+     "start": 6.52,
+     "end": 6.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.82,
+   "end": 7.82,
+   "text": "É, também acho",
+   "words": [
+    {
+     "word": "É,",
+     "start": 6.82,
+     "end": 6.96
+    },
+    {
+     "word": "também",
+     "start": 7.16,
+     "end": 7.36
+    },
+    {
+     "word": "acho",
+     "start": 7.36,
+     "end": 7.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.86,
+   "end": 8.93,
+   "text": "Vamos na outra logo",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 7.86,
+     "end": 8.12
+    },
+    {
+     "word": "na",
+     "start": 8.12,
+     "end": 8.24
+    },
+    {
+     "word": "outra",
+     "start": 8.24,
+     "end": 8.44
+    },
+    {
+     "word": "logo",
+     "start": 8.44,
+     "end": 8.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.65,
+   "end": 10.29,
+   "text": "porrada",
+   "words": [
+    {
+     "word": "porrada",
+     "start": 9.65,
+     "end": 10.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.33,
+   "end": 10.99,
+   "text": "Não, mas essa não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 10.33,
+     "end": 10.61
+    },
+    {
+     "word": "mas",
+     "start": 10.65,
+     "end": 10.79
+    },
+    {
+     "word": "essa",
+     "start": 10.79,
+     "end": 10.93
+    },
+    {
+     "word": "não",
+     "start": 10.93,
+     "end": 10.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.03,
+   "end": 11.75,
+   "text": "dá pra gravar",
+   "words": [
+    {
+     "word": "dá",
+     "start": 11.03,
+     "end": 11.13
+    },
+    {
+     "word": "pra",
+     "start": 11.13,
+     "end": 11.19
+    },
+    {
+     "word": "gravar",
+     "start": 11.19,
+     "end": 11.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.79,
+   "end": 13.1,
+   "text": "Se não dá pra gravar, eu não vou, irmão",
+   "words": [
+    {
+     "word": "Se",
+     "start": 11.79,
+     "end": 12.05
+    },
+    {
+     "word": "não",
+     "start": 12.05,
+     "end": 12.15
+    },
+    {
+     "word": "dá",
+     "start": 12.15,
+     "end": 12.27
+    },
+    {
+     "word": "pra",
+     "start": 12.27,
+     "end": 12.37
+    },
+    {
+     "word": "gravar,",
+     "start": 12.37,
+     "end": 12.67
+    },
+    {
+     "word": "eu",
+     "start": 12.69,
+     "end": 12.74
+    },
+    {
+     "word": "não",
+     "start": 12.74,
+     "end": 12.81
+    },
+    {
+     "word": "vou,",
+     "start": 12.81,
+     "end": 12.95
+    },
+    {
+     "word": "irmão",
+     "start": 13.05,
+     "end": 13.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.13,
+   "end": 13.69,
+   "text": "Eu só faço isso",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 13.13,
+     "end": 13.27
+    },
+    {
+     "word": "só",
+     "start": 13.27,
+     "end": 13.39
+    },
+    {
+     "word": "faço",
+     "start": 13.39,
+     "end": 13.57
+    },
+    {
+     "word": "isso",
+     "start": 13.57,
+     "end": 13.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.73,
+   "end": 14.52,
+   "text": "pelo conteúdo",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 13.73,
+     "end": 13.93
+    },
+    {
+     "word": "conteúdo",
+     "start": 13.93,
+     "end": 14.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.83,
+   "end": 15.41,
+   "text": "Se eu não tiver",
+   "words": [
+    {
+     "word": "Se",
+     "start": 14.83,
+     "end": 15.07
+    },
+    {
+     "word": "eu",
+     "start": 15.07,
+     "end": 15.17
+    },
+    {
+     "word": "não",
+     "start": 15.17,
+     "end": 15.25
+    },
+    {
+     "word": "tiver",
+     "start": 15.25,
+     "end": 15.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.45,
+   "end": 16.09,
+   "text": "como mostrar",
+   "words": [
+    {
+     "word": "como",
+     "start": 15.45,
+     "end": 15.69
+    },
+    {
+     "word": "mostrar",
+     "start": 15.69,
+     "end": 16.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.13,
+   "end": 17.61,
+   "text": "pra galera pelo conteúdo, não tem necessidade",
+   "words": [
+    {
+     "word": "pra",
+     "start": 16.13,
+     "end": 16.27
+    },
+    {
+     "word": "galera",
+     "start": 16.27,
+     "end": 16.49
+    },
+    {
+     "word": "pelo",
+     "start": 16.49,
+     "end": 16.71
+    },
+    {
+     "word": "conteúdo,",
+     "start": 16.71,
+     "end": 17.01
+    },
+    {
+     "word": "não",
+     "start": 17.13,
+     "end": 17.21
+    },
+    {
+     "word": "tem",
+     "start": 17.21,
+     "end": 17.31
+    },
+    {
+     "word": "necessidade",
+     "start": 17.31,
+     "end": 17.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.65,
+   "end": 18.19,
+   "text": "de eu correr risco",
+   "words": [
+    {
+     "word": "de",
+     "start": 17.65,
+     "end": 17.73
+    },
+    {
+     "word": "eu",
+     "start": 17.73,
+     "end": 17.81
+    },
+    {
+     "word": "correr",
+     "start": 17.81,
+     "end": 18.03
+    },
+    {
+     "word": "risco",
+     "start": 18.03,
+     "end": 18.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.23,
+   "end": 18.83,
+   "text": "de vida",
+   "words": [
+    {
+     "word": "de",
+     "start": 18.23,
+     "end": 18.31
+    },
+    {
+     "word": "vida",
+     "start": 18.31,
+     "end": 18.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.05,
+   "end": 19.71,
+   "text": "Risco de vida",
+   "words": [
+    {
+     "word": "Risco",
+     "start": 19.05,
+     "end": 19.27
+    },
+    {
+     "word": "de",
+     "start": 19.27,
+     "end": 19.37
+    },
+    {
+     "word": "vida",
+     "start": 19.37,
+     "end": 19.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.75,
+   "end": 20.35,
+   "text": "moleque",
+   "words": [
+    {
+     "word": "moleque",
+     "start": 19.75,
+     "end": 20.35
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
