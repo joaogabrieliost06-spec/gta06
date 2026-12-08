@@ -1,0 +1,433 @@
+{
+ "segments": [
+  {
+   "start": 1.23,
+   "end": 2.34,
+   "text": "eu não vi árvore",
+   "words": [
+    {
+     "word": "eu",
+     "start": 1.23,
+     "end": 1.33
+    },
+    {
+     "word": "não",
+     "start": 1.33,
+     "end": 1.41
+    },
+    {
+     "word": "vi",
+     "start": 1.41,
+     "end": 1.59
+    },
+    {
+     "word": "árvore",
+     "start": 1.59,
+     "end": 2.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.91,
+   "end": 5.12,
+   "text": "nem pedra",
+   "words": [
+    {
+     "word": "nem",
+     "start": 3.91,
+     "end": 4.27
+    },
+    {
+     "word": "pedra",
+     "start": 4.27,
+     "end": 5.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.07,
+   "end": 8.39,
+   "text": "ai meu Deus, mano",
+   "words": [
+    {
+     "word": "ai",
+     "start": 7.07,
+     "end": 7.57
+    },
+    {
+     "word": "meu",
+     "start": 7.57,
+     "end": 7.77
+    },
+    {
+     "word": "Deus,",
+     "start": 7.77,
+     "end": 8.07
+    },
+    {
+     "word": "mano",
+     "start": 8.25,
+     "end": 8.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.43,
+   "end": 9.17,
+   "text": "entrei sem querer",
+   "words": [
+    {
+     "word": "entrei",
+     "start": 8.43,
+     "end": 8.75
+    },
+    {
+     "word": "sem",
+     "start": 8.75,
+     "end": 8.87
+    },
+    {
+     "word": "querer",
+     "start": 8.87,
+     "end": 9.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.21,
+   "end": 10.36,
+   "text": "vou ter que pôr, o",
+   "words": [
+    {
+     "word": "vou",
+     "start": 9.21,
+     "end": 9.25
+    },
+    {
+     "word": "ter",
+     "start": 9.25,
+     "end": 9.39
+    },
+    {
+     "word": "que",
+     "start": 9.39,
+     "end": 9.53
+    },
+    {
+     "word": "pôr,",
+     "start": 9.53,
+     "end": 10.01
+    },
+    {
+     "word": "o",
+     "start": 10.01,
+     "end": 10.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.26,
+   "end": 26.94,
+   "text": "que que é árvore",
+   "words": [
+    {
+     "word": "que",
+     "start": 26.26,
+     "end": 26.34
+    },
+    {
+     "word": "que",
+     "start": 26.34,
+     "end": 26.44
+    },
+    {
+     "word": "é",
+     "start": 26.44,
+     "end": 26.52
+    },
+    {
+     "word": "árvore",
+     "start": 26.52,
+     "end": 26.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.98,
+   "end": 27.99,
+   "text": "o que é árvore",
+   "words": [
+    {
+     "word": "o",
+     "start": 26.98,
+     "end": 27.04
+    },
+    {
+     "word": "que",
+     "start": 27.04,
+     "end": 27.14
+    },
+    {
+     "word": "é",
+     "start": 27.14,
+     "end": 27.26
+    },
+    {
+     "word": "árvore",
+     "start": 27.26,
+     "end": 27.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.62,
+   "end": 36.85,
+   "text": "piora",
+   "words": [
+    {
+     "word": "piora",
+     "start": 34.62,
+     "end": 36.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.11,
+   "end": 39.77,
+   "text": "não salvei o jogo",
+   "words": [
+    {
+     "word": "não",
+     "start": 39.11,
+     "end": 39.15
+    },
+    {
+     "word": "salvei",
+     "start": 39.15,
+     "end": 39.45
+    },
+    {
+     "word": "o",
+     "start": 39.45,
+     "end": 39.53
+    },
+    {
+     "word": "jogo",
+     "start": 39.53,
+     "end": 39.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.81,
+   "end": 41.0,
+   "text": "chat, 1, 2, 3",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 39.81,
+     "end": 40.01
+    },
+    {
+     "word": "1,",
+     "start": 40.21,
+     "end": 40.26
+    },
+    {
+     "word": "2,",
+     "start": 40.31,
+     "end": 40.39
+    },
+    {
+     "word": "3",
+     "start": 40.61,
+     "end": 41.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.09,
+   "end": 43.18,
+   "text": "4",
+   "words": [
+    {
+     "word": "4",
+     "start": 42.09,
+     "end": 43.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.04,
+   "end": 47.06,
+   "text": "caralho, mano, foda",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 46.04,
+     "end": 46.4
+    },
+    {
+     "word": "mano,",
+     "start": 46.44,
+     "end": 46.52
+    },
+    {
+     "word": "foda",
+     "start": 46.68,
+     "end": 47.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.1,
+   "end": 48.3,
+   "text": "porque, cara, a gente fica nessa",
+   "words": [
+    {
+     "word": "porque,",
+     "start": 47.1,
+     "end": 47.24
+    },
+    {
+     "word": "cara,",
+     "start": 47.4,
+     "end": 47.52
+    },
+    {
+     "word": "a",
+     "start": 47.58,
+     "end": 47.64
+    },
+    {
+     "word": "gente",
+     "start": 47.64,
+     "end": 47.78
+    },
+    {
+     "word": "fica",
+     "start": 47.78,
+     "end": 48.06
+    },
+    {
+     "word": "nessa",
+     "start": 48.06,
+     "end": 48.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.34,
+   "end": 49.02,
+   "text": "aí de procurar",
+   "words": [
+    {
+     "word": "aí",
+     "start": 48.34,
+     "end": 48.54
+    },
+    {
+     "word": "de",
+     "start": 48.54,
+     "end": 48.66
+    },
+    {
+     "word": "procurar",
+     "start": 48.66,
+     "end": 49.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.06,
+   "end": 50.33,
+   "text": "árvore, que a gente",
+   "words": [
+    {
+     "word": "árvore,",
+     "start": 49.06,
+     "end": 49.56
+    },
+    {
+     "word": "que",
+     "start": 49.95,
+     "end": 50.13
+    },
+    {
+     "word": "a",
+     "start": 50.13,
+     "end": 50.19
+    },
+    {
+     "word": "gente",
+     "start": 50.19,
+     "end": 50.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.37,
+   "end": 51.5,
+   "text": "não acha, sabe",
+   "words": [
+    {
+     "word": "não",
+     "start": 50.37,
+     "end": 50.55
+    },
+    {
+     "word": "acha,",
+     "start": 50.55,
+     "end": 50.87
+    },
+    {
+     "word": "sabe",
+     "start": 51.03,
+     "end": 51.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.97,
+   "end": 74.04,
+   "text": "inferno",
+   "words": [
+    {
+     "word": "inferno",
+     "start": 72.97,
+     "end": 74.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.48,
+   "end": 77.57,
+   "text": "Gabriela",
+   "words": [
+    {
+     "word": "Gabriela",
+     "start": 76.48,
+     "end": 77.57
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
