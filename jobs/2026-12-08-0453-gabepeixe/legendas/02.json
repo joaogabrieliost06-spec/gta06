@@ -1,0 +1,1153 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.9,
+   "text": "Mano, 10x10, gente",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "10x10,",
+     "start": 0.3,
+     "end": 0.64
+    },
+    {
+     "word": "gente",
+     "start": 0.84,
+     "end": 0.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.94,
+   "end": 1.4,
+   "text": "curtiu junto",
+   "words": [
+    {
+     "word": "curtiu",
+     "start": 0.94,
+     "end": 1.26
+    },
+    {
+     "word": "junto",
+     "start": 1.26,
+     "end": 1.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.44,
+   "end": 2.33,
+   "text": "pra vocês, lá",
+   "words": [
+    {
+     "word": "pra",
+     "start": 1.44,
+     "end": 1.56
+    },
+    {
+     "word": "vocês,",
+     "start": 1.56,
+     "end": 1.78
+    },
+    {
+     "word": "lá",
+     "start": 1.98,
+     "end": 2.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.52,
+   "end": 3.18,
+   "text": "Tão me ouvindo aí",
+   "words": [
+    {
+     "word": "Tão",
+     "start": 2.52,
+     "end": 2.84
+    },
+    {
+     "word": "me",
+     "start": 2.84,
+     "end": 2.9
+    },
+    {
+     "word": "ouvindo",
+     "start": 2.9,
+     "end": 3.1
+    },
+    {
+     "word": "aí",
+     "start": 3.1,
+     "end": 3.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.22,
+   "end": 3.82,
+   "text": "galera?",
+   "words": [
+    {
+     "word": "galera?",
+     "start": 3.22,
+     "end": 3.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.84,
+   "end": 9.42,
+   "text": "Tão me ouvindo?",
+   "words": [
+    {
+     "word": "Tão",
+     "start": 8.84,
+     "end": 9.16
+    },
+    {
+     "word": "me",
+     "start": 9.16,
+     "end": 9.24
+    },
+    {
+     "word": "ouvindo?",
+     "start": 9.24,
+     "end": 9.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.46,
+   "end": 10.06,
+   "text": "Tão me ouvindo?",
+   "words": [
+    {
+     "word": "Tão",
+     "start": 9.46,
+     "end": 9.5
+    },
+    {
+     "word": "me",
+     "start": 9.5,
+     "end": 9.6
+    },
+    {
+     "word": "ouvindo?",
+     "start": 9.6,
+     "end": 10.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.36,
+   "end": 11.06,
+   "text": "Vai precisar dar",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 10.36,
+     "end": 10.68
+    },
+    {
+     "word": "precisar",
+     "start": 10.68,
+     "end": 11.0
+    },
+    {
+     "word": "dar",
+     "start": 11.0,
+     "end": 11.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.1,
+   "end": 11.73,
+   "text": "vídeo?",
+   "words": [
+    {
+     "word": "vídeo?",
+     "start": 11.1,
+     "end": 11.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.23,
+   "end": 15.07,
+   "text": "Mano, seu estagiário",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 14.23,
+     "end": 14.55
+    },
+    {
+     "word": "seu",
+     "start": 14.63,
+     "end": 14.75
+    },
+    {
+     "word": "estagiário",
+     "start": 14.75,
+     "end": 15.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.11,
+   "end": 16.43,
+   "text": "filme, eu acho que não É, então",
+   "words": [
+    {
+     "word": "filme,",
+     "start": 15.11,
+     "end": 15.27
+    },
+    {
+     "word": "eu",
+     "start": 15.41,
+     "end": 15.46
+    },
+    {
+     "word": "acho",
+     "start": 15.46,
+     "end": 15.51
+    },
+    {
+     "word": "que",
+     "start": 15.51,
+     "end": 15.56
+    },
+    {
+     "word": "não",
+     "start": 15.56,
+     "end": 15.65
+    },
+    {
+     "word": "É,",
+     "start": 15.65,
+     "end": 15.93
+    },
+    {
+     "word": "então",
+     "start": 16.13,
+     "end": 16.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.55,
+   "end": 17.29,
+   "text": "Eu gravei tudo",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 16.55,
+     "end": 16.87
+    },
+    {
+     "word": "gravei",
+     "start": 16.87,
+     "end": 17.15
+    },
+    {
+     "word": "tudo",
+     "start": 17.15,
+     "end": 17.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.33,
+   "end": 18.02,
+   "text": "Qualquer coisa eu",
+   "words": [
+    {
+     "word": "Qualquer",
+     "start": 17.33,
+     "end": 17.83
+    },
+    {
+     "word": "coisa",
+     "start": 17.83,
+     "end": 17.97
+    },
+    {
+     "word": "eu",
+     "start": 17.97,
+     "end": 18.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.05,
+   "end": 18.88,
+   "text": "mostro depois",
+   "words": [
+    {
+     "word": "mostro",
+     "start": 18.05,
+     "end": 18.27
+    },
+    {
+     "word": "depois",
+     "start": 18.27,
+     "end": 18.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.26,
+   "end": 23.08,
+   "text": "Porra, eu quero Eu",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 22.26,
+     "end": 22.58
+    },
+    {
+     "word": "eu",
+     "start": 22.6,
+     "end": 22.68
+    },
+    {
+     "word": "quero",
+     "start": 22.68,
+     "end": 22.9
+    },
+    {
+     "word": "Eu",
+     "start": 22.9,
+     "end": 23.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.12,
+   "end": 24.13,
+   "text": "quero esse vídeo pra passar",
+   "words": [
+    {
+     "word": "quero",
+     "start": 23.12,
+     "end": 23.3
+    },
+    {
+     "word": "esse",
+     "start": 23.3,
+     "end": 23.42
+    },
+    {
+     "word": "vídeo",
+     "start": 23.42,
+     "end": 23.54
+    },
+    {
+     "word": "pra",
+     "start": 23.54,
+     "end": 23.66
+    },
+    {
+     "word": "passar",
+     "start": 23.66,
+     "end": 24.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.34,
+   "end": 25.45,
+   "text": "Me manda ele aí",
+   "words": [
+    {
+     "word": "Me",
+     "start": 24.34,
+     "end": 24.66
+    },
+    {
+     "word": "manda",
+     "start": 24.66,
+     "end": 24.88
+    },
+    {
+     "word": "ele",
+     "start": 24.88,
+     "end": 24.98
+    },
+    {
+     "word": "aí",
+     "start": 24.98,
+     "end": 25.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.12,
+   "end": 26.7,
+   "text": "Como é que você",
+   "words": [
+    {
+     "word": "Como",
+     "start": 26.12,
+     "end": 26.44
+    },
+    {
+     "word": "é",
+     "start": 26.44,
+     "end": 26.52
+    },
+    {
+     "word": "que",
+     "start": 26.52,
+     "end": 26.6
+    },
+    {
+     "word": "você",
+     "start": 26.6,
+     "end": 26.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.74,
+   "end": 27.9,
+   "text": "vai mandar ele? Eu vou mandar",
+   "words": [
+    {
+     "word": "vai",
+     "start": 26.74,
+     "end": 26.92
+    },
+    {
+     "word": "mandar",
+     "start": 26.92,
+     "end": 27.18
+    },
+    {
+     "word": "ele?",
+     "start": 27.18,
+     "end": 27.38
+    },
+    {
+     "word": "Eu",
+     "start": 27.52,
+     "end": 27.66
+    },
+    {
+     "word": "vou",
+     "start": 27.66,
+     "end": 27.74
+    },
+    {
+     "word": "mandar",
+     "start": 27.74,
+     "end": 27.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.94,
+   "end": 28.44,
+   "text": "pro celular Manda",
+   "words": [
+    {
+     "word": "pro",
+     "start": 27.94,
+     "end": 28.04
+    },
+    {
+     "word": "celular",
+     "start": 28.04,
+     "end": 28.32
+    },
+    {
+     "word": "Manda",
+     "start": 28.32,
+     "end": 28.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.48,
+   "end": 29.54,
+   "text": "no drive Manda",
+   "words": [
+    {
+     "word": "no",
+     "start": 28.48,
+     "end": 28.62
+    },
+    {
+     "word": "drive",
+     "start": 28.62,
+     "end": 28.9
+    },
+    {
+     "word": "Manda",
+     "start": 29.26,
+     "end": 29.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.58,
+   "end": 30.28,
+   "text": "no celular e manda",
+   "words": [
+    {
+     "word": "no",
+     "start": 29.58,
+     "end": 29.7
+    },
+    {
+     "word": "celular",
+     "start": 29.7,
+     "end": 29.96
+    },
+    {
+     "word": "e",
+     "start": 29.96,
+     "end": 30.14
+    },
+    {
+     "word": "manda",
+     "start": 30.14,
+     "end": 30.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.32,
+   "end": 31.09,
+   "text": "no drive Ah, não",
+   "words": [
+    {
+     "word": "no",
+     "start": 30.32,
+     "end": 30.4
+    },
+    {
+     "word": "drive",
+     "start": 30.4,
+     "end": 30.58
+    },
+    {
+     "word": "Ah,",
+     "start": 30.58,
+     "end": 30.64
+    },
+    {
+     "word": "não",
+     "start": 30.7,
+     "end": 31.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.76,
+   "end": 32.36,
+   "text": "Beleza",
+   "words": [
+    {
+     "word": "Beleza",
+     "start": 31.76,
+     "end": 32.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.0,
+   "end": 33.5,
+   "text": "Beleza",
+   "words": [
+    {
+     "word": "Beleza",
+     "start": 33.0,
+     "end": 33.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.54,
+   "end": 34.08,
+   "text": "Eu vou botar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 33.54,
+     "end": 33.76
+    },
+    {
+     "word": "vou",
+     "start": 33.76,
+     "end": 33.86
+    },
+    {
+     "word": "botar",
+     "start": 33.86,
+     "end": 34.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.12,
+   "end": 34.74,
+   "text": "a visão do",
+   "words": [
+    {
+     "word": "a",
+     "start": 34.12,
+     "end": 34.22
+    },
+    {
+     "word": "visão",
+     "start": 34.22,
+     "end": 34.56
+    },
+    {
+     "word": "do",
+     "start": 34.56,
+     "end": 34.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.78,
+   "end": 35.52,
+   "text": "que o Yuri gravou",
+   "words": [
+    {
+     "word": "que",
+     "start": 34.78,
+     "end": 34.94
+    },
+    {
+     "word": "o",
+     "start": 34.94,
+     "end": 35.04
+    },
+    {
+     "word": "Yuri",
+     "start": 35.04,
+     "end": 35.18
+    },
+    {
+     "word": "gravou",
+     "start": 35.18,
+     "end": 35.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.56,
+   "end": 36.16,
+   "text": "galera",
+   "words": [
+    {
+     "word": "galera",
+     "start": 35.56,
+     "end": 36.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.24,
+   "end": 36.87,
+   "text": "Vai ser da hora",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 36.24,
+     "end": 36.56
+    },
+    {
+     "word": "ser",
+     "start": 36.56,
+     "end": 36.68
+    },
+    {
+     "word": "da",
+     "start": 36.68,
+     "end": 36.82
+    },
+    {
+     "word": "hora",
+     "start": 36.82,
+     "end": 36.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.84,
+   "end": 37.42,
+   "text": "o tempo tudo assim",
+   "words": [
+    {
+     "word": "o",
+     "start": 36.84,
+     "end": 36.92
+    },
+    {
+     "word": "tempo",
+     "start": 36.92,
+     "end": 37.02
+    },
+    {
+     "word": "tudo",
+     "start": 37.02,
+     "end": 37.2
+    },
+    {
+     "word": "assim",
+     "start": 37.2,
+     "end": 37.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.46,
+   "end": 38.92,
+   "text": "ó. Vai ficar melhor",
+   "words": [
+    {
+     "word": "ó.",
+     "start": 37.46,
+     "end": 37.84
+    },
+    {
+     "word": "Vai",
+     "start": 37.92,
+     "end": 38.18
+    },
+    {
+     "word": "ficar",
+     "start": 38.18,
+     "end": 38.3
+    },
+    {
+     "word": "melhor",
+     "start": 38.3,
+     "end": 38.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.96,
+   "end": 39.56,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 38.96,
+     "end": 39.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.48,
+   "end": 42.39,
+   "text": "Não teve loop, não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 41.48,
+     "end": 41.8
+    },
+    {
+     "word": "teve",
+     "start": 41.8,
+     "end": 42.02
+    },
+    {
+     "word": "loop,",
+     "start": 42.02,
+     "end": 42.24
+    },
+    {
+     "word": "não",
+     "start": 42.34,
+     "end": 42.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.38,
+   "end": 43.01,
+   "text": "teve loop",
+   "words": [
+    {
+     "word": "teve",
+     "start": 42.38,
+     "end": 42.54
+    },
+    {
+     "word": "loop",
+     "start": 42.54,
+     "end": 43.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.21,
+   "end": 43.89,
+   "text": "Moleque, foi muito",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 43.21,
+     "end": 43.49
+    },
+    {
+     "word": "foi",
+     "start": 43.51,
+     "end": 43.67
+    },
+    {
+     "word": "muito",
+     "start": 43.67,
+     "end": 43.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.93,
+   "end": 44.57,
+   "text": "suave e eu odeio",
+   "words": [
+    {
+     "word": "suave",
+     "start": 43.93,
+     "end": 44.25
+    },
+    {
+     "word": "e",
+     "start": 44.25,
+     "end": 44.39
+    },
+    {
+     "word": "eu",
+     "start": 44.39,
+     "end": 44.44
+    },
+    {
+     "word": "odeio",
+     "start": 44.44,
+     "end": 44.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.61,
+   "end": 45.38,
+   "text": "montanha -russa",
+   "words": [
+    {
+     "word": "montanha",
+     "start": 44.61,
+     "end": 44.87
+    },
+    {
+     "word": "-russa",
+     "start": 44.87,
+     "end": 45.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.77,
+   "end": 46.41,
+   "text": "Comparado com a que eu fui",
+   "words": [
+    {
+     "word": "Comparado",
+     "start": 45.77,
+     "end": 46.09
+    },
+    {
+     "word": "com",
+     "start": 46.09,
+     "end": 46.17
+    },
+    {
+     "word": "a",
+     "start": 46.17,
+     "end": 46.23
+    },
+    {
+     "word": "que",
+     "start": 46.23,
+     "end": 46.31
+    },
+    {
+     "word": "eu",
+     "start": 46.31,
+     "end": 46.36
+    },
+    {
+     "word": "fui",
+     "start": 46.36,
+     "end": 46.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.45,
+   "end": 47.34,
+   "text": "nos Estados Unidos",
+   "words": [
+    {
+     "word": "nos",
+     "start": 46.45,
+     "end": 46.57
+    },
+    {
+     "word": "Estados",
+     "start": 46.57,
+     "end": 46.73
+    },
+    {
+     "word": "Unidos",
+     "start": 46.73,
+     "end": 47.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.41,
+   "end": 48.09,
+   "text": "eu odeio montanha",
+   "words": [
+    {
+     "word": "eu",
+     "start": 47.41,
+     "end": 47.61
+    },
+    {
+     "word": "odeio",
+     "start": 47.61,
+     "end": 47.83
+    },
+    {
+     "word": "montanha",
+     "start": 47.83,
+     "end": 48.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.13,
+   "end": 48.83,
+   "text": "-russa. Eu não gosto",
+   "words": [
+    {
+     "word": "-russa.",
+     "start": 48.13,
+     "end": 48.37
+    },
+    {
+     "word": "Eu",
+     "start": 48.51,
+     "end": 48.56
+    },
+    {
+     "word": "não",
+     "start": 48.56,
+     "end": 48.71
+    },
+    {
+     "word": "gosto",
+     "start": 48.71,
+     "end": 48.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.87,
+   "end": 49.5,
+   "text": "muito",
+   "words": [
+    {
+     "word": "muito",
+     "start": 48.87,
+     "end": 49.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.64,
+   "end": 52.38,
+   "text": "Foi só a primeira",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 51.64,
+     "end": 51.96
+    },
+    {
+     "word": "só",
+     "start": 51.96,
+     "end": 52.12
+    },
+    {
+     "word": "a",
+     "start": 52.12,
+     "end": 52.22
+    },
+    {
+     "word": "primeira",
+     "start": 52.22,
+     "end": 52.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.42,
+   "end": 53.15,
+   "text": "parte, pô",
+   "words": [
+    {
+     "word": "parte,",
+     "start": 52.42,
+     "end": 52.72
+    },
+    {
+     "word": "pô",
+     "start": 52.8,
+     "end": 53.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.86,
+   "end": 57.46,
+   "text": "Mas sim, cara",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 56.86,
+     "end": 57.12
+    },
+    {
+     "word": "sim,",
+     "start": 57.12,
+     "end": 57.28
+    },
+    {
+     "word": "cara",
+     "start": 57.36,
+     "end": 57.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.5,
+   "end": 58.3,
+   "text": "pra você não ter experiência",
+   "words": [
+    {
+     "word": "pra",
+     "start": 57.5,
+     "end": 57.56
+    },
+    {
+     "word": "você",
+     "start": 57.56,
+     "end": 57.76
+    },
+    {
+     "word": "não",
+     "start": 57.76,
+     "end": 57.84
+    },
+    {
+     "word": "ter",
+     "start": 57.84,
+     "end": 57.92
+    },
+    {
+     "word": "experiência",
+     "start": 57.92,
+     "end": 58.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.34,
+   "end": 59.21,
+   "text": "na montanha -russa",
+   "words": [
+    {
+     "word": "na",
+     "start": 58.34,
+     "end": 58.48
+    },
+    {
+     "word": "montanha",
+     "start": 58.48,
+     "end": 58.76
+    },
+    {
+     "word": "-russa",
+     "start": 58.76,
+     "end": 59.21
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
