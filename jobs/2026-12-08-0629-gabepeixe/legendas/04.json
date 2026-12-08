@@ -1,0 +1,2057 @@
+{
+ "segments": [
+  {
+   "start": 0.86,
+   "end": 3.08,
+   "text": "totalmente japonesa",
+   "words": [
+    {
+     "word": "totalmente",
+     "start": 0.86,
+     "end": 2.16
+    },
+    {
+     "word": "japonesa",
+     "start": 2.16,
+     "end": 3.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.12,
+   "end": 3.78,
+   "text": "muito bem avaliado",
+   "words": [
+    {
+     "word": "muito",
+     "start": 3.12,
+     "end": 3.14
+    },
+    {
+     "word": "bem",
+     "start": 3.14,
+     "end": 3.28
+    },
+    {
+     "word": "avaliado",
+     "start": 3.28,
+     "end": 3.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.82,
+   "end": 4.6,
+   "text": "com duas estrelas",
+   "words": [
+    {
+     "word": "com",
+     "start": 3.82,
+     "end": 4.0
+    },
+    {
+     "word": "duas",
+     "start": 4.0,
+     "end": 4.3
+    },
+    {
+     "word": "estrelas",
+     "start": 4.3,
+     "end": 4.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.64,
+   "end": 5.6,
+   "text": "Michelin, são duas",
+   "words": [
+    {
+     "word": "Michelin,",
+     "start": 4.64,
+     "end": 5.0
+    },
+    {
+     "word": "são",
+     "start": 5.16,
+     "end": 5.36
+    },
+    {
+     "word": "duas",
+     "start": 5.36,
+     "end": 5.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.64,
+   "end": 6.22,
+   "text": "estrelas Michelin",
+   "words": [
+    {
+     "word": "estrelas",
+     "start": 5.64,
+     "end": 5.88
+    },
+    {
+     "word": "Michelin",
+     "start": 5.88,
+     "end": 6.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.26,
+   "end": 10.2,
+   "text": "é muito pico, muito",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.26,
+     "end": 6.38
+    },
+    {
+     "word": "muito",
+     "start": 6.38,
+     "end": 8.74
+    },
+    {
+     "word": "pico,",
+     "start": 8.74,
+     "end": 9.94
+    },
+    {
+     "word": "muito",
+     "start": 9.96,
+     "end": 10.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.24,
+   "end": 11.18,
+   "text": "pico, uma estrela",
+   "words": [
+    {
+     "word": "pico,",
+     "start": 10.24,
+     "end": 10.58
+    },
+    {
+     "word": "uma",
+     "start": 10.64,
+     "end": 10.84
+    },
+    {
+     "word": "estrela",
+     "start": 10.84,
+     "end": 11.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.22,
+   "end": 11.78,
+   "text": "Michelin é muito",
+   "words": [
+    {
+     "word": "Michelin",
+     "start": 11.22,
+     "end": 11.62
+    },
+    {
+     "word": "é",
+     "start": 11.62,
+     "end": 11.68
+    },
+    {
+     "word": "muito",
+     "start": 11.68,
+     "end": 11.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.82,
+   "end": 12.89,
+   "text": "pico, uma estrela já",
+   "words": [
+    {
+     "word": "pico,",
+     "start": 11.82,
+     "end": 12.04
+    },
+    {
+     "word": "uma",
+     "start": 12.1,
+     "end": 12.5
+    },
+    {
+     "word": "estrela",
+     "start": 12.5,
+     "end": 12.84
+    },
+    {
+     "word": "já",
+     "start": 12.84,
+     "end": 12.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.9,
+   "end": 13.83,
+   "text": "é muito difícil ter",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.9,
+     "end": 13.04
+    },
+    {
+     "word": "muito",
+     "start": 13.04,
+     "end": 13.12
+    },
+    {
+     "word": "difícil",
+     "start": 13.12,
+     "end": 13.34
+    },
+    {
+     "word": "ter",
+     "start": 13.34,
+     "end": 13.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.7,
+   "end": 15.25,
+   "text": "não tem, só tem",
+   "words": [
+    {
+     "word": "não",
+     "start": 14.7,
+     "end": 14.8
+    },
+    {
+     "word": "tem,",
+     "start": 14.8,
+     "end": 15.02
+    },
+    {
+     "word": "só",
+     "start": 15.12,
+     "end": 15.2
+    },
+    {
+     "word": "tem",
+     "start": 15.2,
+     "end": 15.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.26,
+   "end": 15.95,
+   "text": "mais pra três",
+   "words": [
+    {
+     "word": "mais",
+     "start": 15.26,
+     "end": 15.38
+    },
+    {
+     "word": "pra",
+     "start": 15.38,
+     "end": 15.46
+    },
+    {
+     "word": "três",
+     "start": 15.46,
+     "end": 15.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.43,
+   "end": 17.69,
+   "text": "dá uns 1 .200",
+   "words": [
+    {
+     "word": "dá",
+     "start": 16.43,
+     "end": 16.87
+    },
+    {
+     "word": "uns",
+     "start": 16.87,
+     "end": 17.11
+    },
+    {
+     "word": "1",
+     "start": 17.11,
+     "end": 17.35
+    },
+    {
+     "word": ".200",
+     "start": 17.35,
+     "end": 17.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.73,
+   "end": 18.86,
+   "text": "reais, é isso aí",
+   "words": [
+    {
+     "word": "reais,",
+     "start": 17.73,
+     "end": 18.05
+    },
+    {
+     "word": "é",
+     "start": 18.17,
+     "end": 18.43
+    },
+    {
+     "word": "isso",
+     "start": 18.43,
+     "end": 18.49
+    },
+    {
+     "word": "aí",
+     "start": 18.49,
+     "end": 18.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.91,
+   "end": 19.97,
+   "text": "é um minuto de degustação",
+   "words": [
+    {
+     "word": "é",
+     "start": 18.91,
+     "end": 18.95
+    },
+    {
+     "word": "um",
+     "start": 18.95,
+     "end": 19.03
+    },
+    {
+     "word": "minuto",
+     "start": 19.03,
+     "end": 19.17
+    },
+    {
+     "word": "de",
+     "start": 19.17,
+     "end": 19.49
+    },
+    {
+     "word": "degustação",
+     "start": 19.49,
+     "end": 19.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.01,
+   "end": 20.51,
+   "text": "é exatamente isso",
+   "words": [
+    {
+     "word": "é",
+     "start": 20.01,
+     "end": 20.05
+    },
+    {
+     "word": "exatamente",
+     "start": 20.05,
+     "end": 20.37
+    },
+    {
+     "word": "isso",
+     "start": 20.37,
+     "end": 20.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.55,
+   "end": 21.46,
+   "text": "no Brasil é a mesma coisa, eu",
+   "words": [
+    {
+     "word": "no",
+     "start": 20.55,
+     "end": 20.65
+    },
+    {
+     "word": "Brasil",
+     "start": 20.65,
+     "end": 20.75
+    },
+    {
+     "word": "é",
+     "start": 20.75,
+     "end": 20.91
+    },
+    {
+     "word": "a",
+     "start": 20.91,
+     "end": 20.96
+    },
+    {
+     "word": "mesma",
+     "start": 20.96,
+     "end": 21.11
+    },
+    {
+     "word": "coisa,",
+     "start": 21.11,
+     "end": 21.33
+    },
+    {
+     "word": "eu",
+     "start": 21.41,
+     "end": 21.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.47,
+   "end": 23.88,
+   "text": "vou, eu tô",
+   "words": [
+    {
+     "word": "vou,",
+     "start": 21.47,
+     "end": 22.65
+    },
+    {
+     "word": "eu",
+     "start": 22.93,
+     "end": 23.83
+    },
+    {
+     "word": "tô",
+     "start": 23.83,
+     "end": 23.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.89,
+   "end": 25.53,
+   "text": "junto pra ir",
+   "words": [
+    {
+     "word": "junto",
+     "start": 23.89,
+     "end": 24.89
+    },
+    {
+     "word": "pra",
+     "start": 24.89,
+     "end": 25.09
+    },
+    {
+     "word": "ir",
+     "start": 25.09,
+     "end": 25.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.57,
+   "end": 26.55,
+   "text": "pra comer eu não",
+   "words": [
+    {
+     "word": "pra",
+     "start": 25.57,
+     "end": 25.69
+    },
+    {
+     "word": "comer",
+     "start": 25.69,
+     "end": 25.95
+    },
+    {
+     "word": "eu",
+     "start": 25.95,
+     "end": 26.17
+    },
+    {
+     "word": "não",
+     "start": 26.17,
+     "end": 26.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.59,
+   "end": 27.69,
+   "text": "como, não tem jeito",
+   "words": [
+    {
+     "word": "como,",
+     "start": 26.59,
+     "end": 26.87
+    },
+    {
+     "word": "não",
+     "start": 27.21,
+     "end": 27.31
+    },
+    {
+     "word": "tem",
+     "start": 27.31,
+     "end": 27.41
+    },
+    {
+     "word": "jeito",
+     "start": 27.41,
+     "end": 27.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.73,
+   "end": 28.23,
+   "text": "eu vou pagar porque",
+   "words": [
+    {
+     "word": "eu",
+     "start": 27.73,
+     "end": 27.77
+    },
+    {
+     "word": "vou",
+     "start": 27.77,
+     "end": 27.87
+    },
+    {
+     "word": "pagar",
+     "start": 27.87,
+     "end": 28.07
+    },
+    {
+     "word": "porque",
+     "start": 28.07,
+     "end": 28.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.27,
+   "end": 28.97,
+   "text": "eu não comei, pô",
+   "words": [
+    {
+     "word": "eu",
+     "start": 28.27,
+     "end": 28.37
+    },
+    {
+     "word": "não",
+     "start": 28.37,
+     "end": 28.45
+    },
+    {
+     "word": "comei,",
+     "start": 28.45,
+     "end": 28.71
+    },
+    {
+     "word": "pô",
+     "start": 28.73,
+     "end": 28.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.01,
+   "end": 29.92,
+   "text": "não tem condições",
+   "words": [
+    {
+     "word": "não",
+     "start": 29.01,
+     "end": 29.25
+    },
+    {
+     "word": "tem",
+     "start": 29.25,
+     "end": 29.37
+    },
+    {
+     "word": "condições",
+     "start": 29.37,
+     "end": 29.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.53,
+   "end": 31.19,
+   "text": "Tenta viver essa",
+   "words": [
+    {
+     "word": "Tenta",
+     "start": 30.53,
+     "end": 30.87
+    },
+    {
+     "word": "viver",
+     "start": 30.87,
+     "end": 31.09
+    },
+    {
+     "word": "essa",
+     "start": 31.09,
+     "end": 31.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.23,
+   "end": 31.79,
+   "text": "experiência",
+   "words": [
+    {
+     "word": "experiência",
+     "start": 31.23,
+     "end": 31.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.83,
+   "end": 32.57,
+   "text": "Não é viver",
+   "words": [
+    {
+     "word": "Não",
+     "start": 31.83,
+     "end": 32.05
+    },
+    {
+     "word": "é",
+     "start": 32.05,
+     "end": 32.13
+    },
+    {
+     "word": "viver",
+     "start": 32.13,
+     "end": 32.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.61,
+   "end": 33.57,
+   "text": "meu amigo. Eu não gosto",
+   "words": [
+    {
+     "word": "meu",
+     "start": 32.61,
+     "end": 32.65
+    },
+    {
+     "word": "amigo.",
+     "start": 32.65,
+     "end": 32.71
+    },
+    {
+     "word": "Eu",
+     "start": 32.89,
+     "end": 32.95
+    },
+    {
+     "word": "não",
+     "start": 32.95,
+     "end": 33.0
+    },
+    {
+     "word": "gosto",
+     "start": 33.0,
+     "end": 33.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.61,
+   "end": 34.21,
+   "text": "Não é dar",
+   "words": [
+    {
+     "word": "Não",
+     "start": 33.61,
+     "end": 33.95
+    },
+    {
+     "word": "é",
+     "start": 33.95,
+     "end": 34.13
+    },
+    {
+     "word": "dar",
+     "start": 34.13,
+     "end": 34.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.25,
+   "end": 35.69,
+   "text": "a chance. Eu não gosto, viado",
+   "words": [
+    {
+     "word": "a",
+     "start": 34.25,
+     "end": 34.39
+    },
+    {
+     "word": "chance.",
+     "start": 34.39,
+     "end": 34.51
+    },
+    {
+     "word": "Eu",
+     "start": 34.71,
+     "end": 34.76
+    },
+    {
+     "word": "não",
+     "start": 34.76,
+     "end": 34.83
+    },
+    {
+     "word": "gosto,",
+     "start": 34.83,
+     "end": 35.17
+    },
+    {
+     "word": "viado",
+     "start": 35.27,
+     "end": 35.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.73,
+   "end": 36.73,
+   "text": "É igual te obrigar a comer uma parada",
+   "words": [
+    {
+     "word": "É",
+     "start": 35.73,
+     "end": 35.85
+    },
+    {
+     "word": "igual",
+     "start": 35.85,
+     "end": 35.93
+    },
+    {
+     "word": "te",
+     "start": 35.93,
+     "end": 36.03
+    },
+    {
+     "word": "obrigar",
+     "start": 36.03,
+     "end": 36.29
+    },
+    {
+     "word": "a",
+     "start": 36.29,
+     "end": 36.41
+    },
+    {
+     "word": "comer",
+     "start": 36.41,
+     "end": 36.47
+    },
+    {
+     "word": "uma",
+     "start": 36.47,
+     "end": 36.59
+    },
+    {
+     "word": "parada",
+     "start": 36.59,
+     "end": 36.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.77,
+   "end": 37.39,
+   "text": "que você não gosta",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.77,
+     "end": 36.87
+    },
+    {
+     "word": "você",
+     "start": 36.87,
+     "end": 36.93
+    },
+    {
+     "word": "não",
+     "start": 36.93,
+     "end": 37.05
+    },
+    {
+     "word": "gosta",
+     "start": 37.05,
+     "end": 37.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.43,
+   "end": 38.5,
+   "text": "Eu não gosto de sushi, viado",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 37.43,
+     "end": 37.49
+    },
+    {
+     "word": "não",
+     "start": 37.49,
+     "end": 37.54
+    },
+    {
+     "word": "gosto",
+     "start": 37.54,
+     "end": 37.69
+    },
+    {
+     "word": "de",
+     "start": 37.69,
+     "end": 37.77
+    },
+    {
+     "word": "sushi,",
+     "start": 37.77,
+     "end": 37.95
+    },
+    {
+     "word": "viado",
+     "start": 38.03,
+     "end": 38.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.55,
+   "end": 39.33,
+   "text": "Mas lá é sushi",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 38.55,
+     "end": 38.71
+    },
+    {
+     "word": "lá",
+     "start": 38.71,
+     "end": 39.03
+    },
+    {
+     "word": "é",
+     "start": 39.03,
+     "end": 39.15
+    },
+    {
+     "word": "sushi",
+     "start": 39.15,
+     "end": 39.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.37,
+   "end": 40.15,
+   "text": "só? É",
+   "words": [
+    {
+     "word": "só?",
+     "start": 39.37,
+     "end": 39.57
+    },
+    {
+     "word": "É",
+     "start": 39.79,
+     "end": 40.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.19,
+   "end": 41.16,
+   "text": "Não, não é só sushi",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 40.19,
+     "end": 40.31
+    },
+    {
+     "word": "não",
+     "start": 40.37,
+     "end": 40.47
+    },
+    {
+     "word": "é",
+     "start": 40.47,
+     "end": 40.52
+    },
+    {
+     "word": "só",
+     "start": 40.52,
+     "end": 40.63
+    },
+    {
+     "word": "sushi",
+     "start": 40.63,
+     "end": 41.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.31,
+   "end": 43.21,
+   "text": "É comida japonesa",
+   "words": [
+    {
+     "word": "É",
+     "start": 41.31,
+     "end": 41.51
+    },
+    {
+     "word": "comida",
+     "start": 41.51,
+     "end": 42.51
+    },
+    {
+     "word": "japonesa",
+     "start": 42.51,
+     "end": 43.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.25,
+   "end": 43.95,
+   "text": "Não, de sushi",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 43.25,
+     "end": 43.47
+    },
+    {
+     "word": "de",
+     "start": 43.67,
+     "end": 43.81
+    },
+    {
+     "word": "sushi",
+     "start": 43.81,
+     "end": 43.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.99,
+   "end": 44.59,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 43.99,
+     "end": 44.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.17,
+   "end": 46.5,
+   "text": "Cara, imagina só",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 45.17,
+     "end": 45.51
+    },
+    {
+     "word": "imagina",
+     "start": 45.79,
+     "end": 46.05
+    },
+    {
+     "word": "só",
+     "start": 46.05,
+     "end": 46.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.89,
+   "end": 47.91,
+   "text": "Você vai chegar lá",
+   "words": [
+    {
+     "word": "Você",
+     "start": 46.89,
+     "end": 47.23
+    },
+    {
+     "word": "vai",
+     "start": 47.23,
+     "end": 47.33
+    },
+    {
+     "word": "chegar",
+     "start": 47.33,
+     "end": 47.53
+    },
+    {
+     "word": "lá",
+     "start": 47.53,
+     "end": 47.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.95,
+   "end": 48.59,
+   "text": "O cara vai perguntar",
+   "words": [
+    {
+     "word": "O",
+     "start": 47.95,
+     "end": 48.17
+    },
+    {
+     "word": "cara",
+     "start": 48.17,
+     "end": 48.27
+    },
+    {
+     "word": "vai",
+     "start": 48.27,
+     "end": 48.37
+    },
+    {
+     "word": "perguntar",
+     "start": 48.37,
+     "end": 48.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.63,
+   "end": 50.05,
+   "text": "se você tem as alergias e que você não come",
+   "words": [
+    {
+     "word": "se",
+     "start": 48.63,
+     "end": 48.73
+    },
+    {
+     "word": "você",
+     "start": 48.73,
+     "end": 48.87
+    },
+    {
+     "word": "tem",
+     "start": 48.87,
+     "end": 48.97
+    },
+    {
+     "word": "as",
+     "start": 48.97,
+     "end": 49.09
+    },
+    {
+     "word": "alergias",
+     "start": 49.09,
+     "end": 49.55
+    },
+    {
+     "word": "e",
+     "start": 49.55,
+     "end": 49.65
+    },
+    {
+     "word": "que",
+     "start": 49.65,
+     "end": 49.71
+    },
+    {
+     "word": "você",
+     "start": 49.71,
+     "end": 49.85
+    },
+    {
+     "word": "não",
+     "start": 49.85,
+     "end": 49.95
+    },
+    {
+     "word": "come",
+     "start": 49.95,
+     "end": 50.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.09,
+   "end": 50.57,
+   "text": "tal. Aí eu",
+   "words": [
+    {
+     "word": "tal.",
+     "start": 50.09,
+     "end": 50.29
+    },
+    {
+     "word": "Aí",
+     "start": 50.41,
+     "end": 50.51
+    },
+    {
+     "word": "eu",
+     "start": 50.51,
+     "end": 50.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.61,
+   "end": 51.19,
+   "text": "vou falar pra ele",
+   "words": [
+    {
+     "word": "vou",
+     "start": 50.61,
+     "end": 50.71
+    },
+    {
+     "word": "falar",
+     "start": 50.71,
+     "end": 50.87
+    },
+    {
+     "word": "pra",
+     "start": 50.87,
+     "end": 51.01
+    },
+    {
+     "word": "ele",
+     "start": 51.01,
+     "end": 51.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.23,
+   "end": 52.12,
+   "text": "Irmão, escuta aqui",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 51.23,
+     "end": 51.31
+    },
+    {
+     "word": "escuta",
+     "start": 51.43,
+     "end": 51.67
+    },
+    {
+     "word": "aqui",
+     "start": 51.67,
+     "end": 52.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.29,
+   "end": 53.27,
+   "text": "Eu não como peixe",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 52.29,
+     "end": 52.51
+    },
+    {
+     "word": "não",
+     "start": 52.51,
+     "end": 52.69
+    },
+    {
+     "word": "como",
+     "start": 52.69,
+     "end": 52.93
+    },
+    {
+     "word": "peixe",
+     "start": 52.93,
+     "end": 53.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.31,
+   "end": 54.19,
+   "text": "Nada cru você come?",
+   "words": [
+    {
+     "word": "Nada",
+     "start": 53.31,
+     "end": 53.49
+    },
+    {
+     "word": "cru",
+     "start": 53.49,
+     "end": 53.73
+    },
+    {
+     "word": "você",
+     "start": 53.73,
+     "end": 53.87
+    },
+    {
+     "word": "come?",
+     "start": 53.87,
+     "end": 54.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.23,
+   "end": 55.3,
+   "text": "Não como nada cru",
+   "words": [
+    {
+     "word": "Não",
+     "start": 54.23,
+     "end": 54.43
+    },
+    {
+     "word": "como",
+     "start": 54.43,
+     "end": 54.63
+    },
+    {
+     "word": "nada",
+     "start": 54.63,
+     "end": 54.83
+    },
+    {
+     "word": "cru",
+     "start": 54.83,
+     "end": 55.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.47,
+   "end": 56.41,
+   "text": "Então ele também não vai valer",
+   "words": [
+    {
+     "word": "Então",
+     "start": 55.47,
+     "end": 55.65
+    },
+    {
+     "word": "ele",
+     "start": 55.65,
+     "end": 55.89
+    },
+    {
+     "word": "também",
+     "start": 55.89,
+     "end": 56.01
+    },
+    {
+     "word": "não",
+     "start": 56.01,
+     "end": 56.15
+    },
+    {
+     "word": "vai",
+     "start": 56.15,
+     "end": 56.25
+    },
+    {
+     "word": "valer",
+     "start": 56.25,
+     "end": 56.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.45,
+   "end": 57.05,
+   "text": "a experiência pra ele",
+   "words": [
+    {
+     "word": "a",
+     "start": 56.45,
+     "end": 56.57
+    },
+    {
+     "word": "experiência",
+     "start": 56.57,
+     "end": 56.71
+    },
+    {
+     "word": "pra",
+     "start": 56.71,
+     "end": 56.95
+    },
+    {
+     "word": "ele",
+     "start": 56.95,
+     "end": 57.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.09,
+   "end": 57.65,
+   "text": "eu tô falando. Porque ele vai",
+   "words": [
+    {
+     "word": "eu",
+     "start": 57.09,
+     "end": 57.17
+    },
+    {
+     "word": "tô",
+     "start": 57.17,
+     "end": 57.22
+    },
+    {
+     "word": "falando.",
+     "start": 57.22,
+     "end": 57.39
+    },
+    {
+     "word": "Porque",
+     "start": 57.43,
+     "end": 57.51
+    },
+    {
+     "word": "ele",
+     "start": 57.51,
+     "end": 57.57
+    },
+    {
+     "word": "vai",
+     "start": 57.57,
+     "end": 57.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.69,
+   "end": 58.41,
+   "text": "servir até carne cru",
+   "words": [
+    {
+     "word": "servir",
+     "start": 57.69,
+     "end": 57.83
+    },
+    {
+     "word": "até",
+     "start": 57.83,
+     "end": 58.01
+    },
+    {
+     "word": "carne",
+     "start": 58.01,
+     "end": 58.25
+    },
+    {
+     "word": "cru",
+     "start": 58.25,
+     "end": 58.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.45,
+   "end": 59.27,
+   "text": "O cara pode vir",
+   "words": [
+    {
+     "word": "O",
+     "start": 58.45,
+     "end": 58.75
+    },
+    {
+     "word": "cara",
+     "start": 58.75,
+     "end": 58.91
+    },
+    {
+     "word": "pode",
+     "start": 58.91,
+     "end": 59.17
+    },
+    {
+     "word": "vir",
+     "start": 59.17,
+     "end": 59.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.31,
+   "end": 60.39,
+   "text": "com 73 estrelas",
+   "words": [
+    {
+     "word": "com",
+     "start": 59.31,
+     "end": 59.43
+    },
+    {
+     "word": "73",
+     "start": 59.43,
+     "end": 59.83
+    },
+    {
+     "word": "estrelas",
+     "start": 59.83,
+     "end": 60.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.43,
+   "end": 61.07,
+   "text": "Michelin, se você",
+   "words": [
+    {
+     "word": "Michelin,",
+     "start": 60.43,
+     "end": 60.81
+    },
+    {
+     "word": "se",
+     "start": 60.83,
+     "end": 60.97
+    },
+    {
+     "word": "você",
+     "start": 60.97,
+     "end": 61.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.11,
+   "end": 61.59,
+   "text": "virar pra mim",
+   "words": [
+    {
+     "word": "virar",
+     "start": 61.11,
+     "end": 61.39
+    },
+    {
+     "word": "pra",
+     "start": 61.39,
+     "end": 61.47
+    },
+    {
+     "word": "mim",
+     "start": 61.47,
+     "end": 61.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.63,
+   "end": 62.3,
+   "text": "e falar que vai ser um peixe",
+   "words": [
+    {
+     "word": "e",
+     "start": 61.63,
+     "end": 61.69
+    },
+    {
+     "word": "falar",
+     "start": 61.69,
+     "end": 61.77
+    },
+    {
+     "word": "que",
+     "start": 61.77,
+     "end": 61.95
+    },
+    {
+     "word": "vai",
+     "start": 61.95,
+     "end": 62.01
+    },
+    {
+     "word": "ser",
+     "start": 62.01,
+     "end": 62.13
+    },
+    {
+     "word": "um",
+     "start": 62.13,
+     "end": 62.25
+    },
+    {
+     "word": "peixe",
+     "start": 62.25,
+     "end": 62.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.27,
+   "end": 62.89,
+   "text": "comer nada cru",
+   "words": [
+    {
+     "word": "comer",
+     "start": 62.27,
+     "end": 62.39
+    },
+    {
+     "word": "nada",
+     "start": 62.39,
+     "end": 62.61
+    },
+    {
+     "word": "cru",
+     "start": 62.61,
+     "end": 62.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.93,
+   "end": 63.47,
+   "text": "é difícil",
+   "words": [
+    {
+     "word": "é",
+     "start": 62.93,
+     "end": 63.05
+    },
+    {
+     "word": "difícil",
+     "start": 63.05,
+     "end": 63.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.51,
+   "end": 64.2,
+   "text": "velho. É isso que eu",
+   "words": [
+    {
+     "word": "velho.",
+     "start": 63.51,
+     "end": 63.55
+    },
+    {
+     "word": "É",
+     "start": 63.57,
+     "end": 63.85
+    },
+    {
+     "word": "isso",
+     "start": 63.85,
+     "end": 64.05
+    },
+    {
+     "word": "que",
+     "start": 64.05,
+     "end": 64.15
+    },
+    {
+     "word": "eu",
+     "start": 64.15,
+     "end": 64.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.17,
+   "end": 64.89,
+   "text": "tô falando, é isso",
+   "words": [
+    {
+     "word": "tô",
+     "start": 64.17,
+     "end": 64.23
+    },
+    {
+     "word": "falando,",
+     "start": 64.23,
+     "end": 64.55
+    },
+    {
+     "word": "é",
+     "start": 64.69,
+     "end": 64.79
+    },
+    {
+     "word": "isso",
+     "start": 64.79,
+     "end": 64.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.93,
+   "end": 65.85,
+   "text": "que eu tô falando. Eu também não como",
+   "words": [
+    {
+     "word": "que",
+     "start": 64.93,
+     "end": 64.99
+    },
+    {
+     "word": "eu",
+     "start": 64.99,
+     "end": 65.04
+    },
+    {
+     "word": "tô",
+     "start": 65.04,
+     "end": 65.09
+    },
+    {
+     "word": "falando.",
+     "start": 65.09,
+     "end": 65.25
+    },
+    {
+     "word": "Eu",
+     "start": 65.37,
+     "end": 65.45
+    },
+    {
+     "word": "também",
+     "start": 65.45,
+     "end": 65.59
+    },
+    {
+     "word": "não",
+     "start": 65.59,
+     "end": 65.73
+    },
+    {
+     "word": "como",
+     "start": 65.73,
+     "end": 65.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.89,
+   "end": 66.49,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 65.89,
+     "end": 66.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.13,
+   "end": 67.59,
+   "text": "Não é nem",
+   "words": [
+    {
+     "word": "Não",
+     "start": 67.13,
+     "end": 67.29
+    },
+    {
+     "word": "é",
+     "start": 67.29,
+     "end": 67.41
+    },
+    {
+     "word": "nem",
+     "start": 67.41,
+     "end": 67.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.63,
+   "end": 68.47,
+   "text": "nem se deixar levar",
+   "words": [
+    {
+     "word": "nem",
+     "start": 67.63,
+     "end": 67.75
+    },
+    {
+     "word": "se",
+     "start": 67.75,
+     "end": 67.95
+    },
+    {
+     "word": "deixar",
+     "start": 67.95,
+     "end": 68.21
+    },
+    {
+     "word": "levar",
+     "start": 68.21,
+     "end": 68.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.51,
+   "end": 69.01,
+   "text": "a comer?",
+   "words": [
+    {
+     "word": "a",
+     "start": 68.51,
+     "end": 68.67
+    },
+    {
+     "word": "comer?",
+     "start": 68.67,
+     "end": 69.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.05,
+   "end": 69.76,
+   "text": "Não quero",
+   "words": [
+    {
+     "word": "Não",
+     "start": 69.05,
+     "end": 69.23
+    },
+    {
+     "word": "quero",
+     "start": 69.23,
+     "end": 69.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.31,
+   "end": 70.97,
+   "text": "O bagulho é duas",
+   "words": [
+    {
+     "word": "O",
+     "start": 70.31,
+     "end": 70.47
+    },
+    {
+     "word": "bagulho",
+     "start": 70.47,
+     "end": 70.71
+    },
+    {
+     "word": "é",
+     "start": 70.71,
+     "end": 70.77
+    },
+    {
+     "word": "duas",
+     "start": 70.77,
+     "end": 70.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.01,
+   "end": 71.79,
+   "text": "estrelas Michelin",
+   "words": [
+    {
+     "word": "estrelas",
+     "start": 71.01,
+     "end": 71.33
+    },
+    {
+     "word": "Michelin",
+     "start": 71.33,
+     "end": 71.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.83,
+   "end": 73.51,
+   "text": "velho. Não, pode ser 53",
+   "words": [
+    {
+     "word": "velho.",
+     "start": 71.83,
+     "end": 71.97
+    },
+    {
+     "word": "Não,",
+     "start": 72.19,
+     "end": 72.24
+    },
+    {
+     "word": "pode",
+     "start": 72.51,
+     "end": 72.57
+    },
+    {
+     "word": "ser",
+     "start": 72.57,
+     "end": 72.81
+    },
+    {
+     "word": "53",
+     "start": 72.81,
+     "end": 73.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.55,
+   "end": 74.05,
+   "text": "estrelas. Tipo",
+   "words": [
+    {
+     "word": "estrelas.",
+     "start": 73.55,
+     "end": 73.85
+    },
+    {
+     "word": "Tipo",
+     "start": 73.85,
+     "end": 74.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.09,
+   "end": 74.69,
+   "text": "eu realmente não",
+   "words": [
+    {
+     "word": "eu",
+     "start": 74.09,
+     "end": 74.19
+    },
+    {
+     "word": "realmente",
+     "start": 74.19,
+     "end": 74.53
+    },
+    {
+     "word": "não",
+     "start": 74.53,
+     "end": 74.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.73,
+   "end": 75.97,
+   "text": "gosto da parada, eu não gosto de comer",
+   "words": [
+    {
+     "word": "gosto",
+     "start": 74.73,
+     "end": 74.99
+    },
+    {
+     "word": "da",
+     "start": 74.99,
+     "end": 75.13
+    },
+    {
+     "word": "parada,",
+     "start": 75.13,
+     "end": 75.41
+    },
+    {
+     "word": "eu",
+     "start": 75.51,
+     "end": 75.57
+    },
+    {
+     "word": "não",
+     "start": 75.57,
+     "end": 75.73
+    },
+    {
+     "word": "gosto",
+     "start": 75.73,
+     "end": 75.85
+    },
+    {
+     "word": "de",
+     "start": 75.85,
+     "end": 75.91
+    },
+    {
+     "word": "comer",
+     "start": 75.91,
+     "end": 75.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.01,
+   "end": 76.51,
+   "text": "comida cru",
+   "words": [
+    {
+     "word": "comida",
+     "start": 76.01,
+     "end": 76.21
+    },
+    {
+     "word": "cru",
+     "start": 76.21,
+     "end": 76.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.55,
+   "end": 77.96,
+   "text": "Não pega o",
+   "words": [
+    {
+     "word": "Não",
+     "start": 76.55,
+     "end": 76.69
+    },
+    {
+     "word": "pega",
+     "start": 76.69,
+     "end": 77.43
+    },
+    {
+     "word": "o",
+     "start": 77.43,
+     "end": 77.96
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

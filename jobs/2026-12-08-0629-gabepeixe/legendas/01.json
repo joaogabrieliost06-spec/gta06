@@ -1,0 +1,521 @@
+{
+ "segments": [
+  {
+   "start": 1.41,
+   "end": 1.99,
+   "text": "o Brasil acabou",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.41,
+     "end": 1.51
+    },
+    {
+     "word": "Brasil",
+     "start": 1.51,
+     "end": 1.77
+    },
+    {
+     "word": "acabou",
+     "start": 1.77,
+     "end": 1.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.03,
+   "end": 3.7,
+   "text": "de te ligar e",
+   "words": [
+    {
+     "word": "de",
+     "start": 2.03,
+     "end": 2.25
+    },
+    {
+     "word": "te",
+     "start": 2.25,
+     "end": 2.63
+    },
+    {
+     "word": "ligar",
+     "start": 2.63,
+     "end": 2.99
+    },
+    {
+     "word": "e",
+     "start": 2.99,
+     "end": 3.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.17,
+   "end": 5.05,
+   "text": "falou, vou",
+   "words": [
+    {
+     "word": "falou,",
+     "start": 4.17,
+     "end": 4.45
+    },
+    {
+     "word": "vou",
+     "start": 4.65,
+     "end": 5.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.09,
+   "end": 5.73,
+   "text": "disponibilizar",
+   "words": [
+    {
+     "word": "disponibilizar",
+     "start": 5.09,
+     "end": 5.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.77,
+   "end": 6.43,
+   "text": "alguém pra cantar",
+   "words": [
+    {
+     "word": "alguém",
+     "start": 5.77,
+     "end": 5.97
+    },
+    {
+     "word": "pra",
+     "start": 5.97,
+     "end": 6.17
+    },
+    {
+     "word": "cantar",
+     "start": 6.17,
+     "end": 6.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.47,
+   "end": 7.6,
+   "text": "pra vocês aí agora",
+   "words": [
+    {
+     "word": "pra",
+     "start": 6.47,
+     "end": 6.59
+    },
+    {
+     "word": "vocês",
+     "start": 6.59,
+     "end": 6.85
+    },
+    {
+     "word": "aí",
+     "start": 6.85,
+     "end": 7.01
+    },
+    {
+     "word": "agora",
+     "start": 7.01,
+     "end": 7.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.87,
+   "end": 8.49,
+   "text": "Escolhe algum",
+   "words": [
+    {
+     "word": "Escolhe",
+     "start": 7.87,
+     "end": 8.35
+    },
+    {
+     "word": "algum",
+     "start": 8.35,
+     "end": 8.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.53,
+   "end": 9.81,
+   "text": "brasileiro pra fazer",
+   "words": [
+    {
+     "word": "brasileiro",
+     "start": 8.53,
+     "end": 9.15
+    },
+    {
+     "word": "pra",
+     "start": 9.15,
+     "end": 9.61
+    },
+    {
+     "word": "fazer",
+     "start": 9.61,
+     "end": 9.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.85,
+   "end": 10.53,
+   "text": "um show pra você",
+   "words": [
+    {
+     "word": "um",
+     "start": 9.85,
+     "end": 9.95
+    },
+    {
+     "word": "show",
+     "start": 9.95,
+     "end": 10.17
+    },
+    {
+     "word": "pra",
+     "start": 10.17,
+     "end": 10.33
+    },
+    {
+     "word": "você",
+     "start": 10.33,
+     "end": 10.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.57,
+   "end": 11.83,
+   "text": "aí agora. O que tu escolhe?",
+   "words": [
+    {
+     "word": "aí",
+     "start": 10.57,
+     "end": 10.69
+    },
+    {
+     "word": "agora.",
+     "start": 10.69,
+     "end": 10.93
+    },
+    {
+     "word": "O",
+     "start": 11.05,
+     "end": 11.11
+    },
+    {
+     "word": "que",
+     "start": 11.11,
+     "end": 11.23
+    },
+    {
+     "word": "tu",
+     "start": 11.23,
+     "end": 11.33
+    },
+    {
+     "word": "escolhe?",
+     "start": 11.33,
+     "end": 11.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.87,
+   "end": 12.67,
+   "text": "Pra mandar agora",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 11.87,
+     "end": 12.13
+    },
+    {
+     "word": "mandar",
+     "start": 12.13,
+     "end": 12.33
+    },
+    {
+     "word": "agora",
+     "start": 12.33,
+     "end": 12.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.71,
+   "end": 13.45,
+   "text": "Nesse momento?",
+   "words": [
+    {
+     "word": "Nesse",
+     "start": 12.71,
+     "end": 12.95
+    },
+    {
+     "word": "momento?",
+     "start": 12.95,
+     "end": 13.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.49,
+   "end": 14.05,
+   "text": "É, pra descer",
+   "words": [
+    {
+     "word": "É,",
+     "start": 13.49,
+     "end": 13.59
+    },
+    {
+     "word": "pra",
+     "start": 13.67,
+     "end": 13.79
+    },
+    {
+     "word": "descer",
+     "start": 13.79,
+     "end": 14.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.09,
+   "end": 15.54,
+   "text": "pra Shibuya pra cantar pra você",
+   "words": [
+    {
+     "word": "pra",
+     "start": 14.09,
+     "end": 14.19
+    },
+    {
+     "word": "Shibuya",
+     "start": 14.19,
+     "end": 14.53
+    },
+    {
+     "word": "pra",
+     "start": 14.53,
+     "end": 14.67
+    },
+    {
+     "word": "cantar",
+     "start": 14.67,
+     "end": 14.93
+    },
+    {
+     "word": "pra",
+     "start": 14.93,
+     "end": 15.03
+    },
+    {
+     "word": "você",
+     "start": 15.03,
+     "end": 15.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.34,
+   "end": 17.06,
+   "text": "Qualquer um",
+   "words": [
+    {
+     "word": "Qualquer",
+     "start": 16.34,
+     "end": 16.82
+    },
+    {
+     "word": "um",
+     "start": 16.82,
+     "end": 17.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.1,
+   "end": 17.79,
+   "text": "Ferrugem",
+   "words": [
+    {
+     "word": "Ferrugem",
+     "start": 17.1,
+     "end": 17.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.99,
+   "end": 28.68,
+   "text": "Com",
+   "words": [
+    {
+     "word": "Com",
+     "start": 27.99,
+     "end": 28.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.41,
+   "end": 30.66,
+   "text": "folga, Com folga",
+   "words": [
+    {
+     "word": "folga,",
+     "start": 29.41,
+     "end": 29.73
+    },
+    {
+     "word": "Com",
+     "start": 29.97,
+     "end": 30.09
+    },
+    {
+     "word": "folga",
+     "start": 30.09,
+     "end": 30.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.16,
+   "end": 31.85,
+   "text": "Com folga",
+   "words": [
+    {
+     "word": "Com",
+     "start": 31.16,
+     "end": 31.28
+    },
+    {
+     "word": "folga",
+     "start": 31.28,
+     "end": 31.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.2,
+   "end": 33.25,
+   "text": "Manoel Gomes",
+   "words": [
+    {
+     "word": "Manoel",
+     "start": 32.2,
+     "end": 32.68
+    },
+    {
+     "word": "Gomes",
+     "start": 32.68,
+     "end": 33.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.55,
+   "end": 34.15,
+   "text": "Bom",
+   "words": [
+    {
+     "word": "Bom",
+     "start": 33.55,
+     "end": 34.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.86,
+   "end": 35.71,
+   "text": "Bota mesmo",
+   "words": [
+    {
+     "word": "Bota",
+     "start": 34.86,
+     "end": 35.18
+    },
+    {
+     "word": "mesmo",
+     "start": 35.18,
+     "end": 35.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.5,
+   "end": 38.18,
+   "text": "Imagina, velho",
+   "words": [
+    {
+     "word": "Imagina,",
+     "start": 37.5,
+     "end": 37.86
+    },
+    {
+     "word": "velho",
+     "start": 37.96,
+     "end": 38.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.22,
+   "end": 39.05,
+   "text": "no caneta azul",
+   "words": [
+    {
+     "word": "no",
+     "start": 38.22,
+     "end": 38.32
+    },
+    {
+     "word": "caneta",
+     "start": 38.32,
+     "end": 38.58
+    },
+    {
+     "word": "azul",
+     "start": 38.58,
+     "end": 39.05
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
