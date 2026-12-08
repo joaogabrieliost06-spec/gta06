@@ -1,0 +1,800 @@
+{
+ "segments": [
+  {
+   "start": 1.12,
+   "end": 1.77,
+   "text": "Caiu",
+   "words": [
+    {
+     "word": "Caiu",
+     "start": 1.12,
+     "end": 1.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.86,
+   "end": 10.62,
+   "text": "Mano, eu dou dano",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 9.86,
+     "end": 10.26
+    },
+    {
+     "word": "eu",
+     "start": 10.28,
+     "end": 10.36
+    },
+    {
+     "word": "dou",
+     "start": 10.36,
+     "end": 10.42
+    },
+    {
+     "word": "dano",
+     "start": 10.42,
+     "end": 10.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.66,
+   "end": 11.34,
+   "text": "pra caralho em todo",
+   "words": [
+    {
+     "word": "pra",
+     "start": 10.66,
+     "end": 10.82
+    },
+    {
+     "word": "caralho",
+     "start": 10.82,
+     "end": 11.2
+    },
+    {
+     "word": "em",
+     "start": 11.2,
+     "end": 11.28
+    },
+    {
+     "word": "todo",
+     "start": 11.28,
+     "end": 11.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.38,
+   "end": 12.02,
+   "text": "mundo e ninguém cai",
+   "words": [
+    {
+     "word": "mundo",
+     "start": 11.38,
+     "end": 11.52
+    },
+    {
+     "word": "e",
+     "start": 11.52,
+     "end": 11.62
+    },
+    {
+     "word": "ninguém",
+     "start": 11.62,
+     "end": 11.74
+    },
+    {
+     "word": "cai",
+     "start": 11.74,
+     "end": 12.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.06,
+   "end": 12.87,
+   "text": "velho. Que loucura",
+   "words": [
+    {
+     "word": "velho.",
+     "start": 12.06,
+     "end": 12.16
+    },
+    {
+     "word": "Que",
+     "start": 12.22,
+     "end": 12.3
+    },
+    {
+     "word": "loucura",
+     "start": 12.3,
+     "end": 12.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.09,
+   "end": 20.67,
+   "text": "Vocês não trocam",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 20.09,
+     "end": 20.31
+    },
+    {
+     "word": "não",
+     "start": 20.31,
+     "end": 20.41
+    },
+    {
+     "word": "trocam",
+     "start": 20.41,
+     "end": 20.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.71,
+   "end": 21.35,
+   "text": "comigo, mano",
+   "words": [
+    {
+     "word": "comigo,",
+     "start": 20.71,
+     "end": 21.09
+    },
+    {
+     "word": "mano",
+     "start": 21.23,
+     "end": 21.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.39,
+   "end": 22.03,
+   "text": "Só vão trocar agora",
+   "words": [
+    {
+     "word": "Só",
+     "start": 21.39,
+     "end": 21.47
+    },
+    {
+     "word": "vão",
+     "start": 21.47,
+     "end": 21.59
+    },
+    {
+     "word": "trocar",
+     "start": 21.59,
+     "end": 21.87
+    },
+    {
+     "word": "agora",
+     "start": 21.87,
+     "end": 22.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.07,
+   "end": 22.69,
+   "text": "porque acabam minhas",
+   "words": [
+    {
+     "word": "porque",
+     "start": 22.07,
+     "end": 22.23
+    },
+    {
+     "word": "acabam",
+     "start": 22.23,
+     "end": 22.53
+    },
+    {
+     "word": "minhas",
+     "start": 22.53,
+     "end": 22.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.73,
+   "end": 23.23,
+   "text": "balas, mano",
+   "words": [
+    {
+     "word": "balas,",
+     "start": 22.73,
+     "end": 23.07
+    },
+    {
+     "word": "mano",
+     "start": 23.13,
+     "end": 23.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.27,
+   "end": 24.19,
+   "text": "Acabam minhas curas",
+   "words": [
+    {
+     "word": "Acabam",
+     "start": 23.27,
+     "end": 23.47
+    },
+    {
+     "word": "minhas",
+     "start": 23.47,
+     "end": 23.95
+    },
+    {
+     "word": "curas",
+     "start": 23.95,
+     "end": 24.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.23,
+   "end": 24.83,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 24.23,
+     "end": 24.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.89,
+   "end": 29.54,
+   "text": "Boa",
+   "words": [
+    {
+     "word": "Boa",
+     "start": 28.89,
+     "end": 29.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.65,
+   "end": 30.25,
+   "text": "GG",
+   "words": [
+    {
+     "word": "GG",
+     "start": 29.65,
+     "end": 30.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.33,
+   "end": 31.22,
+   "text": "GG, não",
+   "words": [
+    {
+     "word": "GG,",
+     "start": 30.33,
+     "end": 30.67
+    },
+    {
+     "word": "não",
+     "start": 30.87,
+     "end": 31.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.7,
+   "end": 34.35,
+   "text": "Xiii",
+   "words": [
+    {
+     "word": "Xiii",
+     "start": 33.7,
+     "end": 34.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.66,
+   "end": 41.3,
+   "text": "Caralho, essa aqui",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 40.66,
+     "end": 41.06
+    },
+    {
+     "word": "essa",
+     "start": 41.16,
+     "end": 41.22
+    },
+    {
+     "word": "aqui",
+     "start": 41.22,
+     "end": 41.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.34,
+   "end": 42.12,
+   "text": "foi pau a pau",
+   "words": [
+    {
+     "word": "foi",
+     "start": 41.34,
+     "end": 41.46
+    },
+    {
+     "word": "pau",
+     "start": 41.46,
+     "end": 41.68
+    },
+    {
+     "word": "a",
+     "start": 41.68,
+     "end": 41.84
+    },
+    {
+     "word": "pau",
+     "start": 41.84,
+     "end": 42.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.16,
+   "end": 42.77,
+   "text": "hein, mano",
+   "words": [
+    {
+     "word": "hein,",
+     "start": 42.16,
+     "end": 42.24
+    },
+    {
+     "word": "mano",
+     "start": 42.3,
+     "end": 42.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.71,
+   "end": 45.74,
+   "text": "Caralho, finalmente",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 44.71,
+     "end": 45.09
+    },
+    {
+     "word": "finalmente",
+     "start": 45.19,
+     "end": 45.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.31,
+   "end": 47.84,
+   "text": "Finalmente, na",
+   "words": [
+    {
+     "word": "Finalmente,",
+     "start": 47.31,
+     "end": 47.71
+    },
+    {
+     "word": "na",
+     "start": 47.79,
+     "end": 47.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.85,
+   "end": 48.65,
+   "text": "Next Stage brilhou",
+   "words": [
+    {
+     "word": "Next",
+     "start": 47.85,
+     "end": 47.95
+    },
+    {
+     "word": "Stage",
+     "start": 47.95,
+     "end": 48.11
+    },
+    {
+     "word": "brilhou",
+     "start": 48.11,
+     "end": 48.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.69,
+   "end": 50.33,
+   "text": "velho. Pelo amor de Deus",
+   "words": [
+    {
+     "word": "velho.",
+     "start": 48.69,
+     "end": 48.89
+    },
+    {
+     "word": "Pelo",
+     "start": 49.14,
+     "end": 49.4
+    },
+    {
+     "word": "amor",
+     "start": 49.4,
+     "end": 49.62
+    },
+    {
+     "word": "de",
+     "start": 49.62,
+     "end": 49.8
+    },
+    {
+     "word": "Deus",
+     "start": 49.8,
+     "end": 50.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.8,
+   "end": 51.91,
+   "text": "Dick a dick, mano",
+   "words": [
+    {
+     "word": "Dick",
+     "start": 50.8,
+     "end": 51.02
+    },
+    {
+     "word": "a",
+     "start": 51.02,
+     "end": 51.18
+    },
+    {
+     "word": "dick,",
+     "start": 51.18,
+     "end": 51.38
+    },
+    {
+     "word": "mano",
+     "start": 51.56,
+     "end": 51.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.72,
+   "end": 53.77,
+   "text": "Dick a dick",
+   "words": [
+    {
+     "word": "Dick",
+     "start": 52.72,
+     "end": 52.92
+    },
+    {
+     "word": "a",
+     "start": 52.92,
+     "end": 53.2
+    },
+    {
+     "word": "dick",
+     "start": 53.2,
+     "end": 53.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.82,
+   "end": 54.46,
+   "text": "Dick a dick",
+   "words": [
+    {
+     "word": "Dick",
+     "start": 53.82,
+     "end": 54.0
+    },
+    {
+     "word": "a",
+     "start": 54.0,
+     "end": 54.18
+    },
+    {
+     "word": "dick",
+     "start": 54.18,
+     "end": 54.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.5,
+   "end": 55.6,
+   "text": "Sou teu dono de brilhar Brápolos",
+   "words": [
+    {
+     "word": "Sou",
+     "start": 54.5,
+     "end": 54.6
+    },
+    {
+     "word": "teu",
+     "start": 54.6,
+     "end": 54.78
+    },
+    {
+     "word": "dono",
+     "start": 54.78,
+     "end": 54.96
+    },
+    {
+     "word": "de",
+     "start": 54.96,
+     "end": 55.04
+    },
+    {
+     "word": "brilhar",
+     "start": 55.04,
+     "end": 55.14
+    },
+    {
+     "word": "Brápolos",
+     "start": 55.14,
+     "end": 55.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.64,
+   "end": 58.41,
+   "text": "110 meses",
+   "words": [
+    {
+     "word": "110",
+     "start": 55.64,
+     "end": 56.22
+    },
+    {
+     "word": "meses",
+     "start": 56.36,
+     "end": 58.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.46,
+   "end": 59.06,
+   "text": "Bum!",
+   "words": [
+    {
+     "word": "Bum!",
+     "start": 58.46,
+     "end": 59.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.69,
+   "end": 61.83,
+   "text": "110 é muito tempo",
+   "words": [
+    {
+     "word": "110",
+     "start": 60.69,
+     "end": 60.91
+    },
+    {
+     "word": "é",
+     "start": 60.91,
+     "end": 61.19
+    },
+    {
+     "word": "muito",
+     "start": 61.19,
+     "end": 61.37
+    },
+    {
+     "word": "tempo",
+     "start": 61.37,
+     "end": 61.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.87,
+   "end": 62.47,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 61.87,
+     "end": 62.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.2,
+   "end": 66.88,
+   "text": "Loucura, mano",
+   "words": [
+    {
+     "word": "Loucura,",
+     "start": 66.2,
+     "end": 66.68
+    },
+    {
+     "word": "mano",
+     "start": 66.78,
+     "end": 66.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.92,
+   "end": 68.15,
+   "text": "Deogo, Brápolos, 28",
+   "words": [
+    {
+     "word": "Deogo,",
+     "start": 66.92,
+     "end": 67.16
+    },
+    {
+     "word": "Brápolos,",
+     "start": 67.24,
+     "end": 67.66
+    },
+    {
+     "word": "28",
+     "start": 67.66,
+     "end": 68.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.26,
+   "end": 70.07,
+   "text": "Guxis, Brápolos, 87",
+   "words": [
+    {
+     "word": "Guxis,",
+     "start": 68.26,
+     "end": 68.7
+    },
+    {
+     "word": "Brápolos,",
+     "start": 68.78,
+     "end": 69.2
+    },
+    {
+     "word": "87",
+     "start": 69.24,
+     "end": 70.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.24,
+   "end": 70.8,
+   "text": "E a Victor",
+   "words": [
+    {
+     "word": "E",
+     "start": 70.24,
+     "end": 70.34
+    },
+    {
+     "word": "a",
+     "start": 70.34,
+     "end": 70.46
+    },
+    {
+     "word": "Victor",
+     "start": 70.46,
+     "end": 70.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.84,
+   "end": 71.97,
+   "text": "Brápolos, 62",
+   "words": [
+    {
+     "word": "Brápolos,",
+     "start": 70.84,
+     "end": 71.16
+    },
+    {
+     "word": "62",
+     "start": 71.24,
+     "end": 71.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.26,
+   "end": 74.17,
+   "text": "Cara, sempre esqueço",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 73.26,
+     "end": 73.52
+    },
+    {
+     "word": "sempre",
+     "start": 73.6,
+     "end": 73.68
+    },
+    {
+     "word": "esqueço",
+     "start": 73.68,
+     "end": 74.17
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

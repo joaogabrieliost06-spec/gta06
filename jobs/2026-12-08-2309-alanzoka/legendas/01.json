@@ -1,0 +1,870 @@
+{
+ "segments": [
+  {
+   "start": 3.6,
+   "end": 4.43,
+   "text": "mano, que loucura",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 3.6,
+     "end": 3.68
+    },
+    {
+     "word": "que",
+     "start": 3.72,
+     "end": 3.82
+    },
+    {
+     "word": "loucura",
+     "start": 3.82,
+     "end": 4.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.79,
+   "end": 6.47,
+   "text": "Pô, mudou o mapa",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 5.79,
+     "end": 5.91
+    },
+    {
+     "word": "mudou",
+     "start": 5.93,
+     "end": 6.13
+    },
+    {
+     "word": "o",
+     "start": 6.13,
+     "end": 6.23
+    },
+    {
+     "word": "mapa",
+     "start": 6.23,
+     "end": 6.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.51,
+   "end": 7.11,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 6.51,
+     "end": 7.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.55,
+   "end": 14.51,
+   "text": "Caralho, ai caralho",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 13.55,
+     "end": 13.87
+    },
+    {
+     "word": "ai",
+     "start": 13.91,
+     "end": 14.01
+    },
+    {
+     "word": "caralho",
+     "start": 14.01,
+     "end": 14.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.55,
+   "end": 16.18,
+   "text": "Olha o newba mamando aqui. Se liga",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 14.55,
+     "end": 14.61
+    },
+    {
+     "word": "o",
+     "start": 14.61,
+     "end": 14.71
+    },
+    {
+     "word": "newba",
+     "start": 14.71,
+     "end": 14.967
+    },
+    {
+     "word": "mamando",
+     "start": 14.967,
+     "end": 15.31
+    },
+    {
+     "word": "aqui.",
+     "start": 15.31,
+     "end": 15.43
+    },
+    {
+     "word": "Se",
+     "start": 15.63,
+     "end": 15.73
+    },
+    {
+     "word": "liga",
+     "start": 15.73,
+     "end": 16.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.05,
+   "end": 27.06,
+   "text": "Cara, bizarro, mano",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 26.05,
+     "end": 26.37
+    },
+    {
+     "word": "bizarro,",
+     "start": 26.37,
+     "end": 26.69
+    },
+    {
+     "word": "mano",
+     "start": 26.75,
+     "end": 27.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.83,
+   "end": 28.77,
+   "text": "Morri pro Osvaldo",
+   "words": [
+    {
+     "word": "Morri",
+     "start": 27.83,
+     "end": 28.07
+    },
+    {
+     "word": "pro",
+     "start": 28.07,
+     "end": 28.21
+    },
+    {
+     "word": "Osvaldo",
+     "start": 28.21,
+     "end": 28.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.81,
+   "end": 29.41,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 28.81,
+     "end": 29.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.59,
+   "end": 30.15,
+   "text": "Caralho, um senhor",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 29.59,
+     "end": 29.91
+    },
+    {
+     "word": "um",
+     "start": 29.93,
+     "end": 30.05
+    },
+    {
+     "word": "senhor",
+     "start": 30.05,
+     "end": 30.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.19,
+   "end": 31.29,
+   "text": "de 87 anos tá",
+   "words": [
+    {
+     "word": "de",
+     "start": 30.19,
+     "end": 30.31
+    },
+    {
+     "word": "87",
+     "start": 30.31,
+     "end": 30.91
+    },
+    {
+     "word": "anos",
+     "start": 30.91,
+     "end": 31.21
+    },
+    {
+     "word": "tá",
+     "start": 31.21,
+     "end": 31.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.33,
+   "end": 31.99,
+   "text": "jogando esse jogo",
+   "words": [
+    {
+     "word": "jogando",
+     "start": 31.33,
+     "end": 31.63
+    },
+    {
+     "word": "esse",
+     "start": 31.63,
+     "end": 31.77
+    },
+    {
+     "word": "jogo",
+     "start": 31.77,
+     "end": 31.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.03,
+   "end": 33.0,
+   "text": "É brincadeira, né?",
+   "words": [
+    {
+     "word": "É",
+     "start": 32.03,
+     "end": 32.07
+    },
+    {
+     "word": "brincadeira,",
+     "start": 32.07,
+     "end": 32.65
+    },
+    {
+     "word": "né?",
+     "start": 32.69,
+     "end": 33.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.55,
+   "end": 36.82,
+   "text": "Ô, Osvaldo ali, time!",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 35.55,
+     "end": 35.77
+    },
+    {
+     "word": "Osvaldo",
+     "start": 35.87,
+     "end": 36.11
+    },
+    {
+     "word": "ali,",
+     "start": 36.11,
+     "end": 36.27
+    },
+    {
+     "word": "time!",
+     "start": 36.41,
+     "end": 36.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.08,
+   "end": 42.86,
+   "text": "Igual tu",
+   "words": [
+    {
+     "word": "Igual",
+     "start": 42.08,
+     "end": 42.4
+    },
+    {
+     "word": "tu",
+     "start": 42.4,
+     "end": 42.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.9,
+   "end": 43.5,
+   "text": "Ah",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 42.9,
+     "end": 43.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.87,
+   "end": 45.62,
+   "text": "é verdade",
+   "words": [
+    {
+     "word": "é",
+     "start": 44.87,
+     "end": 45.09
+    },
+    {
+     "word": "verdade",
+     "start": 45.09,
+     "end": 45.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.56,
+   "end": 47.42,
+   "text": "Como eu desisti",
+   "words": [
+    {
+     "word": "Como",
+     "start": 46.56,
+     "end": 46.82
+    },
+    {
+     "word": "eu",
+     "start": 46.82,
+     "end": 46.94
+    },
+    {
+     "word": "desisti",
+     "start": 46.94,
+     "end": 47.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.46,
+   "end": 48.11,
+   "text": "mano, logo?",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 47.46,
+     "end": 47.56
+    },
+    {
+     "word": "logo?",
+     "start": 47.64,
+     "end": 48.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.39,
+   "end": 49.11,
+   "text": "Cara, que arma",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 48.39,
+     "end": 48.69
+    },
+    {
+     "word": "que",
+     "start": 48.79,
+     "end": 48.93
+    },
+    {
+     "word": "arma",
+     "start": 48.93,
+     "end": 49.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.15,
+   "end": 49.67,
+   "text": "é essa que me",
+   "words": [
+    {
+     "word": "é",
+     "start": 49.15,
+     "end": 49.27
+    },
+    {
+     "word": "essa",
+     "start": 49.27,
+     "end": 49.43
+    },
+    {
+     "word": "que",
+     "start": 49.43,
+     "end": 49.57
+    },
+    {
+     "word": "me",
+     "start": 49.57,
+     "end": 49.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.71,
+   "end": 50.54,
+   "text": "deram, mano?",
+   "words": [
+    {
+     "word": "deram,",
+     "start": 49.71,
+     "end": 50.01
+    },
+    {
+     "word": "mano?",
+     "start": 50.09,
+     "end": 50.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.29,
+   "end": 52.79,
+   "text": "A arma é muito",
+   "words": [
+    {
+     "word": "A",
+     "start": 52.29,
+     "end": 52.45
+    },
+    {
+     "word": "arma",
+     "start": 52.45,
+     "end": 52.57
+    },
+    {
+     "word": "é",
+     "start": 52.57,
+     "end": 52.65
+    },
+    {
+     "word": "muito",
+     "start": 52.65,
+     "end": 52.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.83,
+   "end": 53.41,
+   "text": "ruim, cara",
+   "words": [
+    {
+     "word": "ruim,",
+     "start": 52.83,
+     "end": 53.13
+    },
+    {
+     "word": "cara",
+     "start": 53.21,
+     "end": 53.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.45,
+   "end": 54.69,
+   "text": "Eu achei que eu ia tá de sniper",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 53.45,
+     "end": 53.49
+    },
+    {
+     "word": "achei",
+     "start": 53.49,
+     "end": 53.61
+    },
+    {
+     "word": "que",
+     "start": 53.61,
+     "end": 53.71
+    },
+    {
+     "word": "eu",
+     "start": 53.71,
+     "end": 53.77
+    },
+    {
+     "word": "ia",
+     "start": 53.77,
+     "end": 53.83
+    },
+    {
+     "word": "tá",
+     "start": 53.83,
+     "end": 53.95
+    },
+    {
+     "word": "de",
+     "start": 53.95,
+     "end": 54.13
+    },
+    {
+     "word": "sniper",
+     "start": 54.13,
+     "end": 54.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.73,
+   "end": 55.47,
+   "text": "Me deram uma sniper",
+   "words": [
+    {
+     "word": "Me",
+     "start": 54.73,
+     "end": 54.83
+    },
+    {
+     "word": "deram",
+     "start": 54.83,
+     "end": 55.01
+    },
+    {
+     "word": "uma",
+     "start": 55.01,
+     "end": 55.17
+    },
+    {
+     "word": "sniper",
+     "start": 55.17,
+     "end": 55.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.51,
+   "end": 57.83,
+   "text": "uma SKS, velho",
+   "words": [
+    {
+     "word": "uma",
+     "start": 55.51,
+     "end": 56.19
+    },
+    {
+     "word": "SKS,",
+     "start": 56.4,
+     "end": 57.26
+    },
+    {
+     "word": "velho",
+     "start": 57.4,
+     "end": 57.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.95,
+   "end": 62.19,
+   "text": "Granada de fragmentação",
+   "words": [
+    {
+     "word": "Granada",
+     "start": 60.95,
+     "end": 61.27
+    },
+    {
+     "word": "de",
+     "start": 61.27,
+     "end": 61.39
+    },
+    {
+     "word": "fragmentação",
+     "start": 61.39,
+     "end": 62.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.23,
+   "end": 63.35,
+   "text": "Tá que é uma granada no lugar",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 62.23,
+     "end": 62.41
+    },
+    {
+     "word": "que",
+     "start": 62.41,
+     "end": 62.51
+    },
+    {
+     "word": "é",
+     "start": 62.51,
+     "end": 62.57
+    },
+    {
+     "word": "uma",
+     "start": 62.57,
+     "end": 62.63
+    },
+    {
+     "word": "granada",
+     "start": 62.63,
+     "end": 63.07
+    },
+    {
+     "word": "no",
+     "start": 63.07,
+     "end": 63.19
+    },
+    {
+     "word": "lugar",
+     "start": 63.19,
+     "end": 63.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.39,
+   "end": 63.87,
+   "text": "nenhum, mano",
+   "words": [
+    {
+     "word": "nenhum,",
+     "start": 63.39,
+     "end": 63.67
+    },
+    {
+     "word": "mano",
+     "start": 63.79,
+     "end": 63.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.91,
+   "end": 64.56,
+   "text": "Isso sim",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 63.91,
+     "end": 64.05
+    },
+    {
+     "word": "sim",
+     "start": 64.05,
+     "end": 64.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.15,
+   "end": 69.3,
+   "text": "Mano, eu não sei",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 68.15,
+     "end": 68.43
+    },
+    {
+     "word": "eu",
+     "start": 68.45,
+     "end": 68.5
+    },
+    {
+     "word": "não",
+     "start": 68.5,
+     "end": 68.57
+    },
+    {
+     "word": "sei",
+     "start": 68.57,
+     "end": 69.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.97,
+   "end": 70.75,
+   "text": "Mano, caralho",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 69.97,
+     "end": 70.41
+    },
+    {
+     "word": "caralho",
+     "start": 70.49,
+     "end": 70.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.79,
+   "end": 71.51,
+   "text": "que arma horrorosa",
+   "words": [
+    {
+     "word": "que",
+     "start": 70.79,
+     "end": 70.87
+    },
+    {
+     "word": "arma",
+     "start": 70.87,
+     "end": 71.01
+    },
+    {
+     "word": "horrorosa",
+     "start": 71.01,
+     "end": 71.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.55,
+   "end": 72.19,
+   "text": "pelo amor de Deus!",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 71.55,
+     "end": 71.69
+    },
+    {
+     "word": "amor",
+     "start": 71.69,
+     "end": 71.87
+    },
+    {
+     "word": "de",
+     "start": 71.87,
+     "end": 72.01
+    },
+    {
+     "word": "Deus!",
+     "start": 72.01,
+     "end": 72.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.23,
+   "end": 73.04,
+   "text": "Amigos",
+   "words": [
+    {
+     "word": "Amigos",
+     "start": 72.23,
+     "end": 73.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.42,
+   "end": 78.36,
+   "text": "saíram, tô sozinho",
+   "words": [
+    {
+     "word": "saíram,",
+     "start": 77.42,
+     "end": 77.82
+    },
+    {
+     "word": "tô",
+     "start": 77.88,
+     "end": 77.96
+    },
+    {
+     "word": "sozinho",
+     "start": 77.96,
+     "end": 78.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.4,
+   "end": 79.05,
+   "text": "X3",
+   "words": [
+    {
+     "word": "X3",
+     "start": 78.4,
+     "end": 79.05
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
