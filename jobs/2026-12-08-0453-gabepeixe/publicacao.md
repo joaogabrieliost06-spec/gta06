@@ -24,6 +24,6 @@
 ## 04: DEU RUIM NO BRINQUEDO
 
 - **Título**: DEU RUIM NO BRINQUEDO ⚠️ Gabepeixe
-- **Descrição**: A montanha-russa para no meio, e os amigos que estão lá em cima ficam presos. O Gabepeixe narra tudo de baixo. Créditos: Gabepeixe – https://kick.com/gabepeixe
+- **Descrição**: Deu ruim no brinquedo bem na vez dos amigos, e o Gabepeixe narra tudo lá de baixo. Créditos: Gabepeixe – https://kick.com/gabepeixe
 - **Hashtags**: #gabepeixe #fujiq #montanharussa #japao #irl
-- **Thumbnail**: Carrinho parado no alto da montanha-russa
+- **Thumbnail**: Gabe olhando para cima com cara de preocupado
