@@ -1,0 +1,874 @@
+{
+ "segments": [
+  {
+   "start": 1.58,
+   "end": 2.7,
+   "text": "E a água de quem?",
+   "words": [
+    {
+     "word": "E",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "word": "a",
+     "start": 2.02,
+     "end": 2.18
+    },
+    {
+     "word": "água",
+     "start": 2.18,
+     "end": 2.28
+    },
+    {
+     "word": "de",
+     "start": 2.28,
+     "end": 2.38
+    },
+    {
+     "word": "quem?",
+     "start": 2.38,
+     "end": 2.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.74,
+   "end": 3.34,
+   "text": "A água",
+   "words": [
+    {
+     "word": "A",
+     "start": 2.74,
+     "end": 2.82
+    },
+    {
+     "word": "água",
+     "start": 2.82,
+     "end": 3.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.93,
+   "end": 4.53,
+   "text": "dele",
+   "words": [
+    {
+     "word": "dele",
+     "start": 3.93,
+     "end": 4.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.24,
+   "end": 6.04,
+   "text": "Mano, tu não viu",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 5.24,
+     "end": 5.56
+    },
+    {
+     "word": "tu",
+     "start": 5.56,
+     "end": 5.64
+    },
+    {
+     "word": "não",
+     "start": 5.64,
+     "end": 5.78
+    },
+    {
+     "word": "viu",
+     "start": 5.78,
+     "end": 6.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.08,
+   "end": 6.78,
+   "text": "a garrafa?",
+   "words": [
+    {
+     "word": "a",
+     "start": 6.08,
+     "end": 6.26
+    },
+    {
+     "word": "garrafa?",
+     "start": 6.26,
+     "end": 6.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.82,
+   "end": 7.48,
+   "text": "não consegue",
+   "words": [
+    {
+     "word": "não",
+     "start": 6.82,
+     "end": 6.98
+    },
+    {
+     "word": "consegue",
+     "start": 6.98,
+     "end": 7.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.52,
+   "end": 8.11,
+   "text": "perceber bem que",
+   "words": [
+    {
+     "word": "perceber",
+     "start": 7.52,
+     "end": 7.88
+    },
+    {
+     "word": "bem",
+     "start": 7.88,
+     "end": 8.06
+    },
+    {
+     "word": "que",
+     "start": 8.06,
+     "end": 8.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.14,
+   "end": 8.97,
+   "text": "o bagulho é esse",
+   "words": [
+    {
+     "word": "o",
+     "start": 8.14,
+     "end": 8.18
+    },
+    {
+     "word": "bagulho",
+     "start": 8.18,
+     "end": 8.44
+    },
+    {
+     "word": "é",
+     "start": 8.44,
+     "end": 8.56
+    },
+    {
+     "word": "esse",
+     "start": 8.56,
+     "end": 8.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.18,
+   "end": 10.17,
+   "text": "pra que tem o quê?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 9.18,
+     "end": 9.46
+    },
+    {
+     "word": "que",
+     "start": 9.46,
+     "end": 9.56
+    },
+    {
+     "word": "tem",
+     "start": 9.56,
+     "end": 9.64
+    },
+    {
+     "word": "o",
+     "start": 9.64,
+     "end": 9.82
+    },
+    {
+     "word": "quê?",
+     "start": 9.82,
+     "end": 10.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.93,
+   "end": 11.57,
+   "text": "Não, mano, mas não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 10.93,
+     "end": 11.05
+    },
+    {
+     "word": "mano,",
+     "start": 11.17,
+     "end": 11.35
+    },
+    {
+     "word": "mas",
+     "start": 11.43,
+     "end": 11.51
+    },
+    {
+     "word": "não",
+     "start": 11.51,
+     "end": 11.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.61,
+   "end": 12.13,
+   "text": "dá pra ver que ela",
+   "words": [
+    {
+     "word": "dá",
+     "start": 11.61,
+     "end": 11.71
+    },
+    {
+     "word": "pra",
+     "start": 11.71,
+     "end": 11.81
+    },
+    {
+     "word": "ver",
+     "start": 11.81,
+     "end": 11.95
+    },
+    {
+     "word": "que",
+     "start": 11.95,
+     "end": 12.07
+    },
+    {
+     "word": "ela",
+     "start": 12.07,
+     "end": 12.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.17,
+   "end": 13.29,
+   "text": "é esbranquiçada",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.17,
+     "end": 12.59
+    },
+    {
+     "word": "esbranquiçada",
+     "start": 12.59,
+     "end": 13.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.33,
+   "end": 14.31,
+   "text": "viado Não dá, eu",
+   "words": [
+    {
+     "word": "viado",
+     "start": 13.33,
+     "end": 13.65
+    },
+    {
+     "word": "Não",
+     "start": 13.65,
+     "end": 13.97
+    },
+    {
+     "word": "dá,",
+     "start": 13.97,
+     "end": 14.13
+    },
+    {
+     "word": "eu",
+     "start": 14.23,
+     "end": 14.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.35,
+   "end": 15.58,
+   "text": "achei que dava geladinha",
+   "words": [
+    {
+     "word": "achei",
+     "start": 14.35,
+     "end": 14.47
+    },
+    {
+     "word": "que",
+     "start": 14.47,
+     "end": 14.59
+    },
+    {
+     "word": "dava",
+     "start": 14.59,
+     "end": 14.77
+    },
+    {
+     "word": "geladinha",
+     "start": 14.77,
+     "end": 15.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.65,
+   "end": 16.5,
+   "text": "Moleque, tá",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 15.65,
+     "end": 15.97
+    },
+    {
+     "word": "tá",
+     "start": 16.07,
+     "end": 16.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.9,
+   "end": 18.46,
+   "text": "Moleque, a água",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 17.9,
+     "end": 18.22
+    },
+    {
+     "word": "a",
+     "start": 18.26,
+     "end": 18.31
+    },
+    {
+     "word": "água",
+     "start": 18.31,
+     "end": 18.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.5,
+   "end": 19.1,
+   "text": "é literalmente",
+   "words": [
+    {
+     "word": "é",
+     "start": 18.5,
+     "end": 18.7
+    },
+    {
+     "word": "literalmente",
+     "start": 18.7,
+     "end": 19.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.14,
+   "end": 20.1,
+   "text": "pra saber que não é água?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 19.14,
+     "end": 19.16
+    },
+    {
+     "word": "saber",
+     "start": 19.16,
+     "end": 19.4
+    },
+    {
+     "word": "que",
+     "start": 19.4,
+     "end": 19.52
+    },
+    {
+     "word": "não",
+     "start": 19.52,
+     "end": 19.6
+    },
+    {
+     "word": "é",
+     "start": 19.6,
+     "end": 19.66
+    },
+    {
+     "word": "água?",
+     "start": 19.66,
+     "end": 20.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.14,
+   "end": 20.8,
+   "text": "Dá pra saber, eu",
+   "words": [
+    {
+     "word": "Dá",
+     "start": 20.14,
+     "end": 20.36
+    },
+    {
+     "word": "pra",
+     "start": 20.36,
+     "end": 20.5
+    },
+    {
+     "word": "saber,",
+     "start": 20.5,
+     "end": 20.7
+    },
+    {
+     "word": "eu",
+     "start": 20.72,
+     "end": 20.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.84,
+   "end": 21.72,
+   "text": "mostrei em live mais",
+   "words": [
+    {
+     "word": "mostrei",
+     "start": 20.84,
+     "end": 21.34
+    },
+    {
+     "word": "em",
+     "start": 21.34,
+     "end": 21.46
+    },
+    {
+     "word": "live",
+     "start": 21.46,
+     "end": 21.54
+    },
+    {
+     "word": "mais",
+     "start": 21.54,
+     "end": 21.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.76,
+   "end": 22.3,
+   "text": "cedo Dá",
+   "words": [
+    {
+     "word": "cedo",
+     "start": 21.76,
+     "end": 21.9
+    },
+    {
+     "word": "Dá",
+     "start": 21.9,
+     "end": 22.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.34,
+   "end": 24.24,
+   "text": "pra saber?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 22.34,
+     "end": 23.54
+    },
+    {
+     "word": "saber?",
+     "start": 23.78,
+     "end": 24.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.28,
+   "end": 25.11,
+   "text": "Mais ou menos",
+   "words": [
+    {
+     "word": "Mais",
+     "start": 24.28,
+     "end": 24.52
+    },
+    {
+     "word": "ou",
+     "start": 24.52,
+     "end": 24.66
+    },
+    {
+     "word": "menos",
+     "start": 24.66,
+     "end": 25.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.44,
+   "end": 26.18,
+   "text": "Irmão, que isso",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 25.44,
+     "end": 25.76
+    },
+    {
+     "word": "que",
+     "start": 25.96,
+     "end": 26.06
+    },
+    {
+     "word": "isso",
+     "start": 26.06,
+     "end": 26.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.22,
+   "end": 26.8,
+   "text": "se você for muito",
+   "words": [
+    {
+     "word": "se",
+     "start": 26.22,
+     "end": 26.42
+    },
+    {
+     "word": "você",
+     "start": 26.42,
+     "end": 26.52
+    },
+    {
+     "word": "for",
+     "start": 26.52,
+     "end": 26.66
+    },
+    {
+     "word": "muito",
+     "start": 26.66,
+     "end": 26.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.84,
+   "end": 27.63,
+   "text": "cego, viado",
+   "words": [
+    {
+     "word": "cego,",
+     "start": 26.84,
+     "end": 27.12
+    },
+    {
+     "word": "viado",
+     "start": 27.14,
+     "end": 27.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.68,
+   "end": 29.57,
+   "text": "Aqui, ó",
+   "words": [
+    {
+     "word": "Aqui,",
+     "start": 28.68,
+     "end": 29.16
+    },
+    {
+     "word": "ó",
+     "start": 29.22,
+     "end": 29.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.58,
+   "end": 32.44,
+   "text": "Ah, não, vou ver",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 31.58,
+     "end": 31.9
+    },
+    {
+     "word": "não,",
+     "start": 32.04,
+     "end": 32.16
+    },
+    {
+     "word": "vou",
+     "start": 32.22,
+     "end": 32.38
+    },
+    {
+     "word": "ver",
+     "start": 32.38,
+     "end": 32.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.48,
+   "end": 33.42,
+   "text": "a miligrama, não dá",
+   "words": [
+    {
+     "word": "a",
+     "start": 32.48,
+     "end": 32.62
+    },
+    {
+     "word": "miligrama,",
+     "start": 32.62,
+     "end": 32.98
+    },
+    {
+     "word": "não",
+     "start": 33.04,
+     "end": 33.12
+    },
+    {
+     "word": "dá",
+     "start": 33.12,
+     "end": 33.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.84,
+   "end": 34.54,
+   "text": "Miligrama não, cara",
+   "words": [
+    {
+     "word": "Miligrama",
+     "start": 33.84,
+     "end": 34.16
+    },
+    {
+     "word": "não,",
+     "start": 34.16,
+     "end": 34.32
+    },
+    {
+     "word": "cara",
+     "start": 34.42,
+     "end": 34.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.58,
+   "end": 35.8,
+   "text": "isso é a nomenclatura tem",
+   "words": [
+    {
+     "word": "isso",
+     "start": 34.58,
+     "end": 34.72
+    },
+    {
+     "word": "é",
+     "start": 34.72,
+     "end": 34.82
+    },
+    {
+     "word": "a",
+     "start": 34.82,
+     "end": 34.94
+    },
+    {
+     "word": "nomenclatura",
+     "start": 34.94,
+     "end": 35.5
+    },
+    {
+     "word": "tem",
+     "start": 35.5,
+     "end": 35.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.84,
+   "end": 36.7,
+   "text": "vários componentes",
+   "words": [
+    {
+     "word": "vários",
+     "start": 35.84,
+     "end": 36.14
+    },
+    {
+     "word": "componentes",
+     "start": 36.14,
+     "end": 36.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.74,
+   "end": 38.11,
+   "text": "químicos dentro da água aqui mano",
+   "words": [
+    {
+     "word": "químicos",
+     "start": 36.74,
+     "end": 36.98
+    },
+    {
+     "word": "dentro",
+     "start": 36.98,
+     "end": 37.14
+    },
+    {
+     "word": "da",
+     "start": 37.14,
+     "end": 37.26
+    },
+    {
+     "word": "água",
+     "start": 37.26,
+     "end": 37.44
+    },
+    {
+     "word": "aqui",
+     "start": 37.44,
+     "end": 37.64
+    },
+    {
+     "word": "mano",
+     "start": 37.64,
+     "end": 38.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.26,
+   "end": 39.75,
+   "text": "sódio, potássio",
+   "words": [
+    {
+     "word": "sódio,",
+     "start": 38.26,
+     "end": 38.56
+    },
+    {
+     "word": "potássio",
+     "start": 38.84,
+     "end": 39.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.82,
+   "end": 40.89,
+   "text": "um monte de coisa aqui mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 39.82,
+     "end": 39.84
+    },
+    {
+     "word": "monte",
+     "start": 39.84,
+     "end": 39.96
+    },
+    {
+     "word": "de",
+     "start": 39.96,
+     "end": 40.06
+    },
+    {
+     "word": "coisa",
+     "start": 40.06,
+     "end": 40.24
+    },
+    {
+     "word": "aqui",
+     "start": 40.24,
+     "end": 40.42
+    },
+    {
+     "word": "mano",
+     "start": 40.42,
+     "end": 40.89
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

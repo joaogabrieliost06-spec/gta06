@@ -1,0 +1,890 @@
+{
+ "segments": [
+  {
+   "start": 1.48,
+   "end": 2.46,
+   "text": "Ele botou dois frangos, pedi",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 1.48,
+     "end": 1.7
+    },
+    {
+     "word": "botou",
+     "start": 1.7,
+     "end": 1.92
+    },
+    {
+     "word": "dois",
+     "start": 1.92,
+     "end": 2.1
+    },
+    {
+     "word": "frangos,",
+     "start": 2.1,
+     "end": 2.34
+    },
+    {
+     "word": "pedi",
+     "start": 2.38,
+     "end": 2.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.5,
+   "end": 3.04,
+   "text": "mais outro mesmo",
+   "words": [
+    {
+     "word": "mais",
+     "start": 2.5,
+     "end": 2.68
+    },
+    {
+     "word": "outro",
+     "start": 2.68,
+     "end": 2.88
+    },
+    {
+     "word": "mesmo",
+     "start": 2.88,
+     "end": 3.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.08,
+   "end": 3.73,
+   "text": "sanduíche",
+   "words": [
+    {
+     "word": "sanduíche",
+     "start": 3.08,
+     "end": 3.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.11,
+   "end": 6.88,
+   "text": "você ter ideia",
+   "words": [
+    {
+     "word": "você",
+     "start": 6.11,
+     "end": 6.29
+    },
+    {
+     "word": "ter",
+     "start": 6.29,
+     "end": 6.43
+    },
+    {
+     "word": "ideia",
+     "start": 6.43,
+     "end": 6.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.31,
+   "end": 7.79,
+   "text": "os caras ficam",
+   "words": [
+    {
+     "word": "os",
+     "start": 7.31,
+     "end": 7.47
+    },
+    {
+     "word": "caras",
+     "start": 7.47,
+     "end": 7.65
+    },
+    {
+     "word": "ficam",
+     "start": 7.65,
+     "end": 7.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.83,
+   "end": 8.31,
+   "text": "refazendo isso",
+   "words": [
+    {
+     "word": "refazendo",
+     "start": 7.83,
+     "end": 8.21
+    },
+    {
+     "word": "isso",
+     "start": 8.21,
+     "end": 8.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.35,
+   "end": 8.85,
+   "text": "a cada hora",
+   "words": [
+    {
+     "word": "a",
+     "start": 8.35,
+     "end": 8.45
+    },
+    {
+     "word": "cada",
+     "start": 8.45,
+     "end": 8.59
+    },
+    {
+     "word": "hora",
+     "start": 8.59,
+     "end": 8.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.89,
+   "end": 10.15,
+   "text": "E acaba o frango",
+   "words": [
+    {
+     "word": "E",
+     "start": 8.89,
+     "end": 9.55
+    },
+    {
+     "word": "acaba",
+     "start": 9.55,
+     "end": 9.71
+    },
+    {
+     "word": "o",
+     "start": 9.71,
+     "end": 9.91
+    },
+    {
+     "word": "frango",
+     "start": 9.91,
+     "end": 10.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.19,
+   "end": 10.83,
+   "text": "pra não ficar ali",
+   "words": [
+    {
+     "word": "pra",
+     "start": 10.19,
+     "end": 10.33
+    },
+    {
+     "word": "não",
+     "start": 10.33,
+     "end": 10.43
+    },
+    {
+     "word": "ficar",
+     "start": 10.43,
+     "end": 10.67
+    },
+    {
+     "word": "ali",
+     "start": 10.67,
+     "end": 10.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.87,
+   "end": 12.04,
+   "text": "No Brasil",
+   "words": [
+    {
+     "word": "No",
+     "start": 10.87,
+     "end": 11.41
+    },
+    {
+     "word": "Brasil",
+     "start": 11.41,
+     "end": 12.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.29,
+   "end": 12.91,
+   "text": "o cara fritaria",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.29,
+     "end": 12.39
+    },
+    {
+     "word": "cara",
+     "start": 12.39,
+     "end": 12.51
+    },
+    {
+     "word": "fritaria",
+     "start": 12.51,
+     "end": 12.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.95,
+   "end": 13.79,
+   "text": "de manhã e tu",
+   "words": [
+    {
+     "word": "de",
+     "start": 12.95,
+     "end": 13.07
+    },
+    {
+     "word": "manhã",
+     "start": 13.07,
+     "end": 13.41
+    },
+    {
+     "word": "e",
+     "start": 13.41,
+     "end": 13.73
+    },
+    {
+     "word": "tu",
+     "start": 13.73,
+     "end": 13.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.83,
+   "end": 15.85,
+   "text": "ia comer o mesmo frango, 8 da noite",
+   "words": [
+    {
+     "word": "ia",
+     "start": 13.83,
+     "end": 13.91
+    },
+    {
+     "word": "comer",
+     "start": 13.91,
+     "end": 14.09
+    },
+    {
+     "word": "o",
+     "start": 14.09,
+     "end": 14.19
+    },
+    {
+     "word": "mesmo",
+     "start": 14.19,
+     "end": 14.31
+    },
+    {
+     "word": "frango,",
+     "start": 14.31,
+     "end": 14.71
+    },
+    {
+     "word": "8",
+     "start": 14.79,
+     "end": 15.25
+    },
+    {
+     "word": "da",
+     "start": 15.25,
+     "end": 15.35
+    },
+    {
+     "word": "noite",
+     "start": 15.35,
+     "end": 15.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.89,
+   "end": 16.82,
+   "text": "Aqui",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 15.89,
+     "end": 16.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.05,
+   "end": 18.25,
+   "text": "eles acabam, eles",
+   "words": [
+    {
+     "word": "eles",
+     "start": 17.05,
+     "end": 17.53
+    },
+    {
+     "word": "acabam,",
+     "start": 17.53,
+     "end": 18.07
+    },
+    {
+     "word": "eles",
+     "start": 18.19,
+     "end": 18.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.29,
+   "end": 18.81,
+   "text": "ficam fritando",
+   "words": [
+    {
+     "word": "ficam",
+     "start": 18.29,
+     "end": 18.53
+    },
+    {
+     "word": "fritando",
+     "start": 18.53,
+     "end": 18.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.85,
+   "end": 19.88,
+   "text": "infinitamente",
+   "words": [
+    {
+     "word": "infinitamente",
+     "start": 18.85,
+     "end": 19.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.46,
+   "end": 21.76,
+   "text": "pra você sempre comer fresquinho, tá",
+   "words": [
+    {
+     "word": "pra",
+     "start": 20.46,
+     "end": 20.52
+    },
+    {
+     "word": "você",
+     "start": 20.52,
+     "end": 20.7
+    },
+    {
+     "word": "sempre",
+     "start": 20.7,
+     "end": 20.92
+    },
+    {
+     "word": "comer",
+     "start": 20.92,
+     "end": 21.16
+    },
+    {
+     "word": "fresquinho,",
+     "start": 21.16,
+     "end": 21.58
+    },
+    {
+     "word": "tá",
+     "start": 21.68,
+     "end": 21.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.8,
+   "end": 22.35,
+   "text": "ligado? Por isso que",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 21.8,
+     "end": 22.0
+    },
+    {
+     "word": "Por",
+     "start": 22.08,
+     "end": 22.22
+    },
+    {
+     "word": "isso",
+     "start": 22.22,
+     "end": 22.3
+    },
+    {
+     "word": "que",
+     "start": 22.3,
+     "end": 22.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.38,
+   "end": 23.13,
+   "text": "o frango é bom",
+   "words": [
+    {
+     "word": "o",
+     "start": 22.38,
+     "end": 22.46
+    },
+    {
+     "word": "frango",
+     "start": 22.46,
+     "end": 22.62
+    },
+    {
+     "word": "é",
+     "start": 22.62,
+     "end": 22.7
+    },
+    {
+     "word": "bom",
+     "start": 22.7,
+     "end": 23.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.56,
+   "end": 30.52,
+   "text": "Nosso amigo Brabox",
+   "words": [
+    {
+     "word": "Nosso",
+     "start": 29.56,
+     "end": 29.92
+    },
+    {
+     "word": "amigo",
+     "start": 29.92,
+     "end": 30.08
+    },
+    {
+     "word": "Brabox",
+     "start": 30.08,
+     "end": 30.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.56,
+   "end": 31.12,
+   "text": "tá encarando",
+   "words": [
+    {
+     "word": "tá",
+     "start": 30.56,
+     "end": 30.68
+    },
+    {
+     "word": "encarando",
+     "start": 30.68,
+     "end": 31.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.16,
+   "end": 32.02,
+   "text": "a prateleira assim",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.16,
+     "end": 31.36
+    },
+    {
+     "word": "prateleira",
+     "start": 31.36,
+     "end": 31.86
+    },
+    {
+     "word": "assim",
+     "start": 31.86,
+     "end": 32.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.06,
+   "end": 32.97,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 32.06,
+     "end": 32.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.47,
+   "end": 34.25,
+   "text": "Não, verdade não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 33.47,
+     "end": 33.57
+    },
+    {
+     "word": "verdade",
+     "start": 33.79,
+     "end": 33.89
+    },
+    {
+     "word": "não",
+     "start": 33.89,
+     "end": 34.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.29,
+   "end": 35.17,
+   "text": "a verdade tem que ser dito",
+   "words": [
+    {
+     "word": "a",
+     "start": 34.29,
+     "end": 34.39
+    },
+    {
+     "word": "verdade",
+     "start": 34.39,
+     "end": 34.59
+    },
+    {
+     "word": "tem",
+     "start": 34.59,
+     "end": 34.75
+    },
+    {
+     "word": "que",
+     "start": 34.75,
+     "end": 34.83
+    },
+    {
+     "word": "ser",
+     "start": 34.83,
+     "end": 34.91
+    },
+    {
+     "word": "dito",
+     "start": 34.91,
+     "end": 35.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.21,
+   "end": 35.89,
+   "text": "o Brabox tem",
+   "words": [
+    {
+     "word": "o",
+     "start": 35.21,
+     "end": 35.23
+    },
+    {
+     "word": "Brabox",
+     "start": 35.23,
+     "end": 35.51
+    },
+    {
+     "word": "tem",
+     "start": 35.51,
+     "end": 35.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.93,
+   "end": 36.67,
+   "text": "que comer alguma",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.93,
+     "end": 36.39
+    },
+    {
+     "word": "comer",
+     "start": 36.39,
+     "end": 36.57
+    },
+    {
+     "word": "alguma",
+     "start": 36.57,
+     "end": 36.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.71,
+   "end": 37.31,
+   "text": "coisa saudável",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 36.71,
+     "end": 36.87
+    },
+    {
+     "word": "saudável",
+     "start": 36.87,
+     "end": 37.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.35,
+   "end": 38.65,
+   "text": "senão ele vai surtar",
+   "words": [
+    {
+     "word": "senão",
+     "start": 37.35,
+     "end": 37.67
+    },
+    {
+     "word": "ele",
+     "start": 37.67,
+     "end": 37.79
+    },
+    {
+     "word": "vai",
+     "start": 37.79,
+     "end": 37.93
+    },
+    {
+     "word": "surtar",
+     "start": 37.93,
+     "end": 38.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.69,
+   "end": 39.33,
+   "text": "Não, mas o cliente",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 38.69,
+     "end": 38.93
+    },
+    {
+     "word": "mas",
+     "start": 38.97,
+     "end": 39.03
+    },
+    {
+     "word": "o",
+     "start": 39.03,
+     "end": 39.13
+    },
+    {
+     "word": "cliente",
+     "start": 39.13,
+     "end": 39.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.37,
+   "end": 40.01,
+   "text": "não é pouco",
+   "words": [
+    {
+     "word": "não",
+     "start": 39.37,
+     "end": 39.47
+    },
+    {
+     "word": "é",
+     "start": 39.47,
+     "end": 39.73
+    },
+    {
+     "word": "pouco",
+     "start": 39.73,
+     "end": 40.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.05,
+   "end": 40.65,
+   "text": "saudável?",
+   "words": [
+    {
+     "word": "saudável?",
+     "start": 40.05,
+     "end": 40.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.24,
+   "end": 42.22,
+   "text": "Não, ele quer comer",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 41.24,
+     "end": 41.56
+    },
+    {
+     "word": "ele",
+     "start": 41.74,
+     "end": 41.9
+    },
+    {
+     "word": "quer",
+     "start": 41.9,
+     "end": 42.06
+    },
+    {
+     "word": "comer",
+     "start": 42.06,
+     "end": 42.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.26,
+   "end": 42.81,
+   "text": "alguma coisa só, não",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 42.26,
+     "end": 42.38
+    },
+    {
+     "word": "coisa",
+     "start": 42.38,
+     "end": 42.56
+    },
+    {
+     "word": "só,",
+     "start": 42.56,
+     "end": 42.7
+    },
+    {
+     "word": "não",
+     "start": 42.76,
+     "end": 42.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.82,
+   "end": 43.61,
+   "text": "come frito",
+   "words": [
+    {
+     "word": "come",
+     "start": 42.82,
+     "end": 42.98
+    },
+    {
+     "word": "frito",
+     "start": 42.98,
+     "end": 43.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.34,
+   "end": 45.15,
+   "text": "Ele não come frito",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 44.34,
+     "end": 44.36
+    },
+    {
+     "word": "não",
+     "start": 44.36,
+     "end": 44.48
+    },
+    {
+     "word": "come",
+     "start": 44.48,
+     "end": 44.64
+    },
+    {
+     "word": "frito",
+     "start": 44.64,
+     "end": 45.15
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
