@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, martelita, martelo vermelho invertido, talismã, jaula, trava, alavanca, irmão Mason, crânio de Santo Iora, cozinha, forno, sala de tortura, inquisidor, cemitério, árvore da pedra angular, pedra angular, pergaminho, biblioteca, construtor, novato, alarme, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:10",
+   "fim": "0:01:12",
+   "titulo": "OS LIVROS DESSE TEMPLO SÃO MUITO ESTRANHOS"
+  },
+  {
+   "id": "02",
+   "inicio": "0:01:54",
+   "fim": "0:03:24",
+   "titulo": "CINCO TRAVAS EM CINCO MINUTOS"
+  },
+  {
+   "id": "03",
+   "inicio": "0:13:10",
+   "fim": "0:14:40",
+   "titulo": "EU FALEI QUE ERA NO CEMITÉRIO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:42",
+   "fim": "0:18:12",
+   "titulo": "O QUE É UMA ÁRVORE DA PEDRA ANGULAR?"
+  },
+  {
+   "id": "05",
+   "inicio": "0:18:40",
+   "fim": "0:19:58",
+   "titulo": "QUE DESGRAÇA DE ALARME É ESSE"
+  }
+ ]
+}
