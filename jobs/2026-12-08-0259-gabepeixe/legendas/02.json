@@ -1,0 +1,727 @@
+{
+ "segments": [
+  {
+   "start": 0.65,
+   "end": 1.67,
+   "text": "Use o seu corpo",
+   "words": [
+    {
+     "word": "Use",
+     "start": 0.65,
+     "end": 1.03
+    },
+    {
+     "word": "o",
+     "start": 1.03,
+     "end": 1.23
+    },
+    {
+     "word": "seu",
+     "start": 1.23,
+     "end": 1.37
+    },
+    {
+     "word": "corpo",
+     "start": 1.37,
+     "end": 1.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.71,
+   "end": 2.71,
+   "text": "e sua mente para",
+   "words": [
+    {
+     "word": "e",
+     "start": 1.71,
+     "end": 1.85
+    },
+    {
+     "word": "sua",
+     "start": 1.85,
+     "end": 1.99
+    },
+    {
+     "word": "mente",
+     "start": 1.99,
+     "end": 2.37
+    },
+    {
+     "word": "para",
+     "start": 2.37,
+     "end": 2.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.75,
+   "end": 3.76,
+   "text": "limpar",
+   "words": [
+    {
+     "word": "limpar",
+     "start": 2.75,
+     "end": 3.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.52,
+   "end": 7.33,
+   "text": "os games de dentro",
+   "words": [
+    {
+     "word": "os",
+     "start": 4.52,
+     "end": 6.32
+    },
+    {
+     "word": "games",
+     "start": 6.32,
+     "end": 6.54
+    },
+    {
+     "word": "de",
+     "start": 6.54,
+     "end": 6.76
+    },
+    {
+     "word": "dentro",
+     "start": 6.76,
+     "end": 7.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.44,
+   "end": 8.99,
+   "text": "Isso aqui",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 7.44,
+     "end": 7.8
+    },
+    {
+     "word": "aqui",
+     "start": 7.8,
+     "end": 8.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.43,
+   "end": 11.03,
+   "text": "é legal",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.43,
+     "end": 10.57
+    },
+    {
+     "word": "legal",
+     "start": 10.57,
+     "end": 11.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.6,
+   "end": 13.46,
+   "text": "Ah, não é enigma?",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 11.6,
+     "end": 11.9
+    },
+    {
+     "word": "não",
+     "start": 11.98,
+     "end": 12.04
+    },
+    {
+     "word": "é",
+     "start": 12.04,
+     "end": 12.88
+    },
+    {
+     "word": "enigma?",
+     "start": 12.88,
+     "end": 13.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.5,
+   "end": 14.02,
+   "text": "O nome do negócio",
+   "words": [
+    {
+     "word": "O",
+     "start": 13.5,
+     "end": 13.58
+    },
+    {
+     "word": "nome",
+     "start": 13.58,
+     "end": 13.74
+    },
+    {
+     "word": "do",
+     "start": 13.74,
+     "end": 13.88
+    },
+    {
+     "word": "negócio",
+     "start": 13.88,
+     "end": 14.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.06,
+   "end": 15.33,
+   "text": "é Impossible Games",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.06,
+     "end": 14.18
+    },
+    {
+     "word": "Impossible",
+     "start": 14.18,
+     "end": 14.6
+    },
+    {
+     "word": "Games",
+     "start": 14.6,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.9,
+   "end": 16.6,
+   "text": "Mano, esse bagulho",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 15.9,
+     "end": 16.12
+    },
+    {
+     "word": "esse",
+     "start": 16.14,
+     "end": 16.34
+    },
+    {
+     "word": "bagulho",
+     "start": 16.34,
+     "end": 16.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.64,
+   "end": 17.31,
+   "text": "é maneiro",
+   "words": [
+    {
+     "word": "é",
+     "start": 16.64,
+     "end": 16.74
+    },
+    {
+     "word": "maneiro",
+     "start": 16.74,
+     "end": 17.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.49,
+   "end": 18.07,
+   "text": "Isso aqui eu vi",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 17.49,
+     "end": 17.77
+    },
+    {
+     "word": "aqui",
+     "start": 17.77,
+     "end": 17.89
+    },
+    {
+     "word": "eu",
+     "start": 17.89,
+     "end": 18.01
+    },
+    {
+     "word": "vi",
+     "start": 18.01,
+     "end": 18.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.11,
+   "end": 18.88,
+   "text": "no TikTok, você não",
+   "words": [
+    {
+     "word": "no",
+     "start": 18.11,
+     "end": 18.23
+    },
+    {
+     "word": "TikTok,",
+     "start": 18.23,
+     "end": 18.57
+    },
+    {
+     "word": "você",
+     "start": 18.75,
+     "end": 18.83
+    },
+    {
+     "word": "não",
+     "start": 18.83,
+     "end": 18.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.91,
+   "end": 19.79,
+   "text": "pode pisar no raio",
+   "words": [
+    {
+     "word": "pode",
+     "start": 18.91,
+     "end": 19.07
+    },
+    {
+     "word": "pisar",
+     "start": 19.07,
+     "end": 19.35
+    },
+    {
+     "word": "no",
+     "start": 19.35,
+     "end": 19.43
+    },
+    {
+     "word": "raio",
+     "start": 19.43,
+     "end": 19.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.83,
+   "end": 20.68,
+   "text": "viado. para gravar?",
+   "words": [
+    {
+     "word": "viado.",
+     "start": 19.83,
+     "end": 19.95
+    },
+    {
+     "word": "para",
+     "start": 20.11,
+     "end": 20.17
+    },
+    {
+     "word": "gravar?",
+     "start": 20.17,
+     "end": 20.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.24,
+   "end": 22.23,
+   "text": "Por favor",
+   "words": [
+    {
+     "word": "Por",
+     "start": 21.24,
+     "end": 21.6
+    },
+    {
+     "word": "favor",
+     "start": 21.6,
+     "end": 22.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.48,
+   "end": 23.06,
+   "text": "muito legal isso",
+   "words": [
+    {
+     "word": "muito",
+     "start": 22.48,
+     "end": 22.64
+    },
+    {
+     "word": "legal",
+     "start": 22.64,
+     "end": 22.9
+    },
+    {
+     "word": "isso",
+     "start": 22.9,
+     "end": 23.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.1,
+   "end": 23.7,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 23.1,
+     "end": 23.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.93,
+   "end": 28.87,
+   "text": "Lavagem cerebral",
+   "words": [
+    {
+     "word": "Lavagem",
+     "start": 27.93,
+     "end": 28.29
+    },
+    {
+     "word": "cerebral",
+     "start": 28.29,
+     "end": 28.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.91,
+   "end": 29.51,
+   "text": "é isso?",
+   "words": [
+    {
+     "word": "é",
+     "start": 28.91,
+     "end": 28.93
+    },
+    {
+     "word": "isso?",
+     "start": 28.93,
+     "end": 29.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.68,
+   "end": 30.29,
+   "text": "Entendeu?",
+   "words": [
+    {
+     "word": "Entendeu?",
+     "start": 29.68,
+     "end": 30.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.55,
+   "end": 32.79,
+   "text": "Eu só estou com isso aqui, estou nem com blusa",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 31.55,
+     "end": 31.69
+    },
+    {
+     "word": "só",
+     "start": 31.69,
+     "end": 31.81
+    },
+    {
+     "word": "estou",
+     "start": 31.81,
+     "end": 31.91
+    },
+    {
+     "word": "com",
+     "start": 31.91,
+     "end": 32.01
+    },
+    {
+     "word": "isso",
+     "start": 32.01,
+     "end": 32.11
+    },
+    {
+     "word": "aqui,",
+     "start": 32.11,
+     "end": 32.25
+    },
+    {
+     "word": "estou",
+     "start": 32.37,
+     "end": 32.45
+    },
+    {
+     "word": "nem",
+     "start": 32.45,
+     "end": 32.55
+    },
+    {
+     "word": "com",
+     "start": 32.55,
+     "end": 32.63
+    },
+    {
+     "word": "blusa",
+     "start": 32.63,
+     "end": 32.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.83,
+   "end": 33.43,
+   "text": "por baixo",
+   "words": [
+    {
+     "word": "por",
+     "start": 32.83,
+     "end": 32.97
+    },
+    {
+     "word": "baixo",
+     "start": 32.97,
+     "end": 33.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.18,
+   "end": 38.78,
+   "text": "Moleque, hoje foi",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 38.18,
+     "end": 38.46
+    },
+    {
+     "word": "hoje",
+     "start": 38.54,
+     "end": 38.64
+    },
+    {
+     "word": "foi",
+     "start": 38.64,
+     "end": 38.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.82,
+   "end": 39.36,
+   "text": "o estouro para ter",
+   "words": [
+    {
+     "word": "o",
+     "start": 38.82,
+     "end": 38.94
+    },
+    {
+     "word": "estouro",
+     "start": 38.94,
+     "end": 39.2
+    },
+    {
+     "word": "para",
+     "start": 39.2,
+     "end": 39.3
+    },
+    {
+     "word": "ter",
+     "start": 39.3,
+     "end": 39.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.4,
+   "end": 39.87,
+   "text": "vindo aqui, porque",
+   "words": [
+    {
+     "word": "vindo",
+     "start": 39.4,
+     "end": 39.56
+    },
+    {
+     "word": "aqui,",
+     "start": 39.56,
+     "end": 39.72
+    },
+    {
+     "word": "porque",
+     "start": 39.82,
+     "end": 39.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.9,
+   "end": 40.5,
+   "text": "a gente já tinha",
+   "words": [
+    {
+     "word": "a",
+     "start": 39.9,
+     "end": 40.18
+    },
+    {
+     "word": "gente",
+     "start": 40.18,
+     "end": 40.32
+    },
+    {
+     "word": "já",
+     "start": 40.32,
+     "end": 40.44
+    },
+    {
+     "word": "tinha",
+     "start": 40.44,
+     "end": 40.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.54,
+   "end": 41.32,
+   "text": "vindo o bagulho",
+   "words": [
+    {
+     "word": "vindo",
+     "start": 40.54,
+     "end": 40.78
+    },
+    {
+     "word": "o",
+     "start": 40.78,
+     "end": 41.12
+    },
+    {
+     "word": "bagulho",
+     "start": 41.12,
+     "end": 41.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.36,
+   "end": 41.89,
+   "text": "bonito",
+   "words": [
+    {
+     "word": "bonito",
+     "start": 41.36,
+     "end": 41.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.93,
+   "end": 43.13,
+   "text": "O Coringa não tinha",
+   "words": [
+    {
+     "word": "O",
+     "start": 41.93,
+     "end": 42.45
+    },
+    {
+     "word": "Coringa",
+     "start": 42.45,
+     "end": 42.81
+    },
+    {
+     "word": "não",
+     "start": 42.81,
+     "end": 42.93
+    },
+    {
+     "word": "tinha",
+     "start": 42.93,
+     "end": 43.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.17,
+   "end": 43.77,
+   "text": "né, mano?",
+   "words": [
+    {
+     "word": "né,",
+     "start": 43.17,
+     "end": 43.31
+    },
+    {
+     "word": "mano?",
+     "start": 43.37,
+     "end": 43.77
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

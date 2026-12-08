@@ -1,0 +1,816 @@
+{
+ "segments": [
+  {
+   "start": 0.75,
+   "end": 1.39,
+   "text": "consigo ler dois",
+   "words": [
+    {
+     "word": "consigo",
+     "start": 0.75,
+     "end": 1.07
+    },
+    {
+     "word": "ler",
+     "start": 1.07,
+     "end": 1.25
+    },
+    {
+     "word": "dois",
+     "start": 1.25,
+     "end": 1.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.43,
+   "end": 2.55,
+   "text": "chats ao mesmo tempo, hein?",
+   "words": [
+    {
+     "word": "chats",
+     "start": 1.43,
+     "end": 1.59
+    },
+    {
+     "word": "ao",
+     "start": 1.59,
+     "end": 1.75
+    },
+    {
+     "word": "mesmo",
+     "start": 1.75,
+     "end": 1.85
+    },
+    {
+     "word": "tempo,",
+     "start": 1.85,
+     "end": 2.15
+    },
+    {
+     "word": "hein?",
+     "start": 2.25,
+     "end": 2.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.5,
+   "end": 5.35,
+   "text": "Salve família",
+   "words": [
+    {
+     "word": "Salve",
+     "start": 4.5,
+     "end": 4.68
+    },
+    {
+     "word": "família",
+     "start": 4.68,
+     "end": 5.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.19,
+   "end": 6.91,
+   "text": "salve família",
+   "words": [
+    {
+     "word": "salve",
+     "start": 6.19,
+     "end": 6.65
+    },
+    {
+     "word": "família",
+     "start": 6.65,
+     "end": 6.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.95,
+   "end": 8.23,
+   "text": "do Brabox e salve",
+   "words": [
+    {
+     "word": "do",
+     "start": 6.95,
+     "end": 7.09
+    },
+    {
+     "word": "Brabox",
+     "start": 7.09,
+     "end": 7.67
+    },
+    {
+     "word": "e",
+     "start": 7.67,
+     "end": 8.03
+    },
+    {
+     "word": "salve",
+     "start": 8.03,
+     "end": 8.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.27,
+   "end": 9.38,
+   "text": "família do Gabi",
+   "words": [
+    {
+     "word": "família",
+     "start": 8.27,
+     "end": 8.55
+    },
+    {
+     "word": "do",
+     "start": 8.55,
+     "end": 8.67
+    },
+    {
+     "word": "Gabi",
+     "start": 8.67,
+     "end": 9.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.85,
+   "end": 10.78,
+   "text": "como é que vocês estão?",
+   "words": [
+    {
+     "word": "como",
+     "start": 9.85,
+     "end": 10.05
+    },
+    {
+     "word": "é",
+     "start": 10.05,
+     "end": 10.1
+    },
+    {
+     "word": "que",
+     "start": 10.1,
+     "end": 10.15
+    },
+    {
+     "word": "vocês",
+     "start": 10.15,
+     "end": 10.25
+    },
+    {
+     "word": "estão?",
+     "start": 10.25,
+     "end": 10.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.24,
+   "end": 11.8,
+   "text": "Vocês estão curtindo",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 11.24,
+     "end": 11.46
+    },
+    {
+     "word": "estão",
+     "start": 11.46,
+     "end": 11.56
+    },
+    {
+     "word": "curtindo",
+     "start": 11.56,
+     "end": 11.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.84,
+   "end": 12.44,
+   "text": "a live?",
+   "words": [
+    {
+     "word": "a",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "word": "live?",
+     "start": 11.92,
+     "end": 12.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.0,
+   "end": 13.76,
+   "text": "Gostaram do Monte",
+   "words": [
+    {
+     "word": "Gostaram",
+     "start": 13.0,
+     "end": 13.44
+    },
+    {
+     "word": "do",
+     "start": 13.44,
+     "end": 13.56
+    },
+    {
+     "word": "Monte",
+     "start": 13.56,
+     "end": 13.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.8,
+   "end": 15.39,
+   "text": "Fuji? Gostaram do parque?",
+   "words": [
+    {
+     "word": "Fuji?",
+     "start": 13.8,
+     "end": 14.06
+    },
+    {
+     "word": "Gostaram",
+     "start": 14.22,
+     "end": 14.58
+    },
+    {
+     "word": "do",
+     "start": 14.58,
+     "end": 14.74
+    },
+    {
+     "word": "parque?",
+     "start": 14.74,
+     "end": 15.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.91,
+   "end": 17.01,
+   "text": "Vocês iriam no parque?",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 15.91,
+     "end": 16.11
+    },
+    {
+     "word": "iriam",
+     "start": 16.11,
+     "end": 16.37
+    },
+    {
+     "word": "no",
+     "start": 16.37,
+     "end": 16.49
+    },
+    {
+     "word": "parque?",
+     "start": 16.49,
+     "end": 17.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.05,
+   "end": 17.88,
+   "text": "Fala comigo",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 17.05,
+     "end": 17.33
+    },
+    {
+     "word": "comigo",
+     "start": 17.33,
+     "end": 17.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.61,
+   "end": 21.78,
+   "text": "eu tô suando, tá?",
+   "words": [
+    {
+     "word": "eu",
+     "start": 20.61,
+     "end": 20.73
+    },
+    {
+     "word": "tô",
+     "start": 20.73,
+     "end": 20.83
+    },
+    {
+     "word": "suando,",
+     "start": 20.83,
+     "end": 21.35
+    },
+    {
+     "word": "tá?",
+     "start": 21.47,
+     "end": 21.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.99,
+   "end": 25.02,
+   "text": "Ô pessoal",
+   "words": [
+    {
+     "word": "Ô",
+     "start": 23.99,
+     "end": 24.11
+    },
+    {
+     "word": "pessoal",
+     "start": 24.11,
+     "end": 25.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.1,
+   "end": 26.86,
+   "text": "eles estão querendo",
+   "words": [
+    {
+     "word": "eles",
+     "start": 26.1,
+     "end": 26.42
+    },
+    {
+     "word": "estão",
+     "start": 26.42,
+     "end": 26.58
+    },
+    {
+     "word": "querendo",
+     "start": 26.58,
+     "end": 26.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.9,
+   "end": 27.68,
+   "text": "ir aí, ó",
+   "words": [
+    {
+     "word": "ir",
+     "start": 26.9,
+     "end": 27.06
+    },
+    {
+     "word": "aí,",
+     "start": 27.06,
+     "end": 27.26
+    },
+    {
+     "word": "ó",
+     "start": 27.38,
+     "end": 27.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.46,
+   "end": 29.34,
+   "text": "chama Impossible",
+   "words": [
+    {
+     "word": "chama",
+     "start": 28.46,
+     "end": 28.92
+    },
+    {
+     "word": "Impossible",
+     "start": 28.92,
+     "end": 29.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.38,
+   "end": 30.74,
+   "text": "Games, são games",
+   "words": [
+    {
+     "word": "Games,",
+     "start": 29.38,
+     "end": 29.88
+    },
+    {
+     "word": "são",
+     "start": 30.2,
+     "end": 30.54
+    },
+    {
+     "word": "games",
+     "start": 30.54,
+     "end": 30.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.78,
+   "end": 31.58,
+   "text": "que você vai, ah",
+   "words": [
+    {
+     "word": "que",
+     "start": 30.78,
+     "end": 30.92
+    },
+    {
+     "word": "você",
+     "start": 30.92,
+     "end": 31.0
+    },
+    {
+     "word": "vai,",
+     "start": 31.0,
+     "end": 31.2
+    },
+    {
+     "word": "ah",
+     "start": 31.34,
+     "end": 31.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.62,
+   "end": 32.52,
+   "text": "tem que passar pelas",
+   "words": [
+    {
+     "word": "tem",
+     "start": 31.62,
+     "end": 31.9
+    },
+    {
+     "word": "que",
+     "start": 31.9,
+     "end": 31.98
+    },
+    {
+     "word": "passar",
+     "start": 31.98,
+     "end": 32.22
+    },
+    {
+     "word": "pelas",
+     "start": 32.22,
+     "end": 32.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.56,
+   "end": 33.43,
+   "text": "salas, e eu",
+   "words": [
+    {
+     "word": "salas,",
+     "start": 32.56,
+     "end": 32.92
+    },
+    {
+     "word": "e",
+     "start": 33.3,
+     "end": 33.38
+    },
+    {
+     "word": "eu",
+     "start": 33.38,
+     "end": 33.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.46,
+   "end": 34.56,
+   "text": "conversei com a mulher já, ela",
+   "words": [
+    {
+     "word": "conversei",
+     "start": 33.46,
+     "end": 33.84
+    },
+    {
+     "word": "com",
+     "start": 33.84,
+     "end": 33.9
+    },
+    {
+     "word": "a",
+     "start": 33.9,
+     "end": 33.98
+    },
+    {
+     "word": "mulher",
+     "start": 33.98,
+     "end": 34.16
+    },
+    {
+     "word": "já,",
+     "start": 34.16,
+     "end": 34.38
+    },
+    {
+     "word": "ela",
+     "start": 34.5,
+     "end": 34.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.6,
+   "end": 35.22,
+   "text": "disse que pode",
+   "words": [
+    {
+     "word": "disse",
+     "start": 34.6,
+     "end": 34.82
+    },
+    {
+     "word": "que",
+     "start": 34.82,
+     "end": 34.98
+    },
+    {
+     "word": "pode",
+     "start": 34.98,
+     "end": 35.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.26,
+   "end": 36.12,
+   "text": "gravar sem",
+   "words": [
+    {
+     "word": "gravar",
+     "start": 35.26,
+     "end": 35.8
+    },
+    {
+     "word": "sem",
+     "start": 35.8,
+     "end": 36.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.16,
+   "end": 37.38,
+   "text": "interferir na vida",
+   "words": [
+    {
+     "word": "interferir",
+     "start": 36.16,
+     "end": 37.2
+    },
+    {
+     "word": "na",
+     "start": 37.2,
+     "end": 37.28
+    },
+    {
+     "word": "vida",
+     "start": 37.28,
+     "end": 37.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.42,
+   "end": 38.46,
+   "text": "das outras pessoas",
+   "words": [
+    {
+     "word": "das",
+     "start": 37.42,
+     "end": 37.62
+    },
+    {
+     "word": "outras",
+     "start": 37.62,
+     "end": 37.76
+    },
+    {
+     "word": "pessoas",
+     "start": 37.76,
+     "end": 38.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.5,
+   "end": 39.27,
+   "text": "resumindo",
+   "words": [
+    {
+     "word": "resumindo",
+     "start": 38.5,
+     "end": 39.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.26,
+   "end": 41.08,
+   "text": "Você não vai",
+   "words": [
+    {
+     "word": "Você",
+     "start": 40.26,
+     "end": 40.54
+    },
+    {
+     "word": "não",
+     "start": 40.88,
+     "end": 41.02
+    },
+    {
+     "word": "vai",
+     "start": 41.02,
+     "end": 41.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.12,
+   "end": 41.72,
+   "text": "interferir na vida",
+   "words": [
+    {
+     "word": "interferir",
+     "start": 41.12,
+     "end": 41.56
+    },
+    {
+     "word": "na",
+     "start": 41.56,
+     "end": 41.62
+    },
+    {
+     "word": "vida",
+     "start": 41.62,
+     "end": 41.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.76,
+   "end": 42.41,
+   "text": "das pessoas?",
+   "words": [
+    {
+     "word": "das",
+     "start": 41.76,
+     "end": 41.84
+    },
+    {
+     "word": "pessoas?",
+     "start": 41.84,
+     "end": 42.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.88,
+   "end": 45.14,
+   "text": "Mas ele quer, ele",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 43.88,
+     "end": 44.16
+    },
+    {
+     "word": "ele",
+     "start": 44.16,
+     "end": 44.44
+    },
+    {
+     "word": "quer,",
+     "start": 44.44,
+     "end": 44.76
+    },
+    {
+     "word": "ele",
+     "start": 44.86,
+     "end": 45.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.18,
+   "end": 46.08,
+   "text": "quer. O quer interagir com",
+   "words": [
+    {
+     "word": "quer.",
+     "start": 45.18,
+     "end": 45.4
+    },
+    {
+     "word": "O",
+     "start": 45.44,
+     "end": 45.49
+    },
+    {
+     "word": "quer",
+     "start": 45.49,
+     "end": 45.58
+    },
+    {
+     "word": "interagir",
+     "start": 45.58,
+     "end": 46.02
+    },
+    {
+     "word": "com",
+     "start": 46.02,
+     "end": 46.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.12,
+   "end": 47.09,
+   "text": "o NPC, pô",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.12,
+     "end": 46.2
+    },
+    {
+     "word": "NPC,",
+     "start": 46.2,
+     "end": 46.42
+    },
+    {
+     "word": "pô",
+     "start": 46.72,
+     "end": 47.09
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
