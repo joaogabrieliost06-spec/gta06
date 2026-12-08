@@ -1,0 +1,827 @@
+{
+ "segments": [
+  {
+   "start": 1.74,
+   "end": 2.48,
+   "text": "Fala pra nós então",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 1.74,
+     "end": 1.96
+    },
+    {
+     "word": "pra",
+     "start": 1.96,
+     "end": 2.1
+    },
+    {
+     "word": "nós",
+     "start": 2.1,
+     "end": 2.32
+    },
+    {
+     "word": "então",
+     "start": 2.32,
+     "end": 2.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.52,
+   "end": 3.69,
+   "text": "o último livro que você leu",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.52,
+     "end": 2.62
+    },
+    {
+     "word": "último",
+     "start": 2.62,
+     "end": 2.76
+    },
+    {
+     "word": "livro",
+     "start": 2.76,
+     "end": 2.96
+    },
+    {
+     "word": "que",
+     "start": 2.96,
+     "end": 3.1
+    },
+    {
+     "word": "você",
+     "start": 3.1,
+     "end": 3.2
+    },
+    {
+     "word": "leu",
+     "start": 3.2,
+     "end": 3.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.03,
+   "end": 8.16,
+   "text": "Último livro que você leu, não",
+   "words": [
+    {
+     "word": "Último",
+     "start": 7.03,
+     "end": 7.35
+    },
+    {
+     "word": "livro",
+     "start": 7.35,
+     "end": 7.49
+    },
+    {
+     "word": "que",
+     "start": 7.49,
+     "end": 7.63
+    },
+    {
+     "word": "você",
+     "start": 7.63,
+     "end": 7.79
+    },
+    {
+     "word": "leu,",
+     "start": 7.79,
+     "end": 8.05
+    },
+    {
+     "word": "não",
+     "start": 8.11,
+     "end": 8.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.19,
+   "end": 8.95,
+   "text": "vale Harry Potter",
+   "words": [
+    {
+     "word": "vale",
+     "start": 8.19,
+     "end": 8.41
+    },
+    {
+     "word": "Harry",
+     "start": 8.41,
+     "end": 8.59
+    },
+    {
+     "word": "Potter",
+     "start": 8.59,
+     "end": 8.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.99,
+   "end": 9.53,
+   "text": "O último livro",
+   "words": [
+    {
+     "word": "O",
+     "start": 8.99,
+     "end": 9.23
+    },
+    {
+     "word": "último",
+     "start": 9.23,
+     "end": 9.39
+    },
+    {
+     "word": "livro",
+     "start": 9.39,
+     "end": 9.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.57,
+   "end": 10.65,
+   "text": "que eu li foi algum conto",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.57,
+     "end": 9.67
+    },
+    {
+     "word": "eu",
+     "start": 9.67,
+     "end": 9.73
+    },
+    {
+     "word": "li",
+     "start": 9.73,
+     "end": 9.83
+    },
+    {
+     "word": "foi",
+     "start": 9.83,
+     "end": 10.03
+    },
+    {
+     "word": "algum",
+     "start": 10.03,
+     "end": 10.33
+    },
+    {
+     "word": "conto",
+     "start": 10.33,
+     "end": 10.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.69,
+   "end": 11.31,
+   "text": "das aventuras",
+   "words": [
+    {
+     "word": "das",
+     "start": 10.69,
+     "end": 10.85
+    },
+    {
+     "word": "aventuras",
+     "start": 10.85,
+     "end": 11.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.35,
+   "end": 12.03,
+   "text": "de Sherlock Holmes",
+   "words": [
+    {
+     "word": "de",
+     "start": 11.35,
+     "end": 11.45
+    },
+    {
+     "word": "Sherlock",
+     "start": 11.45,
+     "end": 11.65
+    },
+    {
+     "word": "Holmes",
+     "start": 11.65,
+     "end": 12.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.07,
+   "end": 13.39,
+   "text": "mano Harry Potter",
+   "words": [
+    {
+     "word": "mano",
+     "start": 12.07,
+     "end": 12.33
+    },
+    {
+     "word": "Harry",
+     "start": 12.33,
+     "end": 12.77
+    },
+    {
+     "word": "Potter",
+     "start": 12.95,
+     "end": 13.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.43,
+   "end": 13.89,
+   "text": "pô, faz mal tempo",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 13.43,
+     "end": 13.49
+    },
+    {
+     "word": "faz",
+     "start": 13.51,
+     "end": 13.61
+    },
+    {
+     "word": "mal",
+     "start": 13.61,
+     "end": 13.73
+    },
+    {
+     "word": "tempo",
+     "start": 13.73,
+     "end": 13.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.93,
+   "end": 15.56,
+   "text": "que eu não leio Harry Potter Eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 13.93,
+     "end": 14.05
+    },
+    {
+     "word": "eu",
+     "start": 14.05,
+     "end": 14.1
+    },
+    {
+     "word": "não",
+     "start": 14.1,
+     "end": 14.15
+    },
+    {
+     "word": "leio",
+     "start": 14.15,
+     "end": 14.25
+    },
+    {
+     "word": "Harry",
+     "start": 14.25,
+     "end": 14.39
+    },
+    {
+     "word": "Potter",
+     "start": 14.39,
+     "end": 14.75
+    },
+    {
+     "word": "Eu",
+     "start": 14.75,
+     "end": 15.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.79,
+   "end": 18.75,
+   "text": "não lembro exatamente o nome",
+   "words": [
+    {
+     "word": "não",
+     "start": 17.79,
+     "end": 17.89
+    },
+    {
+     "word": "lembro",
+     "start": 17.89,
+     "end": 18.15
+    },
+    {
+     "word": "exatamente",
+     "start": 18.15,
+     "end": 18.43
+    },
+    {
+     "word": "o",
+     "start": 18.43,
+     "end": 18.69
+    },
+    {
+     "word": "nome",
+     "start": 18.69,
+     "end": 18.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.79,
+   "end": 19.61,
+   "text": "do conto, mas foi",
+   "words": [
+    {
+     "word": "do",
+     "start": 18.79,
+     "end": 18.95
+    },
+    {
+     "word": "conto,",
+     "start": 18.95,
+     "end": 19.31
+    },
+    {
+     "word": "mas",
+     "start": 19.35,
+     "end": 19.45
+    },
+    {
+     "word": "foi",
+     "start": 19.45,
+     "end": 19.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.65,
+   "end": 20.15,
+   "text": "um conto",
+   "words": [
+    {
+     "word": "um",
+     "start": 19.65,
+     "end": 19.77
+    },
+    {
+     "word": "conto",
+     "start": 19.77,
+     "end": 20.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.19,
+   "end": 20.95,
+   "text": "das aventuras",
+   "words": [
+    {
+     "word": "das",
+     "start": 20.19,
+     "end": 20.57
+    },
+    {
+     "word": "aventuras",
+     "start": 20.57,
+     "end": 20.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.99,
+   "end": 21.9,
+   "text": "de Sherlock Holmes",
+   "words": [
+    {
+     "word": "de",
+     "start": 20.99,
+     "end": 21.07
+    },
+    {
+     "word": "Sherlock",
+     "start": 21.07,
+     "end": 21.27
+    },
+    {
+     "word": "Holmes",
+     "start": 21.27,
+     "end": 21.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.4,
+   "end": 22.94,
+   "text": "Inclusive eu tava",
+   "words": [
+    {
+     "word": "Inclusive",
+     "start": 22.4,
+     "end": 22.72
+    },
+    {
+     "word": "eu",
+     "start": 22.72,
+     "end": 22.86
+    },
+    {
+     "word": "tava",
+     "start": 22.86,
+     "end": 22.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.98,
+   "end": 23.86,
+   "text": "fazendo minha maratona",
+   "words": [
+    {
+     "word": "fazendo",
+     "start": 22.98,
+     "end": 23.24
+    },
+    {
+     "word": "minha",
+     "start": 23.24,
+     "end": 23.36
+    },
+    {
+     "word": "maratona",
+     "start": 23.36,
+     "end": 23.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.9,
+   "end": 24.42,
+   "text": "lendo todos",
+   "words": [
+    {
+     "word": "lendo",
+     "start": 23.9,
+     "end": 24.16
+    },
+    {
+     "word": "todos",
+     "start": 24.16,
+     "end": 24.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.46,
+   "end": 25.4,
+   "text": "os livros de Sherlock Holmes",
+   "words": [
+    {
+     "word": "os",
+     "start": 24.46,
+     "end": 24.66
+    },
+    {
+     "word": "livros",
+     "start": 24.66,
+     "end": 24.86
+    },
+    {
+     "word": "de",
+     "start": 24.86,
+     "end": 24.94
+    },
+    {
+     "word": "Sherlock",
+     "start": 24.94,
+     "end": 25.12
+    },
+    {
+     "word": "Holmes",
+     "start": 25.12,
+     "end": 25.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.44,
+   "end": 26.08,
+   "text": "Eu parei no meio",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 25.44,
+     "end": 25.56
+    },
+    {
+     "word": "parei",
+     "start": 25.56,
+     "end": 25.82
+    },
+    {
+     "word": "no",
+     "start": 25.82,
+     "end": 25.88
+    },
+    {
+     "word": "meio",
+     "start": 25.88,
+     "end": 26.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.12,
+   "end": 26.91,
+   "text": "preciso voltar",
+   "words": [
+    {
+     "word": "preciso",
+     "start": 26.12,
+     "end": 26.28
+    },
+    {
+     "word": "voltar",
+     "start": 26.28,
+     "end": 26.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.05,
+   "end": 30.4,
+   "text": "Parei no meio, pô",
+   "words": [
+    {
+     "word": "Parei",
+     "start": 29.05,
+     "end": 29.37
+    },
+    {
+     "word": "no",
+     "start": 29.37,
+     "end": 29.45
+    },
+    {
+     "word": "meio,",
+     "start": 29.45,
+     "end": 29.73
+    },
+    {
+     "word": "pô",
+     "start": 29.77,
+     "end": 30.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.94,
+   "end": 31.86,
+   "text": "Não parei porque",
+   "words": [
+    {
+     "word": "Não",
+     "start": 30.94,
+     "end": 31.38
+    },
+    {
+     "word": "parei",
+     "start": 31.38,
+     "end": 31.8
+    },
+    {
+     "word": "porque",
+     "start": 31.8,
+     "end": 31.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.9,
+   "end": 32.54,
+   "text": "é ruim não, parei",
+   "words": [
+    {
+     "word": "é",
+     "start": 31.9,
+     "end": 32.0
+    },
+    {
+     "word": "ruim",
+     "start": 32.0,
+     "end": 32.14
+    },
+    {
+     "word": "não,",
+     "start": 32.14,
+     "end": 32.28
+    },
+    {
+     "word": "parei",
+     "start": 32.34,
+     "end": 32.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.58,
+   "end": 33.22,
+   "text": "porque eu sou um viciado",
+   "words": [
+    {
+     "word": "porque",
+     "start": 32.58,
+     "end": 32.64
+    },
+    {
+     "word": "eu",
+     "start": 32.64,
+     "end": 32.72
+    },
+    {
+     "word": "sou",
+     "start": 32.72,
+     "end": 32.8
+    },
+    {
+     "word": "um",
+     "start": 32.8,
+     "end": 32.88
+    },
+    {
+     "word": "viciado",
+     "start": 32.88,
+     "end": 33.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.26,
+   "end": 33.78,
+   "text": "desgraçado",
+   "words": [
+    {
+     "word": "desgraçado",
+     "start": 33.26,
+     "end": 33.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.82,
+   "end": 34.9,
+   "text": "em videogame E não consigo parar",
+   "words": [
+    {
+     "word": "em",
+     "start": 33.82,
+     "end": 33.92
+    },
+    {
+     "word": "videogame",
+     "start": 33.92,
+     "end": 34.34
+    },
+    {
+     "word": "E",
+     "start": 34.34,
+     "end": 34.42
+    },
+    {
+     "word": "não",
+     "start": 34.42,
+     "end": 34.5
+    },
+    {
+     "word": "consigo",
+     "start": 34.5,
+     "end": 34.76
+    },
+    {
+     "word": "parar",
+     "start": 34.76,
+     "end": 34.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.94,
+   "end": 35.46,
+   "text": "de jogar videogame",
+   "words": [
+    {
+     "word": "de",
+     "start": 34.94,
+     "end": 35.02
+    },
+    {
+     "word": "jogar",
+     "start": 35.02,
+     "end": 35.14
+    },
+    {
+     "word": "videogame",
+     "start": 35.14,
+     "end": 35.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.5,
+   "end": 36.07,
+   "text": "pra ler, é isso",
+   "words": [
+    {
+     "word": "pra",
+     "start": 35.5,
+     "end": 35.64
+    },
+    {
+     "word": "ler,",
+     "start": 35.64,
+     "end": 35.84
+    },
+    {
+     "word": "é",
+     "start": 35.94,
+     "end": 36.02
+    },
+    {
+     "word": "isso",
+     "start": 36.02,
+     "end": 36.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.1,
+   "end": 36.75,
+   "text": "que é foda",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.1,
+     "end": 36.18
+    },
+    {
+     "word": "é",
+     "start": 36.18,
+     "end": 36.26
+    },
+    {
+     "word": "foda",
+     "start": 36.26,
+     "end": 36.75
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

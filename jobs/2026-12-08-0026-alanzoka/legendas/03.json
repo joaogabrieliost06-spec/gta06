@@ -1,0 +1,434 @@
+{
+ "segments": [
+  {
+   "start": 5.97,
+   "end": 6.65,
+   "text": "Caralho, mano, usar",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 5.97,
+     "end": 6.29
+    },
+    {
+     "word": "mano,",
+     "start": 6.33,
+     "end": 6.43
+    },
+    {
+     "word": "usar",
+     "start": 6.49,
+     "end": 6.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.69,
+   "end": 8.09,
+   "text": "a espada pra quê? Se eu só saio",
+   "words": [
+    {
+     "word": "a",
+     "start": 6.69,
+     "end": 6.85
+    },
+    {
+     "word": "espada",
+     "start": 6.85,
+     "end": 7.15
+    },
+    {
+     "word": "pra",
+     "start": 7.15,
+     "end": 7.33
+    },
+    {
+     "word": "quê?",
+     "start": 7.33,
+     "end": 7.57
+    },
+    {
+     "word": "Se",
+     "start": 7.69,
+     "end": 7.74
+    },
+    {
+     "word": "eu",
+     "start": 7.74,
+     "end": 7.79
+    },
+    {
+     "word": "só",
+     "start": 7.79,
+     "end": 7.91
+    },
+    {
+     "word": "saio",
+     "start": 7.91,
+     "end": 8.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.13,
+   "end": 9.09,
+   "text": "boncando os caras",
+   "words": [
+    {
+     "word": "boncando",
+     "start": 8.13,
+     "end": 8.67
+    },
+    {
+     "word": "os",
+     "start": 8.67,
+     "end": 8.85
+    },
+    {
+     "word": "caras",
+     "start": 8.85,
+     "end": 9.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.13,
+   "end": 10.68,
+   "text": "com o meu cacetete",
+   "words": [
+    {
+     "word": "com",
+     "start": 9.13,
+     "end": 9.25
+    },
+    {
+     "word": "o",
+     "start": 9.25,
+     "end": 9.43
+    },
+    {
+     "word": "meu",
+     "start": 9.43,
+     "end": 9.49
+    },
+    {
+     "word": "cacetete",
+     "start": 9.49,
+     "end": 10.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.01,
+   "end": 15.06,
+   "text": "é louco, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.01,
+     "end": 14.11
+    },
+    {
+     "word": "louco,",
+     "start": 14.11,
+     "end": 14.59
+    },
+    {
+     "word": "mano",
+     "start": 14.67,
+     "end": 15.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.01,
+   "end": 19.61,
+   "text": "Foi",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 19.01,
+     "end": 19.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.28,
+   "end": 28.82,
+   "text": "daqui que eu vim",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 28.28,
+     "end": 28.38
+    },
+    {
+     "word": "que",
+     "start": 28.38,
+     "end": 28.54
+    },
+    {
+     "word": "eu",
+     "start": 28.54,
+     "end": 28.7
+    },
+    {
+     "word": "vim",
+     "start": 28.7,
+     "end": 28.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.86,
+   "end": 29.46,
+   "text": "foi daqui que eu",
+   "words": [
+    {
+     "word": "foi",
+     "start": 28.86,
+     "end": 29.06
+    },
+    {
+     "word": "daqui",
+     "start": 29.06,
+     "end": 29.2
+    },
+    {
+     "word": "que",
+     "start": 29.2,
+     "end": 29.36
+    },
+    {
+     "word": "eu",
+     "start": 29.36,
+     "end": 29.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.5,
+   "end": 30.49,
+   "text": "vim, né Bom",
+   "words": [
+    {
+     "word": "vim,",
+     "start": 29.5,
+     "end": 29.78
+    },
+    {
+     "word": "né",
+     "start": 29.78,
+     "end": 29.88
+    },
+    {
+     "word": "Bom",
+     "start": 29.88,
+     "end": 30.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.71,
+   "end": 32.59,
+   "text": "agora nós temos que voltar e pegar",
+   "words": [
+    {
+     "word": "agora",
+     "start": 31.71,
+     "end": 31.73
+    },
+    {
+     "word": "nós",
+     "start": 31.73,
+     "end": 31.87
+    },
+    {
+     "word": "temos",
+     "start": 31.87,
+     "end": 31.95
+    },
+    {
+     "word": "que",
+     "start": 31.95,
+     "end": 32.05
+    },
+    {
+     "word": "voltar",
+     "start": 32.05,
+     "end": 32.33
+    },
+    {
+     "word": "e",
+     "start": 32.33,
+     "end": 32.45
+    },
+    {
+     "word": "pegar",
+     "start": 32.45,
+     "end": 32.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.63,
+   "end": 33.09,
+   "text": "a flauta e fazer",
+   "words": [
+    {
+     "word": "a",
+     "start": 32.63,
+     "end": 32.81
+    },
+    {
+     "word": "flauta",
+     "start": 32.81,
+     "end": 32.93
+    },
+    {
+     "word": "e",
+     "start": 32.93,
+     "end": 33.01
+    },
+    {
+     "word": "fazer",
+     "start": 33.01,
+     "end": 33.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.13,
+   "end": 34.49,
+   "text": "o que com a porra da flauta",
+   "words": [
+    {
+     "word": "o",
+     "start": 33.13,
+     "end": 33.29
+    },
+    {
+     "word": "que",
+     "start": 33.29,
+     "end": 33.43
+    },
+    {
+     "word": "com",
+     "start": 33.43,
+     "end": 33.55
+    },
+    {
+     "word": "a",
+     "start": 33.55,
+     "end": 33.65
+    },
+    {
+     "word": "porra",
+     "start": 33.65,
+     "end": 33.83
+    },
+    {
+     "word": "da",
+     "start": 33.83,
+     "end": 33.91
+    },
+    {
+     "word": "flauta",
+     "start": 33.91,
+     "end": 34.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.53,
+   "end": 35.13,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 34.53,
+     "end": 35.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.09,
+   "end": 36.61,
+   "text": "Será que a flauta",
+   "words": [
+    {
+     "word": "Será",
+     "start": 36.09,
+     "end": 36.25
+    },
+    {
+     "word": "que",
+     "start": 36.25,
+     "end": 36.33
+    },
+    {
+     "word": "a",
+     "start": 36.33,
+     "end": 36.45
+    },
+    {
+     "word": "flauta",
+     "start": 36.45,
+     "end": 36.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.65,
+   "end": 38.08,
+   "text": "é só pra ganhar dinheiro, mano?",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.65,
+     "end": 36.75
+    },
+    {
+     "word": "só",
+     "start": 36.75,
+     "end": 36.83
+    },
+    {
+     "word": "pra",
+     "start": 36.83,
+     "end": 36.95
+    },
+    {
+     "word": "ganhar",
+     "start": 36.95,
+     "end": 37.11
+    },
+    {
+     "word": "dinheiro,",
+     "start": 37.11,
+     "end": 37.55
+    },
+    {
+     "word": "mano?",
+     "start": 37.67,
+     "end": 38.08
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

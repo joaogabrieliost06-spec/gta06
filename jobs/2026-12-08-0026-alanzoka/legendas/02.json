@@ -1,0 +1,643 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.27,
+   "text": "livros, mano, me",
+   "words": [
+    {
+     "word": "livros,",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": "mano,",
+     "start": 0.34,
+     "end": 0.54
+    },
+    {
+     "word": "me",
+     "start": 0.56,
+     "end": 2.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.66,
+   "end": 4.66,
+   "text": "viram, toma",
+   "words": [
+    {
+     "word": "viram,",
+     "start": 3.66,
+     "end": 3.92
+    },
+    {
+     "word": "toma",
+     "start": 4.34,
+     "end": 4.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.7,
+   "end": 5.3,
+   "text": "a primeira",
+   "words": [
+    {
+     "word": "a",
+     "start": 4.7,
+     "end": 4.86
+    },
+    {
+     "word": "primeira",
+     "start": 4.86,
+     "end": 5.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.15,
+   "end": 7.08,
+   "text": "toma a segunda",
+   "words": [
+    {
+     "word": "toma",
+     "start": 6.15,
+     "end": 6.45
+    },
+    {
+     "word": "a",
+     "start": 6.45,
+     "end": 6.61
+    },
+    {
+     "word": "segunda",
+     "start": 6.61,
+     "end": 7.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.71,
+   "end": 9.16,
+   "text": "amei, amei",
+   "words": [
+    {
+     "word": "amei,",
+     "start": 7.71,
+     "end": 8.05
+    },
+    {
+     "word": "amei",
+     "start": 8.49,
+     "end": 9.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.31,
+   "end": 12.54,
+   "text": "impossível",
+   "words": [
+    {
+     "word": "impossível",
+     "start": 11.31,
+     "end": 12.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.58,
+   "end": 13.74,
+   "text": "impossível sair vivo",
+   "words": [
+    {
+     "word": "impossível",
+     "start": 12.58,
+     "end": 13.4
+    },
+    {
+     "word": "sair",
+     "start": 13.4,
+     "end": 13.6
+    },
+    {
+     "word": "vivo",
+     "start": 13.6,
+     "end": 13.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.78,
+   "end": 14.38,
+   "text": "disso",
+   "words": [
+    {
+     "word": "disso",
+     "start": 13.78,
+     "end": 14.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.02,
+   "end": 15.84,
+   "text": "impossível sair vivo",
+   "words": [
+    {
+     "word": "impossível",
+     "start": 15.02,
+     "end": 15.52
+    },
+    {
+     "word": "sair",
+     "start": 15.52,
+     "end": 15.68
+    },
+    {
+     "word": "vivo",
+     "start": 15.68,
+     "end": 15.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.88,
+   "end": 16.48,
+   "text": "disso",
+   "words": [
+    {
+     "word": "disso",
+     "start": 15.88,
+     "end": 16.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.72,
+   "end": 17.52,
+   "text": "impossível sair vivo",
+   "words": [
+    {
+     "word": "impossível",
+     "start": 16.72,
+     "end": 17.16
+    },
+    {
+     "word": "sair",
+     "start": 17.16,
+     "end": 17.34
+    },
+    {
+     "word": "vivo",
+     "start": 17.34,
+     "end": 17.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.56,
+   "end": 18.16,
+   "text": "disso",
+   "words": [
+    {
+     "word": "disso",
+     "start": 17.56,
+     "end": 18.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.32,
+   "end": 19.07,
+   "text": "um já foi",
+   "words": [
+    {
+     "word": "um",
+     "start": 18.32,
+     "end": 18.48
+    },
+    {
+     "word": "já",
+     "start": 18.48,
+     "end": 18.58
+    },
+    {
+     "word": "foi",
+     "start": 18.58,
+     "end": 19.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.24,
+   "end": 20.75,
+   "text": "um mamou, um mamou",
+   "words": [
+    {
+     "word": "um",
+     "start": 19.24,
+     "end": 19.38
+    },
+    {
+     "word": "mamou,",
+     "start": 19.38,
+     "end": 19.66
+    },
+    {
+     "word": "um",
+     "start": 19.98,
+     "end": 20.18
+    },
+    {
+     "word": "mamou",
+     "start": 20.18,
+     "end": 20.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.82,
+   "end": 21.72,
+   "text": "um mamou, meu move é muito",
+   "words": [
+    {
+     "word": "um",
+     "start": 20.82,
+     "end": 20.98
+    },
+    {
+     "word": "mamou,",
+     "start": 20.98,
+     "end": 21.16
+    },
+    {
+     "word": "meu",
+     "start": 21.18,
+     "end": 21.313
+    },
+    {
+     "word": "move",
+     "start": 21.313,
+     "end": 21.48
+    },
+    {
+     "word": "é",
+     "start": 21.48,
+     "end": 21.62
+    },
+    {
+     "word": "muito",
+     "start": 21.62,
+     "end": 21.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.76,
+   "end": 22.46,
+   "text": "insana, irmão, vocês",
+   "words": [
+    {
+     "word": "insana,",
+     "start": 21.76,
+     "end": 22.06
+    },
+    {
+     "word": "irmão,",
+     "start": 22.18,
+     "end": 22.3
+    },
+    {
+     "word": "vocês",
+     "start": 22.38,
+     "end": 22.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.5,
+   "end": 23.25,
+   "text": "não tanca",
+   "words": [
+    {
+     "word": "não",
+     "start": 22.5,
+     "end": 22.66
+    },
+    {
+     "word": "tanca",
+     "start": 22.66,
+     "end": 23.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.33,
+   "end": 24.62,
+   "text": "meu move é diferente",
+   "words": [
+    {
+     "word": "meu",
+     "start": 23.33,
+     "end": 23.517
+    },
+    {
+     "word": "move",
+     "start": 23.517,
+     "end": 23.75
+    },
+    {
+     "word": "é",
+     "start": 23.75,
+     "end": 23.99
+    },
+    {
+     "word": "diferente",
+     "start": 23.99,
+     "end": 24.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.36,
+   "end": 26.48,
+   "text": "toma, toma, dois já",
+   "words": [
+    {
+     "word": "toma,",
+     "start": 25.36,
+     "end": 25.56
+    },
+    {
+     "word": "toma,",
+     "start": 25.98,
+     "end": 26.16
+    },
+    {
+     "word": "dois",
+     "start": 26.32,
+     "end": 26.37
+    },
+    {
+     "word": "já",
+     "start": 26.37,
+     "end": 26.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.52,
+   "end": 27.12,
+   "text": "foram",
+   "words": [
+    {
+     "word": "foram",
+     "start": 26.52,
+     "end": 27.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.34,
+   "end": 30.24,
+   "text": "toma, toma, toma",
+   "words": [
+    {
+     "word": "toma,",
+     "start": 28.34,
+     "end": 28.56
+    },
+    {
+     "word": "toma,",
+     "start": 28.94,
+     "end": 29.22
+    },
+    {
+     "word": "toma",
+     "start": 29.51,
+     "end": 30.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.36,
+   "end": 40.68,
+   "text": "cara, que movimentação",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 39.36,
+     "end": 39.48
+    },
+    {
+     "word": "que",
+     "start": 39.68,
+     "end": 39.8
+    },
+    {
+     "word": "movimentação",
+     "start": 39.8,
+     "end": 40.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.72,
+   "end": 41.72,
+   "text": "mano, que movimentação",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 40.72,
+     "end": 40.74
+    },
+    {
+     "word": "que",
+     "start": 40.86,
+     "end": 41.02
+    },
+    {
+     "word": "movimentação",
+     "start": 41.02,
+     "end": 41.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.76,
+   "end": 42.48,
+   "text": "não é qualquer um que tem essa",
+   "words": [
+    {
+     "word": "não",
+     "start": 41.76,
+     "end": 41.82
+    },
+    {
+     "word": "é",
+     "start": 41.82,
+     "end": 41.88
+    },
+    {
+     "word": "qualquer",
+     "start": 41.88,
+     "end": 42.14
+    },
+    {
+     "word": "um",
+     "start": 42.14,
+     "end": 42.24
+    },
+    {
+     "word": "que",
+     "start": 42.24,
+     "end": 42.32
+    },
+    {
+     "word": "tem",
+     "start": 42.32,
+     "end": 42.4
+    },
+    {
+     "word": "essa",
+     "start": 42.4,
+     "end": 42.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.52,
+   "end": 43.56,
+   "text": "movimentação, não",
+   "words": [
+    {
+     "word": "movimentação,",
+     "start": 42.52,
+     "end": 43.12
+    },
+    {
+     "word": "não",
+     "start": 43.26,
+     "end": 43.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.6,
+   "end": 44.54,
+   "text": "não tinha um cara com uma chave",
+   "words": [
+    {
+     "word": "não",
+     "start": 43.6,
+     "end": 43.76
+    },
+    {
+     "word": "tinha",
+     "start": 43.76,
+     "end": 43.82
+    },
+    {
+     "word": "um",
+     "start": 43.82,
+     "end": 43.9
+    },
+    {
+     "word": "cara",
+     "start": 43.9,
+     "end": 44.04
+    },
+    {
+     "word": "com",
+     "start": 44.04,
+     "end": 44.16
+    },
+    {
+     "word": "uma",
+     "start": 44.16,
+     "end": 44.3
+    },
+    {
+     "word": "chave",
+     "start": 44.3,
+     "end": 44.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.58,
+   "end": 45.59,
+   "text": "ou tô maluco, mano?",
+   "words": [
+    {
+     "word": "ou",
+     "start": 44.58,
+     "end": 44.68
+    },
+    {
+     "word": "tô",
+     "start": 44.68,
+     "end": 44.74
+    },
+    {
+     "word": "maluco,",
+     "start": 44.74,
+     "end": 45.12
+    },
+    {
+     "word": "mano?",
+     "start": 45.22,
+     "end": 45.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.11,
+   "end": 46.71,
+   "text": "Tchau, tchau",
+   "words": [
+    {
+     "word": "Tchau,",
+     "start": 46.11,
+     "end": 46.25
+    },
+    {
+     "word": "tchau",
+     "start": 46.25,
+     "end": 46.71
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
