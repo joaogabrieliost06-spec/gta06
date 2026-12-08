@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Gabepeixe, Brabox, Coringa, Stag, Yuri, Giovanni, Davi, Refém, drift, touge, power bank",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:01:06",
+   "fim": "0:02:22",
+   "titulo": "EU TÔ DERRETIDO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:02:25",
+   "fim": "0:03:26",
+   "titulo": "DRIFT NA MONTANHA"
+  },
+  {
+   "id": "03",
+   "inicio": "0:06:44",
+   "fim": "0:07:47",
+   "titulo": "TEM QUE SER BEM TERROR"
+  },
+  {
+   "id": "04",
+   "inicio": "0:08:21",
+   "fim": "0:09:06",
+   "titulo": "O COFRE QUE NUNCA ABRE"
+  }
+ ]
+}
