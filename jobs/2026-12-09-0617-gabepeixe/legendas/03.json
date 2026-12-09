@@ -1,0 +1,927 @@
+{
+ "segments": [
+  {
+   "start": 4.17,
+   "end": 4.67,
+   "text": "o que eu faço",
+   "words": [
+    {
+     "word": "o",
+     "start": 4.17,
+     "end": 4.21
+    },
+    {
+     "word": "que",
+     "start": 4.21,
+     "end": 4.35
+    },
+    {
+     "word": "eu",
+     "start": 4.35,
+     "end": 4.41
+    },
+    {
+     "word": "faço",
+     "start": 4.41,
+     "end": 4.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.71,
+   "end": 5.49,
+   "text": "na minha vida?",
+   "words": [
+    {
+     "word": "na",
+     "start": 4.71,
+     "end": 4.85
+    },
+    {
+     "word": "minha",
+     "start": 4.85,
+     "end": 5.01
+    },
+    {
+     "word": "vida?",
+     "start": 5.01,
+     "end": 5.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.53,
+   "end": 6.17,
+   "text": "A gente tá tendo",
+   "words": [
+    {
+     "word": "A",
+     "start": 5.53,
+     "end": 5.83
+    },
+    {
+     "word": "gente",
+     "start": 5.83,
+     "end": 5.93
+    },
+    {
+     "word": "tá",
+     "start": 5.93,
+     "end": 6.05
+    },
+    {
+     "word": "tendo",
+     "start": 6.05,
+     "end": 6.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.21,
+   "end": 6.73,
+   "text": "essa reunião aqui",
+   "words": [
+    {
+     "word": "essa",
+     "start": 6.21,
+     "end": 6.35
+    },
+    {
+     "word": "reunião",
+     "start": 6.35,
+     "end": 6.67
+    },
+    {
+     "word": "aqui",
+     "start": 6.67,
+     "end": 6.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.77,
+   "end": 7.54,
+   "text": "agora, isso?",
+   "words": [
+    {
+     "word": "agora,",
+     "start": 6.77,
+     "end": 7.01
+    },
+    {
+     "word": "isso?",
+     "start": 7.15,
+     "end": 7.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.67,
+   "end": 9.27,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 8.67,
+     "end": 9.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.31,
+   "end": 11.25,
+   "text": "Eu quero comprar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 10.31,
+     "end": 10.55
+    },
+    {
+     "word": "quero",
+     "start": 10.55,
+     "end": 10.83
+    },
+    {
+     "word": "comprar",
+     "start": 10.83,
+     "end": 11.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.29,
+   "end": 12.1,
+   "text": "um carro, né?",
+   "words": [
+    {
+     "word": "um",
+     "start": 11.29,
+     "end": 11.43
+    },
+    {
+     "word": "carro,",
+     "start": 11.43,
+     "end": 11.69
+    },
+    {
+     "word": "né?",
+     "start": 11.77,
+     "end": 12.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.57,
+   "end": 13.17,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 12.57,
+     "end": 13.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.88,
+   "end": 14.62,
+   "text": "O que eu vou fazer",
+   "words": [
+    {
+     "word": "O",
+     "start": 13.88,
+     "end": 14.0
+    },
+    {
+     "word": "que",
+     "start": 14.0,
+     "end": 14.12
+    },
+    {
+     "word": "eu",
+     "start": 14.12,
+     "end": 14.26
+    },
+    {
+     "word": "vou",
+     "start": 14.26,
+     "end": 14.38
+    },
+    {
+     "word": "fazer",
+     "start": 14.38,
+     "end": 14.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.66,
+   "end": 15.24,
+   "text": "da minha vida",
+   "words": [
+    {
+     "word": "da",
+     "start": 14.66,
+     "end": 14.8
+    },
+    {
+     "word": "minha",
+     "start": 14.8,
+     "end": 14.94
+    },
+    {
+     "word": "vida",
+     "start": 14.94,
+     "end": 15.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.28,
+   "end": 15.92,
+   "text": "rapaziada?",
+   "words": [
+    {
+     "word": "rapaziada?",
+     "start": 15.28,
+     "end": 15.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.96,
+   "end": 16.56,
+   "text": "Diz aí",
+   "words": [
+    {
+     "word": "Diz",
+     "start": 15.96,
+     "end": 16.12
+    },
+    {
+     "word": "aí",
+     "start": 16.12,
+     "end": 16.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.18,
+   "end": 18.25,
+   "text": "Diz aí",
+   "words": [
+    {
+     "word": "Diz",
+     "start": 17.18,
+     "end": 17.62
+    },
+    {
+     "word": "aí",
+     "start": 17.62,
+     "end": 18.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.91,
+   "end": 20.3,
+   "text": "O que que",
+   "words": [
+    {
+     "word": "O",
+     "start": 18.91,
+     "end": 19.05
+    },
+    {
+     "word": "que",
+     "start": 19.05,
+     "end": 19.19
+    },
+    {
+     "word": "que",
+     "start": 19.19,
+     "end": 20.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.93,
+   "end": 21.65,
+   "text": "eu faço da",
+   "words": [
+    {
+     "word": "eu",
+     "start": 20.93,
+     "end": 21.07
+    },
+    {
+     "word": "faço",
+     "start": 21.07,
+     "end": 21.51
+    },
+    {
+     "word": "da",
+     "start": 21.51,
+     "end": 21.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.69,
+   "end": 22.7,
+   "text": "minha vida?",
+   "words": [
+    {
+     "word": "minha",
+     "start": 21.69,
+     "end": 21.91
+    },
+    {
+     "word": "vida?",
+     "start": 21.91,
+     "end": 22.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.74,
+   "end": 29.43,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 28.74,
+     "end": 29.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.64,
+   "end": 30.65,
+   "text": "qual o plano agora?",
+   "words": [
+    {
+     "word": "qual",
+     "start": 29.64,
+     "end": 29.92
+    },
+    {
+     "word": "o",
+     "start": 29.92,
+     "end": 29.98
+    },
+    {
+     "word": "plano",
+     "start": 29.98,
+     "end": 30.12
+    },
+    {
+     "word": "agora?",
+     "start": 30.12,
+     "end": 30.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.77,
+   "end": 33.83,
+   "text": "Então, amanhã a gente consegue",
+   "words": [
+    {
+     "word": "Então,",
+     "start": 32.77,
+     "end": 32.83
+    },
+    {
+     "word": "amanhã",
+     "start": 32.97,
+     "end": 33.25
+    },
+    {
+     "word": "a",
+     "start": 33.25,
+     "end": 33.41
+    },
+    {
+     "word": "gente",
+     "start": 33.41,
+     "end": 33.47
+    },
+    {
+     "word": "consegue",
+     "start": 33.47,
+     "end": 33.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.87,
+   "end": 34.77,
+   "text": "tudo com o nome",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 33.87,
+     "end": 34.15
+    },
+    {
+     "word": "com",
+     "start": 34.15,
+     "end": 34.43
+    },
+    {
+     "word": "o",
+     "start": 34.43,
+     "end": 34.59
+    },
+    {
+     "word": "nome",
+     "start": 34.59,
+     "end": 34.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.81,
+   "end": 35.5,
+   "text": "dele, então?",
+   "words": [
+    {
+     "word": "dele,",
+     "start": 34.81,
+     "end": 34.99
+    },
+    {
+     "word": "então?",
+     "start": 35.03,
+     "end": 35.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.59,
+   "end": 36.54,
+   "text": "Vamos dar um jeito",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 35.59,
+     "end": 35.83
+    },
+    {
+     "word": "dar",
+     "start": 35.83,
+     "end": 36.01
+    },
+    {
+     "word": "um",
+     "start": 36.01,
+     "end": 36.11
+    },
+    {
+     "word": "jeito",
+     "start": 36.11,
+     "end": 36.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.83,
+   "end": 37.73,
+   "text": "Eu vou usar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 36.83,
+     "end": 37.31
+    },
+    {
+     "word": "vou",
+     "start": 37.31,
+     "end": 37.57
+    },
+    {
+     "word": "usar",
+     "start": 37.57,
+     "end": 37.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.77,
+   "end": 38.58,
+   "text": "o teu nome, viu",
+   "words": [
+    {
+     "word": "o",
+     "start": 37.77,
+     "end": 37.97
+    },
+    {
+     "word": "teu",
+     "start": 37.97,
+     "end": 38.02
+    },
+    {
+     "word": "nome,",
+     "start": 38.02,
+     "end": 38.43
+    },
+    {
+     "word": "viu",
+     "start": 38.53,
+     "end": 38.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.57,
+   "end": 39.17,
+   "text": "pai?",
+   "words": [
+    {
+     "word": "pai?",
+     "start": 38.57,
+     "end": 39.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.46,
+   "end": 40.26,
+   "text": "Vou abrir uma conta",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 39.46,
+     "end": 39.68
+    },
+    {
+     "word": "abrir",
+     "start": 39.68,
+     "end": 39.86
+    },
+    {
+     "word": "uma",
+     "start": 39.86,
+     "end": 39.96
+    },
+    {
+     "word": "conta",
+     "start": 39.96,
+     "end": 40.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.3,
+   "end": 41.38,
+   "text": "vou pegar uma geladeira",
+   "words": [
+    {
+     "word": "vou",
+     "start": 40.3,
+     "end": 40.36
+    },
+    {
+     "word": "pegar",
+     "start": 40.36,
+     "end": 40.74
+    },
+    {
+     "word": "uma",
+     "start": 40.74,
+     "end": 40.84
+    },
+    {
+     "word": "geladeira",
+     "start": 40.84,
+     "end": 41.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.42,
+   "end": 42.27,
+   "text": "uma televisão",
+   "words": [
+    {
+     "word": "uma",
+     "start": 41.42,
+     "end": 41.48
+    },
+    {
+     "word": "televisão",
+     "start": 41.48,
+     "end": 42.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.91,
+   "end": 44.07,
+   "text": "Vai sujar o",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 42.91,
+     "end": 43.71
+    },
+    {
+     "word": "sujar",
+     "start": 43.71,
+     "end": 43.99
+    },
+    {
+     "word": "o",
+     "start": 43.99,
+     "end": 44.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.11,
+   "end": 46.07,
+   "text": "meu nome? Vai entrar no SPC",
+   "words": [
+    {
+     "word": "meu",
+     "start": 44.11,
+     "end": 44.13
+    },
+    {
+     "word": "nome?",
+     "start": 44.13,
+     "end": 44.35
+    },
+    {
+     "word": "Vai",
+     "start": 44.51,
+     "end": 44.83
+    },
+    {
+     "word": "entrar",
+     "start": 44.83,
+     "end": 45.63
+    },
+    {
+     "word": "no",
+     "start": 45.63,
+     "end": 45.71
+    },
+    {
+     "word": "SPC",
+     "start": 45.71,
+     "end": 46.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.11,
+   "end": 46.8,
+   "text": "lá do Brasil",
+   "words": [
+    {
+     "word": "lá",
+     "start": 46.11,
+     "end": 46.17
+    },
+    {
+     "word": "do",
+     "start": 46.17,
+     "end": 46.25
+    },
+    {
+     "word": "Brasil",
+     "start": 46.25,
+     "end": 46.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.39,
+   "end": 51.36,
+   "text": "Sete horas",
+   "words": [
+    {
+     "word": "Sete",
+     "start": 50.39,
+     "end": 50.83
+    },
+    {
+     "word": "horas",
+     "start": 50.83,
+     "end": 51.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.57,
+   "end": 54.63,
+   "text": "Você quer cortar",
+   "words": [
+    {
+     "word": "Você",
+     "start": 53.57,
+     "end": 54.01
+    },
+    {
+     "word": "quer",
+     "start": 54.01,
+     "end": 54.45
+    },
+    {
+     "word": "cortar",
+     "start": 54.45,
+     "end": 54.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.67,
+   "end": 55.3,
+   "text": "o cabelo?",
+   "words": [
+    {
+     "word": "o",
+     "start": 54.67,
+     "end": 54.83
+    },
+    {
+     "word": "cabelo?",
+     "start": 54.83,
+     "end": 55.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.07,
+   "end": 57.1,
+   "text": "Tem isso que estão",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 56.07,
+     "end": 56.51
+    },
+    {
+     "word": "isso",
+     "start": 56.51,
+     "end": 56.87
+    },
+    {
+     "word": "que",
+     "start": 56.87,
+     "end": 57.05
+    },
+    {
+     "word": "estão",
+     "start": 57.05,
+     "end": 57.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.11,
+   "end": 58.27,
+   "text": "falando Tem que ser",
+   "words": [
+    {
+     "word": "falando",
+     "start": 57.11,
+     "end": 57.85
+    },
+    {
+     "word": "Tem",
+     "start": 57.85,
+     "end": 58.13
+    },
+    {
+     "word": "que",
+     "start": 58.13,
+     "end": 58.18
+    },
+    {
+     "word": "ser",
+     "start": 58.18,
+     "end": 58.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.31,
+   "end": 58.91,
+   "text": "japa?",
+   "words": [
+    {
+     "word": "japa?",
+     "start": 58.31,
+     "end": 58.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.51,
+   "end": 60.63,
+   "text": "Tem dois modos",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 59.51,
+     "end": 59.95
+    },
+    {
+     "word": "dois",
+     "start": 59.95,
+     "end": 60.39
+    },
+    {
+     "word": "modos",
+     "start": 60.39,
+     "end": 60.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.67,
+   "end": 61.29,
+   "text": "de fazer de japa",
+   "words": [
+    {
+     "word": "de",
+     "start": 60.67,
+     "end": 60.77
+    },
+    {
+     "word": "fazer",
+     "start": 60.77,
+     "end": 60.97
+    },
+    {
+     "word": "de",
+     "start": 60.97,
+     "end": 61.11
+    },
+    {
+     "word": "japa",
+     "start": 61.11,
+     "end": 61.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.33,
+   "end": 61.93,
+   "text": "desse",
+   "words": [
+    {
+     "word": "desse",
+     "start": 61.33,
+     "end": 61.93
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
