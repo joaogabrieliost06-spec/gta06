@@ -1,0 +1,1062 @@
+{
+ "segments": [
+  {
+   "start": 1.32,
+   "end": 2.29,
+   "text": "O lixeiro falou, não",
+   "words": [
+    {
+     "word": "O",
+     "start": 1.32,
+     "end": 1.6
+    },
+    {
+     "word": "lixeiro",
+     "start": 1.6,
+     "end": 1.88
+    },
+    {
+     "word": "falou,",
+     "start": 1.88,
+     "end": 2.12
+    },
+    {
+     "word": "não",
+     "start": 2.24,
+     "end": 2.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.3,
+   "end": 3.53,
+   "text": "aceito do seu lixo",
+   "words": [
+    {
+     "word": "aceito",
+     "start": 2.3,
+     "end": 2.66
+    },
+    {
+     "word": "do",
+     "start": 2.66,
+     "end": 2.84
+    },
+    {
+     "word": "seu",
+     "start": 2.84,
+     "end": 2.96
+    },
+    {
+     "word": "lixo",
+     "start": 2.96,
+     "end": 3.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.98,
+   "end": 4.6,
+   "text": "Seu lixo você tem",
+   "words": [
+    {
+     "word": "Seu",
+     "start": 3.98,
+     "end": 4.26
+    },
+    {
+     "word": "lixo",
+     "start": 4.26,
+     "end": 4.4
+    },
+    {
+     "word": "você",
+     "start": 4.4,
+     "end": 4.5
+    },
+    {
+     "word": "tem",
+     "start": 4.5,
+     "end": 4.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.64,
+   "end": 5.28,
+   "text": "que botar no saco",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.64,
+     "end": 4.7
+    },
+    {
+     "word": "botar",
+     "start": 4.7,
+     "end": 4.9
+    },
+    {
+     "word": "no",
+     "start": 4.9,
+     "end": 5.02
+    },
+    {
+     "word": "saco",
+     "start": 5.02,
+     "end": 5.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.32,
+   "end": 6.38,
+   "text": "Tá certo?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 5.32,
+     "end": 5.38
+    },
+    {
+     "word": "certo?",
+     "start": 5.38,
+     "end": 6.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.42,
+   "end": 7.04,
+   "text": "Por quê, cara?",
+   "words": [
+    {
+     "word": "Por",
+     "start": 6.42,
+     "end": 6.6
+    },
+    {
+     "word": "quê,",
+     "start": 6.6,
+     "end": 6.78
+    },
+    {
+     "word": "cara?",
+     "start": 6.88,
+     "end": 7.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.08,
+   "end": 7.68,
+   "text": "Aqui, ó",
+   "words": [
+    {
+     "word": "Aqui,",
+     "start": 7.08,
+     "end": 7.18
+    },
+    {
+     "word": "ó",
+     "start": 7.3,
+     "end": 7.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.11,
+   "end": 9.63,
+   "text": "Tem que o caminho",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 9.11,
+     "end": 9.25
+    },
+    {
+     "word": "que",
+     "start": 9.25,
+     "end": 9.33
+    },
+    {
+     "word": "o",
+     "start": 9.45,
+     "end": 9.53
+    },
+    {
+     "word": "caminho",
+     "start": 9.53,
+     "end": 9.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.67,
+   "end": 10.23,
+   "text": "do lixo só aí",
+   "words": [
+    {
+     "word": "do",
+     "start": 9.67,
+     "end": 9.81
+    },
+    {
+     "word": "lixo",
+     "start": 9.81,
+     "end": 9.99
+    },
+    {
+     "word": "só",
+     "start": 9.99,
+     "end": 10.15
+    },
+    {
+     "word": "aí",
+     "start": 10.15,
+     "end": 10.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.27,
+   "end": 11.05,
+   "text": "ó. Não é possível",
+   "words": [
+    {
+     "word": "ó.",
+     "start": 10.27,
+     "end": 10.35
+    },
+    {
+     "word": "Não",
+     "start": 10.45,
+     "end": 10.57
+    },
+    {
+     "word": "é",
+     "start": 10.57,
+     "end": 10.69
+    },
+    {
+     "word": "possível",
+     "start": 10.69,
+     "end": 11.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.09,
+   "end": 12.09,
+   "text": "mano. Pô, eu vou te falar, não tem",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 11.09,
+     "end": 11.19
+    },
+    {
+     "word": "Pô,",
+     "start": 11.37,
+     "end": 11.51
+    },
+    {
+     "word": "eu",
+     "start": 11.53,
+     "end": 11.58
+    },
+    {
+     "word": "vou",
+     "start": 11.58,
+     "end": 11.63
+    },
+    {
+     "word": "te",
+     "start": 11.63,
+     "end": 11.69
+    },
+    {
+     "word": "falar,",
+     "start": 11.69,
+     "end": 11.85
+    },
+    {
+     "word": "não",
+     "start": 11.93,
+     "end": 11.99
+    },
+    {
+     "word": "tem",
+     "start": 11.99,
+     "end": 12.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.13,
+   "end": 13.82,
+   "text": "cheiro tanto de lixo, não, viado",
+   "words": [
+    {
+     "word": "cheiro",
+     "start": 12.13,
+     "end": 12.37
+    },
+    {
+     "word": "tanto",
+     "start": 12.37,
+     "end": 12.59
+    },
+    {
+     "word": "de",
+     "start": 12.59,
+     "end": 12.77
+    },
+    {
+     "word": "lixo,",
+     "start": 12.77,
+     "end": 13.09
+    },
+    {
+     "word": "não,",
+     "start": 13.21,
+     "end": 13.26
+    },
+    {
+     "word": "viado",
+     "start": 13.33,
+     "end": 13.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.1,
+   "end": 15.28,
+   "text": "Mano, tem um cheirinho",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 14.1,
+     "end": 14.38
+    },
+    {
+     "word": "tem",
+     "start": 14.42,
+     "end": 14.58
+    },
+    {
+     "word": "um",
+     "start": 14.58,
+     "end": 14.66
+    },
+    {
+     "word": "cheirinho",
+     "start": 14.66,
+     "end": 15.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.32,
+   "end": 15.86,
+   "text": "Um cheirinho",
+   "words": [
+    {
+     "word": "Um",
+     "start": 15.32,
+     "end": 15.42
+    },
+    {
+     "word": "cheirinho",
+     "start": 15.42,
+     "end": 15.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.9,
+   "end": 16.56,
+   "text": "mas não é aquele",
+   "words": [
+    {
+     "word": "mas",
+     "start": 15.9,
+     "end": 16.02
+    },
+    {
+     "word": "não",
+     "start": 16.02,
+     "end": 16.1
+    },
+    {
+     "word": "é",
+     "start": 16.1,
+     "end": 16.3
+    },
+    {
+     "word": "aquele",
+     "start": 16.3,
+     "end": 16.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.6,
+   "end": 17.41,
+   "text": "É. Mas sabe o",
+   "words": [
+    {
+     "word": "É.",
+     "start": 16.6,
+     "end": 16.74
+    },
+    {
+     "word": "Mas",
+     "start": 17.06,
+     "end": 17.2
+    },
+    {
+     "word": "sabe",
+     "start": 17.2,
+     "end": 17.36
+    },
+    {
+     "word": "o",
+     "start": 17.36,
+     "end": 17.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.44,
+   "end": 17.96,
+   "text": "que que é? O Yuri falou",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.44,
+     "end": 17.46
+    },
+    {
+     "word": "que",
+     "start": 17.46,
+     "end": 17.56
+    },
+    {
+     "word": "é?",
+     "start": 17.56,
+     "end": 17.61
+    },
+    {
+     "word": "O",
+     "start": 17.62,
+     "end": 17.67
+    },
+    {
+     "word": "Yuri",
+     "start": 17.67,
+     "end": 17.8
+    },
+    {
+     "word": "falou",
+     "start": 17.8,
+     "end": 17.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.0,
+   "end": 18.7,
+   "text": "que é separado",
+   "words": [
+    {
+     "word": "que",
+     "start": 18.0,
+     "end": 18.1
+    },
+    {
+     "word": "é",
+     "start": 18.1,
+     "end": 18.22
+    },
+    {
+     "word": "separado",
+     "start": 18.22,
+     "end": 18.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.74,
+   "end": 19.34,
+   "text": "o lixo",
+   "words": [
+    {
+     "word": "o",
+     "start": 18.74,
+     "end": 18.86
+    },
+    {
+     "word": "lixo",
+     "start": 18.86,
+     "end": 19.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.57,
+   "end": 20.22,
+   "text": "Olha aí",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 19.57,
+     "end": 19.85
+    },
+    {
+     "word": "aí",
+     "start": 19.85,
+     "end": 20.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.58,
+   "end": 21.24,
+   "text": "Mas lixo é lixo",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 20.58,
+     "end": 20.74
+    },
+    {
+     "word": "lixo",
+     "start": 20.74,
+     "end": 20.94
+    },
+    {
+     "word": "é",
+     "start": 20.94,
+     "end": 21.02
+    },
+    {
+     "word": "lixo",
+     "start": 21.02,
+     "end": 21.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.28,
+   "end": 21.78,
+   "text": "né, pai?",
+   "words": [
+    {
+     "word": "né,",
+     "start": 21.28,
+     "end": 21.38
+    },
+    {
+     "word": "pai?",
+     "start": 21.42,
+     "end": 21.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.82,
+   "end": 22.66,
+   "text": "Pode dar, não, cara",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 21.82,
+     "end": 21.96
+    },
+    {
+     "word": "dar,",
+     "start": 21.96,
+     "end": 22.1
+    },
+    {
+     "word": "não,",
+     "start": 22.18,
+     "end": 22.26
+    },
+    {
+     "word": "cara",
+     "start": 22.36,
+     "end": 22.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.74,
+   "end": 23.24,
+   "text": "Mas isso é só",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 22.74,
+     "end": 22.96
+    },
+    {
+     "word": "isso",
+     "start": 22.96,
+     "end": 23.12
+    },
+    {
+     "word": "é",
+     "start": 23.12,
+     "end": 23.17
+    },
+    {
+     "word": "só",
+     "start": 23.17,
+     "end": 23.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.28,
+   "end": 24.35,
+   "text": "embalagem, viado",
+   "words": [
+    {
+     "word": "embalagem,",
+     "start": 23.28,
+     "end": 23.72
+    },
+    {
+     "word": "viado",
+     "start": 23.86,
+     "end": 24.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.46,
+   "end": 25.24,
+   "text": "Embalagem é separar",
+   "words": [
+    {
+     "word": "Embalagem",
+     "start": 24.46,
+     "end": 24.74
+    },
+    {
+     "word": "é",
+     "start": 24.74,
+     "end": 24.96
+    },
+    {
+     "word": "separar",
+     "start": 24.96,
+     "end": 25.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.28,
+   "end": 26.07,
+   "text": "Você não separa o lixo na tua",
+   "words": [
+    {
+     "word": "Você",
+     "start": 25.28,
+     "end": 25.36
+    },
+    {
+     "word": "não",
+     "start": 25.36,
+     "end": 25.44
+    },
+    {
+     "word": "separa",
+     "start": 25.44,
+     "end": 25.72
+    },
+    {
+     "word": "o",
+     "start": 25.72,
+     "end": 25.78
+    },
+    {
+     "word": "lixo",
+     "start": 25.78,
+     "end": 25.92
+    },
+    {
+     "word": "na",
+     "start": 25.92,
+     "end": 26.02
+    },
+    {
+     "word": "tua",
+     "start": 26.02,
+     "end": 26.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.1,
+   "end": 26.58,
+   "text": "casa, não?",
+   "words": [
+    {
+     "word": "casa,",
+     "start": 26.1,
+     "end": 26.36
+    },
+    {
+     "word": "não?",
+     "start": 26.48,
+     "end": 26.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.62,
+   "end": 27.79,
+   "text": "Mano, não é",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 26.62,
+     "end": 26.9
+    },
+    {
+     "word": "não",
+     "start": 27.06,
+     "end": 27.2
+    },
+    {
+     "word": "é",
+     "start": 27.2,
+     "end": 27.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.81,
+   "end": 30.49,
+   "text": "Tá de brincadeira",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 29.81,
+     "end": 29.89
+    },
+    {
+     "word": "de",
+     "start": 29.89,
+     "end": 29.97
+    },
+    {
+     "word": "brincadeira",
+     "start": 29.97,
+     "end": 30.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.53,
+   "end": 31.69,
+   "text": "cara, cara",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 30.53,
+     "end": 31.29
+    },
+    {
+     "word": "cara",
+     "start": 31.45,
+     "end": 31.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.73,
+   "end": 32.53,
+   "text": "Tu separa, tu não",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 31.73,
+     "end": 31.83
+    },
+    {
+     "word": "separa,",
+     "start": 31.83,
+     "end": 32.31
+    },
+    {
+     "word": "tu",
+     "start": 32.35,
+     "end": 32.47
+    },
+    {
+     "word": "não",
+     "start": 32.47,
+     "end": 32.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.57,
+   "end": 33.74,
+   "text": "separa o lixo na tua casa?",
+   "words": [
+    {
+     "word": "separa",
+     "start": 32.57,
+     "end": 32.87
+    },
+    {
+     "word": "o",
+     "start": 32.87,
+     "end": 32.92
+    },
+    {
+     "word": "lixo",
+     "start": 32.92,
+     "end": 33.03
+    },
+    {
+     "word": "na",
+     "start": 33.03,
+     "end": 33.13
+    },
+    {
+     "word": "tua",
+     "start": 33.13,
+     "end": 33.23
+    },
+    {
+     "word": "casa?",
+     "start": 33.23,
+     "end": 33.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.15,
+   "end": 34.93,
+   "text": "Mano, na casa a gente não",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 34.15,
+     "end": 34.43
+    },
+    {
+     "word": "na",
+     "start": 34.49,
+     "end": 34.55
+    },
+    {
+     "word": "casa",
+     "start": 34.55,
+     "end": 34.69
+    },
+    {
+     "word": "a",
+     "start": 34.69,
+     "end": 34.77
+    },
+    {
+     "word": "gente",
+     "start": 34.77,
+     "end": 34.82
+    },
+    {
+     "word": "não",
+     "start": 34.82,
+     "end": 34.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.97,
+   "end": 36.17,
+   "text": "come. Alguém comprou isso",
+   "words": [
+    {
+     "word": "come.",
+     "start": 34.97,
+     "end": 35.23
+    },
+    {
+     "word": "Alguém",
+     "start": 35.37,
+     "end": 35.51
+    },
+    {
+     "word": "comprou",
+     "start": 35.51,
+     "end": 35.87
+    },
+    {
+     "word": "isso",
+     "start": 35.87,
+     "end": 36.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.21,
+   "end": 36.91,
+   "text": "Aí só tem",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 36.21,
+     "end": 36.41
+    },
+    {
+     "word": "só",
+     "start": 36.41,
+     "end": 36.55
+    },
+    {
+     "word": "tem",
+     "start": 36.55,
+     "end": 36.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.95,
+   "end": 37.77,
+   "text": "é só plástico",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.95,
+     "end": 37.03
+    },
+    {
+     "word": "só",
+     "start": 37.03,
+     "end": 37.31
+    },
+    {
+     "word": "plástico",
+     "start": 37.31,
+     "end": 37.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.81,
+   "end": 39.01,
+   "text": "Viado, mas é garrafa",
+   "words": [
+    {
+     "word": "Viado,",
+     "start": 37.81,
+     "end": 38.07
+    },
+    {
+     "word": "mas",
+     "start": 38.17,
+     "end": 38.29
+    },
+    {
+     "word": "é",
+     "start": 38.29,
+     "end": 38.47
+    },
+    {
+     "word": "garrafa",
+     "start": 38.47,
+     "end": 39.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.05,
+   "end": 39.79,
+   "text": "no lixo",
+   "words": [
+    {
+     "word": "no",
+     "start": 39.05,
+     "end": 39.19
+    },
+    {
+     "word": "lixo",
+     "start": 39.19,
+     "end": 39.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.83,
+   "end": 40.37,
+   "text": "Repito",
+   "words": [
+    {
+     "word": "Repito",
+     "start": 39.83,
+     "end": 40.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.41,
+   "end": 41.01,
+   "text": "Papelão",
+   "words": [
+    {
+     "word": "Papelão",
+     "start": 40.41,
+     "end": 41.01
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
