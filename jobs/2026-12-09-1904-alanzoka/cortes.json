@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Garrett, Sherex, Marathon, Game Awards, Farelo, Instagram, YouTube, Victoria, Constantine, aranha, flecha, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:24",
+   "fim": "0:01:47",
+   "titulo": "AMANHÃ A LIVE ABRE MAIS TARDE"
+  },
+  {
+   "id": "02",
+   "inicio": "0:02:13",
+   "fim": "0:02:56",
+   "titulo": "NINGUÉM VAI SABER QUE EU ME PERDI"
+  },
+  {
+   "id": "03",
+   "inicio": "0:09:32",
+   "fim": "0:11:00",
+   "titulo": "COMO ESSE BICHO ME VIU?"
+  },
+  {
+   "id": "04",
+   "inicio": "0:12:44",
+   "fim": "0:14:12",
+   "titulo": "A FLECHA TÁ COM BUG"
+  },
+  {
+   "id": "05",
+   "inicio": "0:19:00",
+   "fim": "0:19:55",
+   "titulo": "MORRER PRA ARANHA É CRINGE"
+  }
+ ]
+}
