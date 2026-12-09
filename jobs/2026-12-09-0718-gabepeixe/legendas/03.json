@@ -1,0 +1,1490 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.58,
+   "text": "Um casal",
+   "words": [
+    {
+     "word": "Um",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "casal",
+     "start": 0.18,
+     "end": 0.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.62,
+   "end": 1.9,
+   "text": "de dançarinos morre",
+   "words": [
+    {
+     "word": "de",
+     "start": 0.62,
+     "end": 0.76
+    },
+    {
+     "word": "dançarinos",
+     "start": 0.76,
+     "end": 1.36
+    },
+    {
+     "word": "morre",
+     "start": 1.36,
+     "end": 1.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.94,
+   "end": 2.62,
+   "text": "durante",
+   "words": [
+    {
+     "word": "durante",
+     "start": 1.94,
+     "end": 2.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.66,
+   "end": 3.36,
+   "text": "uma competição",
+   "words": [
+    {
+     "word": "uma",
+     "start": 2.66,
+     "end": 2.86
+    },
+    {
+     "word": "competição",
+     "start": 2.86,
+     "end": 3.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.4,
+   "end": 4.15,
+   "text": "de dança",
+   "words": [
+    {
+     "word": "de",
+     "start": 3.4,
+     "end": 3.56
+    },
+    {
+     "word": "dança",
+     "start": 3.56,
+     "end": 4.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.44,
+   "end": 6.94,
+   "text": "você tem fazer",
+   "words": [
+    {
+     "word": "você",
+     "start": 6.44,
+     "end": 6.62
+    },
+    {
+     "word": "tem",
+     "start": 6.62,
+     "end": 6.76
+    },
+    {
+     "word": "fazer",
+     "start": 6.76,
+     "end": 6.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.98,
+   "end": 8.06,
+   "text": "perguntas Beleza",
+   "words": [
+    {
+     "word": "perguntas",
+     "start": 6.98,
+     "end": 7.54
+    },
+    {
+     "word": "Beleza",
+     "start": 7.54,
+     "end": 8.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.1,
+   "end": 9.92,
+   "text": "esse casal",
+   "words": [
+    {
+     "word": "esse",
+     "start": 8.1,
+     "end": 8.26
+    },
+    {
+     "word": "casal",
+     "start": 8.26,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.96,
+   "end": 10.54,
+   "text": "de dançarinos",
+   "words": [
+    {
+     "word": "de",
+     "start": 9.96,
+     "end": 10.08
+    },
+    {
+     "word": "dançarinos",
+     "start": 10.08,
+     "end": 10.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.58,
+   "end": 11.98,
+   "text": "morreram ao",
+   "words": [
+    {
+     "word": "morreram",
+     "start": 10.58,
+     "end": 11.9
+    },
+    {
+     "word": "ao",
+     "start": 11.9,
+     "end": 11.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.02,
+   "end": 14.55,
+   "text": "mesmo tempo?",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 12.02,
+     "end": 13.96
+    },
+    {
+     "word": "tempo?",
+     "start": 13.96,
+     "end": 14.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.27,
+   "end": 23.03,
+   "text": "Casal de dançarinos",
+   "words": [
+    {
+     "word": "Casal",
+     "start": 22.27,
+     "end": 22.67
+    },
+    {
+     "word": "de",
+     "start": 22.67,
+     "end": 22.75
+    },
+    {
+     "word": "dançarinos",
+     "start": 22.75,
+     "end": 23.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.07,
+   "end": 23.57,
+   "text": "morreram ao mesmo",
+   "words": [
+    {
+     "word": "morreram",
+     "start": 23.07,
+     "end": 23.37
+    },
+    {
+     "word": "ao",
+     "start": 23.37,
+     "end": 23.43
+    },
+    {
+     "word": "mesmo",
+     "start": 23.43,
+     "end": 23.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.61,
+   "end": 24.21,
+   "text": "tempo?",
+   "words": [
+    {
+     "word": "tempo?",
+     "start": 23.61,
+     "end": 24.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.53,
+   "end": 27.43,
+   "text": "Só pra você entender o nível",
+   "words": [
+    {
+     "word": "Só",
+     "start": 26.53,
+     "end": 26.71
+    },
+    {
+     "word": "pra",
+     "start": 26.71,
+     "end": 26.81
+    },
+    {
+     "word": "você",
+     "start": 26.81,
+     "end": 26.89
+    },
+    {
+     "word": "entender",
+     "start": 26.89,
+     "end": 27.11
+    },
+    {
+     "word": "o",
+     "start": 27.11,
+     "end": 27.23
+    },
+    {
+     "word": "nível",
+     "start": 27.23,
+     "end": 27.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.47,
+   "end": 28.03,
+   "text": "da brincadeira",
+   "words": [
+    {
+     "word": "da",
+     "start": 27.47,
+     "end": 27.59
+    },
+    {
+     "word": "brincadeira",
+     "start": 27.59,
+     "end": 28.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.07,
+   "end": 28.73,
+   "text": "que tá muito ruim",
+   "words": [
+    {
+     "word": "que",
+     "start": 28.07,
+     "end": 28.15
+    },
+    {
+     "word": "tá",
+     "start": 28.15,
+     "end": 28.25
+    },
+    {
+     "word": "muito",
+     "start": 28.25,
+     "end": 28.55
+    },
+    {
+     "word": "ruim",
+     "start": 28.55,
+     "end": 28.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.77,
+   "end": 29.46,
+   "text": "Tá",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 28.77,
+     "end": 29.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.68,
+   "end": 31.68,
+   "text": "pergunta, na real",
+   "words": [
+    {
+     "word": "pergunta,",
+     "start": 30.68,
+     "end": 31.16
+    },
+    {
+     "word": "na",
+     "start": 31.32,
+     "end": 31.37
+    },
+    {
+     "word": "real",
+     "start": 31.37,
+     "end": 31.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.72,
+   "end": 32.9,
+   "text": "a introdução é",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.72,
+     "end": 32.24
+    },
+    {
+     "word": "introdução",
+     "start": 32.24,
+     "end": 32.74
+    },
+    {
+     "word": "é",
+     "start": 32.74,
+     "end": 32.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.94,
+   "end": 33.87,
+   "text": "Um casal",
+   "words": [
+    {
+     "word": "Um",
+     "start": 32.94,
+     "end": 33.4
+    },
+    {
+     "word": "casal",
+     "start": 33.55,
+     "end": 33.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.91,
+   "end": 34.91,
+   "text": "de dançarinos morre",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.91,
+     "end": 34.03
+    },
+    {
+     "word": "dançarinos",
+     "start": 34.03,
+     "end": 34.53
+    },
+    {
+     "word": "morre",
+     "start": 34.53,
+     "end": 34.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.95,
+   "end": 35.55,
+   "text": "durante",
+   "words": [
+    {
+     "word": "durante",
+     "start": 34.95,
+     "end": 35.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.59,
+   "end": 36.23,
+   "text": "uma competição",
+   "words": [
+    {
+     "word": "uma",
+     "start": 35.59,
+     "end": 35.77
+    },
+    {
+     "word": "competição",
+     "start": 35.77,
+     "end": 36.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.27,
+   "end": 37.66,
+   "text": "de dança Aí você",
+   "words": [
+    {
+     "word": "de",
+     "start": 36.27,
+     "end": 36.43
+    },
+    {
+     "word": "dança",
+     "start": 36.43,
+     "end": 36.77
+    },
+    {
+     "word": "Aí",
+     "start": 37.02,
+     "end": 37.48
+    },
+    {
+     "word": "você",
+     "start": 37.48,
+     "end": 37.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.7,
+   "end": 38.42,
+   "text": "tem que tentar fazer",
+   "words": [
+    {
+     "word": "tem",
+     "start": 37.7,
+     "end": 37.88
+    },
+    {
+     "word": "que",
+     "start": 37.88,
+     "end": 37.96
+    },
+    {
+     "word": "tentar",
+     "start": 37.96,
+     "end": 38.16
+    },
+    {
+     "word": "fazer",
+     "start": 38.16,
+     "end": 38.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.46,
+   "end": 39.16,
+   "text": "as coisas pra chegar",
+   "words": [
+    {
+     "word": "as",
+     "start": 38.46,
+     "end": 38.68
+    },
+    {
+     "word": "coisas",
+     "start": 38.68,
+     "end": 38.86
+    },
+    {
+     "word": "pra",
+     "start": 38.86,
+     "end": 38.98
+    },
+    {
+     "word": "chegar",
+     "start": 38.98,
+     "end": 39.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.2,
+   "end": 40.22,
+   "text": "na solução Mas",
+   "words": [
+    {
+     "word": "na",
+     "start": 39.2,
+     "end": 39.32
+    },
+    {
+     "word": "solução",
+     "start": 39.32,
+     "end": 39.76
+    },
+    {
+     "word": "Mas",
+     "start": 39.76,
+     "end": 40.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.26,
+   "end": 40.82,
+   "text": "a solução é",
+   "words": [
+    {
+     "word": "a",
+     "start": 40.26,
+     "end": 40.38
+    },
+    {
+     "word": "solução",
+     "start": 40.38,
+     "end": 40.74
+    },
+    {
+     "word": "é",
+     "start": 40.74,
+     "end": 40.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.86,
+   "end": 41.46,
+   "text": "a seguinte",
+   "words": [
+    {
+     "word": "a",
+     "start": 40.86,
+     "end": 40.92
+    },
+    {
+     "word": "seguinte",
+     "start": 40.92,
+     "end": 41.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.66,
+   "end": 42.66,
+   "text": "Durante uma competição",
+   "words": [
+    {
+     "word": "Durante",
+     "start": 41.66,
+     "end": 42.02
+    },
+    {
+     "word": "uma",
+     "start": 42.02,
+     "end": 42.18
+    },
+    {
+     "word": "competição",
+     "start": 42.18,
+     "end": 42.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.7,
+   "end": 44.2,
+   "text": "de tango, outro",
+   "words": [
+    {
+     "word": "de",
+     "start": 42.7,
+     "end": 42.9
+    },
+    {
+     "word": "tango,",
+     "start": 42.9,
+     "end": 43.36
+    },
+    {
+     "word": "outro",
+     "start": 43.76,
+     "end": 44.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.24,
+   "end": 45.21,
+   "text": "muito competitivo",
+   "words": [
+    {
+     "word": "muito",
+     "start": 44.24,
+     "end": 44.54
+    },
+    {
+     "word": "competitivo",
+     "start": 44.59,
+     "end": 45.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.25,
+   "end": 46.21,
+   "text": "casal envenenou",
+   "words": [
+    {
+     "word": "casal",
+     "start": 45.25,
+     "end": 45.69
+    },
+    {
+     "word": "envenenou",
+     "start": 45.69,
+     "end": 46.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.25,
+   "end": 46.79,
+   "text": "a rosa que",
+   "words": [
+    {
+     "word": "a",
+     "start": 46.25,
+     "end": 46.39
+    },
+    {
+     "word": "rosa",
+     "start": 46.39,
+     "end": 46.69
+    },
+    {
+     "word": "que",
+     "start": 46.69,
+     "end": 46.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.83,
+   "end": 47.61,
+   "text": "o casal passou",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.83,
+     "end": 46.89
+    },
+    {
+     "word": "casal",
+     "start": 46.89,
+     "end": 47.21
+    },
+    {
+     "word": "passou",
+     "start": 47.21,
+     "end": 47.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.65,
+   "end": 49.19,
+   "text": "um ao outro durante",
+   "words": [
+    {
+     "word": "um",
+     "start": 47.65,
+     "end": 47.99
+    },
+    {
+     "word": "ao",
+     "start": 47.99,
+     "end": 48.25
+    },
+    {
+     "word": "outro",
+     "start": 48.25,
+     "end": 48.61
+    },
+    {
+     "word": "durante",
+     "start": 48.61,
+     "end": 49.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.23,
+   "end": 50.29,
+   "text": "a sua performance",
+   "words": [
+    {
+     "word": "a",
+     "start": 49.23,
+     "end": 49.41
+    },
+    {
+     "word": "sua",
+     "start": 49.41,
+     "end": 49.51
+    },
+    {
+     "word": "performance",
+     "start": 49.51,
+     "end": 50.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.33,
+   "end": 51.58,
+   "text": "Isso matou os dois",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 50.33,
+     "end": 50.69
+    },
+    {
+     "word": "matou",
+     "start": 50.69,
+     "end": 51.03
+    },
+    {
+     "word": "os",
+     "start": 51.03,
+     "end": 51.15
+    },
+    {
+     "word": "dois",
+     "start": 51.15,
+     "end": 51.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.77,
+   "end": 52.43,
+   "text": "Dessa forma",
+   "words": [
+    {
+     "word": "Dessa",
+     "start": 51.77,
+     "end": 51.99
+    },
+    {
+     "word": "forma",
+     "start": 51.99,
+     "end": 52.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.47,
+   "end": 52.99,
+   "text": "os assassinos",
+   "words": [
+    {
+     "word": "os",
+     "start": 52.47,
+     "end": 52.55
+    },
+    {
+     "word": "assassinos",
+     "start": 52.55,
+     "end": 52.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.03,
+   "end": 53.93,
+   "text": "puderam ganhar",
+   "words": [
+    {
+     "word": "puderam",
+     "start": 53.03,
+     "end": 53.59
+    },
+    {
+     "word": "ganhar",
+     "start": 53.59,
+     "end": 53.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.97,
+   "end": 54.88,
+   "text": "a competição",
+   "words": [
+    {
+     "word": "a",
+     "start": 53.97,
+     "end": 54.13
+    },
+    {
+     "word": "competição",
+     "start": 54.13,
+     "end": 54.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.14,
+   "end": 56.24,
+   "text": "Ué, legal, mano",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 55.14,
+     "end": 55.34
+    },
+    {
+     "word": "legal,",
+     "start": 55.48,
+     "end": 55.82
+    },
+    {
+     "word": "mano",
+     "start": 56.06,
+     "end": 56.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.28,
+   "end": 56.93,
+   "text": "Até chegar nisso aí",
+   "words": [
+    {
+     "word": "Até",
+     "start": 56.28,
+     "end": 56.46
+    },
+    {
+     "word": "chegar",
+     "start": 56.46,
+     "end": 56.68
+    },
+    {
+     "word": "nisso",
+     "start": 56.68,
+     "end": 56.88
+    },
+    {
+     "word": "aí",
+     "start": 56.88,
+     "end": 56.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.96,
+   "end": 57.68,
+   "text": "ia demorar, não?",
+   "words": [
+    {
+     "word": "ia",
+     "start": 56.96,
+     "end": 57.06
+    },
+    {
+     "word": "demorar,",
+     "start": 57.06,
+     "end": 57.4
+    },
+    {
+     "word": "não?",
+     "start": 57.44,
+     "end": 57.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.72,
+   "end": 58.58,
+   "text": "Não, ia demorar",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 57.72,
+     "end": 57.92
+    },
+    {
+     "word": "ia",
+     "start": 58.0,
+     "end": 58.08
+    },
+    {
+     "word": "demorar",
+     "start": 58.08,
+     "end": 58.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.62,
+   "end": 59.38,
+   "text": "É, porra",
+   "words": [
+    {
+     "word": "É,",
+     "start": 58.62,
+     "end": 58.88
+    },
+    {
+     "word": "porra",
+     "start": 59.06,
+     "end": 59.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.42,
+   "end": 60.66,
+   "text": "Ia demorar muito, mano, não?",
+   "words": [
+    {
+     "word": "Ia",
+     "start": 59.42,
+     "end": 59.46
+    },
+    {
+     "word": "demorar",
+     "start": 59.46,
+     "end": 59.72
+    },
+    {
+     "word": "muito,",
+     "start": 59.72,
+     "end": 60.14
+    },
+    {
+     "word": "mano,",
+     "start": 60.26,
+     "end": 60.36
+    },
+    {
+     "word": "não?",
+     "start": 60.5,
+     "end": 60.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.7,
+   "end": 61.69,
+   "text": "Ué, mas essa não é",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 60.7,
+     "end": 60.88
+    },
+    {
+     "word": "mas",
+     "start": 61.02,
+     "end": 61.18
+    },
+    {
+     "word": "essa",
+     "start": 61.18,
+     "end": 61.5
+    },
+    {
+     "word": "não",
+     "start": 61.5,
+     "end": 61.64
+    },
+    {
+     "word": "é",
+     "start": 61.64,
+     "end": 61.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.64,
+   "end": 62.41,
+   "text": "a brincadeira?",
+   "words": [
+    {
+     "word": "a",
+     "start": 61.64,
+     "end": 61.78
+    },
+    {
+     "word": "brincadeira?",
+     "start": 61.78,
+     "end": 62.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.27,
+   "end": 64.1,
+   "text": "Beleza, então",
+   "words": [
+    {
+     "word": "Beleza,",
+     "start": 63.27,
+     "end": 63.63
+    },
+    {
+     "word": "então",
+     "start": 63.63,
+     "end": 64.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.29,
+   "end": 64.89,
+   "text": "Tá, tem",
+   "words": [
+    {
+     "word": "Tá,",
+     "start": 64.29,
+     "end": 64.37
+    },
+    {
+     "word": "tem",
+     "start": 64.51,
+     "end": 64.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.93,
+   "end": 65.59,
+   "text": "Esse aí é",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 64.93,
+     "end": 65.11
+    },
+    {
+     "word": "aí",
+     "start": 65.11,
+     "end": 65.29
+    },
+    {
+     "word": "é",
+     "start": 65.29,
+     "end": 65.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.63,
+   "end": 66.49,
+   "text": "o nível difícil",
+   "words": [
+    {
+     "word": "o",
+     "start": 65.63,
+     "end": 65.73
+    },
+    {
+     "word": "nível",
+     "start": 65.73,
+     "end": 65.91
+    },
+    {
+     "word": "difícil",
+     "start": 65.91,
+     "end": 66.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.53,
+   "end": 67.37,
+   "text": "Tem o normal e o fácil",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 66.53,
+     "end": 66.61
+    },
+    {
+     "word": "o",
+     "start": 66.61,
+     "end": 66.73
+    },
+    {
+     "word": "normal",
+     "start": 66.73,
+     "end": 67.01
+    },
+    {
+     "word": "e",
+     "start": 67.01,
+     "end": 67.19
+    },
+    {
+     "word": "o",
+     "start": 67.19,
+     "end": 67.24
+    },
+    {
+     "word": "fácil",
+     "start": 67.24,
+     "end": 67.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.41,
+   "end": 68.23,
+   "text": "Quer colocar normal?",
+   "words": [
+    {
+     "word": "Quer",
+     "start": 67.41,
+     "end": 67.59
+    },
+    {
+     "word": "colocar",
+     "start": 67.59,
+     "end": 67.91
+    },
+    {
+     "word": "normal?",
+     "start": 67.91,
+     "end": 68.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.27,
+   "end": 68.85,
+   "text": "Bota no fácil, bota",
+   "words": [
+    {
+     "word": "Bota",
+     "start": 68.27,
+     "end": 68.35
+    },
+    {
+     "word": "no",
+     "start": 68.35,
+     "end": 68.47
+    },
+    {
+     "word": "fácil,",
+     "start": 68.47,
+     "end": 68.67
+    },
+    {
+     "word": "bota",
+     "start": 68.75,
+     "end": 68.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.89,
+   "end": 69.49,
+   "text": "no fácil",
+   "words": [
+    {
+     "word": "no",
+     "start": 68.89,
+     "end": 68.97
+    },
+    {
+     "word": "fácil",
+     "start": 68.97,
+     "end": 69.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.96,
+   "end": 71.04,
+   "text": "Não, bota no difícil",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 69.96,
+     "end": 70.08
+    },
+    {
+     "word": "bota",
+     "start": 70.2,
+     "end": 70.38
+    },
+    {
+     "word": "no",
+     "start": 70.38,
+     "end": 70.56
+    },
+    {
+     "word": "difícil",
+     "start": 70.56,
+     "end": 71.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.08,
+   "end": 71.62,
+   "text": "Bota no fácil. Vou",
+   "words": [
+    {
+     "word": "Bota",
+     "start": 71.08,
+     "end": 71.24
+    },
+    {
+     "word": "no",
+     "start": 71.24,
+     "end": 71.36
+    },
+    {
+     "word": "fácil.",
+     "start": 71.36,
+     "end": 71.48
+    },
+    {
+     "word": "Vou",
+     "start": 71.52,
+     "end": 71.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.66,
+   "end": 72.16,
+   "text": "botar no normal",
+   "words": [
+    {
+     "word": "botar",
+     "start": 71.66,
+     "end": 71.86
+    },
+    {
+     "word": "no",
+     "start": 71.86,
+     "end": 71.96
+    },
+    {
+     "word": "normal",
+     "start": 71.96,
+     "end": 72.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.2,
+   "end": 73.14,
+   "text": "Confia em mim, bota",
+   "words": [
+    {
+     "word": "Confia",
+     "start": 72.2,
+     "end": 72.72
+    },
+    {
+     "word": "em",
+     "start": 72.72,
+     "end": 72.82
+    },
+    {
+     "word": "mim,",
+     "start": 72.82,
+     "end": 72.96
+    },
+    {
+     "word": "bota",
+     "start": 73.04,
+     "end": 73.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.18,
+   "end": 74.22,
+   "text": "no fácil O",
+   "words": [
+    {
+     "word": "no",
+     "start": 73.18,
+     "end": 73.28
+    },
+    {
+     "word": "fácil",
+     "start": 73.28,
+     "end": 73.7
+    },
+    {
+     "word": "O",
+     "start": 73.7,
+     "end": 74.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.26,
+   "end": 74.82,
+   "text": "que vocês acharam?",
+   "words": [
+    {
+     "word": "que",
+     "start": 74.26,
+     "end": 74.34
+    },
+    {
+     "word": "vocês",
+     "start": 74.34,
+     "end": 74.44
+    },
+    {
+     "word": "acharam?",
+     "start": 74.44,
+     "end": 74.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.86,
+   "end": 75.38,
+   "text": "Valeu ou não valeu",
+   "words": [
+    {
+     "word": "Valeu",
+     "start": 74.86,
+     "end": 75.08
+    },
+    {
+     "word": "ou",
+     "start": 75.08,
+     "end": 75.13
+    },
+    {
+     "word": "não",
+     "start": 75.13,
+     "end": 75.18
+    },
+    {
+     "word": "valeu",
+     "start": 75.18,
+     "end": 75.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.42,
+   "end": 76.02,
+   "text": "galera?",
+   "words": [
+    {
+     "word": "galera?",
+     "start": 75.42,
+     "end": 76.02
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
