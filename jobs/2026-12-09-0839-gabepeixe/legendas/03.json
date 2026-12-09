@@ -1,0 +1,668 @@
+{
+ "segments": [
+  {
+   "start": 0.43,
+   "end": 0.91,
+   "text": "um edifício",
+   "words": [
+    {
+     "word": "um",
+     "start": 0.43,
+     "end": 0.65
+    },
+    {
+     "word": "edifício",
+     "start": 0.65,
+     "end": 0.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.95,
+   "end": 2.33,
+   "text": "comercial, beleza",
+   "words": [
+    {
+     "word": "comercial,",
+     "start": 0.95,
+     "end": 1.05
+    },
+    {
+     "word": "beleza",
+     "start": 1.48,
+     "end": 2.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.52,
+   "end": 3.14,
+   "text": "era um edifício",
+   "words": [
+    {
+     "word": "era",
+     "start": 2.52,
+     "end": 2.62
+    },
+    {
+     "word": "um",
+     "start": 2.62,
+     "end": 2.7
+    },
+    {
+     "word": "edifício",
+     "start": 2.7,
+     "end": 3.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.18,
+   "end": 3.95,
+   "text": "comercial",
+   "words": [
+    {
+     "word": "comercial",
+     "start": 3.18,
+     "end": 3.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.98,
+   "end": 5.94,
+   "text": "as pessoas",
+   "words": [
+    {
+     "word": "as",
+     "start": 4.98,
+     "end": 5.64
+    },
+    {
+     "word": "pessoas",
+     "start": 5.64,
+     "end": 5.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.98,
+   "end": 6.78,
+   "text": "que ficaram felizes",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.98,
+     "end": 6.16
+    },
+    {
+     "word": "ficaram",
+     "start": 6.16,
+     "end": 6.46
+    },
+    {
+     "word": "felizes",
+     "start": 6.46,
+     "end": 6.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.82,
+   "end": 7.28,
+   "text": "é porque não ia",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.82,
+     "end": 6.94
+    },
+    {
+     "word": "porque",
+     "start": 6.94,
+     "end": 7.06
+    },
+    {
+     "word": "não",
+     "start": 7.06,
+     "end": 7.2
+    },
+    {
+     "word": "ia",
+     "start": 7.2,
+     "end": 7.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.32,
+   "end": 8.31,
+   "text": "ter mais trabalho",
+   "words": [
+    {
+     "word": "ter",
+     "start": 7.32,
+     "end": 7.48
+    },
+    {
+     "word": "mais",
+     "start": 7.48,
+     "end": 7.66
+    },
+    {
+     "word": "trabalho",
+     "start": 7.66,
+     "end": 8.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.19,
+   "end": 10.65,
+   "text": "ia ganhar sem",
+   "words": [
+    {
+     "word": "ia",
+     "start": 10.19,
+     "end": 10.23
+    },
+    {
+     "word": "ganhar",
+     "start": 10.23,
+     "end": 10.49
+    },
+    {
+     "word": "sem",
+     "start": 10.49,
+     "end": 10.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.69,
+   "end": 11.31,
+   "text": "trabalhar, alguma",
+   "words": [
+    {
+     "word": "trabalhar,",
+     "start": 10.69,
+     "end": 11.07
+    },
+    {
+     "word": "alguma",
+     "start": 11.19,
+     "end": 11.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.35,
+   "end": 12.3,
+   "text": "coisa, não?",
+   "words": [
+    {
+     "word": "coisa,",
+     "start": 11.35,
+     "end": 11.61
+    },
+    {
+     "word": "não?",
+     "start": 11.81,
+     "end": 12.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.97,
+   "end": 13.62,
+   "text": "era o",
+   "words": [
+    {
+     "word": "era",
+     "start": 12.97,
+     "end": 13.07
+    },
+    {
+     "word": "o",
+     "start": 13.07,
+     "end": 13.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.99,
+   "end": 15.94,
+   "text": "concorrente",
+   "words": [
+    {
+     "word": "concorrente",
+     "start": 14.99,
+     "end": 15.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.61,
+   "end": 18.57,
+   "text": "concorrente, não",
+   "words": [
+    {
+     "word": "concorrente,",
+     "start": 16.61,
+     "end": 17.71
+    },
+    {
+     "word": "não",
+     "start": 18.12,
+     "end": 18.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.73,
+   "end": 19.88,
+   "text": "Quem ficou",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 18.73,
+     "end": 19.35
+    },
+    {
+     "word": "ficou",
+     "start": 19.35,
+     "end": 19.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.5,
+   "end": 32.73,
+   "text": "feliz pela inundação foi a família",
+   "words": [
+    {
+     "word": "feliz",
+     "start": 30.5,
+     "end": 30.98
+    },
+    {
+     "word": "pela",
+     "start": 30.98,
+     "end": 31.48
+    },
+    {
+     "word": "inundação",
+     "start": 31.69,
+     "end": 32.29
+    },
+    {
+     "word": "foi",
+     "start": 32.29,
+     "end": 32.49
+    },
+    {
+     "word": "a",
+     "start": 32.49,
+     "end": 32.57
+    },
+    {
+     "word": "família",
+     "start": 32.57,
+     "end": 32.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.77,
+   "end": 33.51,
+   "text": "do Brabox",
+   "words": [
+    {
+     "word": "do",
+     "start": 32.77,
+     "end": 32.89
+    },
+    {
+     "word": "Brabox",
+     "start": 32.89,
+     "end": 33.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.55,
+   "end": 34.07,
+   "text": "que estava vendo",
+   "words": [
+    {
+     "word": "que",
+     "start": 33.55,
+     "end": 33.75
+    },
+    {
+     "word": "estava",
+     "start": 33.75,
+     "end": 33.89
+    },
+    {
+     "word": "vendo",
+     "start": 33.89,
+     "end": 34.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.11,
+   "end": 34.96,
+   "text": "água. Não",
+   "words": [
+    {
+     "word": "água.",
+     "start": 34.11,
+     "end": 34.43
+    },
+    {
+     "word": "Não",
+     "start": 34.43,
+     "end": 34.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.45,
+   "end": 53.13,
+   "text": "pessoas felizes",
+   "words": [
+    {
+     "word": "pessoas",
+     "start": 52.45,
+     "end": 52.67
+    },
+    {
+     "word": "felizes",
+     "start": 52.67,
+     "end": 53.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.17,
+   "end": 53.79,
+   "text": "mas tinha pessoas",
+   "words": [
+    {
+     "word": "mas",
+     "start": 53.17,
+     "end": 53.27
+    },
+    {
+     "word": "tinha",
+     "start": 53.27,
+     "end": 53.41
+    },
+    {
+     "word": "pessoas",
+     "start": 53.41,
+     "end": 53.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.83,
+   "end": 54.78,
+   "text": "tristes",
+   "words": [
+    {
+     "word": "tristes",
+     "start": 53.83,
+     "end": 54.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.24,
+   "end": 55.92,
+   "text": "não morreu ninguém",
+   "words": [
+    {
+     "word": "não",
+     "start": 55.24,
+     "end": 55.36
+    },
+    {
+     "word": "morreu",
+     "start": 55.36,
+     "end": 55.68
+    },
+    {
+     "word": "ninguém",
+     "start": 55.68,
+     "end": 55.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.96,
+   "end": 56.64,
+   "text": "era",
+   "words": [
+    {
+     "word": "era",
+     "start": 55.96,
+     "end": 56.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.68,
+   "end": 57.26,
+   "text": "um edifício",
+   "words": [
+    {
+     "word": "um",
+     "start": 56.68,
+     "end": 56.8
+    },
+    {
+     "word": "edifício",
+     "start": 56.8,
+     "end": 57.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.3,
+   "end": 58.07,
+   "text": "comercial",
+   "words": [
+    {
+     "word": "comercial",
+     "start": 57.3,
+     "end": 58.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.58,
+   "end": 59.72,
+   "text": "mas o fator saber",
+   "words": [
+    {
+     "word": "mas",
+     "start": 58.58,
+     "end": 58.74
+    },
+    {
+     "word": "o",
+     "start": 58.74,
+     "end": 59.06
+    },
+    {
+     "word": "fator",
+     "start": 59.06,
+     "end": 59.38
+    },
+    {
+     "word": "saber",
+     "start": 59.38,
+     "end": 59.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.76,
+   "end": 61.1,
+   "text": "se era um estabelecimento",
+   "words": [
+    {
+     "word": "se",
+     "start": 59.76,
+     "end": 59.96
+    },
+    {
+     "word": "era",
+     "start": 59.96,
+     "end": 60.12
+    },
+    {
+     "word": "um",
+     "start": 60.12,
+     "end": 60.36
+    },
+    {
+     "word": "estabelecimento",
+     "start": 60.36,
+     "end": 61.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.14,
+   "end": 62.03,
+   "text": "é importante",
+   "words": [
+    {
+     "word": "é",
+     "start": 61.14,
+     "end": 61.26
+    },
+    {
+     "word": "importante",
+     "start": 61.26,
+     "end": 62.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.7,
+   "end": 65.03,
+   "text": "Era tipo um mercado",
+   "words": [
+    {
+     "word": "Era",
+     "start": 62.7,
+     "end": 63.4
+    },
+    {
+     "word": "tipo",
+     "start": 63.4,
+     "end": 63.7
+    },
+    {
+     "word": "um",
+     "start": 63.7,
+     "end": 64.02
+    },
+    {
+     "word": "mercado",
+     "start": 64.17,
+     "end": 65.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.07,
+   "end": 65.86,
+   "text": "Esse",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 65.07,
+     "end": 65.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.87,
+   "end": 68.34,
+   "text": "edifício é de",
+   "words": [
+    {
+     "word": "edifício",
+     "start": 66.87,
+     "end": 67.49
+    },
+    {
+     "word": "é",
+     "start": 67.49,
+     "end": 67.65
+    },
+    {
+     "word": "de",
+     "start": 67.65,
+     "end": 68.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.69,
+   "end": 69.68,
+   "text": "muitos andares",
+   "words": [
+    {
+     "word": "muitos",
+     "start": 68.69,
+     "end": 68.95
+    },
+    {
+     "word": "andares",
+     "start": 68.95,
+     "end": 69.68
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
