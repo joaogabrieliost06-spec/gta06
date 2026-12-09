@@ -1,0 +1,836 @@
+{
+ "segments": [
+  {
+   "start": 1.87,
+   "end": 2.55,
+   "text": "usando o cérebro",
+   "words": [
+    {
+     "word": "usando",
+     "start": 1.87,
+     "end": 2.01
+    },
+    {
+     "word": "o",
+     "start": 2.01,
+     "end": 2.21
+    },
+    {
+     "word": "cérebro",
+     "start": 2.21,
+     "end": 2.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.59,
+   "end": 3.26,
+   "text": "acho, mano",
+   "words": [
+    {
+     "word": "acho,",
+     "start": 2.59,
+     "end": 2.77
+    },
+    {
+     "word": "mano",
+     "start": 2.89,
+     "end": 3.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.71,
+   "end": 5.47,
+   "text": "Eu tô muito porra",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 4.71,
+     "end": 4.87
+    },
+    {
+     "word": "tô",
+     "start": 4.87,
+     "end": 4.93
+    },
+    {
+     "word": "muito",
+     "start": 4.93,
+     "end": 5.17
+    },
+    {
+     "word": "porra",
+     "start": 5.17,
+     "end": 5.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.51,
+   "end": 6.25,
+   "text": "louca, velho",
+   "words": [
+    {
+     "word": "louca,",
+     "start": 5.51,
+     "end": 5.87
+    },
+    {
+     "word": "velho",
+     "start": 5.99,
+     "end": 6.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.29,
+   "end": 6.87,
+   "text": "Às vezes tem que ter",
+   "words": [
+    {
+     "word": "Às",
+     "start": 6.29,
+     "end": 6.51
+    },
+    {
+     "word": "vezes",
+     "start": 6.51,
+     "end": 6.66
+    },
+    {
+     "word": "tem",
+     "start": 6.66,
+     "end": 6.71
+    },
+    {
+     "word": "que",
+     "start": 6.71,
+     "end": 6.79
+    },
+    {
+     "word": "ter",
+     "start": 6.79,
+     "end": 6.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.91,
+   "end": 7.63,
+   "text": "menos porra e mais",
+   "words": [
+    {
+     "word": "menos",
+     "start": 6.91,
+     "end": 7.13
+    },
+    {
+     "word": "porra",
+     "start": 7.13,
+     "end": 7.43
+    },
+    {
+     "word": "e",
+     "start": 7.43,
+     "end": 7.48
+    },
+    {
+     "word": "mais",
+     "start": 7.48,
+     "end": 7.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.67,
+   "end": 8.27,
+   "text": "louca",
+   "words": [
+    {
+     "word": "louca",
+     "start": 7.67,
+     "end": 8.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.14,
+   "end": 25.43,
+   "text": "Cara, eu tô",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 24.14,
+     "end": 24.46
+    },
+    {
+     "word": "eu",
+     "start": 24.64,
+     "end": 24.76
+    },
+    {
+     "word": "tô",
+     "start": 24.76,
+     "end": 25.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.12,
+   "end": 27.79,
+   "text": "Aqui é onde eu",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 27.12,
+     "end": 27.58
+    },
+    {
+     "word": "é",
+     "start": 27.58,
+     "end": 27.64
+    },
+    {
+     "word": "onde",
+     "start": 27.64,
+     "end": 27.74
+    },
+    {
+     "word": "eu",
+     "start": 27.74,
+     "end": 27.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.8,
+   "end": 28.54,
+   "text": "vou trazer a vitória",
+   "words": [
+    {
+     "word": "vou",
+     "start": 27.8,
+     "end": 27.9
+    },
+    {
+     "word": "trazer",
+     "start": 27.9,
+     "end": 28.14
+    },
+    {
+     "word": "a",
+     "start": 28.14,
+     "end": 28.24
+    },
+    {
+     "word": "vitória",
+     "start": 28.24,
+     "end": 28.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.58,
+   "end": 29.47,
+   "text": "pro time, mano",
+   "words": [
+    {
+     "word": "pro",
+     "start": 28.58,
+     "end": 28.76
+    },
+    {
+     "word": "time,",
+     "start": 28.76,
+     "end": 28.96
+    },
+    {
+     "word": "mano",
+     "start": 29.06,
+     "end": 29.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.68,
+   "end": 32.22,
+   "text": "O time só precisa",
+   "words": [
+    {
+     "word": "O",
+     "start": 31.68,
+     "end": 31.86
+    },
+    {
+     "word": "time",
+     "start": 31.86,
+     "end": 31.92
+    },
+    {
+     "word": "só",
+     "start": 31.92,
+     "end": 32.08
+    },
+    {
+     "word": "precisa",
+     "start": 32.08,
+     "end": 32.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.26,
+   "end": 33.23,
+   "text": "explodir pra mim",
+   "words": [
+    {
+     "word": "explodir",
+     "start": 32.26,
+     "end": 32.64
+    },
+    {
+     "word": "pra",
+     "start": 32.64,
+     "end": 32.78
+    },
+    {
+     "word": "mim",
+     "start": 32.78,
+     "end": 33.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.64,
+   "end": 37.54,
+   "text": "É o sniper ali",
+   "words": [
+    {
+     "word": "É",
+     "start": 36.64,
+     "end": 36.76
+    },
+    {
+     "word": "o",
+     "start": 36.76,
+     "end": 36.84
+    },
+    {
+     "word": "sniper",
+     "start": 36.84,
+     "end": 37.3
+    },
+    {
+     "word": "ali",
+     "start": 37.3,
+     "end": 37.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.58,
+   "end": 38.35,
+   "text": "do Jason",
+   "words": [
+    {
+     "word": "do",
+     "start": 37.58,
+     "end": 37.78
+    },
+    {
+     "word": "Jason",
+     "start": 37.78,
+     "end": 38.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.37,
+   "end": 45.86,
+   "text": "Eles falam que eu",
+   "words": [
+    {
+     "word": "Eles",
+     "start": 45.37,
+     "end": 45.55
+    },
+    {
+     "word": "falam",
+     "start": 45.55,
+     "end": 45.71
+    },
+    {
+     "word": "que",
+     "start": 45.71,
+     "end": 45.81
+    },
+    {
+     "word": "eu",
+     "start": 45.81,
+     "end": 45.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.85,
+   "end": 46.61,
+   "text": "não acerto o tiro",
+   "words": [
+    {
+     "word": "não",
+     "start": 45.85,
+     "end": 45.91
+    },
+    {
+     "word": "acerto",
+     "start": 45.91,
+     "end": 46.21
+    },
+    {
+     "word": "o",
+     "start": 46.21,
+     "end": 46.37
+    },
+    {
+     "word": "tiro",
+     "start": 46.37,
+     "end": 46.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.65,
+   "end": 47.25,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 46.65,
+     "end": 47.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.04,
+   "end": 51.6,
+   "text": "Mano, como que",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 51.04,
+     "end": 51.24
+    },
+    {
+     "word": "como",
+     "start": 51.36,
+     "end": 51.52
+    },
+    {
+     "word": "que",
+     "start": 51.52,
+     "end": 51.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.64,
+   "end": 52.6,
+   "text": "o cara me matou",
+   "words": [
+    {
+     "word": "o",
+     "start": 51.64,
+     "end": 51.72
+    },
+    {
+     "word": "cara",
+     "start": 51.72,
+     "end": 51.9
+    },
+    {
+     "word": "me",
+     "start": 51.9,
+     "end": 52.06
+    },
+    {
+     "word": "matou",
+     "start": 52.06,
+     "end": 52.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.64,
+   "end": 53.29,
+   "text": "velho?",
+   "words": [
+    {
+     "word": "velho?",
+     "start": 52.64,
+     "end": 53.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.0,
+   "end": 69.88,
+   "text": "Meu Deus do céu! Mano",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 69.0,
+     "end": 69.16
+    },
+    {
+     "word": "Deus",
+     "start": 69.16,
+     "end": 69.28
+    },
+    {
+     "word": "do",
+     "start": 69.28,
+     "end": 69.4
+    },
+    {
+     "word": "céu!",
+     "start": 69.4,
+     "end": 69.56
+    },
+    {
+     "word": "Mano",
+     "start": 69.56,
+     "end": 69.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.92,
+   "end": 70.56,
+   "text": "caralho, que vão tá",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 69.92,
+     "end": 70.24
+    },
+    {
+     "word": "que",
+     "start": 70.32,
+     "end": 70.37
+    },
+    {
+     "word": "vão",
+     "start": 70.37,
+     "end": 70.48
+    },
+    {
+     "word": "tá",
+     "start": 70.48,
+     "end": 70.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.6,
+   "end": 71.54,
+   "text": "chupando meu próprio",
+   "words": [
+    {
+     "word": "chupando",
+     "start": 70.6,
+     "end": 70.94
+    },
+    {
+     "word": "meu",
+     "start": 70.94,
+     "end": 71.16
+    },
+    {
+     "word": "próprio",
+     "start": 71.16,
+     "end": 71.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 71.58,
+   "end": 72.27,
+   "text": "tiro",
+   "words": [
+    {
+     "word": "tiro",
+     "start": 71.58,
+     "end": 72.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.21,
+   "end": 75.11,
+   "text": "Mano, sempre que eu",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 74.21,
+     "end": 74.53
+    },
+    {
+     "word": "sempre",
+     "start": 74.59,
+     "end": 74.85
+    },
+    {
+     "word": "que",
+     "start": 74.85,
+     "end": 75.05
+    },
+    {
+     "word": "eu",
+     "start": 75.05,
+     "end": 75.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.15,
+   "end": 75.75,
+   "text": "caio, cara me",
+   "words": [
+    {
+     "word": "caio,",
+     "start": 75.15,
+     "end": 75.41
+    },
+    {
+     "word": "cara",
+     "start": 75.53,
+     "end": 75.65
+    },
+    {
+     "word": "me",
+     "start": 75.65,
+     "end": 75.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.79,
+   "end": 76.99,
+   "text": "levanta, já tem um cara atrás",
+   "words": [
+    {
+     "word": "levanta,",
+     "start": 75.79,
+     "end": 76.27
+    },
+    {
+     "word": "já",
+     "start": 76.31,
+     "end": 76.41
+    },
+    {
+     "word": "tem",
+     "start": 76.41,
+     "end": 76.55
+    },
+    {
+     "word": "um",
+     "start": 76.55,
+     "end": 76.65
+    },
+    {
+     "word": "cara",
+     "start": 76.65,
+     "end": 76.83
+    },
+    {
+     "word": "atrás",
+     "start": 76.83,
+     "end": 76.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.03,
+   "end": 77.89,
+   "text": "de mim pra me derrubar, velho",
+   "words": [
+    {
+     "word": "de",
+     "start": 77.03,
+     "end": 77.13
+    },
+    {
+     "word": "mim",
+     "start": 77.13,
+     "end": 77.19
+    },
+    {
+     "word": "pra",
+     "start": 77.19,
+     "end": 77.31
+    },
+    {
+     "word": "me",
+     "start": 77.31,
+     "end": 77.39
+    },
+    {
+     "word": "derrubar,",
+     "start": 77.39,
+     "end": 77.73
+    },
+    {
+     "word": "velho",
+     "start": 77.75,
+     "end": 77.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.93,
+   "end": 78.53,
+   "text": "de novo",
+   "words": [
+    {
+     "word": "de",
+     "start": 77.93,
+     "end": 77.95
+    },
+    {
+     "word": "novo",
+     "start": 77.95,
+     "end": 78.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.51,
+   "end": 83.62,
+   "text": "Ah lá, acertei tiro",
+   "words": [
+    {
+     "word": "Ah",
+     "start": 82.51,
+     "end": 82.61
+    },
+    {
+     "word": "lá,",
+     "start": 82.61,
+     "end": 82.67
+    },
+    {
+     "word": "acertei",
+     "start": 82.73,
+     "end": 83.15
+    },
+    {
+     "word": "tiro",
+     "start": 83.15,
+     "end": 83.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 86.02,
+   "end": 87.04,
+   "text": "Aí, Sem shield",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 86.02,
+     "end": 86.22
+    },
+    {
+     "word": "Sem",
+     "start": 86.46,
+     "end": 86.66
+    },
+    {
+     "word": "shield",
+     "start": 86.66,
+     "end": 87.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.08,
+   "end": 87.76,
+   "text": "O cara tirei shield",
+   "words": [
+    {
+     "word": "O",
+     "start": 87.08,
+     "end": 87.14
+    },
+    {
+     "word": "cara",
+     "start": 87.14,
+     "end": 87.28
+    },
+    {
+     "word": "tirei",
+     "start": 87.28,
+     "end": 87.54
+    },
+    {
+     "word": "shield",
+     "start": 87.54,
+     "end": 87.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 87.8,
+   "end": 88.57,
+   "text": "dele inteiro",
+   "words": [
+    {
+     "word": "dele",
+     "start": 87.8,
+     "end": 88.0
+    },
+    {
+     "word": "inteiro",
+     "start": 88.0,
+     "end": 88.57
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
