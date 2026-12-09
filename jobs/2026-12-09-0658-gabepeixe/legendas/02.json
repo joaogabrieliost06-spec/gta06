@@ -1,0 +1,803 @@
+{
+ "segments": [
+  {
+   "start": 2.47,
+   "end": 3.0,
+   "text": "Você trouxe o",
+   "words": [
+    {
+     "word": "Você",
+     "start": 2.47,
+     "end": 2.63
+    },
+    {
+     "word": "trouxe",
+     "start": 2.63,
+     "end": 2.95
+    },
+    {
+     "word": "o",
+     "start": 2.95,
+     "end": 3.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.01,
+   "end": 3.67,
+   "text": "que para nós aí?",
+   "words": [
+    {
+     "word": "que",
+     "start": 3.01,
+     "end": 3.11
+    },
+    {
+     "word": "para",
+     "start": 3.11,
+     "end": 3.25
+    },
+    {
+     "word": "nós",
+     "start": 3.25,
+     "end": 3.49
+    },
+    {
+     "word": "aí?",
+     "start": 3.49,
+     "end": 3.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.71,
+   "end": 4.88,
+   "text": "Trouxe o Chucrimo",
+   "words": [
+    {
+     "word": "Trouxe",
+     "start": 3.71,
+     "end": 3.99
+    },
+    {
+     "word": "o",
+     "start": 3.99,
+     "end": 4.17
+    },
+    {
+     "word": "Chucrimo",
+     "start": 4.17,
+     "end": 4.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.17,
+   "end": 5.79,
+   "text": "Chucrimo?",
+   "words": [
+    {
+     "word": "Chucrimo?",
+     "start": 5.17,
+     "end": 5.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.83,
+   "end": 6.46,
+   "text": "Chucrimo",
+   "words": [
+    {
+     "word": "Chucrimo",
+     "start": 5.83,
+     "end": 6.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.53,
+   "end": 7.23,
+   "text": "Vamos ver",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 6.53,
+     "end": 6.83
+    },
+    {
+     "word": "ver",
+     "start": 6.83,
+     "end": 7.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.27,
+   "end": 8.35,
+   "text": "Um bolinho",
+   "words": [
+    {
+     "word": "Um",
+     "start": 7.27,
+     "end": 7.65
+    },
+    {
+     "word": "bolinho",
+     "start": 7.83,
+     "end": 8.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.39,
+   "end": 9.21,
+   "text": "Um bolinho",
+   "words": [
+    {
+     "word": "Um",
+     "start": 8.39,
+     "end": 8.77
+    },
+    {
+     "word": "bolinho",
+     "start": 8.95,
+     "end": 9.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.25,
+   "end": 10.06,
+   "text": "com creme",
+   "words": [
+    {
+     "word": "com",
+     "start": 9.25,
+     "end": 9.43
+    },
+    {
+     "word": "creme",
+     "start": 9.43,
+     "end": 10.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.43,
+   "end": 11.22,
+   "text": "Cadê? Cadê?",
+   "words": [
+    {
+     "word": "Cadê?",
+     "start": 10.43,
+     "end": 10.63
+    },
+    {
+     "word": "Cadê?",
+     "start": 10.79,
+     "end": 11.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.73,
+   "end": 13.94,
+   "text": "Olha o",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 11.73,
+     "end": 12.03
+    },
+    {
+     "word": "o",
+     "start": 12.03,
+     "end": 13.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.61,
+   "end": 15.25,
+   "text": "bagulho. Tudo numa caixa",
+   "words": [
+    {
+     "word": "bagulho.",
+     "start": 14.61,
+     "end": 14.81
+    },
+    {
+     "word": "Tudo",
+     "start": 14.93,
+     "end": 14.98
+    },
+    {
+     "word": "numa",
+     "start": 14.98,
+     "end": 15.15
+    },
+    {
+     "word": "caixa",
+     "start": 15.15,
+     "end": 15.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.29,
+   "end": 15.89,
+   "text": "bonita",
+   "words": [
+    {
+     "word": "bonita",
+     "start": 15.29,
+     "end": 15.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.77,
+   "end": 17.4,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 16.77,
+     "end": 17.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.83,
+   "end": 18.55,
+   "text": "Calma, deixa eu ver",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 17.83,
+     "end": 18.21
+    },
+    {
+     "word": "deixa",
+     "start": 18.21,
+     "end": 18.37
+    },
+    {
+     "word": "eu",
+     "start": 18.37,
+     "end": 18.47
+    },
+    {
+     "word": "ver",
+     "start": 18.47,
+     "end": 18.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.59,
+   "end": 19.19,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 18.59,
+     "end": 19.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.99,
+   "end": 21.88,
+   "text": "Nossa, mano",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 20.99,
+     "end": 21.37
+    },
+    {
+     "word": "mano",
+     "start": 21.55,
+     "end": 21.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.34,
+   "end": 23.2,
+   "text": "Cadê? Pega umzinho",
+   "words": [
+    {
+     "word": "Cadê?",
+     "start": 22.34,
+     "end": 22.5
+    },
+    {
+     "word": "Pega",
+     "start": 22.5,
+     "end": 22.82
+    },
+    {
+     "word": "umzinho",
+     "start": 22.82,
+     "end": 23.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.24,
+   "end": 24.13,
+   "text": "Tipo um cupcake?",
+   "words": [
+    {
+     "word": "Tipo",
+     "start": 23.24,
+     "end": 23.44
+    },
+    {
+     "word": "um",
+     "start": 23.44,
+     "end": 23.52
+    },
+    {
+     "word": "cupcake?",
+     "start": 23.52,
+     "end": 24.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.57,
+   "end": 26.48,
+   "text": "Um cupcake com creme",
+   "words": [
+    {
+     "word": "Um",
+     "start": 24.57,
+     "end": 24.95
+    },
+    {
+     "word": "cupcake",
+     "start": 24.95,
+     "end": 25.45
+    },
+    {
+     "word": "com",
+     "start": 25.45,
+     "end": 26.09
+    },
+    {
+     "word": "creme",
+     "start": 26.14,
+     "end": 26.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.52,
+   "end": 27.12,
+   "text": "assim",
+   "words": [
+    {
+     "word": "assim",
+     "start": 26.52,
+     "end": 27.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.94,
+   "end": 28.72,
+   "text": "Cadê? Joga um para",
+   "words": [
+    {
+     "word": "Cadê?",
+     "start": 27.94,
+     "end": 28.32
+    },
+    {
+     "word": "Joga",
+     "start": 28.38,
+     "end": 28.56
+    },
+    {
+     "word": "um",
+     "start": 28.56,
+     "end": 28.64
+    },
+    {
+     "word": "para",
+     "start": 28.64,
+     "end": 28.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.76,
+   "end": 29.3,
+   "text": "nós aqui, joga",
+   "words": [
+    {
+     "word": "nós",
+     "start": 28.76,
+     "end": 28.96
+    },
+    {
+     "word": "aqui,",
+     "start": 28.96,
+     "end": 29.1
+    },
+    {
+     "word": "joga",
+     "start": 29.16,
+     "end": 29.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.34,
+   "end": 30.05,
+   "text": "um para nós, pai",
+   "words": [
+    {
+     "word": "um",
+     "start": 29.34,
+     "end": 29.36
+    },
+    {
+     "word": "para",
+     "start": 29.36,
+     "end": 29.46
+    },
+    {
+     "word": "nós,",
+     "start": 29.46,
+     "end": 29.64
+    },
+    {
+     "word": "pai",
+     "start": 29.74,
+     "end": 30.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.89,
+   "end": 31.79,
+   "text": "Joga um para nós, joga para",
+   "words": [
+    {
+     "word": "Joga",
+     "start": 30.89,
+     "end": 31.27
+    },
+    {
+     "word": "um",
+     "start": 31.27,
+     "end": 31.33
+    },
+    {
+     "word": "para",
+     "start": 31.33,
+     "end": 31.41
+    },
+    {
+     "word": "nós,",
+     "start": 31.41,
+     "end": 31.55
+    },
+    {
+     "word": "joga",
+     "start": 31.57,
+     "end": 31.73
+    },
+    {
+     "word": "para",
+     "start": 31.73,
+     "end": 31.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.83,
+   "end": 32.32,
+   "text": "nós, joga um para",
+   "words": [
+    {
+     "word": "nós,",
+     "start": 31.83,
+     "end": 31.99
+    },
+    {
+     "word": "joga",
+     "start": 32.03,
+     "end": 32.17
+    },
+    {
+     "word": "um",
+     "start": 32.17,
+     "end": 32.27
+    },
+    {
+     "word": "para",
+     "start": 32.27,
+     "end": 32.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.29,
+   "end": 32.89,
+   "text": "nós",
+   "words": [
+    {
+     "word": "nós",
+     "start": 32.29,
+     "end": 32.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.57,
+   "end": 34.2,
+   "text": "Aí",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 33.57,
+     "end": 34.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.53,
+   "end": 35.61,
+   "text": "que maravilha",
+   "words": [
+    {
+     "word": "que",
+     "start": 34.53,
+     "end": 34.67
+    },
+    {
+     "word": "maravilha",
+     "start": 34.67,
+     "end": 35.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.65,
+   "end": 36.25,
+   "text": "Nossa, maluco",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 35.65,
+     "end": 35.91
+    },
+    {
+     "word": "maluco",
+     "start": 35.93,
+     "end": 36.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.29,
+   "end": 38.14,
+   "text": "Ô louco",
+   "words": [
+    {
+     "word": "Ô",
+     "start": 36.29,
+     "end": 36.53
+    },
+    {
+     "word": "louco",
+     "start": 36.53,
+     "end": 38.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.16,
+   "end": 40.33,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 39.16,
+     "end": 40.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.25,
+   "end": 58.85,
+   "text": "o melhor doce",
+   "words": [
+    {
+     "word": "o",
+     "start": 58.25,
+     "end": 58.41
+    },
+    {
+     "word": "melhor",
+     "start": 58.41,
+     "end": 58.57
+    },
+    {
+     "word": "doce",
+     "start": 58.57,
+     "end": 58.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.89,
+   "end": 59.47,
+   "text": "que eu comi aqui",
+   "words": [
+    {
+     "word": "que",
+     "start": 58.89,
+     "end": 59.01
+    },
+    {
+     "word": "eu",
+     "start": 59.01,
+     "end": 59.09
+    },
+    {
+     "word": "comi",
+     "start": 59.09,
+     "end": 59.35
+    },
+    {
+     "word": "aqui",
+     "start": 59.35,
+     "end": 59.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.51,
+   "end": 61.11,
+   "text": "no Japão o melhor",
+   "words": [
+    {
+     "word": "no",
+     "start": 59.51,
+     "end": 59.65
+    },
+    {
+     "word": "Japão",
+     "start": 59.65,
+     "end": 60.01
+    },
+    {
+     "word": "o",
+     "start": 60.01,
+     "end": 60.29
+    },
+    {
+     "word": "melhor",
+     "start": 60.29,
+     "end": 61.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.15,
+   "end": 62.2,
+   "text": "doce que eu comi",
+   "words": [
+    {
+     "word": "doce",
+     "start": 61.15,
+     "end": 61.49
+    },
+    {
+     "word": "que",
+     "start": 61.49,
+     "end": 61.61
+    },
+    {
+     "word": "eu",
+     "start": 61.61,
+     "end": 61.67
+    },
+    {
+     "word": "comi",
+     "start": 61.67,
+     "end": 62.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.57,
+   "end": 64.47,
+   "text": "moleque isso aqui",
+   "words": [
+    {
+     "word": "moleque",
+     "start": 63.57,
+     "end": 64.21
+    },
+    {
+     "word": "isso",
+     "start": 64.21,
+     "end": 64.37
+    },
+    {
+     "word": "aqui",
+     "start": 64.37,
+     "end": 64.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.51,
+   "end": 65.36,
+   "text": "é muito bom",
+   "words": [
+    {
+     "word": "é",
+     "start": 64.51,
+     "end": 64.59
+    },
+    {
+     "word": "muito",
+     "start": 64.59,
+     "end": 64.83
+    },
+    {
+     "word": "bom",
+     "start": 64.83,
+     "end": 65.36
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
