@@ -1,0 +1,850 @@
+{
+ "segments": [
+  {
+   "start": 2.6,
+   "end": 3.22,
+   "text": "Não, mano, é três",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 2.6,
+     "end": 2.82
+    },
+    {
+     "word": "mano,",
+     "start": 2.9,
+     "end": 2.96
+    },
+    {
+     "word": "é",
+     "start": 3.06,
+     "end": 3.11
+    },
+    {
+     "word": "três",
+     "start": 3.11,
+     "end": 3.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.26,
+   "end": 3.88,
+   "text": "horas de loading",
+   "words": [
+    {
+     "word": "horas",
+     "start": 3.26,
+     "end": 3.46
+    },
+    {
+     "word": "de",
+     "start": 3.46,
+     "end": 3.6
+    },
+    {
+     "word": "loading",
+     "start": 3.6,
+     "end": 3.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.92,
+   "end": 4.52,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 3.92,
+     "end": 4.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.33,
+   "end": 11.58,
+   "text": "Três horas de loading, mano",
+   "words": [
+    {
+     "word": "Três",
+     "start": 10.33,
+     "end": 10.53
+    },
+    {
+     "word": "horas",
+     "start": 10.53,
+     "end": 10.69
+    },
+    {
+     "word": "de",
+     "start": 10.69,
+     "end": 10.83
+    },
+    {
+     "word": "loading,",
+     "start": 10.83,
+     "end": 11.07
+    },
+    {
+     "word": "mano",
+     "start": 11.19,
+     "end": 11.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.88,
+   "end": 13.7,
+   "text": "o problema pra mim",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.88,
+     "end": 13.02
+    },
+    {
+     "word": "problema",
+     "start": 13.02,
+     "end": 13.38
+    },
+    {
+     "word": "pra",
+     "start": 13.38,
+     "end": 13.62
+    },
+    {
+     "word": "mim",
+     "start": 13.62,
+     "end": 13.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.74,
+   "end": 14.58,
+   "text": "desses jogos assim",
+   "words": [
+    {
+     "word": "desses",
+     "start": 13.74,
+     "end": 13.94
+    },
+    {
+     "word": "jogos",
+     "start": 13.94,
+     "end": 14.24
+    },
+    {
+     "word": "assim",
+     "start": 14.24,
+     "end": 14.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.62,
+   "end": 15.24,
+   "text": "esse loading, mano",
+   "words": [
+    {
+     "word": "esse",
+     "start": 14.62,
+     "end": 14.78
+    },
+    {
+     "word": "loading,",
+     "start": 14.78,
+     "end": 15.1
+    },
+    {
+     "word": "mano",
+     "start": 15.18,
+     "end": 15.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.28,
+   "end": 16.02,
+   "text": "é três horas achando",
+   "words": [
+    {
+     "word": "é",
+     "start": 15.28,
+     "end": 15.4
+    },
+    {
+     "word": "três",
+     "start": 15.4,
+     "end": 15.62
+    },
+    {
+     "word": "horas",
+     "start": 15.62,
+     "end": 15.8
+    },
+    {
+     "word": "achando",
+     "start": 15.8,
+     "end": 16.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.06,
+   "end": 16.62,
+   "text": "o jogo, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.06,
+     "end": 16.22
+    },
+    {
+     "word": "jogo,",
+     "start": 16.22,
+     "end": 16.42
+    },
+    {
+     "word": "mano",
+     "start": 16.5,
+     "end": 16.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.66,
+   "end": 17.55,
+   "text": "A gente tá",
+   "words": [
+    {
+     "word": "A",
+     "start": 16.66,
+     "end": 17.06
+    },
+    {
+     "word": "gente",
+     "start": 17.4,
+     "end": 17.5
+    },
+    {
+     "word": "tá",
+     "start": 17.5,
+     "end": 17.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.58,
+   "end": 18.57,
+   "text": "na época do TikTok",
+   "words": [
+    {
+     "word": "na",
+     "start": 17.58,
+     "end": 17.68
+    },
+    {
+     "word": "época",
+     "start": 17.68,
+     "end": 17.84
+    },
+    {
+     "word": "do",
+     "start": 17.84,
+     "end": 18.0
+    },
+    {
+     "word": "TikTok",
+     "start": 18.0,
+     "end": 18.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.64,
+   "end": 19.24,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 18.64,
+     "end": 19.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.28,
+   "end": 22.22,
+   "text": "TikTok tá acabando",
+   "words": [
+    {
+     "word": "TikTok",
+     "start": 21.28,
+     "end": 21.68
+    },
+    {
+     "word": "tá",
+     "start": 21.68,
+     "end": 21.88
+    },
+    {
+     "word": "acabando",
+     "start": 21.88,
+     "end": 22.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.26,
+   "end": 22.96,
+   "text": "comigo mesmo, isso",
+   "words": [
+    {
+     "word": "comigo",
+     "start": 22.26,
+     "end": 22.5
+    },
+    {
+     "word": "mesmo,",
+     "start": 22.5,
+     "end": 22.8
+    },
+    {
+     "word": "isso",
+     "start": 22.8,
+     "end": 22.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.0,
+   "end": 23.5,
+   "text": "que eu nem uso",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.0,
+     "end": 23.08
+    },
+    {
+     "word": "eu",
+     "start": 23.08,
+     "end": 23.14
+    },
+    {
+     "word": "nem",
+     "start": 23.14,
+     "end": 23.26
+    },
+    {
+     "word": "uso",
+     "start": 23.26,
+     "end": 23.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.54,
+   "end": 24.55,
+   "text": "imagina se eu usasse",
+   "words": [
+    {
+     "word": "imagina",
+     "start": 23.54,
+     "end": 23.72
+    },
+    {
+     "word": "se",
+     "start": 23.72,
+     "end": 23.88
+    },
+    {
+     "word": "eu",
+     "start": 23.88,
+     "end": 23.94
+    },
+    {
+     "word": "usasse",
+     "start": 23.94,
+     "end": 24.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.27,
+   "end": 28.28,
+   "text": "Achou, hein?",
+   "words": [
+    {
+     "word": "Achou,",
+     "start": 27.27,
+     "end": 27.89
+    },
+    {
+     "word": "hein?",
+     "start": 27.93,
+     "end": 28.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.64,
+   "end": 29.55,
+   "text": "Nice A",
+   "words": [
+    {
+     "word": "Nice",
+     "start": 28.64,
+     "end": 28.86
+    },
+    {
+     "word": "A",
+     "start": 28.86,
+     "end": 29.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.42,
+   "end": 34.4,
+   "text": "maioria tá jogando",
+   "words": [
+    {
+     "word": "maioria",
+     "start": 33.42,
+     "end": 33.72
+    },
+    {
+     "word": "tá",
+     "start": 33.72,
+     "end": 34.02
+    },
+    {
+     "word": "jogando",
+     "start": 34.02,
+     "end": 34.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.44,
+   "end": 35.31,
+   "text": "no perímetro, que",
+   "words": [
+    {
+     "word": "no",
+     "start": 34.44,
+     "end": 34.62
+    },
+    {
+     "word": "perímetro,",
+     "start": 34.62,
+     "end": 35.14
+    },
+    {
+     "word": "que",
+     "start": 35.26,
+     "end": 35.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.3,
+   "end": 36.38,
+   "text": "é o mapa atualizado",
+   "words": [
+    {
+     "word": "é",
+     "start": 35.3,
+     "end": 35.36
+    },
+    {
+     "word": "o",
+     "start": 35.36,
+     "end": 35.42
+    },
+    {
+     "word": "mapa",
+     "start": 35.42,
+     "end": 35.6
+    },
+    {
+     "word": "atualizado",
+     "start": 35.6,
+     "end": 36.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.42,
+   "end": 37.25,
+   "text": "Pô",
+   "words": [
+    {
+     "word": "Pô",
+     "start": 36.42,
+     "end": 37.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.96,
+   "end": 39.44,
+   "text": "mano, vocês só me avisam agora, mudou",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 37.96,
+     "end": 38.02
+    },
+    {
+     "word": "vocês",
+     "start": 38.02,
+     "end": 38.14
+    },
+    {
+     "word": "só",
+     "start": 38.14,
+     "end": 38.3
+    },
+    {
+     "word": "me",
+     "start": 38.3,
+     "end": 38.42
+    },
+    {
+     "word": "avisam",
+     "start": 38.42,
+     "end": 38.72
+    },
+    {
+     "word": "agora,",
+     "start": 38.72,
+     "end": 39.1
+    },
+    {
+     "word": "mudou",
+     "start": 39.14,
+     "end": 39.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.48,
+   "end": 40.61,
+   "text": "o perímetro, então?",
+   "words": [
+    {
+     "word": "o",
+     "start": 39.48,
+     "end": 39.62
+    },
+    {
+     "word": "perímetro,",
+     "start": 39.62,
+     "end": 40.1
+    },
+    {
+     "word": "então?",
+     "start": 40.16,
+     "end": 40.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.12,
+   "end": 41.78,
+   "text": "Não, na próxima eu",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 41.12,
+     "end": 41.3
+    },
+    {
+     "word": "na",
+     "start": 41.32,
+     "end": 41.44
+    },
+    {
+     "word": "próxima",
+     "start": 41.44,
+     "end": 41.68
+    },
+    {
+     "word": "eu",
+     "start": 41.68,
+     "end": 41.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.82,
+   "end": 42.77,
+   "text": "vou no perímetro",
+   "words": [
+    {
+     "word": "vou",
+     "start": 41.82,
+     "end": 41.92
+    },
+    {
+     "word": "no",
+     "start": 41.92,
+     "end": 42.02
+    },
+    {
+     "word": "perímetro",
+     "start": 42.02,
+     "end": 42.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.11,
+   "end": 44.81,
+   "text": "Pô, não botei",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 44.11,
+     "end": 44.47
+    },
+    {
+     "word": "não",
+     "start": 44.49,
+     "end": 44.59
+    },
+    {
+     "word": "botei",
+     "start": 44.59,
+     "end": 44.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.85,
+   "end": 45.89,
+   "text": "um contrato, velho",
+   "words": [
+    {
+     "word": "um",
+     "start": 44.85,
+     "end": 44.95
+    },
+    {
+     "word": "contrato,",
+     "start": 44.95,
+     "end": 45.53
+    },
+    {
+     "word": "velho",
+     "start": 45.63,
+     "end": 45.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.93,
+   "end": 46.53,
+   "text": "burro",
+   "words": [
+    {
+     "word": "burro",
+     "start": 45.93,
+     "end": 46.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.81,
+   "end": 50.89,
+   "text": "Que beleza, hein",
+   "words": [
+    {
+     "word": "Que",
+     "start": 49.81,
+     "end": 50.15
+    },
+    {
+     "word": "beleza,",
+     "start": 50.15,
+     "end": 50.61
+    },
+    {
+     "word": "hein",
+     "start": 50.71,
+     "end": 50.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.93,
+   "end": 51.53,
+   "text": "VX?",
+   "words": [
+    {
+     "word": "VX?",
+     "start": 50.93,
+     "end": 51.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.57,
+   "end": 62.64,
+   "text": "Ah, vamos lá, chat",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 61.57,
+     "end": 61.67
+    },
+    {
+     "word": "vamos",
+     "start": 61.75,
+     "end": 61.85
+    },
+    {
+     "word": "lá,",
+     "start": 61.85,
+     "end": 61.97
+    },
+    {
+     "word": "chat",
+     "start": 62.09,
+     "end": 62.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.02,
+   "end": 65.9,
+   "text": "Agora PVP honesto",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 63.02,
+     "end": 63.98
+    },
+    {
+     "word": "PVP",
+     "start": 63.98,
+     "end": 64.96
+    },
+    {
+     "word": "honesto",
+     "start": 64.96,
+     "end": 65.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.94,
+   "end": 66.66,
+   "text": "Não tem muito",
+   "words": [
+    {
+     "word": "Não",
+     "start": 65.94,
+     "end": 66.24
+    },
+    {
+     "word": "tem",
+     "start": 66.24,
+     "end": 66.48
+    },
+    {
+     "word": "muito",
+     "start": 66.48,
+     "end": 66.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.7,
+   "end": 67.3,
+   "text": "que falar",
+   "words": [
+    {
+     "word": "que",
+     "start": 66.7,
+     "end": 66.82
+    },
+    {
+     "word": "falar",
+     "start": 66.82,
+     "end": 67.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.81,
+   "end": 73.6,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 72.81,
+     "end": 73.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.75,
+   "end": 74.74,
+   "text": "colonos, mano",
+   "words": [
+    {
+     "word": "colonos,",
+     "start": 73.75,
+     "end": 74.29
+    },
+    {
+     "word": "mano",
+     "start": 74.33,
+     "end": 74.74
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

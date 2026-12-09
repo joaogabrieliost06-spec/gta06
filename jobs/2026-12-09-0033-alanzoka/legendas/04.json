@@ -1,0 +1,1129 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.31,
+   "text": "Vou com essa daqui",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 0.2,
+     "end": 0.42
+    },
+    {
+     "word": "com",
+     "start": 0.42,
+     "end": 0.58
+    },
+    {
+     "word": "essa",
+     "start": 0.58,
+     "end": 0.68
+    },
+    {
+     "word": "daqui",
+     "start": 0.68,
+     "end": 1.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.53,
+   "end": 2.51,
+   "text": "melhorar armamento",
+   "words": [
+    {
+     "word": "melhorar",
+     "start": 1.53,
+     "end": 1.93
+    },
+    {
+     "word": "armamento",
+     "start": 1.93,
+     "end": 2.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.55,
+   "end": 3.47,
+   "text": "o que eu preciso pra melhorar?",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.55,
+     "end": 2.63
+    },
+    {
+     "word": "que",
+     "start": 2.63,
+     "end": 2.78
+    },
+    {
+     "word": "eu",
+     "start": 2.78,
+     "end": 2.83
+    },
+    {
+     "word": "preciso",
+     "start": 2.83,
+     "end": 2.89
+    },
+    {
+     "word": "pra",
+     "start": 2.89,
+     "end": 3.03
+    },
+    {
+     "word": "melhorar?",
+     "start": 3.03,
+     "end": 3.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.51,
+   "end": 4.06,
+   "text": "Ah, melhorar isso",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 3.51,
+     "end": 3.63
+    },
+    {
+     "word": "melhorar",
+     "start": 3.71,
+     "end": 4.01
+    },
+    {
+     "word": "isso",
+     "start": 4.01,
+     "end": 4.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.09,
+   "end": 4.69,
+   "text": "daqui",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 4.09,
+     "end": 4.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.92,
+   "end": 6.78,
+   "text": "Ah, agora eu",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 5.92,
+     "end": 6.24
+    },
+    {
+     "word": "agora",
+     "start": 6.54,
+     "end": 6.72
+    },
+    {
+     "word": "eu",
+     "start": 6.72,
+     "end": 6.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.82,
+   "end": 8.28,
+   "text": "entendi, agora eu",
+   "words": [
+    {
+     "word": "entendi,",
+     "start": 6.82,
+     "end": 7.5
+    },
+    {
+     "word": "agora",
+     "start": 7.94,
+     "end": 8.18
+    },
+    {
+     "word": "eu",
+     "start": 8.18,
+     "end": 8.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.32,
+   "end": 9.2,
+   "text": "entendi pra que",
+   "words": [
+    {
+     "word": "entendi",
+     "start": 8.32,
+     "end": 8.9
+    },
+    {
+     "word": "pra",
+     "start": 8.9,
+     "end": 9.1
+    },
+    {
+     "word": "que",
+     "start": 9.1,
+     "end": 9.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.24,
+   "end": 10.34,
+   "text": "que serve isso",
+   "words": [
+    {
+     "word": "que",
+     "start": 9.24,
+     "end": 9.36
+    },
+    {
+     "word": "serve",
+     "start": 9.36,
+     "end": 9.68
+    },
+    {
+     "word": "isso",
+     "start": 9.68,
+     "end": 10.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.38,
+   "end": 11.43,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 10.38,
+     "end": 11.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.6,
+   "end": 14.77,
+   "text": "eu entendi",
+   "words": [
+    {
+     "word": "eu",
+     "start": 13.6,
+     "end": 13.78
+    },
+    {
+     "word": "entendi",
+     "start": 13.78,
+     "end": 14.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.98,
+   "end": 20.51,
+   "text": "agora eu entendi",
+   "words": [
+    {
+     "word": "agora",
+     "start": 18.98,
+     "end": 19.4
+    },
+    {
+     "word": "eu",
+     "start": 19.4,
+     "end": 19.54
+    },
+    {
+     "word": "entendi",
+     "start": 19.54,
+     "end": 20.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.12,
+   "end": 24.02,
+   "text": "Agora eu entendi",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 23.12,
+     "end": 23.44
+    },
+    {
+     "word": "eu",
+     "start": 23.44,
+     "end": 23.52
+    },
+    {
+     "word": "entendi",
+     "start": 23.52,
+     "end": 24.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.06,
+   "end": 24.58,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 24.06,
+     "end": 24.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.62,
+   "end": 25.3,
+   "text": "se eu vier aqui",
+   "words": [
+    {
+     "word": "se",
+     "start": 24.62,
+     "end": 24.88
+    },
+    {
+     "word": "eu",
+     "start": 24.88,
+     "end": 25.02
+    },
+    {
+     "word": "vier",
+     "start": 25.02,
+     "end": 25.14
+    },
+    {
+     "word": "aqui",
+     "start": 25.14,
+     "end": 25.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.34,
+   "end": 26.0,
+   "text": "escolher, ó, eu",
+   "words": [
+    {
+     "word": "escolher,",
+     "start": 25.34,
+     "end": 25.82
+    },
+    {
+     "word": "ó,",
+     "start": 25.9,
+     "end": 25.95
+    },
+    {
+     "word": "eu",
+     "start": 25.95,
+     "end": 26.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.02,
+   "end": 27.23,
+   "text": "tenho duas armas",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 26.02,
+     "end": 26.14
+    },
+    {
+     "word": "duas",
+     "start": 26.14,
+     "end": 26.48
+    },
+    {
+     "word": "armas",
+     "start": 26.48,
+     "end": 27.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.63,
+   "end": 28.23,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 27.63,
+     "end": 28.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.65,
+   "end": 30.29,
+   "text": "eu vou de aracne",
+   "words": [
+    {
+     "word": "eu",
+     "start": 29.65,
+     "end": 29.71
+    },
+    {
+     "word": "vou",
+     "start": 29.71,
+     "end": 29.79
+    },
+    {
+     "word": "de",
+     "start": 29.79,
+     "end": 29.89
+    },
+    {
+     "word": "aracne",
+     "start": 29.89,
+     "end": 30.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.33,
+   "end": 31.13,
+   "text": "mano, uma pistolinha",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 30.33,
+     "end": 30.45
+    },
+    {
+     "word": "uma",
+     "start": 30.59,
+     "end": 30.69
+    },
+    {
+     "word": "pistolinha",
+     "start": 30.69,
+     "end": 31.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.17,
+   "end": 31.96,
+   "text": "insana",
+   "words": [
+    {
+     "word": "insana",
+     "start": 31.17,
+     "end": 31.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.26,
+   "end": 32.96,
+   "text": "que é a pô, de um fuzil",
+   "words": [
+    {
+     "word": "que",
+     "start": 32.26,
+     "end": 32.28
+    },
+    {
+     "word": "é",
+     "start": 32.28,
+     "end": 32.36
+    },
+    {
+     "word": "a",
+     "start": 32.36,
+     "end": 32.44
+    },
+    {
+     "word": "pô,",
+     "start": 32.44,
+     "end": 32.54
+    },
+    {
+     "word": "de",
+     "start": 32.6,
+     "end": 32.65
+    },
+    {
+     "word": "um",
+     "start": 32.65,
+     "end": 32.7
+    },
+    {
+     "word": "fuzil",
+     "start": 32.7,
+     "end": 32.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.0,
+   "end": 33.71,
+   "text": "de precisão, vou",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.0,
+     "end": 33.12
+    },
+    {
+     "word": "precisão,",
+     "start": 33.12,
+     "end": 33.58
+    },
+    {
+     "word": "vou",
+     "start": 33.66,
+     "end": 33.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.72,
+   "end": 34.47,
+   "text": "de aracne",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.72,
+     "end": 33.84
+    },
+    {
+     "word": "aracne",
+     "start": 33.84,
+     "end": 34.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.01,
+   "end": 35.57,
+   "text": "Preenchimento",
+   "words": [
+    {
+     "word": "Preenchimento",
+     "start": 35.01,
+     "end": 35.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.61,
+   "end": 36.23,
+   "text": "de equipe, não",
+   "words": [
+    {
+     "word": "de",
+     "start": 35.61,
+     "end": 35.77
+    },
+    {
+     "word": "equipe,",
+     "start": 35.77,
+     "end": 36.05
+    },
+    {
+     "word": "não",
+     "start": 36.15,
+     "end": 36.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.27,
+   "end": 36.97,
+   "text": "quero solo, quero",
+   "words": [
+    {
+     "word": "quero",
+     "start": 36.27,
+     "end": 36.43
+    },
+    {
+     "word": "solo,",
+     "start": 36.43,
+     "end": 36.77
+    },
+    {
+     "word": "quero",
+     "start": 36.87,
+     "end": 36.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.01,
+   "end": 37.99,
+   "text": "solo, Stage, Next",
+   "words": [
+    {
+     "word": "solo,",
+     "start": 37.01,
+     "end": 37.27
+    },
+    {
+     "word": "Stage,",
+     "start": 37.51,
+     "end": 37.79
+    },
+    {
+     "word": "Next",
+     "start": 37.87,
+     "end": 37.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.03,
+   "end": 38.63,
+   "text": "Stage",
+   "words": [
+    {
+     "word": "Stage",
+     "start": 38.03,
+     "end": 38.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.39,
+   "end": 40.83,
+   "text": "Agora eu entendi",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 39.39,
+     "end": 40.03
+    },
+    {
+     "word": "eu",
+     "start": 40.03,
+     "end": 40.23
+    },
+    {
+     "word": "entendi",
+     "start": 40.23,
+     "end": 40.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.87,
+   "end": 41.35,
+   "text": "mano É tipo",
+   "words": [
+    {
+     "word": "mano",
+     "start": 40.87,
+     "end": 41.09
+    },
+    {
+     "word": "É",
+     "start": 41.09,
+     "end": 41.21
+    },
+    {
+     "word": "tipo",
+     "start": 41.21,
+     "end": 41.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.39,
+   "end": 42.41,
+   "text": "o Destiny só",
+   "words": [
+    {
+     "word": "o",
+     "start": 41.39,
+     "end": 41.61
+    },
+    {
+     "word": "Destiny",
+     "start": 41.61,
+     "end": 42.19
+    },
+    {
+     "word": "só",
+     "start": 42.19,
+     "end": 42.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.45,
+   "end": 42.95,
+   "text": "que, né Com",
+   "words": [
+    {
+     "word": "que,",
+     "start": 42.45,
+     "end": 42.65
+    },
+    {
+     "word": "né",
+     "start": 42.69,
+     "end": 42.77
+    },
+    {
+     "word": "Com",
+     "start": 42.77,
+     "end": 42.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.99,
+   "end": 43.55,
+   "text": "o armamento",
+   "words": [
+    {
+     "word": "o",
+     "start": 42.99,
+     "end": 43.11
+    },
+    {
+     "word": "armamento",
+     "start": 43.11,
+     "end": 43.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.59,
+   "end": 44.57,
+   "text": "dos caras Agora eu",
+   "words": [
+    {
+     "word": "dos",
+     "start": 43.59,
+     "end": 43.85
+    },
+    {
+     "word": "caras",
+     "start": 43.85,
+     "end": 44.29
+    },
+    {
+     "word": "Agora",
+     "start": 44.29,
+     "end": 44.47
+    },
+    {
+     "word": "eu",
+     "start": 44.47,
+     "end": 44.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.61,
+   "end": 45.26,
+   "text": "entendi como é",
+   "words": [
+    {
+     "word": "entendi",
+     "start": 44.61,
+     "end": 45.03
+    },
+    {
+     "word": "como",
+     "start": 45.03,
+     "end": 45.21
+    },
+    {
+     "word": "é",
+     "start": 45.21,
+     "end": 45.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.29,
+   "end": 45.97,
+   "text": "que funciona, você",
+   "words": [
+    {
+     "word": "que",
+     "start": 45.29,
+     "end": 45.35
+    },
+    {
+     "word": "funciona,",
+     "start": 45.35,
+     "end": 45.83
+    },
+    {
+     "word": "você",
+     "start": 45.87,
+     "end": 45.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.01,
+   "end": 46.61,
+   "text": "viu?",
+   "words": [
+    {
+     "word": "viu?",
+     "start": 46.01,
+     "end": 46.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.78,
+   "end": 48.71,
+   "text": "Na vida, velho Tem",
+   "words": [
+    {
+     "word": "Na",
+     "start": 46.78,
+     "end": 47.1
+    },
+    {
+     "word": "vida,",
+     "start": 47.1,
+     "end": 47.54
+    },
+    {
+     "word": "velho",
+     "start": 47.66,
+     "end": 48.04
+    },
+    {
+     "word": "Tem",
+     "start": 48.47,
+     "end": 48.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.75,
+   "end": 50.58,
+   "text": "coisas que a gente",
+   "words": [
+    {
+     "word": "coisas",
+     "start": 48.75,
+     "end": 49.29
+    },
+    {
+     "word": "que",
+     "start": 49.29,
+     "end": 49.79
+    },
+    {
+     "word": "a",
+     "start": 50.2,
+     "end": 50.34
+    },
+    {
+     "word": "gente",
+     "start": 50.34,
+     "end": 50.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.62,
+   "end": 51.75,
+   "text": "não aprende, mano",
+   "words": [
+    {
+     "word": "não",
+     "start": 50.62,
+     "end": 50.8
+    },
+    {
+     "word": "aprende,",
+     "start": 50.8,
+     "end": 51.32
+    },
+    {
+     "word": "mano",
+     "start": 51.32,
+     "end": 51.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.33,
+   "end": 60.38,
+   "text": "É Pô",
+   "words": [
+    {
+     "word": "É",
+     "start": 59.33,
+     "end": 59.87
+    },
+    {
+     "word": "Pô",
+     "start": 59.87,
+     "end": 60.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.11,
+   "end": 71.52,
+   "text": "mas é bizarro que",
+   "words": [
+    {
+     "word": "mas",
+     "start": 70.11,
+     "end": 70.17
+    },
+    {
+     "word": "é",
+     "start": 70.17,
+     "end": 70.29
+    },
+    {
+     "word": "bizarro",
+     "start": 70.29,
+     "end": 70.79
+    },
+    {
+     "word": "que",
+     "start": 70.79,
+     "end": 71.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.66,
+   "end": 74.91,
+   "text": "Bizarro que",
+   "words": [
+    {
+     "word": "Bizarro",
+     "start": 72.66,
+     "end": 73.4
+    },
+    {
+     "word": "que",
+     "start": 73.4,
+     "end": 74.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.39,
+   "end": 76.1,
+   "text": "Que",
+   "words": [
+    {
+     "word": "Que",
+     "start": 75.39,
+     "end": 76.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.31,
+   "end": 77.23,
+   "text": "Só tem três mapas",
+   "words": [
+    {
+     "word": "Só",
+     "start": 76.31,
+     "end": 76.41
+    },
+    {
+     "word": "tem",
+     "start": 76.41,
+     "end": 76.55
+    },
+    {
+     "word": "três",
+     "start": 76.55,
+     "end": 76.81
+    },
+    {
+     "word": "mapas",
+     "start": 76.81,
+     "end": 77.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.27,
+   "end": 78.51,
+   "text": "né Achei que já tinha uns 20 mapas",
+   "words": [
+    {
+     "word": "né",
+     "start": 77.27,
+     "end": 77.29
+    },
+    {
+     "word": "Achei",
+     "start": 77.29,
+     "end": 77.47
+    },
+    {
+     "word": "que",
+     "start": 77.47,
+     "end": 77.52
+    },
+    {
+     "word": "já",
+     "start": 77.52,
+     "end": 77.59
+    },
+    {
+     "word": "tinha",
+     "start": 77.59,
+     "end": 77.71
+    },
+    {
+     "word": "uns",
+     "start": 77.71,
+     "end": 77.87
+    },
+    {
+     "word": "20",
+     "start": 77.87,
+     "end": 78.09
+    },
+    {
+     "word": "mapas",
+     "start": 78.09,
+     "end": 78.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.55,
+   "end": 79.15,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 78.55,
+     "end": 79.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.78,
+   "end": 83.32,
+   "text": "Mas não adianta, né Teve",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 81.78,
+     "end": 82.24
+    },
+    {
+     "word": "não",
+     "start": 82.24,
+     "end": 82.38
+    },
+    {
+     "word": "adianta,",
+     "start": 82.38,
+     "end": 82.9
+    },
+    {
+     "word": "né",
+     "start": 82.9,
+     "end": 82.98
+    },
+    {
+     "word": "Teve",
+     "start": 82.98,
+     "end": 83.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.36,
+   "end": 83.97,
+   "text": "Calma aí",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 83.36,
+     "end": 83.58
+    },
+    {
+     "word": "aí",
+     "start": 83.58,
+     "end": 83.97
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
