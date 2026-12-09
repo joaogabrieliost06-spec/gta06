@@ -26,6 +26,6 @@
 
 ## 05: Eu fiz o mod de legenda do far cry
 - **Título:** "EU FIZ O MOD DE LEGENDA DO FAR CRY" 📝 alanzoka
-- **Descrição:** O Alan conta que traduziu o Far Cry 3 e agora quer revisar a tradução de outro jogo, porque é perfeccionista demais. Créditos: alanzoka – https://www.twitch.tv/alanzoka
+- **Descrição:** O Alan quer revisar uma tradução feita com IA, porque é perfeccionista demais. A do Far Cry ele mesmo fez: o mod de legenda do Far Cry 1 (e não do 3). Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #farcry3 #traducao #cortesdelive #shorts
 - **Thumbnail:** Alan explicando + texto "MOD DE LEGENDA"
