@@ -1,0 +1,628 @@
+{
+ "segments": [
+  {
+   "start": 0.49,
+   "end": 1.21,
+   "text": "Esse aqui vai ser",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 0.49,
+     "end": 0.77
+    },
+    {
+     "word": "aqui",
+     "start": 0.77,
+     "end": 0.95
+    },
+    {
+     "word": "vai",
+     "start": 0.95,
+     "end": 1.09
+    },
+    {
+     "word": "ser",
+     "start": 1.09,
+     "end": 1.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.25,
+   "end": 2.85,
+   "text": "o carro, vou estudar",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.25,
+     "end": 1.35
+    },
+    {
+     "word": "carro,",
+     "start": 1.35,
+     "end": 1.57
+    },
+    {
+     "word": "vou",
+     "start": 1.83,
+     "end": 2.23
+    },
+    {
+     "word": "estudar",
+     "start": 2.57,
+     "end": 2.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.89,
+   "end": 3.45,
+   "text": "esse carro aqui",
+   "words": [
+    {
+     "word": "esse",
+     "start": 2.89,
+     "end": 3.03
+    },
+    {
+     "word": "carro",
+     "start": 3.03,
+     "end": 3.23
+    },
+    {
+     "word": "aqui",
+     "start": 3.23,
+     "end": 3.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.49,
+   "end": 4.09,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 3.49,
+     "end": 4.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.27,
+   "end": 30.5,
+   "text": "eu pego ele, eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 29.27,
+     "end": 29.45
+    },
+    {
+     "word": "pego",
+     "start": 29.45,
+     "end": 29.73
+    },
+    {
+     "word": "ele,",
+     "start": 29.73,
+     "end": 29.93
+    },
+    {
+     "word": "eu",
+     "start": 30.13,
+     "end": 30.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.01,
+   "end": 32.69,
+   "text": "boto ele vermelho",
+   "words": [
+    {
+     "word": "boto",
+     "start": 31.01,
+     "end": 31.31
+    },
+    {
+     "word": "ele",
+     "start": 31.31,
+     "end": 31.59
+    },
+    {
+     "word": "vermelho",
+     "start": 31.71,
+     "end": 32.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.73,
+   "end": 33.68,
+   "text": "neon vermelho",
+   "words": [
+    {
+     "word": "neon",
+     "start": 32.73,
+     "end": 32.89
+    },
+    {
+     "word": "vermelho",
+     "start": 32.89,
+     "end": 33.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.24,
+   "end": 35.55,
+   "text": "boto ele todo preto",
+   "words": [
+    {
+     "word": "boto",
+     "start": 34.24,
+     "end": 34.4
+    },
+    {
+     "word": "ele",
+     "start": 34.4,
+     "end": 34.54
+    },
+    {
+     "word": "todo",
+     "start": 34.54,
+     "end": 34.76
+    },
+    {
+     "word": "preto",
+     "start": 34.76,
+     "end": 35.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.95,
+   "end": 37.63,
+   "text": "máscara negra",
+   "words": [
+    {
+     "word": "máscara",
+     "start": 36.95,
+     "end": 37.33
+    },
+    {
+     "word": "negra",
+     "start": 37.33,
+     "end": 37.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.67,
+   "end": 38.31,
+   "text": "no carro inteiro",
+   "words": [
+    {
+     "word": "no",
+     "start": 37.67,
+     "end": 37.77
+    },
+    {
+     "word": "carro",
+     "start": 37.77,
+     "end": 37.97
+    },
+    {
+     "word": "inteiro",
+     "start": 37.97,
+     "end": 38.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.35,
+   "end": 40.37,
+   "text": "e letra japonesa",
+   "words": [
+    {
+     "word": "e",
+     "start": 38.35,
+     "end": 38.93
+    },
+    {
+     "word": "letra",
+     "start": 39.21,
+     "end": 39.55
+    },
+    {
+     "word": "japonesa",
+     "start": 39.55,
+     "end": 40.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.41,
+   "end": 41.92,
+   "text": "em branco, não",
+   "words": [
+    {
+     "word": "em",
+     "start": 40.41,
+     "end": 40.67
+    },
+    {
+     "word": "branco,",
+     "start": 40.67,
+     "end": 41.19
+    },
+    {
+     "word": "não",
+     "start": 41.23,
+     "end": 41.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.36,
+   "end": 43.2,
+   "text": "tem nem perigo, vai",
+   "words": [
+    {
+     "word": "tem",
+     "start": 42.36,
+     "end": 42.4
+    },
+    {
+     "word": "nem",
+     "start": 42.4,
+     "end": 42.6
+    },
+    {
+     "word": "perigo,",
+     "start": 42.6,
+     "end": 43.04
+    },
+    {
+     "word": "vai",
+     "start": 43.14,
+     "end": 43.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.24,
+   "end": 43.94,
+   "text": "ser o demônio",
+   "words": [
+    {
+     "word": "ser",
+     "start": 43.24,
+     "end": 43.4
+    },
+    {
+     "word": "o",
+     "start": 43.4,
+     "end": 43.48
+    },
+    {
+     "word": "demônio",
+     "start": 43.48,
+     "end": 43.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.98,
+   "end": 44.66,
+   "text": "de São Paulo esse",
+   "words": [
+    {
+     "word": "de",
+     "start": 43.98,
+     "end": 44.1
+    },
+    {
+     "word": "São",
+     "start": 44.1,
+     "end": 44.2
+    },
+    {
+     "word": "Paulo",
+     "start": 44.2,
+     "end": 44.5
+    },
+    {
+     "word": "esse",
+     "start": 44.5,
+     "end": 44.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.7,
+   "end": 45.3,
+   "text": "carro",
+   "words": [
+    {
+     "word": "carro",
+     "start": 44.7,
+     "end": 45.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.69,
+   "end": 46.94,
+   "text": "chamar ele de demônio",
+   "words": [
+    {
+     "word": "chamar",
+     "start": 45.69,
+     "end": 45.95
+    },
+    {
+     "word": "ele",
+     "start": 45.95,
+     "end": 46.03
+    },
+    {
+     "word": "de",
+     "start": 46.03,
+     "end": 46.17
+    },
+    {
+     "word": "demônio",
+     "start": 46.17,
+     "end": 46.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.77,
+   "end": 51.64,
+   "text": "demão",
+   "words": [
+    {
+     "word": "demão",
+     "start": 50.77,
+     "end": 51.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.75,
+   "end": 65.24,
+   "text": "vermelho",
+   "words": [
+    {
+     "word": "vermelho",
+     "start": 63.75,
+     "end": 65.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.36,
+   "end": 68.05,
+   "text": "tudo escuro",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 67.36,
+     "end": 67.52
+    },
+    {
+     "word": "escuro",
+     "start": 67.52,
+     "end": 68.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.79,
+   "end": 70.25,
+   "text": "boto umas letras",
+   "words": [
+    {
+     "word": "boto",
+     "start": 69.79,
+     "end": 69.89
+    },
+    {
+     "word": "umas",
+     "start": 69.89,
+     "end": 70.03
+    },
+    {
+     "word": "letras",
+     "start": 70.03,
+     "end": 70.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.29,
+   "end": 71.14,
+   "text": "japonesas, escrito",
+   "words": [
+    {
+     "word": "japonesas,",
+     "start": 70.29,
+     "end": 70.97
+    },
+    {
+     "word": "escrito",
+     "start": 71.09,
+     "end": 71.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.17,
+   "end": 71.75,
+   "text": "até meu nome",
+   "words": [
+    {
+     "word": "até",
+     "start": 71.17,
+     "end": 71.37
+    },
+    {
+     "word": "meu",
+     "start": 71.37,
+     "end": 71.53
+    },
+    {
+     "word": "nome",
+     "start": 71.53,
+     "end": 71.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.79,
+   "end": 72.63,
+   "text": "japonês, tá ligado",
+   "words": [
+    {
+     "word": "japonês,",
+     "start": 71.79,
+     "end": 72.31
+    },
+    {
+     "word": "tá",
+     "start": 72.37,
+     "end": 72.42
+    },
+    {
+     "word": "ligado",
+     "start": 72.42,
+     "end": 72.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.67,
+   "end": 73.19,
+   "text": "pode ser, sei",
+   "words": [
+    {
+     "word": "pode",
+     "start": 72.67,
+     "end": 72.79
+    },
+    {
+     "word": "ser,",
+     "start": 72.79,
+     "end": 72.99
+    },
+    {
+     "word": "sei",
+     "start": 73.09,
+     "end": 73.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.23,
+   "end": 74.25,
+   "text": "lá, com a letra",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 73.23,
+     "end": 73.39
+    },
+    {
+     "word": "com",
+     "start": 73.69,
+     "end": 73.89
+    },
+    {
+     "word": "a",
+     "start": 73.89,
+     "end": 73.97
+    },
+    {
+     "word": "letra",
+     "start": 73.97,
+     "end": 74.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.29,
+   "end": 75.18,
+   "text": "né, com o kanji",
+   "words": [
+    {
+     "word": "né,",
+     "start": 74.29,
+     "end": 74.31
+    },
+    {
+     "word": "com",
+     "start": 74.41,
+     "end": 74.51
+    },
+    {
+     "word": "o",
+     "start": 74.51,
+     "end": 74.61
+    },
+    {
+     "word": "kanji",
+     "start": 74.61,
+     "end": 75.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.71,
+   "end": 76.76,
+   "text": "em branco",
+   "words": [
+    {
+     "word": "em",
+     "start": 75.71,
+     "end": 76.13
+    },
+    {
+     "word": "branco",
+     "start": 76.13,
+     "end": 76.76
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

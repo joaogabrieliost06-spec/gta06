@@ -1,0 +1,1868 @@
+{
+ "segments": [
+  {
+   "start": 0.14,
+   "end": 0.77,
+   "text": "Que carro?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 0.14,
+     "end": 0.3
+    },
+    {
+     "word": "carro?",
+     "start": 0.3,
+     "end": 0.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.57,
+   "end": 5.66,
+   "text": "Brincando, tá",
+   "words": [
+    {
+     "word": "Brincando,",
+     "start": 4.57,
+     "end": 4.99
+    },
+    {
+     "word": "tá",
+     "start": 4.99,
+     "end": 5.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.01,
+   "end": 6.73,
+   "text": "aquele, você tem",
+   "words": [
+    {
+     "word": "aquele,",
+     "start": 6.01,
+     "end": 6.37
+    },
+    {
+     "word": "você",
+     "start": 6.51,
+     "end": 6.63
+    },
+    {
+     "word": "tem",
+     "start": 6.63,
+     "end": 6.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.77,
+   "end": 7.55,
+   "text": "um, aquele que você",
+   "words": [
+    {
+     "word": "um,",
+     "start": 6.77,
+     "end": 6.91
+    },
+    {
+     "word": "aquele",
+     "start": 7.07,
+     "end": 7.27
+    },
+    {
+     "word": "que",
+     "start": 7.27,
+     "end": 7.47
+    },
+    {
+     "word": "você",
+     "start": 7.47,
+     "end": 7.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.59,
+   "end": 8.8,
+   "text": "tem ali que é marronzinho",
+   "words": [
+    {
+     "word": "tem",
+     "start": 7.59,
+     "end": 7.71
+    },
+    {
+     "word": "ali",
+     "start": 7.71,
+     "end": 7.85
+    },
+    {
+     "word": "que",
+     "start": 7.85,
+     "end": 7.95
+    },
+    {
+     "word": "é",
+     "start": 7.95,
+     "end": 8.01
+    },
+    {
+     "word": "marronzinho",
+     "start": 8.01,
+     "end": 8.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.07,
+   "end": 9.64,
+   "text": "esse aqui eu já",
+   "words": [
+    {
+     "word": "esse",
+     "start": 9.07,
+     "end": 9.37
+    },
+    {
+     "word": "aqui",
+     "start": 9.37,
+     "end": 9.49
+    },
+    {
+     "word": "eu",
+     "start": 9.49,
+     "end": 9.59
+    },
+    {
+     "word": "já",
+     "start": 9.59,
+     "end": 9.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.63,
+   "end": 10.21,
+   "text": "desencantei porque",
+   "words": [
+    {
+     "word": "desencantei",
+     "start": 9.63,
+     "end": 10.13
+    },
+    {
+     "word": "porque",
+     "start": 10.13,
+     "end": 10.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.25,
+   "end": 11.14,
+   "text": "eu não consigo levar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 10.25,
+     "end": 10.31
+    },
+    {
+     "word": "não",
+     "start": 10.31,
+     "end": 10.36
+    },
+    {
+     "word": "consigo",
+     "start": 10.36,
+     "end": 10.61
+    },
+    {
+     "word": "levar",
+     "start": 10.61,
+     "end": 11.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.49,
+   "end": 12.03,
+   "text": "mas aquele",
+   "words": [
+    {
+     "word": "mas",
+     "start": 11.49,
+     "end": 11.69
+    },
+    {
+     "word": "aquele",
+     "start": 11.69,
+     "end": 12.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.07,
+   "end": 13.48,
+   "text": "marronzinho é o R32?",
+   "words": [
+    {
+     "word": "marronzinho",
+     "start": 12.07,
+     "end": 12.51
+    },
+    {
+     "word": "é",
+     "start": 12.51,
+     "end": 12.69
+    },
+    {
+     "word": "o",
+     "start": 12.69,
+     "end": 12.81
+    },
+    {
+     "word": "R32?",
+     "start": 12.81,
+     "end": 13.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.61,
+   "end": 14.67,
+   "text": "É o R32, aquele",
+   "words": [
+    {
+     "word": "É",
+     "start": 13.61,
+     "end": 13.75
+    },
+    {
+     "word": "o",
+     "start": 13.75,
+     "end": 13.99
+    },
+    {
+     "word": "R32,",
+     "start": 13.99,
+     "end": 14.37
+    },
+    {
+     "word": "aquele",
+     "start": 14.41,
+     "end": 14.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.71,
+   "end": 16.33,
+   "text": "é uma versão",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.71,
+     "end": 15.41
+    },
+    {
+     "word": "uma",
+     "start": 15.41,
+     "end": 15.79
+    },
+    {
+     "word": "versão",
+     "start": 15.79,
+     "end": 16.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.37,
+   "end": 17.41,
+   "text": "que saiu poucas",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.37,
+     "end": 16.91
+    },
+    {
+     "word": "saiu",
+     "start": 16.91,
+     "end": 17.11
+    },
+    {
+     "word": "poucas",
+     "start": 17.11,
+     "end": 17.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.45,
+   "end": 18.44,
+   "text": "unidades dele",
+   "words": [
+    {
+     "word": "unidades",
+     "start": 17.45,
+     "end": 17.87
+    },
+    {
+     "word": "dele",
+     "start": 17.87,
+     "end": 18.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.11,
+   "end": 20.13,
+   "text": "e ele tá à venda?",
+   "words": [
+    {
+     "word": "e",
+     "start": 19.11,
+     "end": 19.27
+    },
+    {
+     "word": "ele",
+     "start": 19.27,
+     "end": 19.41
+    },
+    {
+     "word": "tá",
+     "start": 19.41,
+     "end": 19.51
+    },
+    {
+     "word": "à",
+     "start": 19.51,
+     "end": 19.63
+    },
+    {
+     "word": "venda?",
+     "start": 19.63,
+     "end": 20.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.17,
+   "end": 20.67,
+   "text": "Tá à venda",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 20.17,
+     "end": 20.31
+    },
+    {
+     "word": "à",
+     "start": 20.31,
+     "end": 20.41
+    },
+    {
+     "word": "venda",
+     "start": 20.41,
+     "end": 20.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.71,
+   "end": 21.53,
+   "text": "Quanto que tá essa",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 20.71,
+     "end": 21.25
+    },
+    {
+     "word": "que",
+     "start": 21.25,
+     "end": 21.33
+    },
+    {
+     "word": "tá",
+     "start": 21.33,
+     "end": 21.43
+    },
+    {
+     "word": "essa",
+     "start": 21.43,
+     "end": 21.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.57,
+   "end": 22.33,
+   "text": "brincadeira aí?",
+   "words": [
+    {
+     "word": "brincadeira",
+     "start": 21.57,
+     "end": 22.01
+    },
+    {
+     "word": "aí?",
+     "start": 22.01,
+     "end": 22.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.37,
+   "end": 23.31,
+   "text": "Esse daqui eu já",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 22.37,
+     "end": 22.57
+    },
+    {
+     "word": "daqui",
+     "start": 22.57,
+     "end": 22.83
+    },
+    {
+     "word": "eu",
+     "start": 22.83,
+     "end": 23.07
+    },
+    {
+     "word": "já",
+     "start": 23.07,
+     "end": 23.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.35,
+   "end": 25.63,
+   "text": "tô pedindo 7 milhões",
+   "words": [
+    {
+     "word": "tô",
+     "start": 23.35,
+     "end": 23.81
+    },
+    {
+     "word": "pedindo",
+     "start": 23.81,
+     "end": 24.33
+    },
+    {
+     "word": "7",
+     "start": 24.33,
+     "end": 25.07
+    },
+    {
+     "word": "milhões",
+     "start": 25.07,
+     "end": 25.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.67,
+   "end": 26.95,
+   "text": "de ienes 7 milhões pra levar",
+   "words": [
+    {
+     "word": "de",
+     "start": 25.67,
+     "end": 25.717
+    },
+    {
+     "word": "ienes",
+     "start": 25.717,
+     "end": 25.81
+    },
+    {
+     "word": "7",
+     "start": 25.81,
+     "end": 26.37
+    },
+    {
+     "word": "milhões",
+     "start": 26.37,
+     "end": 26.63
+    },
+    {
+     "word": "pra",
+     "start": 26.63,
+     "end": 26.79
+    },
+    {
+     "word": "levar",
+     "start": 26.79,
+     "end": 26.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.99,
+   "end": 27.51,
+   "text": "esse, e aí",
+   "words": [
+    {
+     "word": "esse,",
+     "start": 26.99,
+     "end": 27.19
+    },
+    {
+     "word": "e",
+     "start": 27.33,
+     "end": 27.43
+    },
+    {
+     "word": "aí",
+     "start": 27.43,
+     "end": 27.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.55,
+   "end": 28.3,
+   "text": "é 140%?",
+   "words": [
+    {
+     "word": "é",
+     "start": 27.55,
+     "end": 27.67
+    },
+    {
+     "word": "140%?",
+     "start": 27.67,
+     "end": 28.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.21,
+   "end": 31.57,
+   "text": "o que que acontece?",
+   "words": [
+    {
+     "word": "o",
+     "start": 29.21,
+     "end": 31.01
+    },
+    {
+     "word": "que",
+     "start": 31.01,
+     "end": 31.13
+    },
+    {
+     "word": "que",
+     "start": 31.13,
+     "end": 31.23
+    },
+    {
+     "word": "acontece?",
+     "start": 31.23,
+     "end": 31.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.61,
+   "end": 32.63,
+   "text": "Qual que é a diferença desse?",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 31.61,
+     "end": 31.73
+    },
+    {
+     "word": "que",
+     "start": 31.73,
+     "end": 31.83
+    },
+    {
+     "word": "é",
+     "start": 31.83,
+     "end": 31.88
+    },
+    {
+     "word": "a",
+     "start": 31.88,
+     "end": 31.93
+    },
+    {
+     "word": "diferença",
+     "start": 31.93,
+     "end": 32.21
+    },
+    {
+     "word": "desse?",
+     "start": 32.21,
+     "end": 32.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.67,
+   "end": 33.25,
+   "text": "Esse é um modelo",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 32.67,
+     "end": 32.87
+    },
+    {
+     "word": "é",
+     "start": 32.87,
+     "end": 32.95
+    },
+    {
+     "word": "um",
+     "start": 32.95,
+     "end": 33.05
+    },
+    {
+     "word": "modelo",
+     "start": 33.05,
+     "end": 33.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.29,
+   "end": 35.1,
+   "text": "Altec, que chamam",
+   "words": [
+    {
+     "word": "Altec,",
+     "start": 33.29,
+     "end": 33.95
+    },
+    {
+     "word": "que",
+     "start": 34.17,
+     "end": 34.47
+    },
+    {
+     "word": "chamam",
+     "start": 34.47,
+     "end": 35.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.33,
+   "end": 35.93,
+   "text": "tá?",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 35.33,
+     "end": 35.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.72,
+   "end": 37.88,
+   "text": "É, a carroceria dele",
+   "words": [
+    {
+     "word": "É,",
+     "start": 36.72,
+     "end": 36.88
+    },
+    {
+     "word": "a",
+     "start": 37.14,
+     "end": 37.32
+    },
+    {
+     "word": "carroceria",
+     "start": 37.32,
+     "end": 37.74
+    },
+    {
+     "word": "dele",
+     "start": 37.74,
+     "end": 37.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.92,
+   "end": 39.04,
+   "text": "vem de fábrica",
+   "words": [
+    {
+     "word": "vem",
+     "start": 37.92,
+     "end": 38.4
+    },
+    {
+     "word": "de",
+     "start": 38.4,
+     "end": 38.54
+    },
+    {
+     "word": "fábrica",
+     "start": 38.54,
+     "end": 39.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.08,
+   "end": 40.25,
+   "text": "um motor de 2000",
+   "words": [
+    {
+     "word": "um",
+     "start": 39.08,
+     "end": 39.14
+    },
+    {
+     "word": "motor",
+     "start": 39.14,
+     "end": 39.3
+    },
+    {
+     "word": "de",
+     "start": 39.3,
+     "end": 39.56
+    },
+    {
+     "word": "2000",
+     "start": 39.56,
+     "end": 40.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.46,
+   "end": 41.07,
+   "text": "Tá",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 40.46,
+     "end": 41.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.36,
+   "end": 42.08,
+   "text": "Na própria",
+   "words": [
+    {
+     "word": "Na",
+     "start": 41.36,
+     "end": 41.58
+    },
+    {
+     "word": "própria",
+     "start": 41.58,
+     "end": 42.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.12,
+   "end": 42.75,
+   "text": "iniciação, a",
+   "words": [
+    {
+     "word": "iniciação,",
+     "start": 42.12,
+     "end": 42.7
+    },
+    {
+     "word": "a",
+     "start": 42.7,
+     "end": 42.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.78,
+   "end": 43.38,
+   "text": "que você tira",
+   "words": [
+    {
+     "word": "que",
+     "start": 42.78,
+     "end": 42.88
+    },
+    {
+     "word": "você",
+     "start": 42.88,
+     "end": 43.06
+    },
+    {
+     "word": "tira",
+     "start": 43.06,
+     "end": 43.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.42,
+   "end": 44.14,
+   "text": "o carro, Altec",
+   "words": [
+    {
+     "word": "o",
+     "start": 43.42,
+     "end": 43.52
+    },
+    {
+     "word": "carro,",
+     "start": 43.52,
+     "end": 43.74
+    },
+    {
+     "word": "Altec",
+     "start": 43.88,
+     "end": 44.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.18,
+   "end": 44.84,
+   "text": "levava o carro",
+   "words": [
+    {
+     "word": "levava",
+     "start": 44.18,
+     "end": 44.6
+    },
+    {
+     "word": "o",
+     "start": 44.6,
+     "end": 44.72
+    },
+    {
+     "word": "carro",
+     "start": 44.72,
+     "end": 44.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.88,
+   "end": 45.72,
+   "text": "e já colocava",
+   "words": [
+    {
+     "word": "e",
+     "start": 44.88,
+     "end": 45.0
+    },
+    {
+     "word": "já",
+     "start": 45.0,
+     "end": 45.14
+    },
+    {
+     "word": "colocava",
+     "start": 45.14,
+     "end": 45.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.76,
+   "end": 46.76,
+   "text": "o motor, é, motor",
+   "words": [
+    {
+     "word": "o",
+     "start": 45.76,
+     "end": 45.86
+    },
+    {
+     "word": "motor,",
+     "start": 45.86,
+     "end": 46.18
+    },
+    {
+     "word": "é,",
+     "start": 46.18,
+     "end": 46.26
+    },
+    {
+     "word": "motor",
+     "start": 46.4,
+     "end": 46.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.8,
+   "end": 47.97,
+   "text": "câmbio, tudo do GTR",
+   "words": [
+    {
+     "word": "câmbio,",
+     "start": 46.8,
+     "end": 46.96
+    },
+    {
+     "word": "tudo",
+     "start": 47.1,
+     "end": 47.22
+    },
+    {
+     "word": "do",
+     "start": 47.22,
+     "end": 47.34
+    },
+    {
+     "word": "GTR",
+     "start": 47.34,
+     "end": 47.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.41,
+   "end": 48.99,
+   "text": "Entendi",
+   "words": [
+    {
+     "word": "Entendi",
+     "start": 48.41,
+     "end": 48.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.03,
+   "end": 50.17,
+   "text": "Entendeu? Então ele sai",
+   "words": [
+    {
+     "word": "Entendeu?",
+     "start": 49.03,
+     "end": 49.27
+    },
+    {
+     "word": "Então",
+     "start": 49.47,
+     "end": 49.75
+    },
+    {
+     "word": "ele",
+     "start": 49.75,
+     "end": 50.01
+    },
+    {
+     "word": "sai",
+     "start": 50.01,
+     "end": 50.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.21,
+   "end": 51.3,
+   "text": "de fábrica, tá?",
+   "words": [
+    {
+     "word": "de",
+     "start": 50.21,
+     "end": 50.39
+    },
+    {
+     "word": "fábrica,",
+     "start": 50.39,
+     "end": 50.85
+    },
+    {
+     "word": "tá?",
+     "start": 50.93,
+     "end": 51.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.73,
+   "end": 52.38,
+   "text": "Montado",
+   "words": [
+    {
+     "word": "Montado",
+     "start": 51.73,
+     "end": 52.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.73,
+   "end": 53.19,
+   "text": "É que não",
+   "words": [
+    {
+     "word": "É",
+     "start": 52.73,
+     "end": 52.87
+    },
+    {
+     "word": "que",
+     "start": 52.87,
+     "end": 52.99
+    },
+    {
+     "word": "não",
+     "start": 52.99,
+     "end": 53.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.23,
+   "end": 53.92,
+   "text": "é isso aqui?",
+   "words": [
+    {
+     "word": "é",
+     "start": 53.23,
+     "end": 53.31
+    },
+    {
+     "word": "isso",
+     "start": 53.31,
+     "end": 53.49
+    },
+    {
+     "word": "aqui?",
+     "start": 53.49,
+     "end": 53.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.92,
+   "end": 56.08,
+   "text": "É porque, eu acho",
+   "words": [
+    {
+     "word": "É",
+     "start": 54.92,
+     "end": 55.32
+    },
+    {
+     "word": "porque,",
+     "start": 55.32,
+     "end": 55.6
+    },
+    {
+     "word": "eu",
+     "start": 55.86,
+     "end": 55.91
+    },
+    {
+     "word": "acho",
+     "start": 55.91,
+     "end": 56.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.12,
+   "end": 56.92,
+   "text": "que só tem 400",
+   "words": [
+    {
+     "word": "que",
+     "start": 56.12,
+     "end": 56.22
+    },
+    {
+     "word": "só",
+     "start": 56.22,
+     "end": 56.36
+    },
+    {
+     "word": "tem",
+     "start": 56.36,
+     "end": 56.46
+    },
+    {
+     "word": "400",
+     "start": 56.46,
+     "end": 56.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.96,
+   "end": 57.78,
+   "text": "unidades, se não me",
+   "words": [
+    {
+     "word": "unidades,",
+     "start": 56.96,
+     "end": 57.48
+    },
+    {
+     "word": "se",
+     "start": 57.6,
+     "end": 57.68
+    },
+    {
+     "word": "não",
+     "start": 57.68,
+     "end": 57.73
+    },
+    {
+     "word": "me",
+     "start": 57.73,
+     "end": 57.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.78,
+   "end": 58.48,
+   "text": "engano, desse",
+   "words": [
+    {
+     "word": "engano,",
+     "start": 57.78,
+     "end": 57.88
+    },
+    {
+     "word": "desse",
+     "start": 58.3,
+     "end": 58.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.52,
+   "end": 59.87,
+   "text": "modelo. Quatro portas",
+   "words": [
+    {
+     "word": "modelo.",
+     "start": 58.52,
+     "end": 58.82
+    },
+    {
+     "word": "Quatro",
+     "start": 58.82,
+     "end": 59.28
+    },
+    {
+     "word": "portas",
+     "start": 59.28,
+     "end": 59.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.54,
+   "end": 61.33,
+   "text": "pode ver dentro",
+   "words": [
+    {
+     "word": "pode",
+     "start": 60.54,
+     "end": 60.68
+    },
+    {
+     "word": "ver",
+     "start": 60.68,
+     "end": 60.86
+    },
+    {
+     "word": "dentro",
+     "start": 60.86,
+     "end": 61.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.56,
+   "end": 62.02,
+   "text": "ele não vai pegar",
+   "words": [
+    {
+     "word": "ele",
+     "start": 61.56,
+     "end": 61.68
+    },
+    {
+     "word": "não",
+     "start": 61.68,
+     "end": 61.76
+    },
+    {
+     "word": "vai",
+     "start": 61.76,
+     "end": 61.84
+    },
+    {
+     "word": "pegar",
+     "start": 61.84,
+     "end": 62.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.06,
+   "end": 63.03,
+   "text": "chato Esse",
+   "words": [
+    {
+     "word": "chato",
+     "start": 62.06,
+     "end": 62.34
+    },
+    {
+     "word": "Esse",
+     "start": 62.34,
+     "end": 63.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.56,
+   "end": 65.47,
+   "text": "é R32",
+   "words": [
+    {
+     "word": "é",
+     "start": 64.56,
+     "end": 64.66
+    },
+    {
+     "word": "R32",
+     "start": 64.66,
+     "end": 65.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.88,
+   "end": 66.49,
+   "text": "R32",
+   "words": [
+    {
+     "word": "R32",
+     "start": 65.88,
+     "end": 66.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.82,
+   "end": 68.32,
+   "text": "Esse é R32 também",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 66.82,
+     "end": 67.18
+    },
+    {
+     "word": "é",
+     "start": 67.18,
+     "end": 67.34
+    },
+    {
+     "word": "R32",
+     "start": 67.34,
+     "end": 67.84
+    },
+    {
+     "word": "também",
+     "start": 67.84,
+     "end": 68.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.36,
+   "end": 69.73,
+   "text": "o de duas portas",
+   "words": [
+    {
+     "word": "o",
+     "start": 68.36,
+     "end": 68.52
+    },
+    {
+     "word": "de",
+     "start": 68.52,
+     "end": 68.78
+    },
+    {
+     "word": "duas",
+     "start": 68.78,
+     "end": 68.94
+    },
+    {
+     "word": "portas",
+     "start": 68.94,
+     "end": 69.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.85,
+   "end": 70.51,
+   "text": "É, esse aí já",
+   "words": [
+    {
+     "word": "É,",
+     "start": 69.85,
+     "end": 70.13
+    },
+    {
+     "word": "esse",
+     "start": 70.27,
+     "end": 70.32
+    },
+    {
+     "word": "aí",
+     "start": 70.32,
+     "end": 70.45
+    },
+    {
+     "word": "já",
+     "start": 70.45,
+     "end": 70.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.55,
+   "end": 71.35,
+   "text": "tem um dono",
+   "words": [
+    {
+     "word": "tem",
+     "start": 70.55,
+     "end": 70.69
+    },
+    {
+     "word": "um",
+     "start": 70.69,
+     "end": 70.83
+    },
+    {
+     "word": "dono",
+     "start": 70.83,
+     "end": 71.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.39,
+   "end": 72.39,
+   "text": "Esse tem um dono, né?",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 71.39,
+     "end": 71.65
+    },
+    {
+     "word": "tem",
+     "start": 71.71,
+     "end": 71.79
+    },
+    {
+     "word": "um",
+     "start": 71.79,
+     "end": 71.91
+    },
+    {
+     "word": "dono,",
+     "start": 71.91,
+     "end": 72.13
+    },
+    {
+     "word": "né?",
+     "start": 72.13,
+     "end": 72.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.43,
+   "end": 73.25,
+   "text": "tem um dono",
+   "words": [
+    {
+     "word": "tem",
+     "start": 72.43,
+     "end": 72.63
+    },
+    {
+     "word": "um",
+     "start": 72.63,
+     "end": 72.73
+    },
+    {
+     "word": "dono",
+     "start": 72.73,
+     "end": 73.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.29,
+   "end": 73.89,
+   "text": "Esse aqui não tá",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 73.29,
+     "end": 73.55
+    },
+    {
+     "word": "aqui",
+     "start": 73.55,
+     "end": 73.71
+    },
+    {
+     "word": "não",
+     "start": 73.71,
+     "end": 73.81
+    },
+    {
+     "word": "tá",
+     "start": 73.81,
+     "end": 73.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.93,
+   "end": 74.49,
+   "text": "vendo também não",
+   "words": [
+    {
+     "word": "vendo",
+     "start": 73.93,
+     "end": 74.13
+    },
+    {
+     "word": "também",
+     "start": 74.13,
+     "end": 74.35
+    },
+    {
+     "word": "não",
+     "start": 74.35,
+     "end": 74.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.53,
+   "end": 75.53,
+   "text": "né? Esse também eu",
+   "words": [
+    {
+     "word": "né?",
+     "start": 74.53,
+     "end": 74.69
+    },
+    {
+     "word": "Esse",
+     "start": 74.89,
+     "end": 75.17
+    },
+    {
+     "word": "também",
+     "start": 75.17,
+     "end": 75.39
+    },
+    {
+     "word": "eu",
+     "start": 75.39,
+     "end": 75.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.57,
+   "end": 76.5,
+   "text": "acabei de vender",
+   "words": [
+    {
+     "word": "acabei",
+     "start": 75.57,
+     "end": 75.87
+    },
+    {
+     "word": "de",
+     "start": 75.87,
+     "end": 75.97
+    },
+    {
+     "word": "vender",
+     "start": 75.97,
+     "end": 76.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.13,
+   "end": 77.64,
+   "text": "Quanto que você",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 77.13,
+     "end": 77.49
+    },
+    {
+     "word": "que",
+     "start": 77.49,
+     "end": 77.59
+    },
+    {
+     "word": "você",
+     "start": 77.59,
+     "end": 77.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.65,
+   "end": 78.19,
+   "text": "vendeu esse aqui?",
+   "words": [
+    {
+     "word": "vendeu",
+     "start": 77.65,
+     "end": 77.87
+    },
+    {
+     "word": "esse",
+     "start": 77.87,
+     "end": 78.03
+    },
+    {
+     "word": "aqui?",
+     "start": 78.03,
+     "end": 78.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.23,
+   "end": 79.02,
+   "text": "Pode falar ou não?",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 78.23,
+     "end": 78.31
+    },
+    {
+     "word": "falar",
+     "start": 78.31,
+     "end": 78.51
+    },
+    {
+     "word": "ou",
+     "start": 78.51,
+     "end": 78.61
+    },
+    {
+     "word": "não?",
+     "start": 78.61,
+     "end": 79.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.27,
+   "end": 80.503,
+   "text": "Pode, verdade, 3,8",
+   "words": [
+    {
+     "word": "Pode,",
+     "start": 79.27,
+     "end": 79.53
+    },
+    {
+     "word": "verdade,",
+     "start": 79.79,
+     "end": 80.05
+    },
+    {
+     "word": "3,8",
+     "start": 80.25,
+     "end": 80.503
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.543,
+   "end": 81.09,
+   "text": "milhões",
+   "words": [
+    {
+     "word": "milhões",
+     "start": 80.543,
+     "end": 81.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.13,
+   "end": 81.97,
+   "text": "3,8 milhões",
+   "words": [
+    {
+     "word": "3,8",
+     "start": 81.13,
+     "end": 81.423
+    },
+    {
+     "word": "milhões",
+     "start": 81.423,
+     "end": 81.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.01,
+   "end": 84.35,
+   "text": "Mas esse tem ano",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 82.01,
+     "end": 82.29
+    },
+    {
+     "word": "esse",
+     "start": 82.29,
+     "end": 84.09
+    },
+    {
+     "word": "tem",
+     "start": 84.09,
+     "end": 84.21
+    },
+    {
+     "word": "ano",
+     "start": 84.21,
+     "end": 84.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.39,
+   "end": 85.08,
+   "text": "pra ir pra lá?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 84.39,
+     "end": 84.53
+    },
+    {
+     "word": "ir",
+     "start": 84.53,
+     "end": 84.61
+    },
+    {
+     "word": "pra",
+     "start": 84.61,
+     "end": 84.71
+    },
+    {
+     "word": "lá?",
+     "start": 84.71,
+     "end": 85.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.87,
+   "end": 86.45,
+   "text": "Esse aqui também tem",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 85.87,
+     "end": 85.95
+    },
+    {
+     "word": "aqui",
+     "start": 85.95,
+     "end": 86.11
+    },
+    {
+     "word": "também",
+     "start": 86.11,
+     "end": 86.27
+    },
+    {
+     "word": "tem",
+     "start": 86.27,
+     "end": 86.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.49,
+   "end": 87.09,
+   "text": "ano",
+   "words": [
+    {
+     "word": "ano",
+     "start": 86.49,
+     "end": 87.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.37,
+   "end": 88.3,
+   "text": "Esse vai",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 87.37,
+     "end": 87.73
+    },
+    {
+     "word": "vai",
+     "start": 87.73,
+     "end": 88.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 88.55,
+   "end": 89.66,
+   "text": "Onde que esse tá aqui?",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 88.55,
+     "end": 88.91
+    },
+    {
+     "word": "que",
+     "start": 88.91,
+     "end": 89.01
+    },
+    {
+     "word": "esse",
+     "start": 89.01,
+     "end": 89.17
+    },
+    {
+     "word": "tá",
+     "start": 89.17,
+     "end": 89.23
+    },
+    {
+     "word": "aqui?",
+     "start": 89.23,
+     "end": 89.66
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

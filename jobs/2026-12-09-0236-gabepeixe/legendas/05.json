@@ -1,0 +1,1220 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.52,
+   "text": "Coringa, vamos",
+   "words": [
+    {
+     "word": "Coringa,",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "word": "vamos",
+     "start": 0.44,
+     "end": 0.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.56,
+   "end": 1.35,
+   "text": "levar, mano",
+   "words": [
+    {
+     "word": "levar,",
+     "start": 0.56,
+     "end": 0.9
+    },
+    {
+     "word": "mano",
+     "start": 1.02,
+     "end": 1.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.46,
+   "end": 2.02,
+   "text": "o Brabox também vai",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.46,
+     "end": 1.5
+    },
+    {
+     "word": "Brabox",
+     "start": 1.5,
+     "end": 1.76
+    },
+    {
+     "word": "também",
+     "start": 1.76,
+     "end": 1.94
+    },
+    {
+     "word": "vai",
+     "start": 1.94,
+     "end": 2.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.06,
+   "end": 2.99,
+   "text": "comprar, viado",
+   "words": [
+    {
+     "word": "comprar,",
+     "start": 2.06,
+     "end": 2.4
+    },
+    {
+     "word": "viado",
+     "start": 2.54,
+     "end": 2.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.37,
+   "end": 4.2,
+   "text": "Ei",
+   "words": [
+    {
+     "word": "Ei",
+     "start": 3.37,
+     "end": 4.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.7,
+   "end": 5.77,
+   "text": "ei, um carro desse",
+   "words": [
+    {
+     "word": "ei,",
+     "start": 4.7,
+     "end": 4.92
+    },
+    {
+     "word": "um",
+     "start": 5.31,
+     "end": 5.43
+    },
+    {
+     "word": "carro",
+     "start": 5.43,
+     "end": 5.63
+    },
+    {
+     "word": "desse",
+     "start": 5.63,
+     "end": 5.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.81,
+   "end": 7.3,
+   "text": "é 130 mil, viado",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.81,
+     "end": 5.99
+    },
+    {
+     "word": "130",
+     "start": 5.99,
+     "end": 6.35
+    },
+    {
+     "word": "mil,",
+     "start": 6.35,
+     "end": 6.69
+    },
+    {
+     "word": "viado",
+     "start": 6.81,
+     "end": 7.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.04,
+   "end": 11.02,
+   "text": "Como não, viado",
+   "words": [
+    {
+     "word": "Como",
+     "start": 10.04,
+     "end": 10.5
+    },
+    {
+     "word": "não,",
+     "start": 10.5,
+     "end": 10.72
+    },
+    {
+     "word": "viado",
+     "start": 10.88,
+     "end": 11.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.06,
+   "end": 11.68,
+   "text": "esse aí também tá",
+   "words": [
+    {
+     "word": "esse",
+     "start": 11.06,
+     "end": 11.28
+    },
+    {
+     "word": "aí",
+     "start": 11.28,
+     "end": 11.4
+    },
+    {
+     "word": "também",
+     "start": 11.4,
+     "end": 11.58
+    },
+    {
+     "word": "tá",
+     "start": 11.58,
+     "end": 11.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.72,
+   "end": 12.32,
+   "text": "à venda",
+   "words": [
+    {
+     "word": "à",
+     "start": 11.72,
+     "end": 11.88
+    },
+    {
+     "word": "venda",
+     "start": 11.88,
+     "end": 12.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.79,
+   "end": 13.6,
+   "text": "Hã?",
+   "words": [
+    {
+     "word": "Hã?",
+     "start": 12.79,
+     "end": 13.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.11,
+   "end": 15.12,
+   "text": "velho, que é o roxo Que",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 14.11,
+     "end": 14.21
+    },
+    {
+     "word": "que",
+     "start": 14.31,
+     "end": 14.37
+    },
+    {
+     "word": "é",
+     "start": 14.37,
+     "end": 14.43
+    },
+    {
+     "word": "o",
+     "start": 14.43,
+     "end": 14.53
+    },
+    {
+     "word": "roxo",
+     "start": 14.53,
+     "end": 14.73
+    },
+    {
+     "word": "Que",
+     "start": 14.73,
+     "end": 15.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.72,
+   "end": 16.35,
+   "text": "é o roxo",
+   "words": [
+    {
+     "word": "é",
+     "start": 15.72,
+     "end": 15.78
+    },
+    {
+     "word": "o",
+     "start": 15.78,
+     "end": 15.86
+    },
+    {
+     "word": "roxo",
+     "start": 15.86,
+     "end": 16.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.78,
+   "end": 19.13,
+   "text": "Compra Esse",
+   "words": [
+    {
+     "word": "Compra",
+     "start": 17.78,
+     "end": 18.38
+    },
+    {
+     "word": "Esse",
+     "start": 18.38,
+     "end": 19.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.51,
+   "end": 20.23,
+   "text": "tá à venda também",
+   "words": [
+    {
+     "word": "tá",
+     "start": 19.51,
+     "end": 19.67
+    },
+    {
+     "word": "à",
+     "start": 19.67,
+     "end": 19.79
+    },
+    {
+     "word": "venda",
+     "start": 19.79,
+     "end": 19.95
+    },
+    {
+     "word": "também",
+     "start": 19.95,
+     "end": 20.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.27,
+   "end": 21.13,
+   "text": "esse R32 aí",
+   "words": [
+    {
+     "word": "esse",
+     "start": 20.27,
+     "end": 20.43
+    },
+    {
+     "word": "R32",
+     "start": 20.43,
+     "end": 20.85
+    },
+    {
+     "word": "aí",
+     "start": 20.85,
+     "end": 21.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.17,
+   "end": 21.84,
+   "text": "ó Pra",
+   "words": [
+    {
+     "word": "ó",
+     "start": 21.17,
+     "end": 21.31
+    },
+    {
+     "word": "Pra",
+     "start": 21.31,
+     "end": 21.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.29,
+   "end": 25.91,
+   "text": "ligar ele pra ver",
+   "words": [
+    {
+     "word": "ligar",
+     "start": 25.29,
+     "end": 25.55
+    },
+    {
+     "word": "ele",
+     "start": 25.55,
+     "end": 25.69
+    },
+    {
+     "word": "pra",
+     "start": 25.69,
+     "end": 25.81
+    },
+    {
+     "word": "ver",
+     "start": 25.81,
+     "end": 25.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.95,
+   "end": 27.24,
+   "text": "também, cadê o",
+   "words": [
+    {
+     "word": "também,",
+     "start": 25.95,
+     "end": 26.21
+    },
+    {
+     "word": "cadê",
+     "start": 26.27,
+     "end": 26.51
+    },
+    {
+     "word": "o",
+     "start": 26.51,
+     "end": 27.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.42,
+   "end": 29.02,
+   "text": "Ô, Tito, acho",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 28.42,
+     "end": 28.62
+    },
+    {
+     "word": "Tito,",
+     "start": 28.68,
+     "end": 28.88
+    },
+    {
+     "word": "acho",
+     "start": 28.9,
+     "end": 29.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.06,
+   "end": 29.6,
+   "text": "que consegue ligar",
+   "words": [
+    {
+     "word": "que",
+     "start": 29.06,
+     "end": 29.16
+    },
+    {
+     "word": "consegue",
+     "start": 29.16,
+     "end": 29.38
+    },
+    {
+     "word": "ligar",
+     "start": 29.38,
+     "end": 29.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.64,
+   "end": 30.3,
+   "text": "esse R32 aqui",
+   "words": [
+    {
+     "word": "esse",
+     "start": 29.64,
+     "end": 29.76
+    },
+    {
+     "word": "R32",
+     "start": 29.76,
+     "end": 30.12
+    },
+    {
+     "word": "aqui",
+     "start": 30.12,
+     "end": 30.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.34,
+   "end": 30.94,
+   "text": "também?",
+   "words": [
+    {
+     "word": "também?",
+     "start": 30.34,
+     "end": 30.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.68,
+   "end": 32.32,
+   "text": "Ele vai ligar",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 31.68,
+     "end": 32.04
+    },
+    {
+     "word": "vai",
+     "start": 32.04,
+     "end": 32.14
+    },
+    {
+     "word": "ligar",
+     "start": 32.14,
+     "end": 32.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.36,
+   "end": 33.26,
+   "text": "o R32 aí",
+   "words": [
+    {
+     "word": "o",
+     "start": 32.36,
+     "end": 32.44
+    },
+    {
+     "word": "R32",
+     "start": 32.44,
+     "end": 32.8
+    },
+    {
+     "word": "aí",
+     "start": 32.8,
+     "end": 33.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.3,
+   "end": 33.99,
+   "text": "pra gente ver",
+   "words": [
+    {
+     "word": "pra",
+     "start": 33.3,
+     "end": 33.42
+    },
+    {
+     "word": "gente",
+     "start": 33.42,
+     "end": 33.54
+    },
+    {
+     "word": "ver",
+     "start": 33.54,
+     "end": 33.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.51,
+   "end": 37.9,
+   "text": "Mano, ó, se",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 36.51,
+     "end": 37.15
+    },
+    {
+     "word": "ó,",
+     "start": 37.25,
+     "end": 37.3
+    },
+    {
+     "word": "se",
+     "start": 37.57,
+     "end": 37.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.31,
+   "end": 39.13,
+   "text": "eu comprar o carro",
+   "words": [
+    {
+     "word": "eu",
+     "start": 38.31,
+     "end": 38.35
+    },
+    {
+     "word": "comprar",
+     "start": 38.35,
+     "end": 38.63
+    },
+    {
+     "word": "o",
+     "start": 38.63,
+     "end": 38.77
+    },
+    {
+     "word": "carro",
+     "start": 38.77,
+     "end": 39.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.17,
+   "end": 39.63,
+   "text": "eu vou comprar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 39.17,
+     "end": 39.27
+    },
+    {
+     "word": "vou",
+     "start": 39.27,
+     "end": 39.37
+    },
+    {
+     "word": "comprar",
+     "start": 39.37,
+     "end": 39.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.67,
+   "end": 40.39,
+   "text": "um e a gente vai dividir",
+   "words": [
+    {
+     "word": "um",
+     "start": 39.67,
+     "end": 39.81
+    },
+    {
+     "word": "e",
+     "start": 39.81,
+     "end": 39.91
+    },
+    {
+     "word": "a",
+     "start": 39.91,
+     "end": 39.97
+    },
+    {
+     "word": "gente",
+     "start": 39.97,
+     "end": 40.03
+    },
+    {
+     "word": "vai",
+     "start": 40.03,
+     "end": 40.15
+    },
+    {
+     "word": "dividir",
+     "start": 40.15,
+     "end": 40.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.43,
+   "end": 41.03,
+   "text": "o contêiner pra sair",
+   "words": [
+    {
+     "word": "o",
+     "start": 40.43,
+     "end": 40.51
+    },
+    {
+     "word": "contêiner",
+     "start": 40.51,
+     "end": 40.79
+    },
+    {
+     "word": "pra",
+     "start": 40.79,
+     "end": 40.91
+    },
+    {
+     "word": "sair",
+     "start": 40.91,
+     "end": 41.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.07,
+   "end": 41.88,
+   "text": "barato São",
+   "words": [
+    {
+     "word": "barato",
+     "start": 41.07,
+     "end": 41.43
+    },
+    {
+     "word": "São",
+     "start": 41.43,
+     "end": 41.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.85,
+   "end": 45.97,
+   "text": "dois carros no contêiner Eu",
+   "words": [
+    {
+     "word": "dois",
+     "start": 44.85,
+     "end": 45.07
+    },
+    {
+     "word": "carros",
+     "start": 45.07,
+     "end": 45.31
+    },
+    {
+     "word": "no",
+     "start": 45.31,
+     "end": 45.41
+    },
+    {
+     "word": "contêiner",
+     "start": 45.41,
+     "end": 45.79
+    },
+    {
+     "word": "Eu",
+     "start": 45.79,
+     "end": 45.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.01,
+   "end": 46.85,
+   "text": "quero aquele ali",
+   "words": [
+    {
+     "word": "quero",
+     "start": 46.01,
+     "end": 46.27
+    },
+    {
+     "word": "aquele",
+     "start": 46.27,
+     "end": 46.55
+    },
+    {
+     "word": "ali",
+     "start": 46.55,
+     "end": 46.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.89,
+   "end": 47.47,
+   "text": "irmão, quero aquele",
+   "words": [
+    {
+     "word": "irmão,",
+     "start": 46.89,
+     "end": 47.09
+    },
+    {
+     "word": "quero",
+     "start": 47.11,
+     "end": 47.31
+    },
+    {
+     "word": "aquele",
+     "start": 47.31,
+     "end": 47.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.51,
+   "end": 48.08,
+   "text": "ali Tá bom, eu",
+   "words": [
+    {
+     "word": "ali",
+     "start": 47.51,
+     "end": 47.55
+    },
+    {
+     "word": "Tá",
+     "start": 47.55,
+     "end": 47.65
+    },
+    {
+     "word": "bom,",
+     "start": 47.65,
+     "end": 47.85
+    },
+    {
+     "word": "eu",
+     "start": 48.03,
+     "end": 48.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.11,
+   "end": 48.97,
+   "text": "compro o meu também",
+   "words": [
+    {
+     "word": "compro",
+     "start": 48.11,
+     "end": 48.51
+    },
+    {
+     "word": "o",
+     "start": 48.51,
+     "end": 48.59
+    },
+    {
+     "word": "meu",
+     "start": 48.59,
+     "end": 48.73
+    },
+    {
+     "word": "também",
+     "start": 48.73,
+     "end": 48.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.01,
+   "end": 49.51,
+   "text": "e a gente vai",
+   "words": [
+    {
+     "word": "e",
+     "start": 49.01,
+     "end": 49.23
+    },
+    {
+     "word": "a",
+     "start": 49.23,
+     "end": 49.31
+    },
+    {
+     "word": "gente",
+     "start": 49.31,
+     "end": 49.41
+    },
+    {
+     "word": "vai",
+     "start": 49.41,
+     "end": 49.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.55,
+   "end": 50.5,
+   "text": "dividir o contêiner",
+   "words": [
+    {
+     "word": "dividir",
+     "start": 49.55,
+     "end": 49.81
+    },
+    {
+     "word": "o",
+     "start": 49.81,
+     "end": 49.89
+    },
+    {
+     "word": "contêiner",
+     "start": 49.89,
+     "end": 50.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.44,
+   "end": 53.7,
+   "text": "Esse carro vendeu",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 52.44,
+     "end": 52.88
+    },
+    {
+     "word": "carro",
+     "start": 52.88,
+     "end": 53.06
+    },
+    {
+     "word": "vendeu",
+     "start": 53.06,
+     "end": 53.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.74,
+   "end": 55.01,
+   "text": "por 3.800.000",
+   "words": [
+    {
+     "word": "por",
+     "start": 53.74,
+     "end": 53.94
+    },
+    {
+     "word": "3.800.000",
+     "start": 53.94,
+     "end": 55.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.34,
+   "end": 57.08,
+   "text": "carro que eu levo",
+   "words": [
+    {
+     "word": "carro",
+     "start": 56.34,
+     "end": 56.68
+    },
+    {
+     "word": "que",
+     "start": 56.68,
+     "end": 56.8
+    },
+    {
+     "word": "eu",
+     "start": 56.8,
+     "end": 56.9
+    },
+    {
+     "word": "levo",
+     "start": 56.9,
+     "end": 57.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.12,
+   "end": 57.74,
+   "text": "Moleque, já até",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 57.12,
+     "end": 57.52
+    },
+    {
+     "word": "já",
+     "start": 57.6,
+     "end": 57.68
+    },
+    {
+     "word": "até",
+     "start": 57.68,
+     "end": 57.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.78,
+   "end": 58.68,
+   "text": "imagino o projeto",
+   "words": [
+    {
+     "word": "imagino",
+     "start": 57.78,
+     "end": 58.1
+    },
+    {
+     "word": "o",
+     "start": 58.1,
+     "end": 58.2
+    },
+    {
+     "word": "projeto",
+     "start": 58.2,
+     "end": 58.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.72,
+   "end": 59.92,
+   "text": "Neon vermelho, carro",
+   "words": [
+    {
+     "word": "Neon",
+     "start": 58.72,
+     "end": 59.3
+    },
+    {
+     "word": "vermelho,",
+     "start": 59.3,
+     "end": 59.76
+    },
+    {
+     "word": "carro",
+     "start": 59.86,
+     "end": 59.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.96,
+   "end": 61.03,
+   "text": "todo preto",
+   "words": [
+    {
+     "word": "todo",
+     "start": 59.96,
+     "end": 60.22
+    },
+    {
+     "word": "preto",
+     "start": 60.22,
+     "end": 61.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.06,
+   "end": 64.96,
+   "text": "certeza é baiana",
+   "words": [
+    {
+     "word": "certeza",
+     "start": 64.06,
+     "end": 64.36
+    },
+    {
+     "word": "é",
+     "start": 64.36,
+     "end": 64.68
+    },
+    {
+     "word": "baiana",
+     "start": 64.68,
+     "end": 64.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.0,
+   "end": 65.84,
+   "text": "aqui Com certeza",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 65.0,
+     "end": 65.2
+    },
+    {
+     "word": "Com",
+     "start": 65.2,
+     "end": 65.74
+    },
+    {
+     "word": "certeza",
+     "start": 65.74,
+     "end": 65.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.88,
+   "end": 66.63,
+   "text": "é baiana",
+   "words": [
+    {
+     "word": "é",
+     "start": 65.88,
+     "end": 66.12
+    },
+    {
+     "word": "baiana",
+     "start": 66.12,
+     "end": 66.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.74,
+   "end": 68.62,
+   "text": "Bom é da Turpa",
+   "words": [
+    {
+     "word": "Bom",
+     "start": 67.74,
+     "end": 68.18
+    },
+    {
+     "word": "é",
+     "start": 68.18,
+     "end": 68.36
+    },
+    {
+     "word": "da",
+     "start": 68.36,
+     "end": 68.42
+    },
+    {
+     "word": "Turpa",
+     "start": 68.42,
+     "end": 68.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.66,
+   "end": 69.24,
+   "text": "na mira, né?",
+   "words": [
+    {
+     "word": "na",
+     "start": 68.66,
+     "end": 68.78
+    },
+    {
+     "word": "mira,",
+     "start": 68.78,
+     "end": 69.0
+    },
+    {
+     "word": "né?",
+     "start": 69.02,
+     "end": 69.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.28,
+   "end": 70.05,
+   "text": "Não, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 69.28,
+     "end": 69.48
+    },
+    {
+     "word": "não",
+     "start": 69.58,
+     "end": 70.05
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
