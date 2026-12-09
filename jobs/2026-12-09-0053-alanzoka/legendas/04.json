@@ -1,0 +1,809 @@
+{
+ "segments": [
+  {
+   "start": 3.43,
+   "end": 4.03,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 3.43,
+     "end": 4.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.3,
+   "end": 9.26,
+   "text": "meu tiktok aqui",
+   "words": [
+    {
+     "word": "meu",
+     "start": 8.3,
+     "end": 8.5
+    },
+    {
+     "word": "tiktok",
+     "start": 8.5,
+     "end": 9.04
+    },
+    {
+     "word": "aqui",
+     "start": 9.04,
+     "end": 9.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.3,
+   "end": 9.97,
+   "text": "legal",
+   "words": [
+    {
+     "word": "legal",
+     "start": 9.3,
+     "end": 9.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.74,
+   "end": 14.61,
+   "text": "legal",
+   "words": [
+    {
+     "word": "legal",
+     "start": 13.74,
+     "end": 14.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.59,
+   "end": 19.83,
+   "text": "chat, quinta-feira",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 18.59,
+     "end": 18.87
+    },
+    {
+     "word": "quinta-feira",
+     "start": 18.97,
+     "end": 19.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.87,
+   "end": 20.76,
+   "text": "Game Awards",
+   "words": [
+    {
+     "word": "Game",
+     "start": 19.87,
+     "end": 20.03
+    },
+    {
+     "word": "Awards",
+     "start": 20.03,
+     "end": 20.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.72,
+   "end": 22.42,
+   "text": "fiquei sabendo",
+   "words": [
+    {
+     "word": "fiquei",
+     "start": 21.72,
+     "end": 21.88
+    },
+    {
+     "word": "sabendo",
+     "start": 21.88,
+     "end": 22.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.46,
+   "end": 23.16,
+   "text": "que vai ter",
+   "words": [
+    {
+     "word": "que",
+     "start": 22.46,
+     "end": 22.64
+    },
+    {
+     "word": "vai",
+     "start": 22.64,
+     "end": 22.84
+    },
+    {
+     "word": "ter",
+     "start": 22.84,
+     "end": 23.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.2,
+   "end": 24.27,
+   "text": "o novo",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.2,
+     "end": 23.56
+    },
+    {
+     "word": "novo",
+     "start": 23.56,
+     "end": 24.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.41,
+   "end": 26.93,
+   "text": "Guard Fall, esqueci",
+   "words": [
+    {
+     "word": "Guard",
+     "start": 25.41,
+     "end": 26.13
+    },
+    {
+     "word": "Fall,",
+     "start": 26.13,
+     "end": 26.63
+    },
+    {
+     "word": "esqueci",
+     "start": 26.69,
+     "end": 26.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.97,
+   "end": 27.67,
+   "text": "o nome do jogo",
+   "words": [
+    {
+     "word": "o",
+     "start": 26.97,
+     "end": 27.03
+    },
+    {
+     "word": "nome",
+     "start": 27.03,
+     "end": 27.15
+    },
+    {
+     "word": "do",
+     "start": 27.15,
+     "end": 27.25
+    },
+    {
+     "word": "jogo",
+     "start": 27.25,
+     "end": 27.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.71,
+   "end": 28.89,
+   "text": "Storm Guard, Guard",
+   "words": [
+    {
+     "word": "Storm",
+     "start": 27.71,
+     "end": 27.89
+    },
+    {
+     "word": "Guard,",
+     "start": 27.89,
+     "end": 28.25
+    },
+    {
+     "word": "Guard",
+     "start": 28.59,
+     "end": 28.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.93,
+   "end": 29.56,
+   "text": "Rail",
+   "words": [
+    {
+     "word": "Rail",
+     "start": 28.93,
+     "end": 29.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.55,
+   "end": 31.84,
+   "text": "Guard Storm",
+   "words": [
+    {
+     "word": "Guard",
+     "start": 30.55,
+     "end": 30.93
+    },
+    {
+     "word": "Storm",
+     "start": 30.93,
+     "end": 31.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.79,
+   "end": 33.93,
+   "text": "Highguard, pô, vai",
+   "words": [
+    {
+     "word": "Highguard,",
+     "start": 32.79,
+     "end": 33.39
+    },
+    {
+     "word": "pô,",
+     "start": 33.63,
+     "end": 33.75
+    },
+    {
+     "word": "vai",
+     "start": 33.85,
+     "end": 33.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.97,
+   "end": 35.02,
+   "text": "ter o novo Highguard",
+   "words": [
+    {
+     "word": "ter",
+     "start": 33.97,
+     "end": 34.07
+    },
+    {
+     "word": "o",
+     "start": 34.07,
+     "end": 34.15
+    },
+    {
+     "word": "novo",
+     "start": 34.15,
+     "end": 34.31
+    },
+    {
+     "word": "Highguard",
+     "start": 34.31,
+     "end": 35.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.19,
+   "end": 36.79,
+   "text": "tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 36.19,
+     "end": 36.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.6,
+   "end": 38.16,
+   "text": "fiquei sabendo",
+   "words": [
+    {
+     "word": "fiquei",
+     "start": 37.6,
+     "end": 37.72
+    },
+    {
+     "word": "sabendo",
+     "start": 37.72,
+     "end": 38.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.2,
+   "end": 39.0,
+   "text": "que, mano, vai ser",
+   "words": [
+    {
+     "word": "que,",
+     "start": 38.2,
+     "end": 38.38
+    },
+    {
+     "word": "mano,",
+     "start": 38.5,
+     "end": 38.62
+    },
+    {
+     "word": "vai",
+     "start": 38.74,
+     "end": 38.86
+    },
+    {
+     "word": "ser",
+     "start": 38.86,
+     "end": 39.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.04,
+   "end": 39.89,
+   "text": "louco, viu",
+   "words": [
+    {
+     "word": "louco,",
+     "start": 39.04,
+     "end": 39.42
+    },
+    {
+     "word": "viu",
+     "start": 39.54,
+     "end": 39.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.8,
+   "end": 46.3,
+   "text": "é Highguard 2, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 44.8,
+     "end": 44.94
+    },
+    {
+     "word": "Highguard",
+     "start": 44.94,
+     "end": 45.42
+    },
+    {
+     "word": "2,",
+     "start": 45.42,
+     "end": 45.72
+    },
+    {
+     "word": "mano",
+     "start": 46.0,
+     "end": 46.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.51,
+   "end": 50.11,
+   "text": "tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 49.51,
+     "end": 50.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.64,
+   "end": 52.78,
+   "text": "Concord 2, nossa",
+   "words": [
+    {
+     "word": "Concord",
+     "start": 51.64,
+     "end": 52.24
+    },
+    {
+     "word": "2,",
+     "start": 52.24,
+     "end": 52.46
+    },
+    {
+     "word": "nossa",
+     "start": 52.56,
+     "end": 52.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.82,
+   "end": 53.87,
+   "text": "Concord é bizarro",
+   "words": [
+    {
+     "word": "Concord",
+     "start": 52.82,
+     "end": 53.22
+    },
+    {
+     "word": "é",
+     "start": 53.22,
+     "end": 53.32
+    },
+    {
+     "word": "bizarro",
+     "start": 53.32,
+     "end": 53.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.32,
+   "end": 56.76,
+   "text": "cara, Concord",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 55.32,
+     "end": 55.52
+    },
+    {
+     "word": "Concord",
+     "start": 55.78,
+     "end": 56.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.8,
+   "end": 57.45,
+   "text": "Concord",
+   "words": [
+    {
+     "word": "Concord",
+     "start": 56.8,
+     "end": 57.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.73,
+   "end": 67.17,
+   "text": "Lacrado, Lacrado",
+   "words": [
+    {
+     "word": "Lacrado,",
+     "start": 65.73,
+     "end": 66.33
+    },
+    {
+     "word": "Lacrado",
+     "start": 66.57,
+     "end": 67.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.21,
+   "end": 68.96,
+   "text": "Concord, Play 5",
+   "words": [
+    {
+     "word": "Concord,",
+     "start": 67.21,
+     "end": 67.81
+    },
+    {
+     "word": "Play",
+     "start": 67.99,
+     "end": 68.15
+    },
+    {
+     "word": "5",
+     "start": 68.15,
+     "end": 68.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.35,
+   "end": 70.89,
+   "text": "tá, Concord",
+   "words": [
+    {
+     "word": "tá,",
+     "start": 69.35,
+     "end": 69.51
+    },
+    {
+     "word": "Concord",
+     "start": 69.59,
+     "end": 70.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.93,
+   "end": 71.99,
+   "text": "lacrado. Quem quiser",
+   "words": [
+    {
+     "word": "lacrado.",
+     "start": 70.93,
+     "end": 71.59
+    },
+    {
+     "word": "Quem",
+     "start": 71.59,
+     "end": 71.79
+    },
+    {
+     "word": "quiser",
+     "start": 71.79,
+     "end": 71.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.03,
+   "end": 72.65,
+   "text": "comprar, esse daqui",
+   "words": [
+    {
+     "word": "comprar,",
+     "start": 72.03,
+     "end": 72.43
+    },
+    {
+     "word": "esse",
+     "start": 72.47,
+     "end": 72.55
+    },
+    {
+     "word": "daqui",
+     "start": 72.55,
+     "end": 72.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.69,
+   "end": 73.73,
+   "text": "é raro, hein Esse",
+   "words": [
+    {
+     "word": "é",
+     "start": 72.69,
+     "end": 72.81
+    },
+    {
+     "word": "raro,",
+     "start": 72.81,
+     "end": 73.07
+    },
+    {
+     "word": "hein",
+     "start": 73.09,
+     "end": 73.19
+    },
+    {
+     "word": "Esse",
+     "start": 73.19,
+     "end": 73.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.77,
+   "end": 74.59,
+   "text": "é raro, tá?",
+   "words": [
+    {
+     "word": "é",
+     "start": 73.77,
+     "end": 73.93
+    },
+    {
+     "word": "raro,",
+     "start": 73.93,
+     "end": 74.23
+    },
+    {
+     "word": "tá?",
+     "start": 74.29,
+     "end": 74.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.63,
+   "end": 75.78,
+   "text": "Ó Esse é",
+   "words": [
+    {
+     "word": "Ó",
+     "start": 74.63,
+     "end": 74.71
+    },
+    {
+     "word": "Esse",
+     "start": 75.08,
+     "end": 75.68
+    },
+    {
+     "word": "é",
+     "start": 75.68,
+     "end": 75.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.82,
+   "end": 76.86,
+   "text": "raríssimo, tá?",
+   "words": [
+    {
+     "word": "raríssimo,",
+     "start": 75.82,
+     "end": 76.48
+    },
+    {
+     "word": "tá?",
+     "start": 76.48,
+     "end": 76.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 76.9,
+   "end": 78.57,
+   "text": "Quem quiser comprar",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 76.9,
+     "end": 77.38
+    },
+    {
+     "word": "quiser",
+     "start": 77.75,
+     "end": 78.03
+    },
+    {
+     "word": "comprar",
+     "start": 78.03,
+     "end": 78.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.61,
+   "end": 79.21,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 78.61,
+     "end": 79.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.89,
+   "end": 86.93,
+   "text": "Concord, mano, jogo",
+   "words": [
+    {
+     "word": "Concord,",
+     "start": 85.89,
+     "end": 86.53
+    },
+    {
+     "word": "mano,",
+     "start": 86.59,
+     "end": 86.71
+    },
+    {
+     "word": "jogo",
+     "start": 86.73,
+     "end": 86.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.97,
+   "end": 87.83,
+   "text": "bom, mano Que jogo",
+   "words": [
+    {
+     "word": "bom,",
+     "start": 86.97,
+     "end": 87.27
+    },
+    {
+     "word": "mano",
+     "start": 87.31,
+     "end": 87.39
+    },
+    {
+     "word": "Que",
+     "start": 87.39,
+     "end": 87.61
+    },
+    {
+     "word": "jogo",
+     "start": 87.61,
+     "end": 87.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 87.87,
+   "end": 88.47,
+   "text": "bom",
+   "words": [
+    {
+     "word": "bom",
+     "start": 87.87,
+     "end": 88.47
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
