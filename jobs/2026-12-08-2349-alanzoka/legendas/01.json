@@ -1,0 +1,837 @@
+{
+ "segments": [
+  {
+   "start": 0.17,
+   "end": 1.14,
+   "text": "Brincadeira, Leo, cê",
+   "words": [
+    {
+     "word": "Brincadeira,",
+     "start": 0.17,
+     "end": 0.77
+    },
+    {
+     "word": "Leo,",
+     "start": 0.83,
+     "end": 0.97
+    },
+    {
+     "word": "cê",
+     "start": 1.09,
+     "end": 1.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.17,
+   "end": 1.77,
+   "text": "é louco",
+   "words": [
+    {
+     "word": "é",
+     "start": 1.17,
+     "end": 1.25
+    },
+    {
+     "word": "louco",
+     "start": 1.25,
+     "end": 1.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.66,
+   "end": 4.04,
+   "text": "Porra, XD é muito",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 2.66,
+     "end": 3.26
+    },
+    {
+     "word": "XD",
+     "start": 3.46,
+     "end": 3.74
+    },
+    {
+     "word": "é",
+     "start": 3.74,
+     "end": 3.92
+    },
+    {
+     "word": "muito",
+     "start": 3.92,
+     "end": 4.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.08,
+   "end": 4.96,
+   "text": "vergonha alheia, pô",
+   "words": [
+    {
+     "word": "vergonha",
+     "start": 4.08,
+     "end": 4.46
+    },
+    {
+     "word": "alheia,",
+     "start": 4.46,
+     "end": 4.74
+    },
+    {
+     "word": "pô",
+     "start": 4.76,
+     "end": 4.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.0,
+   "end": 5.6,
+   "text": "Pô",
+   "words": [
+    {
+     "word": "Pô",
+     "start": 5.0,
+     "end": 5.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.5,
+   "end": 7.42,
+   "text": "mano, não tem necessidade de falar",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 6.5,
+     "end": 6.66
+    },
+    {
+     "word": "não",
+     "start": 6.76,
+     "end": 6.86
+    },
+    {
+     "word": "tem",
+     "start": 6.86,
+     "end": 7.01
+    },
+    {
+     "word": "necessidade",
+     "start": 7.01,
+     "end": 7.24
+    },
+    {
+     "word": "de",
+     "start": 7.24,
+     "end": 7.34
+    },
+    {
+     "word": "falar",
+     "start": 7.34,
+     "end": 7.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.46,
+   "end": 8.04,
+   "text": "um bagulho desse",
+   "words": [
+    {
+     "word": "um",
+     "start": 7.46,
+     "end": 7.54
+    },
+    {
+     "word": "bagulho",
+     "start": 7.54,
+     "end": 7.76
+    },
+    {
+     "word": "desse",
+     "start": 7.76,
+     "end": 8.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.08,
+   "end": 8.68,
+   "text": "né, mano",
+   "words": [
+    {
+     "word": "né,",
+     "start": 8.08,
+     "end": 8.16
+    },
+    {
+     "word": "mano",
+     "start": 8.2,
+     "end": 8.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.07,
+   "end": 11.49,
+   "text": "Eu tinha 100 %",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 10.07,
+     "end": 10.55
+    },
+    {
+     "word": "tinha",
+     "start": 10.55,
+     "end": 10.75
+    },
+    {
+     "word": "100",
+     "start": 10.75,
+     "end": 11.11
+    },
+    {
+     "word": "%",
+     "start": 11.11,
+     "end": 11.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.53,
+   "end": 12.4,
+   "text": "de certeza que eu",
+   "words": [
+    {
+     "word": "de",
+     "start": 11.53,
+     "end": 11.73
+    },
+    {
+     "word": "certeza",
+     "start": 11.73,
+     "end": 12.13
+    },
+    {
+     "word": "que",
+     "start": 12.13,
+     "end": 12.35
+    },
+    {
+     "word": "eu",
+     "start": 12.35,
+     "end": 12.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.43,
+   "end": 13.54,
+   "text": "ia falar algo assim",
+   "words": [
+    {
+     "word": "ia",
+     "start": 12.43,
+     "end": 12.57
+    },
+    {
+     "word": "falar",
+     "start": 12.57,
+     "end": 12.79
+    },
+    {
+     "word": "algo",
+     "start": 12.79,
+     "end": 12.97
+    },
+    {
+     "word": "assim",
+     "start": 12.97,
+     "end": 13.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.93,
+   "end": 14.91,
+   "text": "Caramba, XD não",
+   "words": [
+    {
+     "word": "Caramba,",
+     "start": 13.93,
+     "end": 14.33
+    },
+    {
+     "word": "XD",
+     "start": 14.59,
+     "end": 14.77
+    },
+    {
+     "word": "não",
+     "start": 14.77,
+     "end": 14.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.95,
+   "end": 15.89,
+   "text": "dá, velho, XD",
+   "words": [
+    {
+     "word": "dá,",
+     "start": 14.95,
+     "end": 15.15
+    },
+    {
+     "word": "velho,",
+     "start": 15.21,
+     "end": 15.35
+    },
+    {
+     "word": "XD",
+     "start": 15.35,
+     "end": 15.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.93,
+   "end": 16.63,
+   "text": "pelo amor de Deus",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 15.93,
+     "end": 16.09
+    },
+    {
+     "word": "amor",
+     "start": 16.09,
+     "end": 16.25
+    },
+    {
+     "word": "de",
+     "start": 16.25,
+     "end": 16.43
+    },
+    {
+     "word": "Deus",
+     "start": 16.43,
+     "end": 16.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.67,
+   "end": 17.58,
+   "text": "mano Usava XD quando eu tinha",
+   "words": [
+    {
+     "word": "mano",
+     "start": 16.67,
+     "end": 16.71
+    },
+    {
+     "word": "Usava",
+     "start": 16.71,
+     "end": 16.97
+    },
+    {
+     "word": "XD",
+     "start": 16.97,
+     "end": 17.21
+    },
+    {
+     "word": "quando",
+     "start": 17.21,
+     "end": 17.41
+    },
+    {
+     "word": "eu",
+     "start": 17.41,
+     "end": 17.53
+    },
+    {
+     "word": "tinha",
+     "start": 17.53,
+     "end": 17.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.55,
+   "end": 18.97,
+   "text": "8 anos, em 1995",
+   "words": [
+    {
+     "word": "8",
+     "start": 17.55,
+     "end": 17.77
+    },
+    {
+     "word": "anos,",
+     "start": 17.77,
+     "end": 18.03
+    },
+    {
+     "word": "em",
+     "start": 18.09,
+     "end": 18.15
+    },
+    {
+     "word": "1995",
+     "start": 18.15,
+     "end": 18.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.01,
+   "end": 19.84,
+   "text": "velho Tô",
+   "words": [
+    {
+     "word": "velho",
+     "start": 19.01,
+     "end": 19.45
+    },
+    {
+     "word": "Tô",
+     "start": 19.45,
+     "end": 19.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.22,
+   "end": 23.82,
+   "text": "sincero, eu nunca",
+   "words": [
+    {
+     "word": "sincero,",
+     "start": 23.22,
+     "end": 23.68
+    },
+    {
+     "word": "eu",
+     "start": 23.7,
+     "end": 23.76
+    },
+    {
+     "word": "nunca",
+     "start": 23.76,
+     "end": 23.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.86,
+   "end": 25.15,
+   "text": "usei XD, velho",
+   "words": [
+    {
+     "word": "usei",
+     "start": 23.86,
+     "end": 24.22
+    },
+    {
+     "word": "XD,",
+     "start": 24.22,
+     "end": 24.56
+    },
+    {
+     "word": "velho",
+     "start": 24.6,
+     "end": 25.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.79,
+   "end": 27.13,
+   "text": "Tipo, achei muito",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 25.79,
+     "end": 26.15
+    },
+    {
+     "word": "achei",
+     "start": 26.15,
+     "end": 26.33
+    },
+    {
+     "word": "muito",
+     "start": 26.33,
+     "end": 27.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.17,
+   "end": 28.36,
+   "text": "ruim Aqui",
+   "words": [
+    {
+     "word": "ruim",
+     "start": 27.17,
+     "end": 27.51
+    },
+    {
+     "word": "Aqui",
+     "start": 27.51,
+     "end": 28.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.53,
+   "end": 31.84,
+   "text": "é a munição de espirro que eu",
+   "words": [
+    {
+     "word": "é",
+     "start": 30.53,
+     "end": 30.59
+    },
+    {
+     "word": "a",
+     "start": 30.59,
+     "end": 30.65
+    },
+    {
+     "word": "munição",
+     "start": 30.65,
+     "end": 30.93
+    },
+    {
+     "word": "de",
+     "start": 30.93,
+     "end": 31.07
+    },
+    {
+     "word": "espirro",
+     "start": 31.07,
+     "end": 31.55
+    },
+    {
+     "word": "que",
+     "start": 31.55,
+     "end": 31.79
+    },
+    {
+     "word": "eu",
+     "start": 31.79,
+     "end": 31.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.85,
+   "end": 32.66,
+   "text": "peguei",
+   "words": [
+    {
+     "word": "peguei",
+     "start": 31.85,
+     "end": 32.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.0,
+   "end": 38.57,
+   "text": "Granada de fragmentação",
+   "words": [
+    {
+     "word": "Granada",
+     "start": 37.0,
+     "end": 37.48
+    },
+    {
+     "word": "de",
+     "start": 37.48,
+     "end": 37.6
+    },
+    {
+     "word": "fragmentação",
+     "start": 37.6,
+     "end": 38.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.09,
+   "end": 66.12,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 65.09,
+     "end": 66.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.55,
+   "end": 74.21,
+   "text": "essa chuva é muito",
+   "words": [
+    {
+     "word": "essa",
+     "start": 73.55,
+     "end": 73.65
+    },
+    {
+     "word": "chuva",
+     "start": 73.65,
+     "end": 73.93
+    },
+    {
+     "word": "é",
+     "start": 73.93,
+     "end": 74.01
+    },
+    {
+     "word": "muito",
+     "start": 74.01,
+     "end": 74.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.25,
+   "end": 75.06,
+   "text": "louca, meu",
+   "words": [
+    {
+     "word": "louca,",
+     "start": 74.25,
+     "end": 74.61
+    },
+    {
+     "word": "meu",
+     "start": 74.63,
+     "end": 75.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 80.12,
+   "end": 81.46,
+   "text": "Um XD irônico tem",
+   "words": [
+    {
+     "word": "Um",
+     "start": 80.12,
+     "end": 80.52
+    },
+    {
+     "word": "XD",
+     "start": 80.52,
+     "end": 80.92
+    },
+    {
+     "word": "irônico",
+     "start": 80.92,
+     "end": 81.3
+    },
+    {
+     "word": "tem",
+     "start": 81.3,
+     "end": 81.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.5,
+   "end": 82.21,
+   "text": "seu valor, mano",
+   "words": [
+    {
+     "word": "seu",
+     "start": 81.5,
+     "end": 81.7
+    },
+    {
+     "word": "valor,",
+     "start": 81.7,
+     "end": 82.02
+    },
+    {
+     "word": "mano",
+     "start": 82.16,
+     "end": 82.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.22,
+   "end": 83.56,
+   "text": "Nenhum XD tem valor",
+   "words": [
+    {
+     "word": "Nenhum",
+     "start": 82.22,
+     "end": 82.58
+    },
+    {
+     "word": "XD",
+     "start": 82.58,
+     "end": 82.96
+    },
+    {
+     "word": "tem",
+     "start": 82.96,
+     "end": 83.18
+    },
+    {
+     "word": "valor",
+     "start": 83.18,
+     "end": 83.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.6,
+   "end": 84.2,
+   "text": "cara",
+   "words": [
+    {
+     "word": "cara",
+     "start": 83.6,
+     "end": 84.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.68,
+   "end": 85.52,
+   "text": "Infelizmente",
+   "words": [
+    {
+     "word": "Infelizmente",
+     "start": 84.68,
+     "end": 85.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.56,
+   "end": 86.2,
+   "text": "é comprovado",
+   "words": [
+    {
+     "word": "é",
+     "start": 85.56,
+     "end": 85.68
+    },
+    {
+     "word": "comprovado",
+     "start": 85.68,
+     "end": 86.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.24,
+   "end": 87.05,
+   "text": "pelo Inmet",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 86.24,
+     "end": 86.44
+    },
+    {
+     "word": "Inmet",
+     "start": 86.44,
+     "end": 87.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 87.37,
+   "end": 88.67,
+   "text": "Nenhum XD tem valor",
+   "words": [
+    {
+     "word": "Nenhum",
+     "start": 87.37,
+     "end": 87.95
+    },
+    {
+     "word": "XD",
+     "start": 87.95,
+     "end": 88.19
+    },
+    {
+     "word": "tem",
+     "start": 88.19,
+     "end": 88.37
+    },
+    {
+     "word": "valor",
+     "start": 88.37,
+     "end": 88.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 88.71,
+   "end": 89.31,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 88.71,
+     "end": 89.31
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
