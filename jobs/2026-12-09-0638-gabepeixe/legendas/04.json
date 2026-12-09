@@ -1,0 +1,1467 @@
+{
+ "segments": [
+  {
+   "start": 0.7,
+   "end": 1.77,
+   "text": "Tá ligado?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 0.7,
+     "end": 1.14
+    },
+    {
+     "word": "ligado?",
+     "start": 1.14,
+     "end": 1.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.5,
+   "end": 3.04,
+   "text": "Eu sou mais",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 2.5,
+     "end": 2.7
+    },
+    {
+     "word": "sou",
+     "start": 2.7,
+     "end": 2.84
+    },
+    {
+     "word": "mais",
+     "start": 2.84,
+     "end": 3.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.08,
+   "end": 4.06,
+   "text": "lembrança pra você",
+   "words": [
+    {
+     "word": "lembrança",
+     "start": 3.08,
+     "end": 3.6
+    },
+    {
+     "word": "pra",
+     "start": 3.6,
+     "end": 3.74
+    },
+    {
+     "word": "você",
+     "start": 3.74,
+     "end": 4.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.1,
+   "end": 4.7,
+   "text": "irmão",
+   "words": [
+    {
+     "word": "irmão",
+     "start": 4.1,
+     "end": 4.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.74,
+   "end": 5.58,
+   "text": "louco",
+   "words": [
+    {
+     "word": "louco",
+     "start": 4.74,
+     "end": 5.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.62,
+   "end": 6.27,
+   "text": "sério?",
+   "words": [
+    {
+     "word": "sério?",
+     "start": 5.62,
+     "end": 6.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.23,
+   "end": 8.62,
+   "text": "Ô louco, mano",
+   "words": [
+    {
+     "word": "Ô",
+     "start": 7.23,
+     "end": 7.47
+    },
+    {
+     "word": "louco,",
+     "start": 7.47,
+     "end": 7.89
+    },
+    {
+     "word": "mano",
+     "start": 8.03,
+     "end": 8.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.29,
+   "end": 10.13,
+   "text": "Caramba, que show",
+   "words": [
+    {
+     "word": "Caramba,",
+     "start": 9.29,
+     "end": 9.69
+    },
+    {
+     "word": "que",
+     "start": 9.77,
+     "end": 9.85
+    },
+    {
+     "word": "show",
+     "start": 9.85,
+     "end": 10.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.17,
+   "end": 10.86,
+   "text": "cadê? Deixa eu ver",
+   "words": [
+    {
+     "word": "cadê?",
+     "start": 10.17,
+     "end": 10.39
+    },
+    {
+     "word": "Deixa",
+     "start": 10.61,
+     "end": 10.75
+    },
+    {
+     "word": "eu",
+     "start": 10.75,
+     "end": 10.81
+    },
+    {
+     "word": "ver",
+     "start": 10.81,
+     "end": 10.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.89,
+   "end": 12.84,
+   "text": "É um chucrimo É",
+   "words": [
+    {
+     "word": "É",
+     "start": 10.89,
+     "end": 11.05
+    },
+    {
+     "word": "um",
+     "start": 11.05,
+     "end": 11.27
+    },
+    {
+     "word": "chucrimo",
+     "start": 11.27,
+     "end": 12.23
+    },
+    {
+     "word": "É",
+     "start": 12.23,
+     "end": 12.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.88,
+   "end": 13.42,
+   "text": "o quê?",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.88,
+     "end": 13.0
+    },
+    {
+     "word": "quê?",
+     "start": 13.0,
+     "end": 13.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.46,
+   "end": 14.98,
+   "text": "É um chucrimo",
+   "words": [
+    {
+     "word": "É",
+     "start": 13.46,
+     "end": 13.78
+    },
+    {
+     "word": "um",
+     "start": 13.78,
+     "end": 14.0
+    },
+    {
+     "word": "chucrimo",
+     "start": 14.0,
+     "end": 14.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.02,
+   "end": 16.4,
+   "text": "É um doce?",
+   "words": [
+    {
+     "word": "É",
+     "start": 15.02,
+     "end": 15.84
+    },
+    {
+     "word": "um",
+     "start": 15.84,
+     "end": 15.96
+    },
+    {
+     "word": "doce?",
+     "start": 15.96,
+     "end": 16.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.44,
+   "end": 17.75,
+   "text": "É um bolinho",
+   "words": [
+    {
+     "word": "É",
+     "start": 16.44,
+     "end": 16.64
+    },
+    {
+     "word": "um",
+     "start": 16.64,
+     "end": 16.8
+    },
+    {
+     "word": "bolinho",
+     "start": 16.8,
+     "end": 17.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.26,
+   "end": 18.94,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 18.26,
+     "end": 18.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.98,
+   "end": 19.83,
+   "text": "frito, né?",
+   "words": [
+    {
+     "word": "frito,",
+     "start": 18.98,
+     "end": 19.42
+    },
+    {
+     "word": "né?",
+     "start": 19.52,
+     "end": 19.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.64,
+   "end": 22.12,
+   "text": "Passado e tem creme",
+   "words": [
+    {
+     "word": "Passado",
+     "start": 20.64,
+     "end": 21.08
+    },
+    {
+     "word": "e",
+     "start": 21.08,
+     "end": 21.6
+    },
+    {
+     "word": "tem",
+     "start": 21.6,
+     "end": 21.76
+    },
+    {
+     "word": "creme",
+     "start": 21.76,
+     "end": 22.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.16,
+   "end": 22.76,
+   "text": "dentro",
+   "words": [
+    {
+     "word": "dentro",
+     "start": 22.16,
+     "end": 22.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.12,
+   "end": 23.8,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 23.12,
+     "end": 23.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.84,
+   "end": 24.8,
+   "text": "eu quero experimentar agora",
+   "words": [
+    {
+     "word": "eu",
+     "start": 23.84,
+     "end": 23.9
+    },
+    {
+     "word": "quero",
+     "start": 23.9,
+     "end": 24.06
+    },
+    {
+     "word": "experimentar",
+     "start": 24.06,
+     "end": 24.56
+    },
+    {
+     "word": "agora",
+     "start": 24.56,
+     "end": 24.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.84,
+   "end": 25.45,
+   "text": "eu posso?",
+   "words": [
+    {
+     "word": "eu",
+     "start": 24.84,
+     "end": 24.96
+    },
+    {
+     "word": "posso?",
+     "start": 24.96,
+     "end": 25.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.05,
+   "end": 26.75,
+   "text": "pode Cadê o Coringa",
+   "words": [
+    {
+     "word": "pode",
+     "start": 26.05,
+     "end": 26.17
+    },
+    {
+     "word": "Cadê",
+     "start": 26.17,
+     "end": 26.41
+    },
+    {
+     "word": "o",
+     "start": 26.41,
+     "end": 26.51
+    },
+    {
+     "word": "Coringa",
+     "start": 26.51,
+     "end": 26.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.79,
+   "end": 27.37,
+   "text": "aí, o Brabox?",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 26.79,
+     "end": 26.89
+    },
+    {
+     "word": "o",
+     "start": 26.89,
+     "end": 26.94
+    },
+    {
+     "word": "Brabox?",
+     "start": 26.94,
+     "end": 27.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.41,
+   "end": 28.05,
+   "text": "Eu amo o Coringa",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 27.41,
+     "end": 27.53
+    },
+    {
+     "word": "amo",
+     "start": 27.53,
+     "end": 27.67
+    },
+    {
+     "word": "o",
+     "start": 27.67,
+     "end": 27.79
+    },
+    {
+     "word": "Coringa",
+     "start": 27.79,
+     "end": 28.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.09,
+   "end": 29.33,
+   "text": "Vou chamar eles aqui pra gente",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 28.09,
+     "end": 28.53
+    },
+    {
+     "word": "chamar",
+     "start": 28.53,
+     "end": 28.83
+    },
+    {
+     "word": "eles",
+     "start": 28.83,
+     "end": 28.97
+    },
+    {
+     "word": "aqui",
+     "start": 28.97,
+     "end": 29.11
+    },
+    {
+     "word": "pra",
+     "start": 29.11,
+     "end": 29.23
+    },
+    {
+     "word": "gente",
+     "start": 29.23,
+     "end": 29.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.37,
+   "end": 29.97,
+   "text": "experimentar agora",
+   "words": [
+    {
+     "word": "experimentar",
+     "start": 29.37,
+     "end": 29.85
+    },
+    {
+     "word": "agora",
+     "start": 29.85,
+     "end": 29.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.01,
+   "end": 31.01,
+   "text": "A gente vai experimentar agora",
+   "words": [
+    {
+     "word": "A",
+     "start": 30.01,
+     "end": 30.15
+    },
+    {
+     "word": "gente",
+     "start": 30.15,
+     "end": 30.2
+    },
+    {
+     "word": "vai",
+     "start": 30.2,
+     "end": 30.25
+    },
+    {
+     "word": "experimentar",
+     "start": 30.25,
+     "end": 30.67
+    },
+    {
+     "word": "agora",
+     "start": 30.67,
+     "end": 31.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.05,
+   "end": 32.41,
+   "text": "É um bolinho",
+   "words": [
+    {
+     "word": "É",
+     "start": 31.05,
+     "end": 31.61
+    },
+    {
+     "word": "um",
+     "start": 32.05,
+     "end": 32.17
+    },
+    {
+     "word": "bolinho",
+     "start": 32.17,
+     "end": 32.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.45,
+   "end": 33.17,
+   "text": "com creme",
+   "words": [
+    {
+     "word": "com",
+     "start": 32.45,
+     "end": 32.65
+    },
+    {
+     "word": "creme",
+     "start": 32.65,
+     "end": 33.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.21,
+   "end": 33.69,
+   "text": "É um bolinho",
+   "words": [
+    {
+     "word": "É",
+     "start": 33.21,
+     "end": 33.47
+    },
+    {
+     "word": "um",
+     "start": 33.47,
+     "end": 33.52
+    },
+    {
+     "word": "bolinho",
+     "start": 33.52,
+     "end": 33.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.73,
+   "end": 34.5,
+   "text": "com creme",
+   "words": [
+    {
+     "word": "com",
+     "start": 33.73,
+     "end": 33.91
+    },
+    {
+     "word": "creme",
+     "start": 33.91,
+     "end": 34.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.9,
+   "end": 35.89,
+   "text": "Ô, louco",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 34.9,
+     "end": 35.14
+    },
+    {
+     "word": "louco",
+     "start": 35.22,
+     "end": 35.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.4,
+   "end": 39.57,
+   "text": "Comprei rapidão lá",
+   "words": [
+    {
+     "word": "Comprei",
+     "start": 38.4,
+     "end": 38.76
+    },
+    {
+     "word": "rapidão",
+     "start": 38.76,
+     "end": 39.12
+    },
+    {
+     "word": "lá",
+     "start": 39.12,
+     "end": 39.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.78,
+   "end": 42.13,
+   "text": "Aqui na casa, né?",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 40.78,
+     "end": 41.14
+    },
+    {
+     "word": "na",
+     "start": 41.14,
+     "end": 41.24
+    },
+    {
+     "word": "casa,",
+     "start": 41.24,
+     "end": 41.66
+    },
+    {
+     "word": "né?",
+     "start": 41.82,
+     "end": 42.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.34,
+   "end": 42.94,
+   "text": "Show",
+   "words": [
+    {
+     "word": "Show",
+     "start": 42.34,
+     "end": 42.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.44,
+   "end": 44.26,
+   "text": "Não tem erro",
+   "words": [
+    {
+     "word": "Não",
+     "start": 43.44,
+     "end": 43.8
+    },
+    {
+     "word": "tem",
+     "start": 43.8,
+     "end": 44.02
+    },
+    {
+     "word": "erro",
+     "start": 44.02,
+     "end": 44.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.3,
+   "end": 44.76,
+   "text": "Porque tu já",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 44.3,
+     "end": 44.5
+    },
+    {
+     "word": "tu",
+     "start": 44.5,
+     "end": 44.62
+    },
+    {
+     "word": "já",
+     "start": 44.62,
+     "end": 44.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.8,
+   "end": 45.48,
+   "text": "conhece, tu já sabe",
+   "words": [
+    {
+     "word": "conhece,",
+     "start": 44.8,
+     "end": 45.14
+    },
+    {
+     "word": "tu",
+     "start": 45.22,
+     "end": 45.27
+    },
+    {
+     "word": "já",
+     "start": 45.27,
+     "end": 45.34
+    },
+    {
+     "word": "sabe",
+     "start": 45.34,
+     "end": 45.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.52,
+   "end": 46.31,
+   "text": "que é bom, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 45.52,
+     "end": 45.64
+    },
+    {
+     "word": "é",
+     "start": 45.64,
+     "end": 45.72
+    },
+    {
+     "word": "bom,",
+     "start": 45.72,
+     "end": 45.9
+    },
+    {
+     "word": "mano",
+     "start": 45.94,
+     "end": 46.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.48,
+   "end": 47.14,
+   "text": "Cadê os meninos",
+   "words": [
+    {
+     "word": "Cadê",
+     "start": 46.48,
+     "end": 46.84
+    },
+    {
+     "word": "os",
+     "start": 46.84,
+     "end": 46.94
+    },
+    {
+     "word": "meninos",
+     "start": 46.94,
+     "end": 47.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.18,
+   "end": 47.8,
+   "text": "pra gente experimentar?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 47.18,
+     "end": 47.28
+    },
+    {
+     "word": "gente",
+     "start": 47.28,
+     "end": 47.4
+    },
+    {
+     "word": "experimentar?",
+     "start": 47.4,
+     "end": 47.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.84,
+   "end": 48.4,
+   "text": "A vai experimentar",
+   "words": [
+    {
+     "word": "A",
+     "start": 47.84,
+     "end": 47.94
+    },
+    {
+     "word": "vai",
+     "start": 47.94,
+     "end": 48.06
+    },
+    {
+     "word": "experimentar",
+     "start": 48.06,
+     "end": 48.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.44,
+   "end": 49.04,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 48.44,
+     "end": 49.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.94,
+   "end": 54.17,
+   "text": "Que show, mano",
+   "words": [
+    {
+     "word": "Que",
+     "start": 52.94,
+     "end": 53.3
+    },
+    {
+     "word": "show,",
+     "start": 53.3,
+     "end": 53.66
+    },
+    {
+     "word": "mano",
+     "start": 53.84,
+     "end": 54.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.44,
+   "end": 55.45,
+   "text": "Diga aí, mano",
+   "words": [
+    {
+     "word": "Diga",
+     "start": 54.44,
+     "end": 54.8
+    },
+    {
+     "word": "aí,",
+     "start": 54.8,
+     "end": 54.98
+    },
+    {
+     "word": "mano",
+     "start": 55.08,
+     "end": 55.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.56,
+   "end": 57.02,
+   "text": "É um bolinho",
+   "words": [
+    {
+     "word": "É",
+     "start": 55.56,
+     "end": 55.68
+    },
+    {
+     "word": "um",
+     "start": 55.68,
+     "end": 55.94
+    },
+    {
+     "word": "bolinho",
+     "start": 55.94,
+     "end": 57.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.06,
+   "end": 57.95,
+   "text": "com creme",
+   "words": [
+    {
+     "word": "com",
+     "start": 57.06,
+     "end": 57.26
+    },
+    {
+     "word": "creme",
+     "start": 57.26,
+     "end": 57.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.45,
+   "end": 60.23,
+   "text": "Chega aí, chega aí",
+   "words": [
+    {
+     "word": "Chega",
+     "start": 59.45,
+     "end": 59.81
+    },
+    {
+     "word": "aí,",
+     "start": 59.81,
+     "end": 59.91
+    },
+    {
+     "word": "chega",
+     "start": 59.95,
+     "end": 60.05
+    },
+    {
+     "word": "aí",
+     "start": 60.05,
+     "end": 60.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.27,
+   "end": 61.05,
+   "text": "galera. Vamos experimentar",
+   "words": [
+    {
+     "word": "galera.",
+     "start": 60.27,
+     "end": 60.39
+    },
+    {
+     "word": "Vamos",
+     "start": 60.53,
+     "end": 60.67
+    },
+    {
+     "word": "experimentar",
+     "start": 60.67,
+     "end": 61.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.09,
+   "end": 62.34,
+   "text": "um negócio aqui que ele trouxe",
+   "words": [
+    {
+     "word": "um",
+     "start": 61.09,
+     "end": 61.17
+    },
+    {
+     "word": "negócio",
+     "start": 61.17,
+     "end": 61.39
+    },
+    {
+     "word": "aqui",
+     "start": 61.39,
+     "end": 61.55
+    },
+    {
+     "word": "que",
+     "start": 61.55,
+     "end": 61.65
+    },
+    {
+     "word": "ele",
+     "start": 61.65,
+     "end": 61.77
+    },
+    {
+     "word": "trouxe",
+     "start": 61.77,
+     "end": 62.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.62,
+   "end": 64.32,
+   "text": "Ele trouxe",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 63.62,
+     "end": 64.1
+    },
+    {
+     "word": "trouxe",
+     "start": 64.1,
+     "end": 64.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.36,
+   "end": 65.16,
+   "text": "um negócio pra experimentar",
+   "words": [
+    {
+     "word": "um",
+     "start": 64.36,
+     "end": 64.46
+    },
+    {
+     "word": "negócio",
+     "start": 64.46,
+     "end": 64.62
+    },
+    {
+     "word": "pra",
+     "start": 64.62,
+     "end": 64.76
+    },
+    {
+     "word": "experimentar",
+     "start": 64.76,
+     "end": 65.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.2,
+   "end": 65.76,
+   "text": "Que é um bolinho",
+   "words": [
+    {
+     "word": "Que",
+     "start": 65.2,
+     "end": 65.26
+    },
+    {
+     "word": "é",
+     "start": 65.26,
+     "end": 65.31
+    },
+    {
+     "word": "um",
+     "start": 65.31,
+     "end": 65.42
+    },
+    {
+     "word": "bolinho",
+     "start": 65.42,
+     "end": 65.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.8,
+   "end": 66.84,
+   "text": "com creme, eu acho",
+   "words": [
+    {
+     "word": "com",
+     "start": 65.8,
+     "end": 65.96
+    },
+    {
+     "word": "creme,",
+     "start": 65.96,
+     "end": 66.36
+    },
+    {
+     "word": "eu",
+     "start": 66.36,
+     "end": 66.66
+    },
+    {
+     "word": "acho",
+     "start": 66.66,
+     "end": 66.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.88,
+   "end": 67.53,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 66.88,
+     "end": 67.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.31,
+   "end": 72.3,
+   "text": "tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 71.31,
+     "end": 72.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.68,
+   "end": 73.66,
+   "text": "de boa A gente",
+   "words": [
+    {
+     "word": "de",
+     "start": 72.68,
+     "end": 72.78
+    },
+    {
+     "word": "boa",
+     "start": 72.78,
+     "end": 73.0
+    },
+    {
+     "word": "A",
+     "start": 73.0,
+     "end": 73.24
+    },
+    {
+     "word": "gente",
+     "start": 73.24,
+     "end": 73.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.7,
+   "end": 74.46,
+   "text": "divide aqui, tá",
+   "words": [
+    {
+     "word": "divide",
+     "start": 73.7,
+     "end": 74.0
+    },
+    {
+     "word": "aqui,",
+     "start": 74.0,
+     "end": 74.24
+    },
+    {
+     "word": "tá",
+     "start": 74.24,
+     "end": 74.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.5,
+   "end": 75.85,
+   "text": "tranquilo Você",
+   "words": [
+    {
+     "word": "tranquilo",
+     "start": 74.5,
+     "end": 75.12
+    },
+    {
+     "word": "Você",
+     "start": 75.12,
+     "end": 75.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.36,
+   "end": 76.82,
+   "text": "é louco, fica",
+   "words": [
+    {
+     "word": "é",
+     "start": 76.36,
+     "end": 76.48
+    },
+    {
+     "word": "louco,",
+     "start": 76.48,
+     "end": 76.72
+    },
+    {
+     "word": "fica",
+     "start": 76.74,
+     "end": 76.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.86,
+   "end": 77.34,
+   "text": "tranquilo",
+   "words": [
+    {
+     "word": "tranquilo",
+     "start": 76.86,
+     "end": 77.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.38,
+   "end": 79.36,
+   "text": "Quer ouvir um último",
+   "words": [
+    {
+     "word": "Quer",
+     "start": 77.38,
+     "end": 77.72
+    },
+    {
+     "word": "ouvir",
+     "start": 77.72,
+     "end": 78.74
+    },
+    {
+     "word": "um",
+     "start": 78.74,
+     "end": 78.96
+    },
+    {
+     "word": "último",
+     "start": 78.96,
+     "end": 79.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.4,
+   "end": 80.14,
+   "text": "ruído?",
+   "words": [
+    {
+     "word": "ruído?",
+     "start": 79.4,
+     "end": 80.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.18,
+   "end": 81.0,
+   "text": "Ele vai ligar",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 80.18,
+     "end": 80.6
+    },
+    {
+     "word": "vai",
+     "start": 80.6,
+     "end": 80.74
+    },
+    {
+     "word": "ligar",
+     "start": 80.74,
+     "end": 81.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.04,
+   "end": 82.31,
+   "text": "lá agora Vai",
+   "words": [
+    {
+     "word": "lá",
+     "start": 81.04,
+     "end": 81.16
+    },
+    {
+     "word": "agora",
+     "start": 81.16,
+     "end": 81.54
+    },
+    {
+     "word": "Vai",
+     "start": 81.54,
+     "end": 82.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.59,
+   "end": 83.64,
+   "text": "ligar o Mark II",
+   "words": [
+    {
+     "word": "ligar",
+     "start": 82.59,
+     "end": 82.83
+    },
+    {
+     "word": "o",
+     "start": 82.83,
+     "end": 82.93
+    },
+    {
+     "word": "Mark",
+     "start": 82.93,
+     "end": 83.15
+    },
+    {
+     "word": "II",
+     "start": 83.15,
+     "end": 83.64
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
