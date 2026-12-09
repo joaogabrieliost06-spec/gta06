@@ -1,0 +1,919 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.61,
+   "text": "Ai",
+   "words": [
+    {
+     "word": "Ai",
+     "start": 0.0,
+     "end": 0.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.81,
+   "end": 3.39,
+   "text": "foda -se, vende",
+   "words": [
+    {
+     "word": "foda",
+     "start": 2.81,
+     "end": 3.05
+    },
+    {
+     "word": "-se,",
+     "start": 3.05,
+     "end": 3.17
+    },
+    {
+     "word": "vende",
+     "start": 3.27,
+     "end": 3.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.43,
+   "end": 4.41,
+   "text": "tudo, eu tenho 112",
+   "words": [
+    {
+     "word": "tudo,",
+     "start": 3.43,
+     "end": 3.73
+    },
+    {
+     "word": "eu",
+     "start": 3.83,
+     "end": 3.88
+    },
+    {
+     "word": "tenho",
+     "start": 3.88,
+     "end": 3.99
+    },
+    {
+     "word": "112",
+     "start": 3.99,
+     "end": 4.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.45,
+   "end": 5.25,
+   "text": "mil reais, mano",
+   "words": [
+    {
+     "word": "mil",
+     "start": 4.45,
+     "end": 4.71
+    },
+    {
+     "word": "reais,",
+     "start": 4.71,
+     "end": 4.99
+    },
+    {
+     "word": "mano",
+     "start": 5.11,
+     "end": 5.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.29,
+   "end": 5.86,
+   "text": "acho que, mano, acho",
+   "words": [
+    {
+     "word": "acho",
+     "start": 5.29,
+     "end": 5.39
+    },
+    {
+     "word": "que,",
+     "start": 5.39,
+     "end": 5.51
+    },
+    {
+     "word": "mano,",
+     "start": 5.55,
+     "end": 5.71
+    },
+    {
+     "word": "acho",
+     "start": 5.81,
+     "end": 5.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.89,
+   "end": 6.55,
+   "text": "que é record mundial",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.89,
+     "end": 5.97
+    },
+    {
+     "word": "é",
+     "start": 5.97,
+     "end": 6.03
+    },
+    {
+     "word": "record",
+     "start": 6.03,
+     "end": 6.25
+    },
+    {
+     "word": "mundial",
+     "start": 6.25,
+     "end": 6.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.59,
+   "end": 7.21,
+   "text": "de dinheiro nesse",
+   "words": [
+    {
+     "word": "de",
+     "start": 6.59,
+     "end": 6.79
+    },
+    {
+     "word": "dinheiro",
+     "start": 6.79,
+     "end": 7.03
+    },
+    {
+     "word": "nesse",
+     "start": 7.03,
+     "end": 7.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.25,
+   "end": 7.94,
+   "text": "jogo, tá?",
+   "words": [
+    {
+     "word": "jogo,",
+     "start": 7.25,
+     "end": 7.47
+    },
+    {
+     "word": "tá?",
+     "start": 7.61,
+     "end": 7.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.44,
+   "end": 9.94,
+   "text": "Eu acho que ninguém",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 9.44,
+     "end": 9.6
+    },
+    {
+     "word": "acho",
+     "start": 9.6,
+     "end": 9.72
+    },
+    {
+     "word": "que",
+     "start": 9.72,
+     "end": 9.82
+    },
+    {
+     "word": "ninguém",
+     "start": 9.82,
+     "end": 9.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.98,
+   "end": 10.62,
+   "text": "nunca teve mais",
+   "words": [
+    {
+     "word": "nunca",
+     "start": 9.98,
+     "end": 10.26
+    },
+    {
+     "word": "teve",
+     "start": 10.26,
+     "end": 10.48
+    },
+    {
+     "word": "mais",
+     "start": 10.48,
+     "end": 10.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.66,
+   "end": 11.28,
+   "text": "dinheiro que eu",
+   "words": [
+    {
+     "word": "dinheiro",
+     "start": 10.66,
+     "end": 10.88
+    },
+    {
+     "word": "que",
+     "start": 10.88,
+     "end": 11.06
+    },
+    {
+     "word": "eu",
+     "start": 11.06,
+     "end": 11.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.32,
+   "end": 11.92,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 11.32,
+     "end": 11.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.7,
+   "end": 24.92,
+   "text": "20 de vida máxima",
+   "words": [
+    {
+     "word": "20",
+     "start": 23.7,
+     "end": 24.1
+    },
+    {
+     "word": "de",
+     "start": 24.1,
+     "end": 24.3
+    },
+    {
+     "word": "vida",
+     "start": 24.3,
+     "end": 24.46
+    },
+    {
+     "word": "máxima",
+     "start": 24.46,
+     "end": 24.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.96,
+   "end": 26.22,
+   "text": "item de veneno, pode",
+   "words": [
+    {
+     "word": "item",
+     "start": 24.96,
+     "end": 25.1
+    },
+    {
+     "word": "de",
+     "start": 25.1,
+     "end": 25.34
+    },
+    {
+     "word": "veneno,",
+     "start": 25.34,
+     "end": 25.82
+    },
+    {
+     "word": "pode",
+     "start": 25.98,
+     "end": 26.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.26,
+   "end": 26.92,
+   "text": "ser 20 de vida",
+   "words": [
+    {
+     "word": "ser",
+     "start": 26.26,
+     "end": 26.42
+    },
+    {
+     "word": "20",
+     "start": 26.42,
+     "end": 26.64
+    },
+    {
+     "word": "de",
+     "start": 26.64,
+     "end": 26.78
+    },
+    {
+     "word": "vida",
+     "start": 26.78,
+     "end": 26.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.96,
+   "end": 27.67,
+   "text": "máxima",
+   "words": [
+    {
+     "word": "máxima",
+     "start": 26.96,
+     "end": 27.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.56,
+   "end": 29.64,
+   "text": "Cara, Lord Arken",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 28.56,
+     "end": 28.88
+    },
+    {
+     "word": "Lord",
+     "start": 29.04,
+     "end": 29.26
+    },
+    {
+     "word": "Arken",
+     "start": 29.26,
+     "end": 29.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.68,
+   "end": 30.86,
+   "text": "vai, vou botar ele",
+   "words": [
+    {
+     "word": "vai,",
+     "start": 29.68,
+     "end": 30.0
+    },
+    {
+     "word": "vou",
+     "start": 30.24,
+     "end": 30.54
+    },
+    {
+     "word": "botar",
+     "start": 30.54,
+     "end": 30.8
+    },
+    {
+     "word": "ele",
+     "start": 30.8,
+     "end": 30.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.9,
+   "end": 31.73,
+   "text": "pra mamar, tá?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 30.9,
+     "end": 31.02
+    },
+    {
+     "word": "mamar,",
+     "start": 31.02,
+     "end": 31.36
+    },
+    {
+     "word": "tá?",
+     "start": 31.4,
+     "end": 31.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.68,
+   "end": 34.13,
+   "text": "Vou botar ele",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 33.68,
+     "end": 33.84
+    },
+    {
+     "word": "botar",
+     "start": 33.84,
+     "end": 34.08
+    },
+    {
+     "word": "ele",
+     "start": 34.08,
+     "end": 34.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.16,
+   "end": 35.04,
+   "text": "pra mamar, vou botar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 34.16,
+     "end": 34.26
+    },
+    {
+     "word": "mamar,",
+     "start": 34.26,
+     "end": 34.56
+    },
+    {
+     "word": "vou",
+     "start": 34.68,
+     "end": 34.84
+    },
+    {
+     "word": "botar",
+     "start": 34.84,
+     "end": 35.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.08,
+   "end": 35.54,
+   "text": "o Lord Arken",
+   "words": [
+    {
+     "word": "o",
+     "start": 35.08,
+     "end": 35.16
+    },
+    {
+     "word": "Lord",
+     "start": 35.16,
+     "end": 35.3
+    },
+    {
+     "word": "Arken",
+     "start": 35.3,
+     "end": 35.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.58,
+   "end": 36.82,
+   "text": "pra mamar, mano Acho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 35.58,
+     "end": 35.78
+    },
+    {
+     "word": "mamar,",
+     "start": 35.78,
+     "end": 36.04
+    },
+    {
+     "word": "mano",
+     "start": 36.06,
+     "end": 36.2
+    },
+    {
+     "word": "Acho",
+     "start": 36.2,
+     "end": 36.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.86,
+   "end": 37.36,
+   "text": "que eu nunca ganhei",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.86,
+     "end": 36.96
+    },
+    {
+     "word": "eu",
+     "start": 36.96,
+     "end": 37.01
+    },
+    {
+     "word": "nunca",
+     "start": 37.01,
+     "end": 37.16
+    },
+    {
+     "word": "ganhei",
+     "start": 37.16,
+     "end": 37.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.4,
+   "end": 38.27,
+   "text": "dele na minha vida",
+   "words": [
+    {
+     "word": "dele",
+     "start": 37.4,
+     "end": 37.54
+    },
+    {
+     "word": "na",
+     "start": 37.54,
+     "end": 37.64
+    },
+    {
+     "word": "minha",
+     "start": 37.64,
+     "end": 37.76
+    },
+    {
+     "word": "vida",
+     "start": 37.76,
+     "end": 38.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.52,
+   "end": 39.34,
+   "text": "talvez agora seja",
+   "words": [
+    {
+     "word": "talvez",
+     "start": 38.52,
+     "end": 38.8
+    },
+    {
+     "word": "agora",
+     "start": 38.8,
+     "end": 39.14
+    },
+    {
+     "word": "seja",
+     "start": 39.14,
+     "end": 39.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.38,
+   "end": 40.07,
+   "text": "o momento",
+   "words": [
+    {
+     "word": "o",
+     "start": 39.38,
+     "end": 39.48
+    },
+    {
+     "word": "momento",
+     "start": 39.48,
+     "end": 40.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.24,
+   "end": 43.13,
+   "text": "F?",
+   "words": [
+    {
+     "word": "F?",
+     "start": 42.24,
+     "end": 43.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.17,
+   "end": 44.75,
+   "text": "É?",
+   "words": [
+    {
+     "word": "É?",
+     "start": 44.17,
+     "end": 44.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.79,
+   "end": 45.43,
+   "text": "Ele é forte?",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 44.79,
+     "end": 44.95
+    },
+    {
+     "word": "é",
+     "start": 44.95,
+     "end": 45.07
+    },
+    {
+     "word": "forte?",
+     "start": 45.07,
+     "end": 45.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.47,
+   "end": 46.22,
+   "text": "Meu",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 45.47,
+     "end": 46.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.12,
+   "end": 50.19,
+   "text": "Deus, ele é insano!",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 49.12,
+     "end": 49.26
+    },
+    {
+     "word": "ele",
+     "start": 49.36,
+     "end": 49.44
+    },
+    {
+     "word": "é",
+     "start": 49.44,
+     "end": 49.58
+    },
+    {
+     "word": "insano!",
+     "start": 49.58,
+     "end": 50.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.54,
+   "end": 51.29,
+   "text": "Meu Deus!",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 50.54,
+     "end": 50.7
+    },
+    {
+     "word": "Deus!",
+     "start": 50.7,
+     "end": 51.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.93,
+   "end": 52.74,
+   "text": "Meu Deus!",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 51.93,
+     "end": 52.07
+    },
+    {
+     "word": "Deus!",
+     "start": 52.07,
+     "end": 52.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.1,
+   "end": 63.52,
+   "text": "Esse cara é quebrado, velho",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 62.1,
+     "end": 62.32
+    },
+    {
+     "word": "cara",
+     "start": 62.32,
+     "end": 62.42
+    },
+    {
+     "word": "é",
+     "start": 62.42,
+     "end": 62.48
+    },
+    {
+     "word": "quebrado,",
+     "start": 62.48,
+     "end": 63.06
+    },
+    {
+     "word": "velho",
+     "start": 63.2,
+     "end": 63.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.56,
+   "end": 64.81,
+   "text": "Calma, baixa a soberba",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 63.56,
+     "end": 63.74
+    },
+    {
+     "word": "baixa",
+     "start": 63.82,
+     "end": 64.02
+    },
+    {
+     "word": "a",
+     "start": 64.02,
+     "end": 64.12
+    },
+    {
+     "word": "soberba",
+     "start": 64.12,
+     "end": 64.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.62,
+   "end": 67.2,
+   "text": "Ei, baixa a soberba",
+   "words": [
+    {
+     "word": "Ei,",
+     "start": 65.62,
+     "end": 65.92
+    },
+    {
+     "word": "baixa",
+     "start": 66.32,
+     "end": 66.58
+    },
+    {
+     "word": "a",
+     "start": 66.58,
+     "end": 66.68
+    },
+    {
+     "word": "soberba",
+     "start": 66.68,
+     "end": 67.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.24,
+   "end": 68.2,
+   "text": "Baixa a soberba",
+   "words": [
+    {
+     "word": "Baixa",
+     "start": 67.24,
+     "end": 67.62
+    },
+    {
+     "word": "a",
+     "start": 67.62,
+     "end": 67.74
+    },
+    {
+     "word": "soberba",
+     "start": 67.74,
+     "end": 68.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.24,
+   "end": 68.84,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 68.24,
+     "end": 68.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 69.59,
+   "end": 70.62,
+   "text": "Baixa a soberba",
+   "words": [
+    {
+     "word": "Baixa",
+     "start": 69.59,
+     "end": 69.87
+    },
+    {
+     "word": "a",
+     "start": 69.87,
+     "end": 69.99
+    },
+    {
+     "word": "soberba",
+     "start": 69.99,
+     "end": 70.62
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
