@@ -1,0 +1,34 @@
+{
+  "formato": "vertical",
+  "layout": "auto",
+  "legenda": false,
+  "titulo_no_video": false,
+  "vocabulario": "gabepeixe, Japão, R32, R34, GTR, Skyline, Fipe, Paul Walker, Kral, Evo, leilão",
+  "idioma": "pt",
+  "cortes": [
+    {
+      "id": "01",
+      "inicio": "0:04:07",
+      "fim": "0:05:20",
+      "titulo": "ELE NÃO É UM GTR"
+    },
+    {
+      "id": "02",
+      "inicio": "0:10:30",
+      "fim": "0:11:58",
+      "titulo": "O FAROLZINHO CHARME"
+    },
+    {
+      "id": "03",
+      "inicio": "0:12:56",
+      "fim": "0:14:25",
+      "titulo": "NÃO PODE SER POR IMPULSO"
+    },
+    {
+      "id": "04",
+      "inicio": "0:17:40",
+      "fim": "0:19:10",
+      "titulo": "ELE PARECE O PAUL WALKER?"
+    }
+  ]
+}
