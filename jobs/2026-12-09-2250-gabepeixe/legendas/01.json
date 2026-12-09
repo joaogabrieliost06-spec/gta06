@@ -1,0 +1,531 @@
+{
+ "segments": [
+  {
+   "start": 2.7,
+   "end": 3.42,
+   "text": "Deve ser 30",
+   "words": [
+    {
+     "word": "Deve",
+     "start": 2.7,
+     "end": 2.98
+    },
+    {
+     "word": "ser",
+     "start": 2.98,
+     "end": 3.16
+    },
+    {
+     "word": "30",
+     "start": 3.16,
+     "end": 3.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.46,
+   "end": 4.59,
+   "text": "no",
+   "words": [
+    {
+     "word": "no",
+     "start": 3.46,
+     "end": 4.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.81,
+   "end": 5.67,
+   "text": "Não, não tem 30",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 4.81,
+     "end": 5.21
+    },
+    {
+     "word": "não",
+     "start": 5.25,
+     "end": 5.39
+    },
+    {
+     "word": "tem",
+     "start": 5.39,
+     "end": 5.53
+    },
+    {
+     "word": "30",
+     "start": 5.53,
+     "end": 5.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.71,
+   "end": 6.57,
+   "text": "no mundo não",
+   "words": [
+    {
+     "word": "no",
+     "start": 5.71,
+     "end": 5.91
+    },
+    {
+     "word": "mundo",
+     "start": 5.91,
+     "end": 6.13
+    },
+    {
+     "word": "não",
+     "start": 6.13,
+     "end": 6.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.61,
+   "end": 7.59,
+   "text": "é mil, são mais",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.61,
+     "end": 6.77
+    },
+    {
+     "word": "mil,",
+     "start": 6.77,
+     "end": 7.11
+    },
+    {
+     "word": "são",
+     "start": 7.25,
+     "end": 7.41
+    },
+    {
+     "word": "mais",
+     "start": 7.41,
+     "end": 7.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.63,
+   "end": 8.46,
+   "text": "de mil carros",
+   "words": [
+    {
+     "word": "de",
+     "start": 7.63,
+     "end": 7.71
+    },
+    {
+     "word": "mil",
+     "start": 7.71,
+     "end": 7.85
+    },
+    {
+     "word": "carros",
+     "start": 7.85,
+     "end": 8.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.68,
+   "end": 30.5,
+   "text": "Caraca, eu tô pensando",
+   "words": [
+    {
+     "word": "Caraca,",
+     "start": 29.68,
+     "end": 30.0
+    },
+    {
+     "word": "eu",
+     "start": 30.0,
+     "end": 30.14
+    },
+    {
+     "word": "tô",
+     "start": 30.14,
+     "end": 30.19
+    },
+    {
+     "word": "pensando",
+     "start": 30.19,
+     "end": 30.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.54,
+   "end": 31.89,
+   "text": "no carro, mano Que",
+   "words": [
+    {
+     "word": "no",
+     "start": 30.54,
+     "end": 30.78
+    },
+    {
+     "word": "carro,",
+     "start": 30.78,
+     "end": 31.0
+    },
+    {
+     "word": "mano",
+     "start": 31.14,
+     "end": 31.28
+    },
+    {
+     "word": "Que",
+     "start": 31.28,
+     "end": 31.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.62,
+   "end": 33.11,
+   "text": "loucura, vamos",
+   "words": [
+    {
+     "word": "loucura,",
+     "start": 32.62,
+     "end": 33.0
+    },
+    {
+     "word": "vamos",
+     "start": 33.06,
+     "end": 33.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.14,
+   "end": 34.04,
+   "text": "fazer, faltam 50",
+   "words": [
+    {
+     "word": "fazer,",
+     "start": 33.14,
+     "end": 33.48
+    },
+    {
+     "word": "faltam",
+     "start": 33.58,
+     "end": 33.76
+    },
+    {
+     "word": "50",
+     "start": 33.76,
+     "end": 34.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.08,
+   "end": 34.56,
+   "text": "minutos pra gente",
+   "words": [
+    {
+     "word": "minutos",
+     "start": 34.08,
+     "end": 34.34
+    },
+    {
+     "word": "pra",
+     "start": 34.34,
+     "end": 34.48
+    },
+    {
+     "word": "gente",
+     "start": 34.48,
+     "end": 34.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.6,
+   "end": 35.33,
+   "text": "chegar, mano",
+   "words": [
+    {
+     "word": "chegar,",
+     "start": 34.6,
+     "end": 34.84
+    },
+    {
+     "word": "mano",
+     "start": 34.9,
+     "end": 35.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.56,
+   "end": 38.6,
+   "text": "E eu",
+   "words": [
+    {
+     "word": "E",
+     "start": 37.56,
+     "end": 38.0
+    },
+    {
+     "word": "eu",
+     "start": 38.0,
+     "end": 38.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.64,
+   "end": 39.1,
+   "text": "sou o único",
+   "words": [
+    {
+     "word": "sou",
+     "start": 38.64,
+     "end": 38.84
+    },
+    {
+     "word": "o",
+     "start": 38.84,
+     "end": 38.96
+    },
+    {
+     "word": "único",
+     "start": 38.96,
+     "end": 39.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.14,
+   "end": 40.04,
+   "text": "que tem o caminho",
+   "words": [
+    {
+     "word": "que",
+     "start": 39.14,
+     "end": 39.44
+    },
+    {
+     "word": "tem",
+     "start": 39.44,
+     "end": 39.58
+    },
+    {
+     "word": "o",
+     "start": 39.58,
+     "end": 39.66
+    },
+    {
+     "word": "caminho",
+     "start": 39.66,
+     "end": 40.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.08,
+   "end": 40.83,
+   "text": "certo",
+   "words": [
+    {
+     "word": "certo",
+     "start": 40.08,
+     "end": 40.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.99,
+   "end": 48.79,
+   "text": "Moleque, deve ser",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 47.99,
+     "end": 48.43
+    },
+    {
+     "word": "deve",
+     "start": 48.51,
+     "end": 48.61
+    },
+    {
+     "word": "ser",
+     "start": 48.61,
+     "end": 48.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.83,
+   "end": 49.37,
+   "text": "por aqui Aqui",
+   "words": [
+    {
+     "word": "por",
+     "start": 48.83,
+     "end": 48.99
+    },
+    {
+     "word": "aqui",
+     "start": 48.99,
+     "end": 49.17
+    },
+    {
+     "word": "Aqui",
+     "start": 49.17,
+     "end": 49.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.41,
+   "end": 50.21,
+   "text": "é tudo gigante",
+   "words": [
+    {
+     "word": "é",
+     "start": 49.41,
+     "end": 49.59
+    },
+    {
+     "word": "tudo",
+     "start": 49.59,
+     "end": 49.826
+    },
+    {
+     "word": "gigante",
+     "start": 49.826,
+     "end": 50.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.25,
+   "end": 51.13,
+   "text": "um gigante, viado",
+   "words": [
+    {
+     "word": "um",
+     "start": 50.25,
+     "end": 50.31
+    },
+    {
+     "word": "gigante,",
+     "start": 50.31,
+     "end": 50.79
+    },
+    {
+     "word": "viado",
+     "start": 50.85,
+     "end": 51.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.17,
+   "end": 52.29,
+   "text": "O bagulho deve ser",
+   "words": [
+    {
+     "word": "O",
+     "start": 51.17,
+     "end": 51.53
+    },
+    {
+     "word": "bagulho",
+     "start": 51.77,
+     "end": 52.05
+    },
+    {
+     "word": "deve",
+     "start": 52.05,
+     "end": 52.11
+    },
+    {
+     "word": "ser",
+     "start": 52.11,
+     "end": 52.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.33,
+   "end": 53.07,
+   "text": "absurdamente muito",
+   "words": [
+    {
+     "word": "absurdamente",
+     "start": 52.33,
+     "end": 52.87
+    },
+    {
+     "word": "muito",
+     "start": 52.87,
+     "end": 53.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.11,
+   "end": 53.98,
+   "text": "grande, viado",
+   "words": [
+    {
+     "word": "grande,",
+     "start": 53.11,
+     "end": 53.43
+    },
+    {
+     "word": "viado",
+     "start": 53.51,
+     "end": 53.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.12,
+   "end": 56.01,
+   "text": "Foda-se",
+   "words": [
+    {
+     "word": "Foda-se",
+     "start": 55.12,
+     "end": 56.01
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
