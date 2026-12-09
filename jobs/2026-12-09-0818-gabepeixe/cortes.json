@@ -1,0 +1,28 @@
+{
+  "formato": "vertical",
+  "layout": "auto",
+  "legenda": false,
+  "titulo_no_video": false,
+  "vocabulario": "gabepeixe, SMS, editor, enigma, telemarketing, infartada",
+  "idioma": "pt",
+  "cortes": [
+    {
+      "id": "01",
+      "inicio": "0:10:35",
+      "fim": "0:12:00",
+      "titulo": "ACHEI ESSA MUITO FÁCIL"
+    },
+    {
+      "id": "02",
+      "inicio": "0:17:20",
+      "fim": "0:18:30",
+      "titulo": "ELA MORREU INFARTADA!"
+    },
+    {
+      "id": "03",
+      "inicio": "0:18:42",
+      "fim": "0:20:00",
+      "titulo": "ELE ERROU UM DÍGITO"
+    }
+  ]
+}
