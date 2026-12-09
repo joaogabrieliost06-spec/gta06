@@ -2,7 +2,7 @@
 
 ## 01: Tô nervoso, cara
 - **Título:** "TÔ NERVOSO, CARA" 😳 gabepeixe
-- **Descrição:** No restaurante brasileiro no Japão, o Gabe encontra fãs e fica nervoso de um jeito que ninguém esperava. Créditos: gabepeixe – https://kick.com/gabepeixe
+- **Descrição:** No restaurante brasileiro no Japão, um fã flamenguista encontra os ídolos dele e fica nervoso de um jeito que ninguém esperava. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #fas #cortesdelive #shorts
 - **Thumbnail:** Gabe nervoso + texto "TÔ NERVOSO"
 
