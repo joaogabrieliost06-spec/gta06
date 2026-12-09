@@ -1,0 +1,1502 @@
+{
+ "segments": [
+  {
+   "start": 0.7,
+   "end": 1.45,
+   "text": "comprar o carro",
+   "words": [
+    {
+     "word": "comprar",
+     "start": 0.7,
+     "end": 0.94
+    },
+    {
+     "word": "o",
+     "start": 0.94,
+     "end": 1.04
+    },
+    {
+     "word": "carro",
+     "start": 1.04,
+     "end": 1.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.36,
+   "end": 6.6,
+   "text": "isso ele, que ele",
+   "words": [
+    {
+     "word": "isso",
+     "start": 4.36,
+     "end": 4.6
+    },
+    {
+     "word": "ele,",
+     "start": 4.6,
+     "end": 4.86
+    },
+    {
+     "word": "que",
+     "start": 5.11,
+     "end": 6.43
+    },
+    {
+     "word": "ele",
+     "start": 6.55,
+     "end": 6.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.63,
+   "end": 7.45,
+   "text": "saiu e foi mexendo",
+   "words": [
+    {
+     "word": "saiu",
+     "start": 6.63,
+     "end": 6.85
+    },
+    {
+     "word": "e",
+     "start": 6.85,
+     "end": 6.93
+    },
+    {
+     "word": "foi",
+     "start": 6.93,
+     "end": 7.01
+    },
+    {
+     "word": "mexendo",
+     "start": 7.01,
+     "end": 7.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.49,
+   "end": 9.04,
+   "text": "no celular lá, mano",
+   "words": [
+    {
+     "word": "no",
+     "start": 7.49,
+     "end": 7.55
+    },
+    {
+     "word": "celular",
+     "start": 7.55,
+     "end": 7.77
+    },
+    {
+     "word": "lá,",
+     "start": 7.77,
+     "end": 7.95
+    },
+    {
+     "word": "mano",
+     "start": 8.17,
+     "end": 9.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.09,
+   "end": 10.35,
+   "text": "é papo reto, papo",
+   "words": [
+    {
+     "word": "é",
+     "start": 9.09,
+     "end": 9.19
+    },
+    {
+     "word": "papo",
+     "start": 9.19,
+     "end": 9.87
+    },
+    {
+     "word": "reto,",
+     "start": 9.87,
+     "end": 10.05
+    },
+    {
+     "word": "papo",
+     "start": 10.13,
+     "end": 10.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.39,
+   "end": 10.99,
+   "text": "reto",
+   "words": [
+    {
+     "word": "reto",
+     "start": 10.39,
+     "end": 10.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.23,
+   "end": 11.87,
+   "text": "foi ver como",
+   "words": [
+    {
+     "word": "foi",
+     "start": 11.23,
+     "end": 11.45
+    },
+    {
+     "word": "ver",
+     "start": 11.45,
+     "end": 11.61
+    },
+    {
+     "word": "como",
+     "start": 11.61,
+     "end": 11.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.91,
+   "end": 12.39,
+   "text": "que ele vai fazer",
+   "words": [
+    {
+     "word": "que",
+     "start": 11.91,
+     "end": 12.03
+    },
+    {
+     "word": "ele",
+     "start": 12.03,
+     "end": 12.09
+    },
+    {
+     "word": "vai",
+     "start": 12.09,
+     "end": 12.19
+    },
+    {
+     "word": "fazer",
+     "start": 12.19,
+     "end": 12.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.43,
+   "end": 13.03,
+   "text": "pra transferir",
+   "words": [
+    {
+     "word": "pra",
+     "start": 12.43,
+     "end": 12.59
+    },
+    {
+     "word": "transferir",
+     "start": 12.59,
+     "end": 13.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.07,
+   "end": 14.32,
+   "text": "a quantia pra Wise",
+   "words": [
+    {
+     "word": "a",
+     "start": 13.07,
+     "end": 13.19
+    },
+    {
+     "word": "quantia",
+     "start": 13.19,
+     "end": 13.49
+    },
+    {
+     "word": "pra",
+     "start": 13.49,
+     "end": 13.67
+    },
+    {
+     "word": "Wise",
+     "start": 13.67,
+     "end": 14.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.37,
+   "end": 14.89,
+   "text": "ele foi",
+   "words": [
+    {
+     "word": "ele",
+     "start": 14.37,
+     "end": 14.77
+    },
+    {
+     "word": "foi",
+     "start": 14.77,
+     "end": 14.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.93,
+   "end": 15.41,
+   "text": "perguntar pra ela",
+   "words": [
+    {
+     "word": "perguntar",
+     "start": 14.93,
+     "end": 15.25
+    },
+    {
+     "word": "pra",
+     "start": 15.25,
+     "end": 15.35
+    },
+    {
+     "word": "ela",
+     "start": 15.35,
+     "end": 15.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.45,
+   "end": 16.17,
+   "text": "se ele pode comprar",
+   "words": [
+    {
+     "word": "se",
+     "start": 15.45,
+     "end": 15.59
+    },
+    {
+     "word": "ele",
+     "start": 15.59,
+     "end": 15.69
+    },
+    {
+     "word": "pode",
+     "start": 15.69,
+     "end": 15.91
+    },
+    {
+     "word": "comprar",
+     "start": 15.91,
+     "end": 16.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.21,
+   "end": 17.01,
+   "text": "o carro, se ele",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.21,
+     "end": 16.35
+    },
+    {
+     "word": "carro,",
+     "start": 16.35,
+     "end": 16.53
+    },
+    {
+     "word": "se",
+     "start": 16.85,
+     "end": 16.93
+    },
+    {
+     "word": "ele",
+     "start": 16.93,
+     "end": 17.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.05,
+   "end": 17.51,
+   "text": "quer comprar",
+   "words": [
+    {
+     "word": "quer",
+     "start": 17.05,
+     "end": 17.25
+    },
+    {
+     "word": "comprar",
+     "start": 17.25,
+     "end": 17.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.55,
+   "end": 18.62,
+   "text": "o carro, cara",
+   "words": [
+    {
+     "word": "o",
+     "start": 17.55,
+     "end": 17.67
+    },
+    {
+     "word": "carro,",
+     "start": 17.67,
+     "end": 17.87
+    },
+    {
+     "word": "cara",
+     "start": 18.19,
+     "end": 18.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.73,
+   "end": 20.95,
+   "text": "que ele foi lá fora mexendo",
+   "words": [
+    {
+     "word": "que",
+     "start": 19.73,
+     "end": 19.87
+    },
+    {
+     "word": "ele",
+     "start": 19.87,
+     "end": 19.97
+    },
+    {
+     "word": "foi",
+     "start": 19.97,
+     "end": 20.09
+    },
+    {
+     "word": "lá",
+     "start": 20.09,
+     "end": 20.21
+    },
+    {
+     "word": "fora",
+     "start": 20.21,
+     "end": 20.57
+    },
+    {
+     "word": "mexendo",
+     "start": 20.57,
+     "end": 20.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.99,
+   "end": 21.61,
+   "text": "no celular, parece",
+   "words": [
+    {
+     "word": "no",
+     "start": 20.99,
+     "end": 21.11
+    },
+    {
+     "word": "celular,",
+     "start": 21.11,
+     "end": 21.33
+    },
+    {
+     "word": "parece",
+     "start": 21.45,
+     "end": 21.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.65,
+   "end": 22.7,
+   "text": "que ia ligar pra alguém",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.65,
+     "end": 21.83
+    },
+    {
+     "word": "ia",
+     "start": 21.83,
+     "end": 21.95
+    },
+    {
+     "word": "ligar",
+     "start": 21.95,
+     "end": 22.11
+    },
+    {
+     "word": "pra",
+     "start": 22.11,
+     "end": 22.21
+    },
+    {
+     "word": "alguém",
+     "start": 22.21,
+     "end": 22.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.36,
+   "end": 34.71,
+   "text": "Eu sou o maior fã dele",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 33.36,
+     "end": 33.48
+    },
+    {
+     "word": "sou",
+     "start": 33.48,
+     "end": 33.68
+    },
+    {
+     "word": "o",
+     "start": 33.68,
+     "end": 33.8
+    },
+    {
+     "word": "maior",
+     "start": 33.8,
+     "end": 33.92
+    },
+    {
+     "word": "fã",
+     "start": 33.92,
+     "end": 34.18
+    },
+    {
+     "word": "dele",
+     "start": 34.18,
+     "end": 34.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.09,
+   "end": 35.75,
+   "text": "mano, tem",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 35.09,
+     "end": 35.31
+    },
+    {
+     "word": "tem",
+     "start": 35.43,
+     "end": 35.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.79,
+   "end": 36.71,
+   "text": "algum tipo que tu",
+   "words": [
+    {
+     "word": "algum",
+     "start": 35.79,
+     "end": 36.19
+    },
+    {
+     "word": "tipo",
+     "start": 36.19,
+     "end": 36.45
+    },
+    {
+     "word": "que",
+     "start": 36.45,
+     "end": 36.63
+    },
+    {
+     "word": "tu",
+     "start": 36.63,
+     "end": 36.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.75,
+   "end": 37.35,
+   "text": "parece",
+   "words": [
+    {
+     "word": "parece",
+     "start": 36.75,
+     "end": 37.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.55,
+   "end": 44.15,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 43.55,
+     "end": 44.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.8,
+   "end": 45.56,
+   "text": "mas ele parece algum",
+   "words": [
+    {
+     "word": "mas",
+     "start": 44.8,
+     "end": 44.94
+    },
+    {
+     "word": "ele",
+     "start": 44.94,
+     "end": 45.02
+    },
+    {
+     "word": "parece",
+     "start": 45.02,
+     "end": 45.32
+    },
+    {
+     "word": "algum",
+     "start": 45.32,
+     "end": 45.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.6,
+   "end": 46.72,
+   "text": "ator de um filme",
+   "words": [
+    {
+     "word": "ator",
+     "start": 45.6,
+     "end": 45.98
+    },
+    {
+     "word": "de",
+     "start": 45.98,
+     "end": 46.14
+    },
+    {
+     "word": "um",
+     "start": 46.14,
+     "end": 46.26
+    },
+    {
+     "word": "filme",
+     "start": 46.26,
+     "end": 46.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.76,
+   "end": 47.75,
+   "text": "não sei o que foi",
+   "words": [
+    {
+     "word": "não",
+     "start": 46.76,
+     "end": 46.9
+    },
+    {
+     "word": "sei",
+     "start": 46.9,
+     "end": 47.04
+    },
+    {
+     "word": "o",
+     "start": 47.04,
+     "end": 47.2
+    },
+    {
+     "word": "que",
+     "start": 47.2,
+     "end": 47.26
+    },
+    {
+     "word": "foi",
+     "start": 47.26,
+     "end": 47.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.56,
+   "end": 49.56,
+   "text": "Brad Pitt",
+   "words": [
+    {
+     "word": "Brad",
+     "start": 48.56,
+     "end": 48.96
+    },
+    {
+     "word": "Pitt",
+     "start": 48.96,
+     "end": 49.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.6,
+   "end": 53.13,
+   "text": "É o Brad Pitt?",
+   "words": [
+    {
+     "word": "É",
+     "start": 49.6,
+     "end": 49.84
+    },
+    {
+     "word": "o",
+     "start": 49.84,
+     "end": 51.28
+    },
+    {
+     "word": "Brad",
+     "start": 51.28,
+     "end": 51.4
+    },
+    {
+     "word": "Pitt?",
+     "start": 51.4,
+     "end": 53.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.38,
+   "end": 54.07,
+   "text": "Não, pô, é",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 53.38,
+     "end": 53.78
+    },
+    {
+     "word": "pô,",
+     "start": 53.94,
+     "end": 53.99
+    },
+    {
+     "word": "é",
+     "start": 54.02,
+     "end": 54.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.08,
+   "end": 56.03,
+   "text": "o Alan Walker",
+   "words": [
+    {
+     "word": "o",
+     "start": 54.08,
+     "end": 54.36
+    },
+    {
+     "word": "Alan",
+     "start": 54.36,
+     "end": 55.28
+    },
+    {
+     "word": "Walker",
+     "start": 55.28,
+     "end": 56.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.32,
+   "end": 57.22,
+   "text": "Paul Walker, Paul",
+   "words": [
+    {
+     "word": "Paul",
+     "start": 56.32,
+     "end": 56.72
+    },
+    {
+     "word": "Walker,",
+     "start": 56.72,
+     "end": 57.04
+    },
+    {
+     "word": "Paul",
+     "start": 57.12,
+     "end": 57.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.26,
+   "end": 57.86,
+   "text": "Walker",
+   "words": [
+    {
+     "word": "Walker",
+     "start": 57.26,
+     "end": 57.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.81,
+   "end": 59.51,
+   "text": "Eu também, vocês",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 58.81,
+     "end": 59.01
+    },
+    {
+     "word": "também,",
+     "start": 59.01,
+     "end": 59.25
+    },
+    {
+     "word": "vocês",
+     "start": 59.43,
+     "end": 59.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.55,
+   "end": 60.88,
+   "text": "estão errando, meio",
+   "words": [
+    {
+     "word": "estão",
+     "start": 59.55,
+     "end": 59.77
+    },
+    {
+     "word": "errando,",
+     "start": 59.77,
+     "end": 60.29
+    },
+    {
+     "word": "meio",
+     "start": 60.37,
+     "end": 60.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.15,
+   "end": 62.23,
+   "text": "Não, pô, chat, quem",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 61.15,
+     "end": 61.27
+    },
+    {
+     "word": "pô,",
+     "start": 61.49,
+     "end": 61.61
+    },
+    {
+     "word": "chat,",
+     "start": 61.85,
+     "end": 62.09
+    },
+    {
+     "word": "quem",
+     "start": 62.15,
+     "end": 62.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.27,
+   "end": 63.02,
+   "text": "que ele parece?",
+   "words": [
+    {
+     "word": "que",
+     "start": 62.27,
+     "end": 62.37
+    },
+    {
+     "word": "ele",
+     "start": 62.37,
+     "end": 62.51
+    },
+    {
+     "word": "parece?",
+     "start": 62.51,
+     "end": 63.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.23,
+   "end": 64.1,
+   "text": "Quem que ele parece?",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 63.23,
+     "end": 63.45
+    },
+    {
+     "word": "que",
+     "start": 63.45,
+     "end": 63.53
+    },
+    {
+     "word": "ele",
+     "start": 63.53,
+     "end": 63.63
+    },
+    {
+     "word": "parece?",
+     "start": 63.63,
+     "end": 64.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.33,
+   "end": 65.05,
+   "text": "Ele parece algum",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 64.33,
+     "end": 64.61
+    },
+    {
+     "word": "parece",
+     "start": 64.61,
+     "end": 64.81
+    },
+    {
+     "word": "algum",
+     "start": 64.81,
+     "end": 65.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.09,
+   "end": 66.17,
+   "text": "ator de filme. O chat vai me",
+   "words": [
+    {
+     "word": "ator",
+     "start": 65.09,
+     "end": 65.35
+    },
+    {
+     "word": "de",
+     "start": 65.35,
+     "end": 65.41
+    },
+    {
+     "word": "filme.",
+     "start": 65.41,
+     "end": 65.49
+    },
+    {
+     "word": "O",
+     "start": 65.51,
+     "end": 65.67
+    },
+    {
+     "word": "chat",
+     "start": 65.67,
+     "end": 65.87
+    },
+    {
+     "word": "vai",
+     "start": 65.87,
+     "end": 66.09
+    },
+    {
+     "word": "me",
+     "start": 66.09,
+     "end": 66.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.21,
+   "end": 66.87,
+   "text": "esculachar",
+   "words": [
+    {
+     "word": "esculachar",
+     "start": 66.21,
+     "end": 66.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.91,
+   "end": 67.41,
+   "text": "Máscara",
+   "words": [
+    {
+     "word": "Máscara",
+     "start": 66.91,
+     "end": 67.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.45,
+   "end": 68.47,
+   "text": "Na real, fala quem que ele parece",
+   "words": [
+    {
+     "word": "Na",
+     "start": 67.45,
+     "end": 67.55
+    },
+    {
+     "word": "real,",
+     "start": 67.55,
+     "end": 67.73
+    },
+    {
+     "word": "fala",
+     "start": 67.79,
+     "end": 67.95
+    },
+    {
+     "word": "quem",
+     "start": 67.95,
+     "end": 68.13
+    },
+    {
+     "word": "que",
+     "start": 68.13,
+     "end": 68.18
+    },
+    {
+     "word": "ele",
+     "start": 68.18,
+     "end": 68.31
+    },
+    {
+     "word": "parece",
+     "start": 68.31,
+     "end": 68.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.51,
+   "end": 69.45,
+   "text": "não, é o Máscara",
+   "words": [
+    {
+     "word": "não,",
+     "start": 68.51,
+     "end": 68.57
+    },
+    {
+     "word": "é",
+     "start": 68.57,
+     "end": 68.71
+    },
+    {
+     "word": "o",
+     "start": 68.71,
+     "end": 68.77
+    },
+    {
+     "word": "Máscara",
+     "start": 68.77,
+     "end": 69.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.49,
+   "end": 70.32,
+   "text": "Quem que ele parece?",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 69.49,
+     "end": 69.59
+    },
+    {
+     "word": "que",
+     "start": 69.59,
+     "end": 69.69
+    },
+    {
+     "word": "ele",
+     "start": 69.69,
+     "end": 69.77
+    },
+    {
+     "word": "parece?",
+     "start": 69.77,
+     "end": 70.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.21,
+   "end": 72.2,
+   "text": "Quem que ele parece?",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 71.21,
+     "end": 71.41
+    },
+    {
+     "word": "que",
+     "start": 71.41,
+     "end": 71.53
+    },
+    {
+     "word": "ele",
+     "start": 71.53,
+     "end": 71.65
+    },
+    {
+     "word": "parece?",
+     "start": 71.65,
+     "end": 72.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.67,
+   "end": 75.92,
+   "text": "Para, para, para",
+   "words": [
+    {
+     "word": "Para,",
+     "start": 74.67,
+     "end": 74.89
+    },
+    {
+     "word": "para,",
+     "start": 75.03,
+     "end": 75.21
+    },
+    {
+     "word": "para",
+     "start": 75.49,
+     "end": 75.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.87,
+   "end": 77.62,
+   "text": "Paul Walker",
+   "words": [
+    {
+     "word": "Paul",
+     "start": 76.87,
+     "end": 77.05
+    },
+    {
+     "word": "Walker",
+     "start": 77.05,
+     "end": 77.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.71,
+   "end": 78.55,
+   "text": "Nossa, tá doido",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 77.71,
+     "end": 77.87
+    },
+    {
+     "word": "tá",
+     "start": 78.11,
+     "end": 78.21
+    },
+    {
+     "word": "doido",
+     "start": 78.21,
+     "end": 78.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.59,
+   "end": 79.25,
+   "text": "Paul Walker?",
+   "words": [
+    {
+     "word": "Paul",
+     "start": 78.59,
+     "end": 78.77
+    },
+    {
+     "word": "Walker?",
+     "start": 78.77,
+     "end": 79.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.29,
+   "end": 80.71,
+   "text": "É o cara do Titanic, mano",
+   "words": [
+    {
+     "word": "É",
+     "start": 79.29,
+     "end": 79.41
+    },
+    {
+     "word": "o",
+     "start": 79.41,
+     "end": 79.46
+    },
+    {
+     "word": "cara",
+     "start": 79.46,
+     "end": 79.59
+    },
+    {
+     "word": "do",
+     "start": 79.59,
+     "end": 79.75
+    },
+    {
+     "word": "Titanic,",
+     "start": 79.75,
+     "end": 80.05
+    },
+    {
+     "word": "mano",
+     "start": 80.33,
+     "end": 80.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.75,
+   "end": 81.75,
+   "text": "Leonardo DiCaprio",
+   "words": [
+    {
+     "word": "Leonardo",
+     "start": 80.75,
+     "end": 80.97
+    },
+    {
+     "word": "DiCaprio",
+     "start": 80.97,
+     "end": 81.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.79,
+   "end": 82.89,
+   "text": "Ah, verdade",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 81.79,
+     "end": 81.89
+    },
+    {
+     "word": "verdade",
+     "start": 82.13,
+     "end": 82.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.93,
+   "end": 83.51,
+   "text": "Vocês viram",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 82.93,
+     "end": 83.25
+    },
+    {
+     "word": "viram",
+     "start": 83.25,
+     "end": 83.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.55,
+   "end": 84.19,
+   "text": "a assinatura do Paul",
+   "words": [
+    {
+     "word": "a",
+     "start": 83.55,
+     "end": 83.63
+    },
+    {
+     "word": "assinatura",
+     "start": 83.63,
+     "end": 83.95
+    },
+    {
+     "word": "do",
+     "start": 83.95,
+     "end": 84.11
+    },
+    {
+     "word": "Paul",
+     "start": 84.11,
+     "end": 84.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.23,
+   "end": 85.34,
+   "text": "Walker no meu carro?",
+   "words": [
+    {
+     "word": "Walker",
+     "start": 84.23,
+     "end": 84.53
+    },
+    {
+     "word": "no",
+     "start": 84.53,
+     "end": 84.67
+    },
+    {
+     "word": "meu",
+     "start": 84.67,
+     "end": 84.83
+    },
+    {
+     "word": "carro?",
+     "start": 84.83,
+     "end": 85.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 85.39,
+   "end": 86.12,
+   "text": "Eu vi",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 85.39,
+     "end": 85.69
+    },
+    {
+     "word": "vi",
+     "start": 85.69,
+     "end": 86.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 86.23,
+   "end": 86.75,
+   "text": "Você viu?",
+   "words": [
+    {
+     "word": "Você",
+     "start": 86.23,
+     "end": 86.43
+    },
+    {
+     "word": "viu?",
+     "start": 86.43,
+     "end": 86.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 86.79,
+   "end": 87.43,
+   "text": "Ah, é verdade",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 86.79,
+     "end": 86.91
+    },
+    {
+     "word": "é",
+     "start": 86.97,
+     "end": 87.03
+    },
+    {
+     "word": "verdade",
+     "start": 87.03,
+     "end": 87.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.47,
+   "end": 88.27,
+   "text": "É dele mesmo?",
+   "words": [
+    {
+     "word": "É",
+     "start": 87.47,
+     "end": 87.75
+    },
+    {
+     "word": "dele",
+     "start": 87.75,
+     "end": 87.91
+    },
+    {
+     "word": "mesmo?",
+     "start": 87.91,
+     "end": 88.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 88.31,
+   "end": 89.62,
+   "text": "É, mano. Vai lá no painel",
+   "words": [
+    {
+     "word": "É,",
+     "start": 88.31,
+     "end": 88.43
+    },
+    {
+     "word": "mano.",
+     "start": 88.59,
+     "end": 88.65
+    },
+    {
+     "word": "Vai",
+     "start": 88.75,
+     "end": 88.87
+    },
+    {
+     "word": "lá",
+     "start": 88.87,
+     "end": 88.97
+    },
+    {
+     "word": "no",
+     "start": 88.97,
+     "end": 89.13
+    },
+    {
+     "word": "painel",
+     "start": 89.13,
+     "end": 89.62
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
