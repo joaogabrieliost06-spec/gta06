@@ -1,0 +1,887 @@
+{
+ "segments": [
+  {
+   "start": 0.17,
+   "end": 0.65,
+   "text": "Será que eu boto",
+   "words": [
+    {
+     "word": "Será",
+     "start": 0.17,
+     "end": 0.35
+    },
+    {
+     "word": "que",
+     "start": 0.35,
+     "end": 0.41
+    },
+    {
+     "word": "eu",
+     "start": 0.41,
+     "end": 0.49
+    },
+    {
+     "word": "boto",
+     "start": 0.49,
+     "end": 0.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.69,
+   "end": 1.29,
+   "text": "a mão que tudo",
+   "words": [
+    {
+     "word": "a",
+     "start": 0.69,
+     "end": 0.79
+    },
+    {
+     "word": "mão",
+     "start": 0.79,
+     "end": 0.97
+    },
+    {
+     "word": "que",
+     "start": 0.97,
+     "end": 1.11
+    },
+    {
+     "word": "tudo",
+     "start": 1.11,
+     "end": 1.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.33,
+   "end": 2.3,
+   "text": "vem e nada sente?",
+   "words": [
+    {
+     "word": "vem",
+     "start": 1.33,
+     "end": 1.49
+    },
+    {
+     "word": "e",
+     "start": 1.49,
+     "end": 1.59
+    },
+    {
+     "word": "nada",
+     "start": 1.59,
+     "end": 1.69
+    },
+    {
+     "word": "sente?",
+     "start": 1.69,
+     "end": 2.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.45,
+   "end": 9.49,
+   "text": "tamo ganhando, hein?",
+   "words": [
+    {
+     "word": "tamo",
+     "start": 8.45,
+     "end": 8.73
+    },
+    {
+     "word": "ganhando,",
+     "start": 8.73,
+     "end": 9.21
+    },
+    {
+     "word": "hein?",
+     "start": 9.27,
+     "end": 9.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.53,
+   "end": 10.27,
+   "text": "Vamos ver até quando",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 9.53,
+     "end": 9.61
+    },
+    {
+     "word": "ver",
+     "start": 9.61,
+     "end": 9.77
+    },
+    {
+     "word": "até",
+     "start": 9.77,
+     "end": 9.93
+    },
+    {
+     "word": "quando",
+     "start": 9.93,
+     "end": 10.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.31,
+   "end": 11.64,
+   "text": "provavelmente vamos perder agora, né?",
+   "words": [
+    {
+     "word": "provavelmente",
+     "start": 10.31,
+     "end": 10.47
+    },
+    {
+     "word": "vamos",
+     "start": 10.47,
+     "end": 10.61
+    },
+    {
+     "word": "perder",
+     "start": 10.61,
+     "end": 10.89
+    },
+    {
+     "word": "agora,",
+     "start": 10.89,
+     "end": 11.23
+    },
+    {
+     "word": "né?",
+     "start": 11.25,
+     "end": 11.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.43,
+   "end": 16.91,
+   "text": "Não vai",
+   "words": [
+    {
+     "word": "Não",
+     "start": 16.43,
+     "end": 16.75
+    },
+    {
+     "word": "vai",
+     "start": 16.75,
+     "end": 16.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.95,
+   "end": 19.66,
+   "text": "testar",
+   "words": [
+    {
+     "word": "testar",
+     "start": 16.95,
+     "end": 19.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.75,
+   "end": 21.74,
+   "text": "o voice do LoL?",
+   "words": [
+    {
+     "word": "o",
+     "start": 20.75,
+     "end": 20.85
+    },
+    {
+     "word": "voice",
+     "start": 20.85,
+     "end": 21.05
+    },
+    {
+     "word": "do",
+     "start": 21.05,
+     "end": 21.25
+    },
+    {
+     "word": "LoL?",
+     "start": 21.25,
+     "end": 21.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.06,
+   "end": 22.84,
+   "text": "Meu Deus, como é que esse cara",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 22.06,
+     "end": 22.24
+    },
+    {
+     "word": "Deus,",
+     "start": 22.24,
+     "end": 22.34
+    },
+    {
+     "word": "como",
+     "start": 22.44,
+     "end": 22.54
+    },
+    {
+     "word": "é",
+     "start": 22.54,
+     "end": 22.62
+    },
+    {
+     "word": "que",
+     "start": 22.62,
+     "end": 22.67
+    },
+    {
+     "word": "esse",
+     "start": 22.67,
+     "end": 22.72
+    },
+    {
+     "word": "cara",
+     "start": 22.72,
+     "end": 22.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.88,
+   "end": 24.13,
+   "text": "é tão forte, mano?",
+   "words": [
+    {
+     "word": "é",
+     "start": 22.88,
+     "end": 22.98
+    },
+    {
+     "word": "tão",
+     "start": 22.98,
+     "end": 23.08
+    },
+    {
+     "word": "forte,",
+     "start": 23.08,
+     "end": 23.48
+    },
+    {
+     "word": "mano?",
+     "start": 23.6,
+     "end": 24.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.69,
+   "end": 25.43,
+   "text": "Olha o tanto de item que ele",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 24.69,
+     "end": 24.81
+    },
+    {
+     "word": "o",
+     "start": 24.81,
+     "end": 24.87
+    },
+    {
+     "word": "tanto",
+     "start": 24.87,
+     "end": 24.95
+    },
+    {
+     "word": "de",
+     "start": 24.95,
+     "end": 25.15
+    },
+    {
+     "word": "item",
+     "start": 25.15,
+     "end": 25.25
+    },
+    {
+     "word": "que",
+     "start": 25.25,
+     "end": 25.37
+    },
+    {
+     "word": "ele",
+     "start": 25.37,
+     "end": 25.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.47,
+   "end": 26.09,
+   "text": "tem, por que ele",
+   "words": [
+    {
+     "word": "tem,",
+     "start": 25.47,
+     "end": 25.73
+    },
+    {
+     "word": "por",
+     "start": 25.87,
+     "end": 25.99
+    },
+    {
+     "word": "que",
+     "start": 25.99,
+     "end": 26.04
+    },
+    {
+     "word": "ele",
+     "start": 26.04,
+     "end": 26.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.13,
+   "end": 27.18,
+   "text": "tem tanto item?",
+   "words": [
+    {
+     "word": "tem",
+     "start": 26.13,
+     "end": 26.27
+    },
+    {
+     "word": "tanto",
+     "start": 26.27,
+     "end": 26.51
+    },
+    {
+     "word": "item?",
+     "start": 26.51,
+     "end": 27.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.26,
+   "end": 29.06,
+   "text": "Eu não tenho tanto",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 28.26,
+     "end": 28.58
+    },
+    {
+     "word": "não",
+     "start": 28.58,
+     "end": 28.66
+    },
+    {
+     "word": "tenho",
+     "start": 28.66,
+     "end": 28.84
+    },
+    {
+     "word": "tanto",
+     "start": 28.84,
+     "end": 29.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.1,
+   "end": 29.95,
+   "text": "item assim",
+   "words": [
+    {
+     "word": "item",
+     "start": 29.1,
+     "end": 29.34
+    },
+    {
+     "word": "assim",
+     "start": 29.34,
+     "end": 29.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.6,
+   "end": 31.26,
+   "text": "Eu vou morrer",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 30.6,
+     "end": 30.92
+    },
+    {
+     "word": "vou",
+     "start": 30.92,
+     "end": 31.02
+    },
+    {
+     "word": "morrer",
+     "start": 31.02,
+     "end": 31.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.3,
+   "end": 32.15,
+   "text": "em insta",
+   "words": [
+    {
+     "word": "em",
+     "start": 31.3,
+     "end": 31.44
+    },
+    {
+     "word": "insta",
+     "start": 31.44,
+     "end": 32.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.63,
+   "end": 37.31,
+   "text": "eu não sei nem como eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 36.63,
+     "end": 36.75
+    },
+    {
+     "word": "não",
+     "start": 36.75,
+     "end": 36.81
+    },
+    {
+     "word": "sei",
+     "start": 36.81,
+     "end": 36.93
+    },
+    {
+     "word": "nem",
+     "start": 36.93,
+     "end": 37.03
+    },
+    {
+     "word": "como",
+     "start": 37.03,
+     "end": 37.21
+    },
+    {
+     "word": "eu",
+     "start": 37.21,
+     "end": 37.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.35,
+   "end": 38.41,
+   "text": "tô vivo na real",
+   "words": [
+    {
+     "word": "tô",
+     "start": 37.35,
+     "end": 37.43
+    },
+    {
+     "word": "vivo",
+     "start": 37.43,
+     "end": 37.79
+    },
+    {
+     "word": "na",
+     "start": 37.79,
+     "end": 38.15
+    },
+    {
+     "word": "real",
+     "start": 38.15,
+     "end": 38.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.45,
+   "end": 39.16,
+   "text": "Calma",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 38.45,
+     "end": 39.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.09,
+   "end": 40.77,
+   "text": "eu vou ganhar?",
+   "words": [
+    {
+     "word": "eu",
+     "start": 40.09,
+     "end": 40.15
+    },
+    {
+     "word": "vou",
+     "start": 40.15,
+     "end": 40.23
+    },
+    {
+     "word": "ganhar?",
+     "start": 40.23,
+     "end": 40.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.81,
+   "end": 41.44,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 40.81,
+     "end": 41.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.13,
+   "end": 43.38,
+   "text": "vou perder Eu",
+   "words": [
+    {
+     "word": "vou",
+     "start": 42.13,
+     "end": 42.23
+    },
+    {
+     "word": "perder",
+     "start": 42.23,
+     "end": 42.55
+    },
+    {
+     "word": "Eu",
+     "start": 42.55,
+     "end": 43.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.44,
+   "end": 44.04,
+   "text": "vou ganhar?",
+   "words": [
+    {
+     "word": "vou",
+     "start": 43.44,
+     "end": 43.48
+    },
+    {
+     "word": "ganhar?",
+     "start": 43.48,
+     "end": 44.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.29,
+   "end": 46.44,
+   "text": "Eu ganhei",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 45.29,
+     "end": 45.59
+    },
+    {
+     "word": "ganhei",
+     "start": 45.59,
+     "end": 46.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.17,
+   "end": 48.79,
+   "text": "Caralho, chat",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 48.17,
+     "end": 48.55
+    },
+    {
+     "word": "chat",
+     "start": 48.59,
+     "end": 48.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.83,
+   "end": 49.63,
+   "text": "a gente tá ganhando",
+   "words": [
+    {
+     "word": "a",
+     "start": 48.83,
+     "end": 48.87
+    },
+    {
+     "word": "gente",
+     "start": 48.87,
+     "end": 48.92
+    },
+    {
+     "word": "tá",
+     "start": 48.92,
+     "end": 49.03
+    },
+    {
+     "word": "ganhando",
+     "start": 49.03,
+     "end": 49.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.67,
+   "end": 50.46,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 49.67,
+     "end": 50.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.9,
+   "end": 55.82,
+   "text": "luvinha congelando",
+   "words": [
+    {
+     "word": "luvinha",
+     "start": 54.9,
+     "end": 55.36
+    },
+    {
+     "word": "congelando",
+     "start": 55.36,
+     "end": 55.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.86,
+   "end": 56.74,
+   "text": "os caras Tá insana",
+   "words": [
+    {
+     "word": "os",
+     "start": 55.86,
+     "end": 56.02
+    },
+    {
+     "word": "caras",
+     "start": 56.02,
+     "end": 56.26
+    },
+    {
+     "word": "Tá",
+     "start": 56.26,
+     "end": 56.32
+    },
+    {
+     "word": "insana",
+     "start": 56.32,
+     "end": 56.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.78,
+   "end": 57.81,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 56.78,
+     "end": 57.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.22,
+   "end": 58.82,
+   "text": "Mas eu ganhei porque",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 58.22,
+     "end": 58.5
+    },
+    {
+     "word": "eu",
+     "start": 58.5,
+     "end": 58.58
+    },
+    {
+     "word": "ganhei",
+     "start": 58.58,
+     "end": 58.74
+    },
+    {
+     "word": "porque",
+     "start": 58.74,
+     "end": 58.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.86,
+   "end": 59.38,
+   "text": "os caras são pior",
+   "words": [
+    {
+     "word": "os",
+     "start": 58.86,
+     "end": 58.96
+    },
+    {
+     "word": "caras",
+     "start": 58.96,
+     "end": 59.14
+    },
+    {
+     "word": "são",
+     "start": 59.14,
+     "end": 59.22
+    },
+    {
+     "word": "pior",
+     "start": 59.22,
+     "end": 59.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.42,
+   "end": 59.96,
+   "text": "que eu, né?",
+   "words": [
+    {
+     "word": "que",
+     "start": 59.42,
+     "end": 59.62
+    },
+    {
+     "word": "eu,",
+     "start": 59.62,
+     "end": 59.82
+    },
+    {
+     "word": "né?",
+     "start": 59.86,
+     "end": 59.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.0,
+   "end": 61.43,
+   "text": "Porque senão eu perdia, velho",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 60.0,
+     "end": 60.1
+    },
+    {
+     "word": "senão",
+     "start": 60.1,
+     "end": 60.32
+    },
+    {
+     "word": "eu",
+     "start": 60.32,
+     "end": 60.46
+    },
+    {
+     "word": "perdia,",
+     "start": 60.46,
+     "end": 60.92
+    },
+    {
+     "word": "velho",
+     "start": 60.92,
+     "end": 61.43
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
