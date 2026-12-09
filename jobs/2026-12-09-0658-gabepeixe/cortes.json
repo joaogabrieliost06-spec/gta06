@@ -1,0 +1,40 @@
+{
+  "formato": "vertical",
+  "layout": "auto",
+  "legenda": false,
+  "titulo_no_video": false,
+  "vocabulario": "gabepeixe, Japão, Brabox, Flamengo, Vasco, Palmeiras, Santos, Kings League, R32, R34",
+  "idioma": "pt",
+  "cortes": [
+    {
+      "id": "01",
+      "inicio": "0:00:12",
+      "fim": "0:00:58",
+      "titulo": "TÁ FRIO DEMAIS, IRMÃO"
+    },
+    {
+      "id": "02",
+      "inicio": "0:01:00",
+      "fim": "0:02:12",
+      "titulo": "O MELHOR DOCE DO JAPÃO"
+    },
+    {
+      "id": "03",
+      "inicio": "0:10:00",
+      "fim": "0:11:30",
+      "titulo": "FLAMENGUISTA X VASCAÍNO"
+    },
+    {
+      "id": "04",
+      "inicio": "0:17:15",
+      "fim": "0:18:45",
+      "titulo": "ALGUÉM PEIDOU NA VAN"
+    },
+    {
+      "id": "05",
+      "inicio": "0:18:50",
+      "fim": "0:19:40",
+      "titulo": "ESQUECI DE DAR BOA NOITE PRA ELA"
+    }
+  ]
+}
