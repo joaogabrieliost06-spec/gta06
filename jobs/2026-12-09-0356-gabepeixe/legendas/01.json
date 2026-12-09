@@ -1,0 +1,2031 @@
+{
+ "segments": [
+  {
+   "start": 1.7,
+   "end": 2.54,
+   "text": "eu só quero comprar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 1.7,
+     "end": 1.86
+    },
+    {
+     "word": "só",
+     "start": 1.86,
+     "end": 1.98
+    },
+    {
+     "word": "quero",
+     "start": 1.98,
+     "end": 2.24
+    },
+    {
+     "word": "comprar",
+     "start": 2.24,
+     "end": 2.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.58,
+   "end": 3.4,
+   "text": "um carro, meu Deus",
+   "words": [
+    {
+     "word": "um",
+     "start": 2.58,
+     "end": 2.7
+    },
+    {
+     "word": "carro,",
+     "start": 2.7,
+     "end": 2.96
+    },
+    {
+     "word": "meu",
+     "start": 3.08,
+     "end": 3.2
+    },
+    {
+     "word": "Deus",
+     "start": 3.2,
+     "end": 3.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.44,
+   "end": 4.35,
+   "text": "o que que eu faço?",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.44,
+     "end": 3.5
+    },
+    {
+     "word": "que",
+     "start": 3.5,
+     "end": 3.55
+    },
+    {
+     "word": "que",
+     "start": 3.55,
+     "end": 3.64
+    },
+    {
+     "word": "eu",
+     "start": 3.64,
+     "end": 3.74
+    },
+    {
+     "word": "faço?",
+     "start": 3.74,
+     "end": 4.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.67,
+   "end": 6.27,
+   "text": "o que?",
+   "words": [
+    {
+     "word": "o",
+     "start": 5.67,
+     "end": 5.79
+    },
+    {
+     "word": "que?",
+     "start": 5.79,
+     "end": 6.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.31,
+   "end": 7.05,
+   "text": "atrás da entrada, tu",
+   "words": [
+    {
+     "word": "atrás",
+     "start": 6.31,
+     "end": 6.55
+    },
+    {
+     "word": "da",
+     "start": 6.55,
+     "end": 6.69
+    },
+    {
+     "word": "entrada,",
+     "start": 6.69,
+     "end": 6.83
+    },
+    {
+     "word": "tu",
+     "start": 6.97,
+     "end": 7.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.09,
+   "end": 7.71,
+   "text": "fez o que?",
+   "words": [
+    {
+     "word": "fez",
+     "start": 7.09,
+     "end": 7.29
+    },
+    {
+     "word": "o",
+     "start": 7.29,
+     "end": 7.41
+    },
+    {
+     "word": "que?",
+     "start": 7.41,
+     "end": 7.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.75,
+   "end": 9.15,
+   "text": "É, ele trabalha",
+   "words": [
+    {
+     "word": "É,",
+     "start": 7.75,
+     "end": 7.99
+    },
+    {
+     "word": "ele",
+     "start": 8.43,
+     "end": 8.79
+    },
+    {
+     "word": "trabalha",
+     "start": 8.79,
+     "end": 9.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.19,
+   "end": 9.65,
+   "text": "o final de semana",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.19,
+     "end": 9.27
+    },
+    {
+     "word": "final",
+     "start": 9.27,
+     "end": 9.37
+    },
+    {
+     "word": "de",
+     "start": 9.37,
+     "end": 9.42
+    },
+    {
+     "word": "semana",
+     "start": 9.42,
+     "end": 9.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.69,
+   "end": 11.33,
+   "text": "pra mim, ele faz",
+   "words": [
+    {
+     "word": "pra",
+     "start": 9.69,
+     "end": 9.85
+    },
+    {
+     "word": "mim,",
+     "start": 9.85,
+     "end": 9.99
+    },
+    {
+     "word": "ele",
+     "start": 10.29,
+     "end": 11.17
+    },
+    {
+     "word": "faz",
+     "start": 11.17,
+     "end": 11.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.37,
+   "end": 11.97,
+   "text": "um",
+   "words": [
+    {
+     "word": "um",
+     "start": 11.37,
+     "end": 11.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.2,
+   "end": 15.33,
+   "text": "E aí, estagiário?",
+   "words": [
+    {
+     "word": "E",
+     "start": 14.2,
+     "end": 14.48
+    },
+    {
+     "word": "aí,",
+     "start": 14.48,
+     "end": 14.62
+    },
+    {
+     "word": "estagiário?",
+     "start": 14.7,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.65,
+   "end": 17.25,
+   "text": "Ah, dependendo",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 16.65,
+     "end": 16.81
+    },
+    {
+     "word": "dependendo",
+     "start": 17.05,
+     "end": 17.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.29,
+   "end": 17.97,
+   "text": "de como é que foi o valor",
+   "words": [
+    {
+     "word": "de",
+     "start": 17.29,
+     "end": 17.37
+    },
+    {
+     "word": "como",
+     "start": 17.37,
+     "end": 17.53
+    },
+    {
+     "word": "é",
+     "start": 17.53,
+     "end": 17.61
+    },
+    {
+     "word": "que",
+     "start": 17.61,
+     "end": 17.67
+    },
+    {
+     "word": "foi",
+     "start": 17.67,
+     "end": 17.79
+    },
+    {
+     "word": "o",
+     "start": 17.79,
+     "end": 17.84
+    },
+    {
+     "word": "valor",
+     "start": 17.84,
+     "end": 17.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.01,
+   "end": 18.63,
+   "text": "lá do Renan, aquele",
+   "words": [
+    {
+     "word": "lá",
+     "start": 18.01,
+     "end": 18.15
+    },
+    {
+     "word": "do",
+     "start": 18.15,
+     "end": 18.25
+    },
+    {
+     "word": "Renan,",
+     "start": 18.25,
+     "end": 18.45
+    },
+    {
+     "word": "aquele",
+     "start": 18.49,
+     "end": 18.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.67,
+   "end": 19.25,
+   "text": "carro branquinho",
+   "words": [
+    {
+     "word": "carro",
+     "start": 18.67,
+     "end": 18.87
+    },
+    {
+     "word": "branquinho",
+     "start": 18.87,
+     "end": 19.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.29,
+   "end": 19.97,
+   "text": "lá, me deram boas",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 19.29,
+     "end": 19.39
+    },
+    {
+     "word": "me",
+     "start": 19.49,
+     "end": 19.55
+    },
+    {
+     "word": "deram",
+     "start": 19.55,
+     "end": 19.75
+    },
+    {
+     "word": "boas",
+     "start": 19.75,
+     "end": 19.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.01,
+   "end": 21.23,
+   "text": "indicações, o",
+   "words": [
+    {
+     "word": "indicações,",
+     "start": 20.01,
+     "end": 20.57
+    },
+    {
+     "word": "o",
+     "start": 20.57,
+     "end": 21.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.27,
+   "end": 21.98,
+   "text": "branquinho",
+   "words": [
+    {
+     "word": "branquinho",
+     "start": 21.27,
+     "end": 21.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.53,
+   "end": 23.21,
+   "text": "Mano, eu gostei",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 22.53,
+     "end": 22.79
+    },
+    {
+     "word": "eu",
+     "start": 22.83,
+     "end": 22.95
+    },
+    {
+     "word": "gostei",
+     "start": 22.95,
+     "end": 23.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.25,
+   "end": 24.95,
+   "text": "muito do S14, mas é",
+   "words": [
+    {
+     "word": "muito",
+     "start": 23.25,
+     "end": 23.51
+    },
+    {
+     "word": "do",
+     "start": 23.51,
+     "end": 23.59
+    },
+    {
+     "word": "S14,",
+     "start": 23.59,
+     "end": 24.19
+    },
+    {
+     "word": "mas",
+     "start": 24.39,
+     "end": 24.51
+    },
+    {
+     "word": "é",
+     "start": 24.51,
+     "end": 24.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.99,
+   "end": 25.53,
+   "text": "Pô, ele falou que dá pra pegar",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 24.99,
+     "end": 25.05
+    },
+    {
+     "word": "ele",
+     "start": 25.15,
+     "end": 25.2
+    },
+    {
+     "word": "falou",
+     "start": 25.2,
+     "end": 25.25
+    },
+    {
+     "word": "que",
+     "start": 25.25,
+     "end": 25.3
+    },
+    {
+     "word": "dá",
+     "start": 25.3,
+     "end": 25.37
+    },
+    {
+     "word": "pra",
+     "start": 25.37,
+     "end": 25.47
+    },
+    {
+     "word": "pegar",
+     "start": 25.47,
+     "end": 25.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.57,
+   "end": 26.13,
+   "text": "pra um milhão",
+   "words": [
+    {
+     "word": "pra",
+     "start": 25.57,
+     "end": 25.69
+    },
+    {
+     "word": "um",
+     "start": 25.69,
+     "end": 25.79
+    },
+    {
+     "word": "milhão",
+     "start": 25.79,
+     "end": 26.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.17,
+   "end": 27.11,
+   "text": "mas, pô, se for",
+   "words": [
+    {
+     "word": "mas,",
+     "start": 26.17,
+     "end": 26.27
+    },
+    {
+     "word": "pô,",
+     "start": 26.59,
+     "end": 26.75
+    },
+    {
+     "word": "se",
+     "start": 26.85,
+     "end": 27.01
+    },
+    {
+     "word": "for",
+     "start": 27.01,
+     "end": 27.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.15,
+   "end": 28.41,
+   "text": "um milhão, eu pego",
+   "words": [
+    {
+     "word": "um",
+     "start": 27.15,
+     "end": 27.25
+    },
+    {
+     "word": "milhão,",
+     "start": 27.25,
+     "end": 27.43
+    },
+    {
+     "word": "eu",
+     "start": 27.49,
+     "end": 27.59
+    },
+    {
+     "word": "pego",
+     "start": 27.59,
+     "end": 28.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.45,
+   "end": 29.26,
+   "text": "um milhão eu pego",
+   "words": [
+    {
+     "word": "um",
+     "start": 28.45,
+     "end": 28.59
+    },
+    {
+     "word": "milhão",
+     "start": 28.59,
+     "end": 28.71
+    },
+    {
+     "word": "eu",
+     "start": 28.71,
+     "end": 28.81
+    },
+    {
+     "word": "pego",
+     "start": 28.81,
+     "end": 29.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.63,
+   "end": 30.59,
+   "text": "Um milhão de ienes",
+   "words": [
+    {
+     "word": "Um",
+     "start": 29.63,
+     "end": 29.91
+    },
+    {
+     "word": "milhão",
+     "start": 29.91,
+     "end": 30.01
+    },
+    {
+     "word": "de",
+     "start": 30.01,
+     "end": 30.11
+    },
+    {
+     "word": "ienes",
+     "start": 30.11,
+     "end": 30.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.63,
+   "end": 31.36,
+   "text": "Vou te falar",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 30.63,
+     "end": 30.87
+    },
+    {
+     "word": "te",
+     "start": 30.87,
+     "end": 30.93
+    },
+    {
+     "word": "falar",
+     "start": 30.93,
+     "end": 31.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.49,
+   "end": 33.25,
+   "text": "eu vou",
+   "words": [
+    {
+     "word": "eu",
+     "start": 31.49,
+     "end": 31.65
+    },
+    {
+     "word": "vou",
+     "start": 31.65,
+     "end": 33.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.29,
+   "end": 34.35,
+   "text": "Porque, tipo assim, falaram que o body",
+   "words": [
+    {
+     "word": "Porque,",
+     "start": 33.29,
+     "end": 33.37
+    },
+    {
+     "word": "tipo",
+     "start": 33.39,
+     "end": 33.49
+    },
+    {
+     "word": "assim,",
+     "start": 33.49,
+     "end": 33.65
+    },
+    {
+     "word": "falaram",
+     "start": 33.73,
+     "end": 34.03
+    },
+    {
+     "word": "que",
+     "start": 34.03,
+     "end": 34.13
+    },
+    {
+     "word": "o",
+     "start": 34.13,
+     "end": 34.19
+    },
+    {
+     "word": "body",
+     "start": 34.19,
+     "end": 34.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.39,
+   "end": 35.84,
+   "text": "kit dele lá já",
+   "words": [
+    {
+     "word": "kit",
+     "start": 34.39,
+     "end": 34.63
+    },
+    {
+     "word": "dele",
+     "start": 34.63,
+     "end": 34.85
+    },
+    {
+     "word": "lá",
+     "start": 34.85,
+     "end": 35.07
+    },
+    {
+     "word": "já",
+     "start": 35.07,
+     "end": 35.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.03,
+   "end": 36.81,
+   "text": "é porrada também",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.03,
+     "end": 36.15
+    },
+    {
+     "word": "porrada",
+     "start": 36.15,
+     "end": 36.47
+    },
+    {
+     "word": "também",
+     "start": 36.47,
+     "end": 36.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.85,
+   "end": 37.65,
+   "text": "É quase mais",
+   "words": [
+    {
+     "word": "É",
+     "start": 36.85,
+     "end": 36.93
+    },
+    {
+     "word": "quase",
+     "start": 36.93,
+     "end": 37.31
+    },
+    {
+     "word": "mais",
+     "start": 37.31,
+     "end": 37.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.69,
+   "end": 38.89,
+   "text": "um milhão de body",
+   "words": [
+    {
+     "word": "um",
+     "start": 37.69,
+     "end": 38.43
+    },
+    {
+     "word": "milhão",
+     "start": 38.43,
+     "end": 38.63
+    },
+    {
+     "word": "de",
+     "start": 38.63,
+     "end": 38.75
+    },
+    {
+     "word": "body",
+     "start": 38.75,
+     "end": 38.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.93,
+   "end": 40.08,
+   "text": "kit, entendeu?",
+   "words": [
+    {
+     "word": "kit,",
+     "start": 38.93,
+     "end": 39.17
+    },
+    {
+     "word": "entendeu?",
+     "start": 39.52,
+     "end": 40.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.12,
+   "end": 41.26,
+   "text": "Não, mas é um milhão que paga",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 40.12,
+     "end": 40.24
+    },
+    {
+     "word": "mas",
+     "start": 40.32,
+     "end": 40.4
+    },
+    {
+     "word": "é",
+     "start": 40.4,
+     "end": 40.48
+    },
+    {
+     "word": "um",
+     "start": 40.48,
+     "end": 40.56
+    },
+    {
+     "word": "milhão",
+     "start": 40.56,
+     "end": 40.82
+    },
+    {
+     "word": "que",
+     "start": 40.82,
+     "end": 40.96
+    },
+    {
+     "word": "paga",
+     "start": 40.96,
+     "end": 41.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.3,
+   "end": 42.53,
+   "text": "um, paga dois, né?",
+   "words": [
+    {
+     "word": "um,",
+     "start": 41.3,
+     "end": 41.54
+    },
+    {
+     "word": "paga",
+     "start": 41.72,
+     "end": 41.84
+    },
+    {
+     "word": "dois,",
+     "start": 41.84,
+     "end": 42.08
+    },
+    {
+     "word": "né?",
+     "start": 42.2,
+     "end": 42.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.17,
+   "end": 44.53,
+   "text": "Não, mas se o carro for dois",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 43.17,
+     "end": 43.33
+    },
+    {
+     "word": "mas",
+     "start": 43.37,
+     "end": 43.45
+    },
+    {
+     "word": "se",
+     "start": 43.45,
+     "end": 43.59
+    },
+    {
+     "word": "o",
+     "start": 43.59,
+     "end": 43.91
+    },
+    {
+     "word": "carro",
+     "start": 43.91,
+     "end": 44.09
+    },
+    {
+     "word": "for",
+     "start": 44.09,
+     "end": 44.27
+    },
+    {
+     "word": "dois",
+     "start": 44.27,
+     "end": 44.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.57,
+   "end": 45.55,
+   "text": "o body kit vira três",
+   "words": [
+    {
+     "word": "o",
+     "start": 44.57,
+     "end": 44.63
+    },
+    {
+     "word": "body",
+     "start": 44.63,
+     "end": 44.77
+    },
+    {
+     "word": "kit",
+     "start": 44.77,
+     "end": 44.93
+    },
+    {
+     "word": "vira",
+     "start": 44.93,
+     "end": 45.15
+    },
+    {
+     "word": "três",
+     "start": 45.15,
+     "end": 45.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.59,
+   "end": 46.25,
+   "text": "E a importação vira",
+   "words": [
+    {
+     "word": "E",
+     "start": 45.59,
+     "end": 45.69
+    },
+    {
+     "word": "a",
+     "start": 45.69,
+     "end": 45.75
+    },
+    {
+     "word": "importação",
+     "start": 45.75,
+     "end": 46.07
+    },
+    {
+     "word": "vira",
+     "start": 46.07,
+     "end": 46.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.29,
+   "end": 46.92,
+   "text": "três também",
+   "words": [
+    {
+     "word": "três",
+     "start": 46.29,
+     "end": 46.43
+    },
+    {
+     "word": "também",
+     "start": 46.43,
+     "end": 46.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.13,
+   "end": 47.59,
+   "text": "Não, acho que",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 47.13,
+     "end": 47.35
+    },
+    {
+     "word": "acho",
+     "start": 47.41,
+     "end": 47.53
+    },
+    {
+     "word": "que",
+     "start": 47.53,
+     "end": 47.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.63,
+   "end": 48.29,
+   "text": "o body kit não",
+   "words": [
+    {
+     "word": "o",
+     "start": 47.63,
+     "end": 47.79
+    },
+    {
+     "word": "body",
+     "start": 47.79,
+     "end": 47.95
+    },
+    {
+     "word": "kit",
+     "start": 47.95,
+     "end": 48.19
+    },
+    {
+     "word": "não",
+     "start": 48.19,
+     "end": 48.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.33,
+   "end": 49.11,
+   "text": "entra nesse",
+   "words": [
+    {
+     "word": "entra",
+     "start": 48.33,
+     "end": 48.57
+    },
+    {
+     "word": "nesse",
+     "start": 48.57,
+     "end": 49.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.15,
+   "end": 49.61,
+   "text": "Não é",
+   "words": [
+    {
+     "word": "Não",
+     "start": 49.15,
+     "end": 49.55
+    },
+    {
+     "word": "é",
+     "start": 49.55,
+     "end": 49.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.65,
+   "end": 50.43,
+   "text": "importação, não?",
+   "words": [
+    {
+     "word": "importação,",
+     "start": 49.65,
+     "end": 50.09
+    },
+    {
+     "word": "não?",
+     "start": 50.17,
+     "end": 50.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.47,
+   "end": 51.35,
+   "text": "Não sei, boa",
+   "words": [
+    {
+     "word": "Não",
+     "start": 50.47,
+     "end": 50.65
+    },
+    {
+     "word": "sei,",
+     "start": 50.65,
+     "end": 50.79
+    },
+    {
+     "word": "boa",
+     "start": 50.99,
+     "end": 51.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.39,
+   "end": 52.0,
+   "text": "pergunta",
+   "words": [
+    {
+     "word": "pergunta",
+     "start": 51.39,
+     "end": 52.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.91,
+   "end": 53.67,
+   "text": "Quando você bota",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 52.91,
+     "end": 53.27
+    },
+    {
+     "word": "você",
+     "start": 53.27,
+     "end": 53.49
+    },
+    {
+     "word": "bota",
+     "start": 53.49,
+     "end": 53.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.71,
+   "end": 55.07,
+   "text": "o body kit no carro, ele entra",
+   "words": [
+    {
+     "word": "o",
+     "start": 53.71,
+     "end": 53.81
+    },
+    {
+     "word": "body",
+     "start": 53.81,
+     "end": 53.97
+    },
+    {
+     "word": "kit",
+     "start": 53.97,
+     "end": 54.17
+    },
+    {
+     "word": "no",
+     "start": 54.17,
+     "end": 54.31
+    },
+    {
+     "word": "carro,",
+     "start": 54.31,
+     "end": 54.53
+    },
+    {
+     "word": "ele",
+     "start": 54.65,
+     "end": 54.85
+    },
+    {
+     "word": "entra",
+     "start": 54.85,
+     "end": 55.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.11,
+   "end": 56.18,
+   "text": "no bolo da importação?",
+   "words": [
+    {
+     "word": "no",
+     "start": 55.11,
+     "end": 55.23
+    },
+    {
+     "word": "bolo",
+     "start": 55.23,
+     "end": 55.37
+    },
+    {
+     "word": "da",
+     "start": 55.37,
+     "end": 55.45
+    },
+    {
+     "word": "importação?",
+     "start": 55.45,
+     "end": 56.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.84,
+   "end": 58.52,
+   "text": "Já colocado",
+   "words": [
+    {
+     "word": "Já",
+     "start": 57.84,
+     "end": 58.2
+    },
+    {
+     "word": "colocado",
+     "start": 58.2,
+     "end": 58.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.56,
+   "end": 59.12,
+   "text": "no carro?",
+   "words": [
+    {
+     "word": "no",
+     "start": 58.56,
+     "end": 58.82
+    },
+    {
+     "word": "carro?",
+     "start": 58.82,
+     "end": 59.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.16,
+   "end": 59.99,
+   "text": "Por exemplo",
+   "words": [
+    {
+     "word": "Por",
+     "start": 59.16,
+     "end": 59.3
+    },
+    {
+     "word": "exemplo",
+     "start": 59.3,
+     "end": 59.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.22,
+   "end": 61.12,
+   "text": "o carro Miata",
+   "words": [
+    {
+     "word": "o",
+     "start": 60.22,
+     "end": 60.52
+    },
+    {
+     "word": "carro",
+     "start": 60.52,
+     "end": 60.78
+    },
+    {
+     "word": "Miata",
+     "start": 60.78,
+     "end": 61.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.16,
+   "end": 61.8,
+   "text": "lá é um milhão",
+   "words": [
+    {
+     "word": "lá",
+     "start": 61.16,
+     "end": 61.32
+    },
+    {
+     "word": "é",
+     "start": 61.32,
+     "end": 61.54
+    },
+    {
+     "word": "um",
+     "start": 61.54,
+     "end": 61.66
+    },
+    {
+     "word": "milhão",
+     "start": 61.66,
+     "end": 61.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.84,
+   "end": 62.8,
+   "text": "e meio. Aí a gente bota",
+   "words": [
+    {
+     "word": "e",
+     "start": 61.84,
+     "end": 61.92
+    },
+    {
+     "word": "meio.",
+     "start": 61.92,
+     "end": 62.04
+    },
+    {
+     "word": "Aí",
+     "start": 62.24,
+     "end": 62.56
+    },
+    {
+     "word": "a",
+     "start": 62.56,
+     "end": 62.66
+    },
+    {
+     "word": "gente",
+     "start": 62.66,
+     "end": 62.71
+    },
+    {
+     "word": "bota",
+     "start": 62.71,
+     "end": 62.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.84,
+   "end": 63.68,
+   "text": "um body kit de um milhão",
+   "words": [
+    {
+     "word": "um",
+     "start": 62.84,
+     "end": 62.94
+    },
+    {
+     "word": "body",
+     "start": 62.94,
+     "end": 63.1
+    },
+    {
+     "word": "kit",
+     "start": 63.1,
+     "end": 63.28
+    },
+    {
+     "word": "de",
+     "start": 63.28,
+     "end": 63.4
+    },
+    {
+     "word": "um",
+     "start": 63.4,
+     "end": 63.5
+    },
+    {
+     "word": "milhão",
+     "start": 63.5,
+     "end": 63.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.72,
+   "end": 65.22,
+   "text": "ele vira 2 milhões",
+   "words": [
+    {
+     "word": "ele",
+     "start": 63.72,
+     "end": 64.24
+    },
+    {
+     "word": "vira",
+     "start": 64.24,
+     "end": 64.88
+    },
+    {
+     "word": "2",
+     "start": 64.88,
+     "end": 65.04
+    },
+    {
+     "word": "milhões",
+     "start": 65.04,
+     "end": 65.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.26,
+   "end": 66.04,
+   "text": "e meio na teoria",
+   "words": [
+    {
+     "word": "e",
+     "start": 65.26,
+     "end": 65.46
+    },
+    {
+     "word": "meio",
+     "start": 65.46,
+     "end": 65.6
+    },
+    {
+     "word": "na",
+     "start": 65.6,
+     "end": 65.72
+    },
+    {
+     "word": "teoria",
+     "start": 65.72,
+     "end": 66.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.08,
+   "end": 67.27,
+   "text": "né? verdade",
+   "words": [
+    {
+     "word": "né?",
+     "start": 66.08,
+     "end": 66.2
+    },
+    {
+     "word": "verdade",
+     "start": 66.46,
+     "end": 67.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.6,
+   "end": 68.2,
+   "text": "Continuando",
+   "words": [
+    {
+     "word": "Continuando",
+     "start": 67.6,
+     "end": 68.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.49,
+   "end": 70.11,
+   "text": "Na verdade",
+   "words": [
+    {
+     "word": "Na",
+     "start": 69.49,
+     "end": 69.81
+    },
+    {
+     "word": "verdade",
+     "start": 69.81,
+     "end": 70.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.15,
+   "end": 71.08,
+   "text": "não precisa colocar",
+   "words": [
+    {
+     "word": "não",
+     "start": 70.15,
+     "end": 70.31
+    },
+    {
+     "word": "precisa",
+     "start": 70.31,
+     "end": 70.51
+    },
+    {
+     "word": "colocar",
+     "start": 70.51,
+     "end": 71.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.53,
+   "end": 73.98,
+   "text": "Não é necessário",
+   "words": [
+    {
+     "word": "Não",
+     "start": 72.53,
+     "end": 72.85
+    },
+    {
+     "word": "é",
+     "start": 72.85,
+     "end": 73.17
+    },
+    {
+     "word": "necessário",
+     "start": 73.17,
+     "end": 73.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.88,
+   "end": 75.62,
+   "text": "Você só coloca",
+   "words": [
+    {
+     "word": "Você",
+     "start": 74.88,
+     "end": 75.2
+    },
+    {
+     "word": "só",
+     "start": 75.2,
+     "end": 75.38
+    },
+    {
+     "word": "coloca",
+     "start": 75.38,
+     "end": 75.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.66,
+   "end": 76.2,
+   "text": "o valor do carro",
+   "words": [
+    {
+     "word": "o",
+     "start": 75.66,
+     "end": 75.76
+    },
+    {
+     "word": "valor",
+     "start": 75.76,
+     "end": 75.92
+    },
+    {
+     "word": "do",
+     "start": 75.92,
+     "end": 76.04
+    },
+    {
+     "word": "carro",
+     "start": 76.04,
+     "end": 76.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.24,
+   "end": 76.74,
+   "text": "mesmo",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 76.24,
+     "end": 76.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.78,
+   "end": 77.34,
+   "text": "Ah, entendi",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 76.78,
+     "end": 76.88
+    },
+    {
+     "word": "entendi",
+     "start": 76.98,
+     "end": 77.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.38,
+   "end": 77.94,
+   "text": "Então é cotação",
+   "words": [
+    {
+     "word": "Então",
+     "start": 77.38,
+     "end": 77.5
+    },
+    {
+     "word": "é",
+     "start": 77.5,
+     "end": 77.62
+    },
+    {
+     "word": "cotação",
+     "start": 77.62,
+     "end": 77.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.98,
+   "end": 78.66,
+   "text": "que só o valor do carro",
+   "words": [
+    {
+     "word": "que",
+     "start": 77.98,
+     "end": 78.06
+    },
+    {
+     "word": "só",
+     "start": 78.06,
+     "end": 78.14
+    },
+    {
+     "word": "o",
+     "start": 78.14,
+     "end": 78.24
+    },
+    {
+     "word": "valor",
+     "start": 78.24,
+     "end": 78.34
+    },
+    {
+     "word": "do",
+     "start": 78.34,
+     "end": 78.48
+    },
+    {
+     "word": "carro",
+     "start": 78.48,
+     "end": 78.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.7,
+   "end": 79.72,
+   "text": "Se eu pegar o carro",
+   "words": [
+    {
+     "word": "Se",
+     "start": 78.7,
+     "end": 78.88
+    },
+    {
+     "word": "eu",
+     "start": 78.88,
+     "end": 79.02
+    },
+    {
+     "word": "pegar",
+     "start": 79.02,
+     "end": 79.48
+    },
+    {
+     "word": "o",
+     "start": 79.48,
+     "end": 79.58
+    },
+    {
+     "word": "carro",
+     "start": 79.58,
+     "end": 79.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.76,
+   "end": 80.34,
+   "text": "aqui, por exemplo",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 79.76,
+     "end": 79.96
+    },
+    {
+     "word": "por",
+     "start": 80.08,
+     "end": 80.14
+    },
+    {
+     "word": "exemplo",
+     "start": 80.14,
+     "end": 80.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.38,
+   "end": 81.68,
+   "text": "se eles fizerem tudo, eu vou pagar",
+   "words": [
+    {
+     "word": "se",
+     "start": 80.38,
+     "end": 80.44
+    },
+    {
+     "word": "eles",
+     "start": 80.44,
+     "end": 80.58
+    },
+    {
+     "word": "fizerem",
+     "start": 80.58,
+     "end": 80.8
+    },
+    {
+     "word": "tudo,",
+     "start": 80.8,
+     "end": 81.12
+    },
+    {
+     "word": "eu",
+     "start": 81.24,
+     "end": 81.42
+    },
+    {
+     "word": "vou",
+     "start": 81.42,
+     "end": 81.54
+    },
+    {
+     "word": "pagar",
+     "start": 81.54,
+     "end": 81.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.72,
+   "end": 82.61,
+   "text": "só o valor do carro",
+   "words": [
+    {
+     "word": "só",
+     "start": 81.72,
+     "end": 81.84
+    },
+    {
+     "word": "o",
+     "start": 81.84,
+     "end": 81.92
+    },
+    {
+     "word": "valor",
+     "start": 81.92,
+     "end": 82.08
+    },
+    {
+     "word": "do",
+     "start": 82.08,
+     "end": 82.2
+    },
+    {
+     "word": "carro",
+     "start": 82.2,
+     "end": 82.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.68,
+   "end": 83.38,
+   "text": "Quando você estiver",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 82.68,
+     "end": 82.94
+    },
+    {
+     "word": "você",
+     "start": 82.94,
+     "end": 83.18
+    },
+    {
+     "word": "estiver",
+     "start": 83.18,
+     "end": 83.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.42,
+   "end": 84.0,
+   "text": "mandando o carro",
+   "words": [
+    {
+     "word": "mandando",
+     "start": 83.42,
+     "end": 83.76
+    },
+    {
+     "word": "o",
+     "start": 83.76,
+     "end": 83.88
+    },
+    {
+     "word": "carro",
+     "start": 83.88,
+     "end": 84.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.04,
+   "end": 84.56,
+   "text": "porque a gente tem",
+   "words": [
+    {
+     "word": "porque",
+     "start": 84.04,
+     "end": 84.18
+    },
+    {
+     "word": "a",
+     "start": 84.18,
+     "end": 84.34
+    },
+    {
+     "word": "gente",
+     "start": 84.34,
+     "end": 84.46
+    },
+    {
+     "word": "tem",
+     "start": 84.46,
+     "end": 84.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.6,
+   "end": 85.24,
+   "text": "que mandar foto",
+   "words": [
+    {
+     "word": "que",
+     "start": 84.6,
+     "end": 84.66
+    },
+    {
+     "word": "mandar",
+     "start": 84.66,
+     "end": 84.84
+    },
+    {
+     "word": "foto",
+     "start": 84.84,
+     "end": 85.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.28,
+   "end": 85.88,
+   "text": "de tudo",
+   "words": [
+    {
+     "word": "de",
+     "start": 85.28,
+     "end": 85.4
+    },
+    {
+     "word": "tudo",
+     "start": 85.4,
+     "end": 85.88
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

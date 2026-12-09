@@ -1,0 +1,1268 @@
+{
+ "segments": [
+  {
+   "start": 0.62,
+   "end": 1.86,
+   "text": "se você acha que se eu quiser",
+   "words": [
+    {
+     "word": "se",
+     "start": 0.62,
+     "end": 0.68
+    },
+    {
+     "word": "você",
+     "start": 0.68,
+     "end": 0.88
+    },
+    {
+     "word": "acha",
+     "start": 0.88,
+     "end": 1.08
+    },
+    {
+     "word": "que",
+     "start": 1.08,
+     "end": 1.22
+    },
+    {
+     "word": "se",
+     "start": 1.22,
+     "end": 1.54
+    },
+    {
+     "word": "eu",
+     "start": 1.54,
+     "end": 1.62
+    },
+    {
+     "word": "quiser",
+     "start": 1.62,
+     "end": 1.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.9,
+   "end": 2.68,
+   "text": "vender um Miata",
+   "words": [
+    {
+     "word": "vender",
+     "start": 1.9,
+     "end": 2.22
+    },
+    {
+     "word": "um",
+     "start": 2.22,
+     "end": 2.4
+    },
+    {
+     "word": "Miata",
+     "start": 2.4,
+     "end": 2.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.72,
+   "end": 3.38,
+   "text": "no Brasil e tiver",
+   "words": [
+    {
+     "word": "no",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "word": "Brasil",
+     "start": 2.88,
+     "end": 3.18
+    },
+    {
+     "word": "e",
+     "start": 3.18,
+     "end": 3.3
+    },
+    {
+     "word": "tiver",
+     "start": 3.3,
+     "end": 3.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.42,
+   "end": 3.98,
+   "text": "comprador, quanto",
+   "words": [
+    {
+     "word": "comprador,",
+     "start": 3.42,
+     "end": 3.82
+    },
+    {
+     "word": "quanto",
+     "start": 3.9,
+     "end": 3.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.02,
+   "end": 4.67,
+   "text": "ele paga?",
+   "words": [
+    {
+     "word": "ele",
+     "start": 4.02,
+     "end": 4.16
+    },
+    {
+     "word": "paga?",
+     "start": 4.16,
+     "end": 4.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.05,
+   "end": 8.11,
+   "text": "Um dia a dia?",
+   "words": [
+    {
+     "word": "Um",
+     "start": 7.05,
+     "end": 7.25
+    },
+    {
+     "word": "dia",
+     "start": 7.25,
+     "end": 7.55
+    },
+    {
+     "word": "a",
+     "start": 7.55,
+     "end": 7.81
+    },
+    {
+     "word": "dia?",
+     "start": 7.81,
+     "end": 8.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.42,
+   "end": 9.92,
+   "text": "Não, pode",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 9.42,
+     "end": 9.66
+    },
+    {
+     "word": "pode",
+     "start": 9.8,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.96,
+   "end": 10.71,
+   "text": "cara, pode querer comprar em São",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 9.96,
+     "end": 10.06
+    },
+    {
+     "word": "pode",
+     "start": 10.14,
+     "end": 10.26
+    },
+    {
+     "word": "querer",
+     "start": 10.26,
+     "end": 10.38
+    },
+    {
+     "word": "comprar",
+     "start": 10.38,
+     "end": 10.58
+    },
+    {
+     "word": "em",
+     "start": 10.58,
+     "end": 10.66
+    },
+    {
+     "word": "São",
+     "start": 10.66,
+     "end": 10.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.74,
+   "end": 11.78,
+   "text": "Paulo, cara. Ah, Vou comprar",
+   "words": [
+    {
+     "word": "Paulo,",
+     "start": 10.74,
+     "end": 10.96
+    },
+    {
+     "word": "cara.",
+     "start": 11.02,
+     "end": 11.12
+    },
+    {
+     "word": "Ah,",
+     "start": 11.34,
+     "end": 11.5
+    },
+    {
+     "word": "Vou",
+     "start": 11.54,
+     "end": 11.66
+    },
+    {
+     "word": "comprar",
+     "start": 11.66,
+     "end": 11.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.82,
+   "end": 12.69,
+   "text": "pra São Paulo, cara",
+   "words": [
+    {
+     "word": "pra",
+     "start": 11.82,
+     "end": 11.96
+    },
+    {
+     "word": "São",
+     "start": 11.96,
+     "end": 12.1
+    },
+    {
+     "word": "Paulo,",
+     "start": 12.1,
+     "end": 12.3
+    },
+    {
+     "word": "cara",
+     "start": 12.38,
+     "end": 12.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.93,
+   "end": 13.82,
+   "text": "Não, se tá",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 12.93,
+     "end": 13.09
+    },
+    {
+     "word": "se",
+     "start": 13.23,
+     "end": 13.31
+    },
+    {
+     "word": "tá",
+     "start": 13.31,
+     "end": 13.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.21,
+   "end": 16.03,
+   "text": "Não lá",
+   "words": [
+    {
+     "word": "Não",
+     "start": 14.21,
+     "end": 14.53
+    },
+    {
+     "word": "lá",
+     "start": 14.85,
+     "end": 16.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.07,
+   "end": 17.93,
+   "text": "mano, uns 400 mil",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 16.07,
+     "end": 16.17
+    },
+    {
+     "word": "uns",
+     "start": 16.43,
+     "end": 16.48
+    },
+    {
+     "word": "400",
+     "start": 16.48,
+     "end": 17.55
+    },
+    {
+     "word": "mil",
+     "start": 17.55,
+     "end": 17.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.97,
+   "end": 18.57,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 17.97,
+     "end": 18.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.29,
+   "end": 20.79,
+   "text": "Você posso perguntar",
+   "words": [
+    {
+     "word": "Você",
+     "start": 20.29,
+     "end": 20.39
+    },
+    {
+     "word": "posso",
+     "start": 20.39,
+     "end": 20.57
+    },
+    {
+     "word": "perguntar",
+     "start": 20.57,
+     "end": 20.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.83,
+   "end": 21.48,
+   "text": "uma coisa?",
+   "words": [
+    {
+     "word": "uma",
+     "start": 20.83,
+     "end": 20.97
+    },
+    {
+     "word": "coisa?",
+     "start": 20.97,
+     "end": 21.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.9,
+   "end": 23.0,
+   "text": "Quando vocês comparem os carros",
+   "words": [
+    {
+     "word": "Quando",
+     "start": 21.9,
+     "end": 22.12
+    },
+    {
+     "word": "vocês",
+     "start": 22.12,
+     "end": 22.34
+    },
+    {
+     "word": "comparem",
+     "start": 22.34,
+     "end": 22.66
+    },
+    {
+     "word": "os",
+     "start": 22.66,
+     "end": 22.8
+    },
+    {
+     "word": "carros",
+     "start": 22.8,
+     "end": 23.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.04,
+   "end": 23.72,
+   "text": "aí e eu chegar",
+   "words": [
+    {
+     "word": "aí",
+     "start": 23.04,
+     "end": 23.18
+    },
+    {
+     "word": "e",
+     "start": 23.18,
+     "end": 23.48
+    },
+    {
+     "word": "eu",
+     "start": 23.48,
+     "end": 23.58
+    },
+    {
+     "word": "chegar",
+     "start": 23.58,
+     "end": 23.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.76,
+   "end": 24.42,
+   "text": "lá no meu Civic",
+   "words": [
+    {
+     "word": "lá",
+     "start": 23.76,
+     "end": 23.88
+    },
+    {
+     "word": "no",
+     "start": 23.88,
+     "end": 24.0
+    },
+    {
+     "word": "meu",
+     "start": 24.0,
+     "end": 24.16
+    },
+    {
+     "word": "Civic",
+     "start": 24.16,
+     "end": 24.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.46,
+   "end": 25.08,
+   "text": "2000, poder",
+   "words": [
+    {
+     "word": "2000,",
+     "start": 24.46,
+     "end": 24.76
+    },
+    {
+     "word": "poder",
+     "start": 24.9,
+     "end": 25.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.12,
+   "end": 26.0,
+   "text": "andar junto ou...?",
+   "words": [
+    {
+     "word": "andar",
+     "start": 25.12,
+     "end": 25.28
+    },
+    {
+     "word": "junto",
+     "start": 25.28,
+     "end": 25.58
+    },
+    {
+     "word": "ou...?",
+     "start": 25.58,
+     "end": 26.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.04,
+   "end": 26.92,
+   "text": "Não, na verdade, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 26.04,
+     "end": 26.3
+    },
+    {
+     "word": "na",
+     "start": 26.4,
+     "end": 26.48
+    },
+    {
+     "word": "verdade,",
+     "start": 26.48,
+     "end": 26.68
+    },
+    {
+     "word": "não",
+     "start": 26.72,
+     "end": 26.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.96,
+   "end": 27.88,
+   "text": "A gente vai fazer um encontro de carro",
+   "words": [
+    {
+     "word": "A",
+     "start": 26.96,
+     "end": 27.08
+    },
+    {
+     "word": "gente",
+     "start": 27.08,
+     "end": 27.13
+    },
+    {
+     "word": "vai",
+     "start": 27.13,
+     "end": 27.22
+    },
+    {
+     "word": "fazer",
+     "start": 27.22,
+     "end": 27.38
+    },
+    {
+     "word": "um",
+     "start": 27.38,
+     "end": 27.46
+    },
+    {
+     "word": "encontro",
+     "start": 27.46,
+     "end": 27.68
+    },
+    {
+     "word": "de",
+     "start": 27.68,
+     "end": 27.76
+    },
+    {
+     "word": "carro",
+     "start": 27.76,
+     "end": 27.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.92,
+   "end": 28.84,
+   "text": "e tu não vai participar porque",
+   "words": [
+    {
+     "word": "e",
+     "start": 27.92,
+     "end": 28.0
+    },
+    {
+     "word": "tu",
+     "start": 28.0,
+     "end": 28.08
+    },
+    {
+     "word": "não",
+     "start": 28.08,
+     "end": 28.2
+    },
+    {
+     "word": "vai",
+     "start": 28.2,
+     "end": 28.3
+    },
+    {
+     "word": "participar",
+     "start": 28.3,
+     "end": 28.64
+    },
+    {
+     "word": "porque",
+     "start": 28.64,
+     "end": 28.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.88,
+   "end": 29.48,
+   "text": "vai ser muito nada",
+   "words": [
+    {
+     "word": "vai",
+     "start": 28.88,
+     "end": 29.08
+    },
+    {
+     "word": "ser",
+     "start": 29.08,
+     "end": 29.24
+    },
+    {
+     "word": "muito",
+     "start": 29.24,
+     "end": 29.4
+    },
+    {
+     "word": "nada",
+     "start": 29.4,
+     "end": 29.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.52,
+   "end": 30.35,
+   "text": "a ver, tá ligado?",
+   "words": [
+    {
+     "word": "a",
+     "start": 29.52,
+     "end": 29.68
+    },
+    {
+     "word": "ver,",
+     "start": 29.68,
+     "end": 29.74
+    },
+    {
+     "word": "tá",
+     "start": 29.84,
+     "end": 29.89
+    },
+    {
+     "word": "ligado?",
+     "start": 29.89,
+     "end": 30.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.74,
+   "end": 33.34,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 32.74,
+     "end": 33.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.37,
+   "end": 35.87,
+   "text": "meu guerreiro, você",
+   "words": [
+    {
+     "word": "meu",
+     "start": 35.37,
+     "end": 35.47
+    },
+    {
+     "word": "guerreiro,",
+     "start": 35.47,
+     "end": 35.77
+    },
+    {
+     "word": "você",
+     "start": 35.81,
+     "end": 35.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.91,
+   "end": 36.73,
+   "text": "vai poder participar",
+   "words": [
+    {
+     "word": "vai",
+     "start": 35.91,
+     "end": 36.05
+    },
+    {
+     "word": "poder",
+     "start": 36.05,
+     "end": 36.25
+    },
+    {
+     "word": "participar",
+     "start": 36.25,
+     "end": 36.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.77,
+   "end": 37.47,
+   "text": "Só não vai poder",
+   "words": [
+    {
+     "word": "Só",
+     "start": 36.77,
+     "end": 36.99
+    },
+    {
+     "word": "não",
+     "start": 36.99,
+     "end": 37.07
+    },
+    {
+     "word": "vai",
+     "start": 37.07,
+     "end": 37.19
+    },
+    {
+     "word": "poder",
+     "start": 37.19,
+     "end": 37.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.51,
+   "end": 38.65,
+   "text": "tipo assim, na hora da foto, você vai",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 37.51,
+     "end": 37.61
+    },
+    {
+     "word": "assim,",
+     "start": 37.61,
+     "end": 37.73
+    },
+    {
+     "word": "na",
+     "start": 37.81,
+     "end": 37.86
+    },
+    {
+     "word": "hora",
+     "start": 37.86,
+     "end": 37.93
+    },
+    {
+     "word": "da",
+     "start": 37.93,
+     "end": 38.03
+    },
+    {
+     "word": "foto,",
+     "start": 38.03,
+     "end": 38.41
+    },
+    {
+     "word": "você",
+     "start": 38.47,
+     "end": 38.59
+    },
+    {
+     "word": "vai",
+     "start": 38.59,
+     "end": 38.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.69,
+   "end": 39.25,
+   "text": "ter que ficar um pouquinho mais",
+   "words": [
+    {
+     "word": "ter",
+     "start": 38.69,
+     "end": 38.79
+    },
+    {
+     "word": "que",
+     "start": 38.79,
+     "end": 38.85
+    },
+    {
+     "word": "ficar",
+     "start": 38.85,
+     "end": 38.93
+    },
+    {
+     "word": "um",
+     "start": 38.93,
+     "end": 39.01
+    },
+    {
+     "word": "pouquinho",
+     "start": 39.01,
+     "end": 39.13
+    },
+    {
+     "word": "mais",
+     "start": 39.13,
+     "end": 39.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.29,
+   "end": 40.36,
+   "text": "afastado, tá ligado?",
+   "words": [
+    {
+     "word": "afastado,",
+     "start": 39.29,
+     "end": 39.77
+    },
+    {
+     "word": "tá",
+     "start": 39.85,
+     "end": 39.9
+    },
+    {
+     "word": "ligado?",
+     "start": 39.9,
+     "end": 40.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.02,
+   "end": 43.64,
+   "text": "Mano, tem carro bom",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 43.02,
+     "end": 43.2
+    },
+    {
+     "word": "tem",
+     "start": 43.2,
+     "end": 43.28
+    },
+    {
+     "word": "carro",
+     "start": 43.28,
+     "end": 43.5
+    },
+    {
+     "word": "bom",
+     "start": 43.5,
+     "end": 43.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.68,
+   "end": 44.36,
+   "text": "no Brasil também",
+   "words": [
+    {
+     "word": "no",
+     "start": 43.68,
+     "end": 43.78
+    },
+    {
+     "word": "Brasil",
+     "start": 43.78,
+     "end": 44.04
+    },
+    {
+     "word": "também",
+     "start": 44.04,
+     "end": 44.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.4,
+   "end": 45.48,
+   "text": "mano. Tem um Evo que eu quero",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 44.4,
+     "end": 44.46
+    },
+    {
+     "word": "Tem",
+     "start": 44.58,
+     "end": 44.66
+    },
+    {
+     "word": "um",
+     "start": 44.66,
+     "end": 44.82
+    },
+    {
+     "word": "Evo",
+     "start": 44.82,
+     "end": 45.04
+    },
+    {
+     "word": "que",
+     "start": 45.04,
+     "end": 45.2
+    },
+    {
+     "word": "eu",
+     "start": 45.2,
+     "end": 45.28
+    },
+    {
+     "word": "quero",
+     "start": 45.28,
+     "end": 45.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.52,
+   "end": 46.21,
+   "text": "no Brasil",
+   "words": [
+    {
+     "word": "no",
+     "start": 45.52,
+     "end": 45.64
+    },
+    {
+     "word": "Brasil",
+     "start": 45.64,
+     "end": 46.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.54,
+   "end": 47.31,
+   "text": "500 mil",
+   "words": [
+    {
+     "word": "500",
+     "start": 46.54,
+     "end": 46.82
+    },
+    {
+     "word": "mil",
+     "start": 46.82,
+     "end": 47.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.59,
+   "end": 48.63,
+   "text": "Por exemplo, eu já",
+   "words": [
+    {
+     "word": "Por",
+     "start": 47.59,
+     "end": 47.85
+    },
+    {
+     "word": "exemplo,",
+     "start": 47.85,
+     "end": 48.11
+    },
+    {
+     "word": "eu",
+     "start": 48.41,
+     "end": 48.55
+    },
+    {
+     "word": "já",
+     "start": 48.55,
+     "end": 48.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.67,
+   "end": 49.23,
+   "text": "posso ir lá buscar",
+   "words": [
+    {
+     "word": "posso",
+     "start": 48.67,
+     "end": 48.87
+    },
+    {
+     "word": "ir",
+     "start": 48.87,
+     "end": 48.97
+    },
+    {
+     "word": "lá",
+     "start": 48.97,
+     "end": 49.03
+    },
+    {
+     "word": "buscar",
+     "start": 49.03,
+     "end": 49.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.27,
+   "end": 49.77,
+   "text": "o carro agora",
+   "words": [
+    {
+     "word": "o",
+     "start": 49.27,
+     "end": 49.41
+    },
+    {
+     "word": "carro",
+     "start": 49.41,
+     "end": 49.55
+    },
+    {
+     "word": "agora",
+     "start": 49.55,
+     "end": 49.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.81,
+   "end": 50.46,
+   "text": "se eu quiser",
+   "words": [
+    {
+     "word": "se",
+     "start": 49.81,
+     "end": 49.95
+    },
+    {
+     "word": "eu",
+     "start": 49.95,
+     "end": 50.01
+    },
+    {
+     "word": "quiser",
+     "start": 50.01,
+     "end": 50.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.81,
+   "end": 52.84,
+   "text": "Não, mas aí não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 51.81,
+     "end": 52.07
+    },
+    {
+     "word": "mas",
+     "start": 52.15,
+     "end": 52.31
+    },
+    {
+     "word": "aí",
+     "start": 52.31,
+     "end": 52.43
+    },
+    {
+     "word": "não",
+     "start": 52.43,
+     "end": 52.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.17,
+   "end": 53.77,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 53.17,
+     "end": 53.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.23,
+   "end": 54.69,
+   "text": "Que o cara, ele",
+   "words": [
+    {
+     "word": "Que",
+     "start": 54.23,
+     "end": 54.37
+    },
+    {
+     "word": "o",
+     "start": 54.37,
+     "end": 54.45
+    },
+    {
+     "word": "cara,",
+     "start": 54.45,
+     "end": 54.61
+    },
+    {
+     "word": "ele",
+     "start": 54.63,
+     "end": 54.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.73,
+   "end": 55.23,
+   "text": "fez esse rolê",
+   "words": [
+    {
+     "word": "fez",
+     "start": 54.73,
+     "end": 54.91
+    },
+    {
+     "word": "esse",
+     "start": 54.91,
+     "end": 55.03
+    },
+    {
+     "word": "rolê",
+     "start": 55.03,
+     "end": 55.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.27,
+   "end": 56.34,
+   "text": "do Paraguai aí, ó",
+   "words": [
+    {
+     "word": "do",
+     "start": 55.27,
+     "end": 55.35
+    },
+    {
+     "word": "Paraguai",
+     "start": 55.35,
+     "end": 55.87
+    },
+    {
+     "word": "aí,",
+     "start": 55.87,
+     "end": 55.99
+    },
+    {
+     "word": "ó",
+     "start": 56.03,
+     "end": 56.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.85,
+   "end": 60.78,
+   "text": "Não compensa",
+   "words": [
+    {
+     "word": "Não",
+     "start": 59.85,
+     "end": 59.99
+    },
+    {
+     "word": "compensa",
+     "start": 59.99,
+     "end": 60.78
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
