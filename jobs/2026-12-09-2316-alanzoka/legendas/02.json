@@ -1,0 +1,655 @@
+{
+ "segments": [
+  {
+   "start": 0.46,
+   "end": 1.78,
+   "text": "Vou vender meu carro, chat",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 0.46,
+     "end": 0.66
+    },
+    {
+     "word": "vender",
+     "start": 0.66,
+     "end": 0.84
+    },
+    {
+     "word": "meu",
+     "start": 0.84,
+     "end": 1.0
+    },
+    {
+     "word": "carro,",
+     "start": 1.0,
+     "end": 1.26
+    },
+    {
+     "word": "chat",
+     "start": 1.4,
+     "end": 1.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.82,
+   "end": 2.9,
+   "text": "Fiquei com ele um dia só, só",
+   "words": [
+    {
+     "word": "Fiquei",
+     "start": 1.82,
+     "end": 2.04
+    },
+    {
+     "word": "com",
+     "start": 2.04,
+     "end": 2.19
+    },
+    {
+     "word": "ele",
+     "start": 2.19,
+     "end": 2.24
+    },
+    {
+     "word": "um",
+     "start": 2.24,
+     "end": 2.36
+    },
+    {
+     "word": "dia",
+     "start": 2.36,
+     "end": 2.5
+    },
+    {
+     "word": "só,",
+     "start": 2.5,
+     "end": 2.76
+    },
+    {
+     "word": "só",
+     "start": 2.82,
+     "end": 2.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.94,
+   "end": 3.42,
+   "text": "pra curtir",
+   "words": [
+    {
+     "word": "pra",
+     "start": 2.94,
+     "end": 3.08
+    },
+    {
+     "word": "curtir",
+     "start": 3.08,
+     "end": 3.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.46,
+   "end": 4.55,
+   "text": "e ostentar um pouco",
+   "words": [
+    {
+     "word": "e",
+     "start": 3.46,
+     "end": 3.58
+    },
+    {
+     "word": "ostentar",
+     "start": 3.58,
+     "end": 3.9
+    },
+    {
+     "word": "um",
+     "start": 3.9,
+     "end": 4.1
+    },
+    {
+     "word": "pouco",
+     "start": 4.1,
+     "end": 4.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.84,
+   "end": 8.94,
+   "text": "Cara, tô achando que eu vou perder",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 7.84,
+     "end": 8.02
+    },
+    {
+     "word": "tô",
+     "start": 8.08,
+     "end": 8.13
+    },
+    {
+     "word": "achando",
+     "start": 8.13,
+     "end": 8.3
+    },
+    {
+     "word": "que",
+     "start": 8.3,
+     "end": 8.38
+    },
+    {
+     "word": "eu",
+     "start": 8.38,
+     "end": 8.44
+    },
+    {
+     "word": "vou",
+     "start": 8.44,
+     "end": 8.52
+    },
+    {
+     "word": "perder",
+     "start": 8.52,
+     "end": 8.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.98,
+   "end": 9.58,
+   "text": "chat",
+   "words": [
+    {
+     "word": "chat",
+     "start": 8.98,
+     "end": 9.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.97,
+   "end": 11.62,
+   "text": "Tô achando que eu",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 10.97,
+     "end": 11.25
+    },
+    {
+     "word": "achando",
+     "start": 11.25,
+     "end": 11.47
+    },
+    {
+     "word": "que",
+     "start": 11.47,
+     "end": 11.57
+    },
+    {
+     "word": "eu",
+     "start": 11.57,
+     "end": 11.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.63,
+   "end": 12.58,
+   "text": "vou perder, mano",
+   "words": [
+    {
+     "word": "vou",
+     "start": 11.63,
+     "end": 11.71
+    },
+    {
+     "word": "perder,",
+     "start": 11.71,
+     "end": 12.05
+    },
+    {
+     "word": "mano",
+     "start": 12.21,
+     "end": 12.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.43,
+   "end": 18.1,
+   "text": "Tô achando que eu",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 17.43,
+     "end": 17.79
+    },
+    {
+     "word": "achando",
+     "start": 17.79,
+     "end": 17.93
+    },
+    {
+     "word": "que",
+     "start": 17.93,
+     "end": 18.05
+    },
+    {
+     "word": "eu",
+     "start": 18.05,
+     "end": 18.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.11,
+   "end": 18.72,
+   "text": "vou perder",
+   "words": [
+    {
+     "word": "vou",
+     "start": 18.11,
+     "end": 18.23
+    },
+    {
+     "word": "perder",
+     "start": 18.23,
+     "end": 18.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.71,
+   "end": 20.31,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 19.71,
+     "end": 20.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.32,
+   "end": 24.36,
+   "text": "É build de veneno",
+   "words": [
+    {
+     "word": "É",
+     "start": 23.32,
+     "end": 23.52
+    },
+    {
+     "word": "build",
+     "start": 23.52,
+     "end": 23.72
+    },
+    {
+     "word": "de",
+     "start": 23.72,
+     "end": 23.94
+    },
+    {
+     "word": "veneno",
+     "start": 23.94,
+     "end": 24.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.4,
+   "end": 25.0,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 24.4,
+     "end": 25.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.08,
+   "end": 28.28,
+   "text": "É build de piranha",
+   "words": [
+    {
+     "word": "É",
+     "start": 27.08,
+     "end": 27.24
+    },
+    {
+     "word": "build",
+     "start": 27.24,
+     "end": 27.46
+    },
+    {
+     "word": "de",
+     "start": 27.46,
+     "end": 27.72
+    },
+    {
+     "word": "piranha",
+     "start": 27.72,
+     "end": 28.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.32,
+   "end": 28.92,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 28.32,
+     "end": 28.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.43,
+   "end": 36.3,
+   "text": "Eu perdi?",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 35.43,
+     "end": 35.61
+    },
+    {
+     "word": "perdi?",
+     "start": 35.61,
+     "end": 36.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.48,
+   "end": 41.01,
+   "text": "Eu acho que eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 40.48,
+     "end": 40.78
+    },
+    {
+     "word": "acho",
+     "start": 40.78,
+     "end": 40.88
+    },
+    {
+     "word": "que",
+     "start": 40.88,
+     "end": 40.96
+    },
+    {
+     "word": "eu",
+     "start": 40.96,
+     "end": 41.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.02,
+   "end": 41.83,
+   "text": "perdi, né?",
+   "words": [
+    {
+     "word": "perdi,",
+     "start": 41.02,
+     "end": 41.42
+    },
+    {
+     "word": "né?",
+     "start": 41.5,
+     "end": 41.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.48,
+   "end": 44.41,
+   "text": "Eu perdi?",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 43.48,
+     "end": 43.72
+    },
+    {
+     "word": "perdi?",
+     "start": 43.72,
+     "end": 44.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.2,
+   "end": 49.37,
+   "text": "Como é que eu tô vivo?",
+   "words": [
+    {
+     "word": "Como",
+     "start": 48.2,
+     "end": 48.48
+    },
+    {
+     "word": "é",
+     "start": 48.48,
+     "end": 48.54
+    },
+    {
+     "word": "que",
+     "start": 48.54,
+     "end": 48.6
+    },
+    {
+     "word": "eu",
+     "start": 48.6,
+     "end": 48.66
+    },
+    {
+     "word": "tô",
+     "start": 48.66,
+     "end": 48.74
+    },
+    {
+     "word": "vivo?",
+     "start": 48.74,
+     "end": 49.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.44,
+   "end": 50.04,
+   "text": "Porque",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 49.44,
+     "end": 50.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.91,
+   "end": 54.6,
+   "text": "eu ganhei!",
+   "words": [
+    {
+     "word": "eu",
+     "start": 53.91,
+     "end": 53.95
+    },
+    {
+     "word": "ganhei!",
+     "start": 53.95,
+     "end": 54.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.66,
+   "end": 61.09,
+   "text": "Chat, ganhei, pô",
+   "words": [
+    {
+     "word": "Chat,",
+     "start": 59.66,
+     "end": 59.96
+    },
+    {
+     "word": "ganhei,",
+     "start": 60.1,
+     "end": 60.46
+    },
+    {
+     "word": "pô",
+     "start": 60.64,
+     "end": 61.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.25,
+   "end": 62.4,
+   "text": "Fala da minha build",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 61.25,
+     "end": 61.49
+    },
+    {
+     "word": "da",
+     "start": 61.49,
+     "end": 61.61
+    },
+    {
+     "word": "minha",
+     "start": 61.61,
+     "end": 61.73
+    },
+    {
+     "word": "build",
+     "start": 61.73,
+     "end": 62.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.29,
+   "end": 65.46,
+   "text": "Fala da minha build",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 64.29,
+     "end": 64.55
+    },
+    {
+     "word": "da",
+     "start": 64.55,
+     "end": 64.67
+    },
+    {
+     "word": "minha",
+     "start": 64.67,
+     "end": 64.81
+    },
+    {
+     "word": "build",
+     "start": 64.81,
+     "end": 65.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.97,
+   "end": 66.47,
+   "text": "Não tem muito",
+   "words": [
+    {
+     "word": "Não",
+     "start": 65.97,
+     "end": 66.13
+    },
+    {
+     "word": "tem",
+     "start": 66.13,
+     "end": 66.33
+    },
+    {
+     "word": "muito",
+     "start": 66.33,
+     "end": 66.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.51,
+   "end": 67.48,
+   "text": "o que falar, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 66.51,
+     "end": 66.61
+    },
+    {
+     "word": "que",
+     "start": 66.61,
+     "end": 66.66
+    },
+    {
+     "word": "falar,",
+     "start": 66.66,
+     "end": 66.89
+    },
+    {
+     "word": "mano",
+     "start": 66.99,
+     "end": 67.48
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
