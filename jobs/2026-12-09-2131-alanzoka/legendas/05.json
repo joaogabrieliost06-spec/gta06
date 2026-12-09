@@ -1,0 +1,1199 @@
+{
+ "segments": [
+  {
+   "start": 0.52,
+   "end": 1.26,
+   "text": "O mapa do jogo",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.52,
+     "end": 0.72
+    },
+    {
+     "word": "mapa",
+     "start": 0.72,
+     "end": 0.92
+    },
+    {
+     "word": "do",
+     "start": 0.92,
+     "end": 1.08
+    },
+    {
+     "word": "jogo",
+     "start": 1.08,
+     "end": 1.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.3,
+   "end": 2.12,
+   "text": "tá bugado, tá",
+   "words": [
+    {
+     "word": "tá",
+     "start": 1.3,
+     "end": 1.46
+    },
+    {
+     "word": "bugado,",
+     "start": 1.46,
+     "end": 1.98
+    },
+    {
+     "word": "tá",
+     "start": 2.06,
+     "end": 2.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.16,
+   "end": 3.01,
+   "text": "bugado?",
+   "words": [
+    {
+     "word": "bugado?",
+     "start": 2.16,
+     "end": 3.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.06,
+   "end": 3.8,
+   "text": "Eu tinha que conseguir",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 3.06,
+     "end": 3.38
+    },
+    {
+     "word": "tinha",
+     "start": 3.38,
+     "end": 3.52
+    },
+    {
+     "word": "que",
+     "start": 3.52,
+     "end": 3.64
+    },
+    {
+     "word": "conseguir",
+     "start": 3.64,
+     "end": 3.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.84,
+   "end": 4.57,
+   "text": "voltar?",
+   "words": [
+    {
+     "word": "voltar?",
+     "start": 3.84,
+     "end": 4.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.11,
+   "end": 7.87,
+   "text": "Caralho, tá bugado",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 7.11,
+     "end": 7.39
+    },
+    {
+     "word": "tá",
+     "start": 7.43,
+     "end": 7.49
+    },
+    {
+     "word": "bugado",
+     "start": 7.49,
+     "end": 7.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.91,
+   "end": 8.41,
+   "text": "não tá aparecendo",
+   "words": [
+    {
+     "word": "não",
+     "start": 7.91,
+     "end": 7.97
+    },
+    {
+     "word": "tá",
+     "start": 7.97,
+     "end": 8.09
+    },
+    {
+     "word": "aparecendo",
+     "start": 8.09,
+     "end": 8.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.45,
+   "end": 9.6,
+   "text": "o ícone do mapa",
+   "words": [
+    {
+     "word": "o",
+     "start": 8.45,
+     "end": 8.63
+    },
+    {
+     "word": "ícone",
+     "start": 8.63,
+     "end": 8.81
+    },
+    {
+     "word": "do",
+     "start": 8.81,
+     "end": 9.01
+    },
+    {
+     "word": "mapa",
+     "start": 9.01,
+     "end": 9.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.69,
+   "end": 10.25,
+   "text": "chat, não tá",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 9.69,
+     "end": 9.91
+    },
+    {
+     "word": "não",
+     "start": 9.93,
+     "end": 10.19
+    },
+    {
+     "word": "tá",
+     "start": 10.19,
+     "end": 10.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.29,
+   "end": 11.89,
+   "text": "aparecendo o ícone",
+   "words": [
+    {
+     "word": "aparecendo",
+     "start": 10.29,
+     "end": 11.65
+    },
+    {
+     "word": "o",
+     "start": 11.65,
+     "end": 11.81
+    },
+    {
+     "word": "ícone",
+     "start": 11.81,
+     "end": 11.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.93,
+   "end": 12.98,
+   "text": "do mapa",
+   "words": [
+    {
+     "word": "do",
+     "start": 11.93,
+     "end": 12.17
+    },
+    {
+     "word": "mapa",
+     "start": 12.17,
+     "end": 12.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.68,
+   "end": 16.72,
+   "text": "chat, é, mano, aqui",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 15.68,
+     "end": 15.94
+    },
+    {
+     "word": "é,",
+     "start": 16.1,
+     "end": 16.2
+    },
+    {
+     "word": "mano,",
+     "start": 16.34,
+     "end": 16.4
+    },
+    {
+     "word": "aqui",
+     "start": 16.42,
+     "end": 16.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.76,
+   "end": 17.54,
+   "text": "vamos ter que ir",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 16.76,
+     "end": 17.04
+    },
+    {
+     "word": "ter",
+     "start": 17.04,
+     "end": 17.24
+    },
+    {
+     "word": "que",
+     "start": 17.24,
+     "end": 17.38
+    },
+    {
+     "word": "ir",
+     "start": 17.38,
+     "end": 17.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.58,
+   "end": 18.68,
+   "text": "pô, essa tradução tá",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 17.58,
+     "end": 17.76
+    },
+    {
+     "word": "essa",
+     "start": 17.82,
+     "end": 17.98
+    },
+    {
+     "word": "tradução",
+     "start": 17.98,
+     "end": 18.48
+    },
+    {
+     "word": "tá",
+     "start": 18.48,
+     "end": 18.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.72,
+   "end": 19.88,
+   "text": "ruim, velho, essa",
+   "words": [
+    {
+     "word": "ruim,",
+     "start": 18.72,
+     "end": 19.0
+    },
+    {
+     "word": "velho,",
+     "start": 19.14,
+     "end": 19.52
+    },
+    {
+     "word": "essa",
+     "start": 19.82,
+     "end": 19.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.92,
+   "end": 20.66,
+   "text": "tradução tá cheia",
+   "words": [
+    {
+     "word": "tradução",
+     "start": 19.92,
+     "end": 20.24
+    },
+    {
+     "word": "tá",
+     "start": 20.24,
+     "end": 20.42
+    },
+    {
+     "word": "cheia",
+     "start": 20.42,
+     "end": 20.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.7,
+   "end": 21.5,
+   "text": "dos problemas, mano",
+   "words": [
+    {
+     "word": "dos",
+     "start": 20.7,
+     "end": 20.82
+    },
+    {
+     "word": "problemas,",
+     "start": 20.82,
+     "end": 21.22
+    },
+    {
+     "word": "mano",
+     "start": 21.3,
+     "end": 21.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.54,
+   "end": 22.21,
+   "text": "Viu",
+   "words": [
+    {
+     "word": "Viu",
+     "start": 21.54,
+     "end": 22.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.64,
+   "end": 24.97,
+   "text": "porque eu queria jogar Marathon?",
+   "words": [
+    {
+     "word": "porque",
+     "start": 23.64,
+     "end": 23.78
+    },
+    {
+     "word": "eu",
+     "start": 23.78,
+     "end": 23.88
+    },
+    {
+     "word": "queria",
+     "start": 23.88,
+     "end": 24.02
+    },
+    {
+     "word": "jogar",
+     "start": 24.02,
+     "end": 24.24
+    },
+    {
+     "word": "Marathon?",
+     "start": 24.24,
+     "end": 24.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.86,
+   "end": 30.05,
+   "text": "Barquinho de lata",
+   "words": [
+    {
+     "word": "Barquinho",
+     "start": 28.86,
+     "end": 29.22
+    },
+    {
+     "word": "de",
+     "start": 29.22,
+     "end": 29.44
+    },
+    {
+     "word": "lata",
+     "start": 29.44,
+     "end": 30.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.92,
+   "end": 31.48,
+   "text": "pô, eu queria jogar",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 30.92,
+     "end": 31.1
+    },
+    {
+     "word": "eu",
+     "start": 31.14,
+     "end": 31.2
+    },
+    {
+     "word": "queria",
+     "start": 31.2,
+     "end": 31.3
+    },
+    {
+     "word": "jogar",
+     "start": 31.3,
+     "end": 31.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.52,
+   "end": 32.75,
+   "text": "esse jogo, mano",
+   "words": [
+    {
+     "word": "esse",
+     "start": 31.52,
+     "end": 31.74
+    },
+    {
+     "word": "jogo,",
+     "start": 31.74,
+     "end": 32.18
+    },
+    {
+     "word": "mano",
+     "start": 32.32,
+     "end": 32.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.98,
+   "end": 34.66,
+   "text": "mas a tradução tá",
+   "words": [
+    {
+     "word": "mas",
+     "start": 33.98,
+     "end": 34.04
+    },
+    {
+     "word": "a",
+     "start": 34.04,
+     "end": 34.16
+    },
+    {
+     "word": "tradução",
+     "start": 34.16,
+     "end": 34.54
+    },
+    {
+     "word": "tá",
+     "start": 34.54,
+     "end": 34.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.7,
+   "end": 35.66,
+   "text": "bugada, chat, vamos",
+   "words": [
+    {
+     "word": "bugada,",
+     "start": 34.7,
+     "end": 35.1
+    },
+    {
+     "word": "chat,",
+     "start": 35.22,
+     "end": 35.44
+    },
+    {
+     "word": "vamos",
+     "start": 35.58,
+     "end": 35.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.7,
+   "end": 36.99,
+   "text": "ter que ficar pra próxima",
+   "words": [
+    {
+     "word": "ter",
+     "start": 35.7,
+     "end": 35.88
+    },
+    {
+     "word": "que",
+     "start": 35.88,
+     "end": 35.98
+    },
+    {
+     "word": "ficar",
+     "start": 35.98,
+     "end": 36.16
+    },
+    {
+     "word": "pra",
+     "start": 36.16,
+     "end": 36.3
+    },
+    {
+     "word": "próxima",
+     "start": 36.3,
+     "end": 36.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.5,
+   "end": 45.15,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 44.5,
+     "end": 45.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.62,
+   "end": 47.8,
+   "text": "eu vou cancelar",
+   "words": [
+    {
+     "word": "eu",
+     "start": 46.62,
+     "end": 47.14
+    },
+    {
+     "word": "vou",
+     "start": 47.14,
+     "end": 47.4
+    },
+    {
+     "word": "cancelar",
+     "start": 47.4,
+     "end": 47.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.84,
+   "end": 48.46,
+   "text": "aqui, chat",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 47.84,
+     "end": 48.06
+    },
+    {
+     "word": "chat",
+     "start": 48.14,
+     "end": 48.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.5,
+   "end": 49.58,
+   "text": "porque",
+   "words": [
+    {
+     "word": "porque",
+     "start": 48.5,
+     "end": 49.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.62,
+   "end": 50.56,
+   "text": "Porque tá bugado",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 49.62,
+     "end": 49.98
+    },
+    {
+     "word": "tá",
+     "start": 49.98,
+     "end": 50.12
+    },
+    {
+     "word": "bugado",
+     "start": 50.12,
+     "end": 50.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.6,
+   "end": 51.84,
+   "text": "né? Eu não sei até que ponto vai tá",
+   "words": [
+    {
+     "word": "né?",
+     "start": 50.6,
+     "end": 50.66
+    },
+    {
+     "word": "Eu",
+     "start": 50.66,
+     "end": 50.74
+    },
+    {
+     "word": "não",
+     "start": 50.74,
+     "end": 50.79
+    },
+    {
+     "word": "sei",
+     "start": 50.79,
+     "end": 50.9
+    },
+    {
+     "word": "até",
+     "start": 50.9,
+     "end": 51.04
+    },
+    {
+     "word": "que",
+     "start": 51.04,
+     "end": 51.34
+    },
+    {
+     "word": "ponto",
+     "start": 51.34,
+     "end": 51.62
+    },
+    {
+     "word": "vai",
+     "start": 51.62,
+     "end": 51.76
+    },
+    {
+     "word": "tá",
+     "start": 51.76,
+     "end": 51.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.88,
+   "end": 52.46,
+   "text": "bugado, mano",
+   "words": [
+    {
+     "word": "bugado,",
+     "start": 51.88,
+     "end": 52.28
+    },
+    {
+     "word": "mano",
+     "start": 52.36,
+     "end": 52.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.5,
+   "end": 52.96,
+   "text": "Tem uns bagulho",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 52.5,
+     "end": 52.58
+    },
+    {
+     "word": "uns",
+     "start": 52.58,
+     "end": 52.72
+    },
+    {
+     "word": "bagulho",
+     "start": 52.72,
+     "end": 52.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.0,
+   "end": 53.88,
+   "text": "que não tá funcionando",
+   "words": [
+    {
+     "word": "que",
+     "start": 53.0,
+     "end": 53.08
+    },
+    {
+     "word": "não",
+     "start": 53.08,
+     "end": 53.16
+    },
+    {
+     "word": "tá",
+     "start": 53.16,
+     "end": 53.26
+    },
+    {
+     "word": "funcionando",
+     "start": 53.26,
+     "end": 53.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.92,
+   "end": 55.41,
+   "text": "O mapa tá bugado",
+   "words": [
+    {
+     "word": "O",
+     "start": 53.92,
+     "end": 54.16
+    },
+    {
+     "word": "mapa",
+     "start": 54.16,
+     "end": 54.38
+    },
+    {
+     "word": "tá",
+     "start": 54.38,
+     "end": 54.56
+    },
+    {
+     "word": "bugado",
+     "start": 54.56,
+     "end": 55.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.94,
+   "end": 57.75,
+   "text": "o diário tá bugado",
+   "words": [
+    {
+     "word": "o",
+     "start": 55.94,
+     "end": 56.1
+    },
+    {
+     "word": "diário",
+     "start": 56.1,
+     "end": 56.66
+    },
+    {
+     "word": "tá",
+     "start": 56.66,
+     "end": 56.84
+    },
+    {
+     "word": "bugado",
+     "start": 56.84,
+     "end": 57.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.1,
+   "end": 60.27,
+   "text": "Então... Né, eu não sei",
+   "words": [
+    {
+     "word": "Então...",
+     "start": 59.1,
+     "end": 59.5
+    },
+    {
+     "word": "Né,",
+     "start": 59.55,
+     "end": 59.81
+    },
+    {
+     "word": "eu",
+     "start": 59.85,
+     "end": 59.99
+    },
+    {
+     "word": "não",
+     "start": 59.99,
+     "end": 60.13
+    },
+    {
+     "word": "sei",
+     "start": 60.13,
+     "end": 60.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.31,
+   "end": 61.09,
+   "text": "até quando vai",
+   "words": [
+    {
+     "word": "até",
+     "start": 60.31,
+     "end": 60.47
+    },
+    {
+     "word": "quando",
+     "start": 60.47,
+     "end": 60.75
+    },
+    {
+     "word": "vai",
+     "start": 60.75,
+     "end": 61.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.13,
+   "end": 61.89,
+   "text": "Agora, pô, vamos ter",
+   "words": [
+    {
+     "word": "Agora,",
+     "start": 61.13,
+     "end": 61.31
+    },
+    {
+     "word": "pô,",
+     "start": 61.51,
+     "end": 61.59
+    },
+    {
+     "word": "vamos",
+     "start": 61.67,
+     "end": 61.81
+    },
+    {
+     "word": "ter",
+     "start": 61.81,
+     "end": 61.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.93,
+   "end": 62.97,
+   "text": "que esperar a tradução oficial",
+   "words": [
+    {
+     "word": "que",
+     "start": 61.93,
+     "end": 61.99
+    },
+    {
+     "word": "esperar",
+     "start": 61.99,
+     "end": 62.25
+    },
+    {
+     "word": "a",
+     "start": 62.25,
+     "end": 62.37
+    },
+    {
+     "word": "tradução",
+     "start": 62.37,
+     "end": 62.61
+    },
+    {
+     "word": "oficial",
+     "start": 62.61,
+     "end": 62.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.01,
+   "end": 64.0,
+   "text": "aí dos devs, mano",
+   "words": [
+    {
+     "word": "aí",
+     "start": 63.01,
+     "end": 63.11
+    },
+    {
+     "word": "dos",
+     "start": 63.11,
+     "end": 63.27
+    },
+    {
+     "word": "devs,",
+     "start": 63.27,
+     "end": 63.59
+    },
+    {
+     "word": "mano",
+     "start": 63.65,
+     "end": 64.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.17,
+   "end": 65.77,
+   "text": "Devs!",
+   "words": [
+    {
+     "word": "Devs!",
+     "start": 65.17,
+     "end": 65.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.5,
+   "end": 73.22,
+   "text": "Thank you, guys",
+   "words": [
+    {
+     "word": "Thank",
+     "start": 72.5,
+     "end": 72.62
+    },
+    {
+     "word": "you,",
+     "start": 72.62,
+     "end": 72.78
+    },
+    {
+     "word": "guys",
+     "start": 72.84,
+     "end": 73.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.26,
+   "end": 73.98,
+   "text": "Thank you so much",
+   "words": [
+    {
+     "word": "Thank",
+     "start": 73.26,
+     "end": 73.38
+    },
+    {
+     "word": "you",
+     "start": 73.38,
+     "end": 73.5
+    },
+    {
+     "word": "so",
+     "start": 73.5,
+     "end": 73.64
+    },
+    {
+     "word": "much",
+     "start": 73.64,
+     "end": 73.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.02,
+   "end": 74.91,
+   "text": "Thank you very much",
+   "words": [
+    {
+     "word": "Thank",
+     "start": 74.02,
+     "end": 74.12
+    },
+    {
+     "word": "you",
+     "start": 74.12,
+     "end": 74.24
+    },
+    {
+     "word": "very",
+     "start": 74.24,
+     "end": 74.38
+    },
+    {
+     "word": "much",
+     "start": 74.38,
+     "end": 74.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.47,
+   "end": 77.3,
+   "text": "Yes. Sim, muito obrigado",
+   "words": [
+    {
+     "word": "Yes.",
+     "start": 75.47,
+     "end": 75.87
+    },
+    {
+     "word": "Sim,",
+     "start": 75.87,
+     "end": 76.55
+    },
+    {
+     "word": "muito",
+     "start": 76.77,
+     "end": 76.91
+    },
+    {
+     "word": "obrigado",
+     "start": 76.91,
+     "end": 77.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.67,
+   "end": 78.15,
+   "text": "galera",
+   "words": [
+    {
+     "word": "galera",
+     "start": 77.67,
+     "end": 78.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.19,
+   "end": 79.17,
+   "text": "Muito obrigado",
+   "words": [
+    {
+     "word": "Muito",
+     "start": 78.19,
+     "end": 78.27
+    },
+    {
+     "word": "obrigado",
+     "start": 78.27,
+     "end": 79.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.21,
+   "end": 79.81,
+   "text": "Muito",
+   "words": [
+    {
+     "word": "Muito",
+     "start": 79.21,
+     "end": 79.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.64,
+   "end": 82.09,
+   "text": "obrigado, galera",
+   "words": [
+    {
+     "word": "obrigado,",
+     "start": 80.64,
+     "end": 81.26
+    },
+    {
+     "word": "galera",
+     "start": 81.7,
+     "end": 82.09
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

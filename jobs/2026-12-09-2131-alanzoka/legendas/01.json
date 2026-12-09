@@ -1,0 +1,555 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.64,
+   "text": "Eu tenho que usar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": "tenho",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "word": "que",
+     "start": 0.4,
+     "end": 0.52
+    },
+    {
+     "word": "usar",
+     "start": 0.52,
+     "end": 0.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.68,
+   "end": 1.22,
+   "text": "isca de peixe",
+   "words": [
+    {
+     "word": "isca",
+     "start": 0.68,
+     "end": 0.94
+    },
+    {
+     "word": "de",
+     "start": 0.94,
+     "end": 1.14
+    },
+    {
+     "word": "peixe",
+     "start": 1.14,
+     "end": 1.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.26,
+   "end": 2.11,
+   "text": "no jacaré",
+   "words": [
+    {
+     "word": "no",
+     "start": 1.26,
+     "end": 1.48
+    },
+    {
+     "word": "jacaré",
+     "start": 1.48,
+     "end": 2.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.98,
+   "end": 7.56,
+   "text": "cara, eu tenho",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 6.98,
+     "end": 7.26
+    },
+    {
+     "word": "eu",
+     "start": 7.38,
+     "end": 7.44
+    },
+    {
+     "word": "tenho",
+     "start": 7.44,
+     "end": 7.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.6,
+   "end": 8.38,
+   "text": "um guindaste",
+   "words": [
+    {
+     "word": "um",
+     "start": 7.6,
+     "end": 7.74
+    },
+    {
+     "word": "guindaste",
+     "start": 7.74,
+     "end": 8.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.42,
+   "end": 9.36,
+   "text": "por que que eu não posso botar",
+   "words": [
+    {
+     "word": "por",
+     "start": 8.42,
+     "end": 8.52
+    },
+    {
+     "word": "que",
+     "start": 8.52,
+     "end": 8.58
+    },
+    {
+     "word": "que",
+     "start": 8.58,
+     "end": 8.66
+    },
+    {
+     "word": "eu",
+     "start": 8.66,
+     "end": 8.74
+    },
+    {
+     "word": "não",
+     "start": 8.74,
+     "end": 8.8
+    },
+    {
+     "word": "posso",
+     "start": 8.8,
+     "end": 9.04
+    },
+    {
+     "word": "botar",
+     "start": 9.04,
+     "end": 9.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.4,
+   "end": 10.22,
+   "text": "a isca de peixe",
+   "words": [
+    {
+     "word": "a",
+     "start": 9.4,
+     "end": 9.6
+    },
+    {
+     "word": "isca",
+     "start": 9.6,
+     "end": 9.84
+    },
+    {
+     "word": "de",
+     "start": 9.84,
+     "end": 9.98
+    },
+    {
+     "word": "peixe",
+     "start": 9.98,
+     "end": 10.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.26,
+   "end": 11.33,
+   "text": "no guindaste, tá",
+   "words": [
+    {
+     "word": "no",
+     "start": 10.26,
+     "end": 10.36
+    },
+    {
+     "word": "guindaste,",
+     "start": 10.36,
+     "end": 10.96
+    },
+    {
+     "word": "tá",
+     "start": 11.28,
+     "end": 11.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.36,
+   "end": 11.99,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 11.36,
+     "end": 11.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.45,
+   "end": 13.57,
+   "text": "Não faz sentido?",
+   "words": [
+    {
+     "word": "Não",
+     "start": 12.45,
+     "end": 12.77
+    },
+    {
+     "word": "faz",
+     "start": 12.77,
+     "end": 13.09
+    },
+    {
+     "word": "sentido?",
+     "start": 13.09,
+     "end": 13.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.61,
+   "end": 14.67,
+   "text": "Não, não, não vem não pra cima",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 13.61,
+     "end": 13.75
+    },
+    {
+     "word": "não,",
+     "start": 13.83,
+     "end": 13.95
+    },
+    {
+     "word": "não",
+     "start": 14.01,
+     "end": 14.13
+    },
+    {
+     "word": "vem",
+     "start": 14.13,
+     "end": 14.27
+    },
+    {
+     "word": "não",
+     "start": 14.27,
+     "end": 14.43
+    },
+    {
+     "word": "pra",
+     "start": 14.43,
+     "end": 14.59
+    },
+    {
+     "word": "cima",
+     "start": 14.59,
+     "end": 14.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.71,
+   "end": 15.31,
+   "text": "de mim",
+   "words": [
+    {
+     "word": "de",
+     "start": 14.71,
+     "end": 14.83
+    },
+    {
+     "word": "mim",
+     "start": 14.83,
+     "end": 15.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.65,
+   "end": 16.75,
+   "text": "faz o total sentido",
+   "words": [
+    {
+     "word": "faz",
+     "start": 15.65,
+     "end": 15.87
+    },
+    {
+     "word": "o",
+     "start": 15.87,
+     "end": 15.99
+    },
+    {
+     "word": "total",
+     "start": 15.99,
+     "end": 16.27
+    },
+    {
+     "word": "sentido",
+     "start": 16.27,
+     "end": 16.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.79,
+   "end": 17.39,
+   "text": "Será",
+   "words": [
+    {
+     "word": "Será",
+     "start": 16.79,
+     "end": 17.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.74,
+   "end": 29.23,
+   "text": "que eu tenho",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.74,
+     "end": 28.78
+    },
+    {
+     "word": "eu",
+     "start": 29.11,
+     "end": 29.17
+    },
+    {
+     "word": "tenho",
+     "start": 29.17,
+     "end": 29.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.27,
+   "end": 29.89,
+   "text": "que tacar no mar",
+   "words": [
+    {
+     "word": "que",
+     "start": 29.27,
+     "end": 29.35
+    },
+    {
+     "word": "tacar",
+     "start": 29.35,
+     "end": 29.57
+    },
+    {
+     "word": "no",
+     "start": 29.57,
+     "end": 29.67
+    },
+    {
+     "word": "mar",
+     "start": 29.67,
+     "end": 29.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.93,
+   "end": 30.88,
+   "text": "e ele vai comer?",
+   "words": [
+    {
+     "word": "e",
+     "start": 29.93,
+     "end": 30.11
+    },
+    {
+     "word": "ele",
+     "start": 30.11,
+     "end": 30.21
+    },
+    {
+     "word": "vai",
+     "start": 30.21,
+     "end": 30.33
+    },
+    {
+     "word": "comer?",
+     "start": 30.33,
+     "end": 30.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.84,
+   "end": 38.03,
+   "text": "Chat, tô preso",
+   "words": [
+    {
+     "word": "Chat,",
+     "start": 36.84,
+     "end": 37.12
+    },
+    {
+     "word": "tô",
+     "start": 37.2,
+     "end": 37.25
+    },
+    {
+     "word": "preso",
+     "start": 37.25,
+     "end": 38.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.41,
+   "end": 38.89,
+   "text": "Acho que eu tenho",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 38.41,
+     "end": 38.69
+    },
+    {
+     "word": "que",
+     "start": 38.69,
+     "end": 38.79
+    },
+    {
+     "word": "eu",
+     "start": 38.79,
+     "end": 38.84
+    },
+    {
+     "word": "tenho",
+     "start": 38.84,
+     "end": 38.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.93,
+   "end": 40.07,
+   "text": "que explorar mais a cidade",
+   "words": [
+    {
+     "word": "que",
+     "start": 38.93,
+     "end": 38.99
+    },
+    {
+     "word": "explorar",
+     "start": 38.99,
+     "end": 39.29
+    },
+    {
+     "word": "mais",
+     "start": 39.29,
+     "end": 39.41
+    },
+    {
+     "word": "a",
+     "start": 39.41,
+     "end": 39.55
+    },
+    {
+     "word": "cidade",
+     "start": 39.55,
+     "end": 40.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.11,
+   "end": 44.23,
+   "text": "Tinha uma faca, sei",
+   "words": [
+    {
+     "word": "Tinha",
+     "start": 40.11,
+     "end": 40.15
+    },
+    {
+     "word": "uma",
+     "start": 40.15,
+     "end": 40.71
+    },
+    {
+     "word": "faca,",
+     "start": 40.71,
+     "end": 44.11
+    },
+    {
+     "word": "sei",
+     "start": 44.11,
+     "end": 44.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.27,
+   "end": 44.92,
+   "text": "lá, mano",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 44.27,
+     "end": 44.47
+    },
+    {
+     "word": "mano",
+     "start": 44.53,
+     "end": 44.92
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

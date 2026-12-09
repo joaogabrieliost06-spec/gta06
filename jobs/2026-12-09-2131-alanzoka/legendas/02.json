@@ -1,0 +1,594 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 0.0,
+     "end": 0.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.9,
+   "end": 1.56,
+   "text": "não é, chat, já",
+   "words": [
+    {
+     "word": "não",
+     "start": 0.9,
+     "end": 1.0
+    },
+    {
+     "word": "é,",
+     "start": 1.0,
+     "end": 1.08
+    },
+    {
+     "word": "chat,",
+     "start": 1.2,
+     "end": 1.34
+    },
+    {
+     "word": "já",
+     "start": 1.46,
+     "end": 1.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.6,
+   "end": 2.29,
+   "text": "era, mano",
+   "words": [
+    {
+     "word": "era,",
+     "start": 1.6,
+     "end": 1.84
+    },
+    {
+     "word": "mano",
+     "start": 1.96,
+     "end": 2.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.09,
+   "end": 3.79,
+   "text": "Já já ele vai",
+   "words": [
+    {
+     "word": "Já",
+     "start": 3.09,
+     "end": 3.49
+    },
+    {
+     "word": "já",
+     "start": 3.49,
+     "end": 3.61
+    },
+    {
+     "word": "ele",
+     "start": 3.61,
+     "end": 3.73
+    },
+    {
+     "word": "vai",
+     "start": 3.73,
+     "end": 3.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.83,
+   "end": 4.33,
+   "text": "pedir dicas",
+   "words": [
+    {
+     "word": "pedir",
+     "start": 3.83,
+     "end": 4.1
+    },
+    {
+     "word": "dicas",
+     "start": 4.1,
+     "end": 4.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.37,
+   "end": 5.75,
+   "text": "pro Sherex. Não, como",
+   "words": [
+    {
+     "word": "pro",
+     "start": 4.37,
+     "end": 4.51
+    },
+    {
+     "word": "Sherex.",
+     "start": 4.51,
+     "end": 5.01
+    },
+    {
+     "word": "Não,",
+     "start": 5.01,
+     "end": 5.27
+    },
+    {
+     "word": "como",
+     "start": 5.65,
+     "end": 5.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.79,
+   "end": 7.34,
+   "text": "é que eu volto pra cidade, mano?",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.79,
+     "end": 5.85
+    },
+    {
+     "word": "que",
+     "start": 5.85,
+     "end": 5.91
+    },
+    {
+     "word": "eu",
+     "start": 5.91,
+     "end": 6.01
+    },
+    {
+     "word": "volto",
+     "start": 6.01,
+     "end": 6.27
+    },
+    {
+     "word": "pra",
+     "start": 6.27,
+     "end": 6.41
+    },
+    {
+     "word": "cidade,",
+     "start": 6.41,
+     "end": 6.79
+    },
+    {
+     "word": "mano?",
+     "start": 6.93,
+     "end": 7.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.97,
+   "end": 9.64,
+   "text": "Ué, como",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 8.97,
+     "end": 9.09
+    },
+    {
+     "word": "como",
+     "start": 9.25,
+     "end": 9.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.39,
+   "end": 13.5,
+   "text": "que eu volto pra cidade?",
+   "words": [
+    {
+     "word": "que",
+     "start": 12.39,
+     "end": 12.49
+    },
+    {
+     "word": "eu",
+     "start": 12.49,
+     "end": 12.57
+    },
+    {
+     "word": "volto",
+     "start": 12.57,
+     "end": 12.79
+    },
+    {
+     "word": "pra",
+     "start": 12.79,
+     "end": 12.93
+    },
+    {
+     "word": "cidade?",
+     "start": 12.93,
+     "end": 13.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.61,
+   "end": 17.31,
+   "text": "Ué, eu não consigo",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 16.61,
+     "end": 16.89
+    },
+    {
+     "word": "eu",
+     "start": 16.97,
+     "end": 17.07
+    },
+    {
+     "word": "não",
+     "start": 17.07,
+     "end": 17.15
+    },
+    {
+     "word": "consigo",
+     "start": 17.15,
+     "end": 17.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.35,
+   "end": 18.32,
+   "text": "voltar pra cidade?",
+   "words": [
+    {
+     "word": "voltar",
+     "start": 17.35,
+     "end": 17.57
+    },
+    {
+     "word": "pra",
+     "start": 17.57,
+     "end": 17.69
+    },
+    {
+     "word": "cidade?",
+     "start": 17.69,
+     "end": 18.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.39,
+   "end": 21.99,
+   "text": "Ué",
+   "words": [
+    {
+     "word": "Ué",
+     "start": 21.39,
+     "end": 21.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.91,
+   "end": 24.44,
+   "text": "não é, chat, eu",
+   "words": [
+    {
+     "word": "não",
+     "start": 23.91,
+     "end": 24.05
+    },
+    {
+     "word": "é,",
+     "start": 24.05,
+     "end": 24.11
+    },
+    {
+     "word": "chat,",
+     "start": 24.21,
+     "end": 24.33
+    },
+    {
+     "word": "eu",
+     "start": 24.39,
+     "end": 24.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.47,
+   "end": 25.41,
+   "text": "tô preso pra sempre",
+   "words": [
+    {
+     "word": "tô",
+     "start": 24.47,
+     "end": 24.57
+    },
+    {
+     "word": "preso",
+     "start": 24.57,
+     "end": 24.93
+    },
+    {
+     "word": "pra",
+     "start": 24.93,
+     "end": 25.09
+    },
+    {
+     "word": "sempre",
+     "start": 25.09,
+     "end": 25.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.45,
+   "end": 26.17,
+   "text": "aí, não é possível",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 25.45,
+     "end": 25.71
+    },
+    {
+     "word": "não",
+     "start": 25.77,
+     "end": 25.85
+    },
+    {
+     "word": "é",
+     "start": 25.85,
+     "end": 25.91
+    },
+    {
+     "word": "possível",
+     "start": 25.91,
+     "end": 26.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.21,
+   "end": 26.96,
+   "text": "Por",
+   "words": [
+    {
+     "word": "Por",
+     "start": 26.21,
+     "end": 26.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.85,
+   "end": 29.35,
+   "text": "que que não consigo voltar pra cidade?",
+   "words": [
+    {
+     "word": "que",
+     "start": 27.85,
+     "end": 27.89
+    },
+    {
+     "word": "que",
+     "start": 27.89,
+     "end": 28.03
+    },
+    {
+     "word": "não",
+     "start": 28.03,
+     "end": 28.09
+    },
+    {
+     "word": "consigo",
+     "start": 28.09,
+     "end": 28.29
+    },
+    {
+     "word": "voltar",
+     "start": 28.29,
+     "end": 28.51
+    },
+    {
+     "word": "pra",
+     "start": 28.51,
+     "end": 28.65
+    },
+    {
+     "word": "cidade?",
+     "start": 28.65,
+     "end": 29.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.39,
+   "end": 29.99,
+   "text": "Cara",
+   "words": [
+    {
+     "word": "Cara",
+     "start": 29.39,
+     "end": 29.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.42,
+   "end": 32.42,
+   "text": "nem tem o que eu fazer mais",
+   "words": [
+    {
+     "word": "nem",
+     "start": 31.42,
+     "end": 31.54
+    },
+    {
+     "word": "tem",
+     "start": 31.54,
+     "end": 31.7
+    },
+    {
+     "word": "o",
+     "start": 31.7,
+     "end": 31.8
+    },
+    {
+     "word": "que",
+     "start": 31.8,
+     "end": 31.85
+    },
+    {
+     "word": "eu",
+     "start": 31.85,
+     "end": 31.9
+    },
+    {
+     "word": "fazer",
+     "start": 31.9,
+     "end": 32.18
+    },
+    {
+     "word": "mais",
+     "start": 32.18,
+     "end": 32.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.46,
+   "end": 32.98,
+   "text": "Chat, meu jogo",
+   "words": [
+    {
+     "word": "Chat,",
+     "start": 32.46,
+     "end": 32.72
+    },
+    {
+     "word": "meu",
+     "start": 32.82,
+     "end": 32.88
+    },
+    {
+     "word": "jogo",
+     "start": 32.88,
+     "end": 32.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.02,
+   "end": 34.39,
+   "text": "bugou, literalmente",
+   "words": [
+    {
+     "word": "bugou,",
+     "start": 33.02,
+     "end": 33.34
+    },
+    {
+     "word": "literalmente",
+     "start": 33.48,
+     "end": 34.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.85,
+   "end": 37.94,
+   "text": "Bugou, bugou, bugou",
+   "words": [
+    {
+     "word": "Bugou,",
+     "start": 36.85,
+     "end": 37.13
+    },
+    {
+     "word": "bugou,",
+     "start": 37.19,
+     "end": 37.43
+    },
+    {
+     "word": "bugou",
+     "start": 37.45,
+     "end": 37.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.04,
+   "end": 45.827,
+   "text": "Sherex",
+   "words": [
+    {
+     "word": "Sherex",
+     "start": 39.04,
+     "end": 45.827
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.867,
+   "end": 52.653,
+   "text": "Sherex",
+   "words": [
+    {
+     "word": "Sherex",
+     "start": 45.867,
+     "end": 52.653
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.693,
+   "end": 59.77,
+   "text": "Sherex",
+   "words": [
+    {
+     "word": "Sherex",
+     "start": 52.693,
+     "end": 59.77
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

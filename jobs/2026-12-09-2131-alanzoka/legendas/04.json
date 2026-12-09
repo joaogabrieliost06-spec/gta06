@@ -1,0 +1,1195 @@
+{
+ "segments": [
+  {
+   "start": 0.71,
+   "end": 1.41,
+   "text": "Acho que é skill",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 0.71,
+     "end": 0.97
+    },
+    {
+     "word": "que",
+     "start": 0.97,
+     "end": 1.17
+    },
+    {
+     "word": "é",
+     "start": 1.17,
+     "end": 1.22
+    },
+    {
+     "word": "skill",
+     "start": 1.22,
+     "end": 1.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.45,
+   "end": 2.23,
+   "text": "issue, mano, eu acho",
+   "words": [
+    {
+     "word": "issue,",
+     "start": 1.45,
+     "end": 1.67
+    },
+    {
+     "word": "mano,",
+     "start": 1.69,
+     "end": 1.89
+    },
+    {
+     "word": "eu",
+     "start": 2.03,
+     "end": 2.17
+    },
+    {
+     "word": "acho",
+     "start": 2.17,
+     "end": 2.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.27,
+   "end": 3.14,
+   "text": "que é skill issue",
+   "words": [
+    {
+     "word": "que",
+     "start": 2.27,
+     "end": 2.37
+    },
+    {
+     "word": "é",
+     "start": 2.37,
+     "end": 2.42
+    },
+    {
+     "word": "skill",
+     "start": 2.42,
+     "end": 2.61
+    },
+    {
+     "word": "issue",
+     "start": 2.61,
+     "end": 3.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.71,
+   "end": 5.18,
+   "text": "Tem dica esse jogo?",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 3.71,
+     "end": 4.11
+    },
+    {
+     "word": "dica",
+     "start": 4.11,
+     "end": 4.43
+    },
+    {
+     "word": "esse",
+     "start": 4.43,
+     "end": 4.61
+    },
+    {
+     "word": "jogo?",
+     "start": 4.61,
+     "end": 5.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.28,
+   "end": 10.77,
+   "text": "Diário, tem diário",
+   "words": [
+    {
+     "word": "Diário,",
+     "start": 9.28,
+     "end": 9.6
+    },
+    {
+     "word": "tem",
+     "start": 9.68,
+     "end": 9.82
+    },
+    {
+     "word": "diário",
+     "start": 9.82,
+     "end": 10.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.67,
+   "end": 14.04,
+   "text": "Nossa, objetivos Tá",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 12.67,
+     "end": 12.99
+    },
+    {
+     "word": "objetivos",
+     "start": 12.99,
+     "end": 13.31
+    },
+    {
+     "word": "Tá",
+     "start": 13.31,
+     "end": 14.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.64,
+   "end": 15.96,
+   "text": "certo esse diário?",
+   "words": [
+    {
+     "word": "certo",
+     "start": 14.64,
+     "end": 15.08
+    },
+    {
+     "word": "esse",
+     "start": 15.08,
+     "end": 15.28
+    },
+    {
+     "word": "diário?",
+     "start": 15.28,
+     "end": 15.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.0,
+   "end": 16.72,
+   "text": "Gente, eu acho que meu jogo tá",
+   "words": [
+    {
+     "word": "Gente,",
+     "start": 16.0,
+     "end": 16.16
+    },
+    {
+     "word": "eu",
+     "start": 16.26,
+     "end": 16.31
+    },
+    {
+     "word": "acho",
+     "start": 16.31,
+     "end": 16.38
+    },
+    {
+     "word": "que",
+     "start": 16.38,
+     "end": 16.43
+    },
+    {
+     "word": "meu",
+     "start": 16.43,
+     "end": 16.5
+    },
+    {
+     "word": "jogo",
+     "start": 16.5,
+     "end": 16.64
+    },
+    {
+     "word": "tá",
+     "start": 16.64,
+     "end": 16.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.76,
+   "end": 17.93,
+   "text": "tudo quebrado, mano",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 16.76,
+     "end": 16.96
+    },
+    {
+     "word": "quebrado,",
+     "start": 16.96,
+     "end": 17.4
+    },
+    {
+     "word": "mano",
+     "start": 17.42,
+     "end": 17.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.07,
+   "end": 20.79,
+   "text": "Encontre o Spirit",
+   "words": [
+    {
+     "word": "Encontre",
+     "start": 20.07,
+     "end": 20.39
+    },
+    {
+     "word": "o",
+     "start": 20.39,
+     "end": 20.49
+    },
+    {
+     "word": "Spirit",
+     "start": 20.49,
+     "end": 20.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.83,
+   "end": 22.63,
+   "text": "Queen, embarcar",
+   "words": [
+    {
+     "word": "Queen,",
+     "start": 20.83,
+     "end": 21.41
+    },
+    {
+     "word": "embarcar",
+     "start": 21.73,
+     "end": 22.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.67,
+   "end": 24.08,
+   "text": "no Spirit Queen",
+   "words": [
+    {
+     "word": "no",
+     "start": 22.67,
+     "end": 22.91
+    },
+    {
+     "word": "Spirit",
+     "start": 22.91,
+     "end": 23.31
+    },
+    {
+     "word": "Queen",
+     "start": 23.31,
+     "end": 24.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.18,
+   "end": 27.3,
+   "text": "É, chat, eu acho que a gente vai",
+   "words": [
+    {
+     "word": "É,",
+     "start": 26.18,
+     "end": 26.5
+    },
+    {
+     "word": "chat,",
+     "start": 26.62,
+     "end": 26.76
+    },
+    {
+     "word": "eu",
+     "start": 26.9,
+     "end": 26.98
+    },
+    {
+     "word": "acho",
+     "start": 26.98,
+     "end": 27.03
+    },
+    {
+     "word": "que",
+     "start": 27.03,
+     "end": 27.1
+    },
+    {
+     "word": "a",
+     "start": 27.1,
+     "end": 27.18
+    },
+    {
+     "word": "gente",
+     "start": 27.18,
+     "end": 27.23
+    },
+    {
+     "word": "vai",
+     "start": 27.23,
+     "end": 27.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.34,
+   "end": 28.04,
+   "text": "ter que, pô",
+   "words": [
+    {
+     "word": "ter",
+     "start": 27.34,
+     "end": 27.48
+    },
+    {
+     "word": "que,",
+     "start": 27.48,
+     "end": 27.66
+    },
+    {
+     "word": "pô",
+     "start": 27.78,
+     "end": 28.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.08,
+   "end": 29.48,
+   "text": "voltar depois, hein, acho que meu jogo",
+   "words": [
+    {
+     "word": "voltar",
+     "start": 28.08,
+     "end": 28.42
+    },
+    {
+     "word": "depois,",
+     "start": 28.42,
+     "end": 28.86
+    },
+    {
+     "word": "hein,",
+     "start": 29.0,
+     "end": 29.06
+    },
+    {
+     "word": "acho",
+     "start": 29.08,
+     "end": 29.2
+    },
+    {
+     "word": "que",
+     "start": 29.2,
+     "end": 29.28
+    },
+    {
+     "word": "meu",
+     "start": 29.28,
+     "end": 29.38
+    },
+    {
+     "word": "jogo",
+     "start": 29.38,
+     "end": 29.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.52,
+   "end": 30.85,
+   "text": "quebrou, mano Acho",
+   "words": [
+    {
+     "word": "quebrou,",
+     "start": 29.52,
+     "end": 29.9
+    },
+    {
+     "word": "mano",
+     "start": 29.96,
+     "end": 30.14
+    },
+    {
+     "word": "Acho",
+     "start": 30.45,
+     "end": 30.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.89,
+   "end": 31.49,
+   "text": "que meu",
+   "words": [
+    {
+     "word": "que",
+     "start": 30.89,
+     "end": 30.97
+    },
+    {
+     "word": "meu",
+     "start": 30.97,
+     "end": 31.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.78,
+   "end": 32.85,
+   "text": "Ai, o que eu fiz?",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 31.78,
+     "end": 32.1
+    },
+    {
+     "word": "o",
+     "start": 32.12,
+     "end": 32.2
+    },
+    {
+     "word": "que",
+     "start": 32.2,
+     "end": 32.35
+    },
+    {
+     "word": "eu",
+     "start": 32.35,
+     "end": 32.4
+    },
+    {
+     "word": "fiz?",
+     "start": 32.4,
+     "end": 32.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.39,
+   "end": 33.89,
+   "text": "Acho que meu jogo",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 33.39,
+     "end": 33.61
+    },
+    {
+     "word": "que",
+     "start": 33.61,
+     "end": 33.71
+    },
+    {
+     "word": "meu",
+     "start": 33.71,
+     "end": 33.79
+    },
+    {
+     "word": "jogo",
+     "start": 33.79,
+     "end": 33.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.93,
+   "end": 35.05,
+   "text": "quebrou, mano, acho",
+   "words": [
+    {
+     "word": "quebrou,",
+     "start": 33.93,
+     "end": 34.29
+    },
+    {
+     "word": "mano,",
+     "start": 34.37,
+     "end": 34.63
+    },
+    {
+     "word": "acho",
+     "start": 34.77,
+     "end": 35.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.09,
+   "end": 36.02,
+   "text": "que meu jogo quebrou",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.09,
+     "end": 35.19
+    },
+    {
+     "word": "meu",
+     "start": 35.19,
+     "end": 35.24
+    },
+    {
+     "word": "jogo",
+     "start": 35.24,
+     "end": 35.37
+    },
+    {
+     "word": "quebrou",
+     "start": 35.37,
+     "end": 36.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.19,
+   "end": 36.82,
+   "text": "Mapa, deixa eu ver",
+   "words": [
+    {
+     "word": "Mapa,",
+     "start": 36.19,
+     "end": 36.51
+    },
+    {
+     "word": "deixa",
+     "start": 36.61,
+     "end": 36.71
+    },
+    {
+     "word": "eu",
+     "start": 36.71,
+     "end": 36.77
+    },
+    {
+     "word": "ver",
+     "start": 36.77,
+     "end": 36.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.83,
+   "end": 38.04,
+   "text": "o mapa Cara",
+   "words": [
+    {
+     "word": "o",
+     "start": 36.83,
+     "end": 36.95
+    },
+    {
+     "word": "mapa",
+     "start": 36.95,
+     "end": 37.21
+    },
+    {
+     "word": "Cara",
+     "start": 37.21,
+     "end": 38.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.24,
+   "end": 41.55,
+   "text": "acho que meu jogo quebrou, mano",
+   "words": [
+    {
+     "word": "acho",
+     "start": 40.24,
+     "end": 40.38
+    },
+    {
+     "word": "que",
+     "start": 40.38,
+     "end": 40.44
+    },
+    {
+     "word": "meu",
+     "start": 40.44,
+     "end": 40.52
+    },
+    {
+     "word": "jogo",
+     "start": 40.52,
+     "end": 40.64
+    },
+    {
+     "word": "quebrou,",
+     "start": 40.64,
+     "end": 41.0
+    },
+    {
+     "word": "mano",
+     "start": 41.1,
+     "end": 41.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.9,
+   "end": 42.73,
+   "text": "quebrou o jogo",
+   "words": [
+    {
+     "word": "quebrou",
+     "start": 41.9,
+     "end": 42.1
+    },
+    {
+     "word": "o",
+     "start": 42.1,
+     "end": 42.22
+    },
+    {
+     "word": "jogo",
+     "start": 42.22,
+     "end": 42.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.62,
+   "end": 48.22,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 47.62,
+     "end": 48.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.72,
+   "end": 52.27,
+   "text": "Que triste, cara",
+   "words": [
+    {
+     "word": "Que",
+     "start": 50.72,
+     "end": 51.12
+    },
+    {
+     "word": "triste,",
+     "start": 51.3,
+     "end": 51.64
+    },
+    {
+     "word": "cara",
+     "start": 51.76,
+     "end": 52.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.56,
+   "end": 53.21,
+   "text": "Buguei",
+   "words": [
+    {
+     "word": "Buguei",
+     "start": 52.56,
+     "end": 53.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.0,
+   "end": 54.88,
+   "text": "Eu acho que era",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 54.0,
+     "end": 54.28
+    },
+    {
+     "word": "acho",
+     "start": 54.28,
+     "end": 54.4
+    },
+    {
+     "word": "que",
+     "start": 54.4,
+     "end": 54.48
+    },
+    {
+     "word": "era",
+     "start": 54.48,
+     "end": 54.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.92,
+   "end": 56.29,
+   "text": "pra eu conseguir voltar, não?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 54.92,
+     "end": 55.04
+    },
+    {
+     "word": "eu",
+     "start": 55.04,
+     "end": 55.18
+    },
+    {
+     "word": "conseguir",
+     "start": 55.18,
+     "end": 55.36
+    },
+    {
+     "word": "voltar,",
+     "start": 55.36,
+     "end": 55.78
+    },
+    {
+     "word": "não?",
+     "start": 55.88,
+     "end": 56.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.61,
+   "end": 60.22,
+   "text": "Não?",
+   "words": [
+    {
+     "word": "Não?",
+     "start": 59.61,
+     "end": 60.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.27,
+   "end": 60.87,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 60.27,
+     "end": 60.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.09,
+   "end": 62.03,
+   "text": "não sei o que fazer mais",
+   "words": [
+    {
+     "word": "não",
+     "start": 61.09,
+     "end": 61.17
+    },
+    {
+     "word": "sei",
+     "start": 61.17,
+     "end": 61.29
+    },
+    {
+     "word": "o",
+     "start": 61.29,
+     "end": 61.35
+    },
+    {
+     "word": "que",
+     "start": 61.35,
+     "end": 61.4
+    },
+    {
+     "word": "fazer",
+     "start": 61.4,
+     "end": 61.59
+    },
+    {
+     "word": "mais",
+     "start": 61.59,
+     "end": 62.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.07,
+   "end": 62.67,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 62.07,
+     "end": 62.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.73,
+   "end": 63.48,
+   "text": "Aí, ó",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 62.73,
+     "end": 63.03
+    },
+    {
+     "word": "ó",
+     "start": 63.11,
+     "end": 63.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.45,
+   "end": 68.07,
+   "text": "Eu já li isso",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 67.45,
+     "end": 67.71
+    },
+    {
+     "word": "já",
+     "start": 67.71,
+     "end": 67.76
+    },
+    {
+     "word": "li",
+     "start": 67.76,
+     "end": 67.85
+    },
+    {
+     "word": "isso",
+     "start": 67.85,
+     "end": 68.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.11,
+   "end": 68.63,
+   "text": "Eu já li isso",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 68.11,
+     "end": 68.25
+    },
+    {
+     "word": "já",
+     "start": 68.25,
+     "end": 68.33
+    },
+    {
+     "word": "li",
+     "start": 68.33,
+     "end": 68.51
+    },
+    {
+     "word": "isso",
+     "start": 68.51,
+     "end": 68.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.67,
+   "end": 69.27,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 68.67,
+     "end": 69.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.49,
+   "end": 71.47,
+   "text": "Não, tô preso, chat",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 70.49,
+     "end": 70.63
+    },
+    {
+     "word": "tô",
+     "start": 70.69,
+     "end": 70.77
+    },
+    {
+     "word": "preso,",
+     "start": 70.77,
+     "end": 71.15
+    },
+    {
+     "word": "chat",
+     "start": 71.23,
+     "end": 71.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.51,
+   "end": 72.28,
+   "text": "Tô preso",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 71.51,
+     "end": 71.63
+    },
+    {
+     "word": "preso",
+     "start": 71.63,
+     "end": 72.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.37,
+   "end": 82.47,
+   "text": "Pô, velho",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 81.37,
+     "end": 81.77
+    },
+    {
+     "word": "velho",
+     "start": 82.05,
+     "end": 82.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.51,
+   "end": 83.33,
+   "text": "Pô, eu não sei o que fazer",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 82.51,
+     "end": 82.53
+    },
+    {
+     "word": "eu",
+     "start": 82.59,
+     "end": 82.81
+    },
+    {
+     "word": "não",
+     "start": 82.81,
+     "end": 82.96
+    },
+    {
+     "word": "sei",
+     "start": 82.96,
+     "end": 83.01
+    },
+    {
+     "word": "o",
+     "start": 83.01,
+     "end": 83.06
+    },
+    {
+     "word": "que",
+     "start": 83.06,
+     "end": 83.11
+    },
+    {
+     "word": "fazer",
+     "start": 83.11,
+     "end": 83.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.37,
+   "end": 84.11,
+   "text": "25 minutos já tá",
+   "words": [
+    {
+     "word": "25",
+     "start": 83.37,
+     "end": 83.57
+    },
+    {
+     "word": "minutos",
+     "start": 83.57,
+     "end": 83.87
+    },
+    {
+     "word": "já",
+     "start": 83.87,
+     "end": 84.01
+    },
+    {
+     "word": "tá",
+     "start": 84.01,
+     "end": 84.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.15,
+   "end": 84.79,
+   "text": "preso?",
+   "words": [
+    {
+     "word": "preso?",
+     "start": 84.15,
+     "end": 84.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.83,
+   "end": 86.16,
+   "text": "Não, 25 minutos não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 84.83,
+     "end": 85.01
+    },
+    {
+     "word": "25",
+     "start": 85.01,
+     "end": 85.29
+    },
+    {
+     "word": "minutos",
+     "start": 85.29,
+     "end": 85.73
+    },
+    {
+     "word": "não",
+     "start": 85.73,
+     "end": 86.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 87.8,
+   "end": 88.86,
+   "text": "5 minutos jogando",
+   "words": [
+    {
+     "word": "5",
+     "start": 87.8,
+     "end": 88.04
+    },
+    {
+     "word": "minutos",
+     "start": 88.04,
+     "end": 88.36
+    },
+    {
+     "word": "jogando",
+     "start": 88.36,
+     "end": 88.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 88.9,
+   "end": 90.23,
+   "text": "Os outros 20 foi",
+   "words": [
+    {
+     "word": "Os",
+     "start": 88.9,
+     "end": 89.2
+    },
+    {
+     "word": "outros",
+     "start": 89.2,
+     "end": 89.38
+    },
+    {
+     "word": "20",
+     "start": 89.38,
+     "end": 89.72
+    },
+    {
+     "word": "foi",
+     "start": 89.72,
+     "end": 90.23
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
