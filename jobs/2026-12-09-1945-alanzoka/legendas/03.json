@@ -1,0 +1,935 @@
+{
+ "segments": [
+  {
+   "start": 4.25,
+   "end": 4.95,
+   "text": "Caralho, mano, como",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 4.25,
+     "end": 4.63
+    },
+    {
+     "word": "mano,",
+     "start": 4.73,
+     "end": 4.78
+    },
+    {
+     "word": "como",
+     "start": 4.87,
+     "end": 4.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.99,
+   "end": 5.49,
+   "text": "é que alguém erra",
+   "words": [
+    {
+     "word": "é",
+     "start": 4.99,
+     "end": 5.05
+    },
+    {
+     "word": "que",
+     "start": 5.05,
+     "end": 5.13
+    },
+    {
+     "word": "alguém",
+     "start": 5.13,
+     "end": 5.35
+    },
+    {
+     "word": "erra",
+     "start": 5.35,
+     "end": 5.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.53,
+   "end": 5.99,
+   "text": "o caminho?",
+   "words": [
+    {
+     "word": "o",
+     "start": 5.53,
+     "end": 5.63
+    },
+    {
+     "word": "caminho?",
+     "start": 5.63,
+     "end": 5.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.03,
+   "end": 13.5,
+   "text": "Esse jogo parou de ser",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 6.03,
+     "end": 6.65
+    },
+    {
+     "word": "jogo",
+     "start": 12.6,
+     "end": 12.82
+    },
+    {
+     "word": "parou",
+     "start": 12.82,
+     "end": 13.14
+    },
+    {
+     "word": "de",
+     "start": 13.14,
+     "end": 13.28
+    },
+    {
+     "word": "ser",
+     "start": 13.28,
+     "end": 13.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.54,
+   "end": 14.42,
+   "text": "sobre roubar e virou",
+   "words": [
+    {
+     "word": "sobre",
+     "start": 13.54,
+     "end": 13.84
+    },
+    {
+     "word": "roubar",
+     "start": 13.84,
+     "end": 14.16
+    },
+    {
+     "word": "e",
+     "start": 14.16,
+     "end": 14.28
+    },
+    {
+     "word": "virou",
+     "start": 14.28,
+     "end": 14.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.46,
+   "end": 15.04,
+   "text": "um jogo de matar",
+   "words": [
+    {
+     "word": "um",
+     "start": 14.46,
+     "end": 14.52
+    },
+    {
+     "word": "jogo",
+     "start": 14.52,
+     "end": 14.7
+    },
+    {
+     "word": "de",
+     "start": 14.7,
+     "end": 14.82
+    },
+    {
+     "word": "matar",
+     "start": 14.82,
+     "end": 15.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.08,
+   "end": 15.89,
+   "text": "demônios",
+   "words": [
+    {
+     "word": "demônios",
+     "start": 15.08,
+     "end": 15.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.28,
+   "end": 17.0,
+   "text": "por isso que foi",
+   "words": [
+    {
+     "word": "por",
+     "start": 16.28,
+     "end": 16.7
+    },
+    {
+     "word": "isso",
+     "start": 16.7,
+     "end": 16.82
+    },
+    {
+     "word": "que",
+     "start": 16.82,
+     "end": 16.92
+    },
+    {
+     "word": "foi",
+     "start": 16.92,
+     "end": 17.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.04,
+   "end": 18.06,
+   "text": "lançado o Thief Gold",
+   "words": [
+    {
+     "word": "lançado",
+     "start": 17.04,
+     "end": 17.48
+    },
+    {
+     "word": "o",
+     "start": 17.48,
+     "end": 17.62
+    },
+    {
+     "word": "Thief",
+     "start": 17.62,
+     "end": 17.84
+    },
+    {
+     "word": "Gold",
+     "start": 17.84,
+     "end": 18.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.1,
+   "end": 19.1,
+   "text": "e eles adicionaram 3",
+   "words": [
+    {
+     "word": "e",
+     "start": 18.1,
+     "end": 18.32
+    },
+    {
+     "word": "eles",
+     "start": 18.32,
+     "end": 18.46
+    },
+    {
+     "word": "adicionaram",
+     "start": 18.46,
+     "end": 18.92
+    },
+    {
+     "word": "3",
+     "start": 18.92,
+     "end": 19.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.14,
+   "end": 19.96,
+   "text": "missões, porque",
+   "words": [
+    {
+     "word": "missões,",
+     "start": 19.14,
+     "end": 19.62
+    },
+    {
+     "word": "porque",
+     "start": 19.78,
+     "end": 19.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.0,
+   "end": 21.32,
+   "text": "realmente o jogo",
+   "words": [
+    {
+     "word": "realmente",
+     "start": 20.0,
+     "end": 20.6
+    },
+    {
+     "word": "o",
+     "start": 20.6,
+     "end": 21.2
+    },
+    {
+     "word": "jogo",
+     "start": 21.2,
+     "end": 21.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.36,
+   "end": 22.06,
+   "text": "se torna meio",
+   "words": [
+    {
+     "word": "se",
+     "start": 21.36,
+     "end": 21.54
+    },
+    {
+     "word": "torna",
+     "start": 21.54,
+     "end": 21.86
+    },
+    {
+     "word": "meio",
+     "start": 21.86,
+     "end": 22.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.1,
+   "end": 23.48,
+   "text": "sobrenatural, depois",
+   "words": [
+    {
+     "word": "sobrenatural,",
+     "start": 22.1,
+     "end": 22.98
+    },
+    {
+     "word": "depois",
+     "start": 23.04,
+     "end": 23.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.52,
+   "end": 24.95,
+   "text": "da... na metade não, né?",
+   "words": [
+    {
+     "word": "da...",
+     "start": 23.52,
+     "end": 23.86
+    },
+    {
+     "word": "na",
+     "start": 23.86,
+     "end": 23.96
+    },
+    {
+     "word": "metade",
+     "start": 23.96,
+     "end": 24.32
+    },
+    {
+     "word": "não,",
+     "start": 24.32,
+     "end": 24.52
+    },
+    {
+     "word": "né?",
+     "start": 24.6,
+     "end": 24.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.57,
+   "end": 32.33,
+   "text": "Mas, depois",
+   "words": [
+    {
+     "word": "Mas,",
+     "start": 31.57,
+     "end": 31.95
+    },
+    {
+     "word": "depois",
+     "start": 32.21,
+     "end": 32.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.37,
+   "end": 34.16,
+   "text": "de uma... Mano",
+   "words": [
+    {
+     "word": "de",
+     "start": 32.37,
+     "end": 32.53
+    },
+    {
+     "word": "uma...",
+     "start": 32.53,
+     "end": 32.85
+    },
+    {
+     "word": "Mano",
+     "start": 32.85,
+     "end": 34.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.02,
+   "end": 36.29,
+   "text": "eu errei o caminho de novo!",
+   "words": [
+    {
+     "word": "eu",
+     "start": 35.02,
+     "end": 35.06
+    },
+    {
+     "word": "errei",
+     "start": 35.06,
+     "end": 35.16
+    },
+    {
+     "word": "o",
+     "start": 35.16,
+     "end": 35.22
+    },
+    {
+     "word": "caminho",
+     "start": 35.22,
+     "end": 35.42
+    },
+    {
+     "word": "de",
+     "start": 35.42,
+     "end": 35.58
+    },
+    {
+     "word": "novo!",
+     "start": 35.58,
+     "end": 36.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.4,
+   "end": 42.49,
+   "text": "Consegui",
+   "words": [
+    {
+     "word": "Consegui",
+     "start": 41.4,
+     "end": 42.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.74,
+   "end": 43.26,
+   "text": "errar o caminho duas",
+   "words": [
+    {
+     "word": "errar",
+     "start": 42.74,
+     "end": 42.88
+    },
+    {
+     "word": "o",
+     "start": 42.88,
+     "end": 42.94
+    },
+    {
+     "word": "caminho",
+     "start": 42.94,
+     "end": 43.1
+    },
+    {
+     "word": "duas",
+     "start": 43.1,
+     "end": 43.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.3,
+   "end": 43.9,
+   "text": "vezes",
+   "words": [
+    {
+     "word": "vezes",
+     "start": 43.3,
+     "end": 43.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.38,
+   "end": 46.06,
+   "text": "é, o pessoal",
+   "words": [
+    {
+     "word": "é,",
+     "start": 45.38,
+     "end": 45.84
+    },
+    {
+     "word": "o",
+     "start": 45.86,
+     "end": 45.94
+    },
+    {
+     "word": "pessoal",
+     "start": 45.94,
+     "end": 46.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.1,
+   "end": 46.8,
+   "text": "reclamava disso",
+   "words": [
+    {
+     "word": "reclamava",
+     "start": 46.1,
+     "end": 46.62
+    },
+    {
+     "word": "disso",
+     "start": 46.62,
+     "end": 46.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.84,
+   "end": 47.37,
+   "text": "mesmo, por isso",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 46.84,
+     "end": 47.1
+    },
+    {
+     "word": "por",
+     "start": 47.24,
+     "end": 47.32
+    },
+    {
+     "word": "isso",
+     "start": 47.32,
+     "end": 47.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.4,
+   "end": 48.1,
+   "text": "que lançou o Thief",
+   "words": [
+    {
+     "word": "que",
+     "start": 47.4,
+     "end": 47.48
+    },
+    {
+     "word": "lançou",
+     "start": 47.48,
+     "end": 47.8
+    },
+    {
+     "word": "o",
+     "start": 47.8,
+     "end": 47.92
+    },
+    {
+     "word": "Thief",
+     "start": 47.92,
+     "end": 48.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.14,
+   "end": 49.06,
+   "text": "Gold e eles adicionaram 3",
+   "words": [
+    {
+     "word": "Gold",
+     "start": 48.14,
+     "end": 48.34
+    },
+    {
+     "word": "e",
+     "start": 48.34,
+     "end": 48.42
+    },
+    {
+     "word": "eles",
+     "start": 48.42,
+     "end": 48.54
+    },
+    {
+     "word": "adicionaram",
+     "start": 48.54,
+     "end": 48.92
+    },
+    {
+     "word": "3",
+     "start": 48.92,
+     "end": 49.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.1,
+   "end": 50.1,
+   "text": "missões novas, acho",
+   "words": [
+    {
+     "word": "missões",
+     "start": 49.1,
+     "end": 49.5
+    },
+    {
+     "word": "novas,",
+     "start": 49.5,
+     "end": 49.94
+    },
+    {
+     "word": "acho",
+     "start": 50.0,
+     "end": 50.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.14,
+   "end": 52.1,
+   "text": "que é da Torre do Mago, eu não lembro quais são",
+   "words": [
+    {
+     "word": "que",
+     "start": 50.14,
+     "end": 50.22
+    },
+    {
+     "word": "é",
+     "start": 50.22,
+     "end": 50.28
+    },
+    {
+     "word": "da",
+     "start": 50.28,
+     "end": 50.4
+    },
+    {
+     "word": "Torre",
+     "start": 50.4,
+     "end": 50.62
+    },
+    {
+     "word": "do",
+     "start": 50.62,
+     "end": 50.74
+    },
+    {
+     "word": "Mago,",
+     "start": 50.76,
+     "end": 51.46
+    },
+    {
+     "word": "eu",
+     "start": 51.62,
+     "end": 51.72
+    },
+    {
+     "word": "não",
+     "start": 51.72,
+     "end": 51.77
+    },
+    {
+     "word": "lembro",
+     "start": 51.77,
+     "end": 51.9
+    },
+    {
+     "word": "quais",
+     "start": 51.9,
+     "end": 52.04
+    },
+    {
+     "word": "são",
+     "start": 52.04,
+     "end": 52.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.14,
+   "end": 52.9,
+   "text": "as três missões Eu",
+   "words": [
+    {
+     "word": "as",
+     "start": 52.14,
+     "end": 52.24
+    },
+    {
+     "word": "três",
+     "start": 52.24,
+     "end": 52.4
+    },
+    {
+     "word": "missões",
+     "start": 52.4,
+     "end": 52.78
+    },
+    {
+     "word": "Eu",
+     "start": 52.78,
+     "end": 52.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.94,
+   "end": 53.481,
+   "text": "lembro que é da Torre",
+   "words": [
+    {
+     "word": "lembro",
+     "start": 52.94,
+     "end": 53.1
+    },
+    {
+     "word": "que",
+     "start": 53.1,
+     "end": 53.16
+    },
+    {
+     "word": "é",
+     "start": 53.16,
+     "end": 53.226
+    },
+    {
+     "word": "da",
+     "start": 53.226,
+     "end": 53.324
+    },
+    {
+     "word": "Torre",
+     "start": 53.324,
+     "end": 53.481
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.521,
+   "end": 54.43,
+   "text": "do Mago",
+   "words": [
+    {
+     "word": "do",
+     "start": 53.521,
+     "end": 53.62
+    },
+    {
+     "word": "Mago",
+     "start": 53.62,
+     "end": 54.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.83,
+   "end": 58.48,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 57.83,
+     "end": 58.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.06,
+   "end": 62.64,
+   "text": "sou o cara",
+   "words": [
+    {
+     "word": "sou",
+     "start": 62.06,
+     "end": 62.26
+    },
+    {
+     "word": "o",
+     "start": 62.26,
+     "end": 62.46
+    },
+    {
+     "word": "cara",
+     "start": 62.46,
+     "end": 62.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.68,
+   "end": 63.5,
+   "text": "que seu ex vai",
+   "words": [
+    {
+     "word": "que",
+     "start": 62.68,
+     "end": 62.88
+    },
+    {
+     "word": "seu",
+     "start": 62.88,
+     "end": 63.12
+    },
+    {
+     "word": "ex",
+     "start": 63.12,
+     "end": 63.34
+    },
+    {
+     "word": "vai",
+     "start": 63.34,
+     "end": 63.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.54,
+   "end": 64.96,
+   "text": "odiar Sua mãe vai",
+   "words": [
+    {
+     "word": "odiar",
+     "start": 63.54,
+     "end": 64.04
+    },
+    {
+     "word": "Sua",
+     "start": 64.04,
+     "end": 64.64
+    },
+    {
+     "word": "mãe",
+     "start": 64.64,
+     "end": 64.8
+    },
+    {
+     "word": "vai",
+     "start": 64.8,
+     "end": 64.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.0,
+   "end": 66.16,
+   "text": "amar E você nunca",
+   "words": [
+    {
+     "word": "amar",
+     "start": 65.0,
+     "end": 65.24
+    },
+    {
+     "word": "E",
+     "start": 65.24,
+     "end": 65.64
+    },
+    {
+     "word": "você",
+     "start": 65.64,
+     "end": 65.94
+    },
+    {
+     "word": "nunca",
+     "start": 65.94,
+     "end": 66.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.2,
+   "end": 67.35,
+   "text": "vai esquecer",
+   "words": [
+    {
+     "word": "vai",
+     "start": 66.2,
+     "end": 66.48
+    },
+    {
+     "word": "esquecer",
+     "start": 66.48,
+     "end": 67.35
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
