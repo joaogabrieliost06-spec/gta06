@@ -1,0 +1,40 @@
+{
+  "formato": "vertical",
+  "layout": "auto",
+  "legenda": false,
+  "titulo_no_video": false,
+  "vocabulario": "gabepeixe, Japão, R32, S14, S15, GTR, Fipe, rolamento, fibra de carbono, ienes, leilão, Shibuya, namae wa",
+  "idioma": "pt",
+  "cortes": [
+    {
+      "id": "01",
+      "inicio": "0:03:00",
+      "fim": "0:04:30",
+      "titulo": "ESTOUROU O ROLAMENTO DO R32"
+    },
+    {
+      "id": "02",
+      "inicio": "0:09:03",
+      "fim": "0:10:00",
+      "titulo": "COMO PERGUNTA O NOME EM JAPONÊS?"
+    },
+    {
+      "id": "03",
+      "inicio": "0:10:19",
+      "fim": "0:11:21",
+      "titulo": "O QUE EU FAÇO DA MINHA VIDA?"
+    },
+    {
+      "id": "04",
+      "inicio": "0:13:52",
+      "fim": "0:15:20",
+      "titulo": "KIT DE FIBRA DE CARBONO"
+    },
+    {
+      "id": "05",
+      "inicio": "0:18:12",
+      "fim": "0:19:42",
+      "titulo": "AMANHÃ É O MAIOR LEILÃO DO JAPÃO"
+    }
+  ]
+}
