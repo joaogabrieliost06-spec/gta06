@@ -1,0 +1,932 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 0.94,
+   "text": "Boa tarde",
+   "words": [
+    {
+     "word": "Boa",
+     "start": 0.11,
+     "end": 0.43
+    },
+    {
+     "word": "tarde",
+     "start": 0.43,
+     "end": 0.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.11,
+   "end": 1.76,
+   "text": "primeiramente, boa",
+   "words": [
+    {
+     "word": "primeiramente,",
+     "start": 1.11,
+     "end": 1.59
+    },
+    {
+     "word": "boa",
+     "start": 1.71,
+     "end": 1.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.79,
+   "end": 3.29,
+   "text": "tarde, segundamente",
+   "words": [
+    {
+     "word": "tarde,",
+     "start": 1.79,
+     "end": 2.21
+    },
+    {
+     "word": "segundamente",
+     "start": 2.57,
+     "end": 3.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.33,
+   "end": 4.69,
+   "text": "TGA é um anagrama",
+   "words": [
+    {
+     "word": "TGA",
+     "start": 3.33,
+     "end": 3.81
+    },
+    {
+     "word": "é",
+     "start": 3.81,
+     "end": 4.13
+    },
+    {
+     "word": "um",
+     "start": 4.13,
+     "end": 4.23
+    },
+    {
+     "word": "anagrama",
+     "start": 4.23,
+     "end": 4.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.73,
+   "end": 5.57,
+   "text": "de GTA pra quem",
+   "words": [
+    {
+     "word": "de",
+     "start": 4.73,
+     "end": 4.87
+    },
+    {
+     "word": "GTA",
+     "start": 4.87,
+     "end": 5.29
+    },
+    {
+     "word": "pra",
+     "start": 5.29,
+     "end": 5.47
+    },
+    {
+     "word": "quem",
+     "start": 5.47,
+     "end": 5.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.61,
+   "end": 6.46,
+   "text": "não sabia",
+   "words": [
+    {
+     "word": "não",
+     "start": 5.61,
+     "end": 5.73
+    },
+    {
+     "word": "sabia",
+     "start": 5.73,
+     "end": 6.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.77,
+   "end": 9.37,
+   "text": "Caralho!",
+   "words": [
+    {
+     "word": "Caralho!",
+     "start": 8.77,
+     "end": 9.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.17,
+   "end": 13.28,
+   "text": "GTA, TGA Mano",
+   "words": [
+    {
+     "word": "GTA,",
+     "start": 11.17,
+     "end": 11.49
+    },
+    {
+     "word": "TGA",
+     "start": 11.79,
+     "end": 12.41
+    },
+    {
+     "word": "Mano",
+     "start": 12.41,
+     "end": 13.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.23,
+   "end": 15.83,
+   "text": "abri",
+   "words": [
+    {
+     "word": "abri",
+     "start": 15.23,
+     "end": 15.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.9,
+   "end": 16.76,
+   "text": "gente, abri Marathon",
+   "words": [
+    {
+     "word": "gente,",
+     "start": 15.9,
+     "end": 16.16
+    },
+    {
+     "word": "abri",
+     "start": 16.26,
+     "end": 16.44
+    },
+    {
+     "word": "Marathon",
+     "start": 16.44,
+     "end": 16.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.8,
+   "end": 17.4,
+   "text": "sem querer, eu acho",
+   "words": [
+    {
+     "word": "sem",
+     "start": 16.8,
+     "end": 17.0
+    },
+    {
+     "word": "querer,",
+     "start": 17.0,
+     "end": 17.22
+    },
+    {
+     "word": "eu",
+     "start": 17.3,
+     "end": 17.35
+    },
+    {
+     "word": "acho",
+     "start": 17.35,
+     "end": 17.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.44,
+   "end": 17.98,
+   "text": "que é um sinal",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.44,
+     "end": 17.5
+    },
+    {
+     "word": "é",
+     "start": 17.5,
+     "end": 17.56
+    },
+    {
+     "word": "um",
+     "start": 17.56,
+     "end": 17.62
+    },
+    {
+     "word": "sinal",
+     "start": 17.62,
+     "end": 17.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.02,
+   "end": 18.62,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 18.02,
+     "end": 18.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.56,
+   "end": 22.83,
+   "text": "eu acho que é um sinal, mano",
+   "words": [
+    {
+     "word": "eu",
+     "start": 21.56,
+     "end": 21.72
+    },
+    {
+     "word": "acho",
+     "start": 21.72,
+     "end": 21.82
+    },
+    {
+     "word": "que",
+     "start": 21.82,
+     "end": 21.9
+    },
+    {
+     "word": "é",
+     "start": 21.9,
+     "end": 21.95
+    },
+    {
+     "word": "um",
+     "start": 21.95,
+     "end": 22.0
+    },
+    {
+     "word": "sinal,",
+     "start": 22.0,
+     "end": 22.28
+    },
+    {
+     "word": "mano",
+     "start": 22.4,
+     "end": 22.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.45,
+   "end": 27.05,
+   "text": "tá?",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 26.45,
+     "end": 27.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.2,
+   "end": 30.24,
+   "text": "Não sei o que aconteceu",
+   "words": [
+    {
+     "word": "Não",
+     "start": 29.2,
+     "end": 29.44
+    },
+    {
+     "word": "sei",
+     "start": 29.44,
+     "end": 29.6
+    },
+    {
+     "word": "o",
+     "start": 29.6,
+     "end": 29.7
+    },
+    {
+     "word": "que",
+     "start": 29.7,
+     "end": 29.85
+    },
+    {
+     "word": "aconteceu",
+     "start": 29.85,
+     "end": 30.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.28,
+   "end": 30.88,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 30.28,
+     "end": 30.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.22,
+   "end": 34.95,
+   "text": "às vezes, não, eu",
+   "words": [
+    {
+     "word": "às",
+     "start": 34.22,
+     "end": 34.46
+    },
+    {
+     "word": "vezes,",
+     "start": 34.46,
+     "end": 34.6
+    },
+    {
+     "word": "não,",
+     "start": 34.72,
+     "end": 34.82
+    },
+    {
+     "word": "eu",
+     "start": 34.9,
+     "end": 34.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.96,
+   "end": 35.54,
+   "text": "não vou jogar",
+   "words": [
+    {
+     "word": "não",
+     "start": 34.96,
+     "end": 35.04
+    },
+    {
+     "word": "vou",
+     "start": 35.04,
+     "end": 35.18
+    },
+    {
+     "word": "jogar",
+     "start": 35.18,
+     "end": 35.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.58,
+   "end": 36.08,
+   "text": "é que eu não",
+   "words": [
+    {
+     "word": "é",
+     "start": 35.58,
+     "end": 35.64
+    },
+    {
+     "word": "que",
+     "start": 35.64,
+     "end": 35.72
+    },
+    {
+     "word": "eu",
+     "start": 35.72,
+     "end": 35.88
+    },
+    {
+     "word": "não",
+     "start": 35.88,
+     "end": 36.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.12,
+   "end": 36.78,
+   "text": "sei, eu cliquei",
+   "words": [
+    {
+     "word": "sei,",
+     "start": 36.12,
+     "end": 36.3
+    },
+    {
+     "word": "eu",
+     "start": 36.38,
+     "end": 36.44
+    },
+    {
+     "word": "cliquei",
+     "start": 36.44,
+     "end": 36.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.82,
+   "end": 37.66,
+   "text": "e abriu, mas não",
+   "words": [
+    {
+     "word": "e",
+     "start": 36.82,
+     "end": 36.9
+    },
+    {
+     "word": "abriu,",
+     "start": 36.9,
+     "end": 37.26
+    },
+    {
+     "word": "mas",
+     "start": 37.42,
+     "end": 37.58
+    },
+    {
+     "word": "não",
+     "start": 37.58,
+     "end": 37.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.7,
+   "end": 38.93,
+   "text": "abriu o jogo Ele",
+   "words": [
+    {
+     "word": "abriu",
+     "start": 37.7,
+     "end": 37.92
+    },
+    {
+     "word": "o",
+     "start": 37.92,
+     "end": 38.02
+    },
+    {
+     "word": "jogo",
+     "start": 38.02,
+     "end": 38.22
+    },
+    {
+     "word": "Ele",
+     "start": 38.22,
+     "end": 38.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.09,
+   "end": 39.87,
+   "text": "falou que abriu",
+   "words": [
+    {
+     "word": "falou",
+     "start": 39.09,
+     "end": 39.37
+    },
+    {
+     "word": "que",
+     "start": 39.37,
+     "end": 39.53
+    },
+    {
+     "word": "abriu",
+     "start": 39.53,
+     "end": 39.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.91,
+   "end": 40.74,
+   "text": "mas não abriu",
+   "words": [
+    {
+     "word": "mas",
+     "start": 39.91,
+     "end": 40.03
+    },
+    {
+     "word": "não",
+     "start": 40.03,
+     "end": 40.13
+    },
+    {
+     "word": "abriu",
+     "start": 40.13,
+     "end": 40.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.86,
+   "end": 45.16,
+   "text": "vou dar stop então",
+   "words": [
+    {
+     "word": "vou",
+     "start": 43.86,
+     "end": 44.14
+    },
+    {
+     "word": "dar",
+     "start": 44.14,
+     "end": 44.3
+    },
+    {
+     "word": "stop",
+     "start": 44.3,
+     "end": 44.7
+    },
+    {
+     "word": "então",
+     "start": 44.7,
+     "end": 45.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.2,
+   "end": 45.73,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 45.2,
+     "end": 45.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.77,
+   "end": 46.58,
+   "text": "Stop então?",
+   "words": [
+    {
+     "word": "Stop",
+     "start": 45.77,
+     "end": 45.91
+    },
+    {
+     "word": "então?",
+     "start": 45.91,
+     "end": 46.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.65,
+   "end": 47.25,
+   "text": "Aham",
+   "words": [
+    {
+     "word": "Aham",
+     "start": 46.65,
+     "end": 47.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.43,
+   "end": 48.66,
+   "text": "Ah, agora ele abriu",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 47.43,
+     "end": 47.81
+    },
+    {
+     "word": "agora",
+     "start": 47.87,
+     "end": 47.99
+    },
+    {
+     "word": "ele",
+     "start": 47.99,
+     "end": 48.09
+    },
+    {
+     "word": "abriu",
+     "start": 48.09,
+     "end": 48.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.74,
+   "end": 49.22,
+   "text": "é, não tem muito",
+   "words": [
+    {
+     "word": "é,",
+     "start": 48.74,
+     "end": 48.88
+    },
+    {
+     "word": "não",
+     "start": 48.98,
+     "end": 49.03
+    },
+    {
+     "word": "tem",
+     "start": 49.03,
+     "end": 49.14
+    },
+    {
+     "word": "muito",
+     "start": 49.14,
+     "end": 49.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.26,
+   "end": 49.96,
+   "text": "o fazer, chat, ele",
+   "words": [
+    {
+     "word": "o",
+     "start": 49.26,
+     "end": 49.34
+    },
+    {
+     "word": "fazer,",
+     "start": 49.34,
+     "end": 49.56
+    },
+    {
+     "word": "chat,",
+     "start": 49.7,
+     "end": 49.82
+    },
+    {
+     "word": "ele",
+     "start": 49.84,
+     "end": 49.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.0,
+   "end": 50.67,
+   "text": "abriu mesmo",
+   "words": [
+    {
+     "word": "abriu",
+     "start": 50.0,
+     "end": 50.2
+    },
+    {
+     "word": "mesmo",
+     "start": 50.2,
+     "end": 50.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.53,
+   "end": 53.54,
+   "text": "abriu o Sherex",
+   "words": [
+    {
+     "word": "abriu",
+     "start": 52.53,
+     "end": 52.83
+    },
+    {
+     "word": "o",
+     "start": 52.83,
+     "end": 52.88
+    },
+    {
+     "word": "Sherex",
+     "start": 52.88,
+     "end": 53.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.06,
+   "end": 64.51,
+   "text": "Opa, ele fechou Ele",
+   "words": [
+    {
+     "word": "Opa,",
+     "start": 63.06,
+     "end": 63.36
+    },
+    {
+     "word": "ele",
+     "start": 63.46,
+     "end": 63.51
+    },
+    {
+     "word": "fechou",
+     "start": 63.51,
+     "end": 63.9
+    },
+    {
+     "word": "Ele",
+     "start": 63.9,
+     "end": 64.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.83,
+   "end": 69.06,
+   "text": "abriu, ele fechou",
+   "words": [
+    {
+     "word": "abriu,",
+     "start": 67.83,
+     "end": 68.11
+    },
+    {
+     "word": "ele",
+     "start": 68.17,
+     "end": 68.23
+    },
+    {
+     "word": "fechou",
+     "start": 68.23,
+     "end": 69.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.92,
+   "end": 74.67,
+   "text": "Que jogo que eu",
+   "words": [
+    {
+     "word": "Que",
+     "start": 73.92,
+     "end": 74.34
+    },
+    {
+     "word": "jogo",
+     "start": 74.34,
+     "end": 74.52
+    },
+    {
+     "word": "que",
+     "start": 74.52,
+     "end": 74.62
+    },
+    {
+     "word": "eu",
+     "start": 74.62,
+     "end": 74.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.68,
+   "end": 75.36,
+   "text": "quero jogar, hein",
+   "words": [
+    {
+     "word": "quero",
+     "start": 74.68,
+     "end": 74.84
+    },
+    {
+     "word": "jogar,",
+     "start": 74.84,
+     "end": 75.2
+    },
+    {
+     "word": "hein",
+     "start": 75.3,
+     "end": 75.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 75.4,
+   "end": 76.05,
+   "text": "Será",
+   "words": [
+    {
+     "word": "Será",
+     "start": 75.4,
+     "end": 76.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.23,
+   "end": 77.69,
+   "text": "que eu quero jogar",
+   "words": [
+    {
+     "word": "que",
+     "start": 77.23,
+     "end": 77.29
+    },
+    {
+     "word": "eu",
+     "start": 77.29,
+     "end": 77.35
+    },
+    {
+     "word": "quero",
+     "start": 77.35,
+     "end": 77.49
+    },
+    {
+     "word": "jogar",
+     "start": 77.49,
+     "end": 77.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.73,
+   "end": 78.33,
+   "text": "esse?",
+   "words": [
+    {
+     "word": "esse?",
+     "start": 77.73,
+     "end": 78.33
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

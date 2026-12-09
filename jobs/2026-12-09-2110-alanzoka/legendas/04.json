@@ -1,0 +1,962 @@
+{
+ "segments": [
+  {
+   "start": 0.64,
+   "end": 1.4,
+   "text": "Vambora, Foolish",
+   "words": [
+    {
+     "word": "Vambora,",
+     "start": 0.64,
+     "end": 0.98
+    },
+    {
+     "word": "Foolish",
+     "start": 1.1,
+     "end": 1.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.44,
+   "end": 2.52,
+   "text": "Mortals, um point",
+   "words": [
+    {
+     "word": "Mortals,",
+     "start": 1.44,
+     "end": 2.04
+    },
+    {
+     "word": "um",
+     "start": 2.2,
+     "end": 2.32
+    },
+    {
+     "word": "point",
+     "start": 2.32,
+     "end": 2.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.56,
+   "end": 3.18,
+   "text": "and click",
+   "words": [
+    {
+     "word": "and",
+     "start": 2.56,
+     "end": 2.82
+    },
+    {
+     "word": "click",
+     "start": 2.82,
+     "end": 3.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.22,
+   "end": 5.38,
+   "text": "de mistério",
+   "words": [
+    {
+     "word": "de",
+     "start": 3.22,
+     "end": 3.92
+    },
+    {
+     "word": "mistério",
+     "start": 3.92,
+     "end": 5.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.42,
+   "end": 6.58,
+   "text": "investigação",
+   "words": [
+    {
+     "word": "investigação",
+     "start": 5.42,
+     "end": 6.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.62,
+   "end": 7.8,
+   "text": "que lançou em 2025",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.62,
+     "end": 6.82
+    },
+    {
+     "word": "lançou",
+     "start": 6.82,
+     "end": 7.14
+    },
+    {
+     "word": "em",
+     "start": 7.14,
+     "end": 7.2
+    },
+    {
+     "word": "2025",
+     "start": 7.2,
+     "end": 7.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.84,
+   "end": 9.78,
+   "text": "e vou jogar hoje",
+   "words": [
+    {
+     "word": "e",
+     "start": 7.84,
+     "end": 8.68
+    },
+    {
+     "word": "vou",
+     "start": 8.68,
+     "end": 9.04
+    },
+    {
+     "word": "jogar",
+     "start": 9.04,
+     "end": 9.32
+    },
+    {
+     "word": "hoje",
+     "start": 9.32,
+     "end": 9.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.82,
+   "end": 10.82,
+   "text": "tá? Não garanto essa",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 9.82,
+     "end": 9.9
+    },
+    {
+     "word": "Não",
+     "start": 10.04,
+     "end": 10.3
+    },
+    {
+     "word": "garanto",
+     "start": 10.3,
+     "end": 10.7
+    },
+    {
+     "word": "essa",
+     "start": 10.7,
+     "end": 10.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.86,
+   "end": 11.57,
+   "text": "tradução se ela",
+   "words": [
+    {
+     "word": "tradução",
+     "start": 10.86,
+     "end": 11.32
+    },
+    {
+     "word": "se",
+     "start": 11.32,
+     "end": 11.52
+    },
+    {
+     "word": "ela",
+     "start": 11.52,
+     "end": 11.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.6,
+   "end": 12.23,
+   "text": "é boa",
+   "words": [
+    {
+     "word": "é",
+     "start": 11.6,
+     "end": 11.68
+    },
+    {
+     "word": "boa",
+     "start": 11.68,
+     "end": 12.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.83,
+   "end": 14.25,
+   "text": "tá? Mas vamos testar",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 12.83,
+     "end": 12.99
+    },
+    {
+     "word": "Mas",
+     "start": 13.19,
+     "end": 13.51
+    },
+    {
+     "word": "vamos",
+     "start": 13.51,
+     "end": 13.73
+    },
+    {
+     "word": "testar",
+     "start": 13.73,
+     "end": 14.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.29,
+   "end": 15.25,
+   "text": "né? Então assim, o jogo",
+   "words": [
+    {
+     "word": "né?",
+     "start": 14.29,
+     "end": 14.43
+    },
+    {
+     "word": "Então",
+     "start": 14.61,
+     "end": 14.81
+    },
+    {
+     "word": "assim,",
+     "start": 14.81,
+     "end": 15.03
+    },
+    {
+     "word": "o",
+     "start": 15.11,
+     "end": 15.17
+    },
+    {
+     "word": "jogo",
+     "start": 15.17,
+     "end": 15.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.29,
+   "end": 15.79,
+   "text": "pode explodir",
+   "words": [
+    {
+     "word": "pode",
+     "start": 15.29,
+     "end": 15.49
+    },
+    {
+     "word": "explodir",
+     "start": 15.49,
+     "end": 15.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.83,
+   "end": 17.1,
+   "text": "no meio, porque ele",
+   "words": [
+    {
+     "word": "no",
+     "start": 15.83,
+     "end": 15.93
+    },
+    {
+     "word": "meio,",
+     "start": 15.93,
+     "end": 16.33
+    },
+    {
+     "word": "porque",
+     "start": 16.62,
+     "end": 17.02
+    },
+    {
+     "word": "ele",
+     "start": 17.02,
+     "end": 17.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.14,
+   "end": 17.78,
+   "text": "não tem tradução",
+   "words": [
+    {
+     "word": "não",
+     "start": 17.14,
+     "end": 17.24
+    },
+    {
+     "word": "tem",
+     "start": 17.24,
+     "end": 17.4
+    },
+    {
+     "word": "tradução",
+     "start": 17.4,
+     "end": 17.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.82,
+   "end": 18.63,
+   "text": "oficial",
+   "words": [
+    {
+     "word": "oficial",
+     "start": 17.82,
+     "end": 18.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.19,
+   "end": 19.86,
+   "text": "então",
+   "words": [
+    {
+     "word": "então",
+     "start": 19.19,
+     "end": 19.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.09,
+   "end": 21.15,
+   "text": "enfim, é um point and clickzinho",
+   "words": [
+    {
+     "word": "enfim,",
+     "start": 20.09,
+     "end": 20.37
+    },
+    {
+     "word": "é",
+     "start": 20.45,
+     "end": 20.53
+    },
+    {
+     "word": "um",
+     "start": 20.53,
+     "end": 20.59
+    },
+    {
+     "word": "point",
+     "start": 20.59,
+     "end": 20.73
+    },
+    {
+     "word": "and",
+     "start": 20.73,
+     "end": 20.85
+    },
+    {
+     "word": "clickzinho",
+     "start": 20.85,
+     "end": 21.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.19,
+   "end": 22.25,
+   "text": "que falam muito bem",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.19,
+     "end": 21.35
+    },
+    {
+     "word": "falam",
+     "start": 21.35,
+     "end": 21.65
+    },
+    {
+     "word": "muito",
+     "start": 21.65,
+     "end": 21.93
+    },
+    {
+     "word": "bem",
+     "start": 21.93,
+     "end": 22.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.29,
+   "end": 23.2,
+   "text": "estão falando que assim",
+   "words": [
+    {
+     "word": "estão",
+     "start": 22.29,
+     "end": 22.35
+    },
+    {
+     "word": "falando",
+     "start": 22.35,
+     "end": 22.57
+    },
+    {
+     "word": "que",
+     "start": 22.57,
+     "end": 22.71
+    },
+    {
+     "word": "assim",
+     "start": 22.71,
+     "end": 23.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.68,
+   "end": 24.56,
+   "text": "ele evoca aquele",
+   "words": [
+    {
+     "word": "ele",
+     "start": 23.68,
+     "end": 23.82
+    },
+    {
+     "word": "evoca",
+     "start": 23.82,
+     "end": 24.34
+    },
+    {
+     "word": "aquele",
+     "start": 24.34,
+     "end": 24.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.6,
+   "end": 25.5,
+   "text": "sentimento de jogar",
+   "words": [
+    {
+     "word": "sentimento",
+     "start": 24.6,
+     "end": 25.18
+    },
+    {
+     "word": "de",
+     "start": 25.18,
+     "end": 25.36
+    },
+    {
+     "word": "jogar",
+     "start": 25.36,
+     "end": 25.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.54,
+   "end": 26.26,
+   "text": "um point and click",
+   "words": [
+    {
+     "word": "um",
+     "start": 25.54,
+     "end": 25.64
+    },
+    {
+     "word": "point",
+     "start": 25.64,
+     "end": 25.86
+    },
+    {
+     "word": "and",
+     "start": 25.86,
+     "end": 26.04
+    },
+    {
+     "word": "click",
+     "start": 26.04,
+     "end": 26.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.3,
+   "end": 28.06,
+   "text": "antigo da LucasArts",
+   "words": [
+    {
+     "word": "antigo",
+     "start": 26.3,
+     "end": 27.12
+    },
+    {
+     "word": "da",
+     "start": 27.12,
+     "end": 27.26
+    },
+    {
+     "word": "LucasArts",
+     "start": 27.26,
+     "end": 28.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.1,
+   "end": 29.08,
+   "text": "tá? E isso mexe",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 28.1,
+     "end": 28.18
+    },
+    {
+     "word": "E",
+     "start": 28.32,
+     "end": 28.5
+    },
+    {
+     "word": "isso",
+     "start": 28.5,
+     "end": 28.72
+    },
+    {
+     "word": "mexe",
+     "start": 28.72,
+     "end": 29.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.12,
+   "end": 29.8,
+   "text": "com o meu peito",
+   "words": [
+    {
+     "word": "com",
+     "start": 29.12,
+     "end": 29.22
+    },
+    {
+     "word": "o",
+     "start": 29.22,
+     "end": 29.27
+    },
+    {
+     "word": "meu",
+     "start": 29.27,
+     "end": 29.38
+    },
+    {
+     "word": "peito",
+     "start": 29.38,
+     "end": 29.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.84,
+   "end": 30.77,
+   "text": "cês tão ligados, né?",
+   "words": [
+    {
+     "word": "cês",
+     "start": 29.84,
+     "end": 29.92
+    },
+    {
+     "word": "tão",
+     "start": 29.92,
+     "end": 30.02
+    },
+    {
+     "word": "ligados,",
+     "start": 30.02,
+     "end": 30.42
+    },
+    {
+     "word": "né?",
+     "start": 30.54,
+     "end": 30.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.81,
+   "end": 31.85,
+   "text": "Então vamos ver qual",
+   "words": [
+    {
+     "word": "Então",
+     "start": 30.81,
+     "end": 31.39
+    },
+    {
+     "word": "vamos",
+     "start": 31.39,
+     "end": 31.61
+    },
+    {
+     "word": "ver",
+     "start": 31.61,
+     "end": 31.73
+    },
+    {
+     "word": "qual",
+     "start": 31.73,
+     "end": 31.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.89,
+   "end": 32.98,
+   "text": "que é, mano Vamos",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.89,
+     "end": 31.99
+    },
+    {
+     "word": "é,",
+     "start": 31.99,
+     "end": 32.15
+    },
+    {
+     "word": "mano",
+     "start": 32.15,
+     "end": 32.33
+    },
+    {
+     "word": "Vamos",
+     "start": 32.33,
+     "end": 32.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.96,
+   "end": 35.99,
+   "text": "ver qual que é",
+   "words": [
+    {
+     "word": "ver",
+     "start": 34.96,
+     "end": 35.08
+    },
+    {
+     "word": "qual",
+     "start": 35.08,
+     "end": 35.22
+    },
+    {
+     "word": "que",
+     "start": 35.22,
+     "end": 35.34
+    },
+    {
+     "word": "é",
+     "start": 35.34,
+     "end": 35.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.97,
+   "end": 51.58,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 50.97,
+     "end": 51.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.85,
+   "end": 53.51,
+   "text": "dá pra aumentar",
+   "words": [
+    {
+     "word": "dá",
+     "start": 52.85,
+     "end": 53.21
+    },
+    {
+     "word": "pra",
+     "start": 53.21,
+     "end": 53.31
+    },
+    {
+     "word": "aumentar",
+     "start": 53.31,
+     "end": 53.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.55,
+   "end": 54.13,
+   "text": "a legenda Antes",
+   "words": [
+    {
+     "word": "a",
+     "start": 53.55,
+     "end": 53.71
+    },
+    {
+     "word": "legenda",
+     "start": 53.71,
+     "end": 53.99
+    },
+    {
+     "word": "Antes",
+     "start": 53.99,
+     "end": 54.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.17,
+   "end": 55.01,
+   "text": "que alguém fale, eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 54.17,
+     "end": 54.25
+    },
+    {
+     "word": "alguém",
+     "start": 54.25,
+     "end": 54.41
+    },
+    {
+     "word": "fale,",
+     "start": 54.41,
+     "end": 54.77
+    },
+    {
+     "word": "eu",
+     "start": 54.85,
+     "end": 55.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.05,
+   "end": 56.31,
+   "text": "acho Eu não olhei",
+   "words": [
+    {
+     "word": "acho",
+     "start": 55.05,
+     "end": 55.35
+    },
+    {
+     "word": "Eu",
+     "start": 55.35,
+     "end": 55.71
+    },
+    {
+     "word": "não",
+     "start": 55.71,
+     "end": 55.83
+    },
+    {
+     "word": "olhei",
+     "start": 55.83,
+     "end": 56.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.35,
+   "end": 57.27,
+   "text": "mas eu acho",
+   "words": [
+    {
+     "word": "mas",
+     "start": 56.35,
+     "end": 56.51
+    },
+    {
+     "word": "eu",
+     "start": 56.51,
+     "end": 56.99
+    },
+    {
+     "word": "acho",
+     "start": 57.17,
+     "end": 57.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.31,
+   "end": 57.94,
+   "text": "que não dá",
+   "words": [
+    {
+     "word": "que",
+     "start": 57.31,
+     "end": 57.39
+    },
+    {
+     "word": "não",
+     "start": 57.39,
+     "end": 57.49
+    },
+    {
+     "word": "dá",
+     "start": 57.49,
+     "end": 57.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.6,
+   "end": 63.57,
+   "text": "Foolish Mortals!",
+   "words": [
+    {
+     "word": "Foolish",
+     "start": 62.6,
+     "end": 62.96
+    },
+    {
+     "word": "Mortals!",
+     "start": 62.96,
+     "end": 63.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.56,
+   "end": 65.17,
+   "text": "Olha",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 64.56,
+     "end": 65.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.71,
+   "end": 66.58,
+   "text": "chat, olha",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 65.71,
+     "end": 66.01
+    },
+    {
+     "word": "olha",
+     "start": 66.01,
+     "end": 66.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.89,
+   "end": 67.8,
+   "text": "Legal, hein",
+   "words": [
+    {
+     "word": "Legal,",
+     "start": 66.89,
+     "end": 67.25
+    },
+    {
+     "word": "hein",
+     "start": 67.43,
+     "end": 67.8
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
