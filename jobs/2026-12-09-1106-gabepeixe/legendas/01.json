@@ -1,0 +1,1923 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.0,
+   "text": "Isso aí é o extrato bancário",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "aí",
+     "start": 0.12,
+     "end": 0.2
+    },
+    {
+     "word": "é",
+     "start": 0.2,
+     "end": 0.3
+    },
+    {
+     "word": "o",
+     "start": 0.3,
+     "end": 0.36
+    },
+    {
+     "word": "extrato",
+     "start": 0.36,
+     "end": 0.62
+    },
+    {
+     "word": "bancário",
+     "start": 0.62,
+     "end": 1.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.04,
+   "end": 1.9,
+   "text": "do Brabox pingando",
+   "words": [
+    {
+     "word": "do",
+     "start": 1.04,
+     "end": 1.14
+    },
+    {
+     "word": "Brabox",
+     "start": 1.14,
+     "end": 1.48
+    },
+    {
+     "word": "pingando",
+     "start": 1.48,
+     "end": 1.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.94,
+   "end": 2.56,
+   "text": "cada dinheirinho",
+   "words": [
+    {
+     "word": "cada",
+     "start": 1.94,
+     "end": 2.18
+    },
+    {
+     "word": "dinheirinho",
+     "start": 2.18,
+     "end": 2.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.6,
+   "end": 3.49,
+   "text": "todo dia, ó",
+   "words": [
+    {
+     "word": "todo",
+     "start": 2.6,
+     "end": 2.82
+    },
+    {
+     "word": "dia,",
+     "start": 2.82,
+     "end": 3.08
+    },
+    {
+     "word": "ó",
+     "start": 3.14,
+     "end": 3.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.96,
+   "end": 5.24,
+   "text": "ó, olha lá, olha",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 3.96,
+     "end": 4.14
+    },
+    {
+     "word": "olha",
+     "start": 4.38,
+     "end": 4.52
+    },
+    {
+     "word": "lá,",
+     "start": 4.52,
+     "end": 4.64
+    },
+    {
+     "word": "olha",
+     "start": 4.74,
+     "end": 5.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.28,
+   "end": 6.3,
+   "text": "lá, olha lá",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 5.28,
+     "end": 5.46
+    },
+    {
+     "word": "olha",
+     "start": 5.46,
+     "end": 5.72
+    },
+    {
+     "word": "lá",
+     "start": 5.72,
+     "end": 6.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.34,
+   "end": 7.08,
+   "text": "o extrato bancário",
+   "words": [
+    {
+     "word": "o",
+     "start": 6.34,
+     "end": 6.38
+    },
+    {
+     "word": "extrato",
+     "start": 6.38,
+     "end": 6.66
+    },
+    {
+     "word": "bancário",
+     "start": 6.66,
+     "end": 7.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.12,
+   "end": 8.02,
+   "text": "dele, tá cheio",
+   "words": [
+    {
+     "word": "dele,",
+     "start": 7.12,
+     "end": 7.32
+    },
+    {
+     "word": "tá",
+     "start": 7.44,
+     "end": 7.52
+    },
+    {
+     "word": "cheio",
+     "start": 7.52,
+     "end": 8.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.06,
+   "end": 8.75,
+   "text": "cheadinho",
+   "words": [
+    {
+     "word": "cheadinho",
+     "start": 8.06,
+     "end": 8.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.38,
+   "end": 10.3,
+   "text": "recheadinho, pai",
+   "words": [
+    {
+     "word": "recheadinho,",
+     "start": 9.38,
+     "end": 10.1
+    },
+    {
+     "word": "pai",
+     "start": 10.14,
+     "end": 10.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.34,
+   "end": 11.07,
+   "text": "Comprar",
+   "words": [
+    {
+     "word": "Comprar",
+     "start": 10.34,
+     "end": 11.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.8,
+   "end": 14.27,
+   "text": "um GTR amanhã, né?",
+   "words": [
+    {
+     "word": "um",
+     "start": 12.8,
+     "end": 12.88
+    },
+    {
+     "word": "GTR",
+     "start": 12.88,
+     "end": 13.34
+    },
+    {
+     "word": "amanhã,",
+     "start": 13.34,
+     "end": 13.8
+    },
+    {
+     "word": "né?",
+     "start": 13.88,
+     "end": 14.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.48,
+   "end": 15.46,
+   "text": "Ué, você pode",
+   "words": [
+    {
+     "word": "Ué,",
+     "start": 14.48,
+     "end": 14.84
+    },
+    {
+     "word": "você",
+     "start": 15.1,
+     "end": 15.24
+    },
+    {
+     "word": "pode",
+     "start": 15.24,
+     "end": 15.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.5,
+   "end": 16.16,
+   "text": "comprar, tem",
+   "words": [
+    {
+     "word": "comprar,",
+     "start": 15.5,
+     "end": 15.9
+    },
+    {
+     "word": "tem",
+     "start": 16.08,
+     "end": 16.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.2,
+   "end": 17.32,
+   "text": "nem perigo Você pode",
+   "words": [
+    {
+     "word": "nem",
+     "start": 16.2,
+     "end": 16.38
+    },
+    {
+     "word": "perigo",
+     "start": 16.38,
+     "end": 16.8
+    },
+    {
+     "word": "Você",
+     "start": 16.8,
+     "end": 17.06
+    },
+    {
+     "word": "pode",
+     "start": 17.06,
+     "end": 17.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.36,
+   "end": 18.03,
+   "text": "comprar",
+   "words": [
+    {
+     "word": "comprar",
+     "start": 17.36,
+     "end": 18.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.34,
+   "end": 19.03,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 18.34,
+     "end": 19.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.08,
+   "end": 21.98,
+   "text": "você come pouco gelo",
+   "words": [
+    {
+     "word": "você",
+     "start": 21.08,
+     "end": 21.36
+    },
+    {
+     "word": "come",
+     "start": 21.36,
+     "end": 21.58
+    },
+    {
+     "word": "pouco",
+     "start": 21.58,
+     "end": 21.78
+    },
+    {
+     "word": "gelo",
+     "start": 21.78,
+     "end": 21.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.02,
+   "end": 22.95,
+   "text": "e compra o GTR",
+   "words": [
+    {
+     "word": "e",
+     "start": 22.02,
+     "end": 22.1
+    },
+    {
+     "word": "compra",
+     "start": 22.1,
+     "end": 22.24
+    },
+    {
+     "word": "o",
+     "start": 22.24,
+     "end": 22.36
+    },
+    {
+     "word": "GTR",
+     "start": 22.36,
+     "end": 22.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.35,
+   "end": 24.23,
+   "text": "imagina você tirando",
+   "words": [
+    {
+     "word": "imagina",
+     "start": 23.35,
+     "end": 23.87
+    },
+    {
+     "word": "você",
+     "start": 23.87,
+     "end": 23.97
+    },
+    {
+     "word": "tirando",
+     "start": 23.97,
+     "end": 24.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.27,
+   "end": 25.01,
+   "text": "uma foto com pouco",
+   "words": [
+    {
+     "word": "uma",
+     "start": 24.27,
+     "end": 24.41
+    },
+    {
+     "word": "foto",
+     "start": 24.41,
+     "end": 24.63
+    },
+    {
+     "word": "com",
+     "start": 24.63,
+     "end": 24.79
+    },
+    {
+     "word": "pouco",
+     "start": 24.79,
+     "end": 25.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.05,
+   "end": 26.52,
+   "text": "gelo ou GTR Eu",
+   "words": [
+    {
+     "word": "gelo",
+     "start": 25.05,
+     "end": 25.27
+    },
+    {
+     "word": "ou",
+     "start": 25.27,
+     "end": 25.35
+    },
+    {
+     "word": "GTR",
+     "start": 25.35,
+     "end": 25.73
+    },
+    {
+     "word": "Eu",
+     "start": 25.73,
+     "end": 26.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.64,
+   "end": 27.36,
+   "text": "não queria falar",
+   "words": [
+    {
+     "word": "não",
+     "start": 26.64,
+     "end": 26.78
+    },
+    {
+     "word": "queria",
+     "start": 26.78,
+     "end": 27.02
+    },
+    {
+     "word": "falar",
+     "start": 27.02,
+     "end": 27.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.4,
+   "end": 28.2,
+   "text": "não, né?",
+   "words": [
+    {
+     "word": "não,",
+     "start": 27.4,
+     "end": 27.76
+    },
+    {
+     "word": "né?",
+     "start": 27.88,
+     "end": 28.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.24,
+   "end": 29.2,
+   "text": "Eu não queria falar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 28.24,
+     "end": 28.68
+    },
+    {
+     "word": "não",
+     "start": 28.68,
+     "end": 28.8
+    },
+    {
+     "word": "queria",
+     "start": 28.8,
+     "end": 28.96
+    },
+    {
+     "word": "falar",
+     "start": 28.96,
+     "end": 29.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.24,
+   "end": 29.97,
+   "text": "não, né?",
+   "words": [
+    {
+     "word": "não,",
+     "start": 29.24,
+     "end": 29.5
+    },
+    {
+     "word": "né?",
+     "start": 29.6,
+     "end": 29.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.26,
+   "end": 30.84,
+   "text": "Mas a mina",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 30.26,
+     "end": 30.46
+    },
+    {
+     "word": "a",
+     "start": 30.46,
+     "end": 30.62
+    },
+    {
+     "word": "mina",
+     "start": 30.62,
+     "end": 30.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.88,
+   "end": 31.9,
+   "text": "do Midnight Purple",
+   "words": [
+    {
+     "word": "do",
+     "start": 30.88,
+     "end": 31.1
+    },
+    {
+     "word": "Midnight",
+     "start": 31.1,
+     "end": 31.58
+    },
+    {
+     "word": "Purple",
+     "start": 31.58,
+     "end": 31.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.94,
+   "end": 33.11,
+   "text": "falou que vende",
+   "words": [
+    {
+     "word": "falou",
+     "start": 31.94,
+     "end": 32.26
+    },
+    {
+     "word": "que",
+     "start": 32.26,
+     "end": 32.44
+    },
+    {
+     "word": "vende",
+     "start": 32.44,
+     "end": 33.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.55,
+   "end": 34.59,
+   "text": "É só você chamar",
+   "words": [
+    {
+     "word": "É",
+     "start": 33.55,
+     "end": 33.91
+    },
+    {
+     "word": "só",
+     "start": 33.91,
+     "end": 34.11
+    },
+    {
+     "word": "você",
+     "start": 34.11,
+     "end": 34.29
+    },
+    {
+     "word": "chamar",
+     "start": 34.29,
+     "end": 34.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.63,
+   "end": 35.47,
+   "text": "ela pra conversar",
+   "words": [
+    {
+     "word": "ela",
+     "start": 34.63,
+     "end": 34.91
+    },
+    {
+     "word": "pra",
+     "start": 34.91,
+     "end": 35.05
+    },
+    {
+     "word": "conversar",
+     "start": 35.05,
+     "end": 35.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.51,
+   "end": 36.75,
+   "text": "respondeu, esse",
+   "words": [
+    {
+     "word": "respondeu,",
+     "start": 35.51,
+     "end": 36.49
+    },
+    {
+     "word": "esse",
+     "start": 36.69,
+     "end": 36.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.79,
+   "end": 37.6,
+   "text": "é meu carro",
+   "words": [
+    {
+     "word": "é",
+     "start": 36.79,
+     "end": 36.87
+    },
+    {
+     "word": "meu",
+     "start": 36.87,
+     "end": 37.01
+    },
+    {
+     "word": "carro",
+     "start": 37.01,
+     "end": 37.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.95,
+   "end": 38.79,
+   "text": "Aí ela foi",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 37.95,
+     "end": 38.45
+    },
+    {
+     "word": "ela",
+     "start": 38.45,
+     "end": 38.63
+    },
+    {
+     "word": "foi",
+     "start": 38.63,
+     "end": 38.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.83,
+   "end": 40.08,
+   "text": "e falou Pô",
+   "words": [
+    {
+     "word": "e",
+     "start": 38.83,
+     "end": 38.95
+    },
+    {
+     "word": "falou",
+     "start": 38.95,
+     "end": 39.21
+    },
+    {
+     "word": "Pô",
+     "start": 39.21,
+     "end": 40.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.03,
+   "end": 42.59,
+   "text": "tenho tantos seguidores falando",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 41.03,
+     "end": 41.15
+    },
+    {
+     "word": "tantos",
+     "start": 41.15,
+     "end": 41.39
+    },
+    {
+     "word": "seguidores",
+     "start": 41.39,
+     "end": 41.85
+    },
+    {
+     "word": "falando",
+     "start": 41.85,
+     "end": 42.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.63,
+   "end": 43.09,
+   "text": "eu Seu seguidor",
+   "words": [
+    {
+     "word": "eu",
+     "start": 42.63,
+     "end": 42.67
+    },
+    {
+     "word": "Seu",
+     "start": 42.67,
+     "end": 42.72
+    },
+    {
+     "word": "seguidor",
+     "start": 42.72,
+     "end": 43.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.13,
+   "end": 43.75,
+   "text": "eles tão fritando",
+   "words": [
+    {
+     "word": "eles",
+     "start": 43.13,
+     "end": 43.21
+    },
+    {
+     "word": "tão",
+     "start": 43.21,
+     "end": 43.35
+    },
+    {
+     "word": "fritando",
+     "start": 43.35,
+     "end": 43.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.79,
+   "end": 44.55,
+   "text": "ela, pai Falando",
+   "words": [
+    {
+     "word": "ela,",
+     "start": 43.79,
+     "end": 44.05
+    },
+    {
+     "word": "pai",
+     "start": 44.07,
+     "end": 44.25
+    },
+    {
+     "word": "Falando",
+     "start": 44.25,
+     "end": 44.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.59,
+   "end": 45.91,
+   "text": "pra eu vender pra ele, mas eu",
+   "words": [
+    {
+     "word": "pra",
+     "start": 44.59,
+     "end": 44.73
+    },
+    {
+     "word": "eu",
+     "start": 44.73,
+     "end": 44.87
+    },
+    {
+     "word": "vender",
+     "start": 44.87,
+     "end": 45.07
+    },
+    {
+     "word": "pra",
+     "start": 45.07,
+     "end": 45.31
+    },
+    {
+     "word": "ele,",
+     "start": 45.31,
+     "end": 45.53
+    },
+    {
+     "word": "mas",
+     "start": 45.57,
+     "end": 45.79
+    },
+    {
+     "word": "eu",
+     "start": 45.79,
+     "end": 45.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.95,
+   "end": 46.49,
+   "text": "tenho que ver",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 45.95,
+     "end": 46.13
+    },
+    {
+     "word": "que",
+     "start": 46.13,
+     "end": 46.31
+    },
+    {
+     "word": "ver",
+     "start": 46.31,
+     "end": 46.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.53,
+   "end": 47.29,
+   "text": "o que ele tem",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.53,
+     "end": 46.67
+    },
+    {
+     "word": "que",
+     "start": 46.67,
+     "end": 46.77
+    },
+    {
+     "word": "ele",
+     "start": 46.77,
+     "end": 46.99
+    },
+    {
+     "word": "tem",
+     "start": 46.99,
+     "end": 47.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.33,
+   "end": 49.38,
+   "text": "né Um valor Peraí",
+   "words": [
+    {
+     "word": "né",
+     "start": 47.33,
+     "end": 47.43
+    },
+    {
+     "word": "Um",
+     "start": 47.43,
+     "end": 47.91
+    },
+    {
+     "word": "valor",
+     "start": 48.34,
+     "end": 48.68
+    },
+    {
+     "word": "Peraí",
+     "start": 48.68,
+     "end": 49.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.42,
+   "end": 50.05,
+   "text": "ela falou o quê?",
+   "words": [
+    {
+     "word": "ela",
+     "start": 49.42,
+     "end": 49.5
+    },
+    {
+     "word": "falou",
+     "start": 49.5,
+     "end": 49.62
+    },
+    {
+     "word": "o",
+     "start": 49.62,
+     "end": 49.74
+    },
+    {
+     "word": "quê?",
+     "start": 49.74,
+     "end": 50.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.6,
+   "end": 51.26,
+   "text": "Só que eu tenho",
+   "words": [
+    {
+     "word": "Só",
+     "start": 50.6,
+     "end": 50.96
+    },
+    {
+     "word": "que",
+     "start": 50.96,
+     "end": 51.06
+    },
+    {
+     "word": "eu",
+     "start": 51.06,
+     "end": 51.16
+    },
+    {
+     "word": "tenho",
+     "start": 51.16,
+     "end": 51.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.3,
+   "end": 52.7,
+   "text": "um valor Um ridículo",
+   "words": [
+    {
+     "word": "um",
+     "start": 51.3,
+     "end": 51.54
+    },
+    {
+     "word": "valor",
+     "start": 51.54,
+     "end": 51.76
+    },
+    {
+     "word": "Um",
+     "start": 51.76,
+     "end": 52.32
+    },
+    {
+     "word": "ridículo",
+     "start": 52.32,
+     "end": 52.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.74,
+   "end": 53.62,
+   "text": "valor que eu gastei",
+   "words": [
+    {
+     "word": "valor",
+     "start": 52.74,
+     "end": 53.02
+    },
+    {
+     "word": "que",
+     "start": 53.02,
+     "end": 53.18
+    },
+    {
+     "word": "eu",
+     "start": 53.18,
+     "end": 53.24
+    },
+    {
+     "word": "gastei",
+     "start": 53.24,
+     "end": 53.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.66,
+   "end": 54.98,
+   "text": "pra fazer ele ficar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 53.66,
+     "end": 53.86
+    },
+    {
+     "word": "fazer",
+     "start": 53.86,
+     "end": 54.28
+    },
+    {
+     "word": "ele",
+     "start": 54.28,
+     "end": 54.44
+    },
+    {
+     "word": "ficar",
+     "start": 54.44,
+     "end": 54.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.02,
+   "end": 56.2,
+   "text": "assim É, ela gastou",
+   "words": [
+    {
+     "word": "assim",
+     "start": 55.02,
+     "end": 55.3
+    },
+    {
+     "word": "É,",
+     "start": 55.3,
+     "end": 55.84
+    },
+    {
+     "word": "ela",
+     "start": 55.92,
+     "end": 56.06
+    },
+    {
+     "word": "gastou",
+     "start": 56.06,
+     "end": 56.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.24,
+   "end": 56.86,
+   "text": "um valor absurdo",
+   "words": [
+    {
+     "word": "um",
+     "start": 56.24,
+     "end": 56.3
+    },
+    {
+     "word": "valor",
+     "start": 56.3,
+     "end": 56.46
+    },
+    {
+     "word": "absurdo",
+     "start": 56.46,
+     "end": 56.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.9,
+   "end": 57.42,
+   "text": "É, você vai ter que gastar",
+   "words": [
+    {
+     "word": "É,",
+     "start": 56.9,
+     "end": 57.0
+    },
+    {
+     "word": "você",
+     "start": 57.08,
+     "end": 57.13
+    },
+    {
+     "word": "vai",
+     "start": 57.13,
+     "end": 57.18
+    },
+    {
+     "word": "ter",
+     "start": 57.18,
+     "end": 57.24
+    },
+    {
+     "word": "que",
+     "start": 57.24,
+     "end": 57.29
+    },
+    {
+     "word": "gastar",
+     "start": 57.29,
+     "end": 57.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.46,
+   "end": 58.29,
+   "text": "um dinheiro legal",
+   "words": [
+    {
+     "word": "um",
+     "start": 57.46,
+     "end": 57.52
+    },
+    {
+     "word": "dinheiro",
+     "start": 57.52,
+     "end": 57.66
+    },
+    {
+     "word": "legal",
+     "start": 57.66,
+     "end": 58.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.44,
+   "end": 59.19,
+   "text": "Ela falou que",
+   "words": [
+    {
+     "word": "Ela",
+     "start": 58.44,
+     "end": 58.8
+    },
+    {
+     "word": "falou",
+     "start": 58.8,
+     "end": 59.14
+    },
+    {
+     "word": "que",
+     "start": 59.14,
+     "end": 59.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.18,
+   "end": 59.94,
+   "text": "gastou dinheiro",
+   "words": [
+    {
+     "word": "gastou",
+     "start": 59.18,
+     "end": 59.5
+    },
+    {
+     "word": "dinheiro",
+     "start": 59.5,
+     "end": 59.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.98,
+   "end": 60.5,
+   "text": "pra caralho",
+   "words": [
+    {
+     "word": "pra",
+     "start": 59.98,
+     "end": 60.18
+    },
+    {
+     "word": "caralho",
+     "start": 60.18,
+     "end": 60.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.54,
+   "end": 61.61,
+   "text": "Aí ela falou assim",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 60.54,
+     "end": 60.76
+    },
+    {
+     "word": "ela",
+     "start": 60.76,
+     "end": 60.92
+    },
+    {
+     "word": "falou",
+     "start": 60.92,
+     "end": 61.12
+    },
+    {
+     "word": "assim",
+     "start": 61.12,
+     "end": 61.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.68,
+   "end": 62.8,
+   "text": "tô disposto a ouvir",
+   "words": [
+    {
+     "word": "tô",
+     "start": 61.68,
+     "end": 62.04
+    },
+    {
+     "word": "disposto",
+     "start": 62.04,
+     "end": 62.48
+    },
+    {
+     "word": "a",
+     "start": 62.48,
+     "end": 62.6
+    },
+    {
+     "word": "ouvir",
+     "start": 62.6,
+     "end": 62.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.84,
+   "end": 64.08,
+   "text": "o que ele tem pra oferecer, né",
+   "words": [
+    {
+     "word": "o",
+     "start": 62.84,
+     "end": 62.9
+    },
+    {
+     "word": "que",
+     "start": 62.9,
+     "end": 62.98
+    },
+    {
+     "word": "ele",
+     "start": 62.98,
+     "end": 63.12
+    },
+    {
+     "word": "tem",
+     "start": 63.12,
+     "end": 63.28
+    },
+    {
+     "word": "pra",
+     "start": 63.28,
+     "end": 63.4
+    },
+    {
+     "word": "oferecer,",
+     "start": 63.4,
+     "end": 63.96
+    },
+    {
+     "word": "né",
+     "start": 63.98,
+     "end": 64.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.12,
+   "end": 65.13,
+   "text": "Na bagatela",
+   "words": [
+    {
+     "word": "Na",
+     "start": 64.12,
+     "end": 64.24
+    },
+    {
+     "word": "bagatela",
+     "start": 64.24,
+     "end": 65.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.76,
+   "end": 66.64,
+   "text": "Mandar uma proposta",
+   "words": [
+    {
+     "word": "Mandar",
+     "start": 65.76,
+     "end": 66.36
+    },
+    {
+     "word": "uma",
+     "start": 66.36,
+     "end": 66.44
+    },
+    {
+     "word": "proposta",
+     "start": 66.44,
+     "end": 66.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.68,
+   "end": 67.14,
+   "text": "pra ela aí hoje",
+   "words": [
+    {
+     "word": "pra",
+     "start": 66.68,
+     "end": 66.8
+    },
+    {
+     "word": "ela",
+     "start": 66.8,
+     "end": 66.94
+    },
+    {
+     "word": "aí",
+     "start": 66.94,
+     "end": 67.04
+    },
+    {
+     "word": "hoje",
+     "start": 67.04,
+     "end": 67.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.18,
+   "end": 67.64,
+   "text": "à noite pra gente ver",
+   "words": [
+    {
+     "word": "à",
+     "start": 67.18,
+     "end": 67.24
+    },
+    {
+     "word": "noite",
+     "start": 67.24,
+     "end": 67.4
+    },
+    {
+     "word": "pra",
+     "start": 67.4,
+     "end": 67.5
+    },
+    {
+     "word": "gente",
+     "start": 67.5,
+     "end": 67.58
+    },
+    {
+     "word": "ver",
+     "start": 67.58,
+     "end": 67.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.68,
+   "end": 68.9,
+   "text": "Cara, o Ricardinho",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 67.68,
+     "end": 67.8
+    },
+    {
+     "word": "o",
+     "start": 68.18,
+     "end": 68.36
+    },
+    {
+     "word": "Ricardinho",
+     "start": 68.36,
+     "end": 68.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.94,
+   "end": 69.54,
+   "text": "tá me enchendo mais",
+   "words": [
+    {
+     "word": "tá",
+     "start": 68.94,
+     "end": 69.06
+    },
+    {
+     "word": "me",
+     "start": 69.06,
+     "end": 69.18
+    },
+    {
+     "word": "enchendo",
+     "start": 69.18,
+     "end": 69.42
+    },
+    {
+     "word": "mais",
+     "start": 69.42,
+     "end": 69.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.58,
+   "end": 70.08,
+   "text": "os olhos",
+   "words": [
+    {
+     "word": "os",
+     "start": 69.58,
+     "end": 69.72
+    },
+    {
+     "word": "olhos",
+     "start": 69.72,
+     "end": 70.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.12,
+   "end": 70.78,
+   "text": "Ele tá me fazendo",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 70.12,
+     "end": 70.28
+    },
+    {
+     "word": "tá",
+     "start": 70.28,
+     "end": 70.42
+    },
+    {
+     "word": "me",
+     "start": 70.42,
+     "end": 70.52
+    },
+    {
+     "word": "fazendo",
+     "start": 70.52,
+     "end": 70.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.82,
+   "end": 72.2,
+   "text": "uma proposta que vai",
+   "words": [
+    {
+     "word": "uma",
+     "start": 70.82,
+     "end": 71.46
+    },
+    {
+     "word": "proposta",
+     "start": 71.46,
+     "end": 71.94
+    },
+    {
+     "word": "que",
+     "start": 71.94,
+     "end": 72.08
+    },
+    {
+     "word": "vai",
+     "start": 72.08,
+     "end": 72.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.24,
+   "end": 73.51,
+   "text": "fazer... Tá dando um bônus",
+   "words": [
+    {
+     "word": "fazer...",
+     "start": 72.24,
+     "end": 72.32
+    },
+    {
+     "word": "Tá",
+     "start": 72.32,
+     "end": 72.44
+    },
+    {
+     "word": "dando",
+     "start": 72.44,
+     "end": 72.62
+    },
+    {
+     "word": "um",
+     "start": 72.62,
+     "end": 72.82
+    },
+    {
+     "word": "bônus",
+     "start": 72.82,
+     "end": 73.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.94,
+   "end": 75.8,
+   "text": "Não sei quantos",
+   "words": [
+    {
+     "word": "Não",
+     "start": 73.94,
+     "end": 74.3
+    },
+    {
+     "word": "sei",
+     "start": 74.3,
+     "end": 74.66
+    },
+    {
+     "word": "quantos",
+     "start": 74.66,
+     "end": 75.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.84,
+   "end": 76.4,
+   "text": "quilômetros o carro",
+   "words": [
+    {
+     "word": "quilômetros",
+     "start": 75.84,
+     "end": 76.12
+    },
+    {
+     "word": "o",
+     "start": 76.12,
+     "end": 76.26
+    },
+    {
+     "word": "carro",
+     "start": 76.26,
+     "end": 76.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.44,
+   "end": 77.45,
+   "text": "dela tá rodado",
+   "words": [
+    {
+     "word": "dela",
+     "start": 76.44,
+     "end": 76.58
+    },
+    {
+     "word": "tá",
+     "start": 76.58,
+     "end": 76.72
+    },
+    {
+     "word": "rodado",
+     "start": 76.72,
+     "end": 77.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.6,
+   "end": 79.48,
+   "text": "O Ricardinho tira",
+   "words": [
+    {
+     "word": "O",
+     "start": 78.6,
+     "end": 78.96
+    },
+    {
+     "word": "Ricardinho",
+     "start": 78.96,
+     "end": 79.32
+    },
+    {
+     "word": "tira",
+     "start": 79.32,
+     "end": 79.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.52,
+   "end": 80.49,
+   "text": "por fora do leilão",
+   "words": [
+    {
+     "word": "por",
+     "start": 79.52,
+     "end": 79.68
+    },
+    {
+     "word": "fora",
+     "start": 79.68,
+     "end": 79.9
+    },
+    {
+     "word": "do",
+     "start": 79.9,
+     "end": 79.98
+    },
+    {
+     "word": "leilão",
+     "start": 79.98,
+     "end": 80.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.46,
+   "end": 83.44,
+   "text": "Basicamente ele é",
+   "words": [
+    {
+     "word": "Basicamente",
+     "start": 82.46,
+     "end": 82.82
+    },
+    {
+     "word": "ele",
+     "start": 82.82,
+     "end": 83.1
+    },
+    {
+     "word": "é",
+     "start": 83.1,
+     "end": 83.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.48,
+   "end": 84.72,
+   "text": "o mesmo rodado do",
+   "words": [
+    {
+     "word": "o",
+     "start": 83.48,
+     "end": 83.54
+    },
+    {
+     "word": "mesmo",
+     "start": 83.54,
+     "end": 83.78
+    },
+    {
+     "word": "rodado",
+     "start": 83.78,
+     "end": 84.3
+    },
+    {
+     "word": "do",
+     "start": 84.3,
+     "end": 84.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.76,
+   "end": 85.49,
+   "text": "leilão",
+   "words": [
+    {
+     "word": "leilão",
+     "start": 84.76,
+     "end": 85.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.65,
+   "end": 86.45,
+   "text": "Ele tá com",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 85.65,
+     "end": 86.01
+    },
+    {
+     "word": "tá",
+     "start": 86.01,
+     "end": 86.21
+    },
+    {
+     "word": "com",
+     "start": 86.21,
+     "end": 86.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.49,
+   "end": 88.08,
+   "text": "o carro que tá",
+   "words": [
+    {
+     "word": "o",
+     "start": 86.49,
+     "end": 86.71
+    },
+    {
+     "word": "carro",
+     "start": 86.71,
+     "end": 86.97
+    },
+    {
+     "word": "que",
+     "start": 86.97,
+     "end": 87.31
+    },
+    {
+     "word": "tá",
+     "start": 87.31,
+     "end": 88.08
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
