@@ -1,0 +1,582 @@
+{
+ "segments": [
+  {
+   "start": 0.43,
+   "end": 1.2,
+   "text": "Tá ligado?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 0.43,
+     "end": 0.53
+    },
+    {
+     "word": "ligado?",
+     "start": 0.53,
+     "end": 1.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.14,
+   "end": 3.8,
+   "text": "Ai, ai, ai, moleque",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 2.14,
+     "end": 2.52
+    },
+    {
+     "word": "ai,",
+     "start": 2.7,
+     "end": 2.82
+    },
+    {
+     "word": "ai,",
+     "start": 2.98,
+     "end": 3.14
+    },
+    {
+     "word": "moleque",
+     "start": 3.32,
+     "end": 3.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.84,
+   "end": 4.72,
+   "text": "eu tô numa expectativa",
+   "words": [
+    {
+     "word": "eu",
+     "start": 3.84,
+     "end": 3.92
+    },
+    {
+     "word": "tô",
+     "start": 3.92,
+     "end": 4.0
+    },
+    {
+     "word": "numa",
+     "start": 4.0,
+     "end": 4.14
+    },
+    {
+     "word": "expectativa",
+     "start": 4.14,
+     "end": 4.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.76,
+   "end": 6.04,
+   "text": "absurdamente gigante",
+   "words": [
+    {
+     "word": "absurdamente",
+     "start": 4.76,
+     "end": 5.46
+    },
+    {
+     "word": "gigante",
+     "start": 5.46,
+     "end": 6.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.08,
+   "end": 6.78,
+   "text": "de comprar um carro",
+   "words": [
+    {
+     "word": "de",
+     "start": 6.08,
+     "end": 6.28
+    },
+    {
+     "word": "comprar",
+     "start": 6.28,
+     "end": 6.52
+    },
+    {
+     "word": "um",
+     "start": 6.52,
+     "end": 6.62
+    },
+    {
+     "word": "carro",
+     "start": 6.62,
+     "end": 6.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.82,
+   "end": 7.73,
+   "text": "muito foda",
+   "words": [
+    {
+     "word": "muito",
+     "start": 6.82,
+     "end": 7.06
+    },
+    {
+     "word": "foda",
+     "start": 7.06,
+     "end": 7.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.14,
+   "end": 11.74,
+   "text": "Mano, por que você",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 11.14,
+     "end": 11.52
+    },
+    {
+     "word": "por",
+     "start": 11.58,
+     "end": 11.63
+    },
+    {
+     "word": "que",
+     "start": 11.63,
+     "end": 11.68
+    },
+    {
+     "word": "você",
+     "start": 11.68,
+     "end": 11.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.78,
+   "end": 13.06,
+   "text": "não compra dois R34",
+   "words": [
+    {
+     "word": "não",
+     "start": 11.78,
+     "end": 11.88
+    },
+    {
+     "word": "compra",
+     "start": 11.88,
+     "end": 12.12
+    },
+    {
+     "word": "dois",
+     "start": 12.12,
+     "end": 12.36
+    },
+    {
+     "word": "R34",
+     "start": 12.36,
+     "end": 13.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.1,
+   "end": 13.7,
+   "text": "gringo?",
+   "words": [
+    {
+     "word": "gringo?",
+     "start": 13.1,
+     "end": 13.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.81,
+   "end": 16.85,
+   "text": "Pô, tem, mano",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 15.81,
+     "end": 15.97
+    },
+    {
+     "word": "tem,",
+     "start": 16.07,
+     "end": 16.25
+    },
+    {
+     "word": "mano",
+     "start": 16.45,
+     "end": 16.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.89,
+   "end": 17.51,
+   "text": "é totalmente",
+   "words": [
+    {
+     "word": "é",
+     "start": 16.89,
+     "end": 17.03
+    },
+    {
+     "word": "totalmente",
+     "start": 17.03,
+     "end": 17.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.55,
+   "end": 18.33,
+   "text": "conversável você",
+   "words": [
+    {
+     "word": "conversável",
+     "start": 17.55,
+     "end": 18.17
+    },
+    {
+     "word": "você",
+     "start": 18.17,
+     "end": 18.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.37,
+   "end": 19.0,
+   "text": "levar dois, tá",
+   "words": [
+    {
+     "word": "levar",
+     "start": 18.37,
+     "end": 18.59
+    },
+    {
+     "word": "dois,",
+     "start": 18.59,
+     "end": 18.81
+    },
+    {
+     "word": "tá",
+     "start": 18.95,
+     "end": 19.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.99,
+   "end": 19.59,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 18.99,
+     "end": 19.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.67,
+   "end": 22.59,
+   "text": "Você pode levar dois, na verdade",
+   "words": [
+    {
+     "word": "Você",
+     "start": 21.67,
+     "end": 21.83
+    },
+    {
+     "word": "pode",
+     "start": 21.83,
+     "end": 21.91
+    },
+    {
+     "word": "levar",
+     "start": 21.91,
+     "end": 22.11
+    },
+    {
+     "word": "dois,",
+     "start": 22.11,
+     "end": 22.33
+    },
+    {
+     "word": "na",
+     "start": 22.41,
+     "end": 22.49
+    },
+    {
+     "word": "verdade",
+     "start": 22.49,
+     "end": 22.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.63,
+   "end": 23.09,
+   "text": "você podia fazer",
+   "words": [
+    {
+     "word": "você",
+     "start": 22.63,
+     "end": 22.79
+    },
+    {
+     "word": "podia",
+     "start": 22.79,
+     "end": 22.97
+    },
+    {
+     "word": "fazer",
+     "start": 22.97,
+     "end": 23.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.13,
+   "end": 24.61,
+   "text": "sabe o que? Levar um R32",
+   "words": [
+    {
+     "word": "sabe",
+     "start": 23.13,
+     "end": 23.29
+    },
+    {
+     "word": "o",
+     "start": 23.29,
+     "end": 23.41
+    },
+    {
+     "word": "que?",
+     "start": 23.41,
+     "end": 23.49
+    },
+    {
+     "word": "Levar",
+     "start": 23.61,
+     "end": 23.83
+    },
+    {
+     "word": "um",
+     "start": 23.83,
+     "end": 23.93
+    },
+    {
+     "word": "R32",
+     "start": 23.93,
+     "end": 24.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.65,
+   "end": 25.13,
+   "text": "um R33 e",
+   "words": [
+    {
+     "word": "um",
+     "start": 24.65,
+     "end": 24.67
+    },
+    {
+     "word": "R33",
+     "start": 24.67,
+     "end": 25.03
+    },
+    {
+     "word": "e",
+     "start": 25.03,
+     "end": 25.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.17,
+   "end": 26.28,
+   "text": "um R34, viado",
+   "words": [
+    {
+     "word": "um",
+     "start": 25.17,
+     "end": 25.25
+    },
+    {
+     "word": "R34,",
+     "start": 25.25,
+     "end": 25.63
+    },
+    {
+     "word": "viado",
+     "start": 25.71,
+     "end": 26.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.56,
+   "end": 27.51,
+   "text": "Imagina",
+   "words": [
+    {
+     "word": "Imagina",
+     "start": 26.56,
+     "end": 27.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.23,
+   "end": 31.9,
+   "text": "porra",
+   "words": [
+    {
+     "word": "porra",
+     "start": 31.23,
+     "end": 31.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.69,
+   "end": 34.36,
+   "text": "irmão",
+   "words": [
+    {
+     "word": "irmão",
+     "start": 33.69,
+     "end": 34.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.59,
+   "end": 36.11,
+   "text": "um R32, um R33",
+   "words": [
+    {
+     "word": "um",
+     "start": 34.59,
+     "end": 34.71
+    },
+    {
+     "word": "R32,",
+     "start": 34.71,
+     "end": 35.31
+    },
+    {
+     "word": "um",
+     "start": 35.57,
+     "end": 35.62
+    },
+    {
+     "word": "R33",
+     "start": 35.62,
+     "end": 36.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.15,
+   "end": 37.56,
+   "text": "e um R34, cara",
+   "words": [
+    {
+     "word": "e",
+     "start": 36.15,
+     "end": 36.39
+    },
+    {
+     "word": "um",
+     "start": 36.39,
+     "end": 36.47
+    },
+    {
+     "word": "R34,",
+     "start": 36.47,
+     "end": 36.91
+    },
+    {
+     "word": "cara",
+     "start": 37.17,
+     "end": 37.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.71,
+   "end": 39.39,
+   "text": "seria gênio, né",
+   "words": [
+    {
+     "word": "seria",
+     "start": 38.71,
+     "end": 38.87
+    },
+    {
+     "word": "gênio,",
+     "start": 38.87,
+     "end": 39.25
+    },
+    {
+     "word": "né",
+     "start": 39.33,
+     "end": 39.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.43,
+   "end": 40.03,
+   "text": "galera?",
+   "words": [
+    {
+     "word": "galera?",
+     "start": 39.43,
+     "end": 40.03
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

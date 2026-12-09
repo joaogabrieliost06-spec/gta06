@@ -1,0 +1,574 @@
+{
+ "segments": [
+  {
+   "start": 1.32,
+   "end": 2.34,
+   "text": "é 27,5",
+   "words": [
+    {
+     "word": "é",
+     "start": 1.32,
+     "end": 1.44
+    },
+    {
+     "word": "27,5",
+     "start": 1.44,
+     "end": 2.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.38,
+   "end": 3.68,
+   "text": "e o meu é 28, viado",
+   "words": [
+    {
+     "word": "e",
+     "start": 2.38,
+     "end": 2.52
+    },
+    {
+     "word": "o",
+     "start": 2.52,
+     "end": 2.6
+    },
+    {
+     "word": "meu",
+     "start": 2.6,
+     "end": 2.66
+    },
+    {
+     "word": "é",
+     "start": 2.66,
+     "end": 2.82
+    },
+    {
+     "word": "28,",
+     "start": 2.82,
+     "end": 3.4
+    },
+    {
+     "word": "viado",
+     "start": 3.58,
+     "end": 3.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.72,
+   "end": 4.85,
+   "text": "E meio O",
+   "words": [
+    {
+     "word": "E",
+     "start": 3.72,
+     "end": 3.9
+    },
+    {
+     "word": "meio",
+     "start": 3.9,
+     "end": 4.18
+    },
+    {
+     "word": "O",
+     "start": 4.18,
+     "end": 4.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.1,
+   "end": 5.65,
+   "text": "meu é",
+   "words": [
+    {
+     "word": "meu",
+     "start": 5.1,
+     "end": 5.6
+    },
+    {
+     "word": "é",
+     "start": 5.6,
+     "end": 5.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.68,
+   "end": 6.96,
+   "text": "44, 28,6",
+   "words": [
+    {
+     "word": "44,",
+     "start": 5.68,
+     "end": 6.22
+    },
+    {
+     "word": "28,6",
+     "start": 6.4,
+     "end": 6.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.0,
+   "end": 8.33,
+   "text": "é 44. 44?",
+   "words": [
+    {
+     "word": "é",
+     "start": 7.0,
+     "end": 7.22
+    },
+    {
+     "word": "44.",
+     "start": 7.22,
+     "end": 7.48
+    },
+    {
+     "word": "44?",
+     "start": 7.48,
+     "end": 8.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.54,
+   "end": 9.77,
+   "text": "Caralho, viado",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 8.54,
+     "end": 9.14
+    },
+    {
+     "word": "viado",
+     "start": 9.2,
+     "end": 9.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.9,
+   "end": 11.78,
+   "text": "É 43? Mas não",
+   "words": [
+    {
+     "word": "É",
+     "start": 10.9,
+     "end": 11.04
+    },
+    {
+     "word": "43?",
+     "start": 11.04,
+     "end": 11.38
+    },
+    {
+     "word": "Mas",
+     "start": 11.38,
+     "end": 11.66
+    },
+    {
+     "word": "não",
+     "start": 11.66,
+     "end": 11.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.82,
+   "end": 13.39,
+   "text": "tem 43 Tem",
+   "words": [
+    {
+     "word": "tem",
+     "start": 11.82,
+     "end": 11.94
+    },
+    {
+     "word": "43",
+     "start": 11.94,
+     "end": 12.4
+    },
+    {
+     "word": "Tem",
+     "start": 12.4,
+     "end": 13.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.05,
+   "end": 15.49,
+   "text": "43 no Brasil?",
+   "words": [
+    {
+     "word": "43",
+     "start": 14.05,
+     "end": 14.93
+    },
+    {
+     "word": "no",
+     "start": 14.93,
+     "end": 15.11
+    },
+    {
+     "word": "Brasil?",
+     "start": 15.11,
+     "end": 15.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.53,
+   "end": 16.87,
+   "text": "Tem, 43",
+   "words": [
+    {
+     "word": "Tem,",
+     "start": 15.53,
+     "end": 15.99
+    },
+    {
+     "word": "43",
+     "start": 15.99,
+     "end": 16.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.91,
+   "end": 17.7,
+   "text": "44",
+   "words": [
+    {
+     "word": "44",
+     "start": 16.91,
+     "end": 17.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.42,
+   "end": 22.7,
+   "text": "41, 42, 43, 44",
+   "words": [
+    {
+     "word": "41,",
+     "start": 20.42,
+     "end": 21.04
+    },
+    {
+     "word": "42,",
+     "start": 21.28,
+     "end": 21.68
+    },
+    {
+     "word": "43,",
+     "start": 21.88,
+     "end": 22.2
+    },
+    {
+     "word": "44",
+     "start": 22.34,
+     "end": 22.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.74,
+   "end": 24.05,
+   "text": "É que no 12",
+   "words": [
+    {
+     "word": "É",
+     "start": 22.74,
+     "end": 23.04
+    },
+    {
+     "word": "que",
+     "start": 23.04,
+     "end": 23.18
+    },
+    {
+     "word": "no",
+     "start": 23.18,
+     "end": 23.38
+    },
+    {
+     "word": "12",
+     "start": 23.38,
+     "end": 24.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.0,
+   "end": 32.04,
+   "text": "Tava escrito",
+   "words": [
+    {
+     "word": "Tava",
+     "start": 31.0,
+     "end": 31.76
+    },
+    {
+     "word": "escrito",
+     "start": 31.76,
+     "end": 32.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.08,
+   "end": 33.91,
+   "text": "28,5. Realmente",
+   "words": [
+    {
+     "word": "28,5.",
+     "start": 32.08,
+     "end": 32.94
+    },
+    {
+     "word": "Realmente",
+     "start": 32.94,
+     "end": 33.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.66,
+   "end": 35.26,
+   "text": "Por",
+   "words": [
+    {
+     "word": "Por",
+     "start": 34.66,
+     "end": 35.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.53,
+   "end": 37.03,
+   "text": "isso que os tênis",
+   "words": [
+    {
+     "word": "isso",
+     "start": 36.53,
+     "end": 36.63
+    },
+    {
+     "word": "que",
+     "start": 36.63,
+     "end": 36.71
+    },
+    {
+     "word": "os",
+     "start": 36.71,
+     "end": 36.85
+    },
+    {
+     "word": "tênis",
+     "start": 36.85,
+     "end": 37.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.07,
+   "end": 37.63,
+   "text": "não estavam cabendo",
+   "words": [
+    {
+     "word": "não",
+     "start": 37.07,
+     "end": 37.17
+    },
+    {
+     "word": "estavam",
+     "start": 37.17,
+     "end": 37.33
+    },
+    {
+     "word": "cabendo",
+     "start": 37.33,
+     "end": 37.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.67,
+   "end": 38.47,
+   "text": "em mim Eu acho que o meu",
+   "words": [
+    {
+     "word": "em",
+     "start": 37.67,
+     "end": 37.75
+    },
+    {
+     "word": "mim",
+     "start": 37.75,
+     "end": 37.83
+    },
+    {
+     "word": "Eu",
+     "start": 37.83,
+     "end": 37.97
+    },
+    {
+     "word": "acho",
+     "start": 37.97,
+     "end": 38.05
+    },
+    {
+     "word": "que",
+     "start": 38.05,
+     "end": 38.15
+    },
+    {
+     "word": "o",
+     "start": 38.15,
+     "end": 38.27
+    },
+    {
+     "word": "meu",
+     "start": 38.27,
+     "end": 38.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.51,
+   "end": 39.74,
+   "text": "é 30 O",
+   "words": [
+    {
+     "word": "é",
+     "start": 38.51,
+     "end": 38.65
+    },
+    {
+     "word": "30",
+     "start": 38.65,
+     "end": 39.03
+    },
+    {
+     "word": "O",
+     "start": 39.03,
+     "end": 39.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.83,
+   "end": 41.97,
+   "text": "meu deve ser 30",
+   "words": [
+    {
+     "word": "meu",
+     "start": 39.83,
+     "end": 40.01
+    },
+    {
+     "word": "deve",
+     "start": 40.01,
+     "end": 40.09
+    },
+    {
+     "word": "ser",
+     "start": 40.09,
+     "end": 40.35
+    },
+    {
+     "word": "30",
+     "start": 40.35,
+     "end": 41.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.01,
+   "end": 43.22,
+   "text": "Porque eu",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 42.01,
+     "end": 42.41
+    },
+    {
+     "word": "eu",
+     "start": 42.41,
+     "end": 43.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.51,
+   "end": 44.01,
+   "text": "não acho nada",
+   "words": [
+    {
+     "word": "não",
+     "start": 43.51,
+     "end": 43.59
+    },
+    {
+     "word": "acho",
+     "start": 43.59,
+     "end": 43.79
+    },
+    {
+     "word": "nada",
+     "start": 43.79,
+     "end": 44.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.05,
+   "end": 44.65,
+   "text": "pra mim",
+   "words": [
+    {
+     "word": "pra",
+     "start": 44.05,
+     "end": 44.21
+    },
+    {
+     "word": "mim",
+     "start": 44.21,
+     "end": 44.65
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
