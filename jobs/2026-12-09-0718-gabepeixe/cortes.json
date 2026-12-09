@@ -1,0 +1,34 @@
+{
+  "formato": "vertical",
+  "layout": "auto",
+  "legenda": false,
+  "titulo_no_video": false,
+  "vocabulario": "gabepeixe, Japão, Coringa, Brabox, Robertinho, Wi-Fi, cameraman, pau de selfie, Gabriel, Alexandre",
+  "idioma": "pt",
+  "cortes": [
+    {
+      "id": "01",
+      "inicio": "0:03:14",
+      "fim": "0:04:43",
+      "titulo": "VOCÊ NÃO GOSTA DE SEGURAR O PAU DE SELFIE"
+    },
+    {
+      "id": "02",
+      "inicio": "0:06:25",
+      "fim": "0:07:52",
+      "titulo": "O WI-FI FAKE"
+    },
+    {
+      "id": "03",
+      "inicio": "0:08:14",
+      "fim": "0:09:30",
+      "titulo": "O CASAL DE DANÇARINOS"
+    },
+    {
+      "id": "04",
+      "inicio": "0:13:35",
+      "fim": "0:15:05",
+      "titulo": "GABRIEL INVADE A CASA DO ALEXANDRE"
+    }
+  ]
+}
