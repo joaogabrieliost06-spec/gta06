@@ -1,0 +1,494 @@
+{
+ "segments": [
+  {
+   "start": 8.61,
+   "end": 9.23,
+   "text": "Foda que o cara",
+   "words": [
+    {
+     "word": "Foda",
+     "start": 8.61,
+     "end": 8.97
+    },
+    {
+     "word": "que",
+     "start": 8.97,
+     "end": 9.07
+    },
+    {
+     "word": "o",
+     "start": 9.07,
+     "end": 9.15
+    },
+    {
+     "word": "cara",
+     "start": 9.15,
+     "end": 9.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.27,
+   "end": 10.23,
+   "text": "é envenenador, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 9.27,
+     "end": 9.37
+    },
+    {
+     "word": "envenenador,",
+     "start": 9.37,
+     "end": 10.01
+    },
+    {
+     "word": "mano",
+     "start": 10.15,
+     "end": 10.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.27,
+   "end": 11.27,
+   "text": "envenenador é foda",
+   "words": [
+    {
+     "word": "envenenador",
+     "start": 10.27,
+     "end": 10.77
+    },
+    {
+     "word": "é",
+     "start": 10.77,
+     "end": 10.93
+    },
+    {
+     "word": "foda",
+     "start": 10.93,
+     "end": 11.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.31,
+   "end": 12.22,
+   "text": "Nossa",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 11.31,
+     "end": 12.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.53,
+   "end": 15.53,
+   "text": "chat, perdi, mano",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 14.53,
+     "end": 14.73
+    },
+    {
+     "word": "perdi,",
+     "start": 14.91,
+     "end": 15.19
+    },
+    {
+     "word": "mano",
+     "start": 15.23,
+     "end": 15.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.65,
+   "end": 16.64,
+   "text": "Como é que já virou?",
+   "words": [
+    {
+     "word": "Como",
+     "start": 15.65,
+     "end": 15.81
+    },
+    {
+     "word": "é",
+     "start": 15.81,
+     "end": 15.87
+    },
+    {
+     "word": "que",
+     "start": 15.87,
+     "end": 15.95
+    },
+    {
+     "word": "já",
+     "start": 15.95,
+     "end": 16.07
+    },
+    {
+     "word": "virou?",
+     "start": 16.07,
+     "end": 16.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.75,
+   "end": 17.68,
+   "text": "Como é que",
+   "words": [
+    {
+     "word": "Como",
+     "start": 16.75,
+     "end": 17.07
+    },
+    {
+     "word": "é",
+     "start": 17.07,
+     "end": 17.15
+    },
+    {
+     "word": "que",
+     "start": 17.15,
+     "end": 17.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.57,
+   "end": 19.86,
+   "text": "Como que já",
+   "words": [
+    {
+     "word": "Como",
+     "start": 18.57,
+     "end": 18.97
+    },
+    {
+     "word": "que",
+     "start": 18.97,
+     "end": 19.21
+    },
+    {
+     "word": "já",
+     "start": 19.21,
+     "end": 19.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.23,
+   "end": 21.43,
+   "text": "Como que já chamou",
+   "words": [
+    {
+     "word": "Como",
+     "start": 20.23,
+     "end": 20.75
+    },
+    {
+     "word": "que",
+     "start": 20.75,
+     "end": 20.95
+    },
+    {
+     "word": "já",
+     "start": 20.95,
+     "end": 21.11
+    },
+    {
+     "word": "chamou",
+     "start": 21.11,
+     "end": 21.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.47,
+   "end": 22.62,
+   "text": "a fumaça?",
+   "words": [
+    {
+     "word": "a",
+     "start": 21.47,
+     "end": 21.63
+    },
+    {
+     "word": "fumaça?",
+     "start": 21.63,
+     "end": 22.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.74,
+   "end": 24.46,
+   "text": "Por que a fumaça",
+   "words": [
+    {
+     "word": "Por",
+     "start": 23.74,
+     "end": 23.98
+    },
+    {
+     "word": "que",
+     "start": 23.98,
+     "end": 24.03
+    },
+    {
+     "word": "a",
+     "start": 24.03,
+     "end": 24.16
+    },
+    {
+     "word": "fumaça",
+     "start": 24.16,
+     "end": 24.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.5,
+   "end": 25.55,
+   "text": "veio tão rápido?",
+   "words": [
+    {
+     "word": "veio",
+     "start": 24.5,
+     "end": 24.66
+    },
+    {
+     "word": "tão",
+     "start": 24.66,
+     "end": 24.82
+    },
+    {
+     "word": "rápido?",
+     "start": 24.82,
+     "end": 25.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.52,
+   "end": 32.13,
+   "text": "Qual",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 31.52,
+     "end": 32.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.51,
+   "end": 37.66,
+   "text": "o item que é, mano?",
+   "words": [
+    {
+     "word": "o",
+     "start": 36.51,
+     "end": 36.67
+    },
+    {
+     "word": "item",
+     "start": 36.67,
+     "end": 36.83
+    },
+    {
+     "word": "que",
+     "start": 36.83,
+     "end": 36.99
+    },
+    {
+     "word": "é,",
+     "start": 36.99,
+     "end": 37.17
+    },
+    {
+     "word": "mano?",
+     "start": 37.23,
+     "end": 37.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.73,
+   "end": 38.71,
+   "text": "A poção dele faz",
+   "words": [
+    {
+     "word": "A",
+     "start": 37.73,
+     "end": 37.83
+    },
+    {
+     "word": "poção",
+     "start": 37.83,
+     "end": 38.21
+    },
+    {
+     "word": "dele",
+     "start": 38.21,
+     "end": 38.47
+    },
+    {
+     "word": "faz",
+     "start": 38.47,
+     "end": 38.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.75,
+   "end": 39.78,
+   "text": "isso? Qual a poção?",
+   "words": [
+    {
+     "word": "isso?",
+     "start": 38.75,
+     "end": 38.97
+    },
+    {
+     "word": "Qual",
+     "start": 39.05,
+     "end": 39.17
+    },
+    {
+     "word": "a",
+     "start": 39.17,
+     "end": 39.33
+    },
+    {
+     "word": "poção?",
+     "start": 39.33,
+     "end": 39.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.89,
+   "end": 46.63,
+   "text": "Ah, mano, o cara",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 45.89,
+     "end": 46.25
+    },
+    {
+     "word": "mano,",
+     "start": 46.37,
+     "end": 46.43
+    },
+    {
+     "word": "o",
+     "start": 46.53,
+     "end": 46.58
+    },
+    {
+     "word": "cara",
+     "start": 46.58,
+     "end": 46.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.63,
+   "end": 47.31,
+   "text": "só ganhou porque ele",
+   "words": [
+    {
+     "word": "só",
+     "start": 46.63,
+     "end": 46.83
+    },
+    {
+     "word": "ganhou",
+     "start": 46.83,
+     "end": 47.09
+    },
+    {
+     "word": "porque",
+     "start": 47.09,
+     "end": 47.23
+    },
+    {
+     "word": "ele",
+     "start": 47.23,
+     "end": 47.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.35,
+   "end": 48.45,
+   "text": "chamou a porra do",
+   "words": [
+    {
+     "word": "chamou",
+     "start": 47.35,
+     "end": 47.73
+    },
+    {
+     "word": "a",
+     "start": 47.73,
+     "end": 47.85
+    },
+    {
+     "word": "porra",
+     "start": 47.85,
+     "end": 48.09
+    },
+    {
+     "word": "do",
+     "start": 48.09,
+     "end": 48.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.49,
+   "end": 49.46,
+   "text": "da névoa",
+   "words": [
+    {
+     "word": "da",
+     "start": 48.49,
+     "end": 48.65
+    },
+    {
+     "word": "névoa",
+     "start": 48.65,
+     "end": 49.46
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
