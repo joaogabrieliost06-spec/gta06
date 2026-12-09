@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, Brabox, Coringa, estagiário, Miata, Chaser, Cresta, Mark II, Vereda, biscoito, brinde, brasileiros, Ludmila, Pedro Henrique, chat, mano, viado",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:01:07",
+   "fim": "0:02:37",
+   "titulo": "TÔ NERVOSO, CARA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:06:20",
+   "fim": "0:07:45",
+   "titulo": "O MIATA QUE PISCA O FAROL"
+  },
+  {
+   "id": "03",
+   "inicio": "0:07:45",
+   "fim": "0:09:00",
+   "titulo": "NÃO SOU MUITO FÃ DO MIATA"
+  },
+  {
+   "id": "04",
+   "inicio": "0:13:37",
+   "fim": "0:15:07",
+   "titulo": "ELA NÃO GOSTA DE BISCOITO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:15:08",
+   "fim": "0:16:38",
+   "titulo": "UM BRINDE AOS BRASILEIROS NO JAPÃO"
+  }
+ ]
+}
