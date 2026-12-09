@@ -1,0 +1,776 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.0,
+   "text": "Sim, sim, sobe",
+   "words": [
+    {
+     "word": "Sim,",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "sim,",
+     "start": 0.22,
+     "end": 0.48
+    },
+    {
+     "word": "sobe",
+     "start": 0.74,
+     "end": 1.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.04,
+   "end": 1.91,
+   "text": "sobe, sobe",
+   "words": [
+    {
+     "word": "sobe,",
+     "start": 1.04,
+     "end": 1.2
+    },
+    {
+     "word": "sobe",
+     "start": 1.22,
+     "end": 1.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.81,
+   "end": 5.41,
+   "text": "calma",
+   "words": [
+    {
+     "word": "calma",
+     "start": 4.81,
+     "end": 5.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.87,
+   "end": 6.65,
+   "text": "eu travei, eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 5.87,
+     "end": 5.97
+    },
+    {
+     "word": "travei,",
+     "start": 5.97,
+     "end": 6.37
+    },
+    {
+     "word": "eu",
+     "start": 6.47,
+     "end": 6.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.69,
+   "end": 7.38,
+   "text": "travei",
+   "words": [
+    {
+     "word": "travei",
+     "start": 6.69,
+     "end": 7.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.92,
+   "end": 8.59,
+   "text": "a",
+   "words": [
+    {
+     "word": "a",
+     "start": 7.92,
+     "end": 8.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.93,
+   "end": 9.41,
+   "text": "mosca tá me",
+   "words": [
+    {
+     "word": "mosca",
+     "start": 8.93,
+     "end": 9.21
+    },
+    {
+     "word": "tá",
+     "start": 9.21,
+     "end": 9.33
+    },
+    {
+     "word": "me",
+     "start": 9.33,
+     "end": 9.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.45,
+   "end": 10.22,
+   "text": "mordendo",
+   "words": [
+    {
+     "word": "mordendo",
+     "start": 9.45,
+     "end": 10.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.74,
+   "end": 11.32,
+   "text": "mano, na moral não",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 10.74,
+     "end": 10.88
+    },
+    {
+     "word": "na",
+     "start": 10.96,
+     "end": 11.08
+    },
+    {
+     "word": "moral",
+     "start": 11.08,
+     "end": 11.26
+    },
+    {
+     "word": "não",
+     "start": 11.26,
+     "end": 11.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.36,
+   "end": 12.13,
+   "text": "é possível isso",
+   "words": [
+    {
+     "word": "é",
+     "start": 11.36,
+     "end": 11.42
+    },
+    {
+     "word": "possível",
+     "start": 11.42,
+     "end": 11.64
+    },
+    {
+     "word": "isso",
+     "start": 11.64,
+     "end": 12.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.05,
+   "end": 33.73,
+   "text": "mano, a mosca me",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 33.05,
+     "end": 33.21
+    },
+    {
+     "word": "a",
+     "start": 33.29,
+     "end": 33.39
+    },
+    {
+     "word": "mosca",
+     "start": 33.39,
+     "end": 33.63
+    },
+    {
+     "word": "me",
+     "start": 33.63,
+     "end": 33.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.77,
+   "end": 34.61,
+   "text": "mordeu, cara, não",
+   "words": [
+    {
+     "word": "mordeu,",
+     "start": 33.77,
+     "end": 34.25
+    },
+    {
+     "word": "cara,",
+     "start": 34.35,
+     "end": 34.47
+    },
+    {
+     "word": "não",
+     "start": 34.53,
+     "end": 34.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.65,
+   "end": 35.68,
+   "text": "posso salvar o jogo",
+   "words": [
+    {
+     "word": "posso",
+     "start": 34.65,
+     "end": 34.83
+    },
+    {
+     "word": "salvar",
+     "start": 34.83,
+     "end": 35.07
+    },
+    {
+     "word": "o",
+     "start": 35.07,
+     "end": 35.19
+    },
+    {
+     "word": "jogo",
+     "start": 35.19,
+     "end": 35.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.18,
+   "end": 37.98,
+   "text": "a mosca me mordeu",
+   "words": [
+    {
+     "word": "a",
+     "start": 37.18,
+     "end": 37.3
+    },
+    {
+     "word": "mosca",
+     "start": 37.3,
+     "end": 37.54
+    },
+    {
+     "word": "me",
+     "start": 37.54,
+     "end": 37.66
+    },
+    {
+     "word": "mordeu",
+     "start": 37.66,
+     "end": 37.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.02,
+   "end": 39.0,
+   "text": "muito, aqui é, eu",
+   "words": [
+    {
+     "word": "muito,",
+     "start": 38.02,
+     "end": 38.3
+    },
+    {
+     "word": "aqui",
+     "start": 38.5,
+     "end": 38.7
+    },
+    {
+     "word": "é,",
+     "start": 38.7,
+     "end": 38.86
+    },
+    {
+     "word": "eu",
+     "start": 38.94,
+     "end": 39.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.04,
+   "end": 39.75,
+   "text": "fujo?",
+   "words": [
+    {
+     "word": "fujo?",
+     "start": 39.04,
+     "end": 39.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.12,
+   "end": 41.87,
+   "text": "Não, não, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 41.12,
+     "end": 41.3
+    },
+    {
+     "word": "não,",
+     "start": 41.34,
+     "end": 41.44
+    },
+    {
+     "word": "não",
+     "start": 41.56,
+     "end": 41.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.72,
+   "end": 48.6,
+   "text": "falei, cara, que missão era",
+   "words": [
+    {
+     "word": "falei,",
+     "start": 47.72,
+     "end": 47.92
+    },
+    {
+     "word": "cara,",
+     "start": 48.04,
+     "end": 48.14
+    },
+    {
+     "word": "que",
+     "start": 48.2,
+     "end": 48.3
+    },
+    {
+     "word": "missão",
+     "start": 48.3,
+     "end": 48.52
+    },
+    {
+     "word": "era",
+     "start": 48.52,
+     "end": 48.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.64,
+   "end": 49.54,
+   "text": "fácil, chat, é",
+   "words": [
+    {
+     "word": "fácil,",
+     "start": 48.64,
+     "end": 49.02
+    },
+    {
+     "word": "chat,",
+     "start": 49.14,
+     "end": 49.38
+    },
+    {
+     "word": "é",
+     "start": 49.46,
+     "end": 49.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.58,
+   "end": 50.21,
+   "text": "que, pô",
+   "words": [
+    {
+     "word": "que,",
+     "start": 49.58,
+     "end": 49.68
+    },
+    {
+     "word": "pô",
+     "start": 49.8,
+     "end": 50.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.62,
+   "end": 51.22,
+   "text": "é difícil",
+   "words": [
+    {
+     "word": "é",
+     "start": 50.62,
+     "end": 50.8
+    },
+    {
+     "word": "difícil",
+     "start": 50.8,
+     "end": 51.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.26,
+   "end": 51.82,
+   "text": "se encontrar",
+   "words": [
+    {
+     "word": "se",
+     "start": 51.26,
+     "end": 51.46
+    },
+    {
+     "word": "encontrar",
+     "start": 51.46,
+     "end": 51.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.86,
+   "end": 53.17,
+   "text": "no mapa, tá ligado?",
+   "words": [
+    {
+     "word": "no",
+     "start": 51.86,
+     "end": 52.0
+    },
+    {
+     "word": "mapa,",
+     "start": 52.0,
+     "end": 52.3
+    },
+    {
+     "word": "tá",
+     "start": 52.46,
+     "end": 52.51
+    },
+    {
+     "word": "ligado?",
+     "start": 52.51,
+     "end": 53.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.68,
+   "end": 54.76,
+   "text": "Tá lá, já fugimos",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 53.68,
+     "end": 53.78
+    },
+    {
+     "word": "lá,",
+     "start": 53.78,
+     "end": 53.94
+    },
+    {
+     "word": "já",
+     "start": 54.06,
+     "end": 54.16
+    },
+    {
+     "word": "fugimos",
+     "start": 54.16,
+     "end": 54.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.8,
+   "end": 55.77,
+   "text": "salvo o jogo",
+   "words": [
+    {
+     "word": "salvo",
+     "start": 54.8,
+     "end": 55.04
+    },
+    {
+     "word": "o",
+     "start": 55.04,
+     "end": 55.18
+    },
+    {
+     "word": "jogo",
+     "start": 55.18,
+     "end": 55.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.83,
+   "end": 57.67,
+   "text": "mano, é difícil, não",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 56.83,
+     "end": 56.97
+    },
+    {
+     "word": "é",
+     "start": 57.05,
+     "end": 57.13
+    },
+    {
+     "word": "difícil,",
+     "start": 57.13,
+     "end": 57.49
+    },
+    {
+     "word": "não",
+     "start": 57.61,
+     "end": 57.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.71,
+   "end": 58.45,
+   "text": "sabia se ali era",
+   "words": [
+    {
+     "word": "sabia",
+     "start": 57.71,
+     "end": 58.03
+    },
+    {
+     "word": "se",
+     "start": 58.03,
+     "end": 58.19
+    },
+    {
+     "word": "ali",
+     "start": 58.19,
+     "end": 58.37
+    },
+    {
+     "word": "era",
+     "start": 58.37,
+     "end": 58.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.49,
+   "end": 59.33,
+   "text": "dentro ou era fora",
+   "words": [
+    {
+     "word": "dentro",
+     "start": 58.49,
+     "end": 58.75
+    },
+    {
+     "word": "ou",
+     "start": 58.75,
+     "end": 58.89
+    },
+    {
+     "word": "era",
+     "start": 58.89,
+     "end": 58.99
+    },
+    {
+     "word": "fora",
+     "start": 58.99,
+     "end": 59.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.37,
+   "end": 60.28,
+   "text": "da mansão",
+   "words": [
+    {
+     "word": "da",
+     "start": 59.37,
+     "end": 59.51
+    },
+    {
+     "word": "mansão",
+     "start": 59.51,
+     "end": 60.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.74,
+   "end": 62.61,
+   "text": "porra, mano",
+   "words": [
+    {
+     "word": "porra,",
+     "start": 61.74,
+     "end": 62.12
+    },
+    {
+     "word": "mano",
+     "start": 62.2,
+     "end": 62.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.42,
+   "end": 64.44,
+   "text": "é só dos esgotos",
+   "words": [
+    {
+     "word": "é",
+     "start": 63.42,
+     "end": 63.58
+    },
+    {
+     "word": "só",
+     "start": 63.58,
+     "end": 63.72
+    },
+    {
+     "word": "dos",
+     "start": 63.72,
+     "end": 63.96
+    },
+    {
+     "word": "esgotos",
+     "start": 63.96,
+     "end": 64.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.48,
+   "end": 65.06,
+   "text": "não, a pior missão",
+   "words": [
+    {
+     "word": "não,",
+     "start": 64.48,
+     "end": 64.58
+    },
+    {
+     "word": "a",
+     "start": 64.6,
+     "end": 64.7
+    },
+    {
+     "word": "pior",
+     "start": 64.7,
+     "end": 64.86
+    },
+    {
+     "word": "missão",
+     "start": 64.86,
+     "end": 65.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.1,
+   "end": 65.66,
+   "text": "desse jogo é",
+   "words": [
+    {
+     "word": "desse",
+     "start": 65.1,
+     "end": 65.26
+    },
+    {
+     "word": "jogo",
+     "start": 65.26,
+     "end": 65.54
+    },
+    {
+     "word": "é",
+     "start": 65.54,
+     "end": 65.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.7,
+   "end": 66.89,
+   "text": "a cidade perdida",
+   "words": [
+    {
+     "word": "a",
+     "start": 65.7,
+     "end": 65.8
+    },
+    {
+     "word": "cidade",
+     "start": 65.8,
+     "end": 66.1
+    },
+    {
+     "word": "perdida",
+     "start": 66.1,
+     "end": 66.89
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
