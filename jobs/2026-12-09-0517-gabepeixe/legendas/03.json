@@ -1,0 +1,2199 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.67,
+   "text": "Fica com mão",
+   "words": [
+    {
+     "word": "Fica",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": "com",
+     "start": 0.14,
+     "end": 0.28
+    },
+    {
+     "word": "mão",
+     "start": 0.28,
+     "end": 0.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.96,
+   "end": 1.64,
+   "text": "quebrei o dedo, bati",
+   "words": [
+    {
+     "word": "quebrei",
+     "start": 0.96,
+     "end": 1.26
+    },
+    {
+     "word": "o",
+     "start": 1.26,
+     "end": 1.32
+    },
+    {
+     "word": "dedo,",
+     "start": 1.32,
+     "end": 1.46
+    },
+    {
+     "word": "bati",
+     "start": 1.54,
+     "end": 1.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.68,
+   "end": 3.15,
+   "text": "a moto no guard-rail",
+   "words": [
+    {
+     "word": "a",
+     "start": 1.68,
+     "end": 1.78
+    },
+    {
+     "word": "moto",
+     "start": 1.78,
+     "end": 2.02
+    },
+    {
+     "word": "no",
+     "start": 2.02,
+     "end": 2.4
+    },
+    {
+     "word": "guard-rail",
+     "start": 2.4,
+     "end": 3.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.54,
+   "end": 4.18,
+   "text": "o dedo quebrou",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.54,
+     "end": 3.92
+    },
+    {
+     "word": "dedo",
+     "start": 3.92,
+     "end": 4.0
+    },
+    {
+     "word": "quebrou",
+     "start": 4.0,
+     "end": 4.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.22,
+   "end": 4.74,
+   "text": "pra dentro aqui",
+   "words": [
+    {
+     "word": "pra",
+     "start": 4.22,
+     "end": 4.32
+    },
+    {
+     "word": "dentro",
+     "start": 4.32,
+     "end": 4.54
+    },
+    {
+     "word": "aqui",
+     "start": 4.54,
+     "end": 4.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.78,
+   "end": 5.93,
+   "text": "a cena Tô falando",
+   "words": [
+    {
+     "word": "a",
+     "start": 4.78,
+     "end": 4.88
+    },
+    {
+     "word": "cena",
+     "start": 4.88,
+     "end": 5.06
+    },
+    {
+     "word": "Tô",
+     "start": 5.06,
+     "end": 5.44
+    },
+    {
+     "word": "falando",
+     "start": 5.44,
+     "end": 5.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.86,
+   "end": 7.67,
+   "text": "tô louco",
+   "words": [
+    {
+     "word": "tô",
+     "start": 6.86,
+     "end": 7.02
+    },
+    {
+     "word": "louco",
+     "start": 7.02,
+     "end": 7.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.78,
+   "end": 8.5,
+   "text": "e esse aqui cortou",
+   "words": [
+    {
+     "word": "e",
+     "start": 7.78,
+     "end": 7.94
+    },
+    {
+     "word": "esse",
+     "start": 7.94,
+     "end": 8.12
+    },
+    {
+     "word": "aqui",
+     "start": 8.12,
+     "end": 8.26
+    },
+    {
+     "word": "cortou",
+     "start": 8.26,
+     "end": 8.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.54,
+   "end": 9.74,
+   "text": "no meio Feio, seis",
+   "words": [
+    {
+     "word": "no",
+     "start": 8.54,
+     "end": 8.62
+    },
+    {
+     "word": "meio",
+     "start": 8.62,
+     "end": 8.82
+    },
+    {
+     "word": "Feio,",
+     "start": 8.82,
+     "end": 9.3
+    },
+    {
+     "word": "seis",
+     "start": 9.5,
+     "end": 9.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.78,
+   "end": 10.5,
+   "text": "meses sem trampar",
+   "words": [
+    {
+     "word": "meses",
+     "start": 9.78,
+     "end": 10.02
+    },
+    {
+     "word": "sem",
+     "start": 10.02,
+     "end": 10.2
+    },
+    {
+     "word": "trampar",
+     "start": 10.2,
+     "end": 10.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.54,
+   "end": 11.4,
+   "text": "já, seis meses sem",
+   "words": [
+    {
+     "word": "já,",
+     "start": 10.54,
+     "end": 10.7
+    },
+    {
+     "word": "seis",
+     "start": 10.78,
+     "end": 11.02
+    },
+    {
+     "word": "meses",
+     "start": 11.02,
+     "end": 11.26
+    },
+    {
+     "word": "sem",
+     "start": 11.26,
+     "end": 11.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.44,
+   "end": 12.47,
+   "text": "trampar Isso",
+   "words": [
+    {
+     "word": "trampar",
+     "start": 11.44,
+     "end": 11.82
+    },
+    {
+     "word": "Isso",
+     "start": 11.82,
+     "end": 12.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.53,
+   "end": 13.14,
+   "text": "aqui ó",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 12.53,
+     "end": 12.71
+    },
+    {
+     "word": "ó",
+     "start": 12.71,
+     "end": 13.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.47,
+   "end": 14.41,
+   "text": "é que voltou já",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.47,
+     "end": 13.59
+    },
+    {
+     "word": "que",
+     "start": 13.59,
+     "end": 13.69
+    },
+    {
+     "word": "voltou",
+     "start": 13.69,
+     "end": 14.03
+    },
+    {
+     "word": "já",
+     "start": 14.03,
+     "end": 14.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.45,
+   "end": 15.17,
+   "text": "foi em junho",
+   "words": [
+    {
+     "word": "foi",
+     "start": 14.45,
+     "end": 14.59
+    },
+    {
+     "word": "em",
+     "start": 14.59,
+     "end": 14.71
+    },
+    {
+     "word": "junho",
+     "start": 14.71,
+     "end": 15.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.21,
+   "end": 16.29,
+   "text": "Mas tá seis meses",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 15.21,
+     "end": 15.69
+    },
+    {
+     "word": "tá",
+     "start": 15.69,
+     "end": 15.85
+    },
+    {
+     "word": "seis",
+     "start": 15.85,
+     "end": 16.11
+    },
+    {
+     "word": "meses",
+     "start": 16.11,
+     "end": 16.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.33,
+   "end": 17.17,
+   "text": "desempregado ou seis",
+   "words": [
+    {
+     "word": "desempregado",
+     "start": 16.33,
+     "end": 16.93
+    },
+    {
+     "word": "ou",
+     "start": 16.93,
+     "end": 17.03
+    },
+    {
+     "word": "seis",
+     "start": 17.03,
+     "end": 17.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.21,
+   "end": 18.1,
+   "text": "meses de seguro?",
+   "words": [
+    {
+     "word": "meses",
+     "start": 17.21,
+     "end": 17.43
+    },
+    {
+     "word": "de",
+     "start": 17.43,
+     "end": 17.55
+    },
+    {
+     "word": "seguro?",
+     "start": 17.55,
+     "end": 18.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.91,
+   "end": 19.57,
+   "text": "Desempregado Eu",
+   "words": [
+    {
+     "word": "Desempregado",
+     "start": 18.91,
+     "end": 19.27
+    },
+    {
+     "word": "Eu",
+     "start": 19.27,
+     "end": 19.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.61,
+   "end": 20.67,
+   "text": "tinha acabado de entrar numa outra",
+   "words": [
+    {
+     "word": "tinha",
+     "start": 19.61,
+     "end": 19.75
+    },
+    {
+     "word": "acabado",
+     "start": 19.75,
+     "end": 20.05
+    },
+    {
+     "word": "de",
+     "start": 20.05,
+     "end": 20.15
+    },
+    {
+     "word": "entrar",
+     "start": 20.15,
+     "end": 20.33
+    },
+    {
+     "word": "numa",
+     "start": 20.33,
+     "end": 20.51
+    },
+    {
+     "word": "outra",
+     "start": 20.51,
+     "end": 20.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.71,
+   "end": 21.43,
+   "text": "fábrica, fiquei três",
+   "words": [
+    {
+     "word": "fábrica,",
+     "start": 20.71,
+     "end": 21.09
+    },
+    {
+     "word": "fiquei",
+     "start": 21.15,
+     "end": 21.29
+    },
+    {
+     "word": "três",
+     "start": 21.29,
+     "end": 21.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.47,
+   "end": 23.95,
+   "text": "dias e bati a mão",
+   "words": [
+    {
+     "word": "dias",
+     "start": 21.47,
+     "end": 21.67
+    },
+    {
+     "word": "e",
+     "start": 21.67,
+     "end": 21.75
+    },
+    {
+     "word": "bati",
+     "start": 21.75,
+     "end": 21.91
+    },
+    {
+     "word": "a",
+     "start": 21.91,
+     "end": 22.01
+    },
+    {
+     "word": "mão",
+     "start": 22.01,
+     "end": 23.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.99,
+   "end": 24.85,
+   "text": "É, prioridades",
+   "words": [
+    {
+     "word": "É,",
+     "start": 23.99,
+     "end": 24.09
+    },
+    {
+     "word": "prioridades",
+     "start": 24.17,
+     "end": 24.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.89,
+   "end": 25.79,
+   "text": "Prioridades Ah",
+   "words": [
+    {
+     "word": "Prioridades",
+     "start": 24.89,
+     "end": 25.51
+    },
+    {
+     "word": "Ah",
+     "start": 25.51,
+     "end": 25.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.83,
+   "end": 27.47,
+   "text": "gente zerou pelo menos Quatro",
+   "words": [
+    {
+     "word": "gente",
+     "start": 25.83,
+     "end": 25.89
+    },
+    {
+     "word": "zerou",
+     "start": 25.89,
+     "end": 26.25
+    },
+    {
+     "word": "pelo",
+     "start": 26.25,
+     "end": 26.43
+    },
+    {
+     "word": "menos",
+     "start": 26.43,
+     "end": 26.75
+    },
+    {
+     "word": "Quatro",
+     "start": 27.15,
+     "end": 27.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.51,
+   "end": 28.05,
+   "text": "dias Tá ganhando",
+   "words": [
+    {
+     "word": "dias",
+     "start": 27.51,
+     "end": 27.69
+    },
+    {
+     "word": "Tá",
+     "start": 27.69,
+     "end": 27.89
+    },
+    {
+     "word": "ganhando",
+     "start": 27.89,
+     "end": 28.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.09,
+   "end": 28.85,
+   "text": "como agora?",
+   "words": [
+    {
+     "word": "como",
+     "start": 28.09,
+     "end": 28.35
+    },
+    {
+     "word": "agora?",
+     "start": 28.35,
+     "end": 28.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.89,
+   "end": 29.37,
+   "text": "Tá ganhando?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 28.89,
+     "end": 29.01
+    },
+    {
+     "word": "ganhando?",
+     "start": 29.01,
+     "end": 29.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.41,
+   "end": 30.55,
+   "text": "Não, tem que ficar",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 29.41,
+     "end": 29.51
+    },
+    {
+     "word": "tem",
+     "start": 29.59,
+     "end": 29.93
+    },
+    {
+     "word": "que",
+     "start": 29.93,
+     "end": 30.47
+    },
+    {
+     "word": "ficar",
+     "start": 30.47,
+     "end": 30.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.59,
+   "end": 31.19,
+   "text": "em casa",
+   "words": [
+    {
+     "word": "em",
+     "start": 30.59,
+     "end": 30.73
+    },
+    {
+     "word": "casa",
+     "start": 30.73,
+     "end": 31.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.45,
+   "end": 32.68,
+   "text": "coçando, o dia inteiro",
+   "words": [
+    {
+     "word": "coçando,",
+     "start": 31.45,
+     "end": 31.73
+    },
+    {
+     "word": "o",
+     "start": 32.04,
+     "end": 32.32
+    },
+    {
+     "word": "dia",
+     "start": 32.32,
+     "end": 32.37
+    },
+    {
+     "word": "inteiro",
+     "start": 32.37,
+     "end": 32.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.72,
+   "end": 33.68,
+   "text": "Tô bancando, né?",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 32.72,
+     "end": 32.86
+    },
+    {
+     "word": "bancando,",
+     "start": 32.86,
+     "end": 33.28
+    },
+    {
+     "word": "né?",
+     "start": 33.38,
+     "end": 33.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.04,
+   "end": 34.49,
+   "text": "Como é que",
+   "words": [
+    {
+     "word": "Como",
+     "start": 34.04,
+     "end": 34.32
+    },
+    {
+     "word": "é",
+     "start": 34.32,
+     "end": 34.44
+    },
+    {
+     "word": "que",
+     "start": 34.44,
+     "end": 34.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.48,
+   "end": 34.96,
+   "text": "minha mãe é?",
+   "words": [
+    {
+     "word": "minha",
+     "start": 34.48,
+     "end": 34.62
+    },
+    {
+     "word": "mãe",
+     "start": 34.62,
+     "end": 34.76
+    },
+    {
+     "word": "é?",
+     "start": 34.76,
+     "end": 34.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.0,
+   "end": 35.83,
+   "text": "Você vê que",
+   "words": [
+    {
+     "word": "Você",
+     "start": 35.0,
+     "end": 35.06
+    },
+    {
+     "word": "vê",
+     "start": 35.06,
+     "end": 35.22
+    },
+    {
+     "word": "que",
+     "start": 35.22,
+     "end": 35.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.48,
+   "end": 37.25,
+   "text": "Parceria, né, João?",
+   "words": [
+    {
+     "word": "Parceria,",
+     "start": 36.48,
+     "end": 36.76
+    },
+    {
+     "word": "né,",
+     "start": 36.86,
+     "end": 36.91
+    },
+    {
+     "word": "João?",
+     "start": 36.91,
+     "end": 37.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.72,
+   "end": 38.4,
+   "text": "É, mas no final",
+   "words": [
+    {
+     "word": "É,",
+     "start": 37.72,
+     "end": 37.84
+    },
+    {
+     "word": "mas",
+     "start": 37.94,
+     "end": 37.99
+    },
+    {
+     "word": "no",
+     "start": 37.99,
+     "end": 38.16
+    },
+    {
+     "word": "final",
+     "start": 38.16,
+     "end": 38.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.44,
+   "end": 39.26,
+   "text": "tem que fazer",
+   "words": [
+    {
+     "word": "tem",
+     "start": 38.44,
+     "end": 38.94
+    },
+    {
+     "word": "que",
+     "start": 38.94,
+     "end": 39.08
+    },
+    {
+     "word": "fazer",
+     "start": 39.08,
+     "end": 39.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.3,
+   "end": 40.34,
+   "text": "a boa também, não faz, não?",
+   "words": [
+    {
+     "word": "a",
+     "start": 39.3,
+     "end": 39.46
+    },
+    {
+     "word": "boa",
+     "start": 39.46,
+     "end": 39.62
+    },
+    {
+     "word": "também,",
+     "start": 39.62,
+     "end": 39.88
+    },
+    {
+     "word": "não",
+     "start": 39.98,
+     "end": 40.03
+    },
+    {
+     "word": "faz,",
+     "start": 40.03,
+     "end": 40.18
+    },
+    {
+     "word": "não?",
+     "start": 40.26,
+     "end": 40.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.38,
+   "end": 41.21,
+   "text": "Sempre faz, cara",
+   "words": [
+    {
+     "word": "Sempre",
+     "start": 40.38,
+     "end": 40.52
+    },
+    {
+     "word": "faz,",
+     "start": 40.52,
+     "end": 40.76
+    },
+    {
+     "word": "cara",
+     "start": 40.86,
+     "end": 41.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.36,
+   "end": 41.96,
+   "text": "Lógico",
+   "words": [
+    {
+     "word": "Lógico",
+     "start": 41.36,
+     "end": 41.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.28,
+   "end": 44.86,
+   "text": "Ei, Corinho",
+   "words": [
+    {
+     "word": "Ei,",
+     "start": 44.28,
+     "end": 44.56
+    },
+    {
+     "word": "Corinho",
+     "start": 44.64,
+     "end": 44.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.9,
+   "end": 45.72,
+   "text": "consegue mandar um salve aqui",
+   "words": [
+    {
+     "word": "consegue",
+     "start": 44.9,
+     "end": 45.08
+    },
+    {
+     "word": "mandar",
+     "start": 45.08,
+     "end": 45.32
+    },
+    {
+     "word": "um",
+     "start": 45.32,
+     "end": 45.5
+    },
+    {
+     "word": "salve",
+     "start": 45.5,
+     "end": 45.66
+    },
+    {
+     "word": "aqui",
+     "start": 45.66,
+     "end": 45.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.76,
+   "end": 46.91,
+   "text": "pro parceiro? Lógico, irmão",
+   "words": [
+    {
+     "word": "pro",
+     "start": 45.76,
+     "end": 45.88
+    },
+    {
+     "word": "parceiro?",
+     "start": 45.88,
+     "end": 46.18
+    },
+    {
+     "word": "Lógico,",
+     "start": 46.22,
+     "end": 46.32
+    },
+    {
+     "word": "irmão",
+     "start": 46.42,
+     "end": 46.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.18,
+   "end": 47.66,
+   "text": "Mas",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 47.18,
+     "end": 47.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.7,
+   "end": 48.33,
+   "text": "eu acho que ele tem que ir lá",
+   "words": [
+    {
+     "word": "eu",
+     "start": 47.7,
+     "end": 47.8
+    },
+    {
+     "word": "acho",
+     "start": 47.8,
+     "end": 47.85
+    },
+    {
+     "word": "que",
+     "start": 47.85,
+     "end": 47.92
+    },
+    {
+     "word": "ele",
+     "start": 47.92,
+     "end": 48.02
+    },
+    {
+     "word": "tem",
+     "start": 48.02,
+     "end": 48.1
+    },
+    {
+     "word": "que",
+     "start": 48.1,
+     "end": 48.18
+    },
+    {
+     "word": "ir",
+     "start": 48.18,
+     "end": 48.28
+    },
+    {
+     "word": "lá",
+     "start": 48.28,
+     "end": 48.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.36,
+   "end": 48.98,
+   "text": "num negócio",
+   "words": [
+    {
+     "word": "num",
+     "start": 48.36,
+     "end": 48.66
+    },
+    {
+     "word": "negócio",
+     "start": 48.66,
+     "end": 48.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.02,
+   "end": 49.89,
+   "text": "da empreiteira dele",
+   "words": [
+    {
+     "word": "da",
+     "start": 49.02,
+     "end": 49.16
+    },
+    {
+     "word": "empreiteira",
+     "start": 49.16,
+     "end": 49.46
+    },
+    {
+     "word": "dele",
+     "start": 49.46,
+     "end": 49.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.02,
+   "end": 51.15,
+   "text": "fica aí com a gente, pô",
+   "words": [
+    {
+     "word": "fica",
+     "start": 50.02,
+     "end": 50.2
+    },
+    {
+     "word": "aí",
+     "start": 50.2,
+     "end": 50.32
+    },
+    {
+     "word": "com",
+     "start": 50.32,
+     "end": 50.4
+    },
+    {
+     "word": "a",
+     "start": 50.4,
+     "end": 50.5
+    },
+    {
+     "word": "gente,",
+     "start": 50.5,
+     "end": 50.64
+    },
+    {
+     "word": "pô",
+     "start": 50.76,
+     "end": 51.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.11,
+   "end": 54.59,
+   "text": "Não, eu falava",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 54.11,
+     "end": 54.29
+    },
+    {
+     "word": "eu",
+     "start": 54.39,
+     "end": 54.47
+    },
+    {
+     "word": "falava",
+     "start": 54.47,
+     "end": 54.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.63,
+   "end": 55.37,
+   "text": "assim, eu pedi pra",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 54.63,
+     "end": 54.75
+    },
+    {
+     "word": "eu",
+     "start": 54.83,
+     "end": 54.93
+    },
+    {
+     "word": "pedi",
+     "start": 54.93,
+     "end": 55.25
+    },
+    {
+     "word": "pra",
+     "start": 55.25,
+     "end": 55.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.41,
+   "end": 57.27,
+   "text": "ir embora, eu tive",
+   "words": [
+    {
+     "word": "ir",
+     "start": 55.41,
+     "end": 56.45
+    },
+    {
+     "word": "embora,",
+     "start": 56.45,
+     "end": 56.81
+    },
+    {
+     "word": "eu",
+     "start": 57.13,
+     "end": 57.18
+    },
+    {
+     "word": "tive",
+     "start": 57.18,
+     "end": 57.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.31,
+   "end": 57.91,
+   "text": "que meter um caô",
+   "words": [
+    {
+     "word": "que",
+     "start": 57.31,
+     "end": 57.39
+    },
+    {
+     "word": "meter",
+     "start": 57.39,
+     "end": 57.59
+    },
+    {
+     "word": "um",
+     "start": 57.59,
+     "end": 57.71
+    },
+    {
+     "word": "caô",
+     "start": 57.71,
+     "end": 57.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.95,
+   "end": 58.65,
+   "text": "que ia buscar um negócio",
+   "words": [
+    {
+     "word": "que",
+     "start": 57.95,
+     "end": 58.09
+    },
+    {
+     "word": "ia",
+     "start": 58.09,
+     "end": 58.19
+    },
+    {
+     "word": "buscar",
+     "start": 58.19,
+     "end": 58.39
+    },
+    {
+     "word": "um",
+     "start": 58.39,
+     "end": 58.49
+    },
+    {
+     "word": "negócio",
+     "start": 58.49,
+     "end": 58.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.69,
+   "end": 59.65,
+   "text": "na empreiteira lá",
+   "words": [
+    {
+     "word": "na",
+     "start": 58.69,
+     "end": 58.81
+    },
+    {
+     "word": "empreiteira",
+     "start": 58.81,
+     "end": 59.35
+    },
+    {
+     "word": "lá",
+     "start": 59.35,
+     "end": 59.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.69,
+   "end": 60.68,
+   "text": "E se eu for demitido, eu só vou",
+   "words": [
+    {
+     "word": "E",
+     "start": 59.69,
+     "end": 59.73
+    },
+    {
+     "word": "se",
+     "start": 59.73,
+     "end": 59.85
+    },
+    {
+     "word": "eu",
+     "start": 59.85,
+     "end": 59.9
+    },
+    {
+     "word": "for",
+     "start": 59.9,
+     "end": 60.01
+    },
+    {
+     "word": "demitido,",
+     "start": 60.01,
+     "end": 60.45
+    },
+    {
+     "word": "eu",
+     "start": 60.53,
+     "end": 60.58
+    },
+    {
+     "word": "só",
+     "start": 60.58,
+     "end": 60.63
+    },
+    {
+     "word": "vou",
+     "start": 60.63,
+     "end": 60.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.71,
+   "end": 61.55,
+   "text": "ficar sem a casa",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 60.71,
+     "end": 60.87
+    },
+    {
+     "word": "sem",
+     "start": 60.87,
+     "end": 61.05
+    },
+    {
+     "word": "a",
+     "start": 61.05,
+     "end": 61.23
+    },
+    {
+     "word": "casa",
+     "start": 61.23,
+     "end": 61.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.59,
+   "end": 62.51,
+   "text": "sem onde morar, sem",
+   "words": [
+    {
+     "word": "sem",
+     "start": 61.59,
+     "end": 61.77
+    },
+    {
+     "word": "onde",
+     "start": 61.77,
+     "end": 61.95
+    },
+    {
+     "word": "morar,",
+     "start": 61.95,
+     "end": 62.35
+    },
+    {
+     "word": "sem",
+     "start": 62.35,
+     "end": 62.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.55,
+   "end": 63.41,
+   "text": "sem dinheiro. Nossa",
+   "words": [
+    {
+     "word": "sem",
+     "start": 62.55,
+     "end": 62.681
+    },
+    {
+     "word": "dinheiro.",
+     "start": 62.681,
+     "end": 63.01
+    },
+    {
+     "word": "Nossa",
+     "start": 63.15,
+     "end": 63.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.45,
+   "end": 64.29,
+   "text": "é louco, tá doido?",
+   "words": [
+    {
+     "word": "é",
+     "start": 63.45,
+     "end": 63.57
+    },
+    {
+     "word": "louco,",
+     "start": 63.57,
+     "end": 63.83
+    },
+    {
+     "word": "tá",
+     "start": 63.93,
+     "end": 64.03
+    },
+    {
+     "word": "doido?",
+     "start": 64.03,
+     "end": 64.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.33,
+   "end": 65.3,
+   "text": "Tá tranquilo, cara",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 64.33,
+     "end": 64.37
+    },
+    {
+     "word": "tranquilo,",
+     "start": 64.37,
+     "end": 64.87
+    },
+    {
+     "word": "cara",
+     "start": 64.89,
+     "end": 65.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.67,
+   "end": 66.85,
+   "text": "Não, mas já saí já",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 65.67,
+     "end": 65.81
+    },
+    {
+     "word": "mas",
+     "start": 65.91,
+     "end": 66.05
+    },
+    {
+     "word": "já",
+     "start": 66.05,
+     "end": 66.21
+    },
+    {
+     "word": "saí",
+     "start": 66.21,
+     "end": 66.53
+    },
+    {
+     "word": "já",
+     "start": 66.53,
+     "end": 66.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.89,
+   "end": 67.39,
+   "text": "filho, não vai fazer",
+   "words": [
+    {
+     "word": "filho,",
+     "start": 66.89,
+     "end": 66.97
+    },
+    {
+     "word": "não",
+     "start": 66.97,
+     "end": 67.13
+    },
+    {
+     "word": "vai",
+     "start": 67.13,
+     "end": 67.21
+    },
+    {
+     "word": "fazer",
+     "start": 67.21,
+     "end": 67.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.43,
+   "end": 68.25,
+   "text": "não. Qual que é o nome?",
+   "words": [
+    {
+     "word": "não.",
+     "start": 67.43,
+     "end": 67.55
+    },
+    {
+     "word": "Qual",
+     "start": 67.57,
+     "end": 67.69
+    },
+    {
+     "word": "que",
+     "start": 67.69,
+     "end": 67.79
+    },
+    {
+     "word": "é",
+     "start": 67.79,
+     "end": 67.89
+    },
+    {
+     "word": "o",
+     "start": 67.89,
+     "end": 67.99
+    },
+    {
+     "word": "nome?",
+     "start": 67.99,
+     "end": 68.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.29,
+   "end": 68.77,
+   "text": "Pode chamar",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 68.29,
+     "end": 68.55
+    },
+    {
+     "word": "chamar",
+     "start": 68.55,
+     "end": 68.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.81,
+   "end": 69.36,
+   "text": "de China, porque",
+   "words": [
+    {
+     "word": "de",
+     "start": 68.81,
+     "end": 68.93
+    },
+    {
+     "word": "China,",
+     "start": 68.93,
+     "end": 69.07
+    },
+    {
+     "word": "porque",
+     "start": 69.31,
+     "end": 69.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.37,
+   "end": 69.97,
+   "text": "é China",
+   "words": [
+    {
+     "word": "é",
+     "start": 69.37,
+     "end": 69.51
+    },
+    {
+     "word": "China",
+     "start": 69.51,
+     "end": 69.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.29,
+   "end": 73.18,
+   "text": "E aí, China, aqui",
+   "words": [
+    {
+     "word": "E",
+     "start": 72.29,
+     "end": 72.47
+    },
+    {
+     "word": "aí,",
+     "start": 72.47,
+     "end": 72.57
+    },
+    {
+     "word": "China,",
+     "start": 72.77,
+     "end": 72.95
+    },
+    {
+     "word": "aqui",
+     "start": 73.13,
+     "end": 73.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.21,
+   "end": 73.81,
+   "text": "é o Coringa, irmão",
+   "words": [
+    {
+     "word": "é",
+     "start": 73.21,
+     "end": 73.27
+    },
+    {
+     "word": "o",
+     "start": 73.27,
+     "end": 73.37
+    },
+    {
+     "word": "Coringa,",
+     "start": 73.37,
+     "end": 73.65
+    },
+    {
+     "word": "irmão",
+     "start": 73.69,
+     "end": 73.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.85,
+   "end": 74.81,
+   "text": "Eu só vou te mandar um abração",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 73.85,
+     "end": 73.99
+    },
+    {
+     "word": "só",
+     "start": 73.99,
+     "end": 74.04
+    },
+    {
+     "word": "vou",
+     "start": 74.04,
+     "end": 74.15
+    },
+    {
+     "word": "te",
+     "start": 74.15,
+     "end": 74.23
+    },
+    {
+     "word": "mandar",
+     "start": 74.23,
+     "end": 74.39
+    },
+    {
+     "word": "um",
+     "start": 74.39,
+     "end": 74.49
+    },
+    {
+     "word": "abração",
+     "start": 74.49,
+     "end": 74.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.85,
+   "end": 75.45,
+   "text": "aí",
+   "words": [
+    {
+     "word": "aí",
+     "start": 74.85,
+     "end": 75.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.53,
+   "end": 76.97,
+   "text": "Tamo junto, é nóis",
+   "words": [
+    {
+     "word": "Tamo",
+     "start": 75.53,
+     "end": 75.75
+    },
+    {
+     "word": "junto,",
+     "start": 75.75,
+     "end": 76.01
+    },
+    {
+     "word": "é",
+     "start": 76.33,
+     "end": 76.45
+    },
+    {
+     "word": "nóis",
+     "start": 76.45,
+     "end": 76.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.01,
+   "end": 77.61,
+   "text": "Valeu",
+   "words": [
+    {
+     "word": "Valeu",
+     "start": 77.01,
+     "end": 77.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 77.92,
+   "end": 78.96,
+   "text": "Ah, eu vou dar uma sentada aqui",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 77.92,
+     "end": 78.02
+    },
+    {
+     "word": "eu",
+     "start": 78.1,
+     "end": 78.15
+    },
+    {
+     "word": "vou",
+     "start": 78.15,
+     "end": 78.22
+    },
+    {
+     "word": "dar",
+     "start": 78.22,
+     "end": 78.28
+    },
+    {
+     "word": "uma",
+     "start": 78.28,
+     "end": 78.36
+    },
+    {
+     "word": "sentada",
+     "start": 78.36,
+     "end": 78.76
+    },
+    {
+     "word": "aqui",
+     "start": 78.76,
+     "end": 78.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.0,
+   "end": 79.74,
+   "text": "conversar com ele",
+   "words": [
+    {
+     "word": "conversar",
+     "start": 79.0,
+     "end": 79.357
+    },
+    {
+     "word": "com",
+     "start": 79.357,
+     "end": 79.5
+    },
+    {
+     "word": "ele",
+     "start": 79.5,
+     "end": 79.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 79.78,
+   "end": 80.32,
+   "text": "Fica à vontade",
+   "words": [
+    {
+     "word": "Fica",
+     "start": 79.78,
+     "end": 79.84
+    },
+    {
+     "word": "à",
+     "start": 79.84,
+     "end": 79.9
+    },
+    {
+     "word": "vontade",
+     "start": 79.9,
+     "end": 80.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.36,
+   "end": 80.94,
+   "text": "querido. Mano, tem",
+   "words": [
+    {
+     "word": "querido.",
+     "start": 80.36,
+     "end": 80.42
+    },
+    {
+     "word": "Mano,",
+     "start": 80.56,
+     "end": 80.84
+    },
+    {
+     "word": "tem",
+     "start": 80.86,
+     "end": 80.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.98,
+   "end": 81.63,
+   "text": "certeza que vai te",
+   "words": [
+    {
+     "word": "certeza",
+     "start": 80.98,
+     "end": 81.26
+    },
+    {
+     "word": "que",
+     "start": 81.26,
+     "end": 81.44
+    },
+    {
+     "word": "vai",
+     "start": 81.44,
+     "end": 81.58
+    },
+    {
+     "word": "te",
+     "start": 81.58,
+     "end": 81.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 81.66,
+   "end": 82.26,
+   "text": "prejudicar?",
+   "words": [
+    {
+     "word": "prejudicar?",
+     "start": 81.66,
+     "end": 82.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.3,
+   "end": 83.44,
+   "text": "Mano, já fui embora, não tem como",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 82.3,
+     "end": 82.54
+    },
+    {
+     "word": "já",
+     "start": 82.58,
+     "end": 82.68
+    },
+    {
+     "word": "fui",
+     "start": 82.68,
+     "end": 82.86
+    },
+    {
+     "word": "embora,",
+     "start": 82.86,
+     "end": 83.16
+    },
+    {
+     "word": "não",
+     "start": 83.16,
+     "end": 83.21
+    },
+    {
+     "word": "tem",
+     "start": 83.21,
+     "end": 83.3
+    },
+    {
+     "word": "como",
+     "start": 83.3,
+     "end": 83.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.48,
+   "end": 84.22,
+   "text": "voltar, mas não",
+   "words": [
+    {
+     "word": "voltar,",
+     "start": 83.48,
+     "end": 83.78
+    },
+    {
+     "word": "mas",
+     "start": 83.88,
+     "end": 84.0
+    },
+    {
+     "word": "não",
+     "start": 84.0,
+     "end": 84.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.26,
+   "end": 85.41,
+   "text": "Já pedi pra ir embora, gente",
+   "words": [
+    {
+     "word": "Já",
+     "start": 84.26,
+     "end": 84.32
+    },
+    {
+     "word": "pedi",
+     "start": 84.32,
+     "end": 84.5
+    },
+    {
+     "word": "pra",
+     "start": 84.5,
+     "end": 84.6
+    },
+    {
+     "word": "ir",
+     "start": 84.6,
+     "end": 84.72
+    },
+    {
+     "word": "embora,",
+     "start": 84.72,
+     "end": 84.86
+    },
+    {
+     "word": "gente",
+     "start": 85.02,
+     "end": 85.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.38,
+   "end": 87.04,
+   "text": "Prejudicar, cara? Vai",
+   "words": [
+    {
+     "word": "Prejudicar,",
+     "start": 86.38,
+     "end": 86.66
+    },
+    {
+     "word": "cara?",
+     "start": 86.68,
+     "end": 86.8
+    },
+    {
+     "word": "Vai",
+     "start": 86.88,
+     "end": 87.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.08,
+   "end": 88.24,
+   "text": "porque eu já tô prejudicado, tá",
+   "words": [
+    {
+     "word": "porque",
+     "start": 87.08,
+     "end": 87.22
+    },
+    {
+     "word": "eu",
+     "start": 87.22,
+     "end": 87.32
+    },
+    {
+     "word": "já",
+     "start": 87.32,
+     "end": 87.37
+    },
+    {
+     "word": "tô",
+     "start": 87.37,
+     "end": 87.46
+    },
+    {
+     "word": "prejudicado,",
+     "start": 87.46,
+     "end": 88.08
+    },
+    {
+     "word": "tá",
+     "start": 88.18,
+     "end": 88.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 88.28,
+   "end": 90.23,
+   "text": "cagado",
+   "words": [
+    {
+     "word": "cagado",
+     "start": 88.28,
+     "end": 90.23
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
