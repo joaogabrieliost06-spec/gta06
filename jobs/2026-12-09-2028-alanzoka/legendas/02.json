@@ -1,0 +1,107 @@
+{
+ "segments": [
+  {
+   "start": 3.56,
+   "end": 5.09,
+   "text": "Explodiu, morreu",
+   "words": [
+    {
+     "word": "Explodiu,",
+     "start": 3.56,
+     "end": 4.1
+    },
+    {
+     "word": "morreu",
+     "start": 4.26,
+     "end": 5.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.85,
+   "end": 26.96,
+   "text": "e aí",
+   "words": [
+    {
+     "word": "e",
+     "start": 25.85,
+     "end": 26.41
+    },
+    {
+     "word": "aí",
+     "start": 26.41,
+     "end": 26.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.85,
+   "end": 28.72,
+   "text": "e aí",
+   "words": [
+    {
+     "word": "e",
+     "start": 27.85,
+     "end": 28.07
+    },
+    {
+     "word": "aí",
+     "start": 28.07,
+     "end": 28.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.33,
+   "end": 30.98,
+   "text": "GG?",
+   "words": [
+    {
+     "word": "GG?",
+     "start": 30.33,
+     "end": 30.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.57,
+   "end": 33.85,
+   "text": "Explodiu o demônio",
+   "words": [
+    {
+     "word": "Explodiu",
+     "start": 32.57,
+     "end": 33.13
+    },
+    {
+     "word": "o",
+     "start": 33.13,
+     "end": 33.25
+    },
+    {
+     "word": "demônio",
+     "start": 33.25,
+     "end": 33.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.89,
+   "end": 34.49,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 33.89,
+     "end": 34.49
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
