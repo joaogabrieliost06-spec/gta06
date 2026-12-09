@@ -24,8 +24,8 @@
 - **Hashtags:** #gabepeixe #japao #leilao #cortesdelive #shorts
 - **Thumbnail:** Gabe sério + texto "20 MIL CARROS"
 
-## 05: Skyline de 3 milhões de reais
-- **Título:** "SKYLINE DE 3 MILHÕES DE REAIS" 🤯 gabepeixe
-- **Descrição:** No sistema do leilão, o Gabe descobre que um Skyline GTR chegou a 3,3 milhões de reais. Mas tem um que é imoral de bonito. Créditos: gabepeixe – https://kick.com/gabepeixe
+## 05: Skyline imoral de bonito
+- **Título:** "SKYLINE IMORAL DE BONITO" 🤯 gabepeixe
+- **Descrição:** No sistema do leilão, o Gabe vê Skylines GTR de milhões e encontra um que é imoral de bonito. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #skyline #gtr #cortesdelive #shorts
-- **Thumbnail:** Gabe chocado + texto "3 MILHÕES"
+- **Thumbnail:** Gabe chocado + texto "IMORAL"
