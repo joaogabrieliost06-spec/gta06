@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, leilão, Ricardo, Ricardinho, Coringa, Brabox, Yuri, Silvia, S14, 180SX, S2000, NSX, Evo, R32, R34, GTR, RX-8, placa verde, Paraguai, chat, mano, viado",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:34",
+   "fim": "0:02:04",
+   "titulo": "EU FIQUEI COM ZERO OPÇÕES"
+  },
+  {
+   "id": "02",
+   "inicio": "0:09:01",
+   "fim": "0:10:27",
+   "titulo": "ELE SAIU DA ESCOLA SÓ PRA VIR AQUI"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:27",
+   "fim": "0:11:57",
+   "titulo": "CHEGOU O RICARDINHO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:12:29",
+   "fim": "0:13:55",
+   "titulo": "A PLACA VERDE DO JAPÃO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:12",
+   "fim": "0:18:42",
+   "titulo": "É TUDO NOSSO, IRMÃO"
+  }
+ ]
+}
