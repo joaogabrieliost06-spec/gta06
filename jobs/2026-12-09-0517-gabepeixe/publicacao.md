@@ -2,11 +2,11 @@
 
 Créditos: gabepeixe – https://kick.com/gabepeixe
 
-## 01: Bolso de talco
+## 01: Você vai pagar meu salário?
 
-**Título:** "BOLSO DE TALCO" 😂 gabepeixe
+**Título:** "VOCÊ VAI PAGAR MEU SALÁRIO?" 😂 gabepeixe
 
-**Descrição:** A galera brasileira no Japão começa a zoeira na rua e o grito de 'bolso de talco' vira piada. Créditos: gabepeixe – https://kick.com/gabepeixe
+**Descrição:** Na rua, um brasileiro que mora no Japão topa largar o trampo pra curtir com o Gabe, mas antes pergunta: se eu for demitido, você paga meu salário? Créditos: gabepeixe – https://kick.com/gabepeixe
 
 **Hashtags:** #gabepeixe #japão #brasileirosnojapão #irl #cortesdelive #shorts
 
