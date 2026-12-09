@@ -1,0 +1,650 @@
+{
+ "segments": [
+  {
+   "start": 0.43,
+   "end": 1.6,
+   "text": "Fica livre dele já",
+   "words": [
+    {
+     "word": "Fica",
+     "start": 0.43,
+     "end": 0.59
+    },
+    {
+     "word": "livre",
+     "start": 0.59,
+     "end": 0.83
+    },
+    {
+     "word": "dele",
+     "start": 0.83,
+     "end": 1.09
+    },
+    {
+     "word": "já",
+     "start": 1.09,
+     "end": 1.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.59,
+   "end": 3.47,
+   "text": "porque eu quero",
+   "words": [
+    {
+     "word": "porque",
+     "start": 2.59,
+     "end": 3.07
+    },
+    {
+     "word": "eu",
+     "start": 3.07,
+     "end": 3.33
+    },
+    {
+     "word": "quero",
+     "start": 3.33,
+     "end": 3.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.51,
+   "end": 4.11,
+   "text": "jogar o Foolish",
+   "words": [
+    {
+     "word": "jogar",
+     "start": 3.51,
+     "end": 3.73
+    },
+    {
+     "word": "o",
+     "start": 3.73,
+     "end": 3.87
+    },
+    {
+     "word": "Foolish",
+     "start": 3.87,
+     "end": 4.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.15,
+   "end": 5.52,
+   "text": "Mortals, Foolish",
+   "words": [
+    {
+     "word": "Mortals,",
+     "start": 4.15,
+     "end": 4.69
+    },
+    {
+     "word": "Foolish",
+     "start": 5.14,
+     "end": 5.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.56,
+   "end": 6.58,
+   "text": "Mortals, Foolish",
+   "words": [
+    {
+     "word": "Mortals,",
+     "start": 5.56,
+     "end": 6.08
+    },
+    {
+     "word": "Foolish",
+     "start": 6.22,
+     "end": 6.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.62,
+   "end": 7.27,
+   "text": "Mortals",
+   "words": [
+    {
+     "word": "Mortals",
+     "start": 6.62,
+     "end": 7.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.55,
+   "end": 8.35,
+   "text": "Boa noite, Alan",
+   "words": [
+    {
+     "word": "Boa",
+     "start": 7.55,
+     "end": 8.01
+    },
+    {
+     "word": "noite,",
+     "start": 8.01,
+     "end": 8.19
+    },
+    {
+     "word": "Alan",
+     "start": 8.25,
+     "end": 8.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.39,
+   "end": 8.88,
+   "text": "Joga Prime, Brea",
+   "words": [
+    {
+     "word": "Joga",
+     "start": 8.39,
+     "end": 8.53
+    },
+    {
+     "word": "Prime,",
+     "start": 8.53,
+     "end": 8.69
+    },
+    {
+     "word": "Brea",
+     "start": 8.83,
+     "end": 8.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.89,
+   "end": 10.95,
+   "text": "Plus 74, nem sei",
+   "words": [
+    {
+     "word": "Plus",
+     "start": 8.89,
+     "end": 9.03
+    },
+    {
+     "word": "74,",
+     "start": 9.03,
+     "end": 9.77
+    },
+    {
+     "word": "nem",
+     "start": 10.21,
+     "end": 10.87
+    },
+    {
+     "word": "sei",
+     "start": 10.87,
+     "end": 10.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.99,
+   "end": 11.59,
+   "text": "o que escrever, você",
+   "words": [
+    {
+     "word": "o",
+     "start": 10.99,
+     "end": 11.07
+    },
+    {
+     "word": "que",
+     "start": 11.07,
+     "end": 11.12
+    },
+    {
+     "word": "escrever,",
+     "start": 11.12,
+     "end": 11.39
+    },
+    {
+     "word": "você",
+     "start": 11.53,
+     "end": 11.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.63,
+   "end": 12.77,
+   "text": "deveria fazer uma mensagem pra mim",
+   "words": [
+    {
+     "word": "deveria",
+     "start": 11.63,
+     "end": 11.85
+    },
+    {
+     "word": "fazer",
+     "start": 11.85,
+     "end": 12.03
+    },
+    {
+     "word": "uma",
+     "start": 12.03,
+     "end": 12.15
+    },
+    {
+     "word": "mensagem",
+     "start": 12.15,
+     "end": 12.47
+    },
+    {
+     "word": "pra",
+     "start": 12.47,
+     "end": 12.65
+    },
+    {
+     "word": "mim",
+     "start": 12.65,
+     "end": 12.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.81,
+   "end": 13.97,
+   "text": "depois de 74 meses",
+   "words": [
+    {
+     "word": "depois",
+     "start": 12.81,
+     "end": 13.05
+    },
+    {
+     "word": "de",
+     "start": 13.05,
+     "end": 13.13
+    },
+    {
+     "word": "74",
+     "start": 13.13,
+     "end": 13.57
+    },
+    {
+     "word": "meses",
+     "start": 13.57,
+     "end": 13.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.01,
+   "end": 15.74,
+   "text": "A mensagem é",
+   "words": [
+    {
+     "word": "A",
+     "start": 14.01,
+     "end": 14.49
+    },
+    {
+     "word": "mensagem",
+     "start": 14.73,
+     "end": 15.23
+    },
+    {
+     "word": "é",
+     "start": 15.23,
+     "end": 15.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.81,
+   "end": 18.53,
+   "text": "nossa Alan, você",
+   "words": [
+    {
+     "word": "nossa",
+     "start": 17.81,
+     "end": 18.09
+    },
+    {
+     "word": "Alan,",
+     "start": 18.09,
+     "end": 18.35
+    },
+    {
+     "word": "você",
+     "start": 18.43,
+     "end": 18.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.57,
+   "end": 19.49,
+   "text": "é muito gostosão",
+   "words": [
+    {
+     "word": "é",
+     "start": 18.57,
+     "end": 18.67
+    },
+    {
+     "word": "muito",
+     "start": 18.67,
+     "end": 18.81
+    },
+    {
+     "word": "gostosão",
+     "start": 18.81,
+     "end": 19.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.53,
+   "end": 20.64,
+   "text": "cara, caramba",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 19.53,
+     "end": 19.69
+    },
+    {
+     "word": "caramba",
+     "start": 19.95,
+     "end": 20.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.07,
+   "end": 21.83,
+   "text": "fico muito feliz",
+   "words": [
+    {
+     "word": "fico",
+     "start": 21.07,
+     "end": 21.49
+    },
+    {
+     "word": "muito",
+     "start": 21.49,
+     "end": 21.65
+    },
+    {
+     "word": "feliz",
+     "start": 21.65,
+     "end": 21.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.87,
+   "end": 22.45,
+   "text": "de ter sub aqui",
+   "words": [
+    {
+     "word": "de",
+     "start": 21.87,
+     "end": 22.01
+    },
+    {
+     "word": "ter",
+     "start": 22.01,
+     "end": 22.09
+    },
+    {
+     "word": "sub",
+     "start": 22.09,
+     "end": 22.29
+    },
+    {
+     "word": "aqui",
+     "start": 22.29,
+     "end": 22.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.49,
+   "end": 23.45,
+   "text": "em 74 meses",
+   "words": [
+    {
+     "word": "em",
+     "start": 22.49,
+     "end": 22.61
+    },
+    {
+     "word": "74",
+     "start": 22.61,
+     "end": 23.03
+    },
+    {
+     "word": "meses",
+     "start": 23.03,
+     "end": 23.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.49,
+   "end": 24.17,
+   "text": "um cara tão lindo",
+   "words": [
+    {
+     "word": "um",
+     "start": 23.49,
+     "end": 23.59
+    },
+    {
+     "word": "cara",
+     "start": 23.59,
+     "end": 23.73
+    },
+    {
+     "word": "tão",
+     "start": 23.73,
+     "end": 23.93
+    },
+    {
+     "word": "lindo",
+     "start": 23.93,
+     "end": 24.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.21,
+   "end": 25.28,
+   "text": "jogando videogame",
+   "words": [
+    {
+     "word": "jogando",
+     "start": 24.21,
+     "end": 24.53
+    },
+    {
+     "word": "videogame",
+     "start": 24.53,
+     "end": 25.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.77,
+   "end": 26.77,
+   "text": "Caio, Brea Plus 19",
+   "words": [
+    {
+     "word": "Caio,",
+     "start": 25.77,
+     "end": 25.99
+    },
+    {
+     "word": "Brea",
+     "start": 26.03,
+     "end": 26.15
+    },
+    {
+     "word": "Plus",
+     "start": 26.15,
+     "end": 26.27
+    },
+    {
+     "word": "19",
+     "start": 26.27,
+     "end": 26.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.81,
+   "end": 27.87,
+   "text": "Bel, Brea Plus 33",
+   "words": [
+    {
+     "word": "Bel,",
+     "start": 26.81,
+     "end": 26.93
+    },
+    {
+     "word": "Brea",
+     "start": 27.03,
+     "end": 27.13
+    },
+    {
+     "word": "Plus",
+     "start": 27.13,
+     "end": 27.23
+    },
+    {
+     "word": "33",
+     "start": 27.23,
+     "end": 27.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.91,
+   "end": 28.87,
+   "text": "Sigmatic, Brea Plus",
+   "words": [
+    {
+     "word": "Sigmatic,",
+     "start": 27.91,
+     "end": 28.49
+    },
+    {
+     "word": "Brea",
+     "start": 28.57,
+     "end": 28.75
+    },
+    {
+     "word": "Plus",
+     "start": 28.75,
+     "end": 28.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.91,
+   "end": 29.86,
+   "text": "10 boa noite, até",
+   "words": [
+    {
+     "word": "10",
+     "start": 28.91,
+     "end": 29.15
+    },
+    {
+     "word": "boa",
+     "start": 29.49,
+     "end": 29.55
+    },
+    {
+     "word": "noite,",
+     "start": 29.55,
+     "end": 29.71
+    },
+    {
+     "word": "até",
+     "start": 29.81,
+     "end": 29.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.87,
+   "end": 30.49,
+   "text": "amanhã, tamo junto",
+   "words": [
+    {
+     "word": "amanhã,",
+     "start": 29.87,
+     "end": 30.07
+    },
+    {
+     "word": "tamo",
+     "start": 30.13,
+     "end": 30.29
+    },
+    {
+     "word": "junto",
+     "start": 30.29,
+     "end": 30.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.53,
+   "end": 31.13,
+   "text": "tchau, fui",
+   "words": [
+    {
+     "word": "tchau,",
+     "start": 30.53,
+     "end": 30.61
+    },
+    {
+     "word": "fui",
+     "start": 30.71,
+     "end": 31.13
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

@@ -1,0 +1,985 @@
+{
+ "segments": [
+  {
+   "start": 0.07,
+   "end": 0.91,
+   "text": "Acabam as balas",
+   "words": [
+    {
+     "word": "Acabam",
+     "start": 0.07,
+     "end": 0.31
+    },
+    {
+     "word": "as",
+     "start": 0.31,
+     "end": 0.53
+    },
+    {
+     "word": "balas",
+     "start": 0.53,
+     "end": 0.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.95,
+   "end": 2.41,
+   "text": "mano Ixi, olha que a porta não",
+   "words": [
+    {
+     "word": "mano",
+     "start": 0.95,
+     "end": 1.03
+    },
+    {
+     "word": "Ixi,",
+     "start": 1.03,
+     "end": 1.61
+    },
+    {
+     "word": "olha",
+     "start": 1.91,
+     "end": 2.01
+    },
+    {
+     "word": "que",
+     "start": 2.01,
+     "end": 2.07
+    },
+    {
+     "word": "a",
+     "start": 2.07,
+     "end": 2.13
+    },
+    {
+     "word": "porta",
+     "start": 2.13,
+     "end": 2.33
+    },
+    {
+     "word": "não",
+     "start": 2.33,
+     "end": 2.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.45,
+   "end": 3.3,
+   "text": "abre Ah",
+   "words": [
+    {
+     "word": "abre",
+     "start": 2.45,
+     "end": 2.67
+    },
+    {
+     "word": "Ah",
+     "start": 2.67,
+     "end": 3.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.05,
+   "end": 7.59,
+   "text": "a gente tem que pegar",
+   "words": [
+    {
+     "word": "a",
+     "start": 7.05,
+     "end": 7.07
+    },
+    {
+     "word": "gente",
+     "start": 7.07,
+     "end": 7.15
+    },
+    {
+     "word": "tem",
+     "start": 7.15,
+     "end": 7.31
+    },
+    {
+     "word": "que",
+     "start": 7.31,
+     "end": 7.39
+    },
+    {
+     "word": "pegar",
+     "start": 7.39,
+     "end": 7.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.63,
+   "end": 8.63,
+   "text": "combustível e botar",
+   "words": [
+    {
+     "word": "combustível",
+     "start": 7.63,
+     "end": 8.25
+    },
+    {
+     "word": "e",
+     "start": 8.25,
+     "end": 8.33
+    },
+    {
+     "word": "botar",
+     "start": 8.33,
+     "end": 8.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.67,
+   "end": 9.77,
+   "text": "ali Eles botaram já",
+   "words": [
+    {
+     "word": "ali",
+     "start": 8.67,
+     "end": 8.85
+    },
+    {
+     "word": "Eles",
+     "start": 8.85,
+     "end": 9.07
+    },
+    {
+     "word": "botaram",
+     "start": 9.07,
+     "end": 9.57
+    },
+    {
+     "word": "já",
+     "start": 9.57,
+     "end": 9.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.81,
+   "end": 10.72,
+   "text": "deu bom, eu acho",
+   "words": [
+    {
+     "word": "deu",
+     "start": 9.81,
+     "end": 9.91
+    },
+    {
+     "word": "bom,",
+     "start": 9.91,
+     "end": 10.15
+    },
+    {
+     "word": "eu",
+     "start": 10.21,
+     "end": 10.35
+    },
+    {
+     "word": "acho",
+     "start": 10.35,
+     "end": 10.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.76,
+   "end": 11.99,
+   "text": "Tem que",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 10.76,
+     "end": 11.16
+    },
+    {
+     "word": "que",
+     "start": 11.16,
+     "end": 11.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.06,
+   "end": 18.87,
+   "text": "botar mais?",
+   "words": [
+    {
+     "word": "botar",
+     "start": 18.06,
+     "end": 18.3
+    },
+    {
+     "word": "mais?",
+     "start": 18.3,
+     "end": 18.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.15,
+   "end": 19.61,
+   "text": "Tem que botar",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 19.15,
+     "end": 19.39
+    },
+    {
+     "word": "que",
+     "start": 19.39,
+     "end": 19.45
+    },
+    {
+     "word": "botar",
+     "start": 19.45,
+     "end": 19.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.65,
+   "end": 20.34,
+   "text": "em vários?",
+   "words": [
+    {
+     "word": "em",
+     "start": 19.65,
+     "end": 19.73
+    },
+    {
+     "word": "vários?",
+     "start": 19.73,
+     "end": 20.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.39,
+   "end": 20.99,
+   "text": "Tô",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 20.39,
+     "end": 20.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.31,
+   "end": 29.56,
+   "text": "queimando Cara",
+   "words": [
+    {
+     "word": "queimando",
+     "start": 28.31,
+     "end": 28.81
+    },
+    {
+     "word": "Cara",
+     "start": 28.81,
+     "end": 29.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.46,
+   "end": 35.94,
+   "text": "ninguém me falou",
+   "words": [
+    {
+     "word": "ninguém",
+     "start": 35.46,
+     "end": 35.58
+    },
+    {
+     "word": "me",
+     "start": 35.58,
+     "end": 35.76
+    },
+    {
+     "word": "falou",
+     "start": 35.76,
+     "end": 35.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.98,
+   "end": 36.68,
+   "text": "que ia pegar fogo",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.98,
+     "end": 36.12
+    },
+    {
+     "word": "ia",
+     "start": 36.12,
+     "end": 36.18
+    },
+    {
+     "word": "pegar",
+     "start": 36.18,
+     "end": 36.4
+    },
+    {
+     "word": "fogo",
+     "start": 36.4,
+     "end": 36.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.72,
+   "end": 37.42,
+   "text": "na sala inteira",
+   "words": [
+    {
+     "word": "na",
+     "start": 36.72,
+     "end": 36.82
+    },
+    {
+     "word": "sala",
+     "start": 36.82,
+     "end": 37.06
+    },
+    {
+     "word": "inteira",
+     "start": 37.06,
+     "end": 37.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.46,
+   "end": 38.25,
+   "text": "velho Os",
+   "words": [
+    {
+     "word": "velho",
+     "start": 37.46,
+     "end": 37.74
+    },
+    {
+     "word": "Os",
+     "start": 37.74,
+     "end": 38.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.19,
+   "end": 41.83,
+   "text": "caras me botaram",
+   "words": [
+    {
+     "word": "caras",
+     "start": 41.19,
+     "end": 41.37
+    },
+    {
+     "word": "me",
+     "start": 41.37,
+     "end": 41.51
+    },
+    {
+     "word": "botaram",
+     "start": 41.51,
+     "end": 41.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.87,
+   "end": 42.73,
+   "text": "no forno, cara",
+   "words": [
+    {
+     "word": "no",
+     "start": 41.87,
+     "end": 42.09
+    },
+    {
+     "word": "forno,",
+     "start": 42.09,
+     "end": 42.49
+    },
+    {
+     "word": "cara",
+     "start": 42.61,
+     "end": 42.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.77,
+   "end": 43.91,
+   "text": "Que loucura, eu não",
+   "words": [
+    {
+     "word": "Que",
+     "start": 42.77,
+     "end": 42.95
+    },
+    {
+     "word": "loucura,",
+     "start": 42.95,
+     "end": 43.45
+    },
+    {
+     "word": "eu",
+     "start": 43.67,
+     "end": 43.85
+    },
+    {
+     "word": "não",
+     "start": 43.85,
+     "end": 43.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.95,
+   "end": 44.61,
+   "text": "fui grid, eu não",
+   "words": [
+    {
+     "word": "fui",
+     "start": 43.95,
+     "end": 44.15
+    },
+    {
+     "word": "grid,",
+     "start": 44.15,
+     "end": 44.39
+    },
+    {
+     "word": "eu",
+     "start": 44.51,
+     "end": 44.56
+    },
+    {
+     "word": "não",
+     "start": 44.56,
+     "end": 44.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.65,
+   "end": 45.27,
+   "text": "sabia Que ia pegar",
+   "words": [
+    {
+     "word": "sabia",
+     "start": 44.65,
+     "end": 44.93
+    },
+    {
+     "word": "Que",
+     "start": 44.93,
+     "end": 45.05
+    },
+    {
+     "word": "ia",
+     "start": 45.05,
+     "end": 45.11
+    },
+    {
+     "word": "pegar",
+     "start": 45.11,
+     "end": 45.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.31,
+   "end": 46.72,
+   "text": "fogo na sala inteira",
+   "words": [
+    {
+     "word": "fogo",
+     "start": 45.31,
+     "end": 45.61
+    },
+    {
+     "word": "na",
+     "start": 45.61,
+     "end": 45.73
+    },
+    {
+     "word": "sala",
+     "start": 45.73,
+     "end": 45.93
+    },
+    {
+     "word": "inteira",
+     "start": 45.93,
+     "end": 46.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.25,
+   "end": 49.27,
+   "text": "Este é seu alerta",
+   "words": [
+    {
+     "word": "Este",
+     "start": 48.25,
+     "end": 48.61
+    },
+    {
+     "word": "é",
+     "start": 48.61,
+     "end": 48.71
+    },
+    {
+     "word": "seu",
+     "start": 48.71,
+     "end": 48.89
+    },
+    {
+     "word": "alerta",
+     "start": 48.89,
+     "end": 49.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.31,
+   "end": 50.17,
+   "text": "de 3 minutos",
+   "words": [
+    {
+     "word": "de",
+     "start": 49.31,
+     "end": 49.45
+    },
+    {
+     "word": "3",
+     "start": 49.45,
+     "end": 49.67
+    },
+    {
+     "word": "minutos",
+     "start": 49.67,
+     "end": 50.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.21,
+   "end": 51.11,
+   "text": "A extração",
+   "words": [
+    {
+     "word": "A",
+     "start": 50.21,
+     "end": 50.67
+    },
+    {
+     "word": "extração",
+     "start": 50.67,
+     "end": 51.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.15,
+   "end": 52.35,
+   "text": "Levanta nós, pô, não",
+   "words": [
+    {
+     "word": "Levanta",
+     "start": 51.15,
+     "end": 51.65
+    },
+    {
+     "word": "nós,",
+     "start": 51.65,
+     "end": 51.95
+    },
+    {
+     "word": "pô,",
+     "start": 52.05,
+     "end": 52.23
+    },
+    {
+     "word": "não",
+     "start": 52.27,
+     "end": 52.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.39,
+   "end": 53.05,
+   "text": "posso perder meus",
+   "words": [
+    {
+     "word": "posso",
+     "start": 52.39,
+     "end": 52.65
+    },
+    {
+     "word": "perder",
+     "start": 52.65,
+     "end": 52.85
+    },
+    {
+     "word": "meus",
+     "start": 52.85,
+     "end": 53.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.09,
+   "end": 54.32,
+   "text": "itens Olha",
+   "words": [
+    {
+     "word": "itens",
+     "start": 53.09,
+     "end": 53.57
+    },
+    {
+     "word": "Olha",
+     "start": 53.57,
+     "end": 54.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.98,
+   "end": 56.48,
+   "text": "eu aí, como",
+   "words": [
+    {
+     "word": "eu",
+     "start": 55.98,
+     "end": 56.12
+    },
+    {
+     "word": "aí,",
+     "start": 56.12,
+     "end": 56.3
+    },
+    {
+     "word": "como",
+     "start": 56.42,
+     "end": 56.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.52,
+   "end": 57.32,
+   "text": "é que me levanta",
+   "words": [
+    {
+     "word": "é",
+     "start": 56.52,
+     "end": 56.58
+    },
+    {
+     "word": "que",
+     "start": 56.58,
+     "end": 56.66
+    },
+    {
+     "word": "me",
+     "start": 56.66,
+     "end": 56.76
+    },
+    {
+     "word": "levanta",
+     "start": 56.76,
+     "end": 57.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.36,
+   "end": 57.96,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 57.36,
+     "end": 57.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.57,
+   "end": 61.05,
+   "text": "cara levanta",
+   "words": [
+    {
+     "word": "cara",
+     "start": 60.57,
+     "end": 60.71
+    },
+    {
+     "word": "levanta",
+     "start": 60.71,
+     "end": 61.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.09,
+   "end": 62.66,
+   "text": "meu corpo, mano Ó",
+   "words": [
+    {
+     "word": "meu",
+     "start": 61.09,
+     "end": 61.23
+    },
+    {
+     "word": "corpo,",
+     "start": 61.23,
+     "end": 61.63
+    },
+    {
+     "word": "mano",
+     "start": 61.71,
+     "end": 61.95
+    },
+    {
+     "word": "Ó",
+     "start": 61.95,
+     "end": 62.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 63.96,
+   "end": 64.5,
+   "text": "a rainha tá viva",
+   "words": [
+    {
+     "word": "a",
+     "start": 63.96,
+     "end": 64.02
+    },
+    {
+     "word": "rainha",
+     "start": 64.02,
+     "end": 64.14
+    },
+    {
+     "word": "tá",
+     "start": 64.14,
+     "end": 64.26
+    },
+    {
+     "word": "viva",
+     "start": 64.26,
+     "end": 64.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.54,
+   "end": 65.15,
+   "text": "ainda, tá?",
+   "words": [
+    {
+     "word": "ainda,",
+     "start": 64.54,
+     "end": 64.72
+    },
+    {
+     "word": "tá?",
+     "start": 64.8,
+     "end": 65.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 72.09,
+   "end": 73.42,
+   "text": "Obrigado, irmão",
+   "words": [
+    {
+     "word": "Obrigado,",
+     "start": 72.09,
+     "end": 72.83
+    },
+    {
+     "word": "irmão",
+     "start": 72.91,
+     "end": 73.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.45,
+   "end": 79.17,
+   "text": "Nossa, meu outro",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 78.45,
+     "end": 78.83
+    },
+    {
+     "word": "meu",
+     "start": 78.95,
+     "end": 79.05
+    },
+    {
+     "word": "outro",
+     "start": 79.05,
+     "end": 79.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.21,
+   "end": 79.87,
+   "text": "parceiro caiu",
+   "words": [
+    {
+     "word": "parceiro",
+     "start": 79.21,
+     "end": 79.55
+    },
+    {
+     "word": "caiu",
+     "start": 79.55,
+     "end": 79.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.91,
+   "end": 80.7,
+   "text": "também, mano",
+   "words": [
+    {
+     "word": "também,",
+     "start": 79.91,
+     "end": 80.15
+    },
+    {
+     "word": "mano",
+     "start": 80.25,
+     "end": 80.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.22,
+   "end": 82.88,
+   "text": "Acho que morreu todo",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 82.22,
+     "end": 82.46
+    },
+    {
+     "word": "que",
+     "start": 82.46,
+     "end": 82.56
+    },
+    {
+     "word": "morreu",
+     "start": 82.56,
+     "end": 82.74
+    },
+    {
+     "word": "todo",
+     "start": 82.74,
+     "end": 82.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.92,
+   "end": 84.17,
+   "text": "mundo. Acho que morremos",
+   "words": [
+    {
+     "word": "mundo.",
+     "start": 82.92,
+     "end": 83.18
+    },
+    {
+     "word": "Acho",
+     "start": 83.38,
+     "end": 83.56
+    },
+    {
+     "word": "que",
+     "start": 83.56,
+     "end": 83.64
+    },
+    {
+     "word": "morremos",
+     "start": 83.64,
+     "end": 84.17
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
