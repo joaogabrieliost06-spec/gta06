@@ -1,0 +1,849 @@
+{
+ "segments": [
+  {
+   "start": 0.59,
+   "end": 2.0,
+   "text": "Onde nós vai, tropa?",
+   "words": [
+    {
+     "word": "Onde",
+     "start": 0.59,
+     "end": 0.85
+    },
+    {
+     "word": "nós",
+     "start": 0.85,
+     "end": 0.99
+    },
+    {
+     "word": "vai,",
+     "start": 0.99,
+     "end": 1.25
+    },
+    {
+     "word": "tropa?",
+     "start": 1.37,
+     "end": 2.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.1,
+   "end": 2.92,
+   "text": "Vai na frente aí",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 2.1,
+     "end": 2.3
+    },
+    {
+     "word": "na",
+     "start": 2.3,
+     "end": 2.4
+    },
+    {
+     "word": "frente",
+     "start": 2.4,
+     "end": 2.68
+    },
+    {
+     "word": "aí",
+     "start": 2.68,
+     "end": 2.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.96,
+   "end": 3.93,
+   "text": "mano, eu sou Nilba",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 2.96,
+     "end": 3.04
+    },
+    {
+     "word": "eu",
+     "start": 3.1,
+     "end": 3.18
+    },
+    {
+     "word": "sou",
+     "start": 3.18,
+     "end": 3.3
+    },
+    {
+     "word": "Nilba",
+     "start": 3.3,
+     "end": 3.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.48,
+   "end": 4.94,
+   "text": "eu queria fazer",
+   "words": [
+    {
+     "word": "eu",
+     "start": 4.48,
+     "end": 4.58
+    },
+    {
+     "word": "queria",
+     "start": 4.58,
+     "end": 4.76
+    },
+    {
+     "word": "fazer",
+     "start": 4.76,
+     "end": 4.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.98,
+   "end": 5.8,
+   "text": "meu objetivo, alguém",
+   "words": [
+    {
+     "word": "meu",
+     "start": 4.98,
+     "end": 5.1
+    },
+    {
+     "word": "objetivo,",
+     "start": 5.1,
+     "end": 5.54
+    },
+    {
+     "word": "alguém",
+     "start": 5.74,
+     "end": 5.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.84,
+   "end": 6.69,
+   "text": "sabe fazer?",
+   "words": [
+    {
+     "word": "sabe",
+     "start": 5.84,
+     "end": 6.08
+    },
+    {
+     "word": "fazer?",
+     "start": 6.08,
+     "end": 6.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.57,
+   "end": 12.16,
+   "text": "Mano, esse cara tá",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 11.57,
+     "end": 11.85
+    },
+    {
+     "word": "esse",
+     "start": 11.89,
+     "end": 11.95
+    },
+    {
+     "word": "cara",
+     "start": 11.95,
+     "end": 12.11
+    },
+    {
+     "word": "tá",
+     "start": 12.11,
+     "end": 12.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.19,
+   "end": 12.99,
+   "text": "mais perdido que eu",
+   "words": [
+    {
+     "word": "mais",
+     "start": 12.19,
+     "end": 12.37
+    },
+    {
+     "word": "perdido",
+     "start": 12.37,
+     "end": 12.69
+    },
+    {
+     "word": "que",
+     "start": 12.69,
+     "end": 12.85
+    },
+    {
+     "word": "eu",
+     "start": 12.85,
+     "end": 12.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.03,
+   "end": 13.84,
+   "text": "isso que é foda",
+   "words": [
+    {
+     "word": "isso",
+     "start": 13.03,
+     "end": 13.13
+    },
+    {
+     "word": "que",
+     "start": 13.13,
+     "end": 13.18
+    },
+    {
+     "word": "é",
+     "start": 13.18,
+     "end": 13.29
+    },
+    {
+     "word": "foda",
+     "start": 13.29,
+     "end": 13.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.09,
+   "end": 22.08,
+   "text": "ele caiu e morreu",
+   "words": [
+    {
+     "word": "ele",
+     "start": 21.09,
+     "end": 21.29
+    },
+    {
+     "word": "caiu",
+     "start": 21.29,
+     "end": 21.53
+    },
+    {
+     "word": "e",
+     "start": 21.53,
+     "end": 21.61
+    },
+    {
+     "word": "morreu",
+     "start": 21.61,
+     "end": 22.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.98,
+   "end": 26.58,
+   "text": "que",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.98,
+     "end": 26.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.2,
+   "end": 38.93,
+   "text": "dá dano?",
+   "words": [
+    {
+     "word": "dá",
+     "start": 38.2,
+     "end": 38.3
+    },
+    {
+     "word": "dano?",
+     "start": 38.3,
+     "end": 38.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.67,
+   "end": 48.25,
+   "text": "Mano, eu tô seguindo",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 47.67,
+     "end": 47.87
+    },
+    {
+     "word": "eu",
+     "start": 47.93,
+     "end": 47.98
+    },
+    {
+     "word": "tô",
+     "start": 47.98,
+     "end": 48.03
+    },
+    {
+     "word": "seguindo",
+     "start": 48.03,
+     "end": 48.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.29,
+   "end": 48.85,
+   "text": "dois caras que não",
+   "words": [
+    {
+     "word": "dois",
+     "start": 48.29,
+     "end": 48.43
+    },
+    {
+     "word": "caras",
+     "start": 48.43,
+     "end": 48.69
+    },
+    {
+     "word": "que",
+     "start": 48.69,
+     "end": 48.79
+    },
+    {
+     "word": "não",
+     "start": 48.79,
+     "end": 48.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.89,
+   "end": 49.41,
+   "text": "sabem onde eles",
+   "words": [
+    {
+     "word": "sabem",
+     "start": 48.89,
+     "end": 49.09
+    },
+    {
+     "word": "onde",
+     "start": 49.09,
+     "end": 49.25
+    },
+    {
+     "word": "eles",
+     "start": 49.25,
+     "end": 49.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.45,
+   "end": 50.16,
+   "text": "estão, velho, isso",
+   "words": [
+    {
+     "word": "estão,",
+     "start": 49.45,
+     "end": 49.79
+    },
+    {
+     "word": "velho,",
+     "start": 49.95,
+     "end": 50.05
+    },
+    {
+     "word": "isso",
+     "start": 50.11,
+     "end": 50.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.15,
+   "end": 50.94,
+   "text": "que é foda",
+   "words": [
+    {
+     "word": "que",
+     "start": 50.15,
+     "end": 50.25
+    },
+    {
+     "word": "é",
+     "start": 50.25,
+     "end": 50.33
+    },
+    {
+     "word": "foda",
+     "start": 50.33,
+     "end": 50.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.62,
+   "end": 57.52,
+   "text": "a gente tá no mesmo lugar",
+   "words": [
+    {
+     "word": "a",
+     "start": 56.62,
+     "end": 56.72
+    },
+    {
+     "word": "gente",
+     "start": 56.72,
+     "end": 56.82
+    },
+    {
+     "word": "tá",
+     "start": 56.82,
+     "end": 56.94
+    },
+    {
+     "word": "no",
+     "start": 56.94,
+     "end": 57.06
+    },
+    {
+     "word": "mesmo",
+     "start": 57.06,
+     "end": 57.22
+    },
+    {
+     "word": "lugar",
+     "start": 57.22,
+     "end": 57.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.56,
+   "end": 58.14,
+   "text": "a gente deu cinco",
+   "words": [
+    {
+     "word": "a",
+     "start": 57.56,
+     "end": 57.6
+    },
+    {
+     "word": "gente",
+     "start": 57.6,
+     "end": 57.65
+    },
+    {
+     "word": "deu",
+     "start": 57.65,
+     "end": 57.8
+    },
+    {
+     "word": "cinco",
+     "start": 57.8,
+     "end": 58.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.18,
+   "end": 58.68,
+   "text": "voltas no mesmo",
+   "words": [
+    {
+     "word": "voltas",
+     "start": 58.18,
+     "end": 58.52
+    },
+    {
+     "word": "no",
+     "start": 58.52,
+     "end": 58.6
+    },
+    {
+     "word": "mesmo",
+     "start": 58.6,
+     "end": 58.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.72,
+   "end": 59.45,
+   "text": "lugar, mano",
+   "words": [
+    {
+     "word": "lugar,",
+     "start": 58.72,
+     "end": 59.0
+    },
+    {
+     "word": "mano",
+     "start": 59.06,
+     "end": 59.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.91,
+   "end": 61.71,
+   "text": "Gente, vamos tentar",
+   "words": [
+    {
+     "word": "Gente,",
+     "start": 60.91,
+     "end": 61.37
+    },
+    {
+     "word": "vamos",
+     "start": 61.47,
+     "end": 61.53
+    },
+    {
+     "word": "tentar",
+     "start": 61.53,
+     "end": 61.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.75,
+   "end": 62.65,
+   "text": "sair daqui, o que vocês",
+   "words": [
+    {
+     "word": "sair",
+     "start": 61.75,
+     "end": 62.03
+    },
+    {
+     "word": "daqui,",
+     "start": 62.03,
+     "end": 62.27
+    },
+    {
+     "word": "o",
+     "start": 62.35,
+     "end": 62.45
+    },
+    {
+     "word": "que",
+     "start": 62.45,
+     "end": 62.6
+    },
+    {
+     "word": "vocês",
+     "start": 62.6,
+     "end": 62.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 62.67,
+   "end": 63.36,
+   "text": "acham?",
+   "words": [
+    {
+     "word": "acham?",
+     "start": 62.67,
+     "end": 63.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.61,
+   "end": 65.19,
+   "text": "Alternar visão",
+   "words": [
+    {
+     "word": "Alternar",
+     "start": 64.61,
+     "end": 64.97
+    },
+    {
+     "word": "visão",
+     "start": 64.97,
+     "end": 65.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.23,
+   "end": 66.03,
+   "text": "noturna, meu Deus",
+   "words": [
+    {
+     "word": "noturna,",
+     "start": 65.23,
+     "end": 65.75
+    },
+    {
+     "word": "meu",
+     "start": 65.83,
+     "end": 65.89
+    },
+    {
+     "word": "Deus",
+     "start": 65.89,
+     "end": 66.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.07,
+   "end": 67.44,
+   "text": "tem uma arma de visão noturna",
+   "words": [
+    {
+     "word": "tem",
+     "start": 66.07,
+     "end": 66.13
+    },
+    {
+     "word": "uma",
+     "start": 66.13,
+     "end": 66.21
+    },
+    {
+     "word": "arma",
+     "start": 66.21,
+     "end": 66.33
+    },
+    {
+     "word": "de",
+     "start": 66.33,
+     "end": 66.43
+    },
+    {
+     "word": "visão",
+     "start": 66.43,
+     "end": 66.61
+    },
+    {
+     "word": "noturna",
+     "start": 66.61,
+     "end": 67.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 73.42,
+   "end": 74.93,
+   "text": "alguém pegou o cartão verde aí?",
+   "words": [
+    {
+     "word": "alguém",
+     "start": 73.42,
+     "end": 73.62
+    },
+    {
+     "word": "pegou",
+     "start": 73.62,
+     "end": 73.88
+    },
+    {
+     "word": "o",
+     "start": 73.88,
+     "end": 73.98
+    },
+    {
+     "word": "cartão",
+     "start": 73.98,
+     "end": 74.22
+    },
+    {
+     "word": "verde",
+     "start": 74.22,
+     "end": 74.48
+    },
+    {
+     "word": "aí?",
+     "start": 74.48,
+     "end": 74.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.76,
+   "end": 78.3,
+   "text": "Aparentemente eu",
+   "words": [
+    {
+     "word": "Aparentemente",
+     "start": 77.76,
+     "end": 78.12
+    },
+    {
+     "word": "eu",
+     "start": 78.12,
+     "end": 78.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.34,
+   "end": 78.94,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 78.34,
+     "end": 78.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 83.11,
+   "end": 83.99,
+   "text": "ameaça desconhecida",
+   "words": [
+    {
+     "word": "ameaça",
+     "start": 83.11,
+     "end": 83.47
+    },
+    {
+     "word": "desconhecida",
+     "start": 83.47,
+     "end": 83.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 84.03,
+   "end": 85.05,
+   "text": "detectada Mano",
+   "words": [
+    {
+     "word": "detectada",
+     "start": 84.03,
+     "end": 84.71
+    },
+    {
+     "word": "Mano",
+     "start": 84.71,
+     "end": 85.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.09,
+   "end": 85.67,
+   "text": "a ameaça é",
+   "words": [
+    {
+     "word": "a",
+     "start": 85.09,
+     "end": 85.15
+    },
+    {
+     "word": "ameaça",
+     "start": 85.15,
+     "end": 85.59
+    },
+    {
+     "word": "é",
+     "start": 85.59,
+     "end": 85.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 85.71,
+   "end": 86.35,
+   "text": "o mapa, essa",
+   "words": [
+    {
+     "word": "o",
+     "start": 85.71,
+     "end": 85.81
+    },
+    {
+     "word": "mapa,",
+     "start": 85.81,
+     "end": 86.09
+    },
+    {
+     "word": "essa",
+     "start": 86.11,
+     "end": 86.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 86.39,
+   "end": 87.06,
+   "text": "é a ameaça",
+   "words": [
+    {
+     "word": "é",
+     "start": 86.39,
+     "end": 86.45
+    },
+    {
+     "word": "a",
+     "start": 86.45,
+     "end": 86.55
+    },
+    {
+     "word": "ameaça",
+     "start": 86.55,
+     "end": 87.06
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
