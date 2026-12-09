@@ -1,0 +1,443 @@
+{
+ "segments": [
+  {
+   "start": 5.29,
+   "end": 6.45,
+   "text": "Vai mamar, eu vou",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 5.29,
+     "end": 5.49
+    },
+    {
+     "word": "mamar,",
+     "start": 5.49,
+     "end": 5.83
+    },
+    {
+     "word": "eu",
+     "start": 6.19,
+     "end": 6.35
+    },
+    {
+     "word": "vou",
+     "start": 6.35,
+     "end": 6.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.49,
+   "end": 7.44,
+   "text": "fazer você mamar",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 6.49,
+     "end": 6.67
+    },
+    {
+     "word": "você",
+     "start": 6.67,
+     "end": 6.79
+    },
+    {
+     "word": "mamar",
+     "start": 6.79,
+     "end": 7.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.64,
+   "end": 11.1,
+   "text": "caralho, onde você",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 10.64,
+     "end": 10.88
+    },
+    {
+     "word": "onde",
+     "start": 10.9,
+     "end": 10.98
+    },
+    {
+     "word": "você",
+     "start": 10.98,
+     "end": 11.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.14,
+   "end": 11.74,
+   "text": "veio?",
+   "words": [
+    {
+     "word": "veio?",
+     "start": 11.14,
+     "end": 11.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.26,
+   "end": 31.9,
+   "text": "Mano, esses bichos",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 31.26,
+     "end": 31.56
+    },
+    {
+     "word": "esses",
+     "start": 31.6,
+     "end": 31.66
+    },
+    {
+     "word": "bichos",
+     "start": 31.66,
+     "end": 31.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.94,
+   "end": 32.78,
+   "text": "são muito fortes",
+   "words": [
+    {
+     "word": "são",
+     "start": 31.94,
+     "end": 32.04
+    },
+    {
+     "word": "muito",
+     "start": 32.04,
+     "end": 32.28
+    },
+    {
+     "word": "fortes",
+     "start": 32.28,
+     "end": 32.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.82,
+   "end": 34.21,
+   "text": "cara, que absurdo Tô",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 32.82,
+     "end": 32.94
+    },
+    {
+     "word": "que",
+     "start": 33.02,
+     "end": 33.08
+    },
+    {
+     "word": "absurdo",
+     "start": 33.08,
+     "end": 33.54
+    },
+    {
+     "word": "Tô",
+     "start": 33.54,
+     "end": 34.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.91,
+   "end": 38.79,
+   "text": "com pouca vida, chat",
+   "words": [
+    {
+     "word": "com",
+     "start": 37.91,
+     "end": 38.03
+    },
+    {
+     "word": "pouca",
+     "start": 38.03,
+     "end": 38.17
+    },
+    {
+     "word": "vida,",
+     "start": 38.17,
+     "end": 38.43
+    },
+    {
+     "word": "chat",
+     "start": 38.53,
+     "end": 38.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.83,
+   "end": 39.62,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 38.83,
+     "end": 39.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.47,
+   "end": 42.17,
+   "text": "acho que a gente tá fazendo",
+   "words": [
+    {
+     "word": "acho",
+     "start": 41.47,
+     "end": 41.57
+    },
+    {
+     "word": "que",
+     "start": 41.57,
+     "end": 41.65
+    },
+    {
+     "word": "a",
+     "start": 41.65,
+     "end": 41.7
+    },
+    {
+     "word": "gente",
+     "start": 41.7,
+     "end": 41.77
+    },
+    {
+     "word": "tá",
+     "start": 41.77,
+     "end": 41.91
+    },
+    {
+     "word": "fazendo",
+     "start": 41.91,
+     "end": 42.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.21,
+   "end": 42.73,
+   "text": "progresso, estamos",
+   "words": [
+    {
+     "word": "progresso,",
+     "start": 42.21,
+     "end": 42.59
+    },
+    {
+     "word": "estamos",
+     "start": 42.61,
+     "end": 42.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.77,
+   "end": 43.9,
+   "text": "subindo Onde que eu",
+   "words": [
+    {
+     "word": "subindo",
+     "start": 42.77,
+     "end": 43.31
+    },
+    {
+     "word": "Onde",
+     "start": 43.31,
+     "end": 43.71
+    },
+    {
+     "word": "que",
+     "start": 43.77,
+     "end": 43.85
+    },
+    {
+     "word": "eu",
+     "start": 43.85,
+     "end": 43.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.91,
+   "end": 44.39,
+   "text": "tô no mapa?",
+   "words": [
+    {
+     "word": "tô",
+     "start": 43.91,
+     "end": 44.03
+    },
+    {
+     "word": "no",
+     "start": 44.03,
+     "end": 44.15
+    },
+    {
+     "word": "mapa?",
+     "start": 44.15,
+     "end": 44.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.43,
+   "end": 44.89,
+   "text": "Que eu nem olhei",
+   "words": [
+    {
+     "word": "Que",
+     "start": 44.43,
+     "end": 44.49
+    },
+    {
+     "word": "eu",
+     "start": 44.49,
+     "end": 44.55
+    },
+    {
+     "word": "nem",
+     "start": 44.55,
+     "end": 44.63
+    },
+    {
+     "word": "olhei",
+     "start": 44.63,
+     "end": 44.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.93,
+   "end": 46.59,
+   "text": "Tô embaixo, eu",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 44.93,
+     "end": 45.31
+    },
+    {
+     "word": "embaixo,",
+     "start": 45.58,
+     "end": 45.9
+    },
+    {
+     "word": "eu",
+     "start": 45.98,
+     "end": 46.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.83,
+   "end": 52.79,
+   "text": "não posso morrer pra aranha, né?",
+   "words": [
+    {
+     "word": "não",
+     "start": 51.83,
+     "end": 51.91
+    },
+    {
+     "word": "posso",
+     "start": 51.91,
+     "end": 52.07
+    },
+    {
+     "word": "morrer",
+     "start": 52.07,
+     "end": 52.25
+    },
+    {
+     "word": "pra",
+     "start": 52.25,
+     "end": 52.35
+    },
+    {
+     "word": "aranha,",
+     "start": 52.35,
+     "end": 52.63
+    },
+    {
+     "word": "né?",
+     "start": 52.67,
+     "end": 52.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.83,
+   "end": 53.33,
+   "text": "Morrer pra aranha",
+   "words": [
+    {
+     "word": "Morrer",
+     "start": 52.83,
+     "end": 52.97
+    },
+    {
+     "word": "pra",
+     "start": 52.97,
+     "end": 53.09
+    },
+    {
+     "word": "aranha",
+     "start": 53.09,
+     "end": 53.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.37,
+   "end": 54.02,
+   "text": "é cringe",
+   "words": [
+    {
+     "word": "é",
+     "start": 53.37,
+     "end": 53.55
+    },
+    {
+     "word": "cringe",
+     "start": 53.55,
+     "end": 54.02
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
