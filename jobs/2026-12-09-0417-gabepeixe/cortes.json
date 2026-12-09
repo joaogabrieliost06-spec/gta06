@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, Coringa, Brabox, Ricardo, Yuri, Panamera, Miata, Silvia, R34, R35, Paraguai, Guarulhos, Jarvis, empada, parmegiana, farofa, feijão, contêiner, chat, mano, viado",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:01:52",
+   "fim": "0:03:16",
+   "titulo": "A PANAMERA BATIDA DE MEIO MILHÃO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:06:13",
+   "fim": "0:07:35",
+   "titulo": "CARRO É CONTEÚDO, VIADO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:07:40",
+   "fim": "0:09:05",
+   "titulo": "APARTAMENTO NO PARAGUAI"
+  },
+  {
+   "id": "04",
+   "inicio": "0:09:27",
+   "fim": "0:10:57",
+   "titulo": "TEM QUE ARRUMAR UM JARVIS"
+  },
+  {
+   "id": "05",
+   "inicio": "0:13:19",
+   "fim": "0:14:49",
+   "titulo": "RESTAURANTE BRASILEIRO NO JAPÃO"
+  }
+ ]
+}
