@@ -1,0 +1,889 @@
+{
+ "segments": [
+  {
+   "start": 0.81,
+   "end": 1.55,
+   "text": "Pode pegar quarenta",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 0.81,
+     "end": 1.03
+    },
+    {
+     "word": "pegar",
+     "start": 1.03,
+     "end": 1.25
+    },
+    {
+     "word": "quarenta",
+     "start": 1.25,
+     "end": 1.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.59,
+   "end": 2.28,
+   "text": "mil, hein, pai?",
+   "words": [
+    {
+     "word": "mil,",
+     "start": 1.59,
+     "end": 1.73
+    },
+    {
+     "word": "hein,",
+     "start": 1.87,
+     "end": 1.92
+    },
+    {
+     "word": "pai?",
+     "start": 1.93,
+     "end": 2.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.22,
+   "end": 4.28,
+   "text": "Aí, confirma aí, ó",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 3.22,
+     "end": 3.36
+    },
+    {
+     "word": "confirma",
+     "start": 3.48,
+     "end": 3.82
+    },
+    {
+     "word": "aí,",
+     "start": 3.82,
+     "end": 3.92
+    },
+    {
+     "word": "ó",
+     "start": 3.98,
+     "end": 4.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.57,
+   "end": 6.19,
+   "text": "Quarenta mil, ienes",
+   "words": [
+    {
+     "word": "Quarenta",
+     "start": 5.57,
+     "end": 5.85
+    },
+    {
+     "word": "mil,",
+     "start": 5.85,
+     "end": 5.97
+    },
+    {
+     "word": "ienes",
+     "start": 6.09,
+     "end": 6.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.23,
+   "end": 7.02,
+   "text": "aí, pra nós",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 6.23,
+     "end": 6.37
+    },
+    {
+     "word": "pra",
+     "start": 6.49,
+     "end": 6.55
+    },
+    {
+     "word": "nós",
+     "start": 6.55,
+     "end": 7.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.59,
+   "end": 8.25,
+   "text": "Quarenta mil, tipo",
+   "words": [
+    {
+     "word": "Quarenta",
+     "start": 7.59,
+     "end": 7.87
+    },
+    {
+     "word": "mil,",
+     "start": 7.87,
+     "end": 7.99
+    },
+    {
+     "word": "tipo",
+     "start": 8.05,
+     "end": 8.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.29,
+   "end": 9.0,
+   "text": "quanto, Sérgio?",
+   "words": [
+    {
+     "word": "quanto,",
+     "start": 8.29,
+     "end": 8.47
+    },
+    {
+     "word": "Sérgio?",
+     "start": 8.57,
+     "end": 9.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.36,
+   "end": 9.88,
+   "text": "É, eu dou aqui",
+   "words": [
+    {
+     "word": "É,",
+     "start": 9.36,
+     "end": 9.52
+    },
+    {
+     "word": "eu",
+     "start": 9.58,
+     "end": 9.72
+    },
+    {
+     "word": "dou",
+     "start": 9.72,
+     "end": 9.82
+    },
+    {
+     "word": "aqui",
+     "start": 9.82,
+     "end": 9.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.92,
+   "end": 10.7,
+   "text": "mais de mil reais",
+   "words": [
+    {
+     "word": "mais",
+     "start": 9.92,
+     "end": 10.16
+    },
+    {
+     "word": "de",
+     "start": 10.16,
+     "end": 10.26
+    },
+    {
+     "word": "mil",
+     "start": 10.26,
+     "end": 10.36
+    },
+    {
+     "word": "reais",
+     "start": 10.36,
+     "end": 10.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.74,
+   "end": 11.34,
+   "text": "né",
+   "words": [
+    {
+     "word": "né",
+     "start": 10.74,
+     "end": 11.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.97,
+   "end": 15.13,
+   "text": "Ô, louco, mano, olha esse cartão",
+   "words": [
+    {
+     "word": "Ô,",
+     "start": 13.97,
+     "end": 14.19
+    },
+    {
+     "word": "louco,",
+     "start": 14.27,
+     "end": 14.49
+    },
+    {
+     "word": "mano,",
+     "start": 14.57,
+     "end": 14.65
+    },
+    {
+     "word": "olha",
+     "start": 14.65,
+     "end": 14.71
+    },
+    {
+     "word": "esse",
+     "start": 14.71,
+     "end": 14.81
+    },
+    {
+     "word": "cartão",
+     "start": 14.81,
+     "end": 15.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.17,
+   "end": 15.83,
+   "text": "Vamos soltar na net",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 15.17,
+     "end": 15.25
+    },
+    {
+     "word": "soltar",
+     "start": 15.25,
+     "end": 15.53
+    },
+    {
+     "word": "na",
+     "start": 15.53,
+     "end": 15.65
+    },
+    {
+     "word": "net",
+     "start": 15.65,
+     "end": 15.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.87,
+   "end": 16.52,
+   "text": "ele aí, mano?",
+   "words": [
+    {
+     "word": "ele",
+     "start": 15.87,
+     "end": 16.05
+    },
+    {
+     "word": "aí,",
+     "start": 16.05,
+     "end": 16.13
+    },
+    {
+     "word": "mano?",
+     "start": 16.19,
+     "end": 16.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.58,
+   "end": 19.47,
+   "text": "Tá sacando dinheiro?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 17.58,
+     "end": 17.78
+    },
+    {
+     "word": "sacando",
+     "start": 17.78,
+     "end": 19.04
+    },
+    {
+     "word": "dinheiro?",
+     "start": 19.04,
+     "end": 19.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.17,
+   "end": 20.85,
+   "text": "Sacando dinheiro",
+   "words": [
+    {
+     "word": "Sacando",
+     "start": 20.17,
+     "end": 20.45
+    },
+    {
+     "word": "dinheiro",
+     "start": 20.45,
+     "end": 20.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.89,
+   "end": 21.49,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 20.89,
+     "end": 21.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.01,
+   "end": 23.63,
+   "text": "Pô, essa luvinha",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 23.01,
+     "end": 23.15
+    },
+    {
+     "word": "essa",
+     "start": 23.23,
+     "end": 23.33
+    },
+    {
+     "word": "luvinha",
+     "start": 23.33,
+     "end": 23.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.67,
+   "end": 24.62,
+   "text": "aqui é um charme",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 23.67,
+     "end": 23.77
+    },
+    {
+     "word": "é",
+     "start": 23.77,
+     "end": 23.83
+    },
+    {
+     "word": "um",
+     "start": 23.83,
+     "end": 23.91
+    },
+    {
+     "word": "charme",
+     "start": 23.91,
+     "end": 24.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.71,
+   "end": 25.31,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 24.71,
+     "end": 25.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.48,
+   "end": 27.43,
+   "text": "Aí, Brabox",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 26.48,
+     "end": 26.68
+    },
+    {
+     "word": "Brabox",
+     "start": 26.8,
+     "end": 27.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.52,
+   "end": 28.32,
+   "text": "segunda pele aí",
+   "words": [
+    {
+     "word": "segunda",
+     "start": 27.52,
+     "end": 27.98
+    },
+    {
+     "word": "pele",
+     "start": 27.98,
+     "end": 28.24
+    },
+    {
+     "word": "aí",
+     "start": 28.24,
+     "end": 28.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.36,
+   "end": 29.52,
+   "text": "Brabox",
+   "words": [
+    {
+     "word": "Brabox",
+     "start": 28.36,
+     "end": 29.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.56,
+   "end": 31.01,
+   "text": "Brabox",
+   "words": [
+    {
+     "word": "Brabox",
+     "start": 29.56,
+     "end": 31.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.78,
+   "end": 32.71,
+   "text": "ô, seu viado",
+   "words": [
+    {
+     "word": "ô,",
+     "start": 31.78,
+     "end": 31.92
+    },
+    {
+     "word": "seu",
+     "start": 31.98,
+     "end": 32.08
+    },
+    {
+     "word": "viado",
+     "start": 32.08,
+     "end": 32.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.64,
+   "end": 34.53,
+   "text": "segunda pele",
+   "words": [
+    {
+     "word": "segunda",
+     "start": 33.64,
+     "end": 33.98
+    },
+    {
+     "word": "pele",
+     "start": 33.98,
+     "end": 34.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.45,
+   "end": 37.01,
+   "text": "Não, compro",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 36.45,
+     "end": 36.77
+    },
+    {
+     "word": "compro",
+     "start": 36.77,
+     "end": 37.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.05,
+   "end": 37.57,
+   "text": "na Uniqlo",
+   "words": [
+    {
+     "word": "na",
+     "start": 37.05,
+     "end": 37.15
+    },
+    {
+     "word": "Uniqlo",
+     "start": 37.15,
+     "end": 37.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.61,
+   "end": 38.17,
+   "text": "Lá tem a melhor",
+   "words": [
+    {
+     "word": "Lá",
+     "start": 37.61,
+     "end": 37.77
+    },
+    {
+     "word": "tem",
+     "start": 37.77,
+     "end": 37.85
+    },
+    {
+     "word": "a",
+     "start": 37.85,
+     "end": 37.93
+    },
+    {
+     "word": "melhor",
+     "start": 37.93,
+     "end": 38.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.21,
+   "end": 38.71,
+   "text": "Ah, sim, não",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 38.21,
+     "end": 38.33
+    },
+    {
+     "word": "sim,",
+     "start": 38.39,
+     "end": 38.53
+    },
+    {
+     "word": "não",
+     "start": 38.59,
+     "end": 38.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.75,
+   "end": 39.35,
+   "text": "Beleza",
+   "words": [
+    {
+     "word": "Beleza",
+     "start": 38.75,
+     "end": 39.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.43,
+   "end": 40.29,
+   "text": "eu comprei uma",
+   "words": [
+    {
+     "word": "eu",
+     "start": 39.43,
+     "end": 39.77
+    },
+    {
+     "word": "comprei",
+     "start": 39.77,
+     "end": 40.11
+    },
+    {
+     "word": "uma",
+     "start": 40.11,
+     "end": 40.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.33,
+   "end": 40.93,
+   "text": "lá",
+   "words": [
+    {
+     "word": "lá",
+     "start": 40.33,
+     "end": 40.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.29,
+   "end": 43.44,
+   "text": "E é fininho",
+   "words": [
+    {
+     "word": "E",
+     "start": 42.29,
+     "end": 42.41
+    },
+    {
+     "word": "é",
+     "start": 42.41,
+     "end": 42.67
+    },
+    {
+     "word": "fininho",
+     "start": 42.67,
+     "end": 43.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.15,
+   "end": 45.01,
+   "text": "50 reais, mano",
+   "words": [
+    {
+     "word": "50",
+     "start": 44.15,
+     "end": 44.47
+    },
+    {
+     "word": "reais,",
+     "start": 44.47,
+     "end": 44.73
+    },
+    {
+     "word": "mano",
+     "start": 44.89,
+     "end": 45.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.05,
+   "end": 46.29,
+   "text": "Só que é uma boa, uma top",
+   "words": [
+    {
+     "word": "Só",
+     "start": 45.05,
+     "end": 45.19
+    },
+    {
+     "word": "que",
+     "start": 45.19,
+     "end": 45.29
+    },
+    {
+     "word": "é",
+     "start": 45.29,
+     "end": 45.37
+    },
+    {
+     "word": "uma",
+     "start": 45.37,
+     "end": 45.45
+    },
+    {
+     "word": "boa,",
+     "start": 45.45,
+     "end": 45.69
+    },
+    {
+     "word": "uma",
+     "start": 45.81,
+     "end": 45.91
+    },
+    {
+     "word": "top",
+     "start": 45.91,
+     "end": 46.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.33,
+   "end": 47.11,
+   "text": "E é fininho, assim",
+   "words": [
+    {
+     "word": "E",
+     "start": 46.33,
+     "end": 46.39
+    },
+    {
+     "word": "é",
+     "start": 46.39,
+     "end": 46.55
+    },
+    {
+     "word": "fininho,",
+     "start": 46.55,
+     "end": 46.89
+    },
+    {
+     "word": "assim",
+     "start": 46.97,
+     "end": 47.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.15,
+   "end": 47.75,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 47.15,
+     "end": 47.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.9,
+   "end": 64.32,
+   "text": "Ai, vou lá pro",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 62.9,
+     "end": 63.06
+    },
+    {
+     "word": "vou",
+     "start": 63.1,
+     "end": 63.28
+    },
+    {
+     "word": "lá",
+     "start": 63.28,
+     "end": 63.44
+    },
+    {
+     "word": "pro",
+     "start": 63.44,
+     "end": 64.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.36,
+   "end": 66.22,
+   "text": "Vou fechar, Vé, vai lá",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 64.36,
+     "end": 64.7
+    },
+    {
+     "word": "fechar,",
+     "start": 64.82,
+     "end": 65.12
+    },
+    {
+     "word": "Vé,",
+     "start": 65.56,
+     "end": 65.76
+    },
+    {
+     "word": "vai",
+     "start": 65.82,
+     "end": 66.02
+    },
+    {
+     "word": "lá",
+     "start": 66.02,
+     "end": 66.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.26,
+   "end": 66.86,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 66.26,
+     "end": 66.86
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
