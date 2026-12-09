@@ -1,0 +1,28 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, The Bazaar, Bazaar, build, dragões, cura, regen, ritmo, acorde, envenenador, veneno, Big Barkens, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:04:14",
+   "fim": "0:05:06",
+   "titulo": "BUILD DE MÉDICO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:09:34",
+   "fim": "0:10:24",
+   "titulo": "COMO É QUE JÁ VIROU?"
+  },
+  {
+   "id": "03",
+   "inicio": "0:16:44",
+   "fim": "0:17:58",
+   "titulo": "A PIOR BUILD QUE JÁ FOI FEITA NESSE JOGO"
+  }
+ ]
+}
