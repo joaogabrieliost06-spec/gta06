@@ -14,7 +14,7 @@
 
 ## 03: Não era assim que eu imaginava meu retorno
 - **Título:** "NÃO ERA ASSIM QUE EU IMAGINAVA MEU RETORNO" 💥 alanzoka
-- **Descrição:** Um inimigo dá 750 de dano e o Alan apanha feio na volta ao The Bazaar. O chat se diverte. Créditos: alanzoka – https://www.twitch.tv/alanzoka
+- **Descrição:** Com 750 de dano, o Alan derrota o porteiro e comemora. O retorno ao The Bazaar não foi como ele imaginava, mas tá valendo. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #thebazaar #retorno #cortesdelive #shorts
 - **Thumbnail:** Tela de dano + texto "750"
 
