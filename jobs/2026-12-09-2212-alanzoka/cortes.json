@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, The Bazaar, Bazaar, build, crítico, rerolar, fúria, congelar, estrela-do-mar, milkshake, Mr. Barkington, Wolverine, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:03:37",
+   "fim": "0:04:39",
+   "titulo": "EU NÃO SEI NEM COMO TÔ VIVO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:06:57",
+   "fim": "0:08:01",
+   "titulo": "SEMPRE QUE EU DOU REROLAR VEM ALGO PIOR"
+  },
+  {
+   "id": "03",
+   "inicio": "0:08:22",
+   "fim": "0:09:26",
+   "titulo": "PERDER PRA QUEM USA MILKSHAKE COMO ARMA?"
+  },
+  {
+   "id": "04",
+   "inicio": "0:13:48",
+   "fim": "0:14:36",
+   "titulo": "É IMPOSSÍVEL PERDER, LITERAL"
+  }
+ ]
+}
