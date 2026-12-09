@@ -1,0 +1,535 @@
+{
+ "segments": [
+  {
+   "start": 0.91,
+   "end": 1.45,
+   "text": "Ó, eu botei",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 0.91,
+     "end": 1.11
+    },
+    {
+     "word": "eu",
+     "start": 1.19,
+     "end": 1.25
+    },
+    {
+     "word": "botei",
+     "start": 1.25,
+     "end": 1.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.49,
+   "end": 2.33,
+   "text": "uma mina aqui, cara",
+   "words": [
+    {
+     "word": "uma",
+     "start": 1.49,
+     "end": 1.59
+    },
+    {
+     "word": "mina",
+     "start": 1.59,
+     "end": 1.81
+    },
+    {
+     "word": "aqui,",
+     "start": 1.81,
+     "end": 2.03
+    },
+    {
+     "word": "cara",
+     "start": 2.11,
+     "end": 2.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.37,
+   "end": 3.64,
+   "text": "essa mina tem que ativar",
+   "words": [
+    {
+     "word": "essa",
+     "start": 2.37,
+     "end": 2.49
+    },
+    {
+     "word": "mina",
+     "start": 2.49,
+     "end": 2.65
+    },
+    {
+     "word": "tem",
+     "start": 2.65,
+     "end": 2.85
+    },
+    {
+     "word": "que",
+     "start": 2.85,
+     "end": 2.97
+    },
+    {
+     "word": "ativar",
+     "start": 2.97,
+     "end": 3.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.47,
+   "end": 8.07,
+   "text": "essa mina tem",
+   "words": [
+    {
+     "word": "essa",
+     "start": 7.47,
+     "end": 7.77
+    },
+    {
+     "word": "mina",
+     "start": 7.77,
+     "end": 7.93
+    },
+    {
+     "word": "tem",
+     "start": 7.93,
+     "end": 8.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.11,
+   "end": 8.84,
+   "text": "que ativar",
+   "words": [
+    {
+     "word": "que",
+     "start": 8.11,
+     "end": 8.21
+    },
+    {
+     "word": "ativar",
+     "start": 8.21,
+     "end": 8.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.21,
+   "end": 11.9,
+   "text": "não é possível",
+   "words": [
+    {
+     "word": "não",
+     "start": 11.21,
+     "end": 11.33
+    },
+    {
+     "word": "é",
+     "start": 11.33,
+     "end": 11.39
+    },
+    {
+     "word": "possível",
+     "start": 11.39,
+     "end": 11.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.67,
+   "end": 15.86,
+   "text": "não é possível, por",
+   "words": [
+    {
+     "word": "não",
+     "start": 14.67,
+     "end": 14.81
+    },
+    {
+     "word": "é",
+     "start": 14.81,
+     "end": 14.87
+    },
+    {
+     "word": "possível,",
+     "start": 14.87,
+     "end": 15.19
+    },
+    {
+     "word": "por",
+     "start": 15.49,
+     "end": 15.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.09,
+   "end": 47.32,
+   "text": "que que a mina não ativa?",
+   "words": [
+    {
+     "word": "que",
+     "start": 46.09,
+     "end": 46.15
+    },
+    {
+     "word": "que",
+     "start": 46.15,
+     "end": 46.23
+    },
+    {
+     "word": "a",
+     "start": 46.23,
+     "end": 46.37
+    },
+    {
+     "word": "mina",
+     "start": 46.37,
+     "end": 46.49
+    },
+    {
+     "word": "não",
+     "start": 46.49,
+     "end": 46.63
+    },
+    {
+     "word": "ativa?",
+     "start": 46.63,
+     "end": 47.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.33,
+   "end": 53.93,
+   "text": "Se",
+   "words": [
+    {
+     "word": "Se",
+     "start": 53.33,
+     "end": 53.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.09,
+   "end": 59.72,
+   "text": "essa porra não explodir, velho, eu",
+   "words": [
+    {
+     "word": "essa",
+     "start": 58.09,
+     "end": 58.23
+    },
+    {
+     "word": "porra",
+     "start": 58.23,
+     "end": 58.47
+    },
+    {
+     "word": "não",
+     "start": 58.47,
+     "end": 58.55
+    },
+    {
+     "word": "explodir,",
+     "start": 58.55,
+     "end": 58.97
+    },
+    {
+     "word": "velho,",
+     "start": 59.03,
+     "end": 59.27
+    },
+    {
+     "word": "eu",
+     "start": 59.66,
+     "end": 59.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.76,
+   "end": 60.32,
+   "text": "vou ficar parado",
+   "words": [
+    {
+     "word": "vou",
+     "start": 59.76,
+     "end": 59.86
+    },
+    {
+     "word": "ficar",
+     "start": 59.86,
+     "end": 60.0
+    },
+    {
+     "word": "parado",
+     "start": 60.0,
+     "end": 60.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.36,
+   "end": 61.04,
+   "text": "vai explodir em mim",
+   "words": [
+    {
+     "word": "vai",
+     "start": 60.36,
+     "end": 60.42
+    },
+    {
+     "word": "explodir",
+     "start": 60.42,
+     "end": 60.76
+    },
+    {
+     "word": "em",
+     "start": 60.76,
+     "end": 60.86
+    },
+    {
+     "word": "mim",
+     "start": 60.86,
+     "end": 61.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.08,
+   "end": 62.25,
+   "text": "finalmente",
+   "words": [
+    {
+     "word": "finalmente",
+     "start": 61.08,
+     "end": 62.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.65,
+   "end": 65.8,
+   "text": "finalmente",
+   "words": [
+    {
+     "word": "finalmente",
+     "start": 64.65,
+     "end": 65.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 77.77,
+   "end": 78.43,
+   "text": "vai tomar nesse teu",
+   "words": [
+    {
+     "word": "vai",
+     "start": 77.77,
+     "end": 77.85
+    },
+    {
+     "word": "tomar",
+     "start": 77.85,
+     "end": 78.05
+    },
+    {
+     "word": "nesse",
+     "start": 78.05,
+     "end": 78.27
+    },
+    {
+     "word": "teu",
+     "start": 78.27,
+     "end": 78.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 78.47,
+   "end": 79.33,
+   "text": "cu, seu rato, filha",
+   "words": [
+    {
+     "word": "cu,",
+     "start": 78.47,
+     "end": 78.63
+    },
+    {
+     "word": "seu",
+     "start": 78.73,
+     "end": 78.83
+    },
+    {
+     "word": "rato,",
+     "start": 78.83,
+     "end": 79.11
+    },
+    {
+     "word": "filha",
+     "start": 79.17,
+     "end": 79.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 79.37,
+   "end": 80.14,
+   "text": "da puta",
+   "words": [
+    {
+     "word": "da",
+     "start": 79.37,
+     "end": 79.47
+    },
+    {
+     "word": "puta",
+     "start": 79.47,
+     "end": 80.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 81.6,
+   "end": 82.34,
+   "text": "quero salvar o jogo",
+   "words": [
+    {
+     "word": "quero",
+     "start": 81.6,
+     "end": 81.8
+    },
+    {
+     "word": "salvar",
+     "start": 81.8,
+     "end": 82.02
+    },
+    {
+     "word": "o",
+     "start": 82.02,
+     "end": 82.14
+    },
+    {
+     "word": "jogo",
+     "start": 82.14,
+     "end": 82.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 82.38,
+   "end": 83.25,
+   "text": "tomei muito dano",
+   "words": [
+    {
+     "word": "tomei",
+     "start": 82.38,
+     "end": 82.5
+    },
+    {
+     "word": "muito",
+     "start": 82.5,
+     "end": 82.68
+    },
+    {
+     "word": "dano",
+     "start": 82.68,
+     "end": 83.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 87.97,
+   "end": 88.62,
+   "text": "desculpa, gente, me",
+   "words": [
+    {
+     "word": "desculpa,",
+     "start": 87.97,
+     "end": 88.27
+    },
+    {
+     "word": "gente,",
+     "start": 88.31,
+     "end": 88.45
+    },
+    {
+     "word": "me",
+     "start": 88.57,
+     "end": 88.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 88.65,
+   "end": 89.35,
+   "text": "estressei, cara",
+   "words": [
+    {
+     "word": "estressei,",
+     "start": 88.65,
+     "end": 89.17
+    },
+    {
+     "word": "cara",
+     "start": 89.23,
+     "end": 89.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 89.39,
+   "end": 90.22,
+   "text": "que às vezes",
+   "words": [
+    {
+     "word": "que",
+     "start": 89.39,
+     "end": 89.45
+    },
+    {
+     "word": "às",
+     "start": 89.45,
+     "end": 89.59
+    },
+    {
+     "word": "vezes",
+     "start": 89.59,
+     "end": 90.22
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
