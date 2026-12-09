@@ -1,0 +1,731 @@
+{
+ "segments": [
+  {
+   "start": 1.42,
+   "end": 2.12,
+   "text": "Não veio ao caso",
+   "words": [
+    {
+     "word": "Não",
+     "start": 1.42,
+     "end": 1.66
+    },
+    {
+     "word": "veio",
+     "start": 1.66,
+     "end": 1.84
+    },
+    {
+     "word": "ao",
+     "start": 1.84,
+     "end": 1.94
+    },
+    {
+     "word": "caso",
+     "start": 1.94,
+     "end": 2.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.16,
+   "end": 2.77,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 2.16,
+     "end": 2.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.85,
+   "end": 8.49,
+   "text": "mensagem que ela",
+   "words": [
+    {
+     "word": "mensagem",
+     "start": 7.85,
+     "end": 8.27
+    },
+    {
+     "word": "que",
+     "start": 8.27,
+     "end": 8.41
+    },
+    {
+     "word": "ela",
+     "start": 8.41,
+     "end": 8.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.53,
+   "end": 10.01,
+   "text": "recebeu assustou ela",
+   "words": [
+    {
+     "word": "recebeu",
+     "start": 8.53,
+     "end": 9.07
+    },
+    {
+     "word": "assustou",
+     "start": 9.07,
+     "end": 9.81
+    },
+    {
+     "word": "ela",
+     "start": 9.81,
+     "end": 10.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.05,
+   "end": 11.73,
+   "text": "porque era a foto",
+   "words": [
+    {
+     "word": "porque",
+     "start": 10.05,
+     "end": 10.35
+    },
+    {
+     "word": "era",
+     "start": 10.35,
+     "end": 10.59
+    },
+    {
+     "word": "a",
+     "start": 10.59,
+     "end": 11.13
+    },
+    {
+     "word": "foto",
+     "start": 11.47,
+     "end": 11.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.77,
+   "end": 12.78,
+   "text": "do pinto dele",
+   "words": [
+    {
+     "word": "do",
+     "start": 11.77,
+     "end": 11.91
+    },
+    {
+     "word": "pinto",
+     "start": 11.91,
+     "end": 12.23
+    },
+    {
+     "word": "dele",
+     "start": 12.23,
+     "end": 12.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.71,
+   "end": 16.14,
+   "text": "Era muito grande Aí",
+   "words": [
+    {
+     "word": "Era",
+     "start": 14.71,
+     "end": 15.17
+    },
+    {
+     "word": "muito",
+     "start": 15.22,
+     "end": 15.56
+    },
+    {
+     "word": "grande",
+     "start": 15.56,
+     "end": 15.94
+    },
+    {
+     "word": "Aí",
+     "start": 15.94,
+     "end": 16.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.18,
+   "end": 16.8,
+   "text": "ela teve um ataque",
+   "words": [
+    {
+     "word": "ela",
+     "start": 16.18,
+     "end": 16.32
+    },
+    {
+     "word": "teve",
+     "start": 16.32,
+     "end": 16.48
+    },
+    {
+     "word": "um",
+     "start": 16.48,
+     "end": 16.64
+    },
+    {
+     "word": "ataque",
+     "start": 16.64,
+     "end": 16.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.84,
+   "end": 17.78,
+   "text": "cardíaco Ela",
+   "words": [
+    {
+     "word": "cardíaco",
+     "start": 16.84,
+     "end": 17.42
+    },
+    {
+     "word": "Ela",
+     "start": 17.42,
+     "end": 17.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.82,
+   "end": 19.14,
+   "text": "infartou, um pintão",
+   "words": [
+    {
+     "word": "infartou,",
+     "start": 17.82,
+     "end": 18.26
+    },
+    {
+     "word": "um",
+     "start": 18.38,
+     "end": 18.52
+    },
+    {
+     "word": "pintão",
+     "start": 18.52,
+     "end": 19.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.18,
+   "end": 20.89,
+   "text": "era um pintão Ela",
+   "words": [
+    {
+     "word": "era",
+     "start": 19.18,
+     "end": 19.38
+    },
+    {
+     "word": "um",
+     "start": 19.38,
+     "end": 19.54
+    },
+    {
+     "word": "pintão",
+     "start": 19.54,
+     "end": 20.1
+    },
+    {
+     "word": "Ela",
+     "start": 20.1,
+     "end": 20.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.93,
+   "end": 22.09,
+   "text": "morreu de problema",
+   "words": [
+    {
+     "word": "morreu",
+     "start": 20.93,
+     "end": 21.33
+    },
+    {
+     "word": "de",
+     "start": 21.33,
+     "end": 21.73
+    },
+    {
+     "word": "problema",
+     "start": 21.73,
+     "end": 22.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.13,
+   "end": 22.79,
+   "text": "de saúde?",
+   "words": [
+    {
+     "word": "de",
+     "start": 22.13,
+     "end": 22.33
+    },
+    {
+     "word": "saúde?",
+     "start": 22.33,
+     "end": 22.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.83,
+   "end": 23.43,
+   "text": "Ela",
+   "words": [
+    {
+     "word": "Ela",
+     "start": 22.83,
+     "end": 23.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.84,
+   "end": 26.19,
+   "text": "morreu",
+   "words": [
+    {
+     "word": "morreu",
+     "start": 23.84,
+     "end": 26.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.6,
+   "end": 27.67,
+   "text": "com problema de saúde?",
+   "words": [
+    {
+     "word": "com",
+     "start": 26.6,
+     "end": 26.66
+    },
+    {
+     "word": "problema",
+     "start": 26.66,
+     "end": 27.02
+    },
+    {
+     "word": "de",
+     "start": 27.02,
+     "end": 27.16
+    },
+    {
+     "word": "saúde?",
+     "start": 27.16,
+     "end": 27.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.25,
+   "end": 30.97,
+   "text": "Ela morreu",
+   "words": [
+    {
+     "word": "Ela",
+     "start": 30.25,
+     "end": 30.67
+    },
+    {
+     "word": "morreu",
+     "start": 30.67,
+     "end": 30.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.01,
+   "end": 31.79,
+   "text": "infartada?",
+   "words": [
+    {
+     "word": "infartada?",
+     "start": 31.01,
+     "end": 31.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.83,
+   "end": 33.12,
+   "text": "Ela morreu infartada",
+   "words": [
+    {
+     "word": "Ela",
+     "start": 31.83,
+     "end": 32.05
+    },
+    {
+     "word": "morreu",
+     "start": 32.05,
+     "end": 32.33
+    },
+    {
+     "word": "infartada",
+     "start": 32.33,
+     "end": 33.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.85,
+   "end": 43.78,
+   "text": "Foda -se, é",
+   "words": [
+    {
+     "word": "Foda",
+     "start": 42.85,
+     "end": 43.39
+    },
+    {
+     "word": "-se,",
+     "start": 43.39,
+     "end": 43.61
+    },
+    {
+     "word": "é",
+     "start": 43.73,
+     "end": 43.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.77,
+   "end": 45.35,
+   "text": "um pintão na cara",
+   "words": [
+    {
+     "word": "um",
+     "start": 43.77,
+     "end": 43.89
+    },
+    {
+     "word": "pintão",
+     "start": 43.89,
+     "end": 44.35
+    },
+    {
+     "word": "na",
+     "start": 44.35,
+     "end": 44.87
+    },
+    {
+     "word": "cara",
+     "start": 45.05,
+     "end": 45.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.39,
+   "end": 46.06,
+   "text": "dela",
+   "words": [
+    {
+     "word": "dela",
+     "start": 45.39,
+     "end": 46.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.87,
+   "end": 49.37,
+   "text": "Alguém mais morreu?",
+   "words": [
+    {
+     "word": "Alguém",
+     "start": 47.87,
+     "end": 48.43
+    },
+    {
+     "word": "mais",
+     "start": 48.43,
+     "end": 48.71
+    },
+    {
+     "word": "morreu?",
+     "start": 48.71,
+     "end": 49.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.41,
+   "end": 50.48,
+   "text": "Não, só ela",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 49.41,
+     "end": 49.71
+    },
+    {
+     "word": "só",
+     "start": 49.85,
+     "end": 50.01
+    },
+    {
+     "word": "ela",
+     "start": 50.01,
+     "end": 50.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.63,
+   "end": 51.81,
+   "text": "favor, mentalista",
+   "words": [
+    {
+     "word": "favor,",
+     "start": 50.63,
+     "end": 51.11
+    },
+    {
+     "word": "mentalista",
+     "start": 51.21,
+     "end": 51.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.85,
+   "end": 52.46,
+   "text": "Ela morreu por",
+   "words": [
+    {
+     "word": "Ela",
+     "start": 51.85,
+     "end": 52.05
+    },
+    {
+     "word": "morreu",
+     "start": 52.05,
+     "end": 52.41
+    },
+    {
+     "word": "por",
+     "start": 52.41,
+     "end": 52.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.49,
+   "end": 53.11,
+   "text": "causa da notícia",
+   "words": [
+    {
+     "word": "causa",
+     "start": 52.49,
+     "end": 52.61
+    },
+    {
+     "word": "da",
+     "start": 52.61,
+     "end": 52.73
+    },
+    {
+     "word": "notícia",
+     "start": 52.73,
+     "end": 53.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.15,
+   "end": 54.14,
+   "text": "então, foi um susto?",
+   "words": [
+    {
+     "word": "então,",
+     "start": 53.15,
+     "end": 53.33
+    },
+    {
+     "word": "foi",
+     "start": 53.37,
+     "end": 53.51
+    },
+    {
+     "word": "um",
+     "start": 53.51,
+     "end": 53.61
+    },
+    {
+     "word": "susto?",
+     "start": 53.61,
+     "end": 54.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.81,
+   "end": 56.28,
+   "text": "Sim A mensagem",
+   "words": [
+    {
+     "word": "Sim",
+     "start": 54.81,
+     "end": 54.95
+    },
+    {
+     "word": "A",
+     "start": 55.32,
+     "end": 55.7
+    },
+    {
+     "word": "mensagem",
+     "start": 55.7,
+     "end": 56.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.32,
+   "end": 58.21,
+   "text": "caralho Vai tomar",
+   "words": [
+    {
+     "word": "caralho",
+     "start": 56.32,
+     "end": 57.32
+    },
+    {
+     "word": "Vai",
+     "start": 57.47,
+     "end": 57.87
+    },
+    {
+     "word": "tomar",
+     "start": 57.87,
+     "end": 58.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.25,
+   "end": 58.79,
+   "text": "no",
+   "words": [
+    {
+     "word": "no",
+     "start": 58.25,
+     "end": 58.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.83,
+   "end": 59.9,
+   "text": "O cara simplesmente",
+   "words": [
+    {
+     "word": "O",
+     "start": 58.83,
+     "end": 59.21
+    },
+    {
+     "word": "cara",
+     "start": 59.21,
+     "end": 59.85
+    },
+    {
+     "word": "simplesmente",
+     "start": 59.85,
+     "end": 59.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.93,
+   "end": 60.86,
+   "text": "foi falar",
+   "words": [
+    {
+     "word": "foi",
+     "start": 59.93,
+     "end": 60.33
+    },
+    {
+     "word": "falar",
+     "start": 60.33,
+     "end": 60.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.03,
+   "end": 66.84,
+   "text": "Beleza",
+   "words": [
+    {
+     "word": "Beleza",
+     "start": 66.03,
+     "end": 66.84
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

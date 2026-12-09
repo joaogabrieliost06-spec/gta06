@@ -1,0 +1,1662 @@
+{
+ "segments": [
+  {
+   "start": 0.75,
+   "end": 1.84,
+   "text": "cara lê o livro",
+   "words": [
+    {
+     "word": "cara",
+     "start": 0.75,
+     "end": 0.95
+    },
+    {
+     "word": "lê",
+     "start": 0.95,
+     "end": 1.21
+    },
+    {
+     "word": "o",
+     "start": 1.21,
+     "end": 1.35
+    },
+    {
+     "word": "livro",
+     "start": 1.35,
+     "end": 1.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.05,
+   "end": 2.87,
+   "text": "Mano, o cara lê",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 2.05,
+     "end": 2.41
+    },
+    {
+     "word": "o",
+     "start": 2.51,
+     "end": 2.56
+    },
+    {
+     "word": "cara",
+     "start": 2.56,
+     "end": 2.71
+    },
+    {
+     "word": "lê",
+     "start": 2.71,
+     "end": 2.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.91,
+   "end": 3.99,
+   "text": "o livro, teve",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.91,
+     "end": 3.05
+    },
+    {
+     "word": "livro,",
+     "start": 3.05,
+     "end": 3.43
+    },
+    {
+     "word": "teve",
+     "start": 3.87,
+     "end": 3.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.03,
+   "end": 4.93,
+   "text": "orgasmo e matou",
+   "words": [
+    {
+     "word": "orgasmo",
+     "start": 4.03,
+     "end": 4.61
+    },
+    {
+     "word": "e",
+     "start": 4.61,
+     "end": 4.69
+    },
+    {
+     "word": "matou",
+     "start": 4.69,
+     "end": 4.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.97,
+   "end": 5.74,
+   "text": "o chefe",
+   "words": [
+    {
+     "word": "o",
+     "start": 4.97,
+     "end": 5.11
+    },
+    {
+     "word": "chefe",
+     "start": 5.11,
+     "end": 5.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.55,
+   "end": 8.22,
+   "text": "editor do livro",
+   "words": [
+    {
+     "word": "editor",
+     "start": 7.55,
+     "end": 7.65
+    },
+    {
+     "word": "do",
+     "start": 7.65,
+     "end": 7.75
+    },
+    {
+     "word": "livro",
+     "start": 7.75,
+     "end": 8.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.81,
+   "end": 9.47,
+   "text": "O livro é",
+   "words": [
+    {
+     "word": "O",
+     "start": 8.81,
+     "end": 9.07
+    },
+    {
+     "word": "livro",
+     "start": 9.07,
+     "end": 9.37
+    },
+    {
+     "word": "é",
+     "start": 9.37,
+     "end": 9.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.51,
+   "end": 10.71,
+   "text": "um livro de assassinato",
+   "words": [
+    {
+     "word": "um",
+     "start": 9.51,
+     "end": 9.59
+    },
+    {
+     "word": "livro",
+     "start": 9.59,
+     "end": 9.75
+    },
+    {
+     "word": "de",
+     "start": 9.75,
+     "end": 9.89
+    },
+    {
+     "word": "assassinato",
+     "start": 9.89,
+     "end": 10.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.75,
+   "end": 11.49,
+   "text": "Ele se inspirou",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 10.75,
+     "end": 10.91
+    },
+    {
+     "word": "se",
+     "start": 10.91,
+     "end": 11.09
+    },
+    {
+     "word": "inspirou",
+     "start": 11.09,
+     "end": 11.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.53,
+   "end": 12.13,
+   "text": "no livro",
+   "words": [
+    {
+     "word": "no",
+     "start": 11.53,
+     "end": 11.65
+    },
+    {
+     "word": "livro",
+     "start": 11.65,
+     "end": 12.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.41,
+   "end": 17.17,
+   "text": "Mano, se ele matou",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 16.41,
+     "end": 16.59
+    },
+    {
+     "word": "se",
+     "start": 16.59,
+     "end": 16.73
+    },
+    {
+     "word": "ele",
+     "start": 16.73,
+     "end": 16.83
+    },
+    {
+     "word": "matou",
+     "start": 16.83,
+     "end": 17.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.21,
+   "end": 18.11,
+   "text": "o editor do livro",
+   "words": [
+    {
+     "word": "o",
+     "start": 17.21,
+     "end": 17.37
+    },
+    {
+     "word": "editor",
+     "start": 17.37,
+     "end": 17.67
+    },
+    {
+     "word": "do",
+     "start": 17.67,
+     "end": 17.85
+    },
+    {
+     "word": "livro",
+     "start": 17.85,
+     "end": 18.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.15,
+   "end": 19.31,
+   "text": "era porque ele não",
+   "words": [
+    {
+     "word": "era",
+     "start": 18.15,
+     "end": 18.91
+    },
+    {
+     "word": "porque",
+     "start": 18.91,
+     "end": 19.11
+    },
+    {
+     "word": "ele",
+     "start": 19.11,
+     "end": 19.25
+    },
+    {
+     "word": "não",
+     "start": 19.25,
+     "end": 19.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.35,
+   "end": 20.07,
+   "text": "queria cometer mais",
+   "words": [
+    {
+     "word": "queria",
+     "start": 19.35,
+     "end": 19.55
+    },
+    {
+     "word": "cometer",
+     "start": 19.55,
+     "end": 19.91
+    },
+    {
+     "word": "mais",
+     "start": 19.91,
+     "end": 20.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.11,
+   "end": 20.91,
+   "text": "crimes, pô",
+   "words": [
+    {
+     "word": "crimes,",
+     "start": 20.11,
+     "end": 20.43
+    },
+    {
+     "word": "pô",
+     "start": 20.59,
+     "end": 20.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.95,
+   "end": 21.55,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 20.95,
+     "end": 21.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.63,
+   "end": 22.85,
+   "text": "Ele não queria",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 21.63,
+     "end": 21.91
+    },
+    {
+     "word": "não",
+     "start": 21.91,
+     "end": 22.67
+    },
+    {
+     "word": "queria",
+     "start": 22.67,
+     "end": 22.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.89,
+   "end": 23.61,
+   "text": "que outras pessoas",
+   "words": [
+    {
+     "word": "que",
+     "start": 22.89,
+     "end": 23.01
+    },
+    {
+     "word": "outras",
+     "start": 23.01,
+     "end": 23.17
+    },
+    {
+     "word": "pessoas",
+     "start": 23.17,
+     "end": 23.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.65,
+   "end": 25.73,
+   "text": "se inspirassem",
+   "words": [
+    {
+     "word": "se",
+     "start": 23.65,
+     "end": 24.07
+    },
+    {
+     "word": "inspirassem",
+     "start": 24.07,
+     "end": 25.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.77,
+   "end": 26.35,
+   "text": "também. inspirassem",
+   "words": [
+    {
+     "word": "também.",
+     "start": 25.77,
+     "end": 25.81
+    },
+    {
+     "word": "inspirassem",
+     "start": 25.91,
+     "end": 26.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.39,
+   "end": 26.99,
+   "text": "entusiasmo",
+   "words": [
+    {
+     "word": "entusiasmo",
+     "start": 26.39,
+     "end": 26.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.3,
+   "end": 32.38,
+   "text": "Então ele matou",
+   "words": [
+    {
+     "word": "Então",
+     "start": 31.3,
+     "end": 31.7
+    },
+    {
+     "word": "ele",
+     "start": 31.7,
+     "end": 31.92
+    },
+    {
+     "word": "matou",
+     "start": 31.92,
+     "end": 32.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.42,
+   "end": 33.32,
+   "text": "porque ele viu",
+   "words": [
+    {
+     "word": "porque",
+     "start": 32.42,
+     "end": 32.82
+    },
+    {
+     "word": "ele",
+     "start": 32.82,
+     "end": 33.0
+    },
+    {
+     "word": "viu",
+     "start": 33.0,
+     "end": 33.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.36,
+   "end": 34.84,
+   "text": "que o cara matou",
+   "words": [
+    {
+     "word": "que",
+     "start": 33.36,
+     "end": 33.6
+    },
+    {
+     "word": "o",
+     "start": 33.6,
+     "end": 34.2
+    },
+    {
+     "word": "cara",
+     "start": 34.2,
+     "end": 34.54
+    },
+    {
+     "word": "matou",
+     "start": 34.54,
+     "end": 34.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.88,
+   "end": 35.79,
+   "text": "o chefe dele",
+   "words": [
+    {
+     "word": "o",
+     "start": 34.88,
+     "end": 35.0
+    },
+    {
+     "word": "chefe",
+     "start": 35.0,
+     "end": 35.24
+    },
+    {
+     "word": "dele",
+     "start": 35.24,
+     "end": 35.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.38,
+   "end": 36.92,
+   "text": "O que o editor",
+   "words": [
+    {
+     "word": "O",
+     "start": 36.38,
+     "end": 36.56
+    },
+    {
+     "word": "que",
+     "start": 36.56,
+     "end": 36.62
+    },
+    {
+     "word": "o",
+     "start": 36.62,
+     "end": 36.72
+    },
+    {
+     "word": "editor",
+     "start": 36.72,
+     "end": 36.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.96,
+   "end": 37.88,
+   "text": "por conhecido matou",
+   "words": [
+    {
+     "word": "por",
+     "start": 36.96,
+     "end": 37.12
+    },
+    {
+     "word": "conhecido",
+     "start": 37.12,
+     "end": 37.58
+    },
+    {
+     "word": "matou",
+     "start": 37.58,
+     "end": 37.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.92,
+   "end": 38.48,
+   "text": "o chefe dele",
+   "words": [
+    {
+     "word": "o",
+     "start": 37.92,
+     "end": 38.02
+    },
+    {
+     "word": "chefe",
+     "start": 38.02,
+     "end": 38.28
+    },
+    {
+     "word": "dele",
+     "start": 38.28,
+     "end": 38.48
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.52,
+   "end": 38.98,
+   "text": "e ele não podia",
+   "words": [
+    {
+     "word": "e",
+     "start": 38.52,
+     "end": 38.66
+    },
+    {
+     "word": "ele",
+     "start": 38.66,
+     "end": 38.72
+    },
+    {
+     "word": "não",
+     "start": 38.72,
+     "end": 38.84
+    },
+    {
+     "word": "podia",
+     "start": 38.84,
+     "end": 38.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.02,
+   "end": 39.95,
+   "text": "deixar provas",
+   "words": [
+    {
+     "word": "deixar",
+     "start": 39.02,
+     "end": 39.26
+    },
+    {
+     "word": "provas",
+     "start": 39.26,
+     "end": 39.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.32,
+   "end": 40.92,
+   "text": "Sim",
+   "words": [
+    {
+     "word": "Sim",
+     "start": 40.32,
+     "end": 40.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.98,
+   "end": 41.61,
+   "text": "É isso",
+   "words": [
+    {
+     "word": "É",
+     "start": 40.98,
+     "end": 41.12
+    },
+    {
+     "word": "isso",
+     "start": 41.12,
+     "end": 41.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.91,
+   "end": 44.83,
+   "text": "Pronto. O romance contava",
+   "words": [
+    {
+     "word": "Pronto.",
+     "start": 42.91,
+     "end": 43.29
+    },
+    {
+     "word": "O",
+     "start": 43.29,
+     "end": 43.57
+    },
+    {
+     "word": "romance",
+     "start": 44.01,
+     "end": 44.35
+    },
+    {
+     "word": "contava",
+     "start": 44.35,
+     "end": 44.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.87,
+   "end": 45.39,
+   "text": "a história de",
+   "words": [
+    {
+     "word": "a",
+     "start": 44.87,
+     "end": 45.03
+    },
+    {
+     "word": "história",
+     "start": 45.03,
+     "end": 45.27
+    },
+    {
+     "word": "de",
+     "start": 45.27,
+     "end": 45.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.43,
+   "end": 46.03,
+   "text": "um assassinato",
+   "words": [
+    {
+     "word": "um",
+     "start": 45.43,
+     "end": 45.53
+    },
+    {
+     "word": "assassinato",
+     "start": 45.53,
+     "end": 46.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.07,
+   "end": 46.9,
+   "text": "perfeito",
+   "words": [
+    {
+     "word": "perfeito",
+     "start": 46.07,
+     "end": 46.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.6,
+   "end": 49.26,
+   "text": "o editor resolveu",
+   "words": [
+    {
+     "word": "o",
+     "start": 47.6,
+     "end": 48.16
+    },
+    {
+     "word": "editor",
+     "start": 48.16,
+     "end": 48.52
+    },
+    {
+     "word": "resolveu",
+     "start": 48.52,
+     "end": 49.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.3,
+   "end": 50.3,
+   "text": "seguir a mesma trama",
+   "words": [
+    {
+     "word": "seguir",
+     "start": 49.3,
+     "end": 49.54
+    },
+    {
+     "word": "a",
+     "start": 49.54,
+     "end": 49.72
+    },
+    {
+     "word": "mesma",
+     "start": 49.72,
+     "end": 49.98
+    },
+    {
+     "word": "trama",
+     "start": 49.98,
+     "end": 50.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.34,
+   "end": 50.94,
+   "text": "Para matar o",
+   "words": [
+    {
+     "word": "Para",
+     "start": 50.34,
+     "end": 50.52
+    },
+    {
+     "word": "matar",
+     "start": 50.52,
+     "end": 50.8
+    },
+    {
+     "word": "o",
+     "start": 50.8,
+     "end": 50.94
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.98,
+   "end": 52.75,
+   "text": "seu chefe. Depois ele",
+   "words": [
+    {
+     "word": "seu",
+     "start": 50.98,
+     "end": 51.1
+    },
+    {
+     "word": "chefe.",
+     "start": 51.1,
+     "end": 51.44
+    },
+    {
+     "word": "Depois",
+     "start": 51.75,
+     "end": 52.45
+    },
+    {
+     "word": "ele",
+     "start": 52.45,
+     "end": 52.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.79,
+   "end": 54.04,
+   "text": "deu uma trama",
+   "words": [
+    {
+     "word": "deu",
+     "start": 52.79,
+     "end": 53.09
+    },
+    {
+     "word": "uma",
+     "start": 53.39,
+     "end": 53.65
+    },
+    {
+     "word": "trama",
+     "start": 53.65,
+     "end": 54.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.74,
+   "end": 55.46,
+   "text": "para destruir",
+   "words": [
+    {
+     "word": "para",
+     "start": 54.74,
+     "end": 54.94
+    },
+    {
+     "word": "destruir",
+     "start": 54.94,
+     "end": 55.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.5,
+   "end": 56.15,
+   "text": "o romance",
+   "words": [
+    {
+     "word": "o",
+     "start": 55.5,
+     "end": 55.6
+    },
+    {
+     "word": "romance",
+     "start": 55.6,
+     "end": 56.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.47,
+   "end": 59.05,
+   "text": "eu achei essa muito",
+   "words": [
+    {
+     "word": "eu",
+     "start": 58.47,
+     "end": 58.53
+    },
+    {
+     "word": "achei",
+     "start": 58.53,
+     "end": 58.69
+    },
+    {
+     "word": "essa",
+     "start": 58.69,
+     "end": 58.85
+    },
+    {
+     "word": "muito",
+     "start": 58.85,
+     "end": 59.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.09,
+   "end": 59.91,
+   "text": "fácil, na real. Faz",
+   "words": [
+    {
+     "word": "fácil,",
+     "start": 59.09,
+     "end": 59.43
+    },
+    {
+     "word": "na",
+     "start": 59.51,
+     "end": 59.59
+    },
+    {
+     "word": "real.",
+     "start": 59.59,
+     "end": 59.73
+    },
+    {
+     "word": "Faz",
+     "start": 59.73,
+     "end": 59.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.95,
+   "end": 60.45,
+   "text": "outro. Vai",
+   "words": [
+    {
+     "word": "outro.",
+     "start": 59.95,
+     "end": 60.29
+    },
+    {
+     "word": "Vai",
+     "start": 60.29,
+     "end": 60.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.49,
+   "end": 62.09,
+   "text": "se fuder Nós estamos",
+   "words": [
+    {
+     "word": "se",
+     "start": 60.49,
+     "end": 60.79
+    },
+    {
+     "word": "fuder",
+     "start": 60.79,
+     "end": 61.33
+    },
+    {
+     "word": "Nós",
+     "start": 61.33,
+     "end": 61.93
+    },
+    {
+     "word": "estamos",
+     "start": 61.93,
+     "end": 62.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.13,
+   "end": 63.15,
+   "text": "há uma hora aqui",
+   "words": [
+    {
+     "word": "há",
+     "start": 62.13,
+     "end": 62.37
+    },
+    {
+     "word": "uma",
+     "start": 62.37,
+     "end": 62.59
+    },
+    {
+     "word": "hora",
+     "start": 62.59,
+     "end": 62.89
+    },
+    {
+     "word": "aqui",
+     "start": 62.89,
+     "end": 63.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.19,
+   "end": 65.06,
+   "text": "Tá com raiva?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 63.19,
+     "end": 63.69
+    },
+    {
+     "word": "com",
+     "start": 63.69,
+     "end": 64.49
+    },
+    {
+     "word": "raiva?",
+     "start": 64.49,
+     "end": 65.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.11,
+   "end": 65.79,
+   "text": "Ele tava com raiva?",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 65.11,
+     "end": 65.17
+    },
+    {
+     "word": "tava",
+     "start": 65.17,
+     "end": 65.37
+    },
+    {
+     "word": "com",
+     "start": 65.37,
+     "end": 65.53
+    },
+    {
+     "word": "raiva?",
+     "start": 65.53,
+     "end": 65.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.83,
+   "end": 66.5,
+   "text": "Não, não, não",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 65.83,
+     "end": 65.97
+    },
+    {
+     "word": "não,",
+     "start": 65.97,
+     "end": 66.11
+    },
+    {
+     "word": "não",
+     "start": 66.11,
+     "end": 66.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.71,
+   "end": 67.55,
+   "text": "Minha cabeça tá",
+   "words": [
+    {
+     "word": "Minha",
+     "start": 66.71,
+     "end": 67.15
+    },
+    {
+     "word": "cabeça",
+     "start": 67.15,
+     "end": 67.35
+    },
+    {
+     "word": "tá",
+     "start": 67.35,
+     "end": 67.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.59,
+   "end": 68.45,
+   "text": "aberta agora Essa",
+   "words": [
+    {
+     "word": "aberta",
+     "start": 67.59,
+     "end": 67.87
+    },
+    {
+     "word": "agora",
+     "start": 67.87,
+     "end": 68.17
+    },
+    {
+     "word": "Essa",
+     "start": 68.17,
+     "end": 68.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.49,
+   "end": 69.05,
+   "text": "próxima não vai",
+   "words": [
+    {
+     "word": "próxima",
+     "start": 68.49,
+     "end": 68.83
+    },
+    {
+     "word": "não",
+     "start": 68.83,
+     "end": 68.97
+    },
+    {
+     "word": "vai",
+     "start": 68.97,
+     "end": 69.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.09,
+   "end": 69.77,
+   "text": "demorar 10 minutos",
+   "words": [
+    {
+     "word": "demorar",
+     "start": 69.09,
+     "end": 69.43
+    },
+    {
+     "word": "10",
+     "start": 69.43,
+     "end": 69.59
+    },
+    {
+     "word": "minutos",
+     "start": 69.59,
+     "end": 69.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.81,
+   "end": 70.75,
+   "text": "Talvez pode ter se inspirado",
+   "words": [
+    {
+     "word": "Talvez",
+     "start": 69.81,
+     "end": 69.83
+    },
+    {
+     "word": "pode",
+     "start": 69.83,
+     "end": 70.03
+    },
+    {
+     "word": "ter",
+     "start": 70.03,
+     "end": 70.13
+    },
+    {
+     "word": "se",
+     "start": 70.13,
+     "end": 70.27
+    },
+    {
+     "word": "inspirado",
+     "start": 70.27,
+     "end": 70.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 70.79,
+   "end": 71.8,
+   "text": "no livro Não",
+   "words": [
+    {
+     "word": "no",
+     "start": 70.79,
+     "end": 70.95
+    },
+    {
+     "word": "livro",
+     "start": 70.95,
+     "end": 71.25
+    },
+    {
+     "word": "Não",
+     "start": 71.25,
+     "end": 71.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.33,
+   "end": 73.01,
+   "text": "não Minha cabeça tá",
+   "words": [
+    {
+     "word": "não",
+     "start": 72.33,
+     "end": 72.39
+    },
+    {
+     "word": "Minha",
+     "start": 72.39,
+     "end": 72.59
+    },
+    {
+     "word": "cabeça",
+     "start": 72.59,
+     "end": 72.85
+    },
+    {
+     "word": "tá",
+     "start": 72.85,
+     "end": 73.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.05,
+   "end": 73.75,
+   "text": "muito aberta",
+   "words": [
+    {
+     "word": "muito",
+     "start": 73.05,
+     "end": 73.21
+    },
+    {
+     "word": "aberta",
+     "start": 73.21,
+     "end": 73.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.79,
+   "end": 74.79,
+   "text": "Essa foi muito fácil",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 73.79,
+     "end": 74.19
+    },
+    {
+     "word": "foi",
+     "start": 74.19,
+     "end": 74.35
+    },
+    {
+     "word": "muito",
+     "start": 74.35,
+     "end": 74.61
+    },
+    {
+     "word": "fácil",
+     "start": 74.61,
+     "end": 74.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.83,
+   "end": 75.63,
+   "text": "É que a gente tava pensando",
+   "words": [
+    {
+     "word": "É",
+     "start": 74.83,
+     "end": 74.97
+    },
+    {
+     "word": "que",
+     "start": 74.97,
+     "end": 75.05
+    },
+    {
+     "word": "a",
+     "start": 75.05,
+     "end": 75.15
+    },
+    {
+     "word": "gente",
+     "start": 75.15,
+     "end": 75.23
+    },
+    {
+     "word": "tava",
+     "start": 75.23,
+     "end": 75.37
+    },
+    {
+     "word": "pensando",
+     "start": 75.37,
+     "end": 75.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.67,
+   "end": 76.27,
+   "text": "muito além É",
+   "words": [
+    {
+     "word": "muito",
+     "start": 75.67,
+     "end": 75.89
+    },
+    {
+     "word": "além",
+     "start": 75.89,
+     "end": 76.11
+    },
+    {
+     "word": "É",
+     "start": 76.11,
+     "end": 76.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 76.31,
+   "end": 77.5,
+   "text": "a tava pensando muito além",
+   "words": [
+    {
+     "word": "a",
+     "start": 76.31,
+     "end": 76.43
+    },
+    {
+     "word": "tava",
+     "start": 76.43,
+     "end": 76.55
+    },
+    {
+     "word": "pensando",
+     "start": 76.55,
+     "end": 76.79
+    },
+    {
+     "word": "muito",
+     "start": 76.79,
+     "end": 77.03
+    },
+    {
+     "word": "além",
+     "start": 77.03,
+     "end": 77.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.73,
+   "end": 78.63,
+   "text": "Mano, pode botar",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 77.73,
+     "end": 78.21
+    },
+    {
+     "word": "pode",
+     "start": 78.21,
+     "end": 78.37
+    },
+    {
+     "word": "botar",
+     "start": 78.37,
+     "end": 78.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.67,
+   "end": 79.39,
+   "text": "um programa de 10",
+   "words": [
+    {
+     "word": "um",
+     "start": 78.67,
+     "end": 78.77
+    },
+    {
+     "word": "programa",
+     "start": 78.77,
+     "end": 79.01
+    },
+    {
+     "word": "de",
+     "start": 79.01,
+     "end": 79.27
+    },
+    {
+     "word": "10",
+     "start": 79.27,
+     "end": 79.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 79.43,
+   "end": 80.33,
+   "text": "minutos aí Puxa",
+   "words": [
+    {
+     "word": "minutos",
+     "start": 79.43,
+     "end": 79.73
+    },
+    {
+     "word": "aí",
+     "start": 79.73,
+     "end": 79.89
+    },
+    {
+     "word": "Puxa",
+     "start": 79.89,
+     "end": 80.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.37,
+   "end": 80.97,
+   "text": "a próxima",
+   "words": [
+    {
+     "word": "a",
+     "start": 80.37,
+     "end": 80.43
+    },
+    {
+     "word": "próxima",
+     "start": 80.43,
+     "end": 80.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 81.23,
+   "end": 81.96,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 81.23,
+     "end": 81.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.75,
+   "end": 83.45,
+   "text": "bota no difícil",
+   "words": [
+    {
+     "word": "bota",
+     "start": 82.75,
+     "end": 82.93
+    },
+    {
+     "word": "no",
+     "start": 82.93,
+     "end": 83.07
+    },
+    {
+     "word": "difícil",
+     "start": 83.07,
+     "end": 83.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 83.49,
+   "end": 84.17,
+   "text": "Dá 10 minutos",
+   "words": [
+    {
+     "word": "Dá",
+     "start": 83.49,
+     "end": 83.73
+    },
+    {
+     "word": "10",
+     "start": 83.73,
+     "end": 84.01
+    },
+    {
+     "word": "minutos",
+     "start": 84.01,
+     "end": 84.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 84.21,
+   "end": 84.94,
+   "text": "que eu vou resolver",
+   "words": [
+    {
+     "word": "que",
+     "start": 84.21,
+     "end": 84.29
+    },
+    {
+     "word": "eu",
+     "start": 84.29,
+     "end": 84.35
+    },
+    {
+     "word": "vou",
+     "start": 84.35,
+     "end": 84.43
+    },
+    {
+     "word": "resolver",
+     "start": 84.43,
+     "end": 84.94
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
