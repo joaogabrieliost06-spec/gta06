@@ -26,6 +26,6 @@
 
 ## 05: Você não vai participar do encontro
 - **Título:** "VOCÊ NÃO VAI PARTICIPAR DO ENCONTRO" 📸 gabepeixe
-- **Descrição:** Um Miata vale 400 mil no Brasil e a galera já avisa que quem chegar de carro elétrico vai ficar de fora da foto. Créditos: gabepeixe – https://kick.com/gabepeixe
+- **Descrição:** Um Miata vale 400 mil no Brasil e a galera já avisa que quem chegar de Civic vai ter que ficar afastado na hora da foto. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #miata #cortesdelive #shorts
 - **Thumbnail:** Gabe zoando + texto "FORA DA FOTO"
