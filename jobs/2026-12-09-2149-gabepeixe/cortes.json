@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Yuri, Coringa, Tainá, Brabox, estagiário, leilão, R34, R32, Silvia, Miata, JDM, Shibuya, William Shakespeare, Japão, rapaziada, mano, viado",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:03:51",
+   "fim": "0:05:21",
+   "titulo": "O WILLIAM SHAKESPEARE NARRANDO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:34",
+   "fim": "0:06:20",
+   "titulo": "ELE COMPROU MEU CAFÉ DA MANHÃ"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:14",
+   "fim": "0:11:03",
+   "titulo": "QUAL CARRO CADA UM VAI COMPRAR"
+  },
+  {
+   "id": "04",
+   "inicio": "0:12:36",
+   "fim": "0:13:40",
+   "titulo": "O ESTAGIÁRIO TEM PODER DE PERSUASÃO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:15:00",
+   "fim": "0:15:41",
+   "titulo": "O LIXEIRO NÃO ACEITOU NOSSO LIXO"
+  }
+ ]
+}
