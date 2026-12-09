@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Yuri, Coringa, Fernanda, LOUD, Kick, Twitter, melatonina, vitamina C, leilão, Japão, JDM, Pokémon, estagiário, pix, rapaziada, mano",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:31",
+   "fim": "0:01:45",
+   "titulo": "O ESTAGIÁRIO NÃO ACORDOU"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:23",
+   "fim": "0:06:40",
+   "titulo": "MELATONINA É BOM DEMAIS"
+  },
+  {
+   "id": "03",
+   "inicio": "0:06:56",
+   "fim": "0:08:08",
+   "titulo": "NEM A LOUD SABE QUANTO EU GANHO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:14:13",
+   "fim": "0:15:03",
+   "titulo": "COMO SABER SE O CARRO TEM 30 ANOS?"
+  },
+  {
+   "id": "05",
+   "inicio": "0:19:05",
+   "fim": "0:19:40",
+   "titulo": "NO BRASIL A GENTE NÃO FAZ IRL NA RUA"
+  }
+ ]
+}
