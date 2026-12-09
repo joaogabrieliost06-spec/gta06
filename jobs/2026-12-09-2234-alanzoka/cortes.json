@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, The Bazaar, Bazaar, build, crítico, fúria, congelar, Olho de Coruja, soberba, Lord Arken, cutelo, obsidiana, veneno, dragões, chat, mano",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:20",
+   "fim": "0:01:05",
+   "titulo": "EU NÃO SEI O QUE É PERDER"
+  },
+  {
+   "id": "02",
+   "inicio": "0:04:20",
+   "fim": "0:05:10",
+   "titulo": "MEU DEDO FOI ARREGAÇADO! EU GANHEI!"
+  },
+  {
+   "id": "03",
+   "inicio": "0:09:22",
+   "fim": "0:10:35",
+   "titulo": "É IMPOSSÍVEL PERDER PRA PEDRA"
+  },
+  {
+   "id": "04",
+   "inicio": "0:13:53",
+   "fim": "0:15:08",
+   "titulo": "BAIXA A SOBERBA"
+  },
+  {
+   "id": "05",
+   "inicio": "0:15:40",
+   "fim": "0:16:45",
+   "titulo": "DEPOIS DE ANOS SEM JOGAR, EU TROUXE A VITÓRIA"
+  }
+ ]
+}
