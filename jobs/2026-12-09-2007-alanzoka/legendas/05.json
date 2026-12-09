@@ -1,0 +1,753 @@
+{
+ "segments": [
+  {
+   "start": 0.46,
+   "end": 1.42,
+   "text": "E se eu meter o pé aqui?",
+   "words": [
+    {
+     "word": "E",
+     "start": 0.46,
+     "end": 0.58
+    },
+    {
+     "word": "se",
+     "start": 0.58,
+     "end": 0.63
+    },
+    {
+     "word": "eu",
+     "start": 0.63,
+     "end": 0.7
+    },
+    {
+     "word": "meter",
+     "start": 0.7,
+     "end": 0.82
+    },
+    {
+     "word": "o",
+     "start": 0.82,
+     "end": 0.94
+    },
+    {
+     "word": "pé",
+     "start": 0.94,
+     "end": 1.12
+    },
+    {
+     "word": "aqui?",
+     "start": 1.12,
+     "end": 1.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.46,
+   "end": 1.94,
+   "text": "Eu não preciso lutar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 1.46,
+     "end": 1.58
+    },
+    {
+     "word": "não",
+     "start": 1.58,
+     "end": 1.64
+    },
+    {
+     "word": "preciso",
+     "start": 1.64,
+     "end": 1.78
+    },
+    {
+     "word": "lutar",
+     "start": 1.78,
+     "end": 1.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.98,
+   "end": 2.73,
+   "text": "com ele também",
+   "words": [
+    {
+     "word": "com",
+     "start": 1.98,
+     "end": 2.12
+    },
+    {
+     "word": "ele",
+     "start": 2.12,
+     "end": 2.24
+    },
+    {
+     "word": "também",
+     "start": 2.24,
+     "end": 2.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.21,
+   "end": 6.81,
+   "text": "Né?",
+   "words": [
+    {
+     "word": "Né?",
+     "start": 6.21,
+     "end": 6.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.55,
+   "end": 13.43,
+   "text": "Aí, ó, já era",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 12.55,
+     "end": 12.87
+    },
+    {
+     "word": "ó,",
+     "start": 12.99,
+     "end": 13.04
+    },
+    {
+     "word": "já",
+     "start": 13.09,
+     "end": 13.19
+    },
+    {
+     "word": "era",
+     "start": 13.19,
+     "end": 13.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.47,
+   "end": 14.19,
+   "text": "ele nunca me pega",
+   "words": [
+    {
+     "word": "ele",
+     "start": 13.47,
+     "end": 13.55
+    },
+    {
+     "word": "nunca",
+     "start": 13.55,
+     "end": 13.71
+    },
+    {
+     "word": "me",
+     "start": 13.71,
+     "end": 13.87
+    },
+    {
+     "word": "pega",
+     "start": 13.87,
+     "end": 14.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.23,
+   "end": 14.83,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 14.23,
+     "end": 14.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.11,
+   "end": 15.85,
+   "text": "Tô falando, às vezes",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 15.11,
+     "end": 15.23
+    },
+    {
+     "word": "falando,",
+     "start": 15.23,
+     "end": 15.51
+    },
+    {
+     "word": "às",
+     "start": 15.61,
+     "end": 15.75
+    },
+    {
+     "word": "vezes",
+     "start": 15.75,
+     "end": 15.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.89,
+   "end": 17.11,
+   "text": "a gente não precisa travar batalhas",
+   "words": [
+    {
+     "word": "a",
+     "start": 15.89,
+     "end": 15.95
+    },
+    {
+     "word": "gente",
+     "start": 15.95,
+     "end": 16.01
+    },
+    {
+     "word": "não",
+     "start": 16.01,
+     "end": 16.11
+    },
+    {
+     "word": "precisa",
+     "start": 16.11,
+     "end": 16.25
+    },
+    {
+     "word": "travar",
+     "start": 16.25,
+     "end": 16.55
+    },
+    {
+     "word": "batalhas",
+     "start": 16.55,
+     "end": 17.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.15,
+   "end": 17.73,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 17.15,
+     "end": 17.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.77,
+   "end": 18.25,
+   "text": "que a gente não",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.77,
+     "end": 17.91
+    },
+    {
+     "word": "a",
+     "start": 17.91,
+     "end": 17.99
+    },
+    {
+     "word": "gente",
+     "start": 17.99,
+     "end": 18.11
+    },
+    {
+     "word": "não",
+     "start": 18.11,
+     "end": 18.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.29,
+   "end": 19.16,
+   "text": "precisa, mano",
+   "words": [
+    {
+     "word": "precisa,",
+     "start": 18.29,
+     "end": 18.69
+    },
+    {
+     "word": "mano",
+     "start": 18.85,
+     "end": 19.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.55,
+   "end": 21.15,
+   "text": "Pode procurar",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 20.55,
+     "end": 20.77
+    },
+    {
+     "word": "procurar",
+     "start": 20.77,
+     "end": 21.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.19,
+   "end": 22.11,
+   "text": "no guia aí, mano",
+   "words": [
+    {
+     "word": "no",
+     "start": 21.19,
+     "end": 21.33
+    },
+    {
+     "word": "guia",
+     "start": 21.33,
+     "end": 21.75
+    },
+    {
+     "word": "aí,",
+     "start": 21.75,
+     "end": 21.89
+    },
+    {
+     "word": "mano",
+     "start": 21.99,
+     "end": 22.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.15,
+   "end": 22.81,
+   "text": "com certeza tá",
+   "words": [
+    {
+     "word": "com",
+     "start": 22.15,
+     "end": 22.29
+    },
+    {
+     "word": "certeza",
+     "start": 22.29,
+     "end": 22.67
+    },
+    {
+     "word": "tá",
+     "start": 22.67,
+     "end": 22.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.85,
+   "end": 23.5,
+   "text": "escrito",
+   "words": [
+    {
+     "word": "escrito",
+     "start": 22.85,
+     "end": 23.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.96,
+   "end": 24.52,
+   "text": "Apenas siga",
+   "words": [
+    {
+     "word": "Apenas",
+     "start": 23.96,
+     "end": 24.28
+    },
+    {
+     "word": "siga",
+     "start": 24.28,
+     "end": 24.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.56,
+   "end": 25.32,
+   "text": "em frente sem matar",
+   "words": [
+    {
+     "word": "em",
+     "start": 24.56,
+     "end": 24.64
+    },
+    {
+     "word": "frente",
+     "start": 24.64,
+     "end": 24.88
+    },
+    {
+     "word": "sem",
+     "start": 24.88,
+     "end": 25.1
+    },
+    {
+     "word": "matar",
+     "start": 25.1,
+     "end": 25.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.36,
+   "end": 26.38,
+   "text": "nenhum inimigo para",
+   "words": [
+    {
+     "word": "nenhum",
+     "start": 25.36,
+     "end": 25.64
+    },
+    {
+     "word": "inimigo",
+     "start": 25.64,
+     "end": 26.2
+    },
+    {
+     "word": "para",
+     "start": 26.2,
+     "end": 26.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.42,
+   "end": 27.66,
+   "text": "não perder vida",
+   "words": [
+    {
+     "word": "não",
+     "start": 26.42,
+     "end": 26.6
+    },
+    {
+     "word": "perder",
+     "start": 26.6,
+     "end": 26.96
+    },
+    {
+     "word": "vida",
+     "start": 26.96,
+     "end": 27.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.7,
+   "end": 28.44,
+   "text": "Com certeza tá",
+   "words": [
+    {
+     "word": "Com",
+     "start": 27.7,
+     "end": 27.98
+    },
+    {
+     "word": "certeza",
+     "start": 27.98,
+     "end": 28.32
+    },
+    {
+     "word": "tá",
+     "start": 28.32,
+     "end": 28.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.48,
+   "end": 29.18,
+   "text": "escrito no guia",
+   "words": [
+    {
+     "word": "escrito",
+     "start": 28.48,
+     "end": 28.7
+    },
+    {
+     "word": "no",
+     "start": 28.7,
+     "end": 28.84
+    },
+    {
+     "word": "guia",
+     "start": 28.84,
+     "end": 29.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.22,
+   "end": 29.86,
+   "text": "pode pesquisar",
+   "words": [
+    {
+     "word": "pode",
+     "start": 29.22,
+     "end": 29.38
+    },
+    {
+     "word": "pesquisar",
+     "start": 29.38,
+     "end": 29.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.9,
+   "end": 30.5,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 29.9,
+     "end": 30.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.72,
+   "end": 32.28,
+   "text": "Ninguém vai ficar",
+   "words": [
+    {
+     "word": "Ninguém",
+     "start": 31.72,
+     "end": 32.02
+    },
+    {
+     "word": "vai",
+     "start": 32.02,
+     "end": 32.16
+    },
+    {
+     "word": "ficar",
+     "start": 32.16,
+     "end": 32.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.32,
+   "end": 33.2,
+   "text": "matando esses bichos, cara",
+   "words": [
+    {
+     "word": "matando",
+     "start": 32.32,
+     "end": 32.6
+    },
+    {
+     "word": "esses",
+     "start": 32.6,
+     "end": 32.76
+    },
+    {
+     "word": "bichos,",
+     "start": 32.76,
+     "end": 32.98
+    },
+    {
+     "word": "cara",
+     "start": 33.1,
+     "end": 33.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.24,
+   "end": 34.19,
+   "text": "não tem necessidade",
+   "words": [
+    {
+     "word": "não",
+     "start": 33.24,
+     "end": 33.34
+    },
+    {
+     "word": "tem",
+     "start": 33.34,
+     "end": 33.46
+    },
+    {
+     "word": "necessidade",
+     "start": 33.46,
+     "end": 34.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.09,
+   "end": 39.79,
+   "text": "Meu Deus, tomei",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 39.09,
+     "end": 39.41
+    },
+    {
+     "word": "Deus,",
+     "start": 39.41,
+     "end": 39.53
+    },
+    {
+     "word": "tomei",
+     "start": 39.61,
+     "end": 39.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.83,
+   "end": 40.31,
+   "text": "muito dano, volta",
+   "words": [
+    {
+     "word": "muito",
+     "start": 39.83,
+     "end": 39.93
+    },
+    {
+     "word": "dano,",
+     "start": 39.93,
+     "end": 40.15
+    },
+    {
+     "word": "volta",
+     "start": 40.19,
+     "end": 40.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.35,
+   "end": 40.96,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 40.35,
+     "end": 40.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.43,
+   "end": 54.01,
+   "text": "regra é clara",
+   "words": [
+    {
+     "word": "regra",
+     "start": 53.43,
+     "end": 53.71
+    },
+    {
+     "word": "é",
+     "start": 53.71,
+     "end": 53.83
+    },
+    {
+     "word": "clara",
+     "start": 53.83,
+     "end": 54.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.05,
+   "end": 54.63,
+   "text": "se o jogo te",
+   "words": [
+    {
+     "word": "se",
+     "start": 54.05,
+     "end": 54.17
+    },
+    {
+     "word": "o",
+     "start": 54.17,
+     "end": 54.29
+    },
+    {
+     "word": "jogo",
+     "start": 54.29,
+     "end": 54.51
+    },
+    {
+     "word": "te",
+     "start": 54.51,
+     "end": 54.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.67,
+   "end": 55.27,
+   "text": "dá",
+   "words": [
+    {
+     "word": "dá",
+     "start": 54.67,
+     "end": 55.27
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
