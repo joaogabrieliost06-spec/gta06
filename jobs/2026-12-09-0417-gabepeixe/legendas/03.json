@@ -1,0 +1,1743 @@
+{
+ "segments": [
+  {
+   "start": 4.84,
+   "end": 5.82,
+   "text": "O cara deu",
+   "words": [
+    {
+     "word": "O",
+     "start": 4.84,
+     "end": 5.24
+    },
+    {
+     "word": "cara",
+     "start": 5.24,
+     "end": 5.64
+    },
+    {
+     "word": "deu",
+     "start": 5.64,
+     "end": 5.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.86,
+   "end": 6.95,
+   "text": "uma ideia genial",
+   "words": [
+    {
+     "word": "uma",
+     "start": 5.86,
+     "end": 5.96
+    },
+    {
+     "word": "ideia",
+     "start": 5.96,
+     "end": 6.18
+    },
+    {
+     "word": "genial",
+     "start": 6.18,
+     "end": 6.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.28,
+   "end": 7.8,
+   "text": "tem uma ideia",
+   "words": [
+    {
+     "word": "tem",
+     "start": 7.28,
+     "end": 7.36
+    },
+    {
+     "word": "uma",
+     "start": 7.36,
+     "end": 7.58
+    },
+    {
+     "word": "ideia",
+     "start": 7.58,
+     "end": 7.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.84,
+   "end": 8.93,
+   "text": "de business agora",
+   "words": [
+    {
+     "word": "de",
+     "start": 7.84,
+     "end": 7.96
+    },
+    {
+     "word": "business",
+     "start": 7.96,
+     "end": 8.26
+    },
+    {
+     "word": "agora",
+     "start": 8.26,
+     "end": 8.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.42,
+   "end": 10.06,
+   "text": "o cara falou aqui",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.42,
+     "end": 9.48
+    },
+    {
+     "word": "cara",
+     "start": 9.48,
+     "end": 9.54
+    },
+    {
+     "word": "falou",
+     "start": 9.54,
+     "end": 9.82
+    },
+    {
+     "word": "aqui",
+     "start": 9.82,
+     "end": 10.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.1,
+   "end": 10.92,
+   "text": "compra um apartamento",
+   "words": [
+    {
+     "word": "compra",
+     "start": 10.1,
+     "end": 10.36
+    },
+    {
+     "word": "um",
+     "start": 10.36,
+     "end": 10.48
+    },
+    {
+     "word": "apartamento",
+     "start": 10.48,
+     "end": 10.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.96,
+   "end": 11.44,
+   "text": "em conjunto",
+   "words": [
+    {
+     "word": "em",
+     "start": 10.96,
+     "end": 11.12
+    },
+    {
+     "word": "conjunto",
+     "start": 11.12,
+     "end": 11.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.48,
+   "end": 12.52,
+   "text": "no Paraguai e tira",
+   "words": [
+    {
+     "word": "no",
+     "start": 11.48,
+     "end": 11.66
+    },
+    {
+     "word": "Paraguai",
+     "start": 11.66,
+     "end": 12.12
+    },
+    {
+     "word": "e",
+     "start": 12.12,
+     "end": 12.3
+    },
+    {
+     "word": "tira",
+     "start": 12.3,
+     "end": 12.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.56,
+   "end": 13.42,
+   "text": "certidão pra poder",
+   "words": [
+    {
+     "word": "certidão",
+     "start": 12.56,
+     "end": 13.12
+    },
+    {
+     "word": "pra",
+     "start": 13.12,
+     "end": 13.26
+    },
+    {
+     "word": "poder",
+     "start": 13.26,
+     "end": 13.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.46,
+   "end": 14.2,
+   "text": "legalizar os carros",
+   "words": [
+    {
+     "word": "legalizar",
+     "start": 13.46,
+     "end": 13.8
+    },
+    {
+     "word": "os",
+     "start": 13.8,
+     "end": 14.0
+    },
+    {
+     "word": "carros",
+     "start": 14.0,
+     "end": 14.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.24,
+   "end": 15.66,
+   "text": "lá. Gabe, ô Gabe",
+   "words": [
+    {
+     "word": "lá.",
+     "start": 14.24,
+     "end": 14.4
+    },
+    {
+     "word": "Gabe,",
+     "start": 14.46,
+     "end": 14.84
+    },
+    {
+     "word": "ô",
+     "start": 14.84,
+     "end": 15.02
+    },
+    {
+     "word": "Gabe",
+     "start": 15.02,
+     "end": 15.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.7,
+   "end": 17.44,
+   "text": "ô Gabe, ô Gabe",
+   "words": [
+    {
+     "word": "ô",
+     "start": 15.7,
+     "end": 15.84
+    },
+    {
+     "word": "Gabe,",
+     "start": 15.84,
+     "end": 16.92
+    },
+    {
+     "word": "ô",
+     "start": 16.92,
+     "end": 16.97
+    },
+    {
+     "word": "Gabe",
+     "start": 16.97,
+     "end": 17.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.48,
+   "end": 18.89,
+   "text": "tu tá se escutando, irmão",
+   "words": [
+    {
+     "word": "tu",
+     "start": 17.48,
+     "end": 17.58
+    },
+    {
+     "word": "tá",
+     "start": 17.58,
+     "end": 17.68
+    },
+    {
+     "word": "se",
+     "start": 17.68,
+     "end": 17.82
+    },
+    {
+     "word": "escutando,",
+     "start": 17.82,
+     "end": 18.3
+    },
+    {
+     "word": "irmão",
+     "start": 18.38,
+     "end": 18.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.56,
+   "end": 20.56,
+   "text": "irmão, a gente tá",
+   "words": [
+    {
+     "word": "irmão,",
+     "start": 19.56,
+     "end": 19.94
+    },
+    {
+     "word": "a",
+     "start": 20.22,
+     "end": 20.28
+    },
+    {
+     "word": "gente",
+     "start": 20.28,
+     "end": 20.44
+    },
+    {
+     "word": "tá",
+     "start": 20.44,
+     "end": 20.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.6,
+   "end": 21.74,
+   "text": "dando migué pra não",
+   "words": [
+    {
+     "word": "dando",
+     "start": 20.6,
+     "end": 20.8
+    },
+    {
+     "word": "migué",
+     "start": 20.8,
+     "end": 21.22
+    },
+    {
+     "word": "pra",
+     "start": 21.22,
+     "end": 21.54
+    },
+    {
+     "word": "não",
+     "start": 21.54,
+     "end": 21.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.78,
+   "end": 23.41,
+   "text": "ir na Kings e Guarulhos",
+   "words": [
+    {
+     "word": "ir",
+     "start": 21.78,
+     "end": 21.92
+    },
+    {
+     "word": "na",
+     "start": 21.92,
+     "end": 22.02
+    },
+    {
+     "word": "Kings",
+     "start": 22.02,
+     "end": 22.2
+    },
+    {
+     "word": "e",
+     "start": 22.2,
+     "end": 22.34
+    },
+    {
+     "word": "Guarulhos",
+     "start": 22.34,
+     "end": 23.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.5,
+   "end": 24.46,
+   "text": "na mesma",
+   "words": [
+    {
+     "word": "na",
+     "start": 23.5,
+     "end": 23.74
+    },
+    {
+     "word": "mesma",
+     "start": 23.74,
+     "end": 24.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.5,
+   "end": 27.68,
+   "text": "cidade. Tirar cidadania",
+   "words": [
+    {
+     "word": "cidade.",
+     "start": 24.5,
+     "end": 25.84
+    },
+    {
+     "word": "Tirar",
+     "start": 25.84,
+     "end": 27.18
+    },
+    {
+     "word": "cidadania",
+     "start": 27.18,
+     "end": 27.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.72,
+   "end": 28.86,
+   "text": "pra dividir um AP",
+   "words": [
+    {
+     "word": "pra",
+     "start": 27.72,
+     "end": 27.92
+    },
+    {
+     "word": "dividir",
+     "start": 27.92,
+     "end": 28.52
+    },
+    {
+     "word": "um",
+     "start": 28.52,
+     "end": 28.7
+    },
+    {
+     "word": "AP",
+     "start": 28.7,
+     "end": 28.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.9,
+   "end": 29.82,
+   "text": "com alguém, cara",
+   "words": [
+    {
+     "word": "com",
+     "start": 28.9,
+     "end": 29.06
+    },
+    {
+     "word": "alguém,",
+     "start": 29.06,
+     "end": 29.32
+    },
+    {
+     "word": "cara",
+     "start": 29.46,
+     "end": 29.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.86,
+   "end": 30.64,
+   "text": "aonde que eu vou",
+   "words": [
+    {
+     "word": "aonde",
+     "start": 29.86,
+     "end": 30.36
+    },
+    {
+     "word": "que",
+     "start": 30.36,
+     "end": 30.5
+    },
+    {
+     "word": "eu",
+     "start": 30.5,
+     "end": 30.58
+    },
+    {
+     "word": "vou",
+     "start": 30.58,
+     "end": 30.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.68,
+   "end": 31.38,
+   "text": "fazer isso, eu vou",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 30.68,
+     "end": 30.94
+    },
+    {
+     "word": "isso,",
+     "start": 30.94,
+     "end": 31.12
+    },
+    {
+     "word": "eu",
+     "start": 31.28,
+     "end": 31.33
+    },
+    {
+     "word": "vou",
+     "start": 31.33,
+     "end": 31.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.42,
+   "end": 32.4,
+   "text": "dividir um apartamento lá",
+   "words": [
+    {
+     "word": "dividir",
+     "start": 31.42,
+     "end": 31.72
+    },
+    {
+     "word": "um",
+     "start": 31.72,
+     "end": 31.78
+    },
+    {
+     "word": "apartamento",
+     "start": 31.78,
+     "end": 32.3
+    },
+    {
+     "word": "lá",
+     "start": 32.3,
+     "end": 32.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.44,
+   "end": 33.34,
+   "text": "no Paraguai, cara",
+   "words": [
+    {
+     "word": "no",
+     "start": 32.44,
+     "end": 32.56
+    },
+    {
+     "word": "Paraguai,",
+     "start": 32.56,
+     "end": 33.1
+    },
+    {
+     "word": "cara",
+     "start": 33.2,
+     "end": 33.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.38,
+   "end": 34.28,
+   "text": "Os caras querem",
+   "words": [
+    {
+     "word": "Os",
+     "start": 33.38,
+     "end": 33.8
+    },
+    {
+     "word": "caras",
+     "start": 33.8,
+     "end": 34.02
+    },
+    {
+     "word": "querem",
+     "start": 34.02,
+     "end": 34.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.32,
+   "end": 35.66,
+   "text": "comprar um carro no Japão",
+   "words": [
+    {
+     "word": "comprar",
+     "start": 34.32,
+     "end": 34.82
+    },
+    {
+     "word": "um",
+     "start": 34.82,
+     "end": 35.14
+    },
+    {
+     "word": "carro",
+     "start": 35.14,
+     "end": 35.4
+    },
+    {
+     "word": "no",
+     "start": 35.4,
+     "end": 35.54
+    },
+    {
+     "word": "Japão",
+     "start": 35.54,
+     "end": 35.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.7,
+   "end": 36.2,
+   "text": "Imagina eu lá",
+   "words": [
+    {
+     "word": "Imagina",
+     "start": 35.7,
+     "end": 36.06
+    },
+    {
+     "word": "eu",
+     "start": 36.06,
+     "end": 36.14
+    },
+    {
+     "word": "lá",
+     "start": 36.14,
+     "end": 36.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.24,
+   "end": 37.66,
+   "text": "em Assunción, mano",
+   "words": [
+    {
+     "word": "em",
+     "start": 36.24,
+     "end": 36.36
+    },
+    {
+     "word": "Assunción,",
+     "start": 36.36,
+     "end": 36.94
+    },
+    {
+     "word": "mano",
+     "start": 37.32,
+     "end": 37.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.7,
+   "end": 38.32,
+   "text": "pegando",
+   "words": [
+    {
+     "word": "pegando",
+     "start": 37.7,
+     "end": 38.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.36,
+   "end": 39.12,
+   "text": "um apartamento só",
+   "words": [
+    {
+     "word": "um",
+     "start": 38.36,
+     "end": 38.46
+    },
+    {
+     "word": "apartamento",
+     "start": 38.46,
+     "end": 38.96
+    },
+    {
+     "word": "só",
+     "start": 38.96,
+     "end": 39.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.16,
+   "end": 40.41,
+   "text": "pra tirar a documentação",
+   "words": [
+    {
+     "word": "pra",
+     "start": 39.16,
+     "end": 39.3
+    },
+    {
+     "word": "tirar",
+     "start": 39.3,
+     "end": 39.5
+    },
+    {
+     "word": "a",
+     "start": 39.5,
+     "end": 39.6
+    },
+    {
+     "word": "documentação",
+     "start": 39.6,
+     "end": 40.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.02,
+   "end": 42.9,
+   "text": "Não, mas a gente pode ter",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 42.02,
+     "end": 42.38
+    },
+    {
+     "word": "mas",
+     "start": 42.46,
+     "end": 42.54
+    },
+    {
+     "word": "a",
+     "start": 42.54,
+     "end": 42.66
+    },
+    {
+     "word": "gente",
+     "start": 42.66,
+     "end": 42.72
+    },
+    {
+     "word": "pode",
+     "start": 42.72,
+     "end": 42.82
+    },
+    {
+     "word": "ter",
+     "start": 42.82,
+     "end": 42.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.94,
+   "end": 44.45,
+   "text": "um apartamento no Paraguai, viado",
+   "words": [
+    {
+     "word": "um",
+     "start": 42.94,
+     "end": 43.02
+    },
+    {
+     "word": "apartamento",
+     "start": 43.02,
+     "end": 43.36
+    },
+    {
+     "word": "no",
+     "start": 43.36,
+     "end": 43.48
+    },
+    {
+     "word": "Paraguai,",
+     "start": 43.48,
+     "end": 43.9
+    },
+    {
+     "word": "viado",
+     "start": 43.98,
+     "end": 44.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.59,
+   "end": 46.11,
+   "text": "Mano, o Paraguai",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 45.59,
+     "end": 45.73
+    },
+    {
+     "word": "o",
+     "start": 45.83,
+     "end": 45.88
+    },
+    {
+     "word": "Paraguai",
+     "start": 45.88,
+     "end": 46.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.15,
+   "end": 46.91,
+   "text": "é top, dá pra comprar",
+   "words": [
+    {
+     "word": "é",
+     "start": 46.15,
+     "end": 46.27
+    },
+    {
+     "word": "top,",
+     "start": 46.27,
+     "end": 46.45
+    },
+    {
+     "word": "dá",
+     "start": 46.55,
+     "end": 46.6
+    },
+    {
+     "word": "pra",
+     "start": 46.6,
+     "end": 46.69
+    },
+    {
+     "word": "comprar",
+     "start": 46.69,
+     "end": 46.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.95,
+   "end": 47.83,
+   "text": "um... os caras, mano",
+   "words": [
+    {
+     "word": "um...",
+     "start": 46.95,
+     "end": 47.11
+    },
+    {
+     "word": "os",
+     "start": 47.19,
+     "end": 47.25
+    },
+    {
+     "word": "caras,",
+     "start": 47.25,
+     "end": 47.45
+    },
+    {
+     "word": "mano",
+     "start": 47.49,
+     "end": 47.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.87,
+   "end": 48.47,
+   "text": "parece que os caras",
+   "words": [
+    {
+     "word": "parece",
+     "start": 47.87,
+     "end": 48.11
+    },
+    {
+     "word": "que",
+     "start": 48.11,
+     "end": 48.25
+    },
+    {
+     "word": "os",
+     "start": 48.25,
+     "end": 48.33
+    },
+    {
+     "word": "caras",
+     "start": 48.33,
+     "end": 48.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.51,
+   "end": 49.07,
+   "text": "tomaram um negócio",
+   "words": [
+    {
+     "word": "tomaram",
+     "start": 48.51,
+     "end": 48.81
+    },
+    {
+     "word": "um",
+     "start": 48.81,
+     "end": 48.89
+    },
+    {
+     "word": "negócio",
+     "start": 48.89,
+     "end": 49.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.11,
+   "end": 50.71,
+   "text": "aqui que tem a sensação de poder",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 49.11,
+     "end": 49.31
+    },
+    {
+     "word": "que",
+     "start": 49.31,
+     "end": 49.41
+    },
+    {
+     "word": "tem",
+     "start": 49.41,
+     "end": 49.55
+    },
+    {
+     "word": "a",
+     "start": 49.55,
+     "end": 49.6
+    },
+    {
+     "word": "sensação",
+     "start": 49.65,
+     "end": 50.41
+    },
+    {
+     "word": "de",
+     "start": 50.41,
+     "end": 50.55
+    },
+    {
+     "word": "poder",
+     "start": 50.55,
+     "end": 50.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.75,
+   "end": 51.41,
+   "text": "absurdo",
+   "words": [
+    {
+     "word": "absurdo",
+     "start": 50.75,
+     "end": 51.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.45,
+   "end": 52.37,
+   "text": "Os caras estão querendo comprar",
+   "words": [
+    {
+     "word": "Os",
+     "start": 51.45,
+     "end": 51.61
+    },
+    {
+     "word": "caras",
+     "start": 51.61,
+     "end": 51.73
+    },
+    {
+     "word": "estão",
+     "start": 51.73,
+     "end": 51.81
+    },
+    {
+     "word": "querendo",
+     "start": 51.81,
+     "end": 52.03
+    },
+    {
+     "word": "comprar",
+     "start": 52.03,
+     "end": 52.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.41,
+   "end": 53.83,
+   "text": "navio, apartamento",
+   "words": [
+    {
+     "word": "navio,",
+     "start": 52.41,
+     "end": 52.97
+    },
+    {
+     "word": "apartamento",
+     "start": 53.35,
+     "end": 53.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.87,
+   "end": 54.69,
+   "text": "no Paraguai",
+   "words": [
+    {
+     "word": "no",
+     "start": 53.87,
+     "end": 54.11
+    },
+    {
+     "word": "Paraguai",
+     "start": 54.11,
+     "end": 54.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.73,
+   "end": 56.71,
+   "text": "Caralho, velho",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 54.73,
+     "end": 55.07
+    },
+    {
+     "word": "velho",
+     "start": 56.3,
+     "end": 56.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.99,
+   "end": 57.57,
+   "text": "Mano, um apartamento",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 56.99,
+     "end": 57.17
+    },
+    {
+     "word": "um",
+     "start": 57.25,
+     "end": 57.3
+    },
+    {
+     "word": "apartamento",
+     "start": 57.3,
+     "end": 57.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.61,
+   "end": 58.33,
+   "text": "no Paraguai",
+   "words": [
+    {
+     "word": "no",
+     "start": 57.61,
+     "end": 58.03
+    },
+    {
+     "word": "Paraguai",
+     "start": 58.03,
+     "end": 58.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.37,
+   "end": 59.27,
+   "text": "é barato, viado",
+   "words": [
+    {
+     "word": "é",
+     "start": 58.37,
+     "end": 58.47
+    },
+    {
+     "word": "barato,",
+     "start": 58.47,
+     "end": 58.75
+    },
+    {
+     "word": "viado",
+     "start": 58.85,
+     "end": 59.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.31,
+   "end": 59.91,
+   "text": "A",
+   "words": [
+    {
+     "word": "A",
+     "start": 59.31,
+     "end": 59.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.43,
+   "end": 64.39,
+   "text": "gente acha que a gente é bigode",
+   "words": [
+    {
+     "word": "gente",
+     "start": 63.43,
+     "end": 63.53
+    },
+    {
+     "word": "acha",
+     "start": 63.53,
+     "end": 63.65
+    },
+    {
+     "word": "que",
+     "start": 63.65,
+     "end": 63.77
+    },
+    {
+     "word": "a",
+     "start": 63.77,
+     "end": 63.85
+    },
+    {
+     "word": "gente",
+     "start": 63.85,
+     "end": 63.95
+    },
+    {
+     "word": "é",
+     "start": 63.95,
+     "end": 64.07
+    },
+    {
+     "word": "bigode",
+     "start": 64.07,
+     "end": 64.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.43,
+   "end": 65.14,
+   "text": "mesmo, mano",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 64.43,
+     "end": 64.73
+    },
+    {
+     "word": "mano",
+     "start": 64.75,
+     "end": 65.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.23,
+   "end": 65.85,
+   "text": "Os caras acham",
+   "words": [
+    {
+     "word": "Os",
+     "start": 65.23,
+     "end": 65.49
+    },
+    {
+     "word": "caras",
+     "start": 65.49,
+     "end": 65.77
+    },
+    {
+     "word": "acham",
+     "start": 65.77,
+     "end": 65.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.89,
+   "end": 67.18,
+   "text": "que tipo assim, ah",
+   "words": [
+    {
+     "word": "que",
+     "start": 65.89,
+     "end": 65.93
+    },
+    {
+     "word": "tipo",
+     "start": 65.93,
+     "end": 66.11
+    },
+    {
+     "word": "assim,",
+     "start": 66.11,
+     "end": 66.33
+    },
+    {
+     "word": "ah",
+     "start": 66.75,
+     "end": 67.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.39,
+   "end": 68.81,
+   "text": "vamos comprar",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 67.39,
+     "end": 67.55
+    },
+    {
+     "word": "comprar",
+     "start": 67.55,
+     "end": 68.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.85,
+   "end": 69.85,
+   "text": "um apartamento. que comprar",
+   "words": [
+    {
+     "word": "um",
+     "start": 68.85,
+     "end": 68.95
+    },
+    {
+     "word": "apartamento.",
+     "start": 68.95,
+     "end": 69.27
+    },
+    {
+     "word": "que",
+     "start": 69.41,
+     "end": 69.49
+    },
+    {
+     "word": "comprar",
+     "start": 69.49,
+     "end": 69.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.89,
+   "end": 70.96,
+   "text": "uma casa, um carro",
+   "words": [
+    {
+     "word": "uma",
+     "start": 69.89,
+     "end": 70.07
+    },
+    {
+     "word": "casa,",
+     "start": 70.07,
+     "end": 70.21
+    },
+    {
+     "word": "um",
+     "start": 70.29,
+     "end": 70.39
+    },
+    {
+     "word": "carro",
+     "start": 70.39,
+     "end": 70.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.01,
+   "end": 71.63,
+   "text": "vamos fazer senão",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 71.01,
+     "end": 71.19
+    },
+    {
+     "word": "fazer",
+     "start": 71.19,
+     "end": 71.41
+    },
+    {
+     "word": "senão",
+     "start": 71.41,
+     "end": 71.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.67,
+   "end": 72.41,
+   "text": "o que, vamos comprar",
+   "words": [
+    {
+     "word": "o",
+     "start": 71.67,
+     "end": 71.77
+    },
+    {
+     "word": "que,",
+     "start": 71.77,
+     "end": 71.85
+    },
+    {
+     "word": "vamos",
+     "start": 72.01,
+     "end": 72.17
+    },
+    {
+     "word": "comprar",
+     "start": 72.17,
+     "end": 72.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 72.45,
+   "end": 73.39,
+   "text": "um navio, pô",
+   "words": [
+    {
+     "word": "um",
+     "start": 72.45,
+     "end": 72.53
+    },
+    {
+     "word": "navio,",
+     "start": 72.53,
+     "end": 73.03
+    },
+    {
+     "word": "pô",
+     "start": 73.11,
+     "end": 73.39
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 73.43,
+   "end": 74.27,
+   "text": "Não deixa a gente",
+   "words": [
+    {
+     "word": "Não",
+     "start": 73.43,
+     "end": 73.61
+    },
+    {
+     "word": "deixa",
+     "start": 73.85,
+     "end": 74.07
+    },
+    {
+     "word": "a",
+     "start": 74.07,
+     "end": 74.19
+    },
+    {
+     "word": "gente",
+     "start": 74.19,
+     "end": 74.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.31,
+   "end": 74.8,
+   "text": "fazer isso, a gente",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 74.31,
+     "end": 74.49
+    },
+    {
+     "word": "isso,",
+     "start": 74.49,
+     "end": 74.67
+    },
+    {
+     "word": "a",
+     "start": 74.67,
+     "end": 74.75
+    },
+    {
+     "word": "gente",
+     "start": 74.75,
+     "end": 74.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 74.83,
+   "end": 75.63,
+   "text": "dá carteirada",
+   "words": [
+    {
+     "word": "dá",
+     "start": 74.83,
+     "end": 74.95
+    },
+    {
+     "word": "carteirada",
+     "start": 74.95,
+     "end": 75.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 75.67,
+   "end": 76.99,
+   "text": "Os caras estão achando o que, mano?",
+   "words": [
+    {
+     "word": "Os",
+     "start": 75.67,
+     "end": 75.83
+    },
+    {
+     "word": "caras",
+     "start": 75.83,
+     "end": 76.01
+    },
+    {
+     "word": "estão",
+     "start": 76.01,
+     "end": 76.11
+    },
+    {
+     "word": "achando",
+     "start": 76.11,
+     "end": 76.33
+    },
+    {
+     "word": "o",
+     "start": 76.33,
+     "end": 76.49
+    },
+    {
+     "word": "que,",
+     "start": 76.49,
+     "end": 76.57
+    },
+    {
+     "word": "mano?",
+     "start": 76.69,
+     "end": 76.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 77.2,
+   "end": 78.16,
+   "text": "Os caras devem ver essa live aqui",
+   "words": [
+    {
+     "word": "Os",
+     "start": 77.2,
+     "end": 77.4
+    },
+    {
+     "word": "caras",
+     "start": 77.4,
+     "end": 77.45
+    },
+    {
+     "word": "devem",
+     "start": 77.45,
+     "end": 77.66
+    },
+    {
+     "word": "ver",
+     "start": 77.66,
+     "end": 77.72
+    },
+    {
+     "word": "essa",
+     "start": 77.72,
+     "end": 77.86
+    },
+    {
+     "word": "live",
+     "start": 77.86,
+     "end": 78.04
+    },
+    {
+     "word": "aqui",
+     "start": 78.04,
+     "end": 78.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.2,
+   "end": 78.82,
+   "text": "devem acreditar",
+   "words": [
+    {
+     "word": "devem",
+     "start": 78.2,
+     "end": 78.46
+    },
+    {
+     "word": "acreditar",
+     "start": 78.46,
+     "end": 78.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 78.86,
+   "end": 80.0,
+   "text": "mesmo. Se chega uma hora",
+   "words": [
+    {
+     "word": "mesmo.",
+     "start": 78.86,
+     "end": 79.1
+    },
+    {
+     "word": "Se",
+     "start": 79.34,
+     "end": 79.56
+    },
+    {
+     "word": "chega",
+     "start": 79.56,
+     "end": 79.74
+    },
+    {
+     "word": "uma",
+     "start": 79.74,
+     "end": 79.88
+    },
+    {
+     "word": "hora",
+     "start": 79.88,
+     "end": 80.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.04,
+   "end": 80.5,
+   "text": "que os caras falam",
+   "words": [
+    {
+     "word": "que",
+     "start": 80.04,
+     "end": 80.18
+    },
+    {
+     "word": "os",
+     "start": 80.18,
+     "end": 80.23
+    },
+    {
+     "word": "caras",
+     "start": 80.23,
+     "end": 80.38
+    },
+    {
+     "word": "falam",
+     "start": 80.38,
+     "end": 80.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 80.54,
+   "end": 81.81,
+   "text": "com tanta convicção",
+   "words": [
+    {
+     "word": "com",
+     "start": 80.54,
+     "end": 80.76
+    },
+    {
+     "word": "tanta",
+     "start": 80.76,
+     "end": 80.86
+    },
+    {
+     "word": "convicção",
+     "start": 80.86,
+     "end": 81.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 82.0,
+   "end": 82.79,
+   "text": "loucura",
+   "words": [
+    {
+     "word": "loucura",
+     "start": 82.0,
+     "end": 82.79
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
