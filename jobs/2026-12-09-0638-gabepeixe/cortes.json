@@ -1,0 +1,34 @@
+{
+  "formato": "vertical",
+  "layout": "auto",
+  "legenda": false,
+  "titulo_no_video": false,
+  "vocabulario": "gabepeixe, Japão, R32, R34, Silvia, Miata, GTA, HKS, 1JZ, drift, Coringa, Ricardo",
+  "idioma": "pt",
+  "cortes": [
+    {
+      "id": "01",
+      "inicio": "0:01:50",
+      "fim": "0:02:35",
+      "titulo": "ELE NEM SABE DIRIGIR MANUAL"
+    },
+    {
+      "id": "02",
+      "inicio": "0:10:05",
+      "fim": "0:11:35",
+      "titulo": "BUZINA DE GTA"
+    },
+    {
+      "id": "03",
+      "inicio": "0:14:17",
+      "fim": "0:15:34",
+      "titulo": "TURBINA HKS E 80 MIL REAIS"
+    },
+    {
+      "id": "04",
+      "inicio": "0:17:06",
+      "fim": "0:18:30",
+      "titulo": "O BOLINHO COM CREME"
+    }
+  ]
+}
