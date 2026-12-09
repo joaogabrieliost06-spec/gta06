@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "alanzoka, Alan, Thief, Garrett, Constantine, Hammerites, Trickster, Next Stage, boss, gráficos remasterizados, cidade perdida, Twin Peaks, stealth, aranha, flechada, chat, mano, velho",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:03:02",
+   "fim": "0:04:26",
+   "titulo": "O PADRE TAVA DESMAIADO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:16",
+   "fim": "0:06:42",
+   "titulo": "TAMO INDO PRA ÚLTIMA MISSÃO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:50",
+   "fim": "0:12:20",
+   "titulo": "ME RALEI NO VIDRO"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:43",
+   "fim": "0:17:30",
+   "titulo": "SE EU NÃO FICAR 3 HORAS NO BOSS"
+  },
+  {
+   "id": "05",
+   "inicio": "0:19:05",
+   "fim": "0:20:00",
+   "titulo": "TEM LUTAS QUE A GENTE NÃO PRECISA TRAVAR"
+  }
+ ]
+}
