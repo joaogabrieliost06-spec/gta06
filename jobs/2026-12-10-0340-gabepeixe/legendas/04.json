@@ -1,0 +1,793 @@
+{
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 1.52,
+   "text": "Você percebeu",
+   "words": [
+    {
+     "word": "Você",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "word": "percebeu",
+     "start": 0.4,
+     "end": 1.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.56,
+   "end": 2.46,
+   "text": "a quantidade grande",
+   "words": [
+    {
+     "word": "a",
+     "start": 1.56,
+     "end": 1.66
+    },
+    {
+     "word": "quantidade",
+     "start": 1.66,
+     "end": 1.98
+    },
+    {
+     "word": "grande",
+     "start": 1.98,
+     "end": 2.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.5,
+   "end": 3.45,
+   "text": "do estrangeiro?",
+   "words": [
+    {
+     "word": "do",
+     "start": 2.5,
+     "end": 2.7
+    },
+    {
+     "word": "estrangeiro?",
+     "start": 2.7,
+     "end": 3.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.54,
+   "end": 4.41,
+   "text": "Muita gente",
+   "words": [
+    {
+     "word": "Muita",
+     "start": 3.54,
+     "end": 3.94
+    },
+    {
+     "word": "gente",
+     "start": 3.94,
+     "end": 4.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.71,
+   "end": 5.21,
+   "text": "viu muita gente",
+   "words": [
+    {
+     "word": "viu",
+     "start": 4.71,
+     "end": 4.87
+    },
+    {
+     "word": "muita",
+     "start": 4.87,
+     "end": 5.07
+    },
+    {
+     "word": "gente",
+     "start": 5.07,
+     "end": 5.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.25,
+   "end": 6.13,
+   "text": "estrangeira Sabe",
+   "words": [
+    {
+     "word": "estrangeira",
+     "start": 5.25,
+     "end": 5.71
+    },
+    {
+     "word": "Sabe",
+     "start": 5.71,
+     "end": 6.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.17,
+   "end": 7.45,
+   "text": "por quê? Os caras compram",
+   "words": [
+    {
+     "word": "por",
+     "start": 6.17,
+     "end": 6.35
+    },
+    {
+     "word": "quê?",
+     "start": 6.35,
+     "end": 6.45
+    },
+    {
+     "word": "Os",
+     "start": 6.65,
+     "end": 6.91
+    },
+    {
+     "word": "caras",
+     "start": 6.91,
+     "end": 7.13
+    },
+    {
+     "word": "compram",
+     "start": 7.13,
+     "end": 7.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.49,
+   "end": 8.39,
+   "text": "pra morar por",
+   "words": [
+    {
+     "word": "pra",
+     "start": 7.49,
+     "end": 7.67
+    },
+    {
+     "word": "morar",
+     "start": 7.67,
+     "end": 8.03
+    },
+    {
+     "word": "por",
+     "start": 8.17,
+     "end": 8.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.43,
+   "end": 9.07,
+   "text": "exemplo, o maluco",
+   "words": [
+    {
+     "word": "exemplo,",
+     "start": 8.43,
+     "end": 8.55
+    },
+    {
+     "word": "o",
+     "start": 8.65,
+     "end": 8.73
+    },
+    {
+     "word": "maluco",
+     "start": 8.73,
+     "end": 9.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.11,
+   "end": 9.81,
+   "text": "a gente tá trocando",
+   "words": [
+    {
+     "word": "a",
+     "start": 9.11,
+     "end": 9.37
+    },
+    {
+     "word": "gente",
+     "start": 9.37,
+     "end": 9.45
+    },
+    {
+     "word": "tá",
+     "start": 9.45,
+     "end": 9.57
+    },
+    {
+     "word": "trocando",
+     "start": 9.57,
+     "end": 9.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.85,
+   "end": 11.23,
+   "text": "ideia lá, o brasileiro, ele",
+   "words": [
+    {
+     "word": "ideia",
+     "start": 9.85,
+     "end": 10.05
+    },
+    {
+     "word": "lá,",
+     "start": 10.05,
+     "end": 10.21
+    },
+    {
+     "word": "o",
+     "start": 10.25,
+     "end": 10.31
+    },
+    {
+     "word": "brasileiro,",
+     "start": 10.31,
+     "end": 10.75
+    },
+    {
+     "word": "ele",
+     "start": 10.93,
+     "end": 11.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.27,
+   "end": 12.08,
+   "text": "é da Austrália",
+   "words": [
+    {
+     "word": "é",
+     "start": 11.27,
+     "end": 11.35
+    },
+    {
+     "word": "da",
+     "start": 11.35,
+     "end": 11.41
+    },
+    {
+     "word": "Austrália",
+     "start": 11.41,
+     "end": 12.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.81,
+   "end": 15.25,
+   "text": "O que percebi aqui",
+   "words": [
+    {
+     "word": "O",
+     "start": 13.81,
+     "end": 14.53
+    },
+    {
+     "word": "que",
+     "start": 14.53,
+     "end": 14.75
+    },
+    {
+     "word": "percebi",
+     "start": 14.75,
+     "end": 15.11
+    },
+    {
+     "word": "aqui",
+     "start": 15.11,
+     "end": 15.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.29,
+   "end": 15.77,
+   "text": "é que tem muito",
+   "words": [
+    {
+     "word": "é",
+     "start": 15.29,
+     "end": 15.37
+    },
+    {
+     "word": "que",
+     "start": 15.37,
+     "end": 15.45
+    },
+    {
+     "word": "tem",
+     "start": 15.45,
+     "end": 15.57
+    },
+    {
+     "word": "muito",
+     "start": 15.57,
+     "end": 15.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.81,
+   "end": 16.92,
+   "text": "maluco que é pica",
+   "words": [
+    {
+     "word": "maluco",
+     "start": 15.81,
+     "end": 16.13
+    },
+    {
+     "word": "que",
+     "start": 16.13,
+     "end": 16.25
+    },
+    {
+     "word": "é",
+     "start": 16.25,
+     "end": 16.3
+    },
+    {
+     "word": "pica",
+     "start": 16.3,
+     "end": 16.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.26,
+   "end": 17.8,
+   "text": "que trabalha",
+   "words": [
+    {
+     "word": "que",
+     "start": 17.26,
+     "end": 17.4
+    },
+    {
+     "word": "trabalha",
+     "start": 17.4,
+     "end": 17.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.84,
+   "end": 18.38,
+   "text": "pra algum rico",
+   "words": [
+    {
+     "word": "pra",
+     "start": 17.84,
+     "end": 17.92
+    },
+    {
+     "word": "algum",
+     "start": 17.92,
+     "end": 18.12
+    },
+    {
+     "word": "rico",
+     "start": 18.12,
+     "end": 18.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.42,
+   "end": 19.3,
+   "text": "E aí o cara",
+   "words": [
+    {
+     "word": "E",
+     "start": 18.42,
+     "end": 18.9
+    },
+    {
+     "word": "aí",
+     "start": 18.9,
+     "end": 19.02
+    },
+    {
+     "word": "o",
+     "start": 19.02,
+     "end": 19.16
+    },
+    {
+     "word": "cara",
+     "start": 19.16,
+     "end": 19.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.34,
+   "end": 19.96,
+   "text": "ele vem, fica",
+   "words": [
+    {
+     "word": "ele",
+     "start": 19.34,
+     "end": 19.44
+    },
+    {
+     "word": "vem,",
+     "start": 19.44,
+     "end": 19.68
+    },
+    {
+     "word": "fica",
+     "start": 19.84,
+     "end": 19.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.0,
+   "end": 20.6,
+   "text": "olhando o carro todo",
+   "words": [
+    {
+     "word": "olhando",
+     "start": 20.0,
+     "end": 20.18
+    },
+    {
+     "word": "o",
+     "start": 20.18,
+     "end": 20.28
+    },
+    {
+     "word": "carro",
+     "start": 20.28,
+     "end": 20.42
+    },
+    {
+     "word": "todo",
+     "start": 20.42,
+     "end": 20.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.64,
+   "end": 21.2,
+   "text": "e liga pro rico",
+   "words": [
+    {
+     "word": "e",
+     "start": 20.64,
+     "end": 20.76
+    },
+    {
+     "word": "liga",
+     "start": 20.76,
+     "end": 20.92
+    },
+    {
+     "word": "pro",
+     "start": 20.92,
+     "end": 21.08
+    },
+    {
+     "word": "rico",
+     "start": 21.08,
+     "end": 21.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.24,
+   "end": 22.25,
+   "text": "em chamada de vídeo",
+   "words": [
+    {
+     "word": "em",
+     "start": 21.24,
+     "end": 21.32
+    },
+    {
+     "word": "chamada",
+     "start": 21.32,
+     "end": 21.58
+    },
+    {
+     "word": "de",
+     "start": 21.58,
+     "end": 21.74
+    },
+    {
+     "word": "vídeo",
+     "start": 21.74,
+     "end": 22.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.47,
+   "end": 23.67,
+   "text": "Vários caras",
+   "words": [
+    {
+     "word": "Vários",
+     "start": 22.47,
+     "end": 23.21
+    },
+    {
+     "word": "caras",
+     "start": 23.21,
+     "end": 23.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.71,
+   "end": 25.13,
+   "text": "que trabalham",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.71,
+     "end": 23.91
+    },
+    {
+     "word": "trabalham",
+     "start": 23.91,
+     "end": 25.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.17,
+   "end": 26.29,
+   "text": "pro pessoal de Dubai, mano",
+   "words": [
+    {
+     "word": "pro",
+     "start": 25.17,
+     "end": 25.33
+    },
+    {
+     "word": "pessoal",
+     "start": 25.33,
+     "end": 25.61
+    },
+    {
+     "word": "de",
+     "start": 25.61,
+     "end": 25.75
+    },
+    {
+     "word": "Dubai,",
+     "start": 25.75,
+     "end": 26.13
+    },
+    {
+     "word": "mano",
+     "start": 26.21,
+     "end": 26.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.33,
+   "end": 26.83,
+   "text": "Então",
+   "words": [
+    {
+     "word": "Então",
+     "start": 26.33,
+     "end": 26.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.87,
+   "end": 28.85,
+   "text": "esses caras levam",
+   "words": [
+    {
+     "word": "esses",
+     "start": 26.87,
+     "end": 27.543
+    },
+    {
+     "word": "caras",
+     "start": 27.543,
+     "end": 28.217
+    },
+    {
+     "word": "levam",
+     "start": 28.217,
+     "end": 28.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.89,
+   "end": 30.09,
+   "text": "todos esses carros raros",
+   "words": [
+    {
+     "word": "todos",
+     "start": 28.89,
+     "end": 29.09
+    },
+    {
+     "word": "esses",
+     "start": 29.09,
+     "end": 29.27
+    },
+    {
+     "word": "carros",
+     "start": 29.27,
+     "end": 29.61
+    },
+    {
+     "word": "raros",
+     "start": 29.61,
+     "end": 30.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.13,
+   "end": 31.59,
+   "text": "embora. Então, é isso aí",
+   "words": [
+    {
+     "word": "embora.",
+     "start": 30.13,
+     "end": 30.49
+    },
+    {
+     "word": "Então,",
+     "start": 30.49,
+     "end": 31.07
+    },
+    {
+     "word": "é",
+     "start": 31.23,
+     "end": 31.31
+    },
+    {
+     "word": "isso",
+     "start": 31.31,
+     "end": 31.49
+    },
+    {
+     "word": "aí",
+     "start": 31.49,
+     "end": 31.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.63,
+   "end": 32.55,
+   "text": "que eu percebi",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.63,
+     "end": 31.83
+    },
+    {
+     "word": "eu",
+     "start": 31.83,
+     "end": 31.95
+    },
+    {
+     "word": "percebi",
+     "start": 31.95,
+     "end": 32.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.59,
+   "end": 33.45,
+   "text": "Os caras ficam todos",
+   "words": [
+    {
+     "word": "Os",
+     "start": 32.59,
+     "end": 32.79
+    },
+    {
+     "word": "caras",
+     "start": 32.79,
+     "end": 32.95
+    },
+    {
+     "word": "ficam",
+     "start": 32.95,
+     "end": 33.31
+    },
+    {
+     "word": "todos",
+     "start": 33.31,
+     "end": 33.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.49,
+   "end": 34.56,
+   "text": "nessa",
+   "words": [
+    {
+     "word": "nessa",
+     "start": 33.49,
+     "end": 34.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.71,
+   "end": 36.74,
+   "text": "função mesmo",
+   "words": [
+    {
+     "word": "função",
+     "start": 35.71,
+     "end": 36.15
+    },
+    {
+     "word": "mesmo",
+     "start": 36.15,
+     "end": 36.74
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
