@@ -1,0 +1,178 @@
+{
+ "segments": [
+  {
+   "start": 2.76,
+   "end": 4.45,
+   "text": "Cara, tô até com torcicolo, mano",
+   "words": [
+    {
+     "word": "Cara,",
+     "start": 2.76,
+     "end": 2.96
+    },
+    {
+     "word": "tô",
+     "start": 3.04,
+     "end": 3.09
+    },
+    {
+     "word": "até",
+     "start": 3.09,
+     "end": 3.2
+    },
+    {
+     "word": "com",
+     "start": 3.2,
+     "end": 3.32
+    },
+    {
+     "word": "torcicolo,",
+     "start": 3.32,
+     "end": 3.92
+    },
+    {
+     "word": "mano",
+     "start": 4.0,
+     "end": 4.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.37,
+   "end": 7.15,
+   "text": "tá com torcicolo",
+   "words": [
+    {
+     "word": "tá",
+     "start": 6.37,
+     "end": 6.55
+    },
+    {
+     "word": "com",
+     "start": 6.55,
+     "end": 6.67
+    },
+    {
+     "word": "torcicolo",
+     "start": 6.67,
+     "end": 7.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.19,
+   "end": 7.71,
+   "text": "cara?",
+   "words": [
+    {
+     "word": "cara?",
+     "start": 7.19,
+     "end": 7.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.75,
+   "end": 8.58,
+   "text": "Na moral",
+   "words": [
+    {
+     "word": "Na",
+     "start": 7.75,
+     "end": 7.91
+    },
+    {
+     "word": "moral",
+     "start": 7.91,
+     "end": 8.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.64,
+   "end": 12.29,
+   "text": "Torcicolor",
+   "words": [
+    {
+     "word": "Torcicolor",
+     "start": 11.64,
+     "end": 12.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.47,
+   "end": 14.15,
+   "text": "Torcicolor é nome",
+   "words": [
+    {
+     "word": "Torcicolor",
+     "start": 13.47,
+     "end": 13.87
+    },
+    {
+     "word": "é",
+     "start": 13.87,
+     "end": 13.99
+    },
+    {
+     "word": "nome",
+     "start": 13.99,
+     "end": 14.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.19,
+   "end": 15.27,
+   "text": "de marca de tinta",
+   "words": [
+    {
+     "word": "de",
+     "start": 14.19,
+     "end": 14.35
+    },
+    {
+     "word": "marca",
+     "start": 14.35,
+     "end": 14.61
+    },
+    {
+     "word": "de",
+     "start": 14.61,
+     "end": 14.81
+    },
+    {
+     "word": "tinta",
+     "start": 14.81,
+     "end": 15.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.31,
+   "end": 16.52,
+   "text": "pô, torcicolor",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 15.31,
+     "end": 15.53
+    },
+    {
+     "word": "torcicolor",
+     "start": 15.53,
+     "end": 16.52
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

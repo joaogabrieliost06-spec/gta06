@@ -1,0 +1,876 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 1.29,
+   "text": "Tá? Mas fala, esqueci",
+   "words": [
+    {
+     "word": "Tá?",
+     "start": 0.01,
+     "end": 0.17
+    },
+    {
+     "word": "Mas",
+     "start": 0.33,
+     "end": 0.51
+    },
+    {
+     "word": "fala,",
+     "start": 0.51,
+     "end": 0.73
+    },
+    {
+     "word": "esqueci",
+     "start": 0.87,
+     "end": 1.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.33,
+   "end": 2.18,
+   "text": "mano, chocado",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 1.33,
+     "end": 1.41
+    },
+    {
+     "word": "chocado",
+     "start": 1.49,
+     "end": 2.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.68,
+   "end": 4.57,
+   "text": "você acordou pra vida, né?",
+   "words": [
+    {
+     "word": "você",
+     "start": 3.68,
+     "end": 3.76
+    },
+    {
+     "word": "acordou",
+     "start": 3.76,
+     "end": 4.06
+    },
+    {
+     "word": "pra",
+     "start": 4.06,
+     "end": 4.16
+    },
+    {
+     "word": "vida,",
+     "start": 4.16,
+     "end": 4.42
+    },
+    {
+     "word": "né?",
+     "start": 4.52,
+     "end": 4.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.6,
+   "end": 5.16,
+   "text": "Esqueceu que é ruim",
+   "words": [
+    {
+     "word": "Esqueceu",
+     "start": 4.6,
+     "end": 4.82
+    },
+    {
+     "word": "que",
+     "start": 4.82,
+     "end": 4.9
+    },
+    {
+     "word": "é",
+     "start": 4.9,
+     "end": 4.98
+    },
+    {
+     "word": "ruim",
+     "start": 4.98,
+     "end": 5.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.2,
+   "end": 6.54,
+   "text": "Que isso, cara?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 5.2,
+     "end": 5.68
+    },
+    {
+     "word": "isso,",
+     "start": 5.89,
+     "end": 6.09
+    },
+    {
+     "word": "cara?",
+     "start": 6.17,
+     "end": 6.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.62,
+   "end": 8.76,
+   "text": "Foi mal, esqueci que eu ia parar",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 7.62,
+     "end": 7.78
+    },
+    {
+     "word": "mal,",
+     "start": 7.78,
+     "end": 7.96
+    },
+    {
+     "word": "esqueci",
+     "start": 8.16,
+     "end": 8.34
+    },
+    {
+     "word": "que",
+     "start": 8.34,
+     "end": 8.42
+    },
+    {
+     "word": "eu",
+     "start": 8.42,
+     "end": 8.5
+    },
+    {
+     "word": "ia",
+     "start": 8.5,
+     "end": 8.62
+    },
+    {
+     "word": "parar",
+     "start": 8.62,
+     "end": 8.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.8,
+   "end": 9.46,
+   "text": "de xingar você",
+   "words": [
+    {
+     "word": "de",
+     "start": 8.8,
+     "end": 8.94
+    },
+    {
+     "word": "xingar",
+     "start": 8.94,
+     "end": 9.22
+    },
+    {
+     "word": "você",
+     "start": 9.22,
+     "end": 9.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.5,
+   "end": 10.42,
+   "text": "Era eu que tava",
+   "words": [
+    {
+     "word": "Era",
+     "start": 9.5,
+     "end": 10.04
+    },
+    {
+     "word": "eu",
+     "start": 10.04,
+     "end": 10.26
+    },
+    {
+     "word": "que",
+     "start": 10.26,
+     "end": 10.36
+    },
+    {
+     "word": "tava",
+     "start": 10.36,
+     "end": 10.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.46,
+   "end": 11.15,
+   "text": "xingando? Achei que eu era",
+   "words": [
+    {
+     "word": "xingando?",
+     "start": 10.46,
+     "end": 10.82
+    },
+    {
+     "word": "Achei",
+     "start": 10.88,
+     "end": 10.96
+    },
+    {
+     "word": "que",
+     "start": 10.96,
+     "end": 11.04
+    },
+    {
+     "word": "eu",
+     "start": 11.04,
+     "end": 11.1
+    },
+    {
+     "word": "era",
+     "start": 11.1,
+     "end": 11.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.16,
+   "end": 12.81,
+   "text": "adversário Meu",
+   "words": [
+    {
+     "word": "adversário",
+     "start": 11.16,
+     "end": 11.96
+    },
+    {
+     "word": "Meu",
+     "start": 11.96,
+     "end": 12.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.77,
+   "end": 17.69,
+   "text": "Deus do céu, Falco",
+   "words": [
+    {
+     "word": "Deus",
+     "start": 16.77,
+     "end": 16.97
+    },
+    {
+     "word": "do",
+     "start": 16.97,
+     "end": 17.13
+    },
+    {
+     "word": "céu,",
+     "start": 17.13,
+     "end": 17.31
+    },
+    {
+     "word": "Falco",
+     "start": 17.41,
+     "end": 17.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.73,
+   "end": 18.71,
+   "text": "você é um dos piores jogadores",
+   "words": [
+    {
+     "word": "você",
+     "start": 17.73,
+     "end": 17.89
+    },
+    {
+     "word": "é",
+     "start": 17.89,
+     "end": 17.95
+    },
+    {
+     "word": "um",
+     "start": 17.95,
+     "end": 18.0
+    },
+    {
+     "word": "dos",
+     "start": 18.0,
+     "end": 18.07
+    },
+    {
+     "word": "piores",
+     "start": 18.07,
+     "end": 18.25
+    },
+    {
+     "word": "jogadores",
+     "start": 18.25,
+     "end": 18.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.75,
+   "end": 19.99,
+   "text": "jogo que eu já",
+   "words": [
+    {
+     "word": "jogo",
+     "start": 18.75,
+     "end": 19.75
+    },
+    {
+     "word": "que",
+     "start": 19.75,
+     "end": 19.87
+    },
+    {
+     "word": "eu",
+     "start": 19.87,
+     "end": 19.93
+    },
+    {
+     "word": "já",
+     "start": 19.93,
+     "end": 19.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.03,
+   "end": 20.91,
+   "text": "vi na história",
+   "words": [
+    {
+     "word": "vi",
+     "start": 20.03,
+     "end": 20.27
+    },
+    {
+     "word": "na",
+     "start": 20.27,
+     "end": 20.37
+    },
+    {
+     "word": "história",
+     "start": 20.37,
+     "end": 20.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.95,
+   "end": 21.77,
+   "text": "É que você",
+   "words": [
+    {
+     "word": "É",
+     "start": 20.95,
+     "end": 21.53
+    },
+    {
+     "word": "que",
+     "start": 21.53,
+     "end": 21.63
+    },
+    {
+     "word": "você",
+     "start": 21.63,
+     "end": 21.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.81,
+   "end": 22.65,
+   "text": "é minha inspiração",
+   "words": [
+    {
+     "word": "é",
+     "start": 21.81,
+     "end": 21.89
+    },
+    {
+     "word": "minha",
+     "start": 21.89,
+     "end": 22.01
+    },
+    {
+     "word": "inspiração",
+     "start": 22.01,
+     "end": 22.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.69,
+   "end": 23.49,
+   "text": "mano Você tem que entrar no hall",
+   "words": [
+    {
+     "word": "mano",
+     "start": 22.69,
+     "end": 22.79
+    },
+    {
+     "word": "Você",
+     "start": 22.79,
+     "end": 22.91
+    },
+    {
+     "word": "tem",
+     "start": 22.91,
+     "end": 23.01
+    },
+    {
+     "word": "que",
+     "start": 23.01,
+     "end": 23.11
+    },
+    {
+     "word": "entrar",
+     "start": 23.11,
+     "end": 23.25
+    },
+    {
+     "word": "no",
+     "start": 23.25,
+     "end": 23.41
+    },
+    {
+     "word": "hall",
+     "start": 23.41,
+     "end": 23.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.53,
+   "end": 24.29,
+   "text": "da fama de piores",
+   "words": [
+    {
+     "word": "da",
+     "start": 23.53,
+     "end": 23.69
+    },
+    {
+     "word": "fama",
+     "start": 23.69,
+     "end": 24.01
+    },
+    {
+     "word": "de",
+     "start": 24.01,
+     "end": 24.11
+    },
+    {
+     "word": "piores",
+     "start": 24.11,
+     "end": 24.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.33,
+   "end": 24.87,
+   "text": "jogadores do Rocket",
+   "words": [
+    {
+     "word": "jogadores",
+     "start": 24.33,
+     "end": 24.67
+    },
+    {
+     "word": "do",
+     "start": 24.67,
+     "end": 24.77
+    },
+    {
+     "word": "Rocket",
+     "start": 24.77,
+     "end": 24.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.91,
+   "end": 25.69,
+   "text": "League se estivesse",
+   "words": [
+    {
+     "word": "League",
+     "start": 24.91,
+     "end": 25.17
+    },
+    {
+     "word": "se",
+     "start": 25.17,
+     "end": 25.31
+    },
+    {
+     "word": "estivesse",
+     "start": 25.31,
+     "end": 25.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.73,
+   "end": 26.19,
+   "text": "mano Pega lá",
+   "words": [
+    {
+     "word": "mano",
+     "start": 25.73,
+     "end": 25.91
+    },
+    {
+     "word": "Pega",
+     "start": 25.91,
+     "end": 26.07
+    },
+    {
+     "word": "lá",
+     "start": 26.07,
+     "end": 26.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.23,
+   "end": 27.6,
+   "text": "ó Tá fora, mano",
+   "words": [
+    {
+     "word": "ó",
+     "start": 26.23,
+     "end": 26.51
+    },
+    {
+     "word": "Tá",
+     "start": 26.51,
+     "end": 26.87
+    },
+    {
+     "word": "fora,",
+     "start": 27.02,
+     "end": 27.38
+    },
+    {
+     "word": "mano",
+     "start": 27.46,
+     "end": 27.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.64,
+   "end": 28.27,
+   "text": "Tá",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 27.64,
+     "end": 28.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.55,
+   "end": 29.55,
+   "text": "com 70 pontos, cara",
+   "words": [
+    {
+     "word": "com",
+     "start": 28.55,
+     "end": 28.67
+    },
+    {
+     "word": "70",
+     "start": 28.67,
+     "end": 28.87
+    },
+    {
+     "word": "pontos,",
+     "start": 28.87,
+     "end": 29.31
+    },
+    {
+     "word": "cara",
+     "start": 29.41,
+     "end": 29.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.59,
+   "end": 30.29,
+   "text": "pelo amor de Deus",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 29.59,
+     "end": 29.73
+    },
+    {
+     "word": "amor",
+     "start": 29.73,
+     "end": 29.89
+    },
+    {
+     "word": "de",
+     "start": 29.89,
+     "end": 30.03
+    },
+    {
+     "word": "Deus",
+     "start": 30.03,
+     "end": 30.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.33,
+   "end": 31.17,
+   "text": "E na última",
+   "words": [
+    {
+     "word": "E",
+     "start": 30.33,
+     "end": 30.77
+    },
+    {
+     "word": "na",
+     "start": 30.85,
+     "end": 30.99
+    },
+    {
+     "word": "última",
+     "start": 30.99,
+     "end": 31.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.21,
+   "end": 32.55,
+   "text": "que eu tava com 800, você ficou",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.21,
+     "end": 31.39
+    },
+    {
+     "word": "eu",
+     "start": 31.39,
+     "end": 31.45
+    },
+    {
+     "word": "tava",
+     "start": 31.45,
+     "end": 31.55
+    },
+    {
+     "word": "com",
+     "start": 31.55,
+     "end": 31.71
+    },
+    {
+     "word": "800,",
+     "start": 31.71,
+     "end": 32.03
+    },
+    {
+     "word": "você",
+     "start": 32.19,
+     "end": 32.31
+    },
+    {
+     "word": "ficou",
+     "start": 32.31,
+     "end": 32.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.59,
+   "end": 33.29,
+   "text": "quieto, entendi",
+   "words": [
+    {
+     "word": "quieto,",
+     "start": 32.59,
+     "end": 32.83
+    },
+    {
+     "word": "entendi",
+     "start": 32.83,
+     "end": 33.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.33,
+   "end": 34.69,
+   "text": "Pra criticar tem",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 33.33,
+     "end": 33.91
+    },
+    {
+     "word": "criticar",
+     "start": 34.03,
+     "end": 34.51
+    },
+    {
+     "word": "tem",
+     "start": 34.51,
+     "end": 34.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.73,
+   "end": 35.31,
+   "text": "muitos, né?",
+   "words": [
+    {
+     "word": "muitos,",
+     "start": 34.73,
+     "end": 35.07
+    },
+    {
+     "word": "né?",
+     "start": 35.15,
+     "end": 35.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.35,
+   "end": 35.91,
+   "text": "Pra elogiar tem",
+   "words": [
+    {
+     "word": "Pra",
+     "start": 35.35,
+     "end": 35.41
+    },
+    {
+     "word": "elogiar",
+     "start": 35.41,
+     "end": 35.79
+    },
+    {
+     "word": "tem",
+     "start": 35.79,
+     "end": 35.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.95,
+   "end": 36.78,
+   "text": "vários, mano",
+   "words": [
+    {
+     "word": "vários,",
+     "start": 35.95,
+     "end": 36.33
+    },
+    {
+     "word": "mano",
+     "start": 36.35,
+     "end": 36.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.03,
+   "end": 37.77,
+   "text": "Exato, mano",
+   "words": [
+    {
+     "word": "Exato,",
+     "start": 37.03,
+     "end": 37.59
+    },
+    {
+     "word": "mano",
+     "start": 37.63,
+     "end": 37.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.81,
+   "end": 38.41,
+   "text": "Obrigado",
+   "words": [
+    {
+     "word": "Obrigado",
+     "start": 37.81,
+     "end": 38.41
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
