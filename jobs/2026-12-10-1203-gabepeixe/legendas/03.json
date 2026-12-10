@@ -1,0 +1,1224 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 1.09,
+   "text": "Eu fiz 50, mano",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.01,
+     "end": 0.19
+    },
+    {
+     "word": "fiz",
+     "start": 0.19,
+     "end": 0.37
+    },
+    {
+     "word": "50,",
+     "start": 0.37,
+     "end": 0.67
+    },
+    {
+     "word": "mano",
+     "start": 0.91,
+     "end": 1.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.13,
+   "end": 2.71,
+   "text": "fiz 50, deu",
+   "words": [
+    {
+     "word": "fiz",
+     "start": 1.13,
+     "end": 1.95
+    },
+    {
+     "word": "50,",
+     "start": 1.95,
+     "end": 2.31
+    },
+    {
+     "word": "deu",
+     "start": 2.65,
+     "end": 2.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.75,
+   "end": 3.41,
+   "text": "uma roubada, deu",
+   "words": [
+    {
+     "word": "uma",
+     "start": 2.75,
+     "end": 2.87
+    },
+    {
+     "word": "roubada,",
+     "start": 2.87,
+     "end": 3.27
+    },
+    {
+     "word": "deu",
+     "start": 3.35,
+     "end": 3.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.45,
+   "end": 4.18,
+   "text": "uma roubada",
+   "words": [
+    {
+     "word": "uma",
+     "start": 3.45,
+     "end": 3.57
+    },
+    {
+     "word": "roubada",
+     "start": 3.57,
+     "end": 4.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.39,
+   "end": 5.23,
+   "text": "mas mano, aqui tá",
+   "words": [
+    {
+     "word": "mas",
+     "start": 4.39,
+     "end": 4.45
+    },
+    {
+     "word": "mano,",
+     "start": 4.45,
+     "end": 4.67
+    },
+    {
+     "word": "aqui",
+     "start": 4.83,
+     "end": 5.09
+    },
+    {
+     "word": "tá",
+     "start": 5.09,
+     "end": 5.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.27,
+   "end": 6.72,
+   "text": "muito pesado, mano",
+   "words": [
+    {
+     "word": "muito",
+     "start": 5.27,
+     "end": 5.63
+    },
+    {
+     "word": "pesado,",
+     "start": 5.63,
+     "end": 6.11
+    },
+    {
+     "word": "mano",
+     "start": 6.27,
+     "end": 6.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.37,
+   "end": 8.41,
+   "text": "tava muito pesado",
+   "words": [
+    {
+     "word": "tava",
+     "start": 7.37,
+     "end": 7.57
+    },
+    {
+     "word": "muito",
+     "start": 7.57,
+     "end": 7.89
+    },
+    {
+     "word": "pesado",
+     "start": 7.89,
+     "end": 8.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.45,
+   "end": 9.01,
+   "text": "mano. Qual a chance",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 8.45,
+     "end": 8.657
+    },
+    {
+     "word": "Qual",
+     "start": 8.657,
+     "end": 8.83
+    },
+    {
+     "word": "a",
+     "start": 8.83,
+     "end": 8.89
+    },
+    {
+     "word": "chance",
+     "start": 8.89,
+     "end": 9.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.05,
+   "end": 9.53,
+   "text": "de amanhã você",
+   "words": [
+    {
+     "word": "de",
+     "start": 9.05,
+     "end": 9.19
+    },
+    {
+     "word": "amanhã",
+     "start": 9.19,
+     "end": 9.45
+    },
+    {
+     "word": "você",
+     "start": 9.45,
+     "end": 9.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.57,
+   "end": 10.6,
+   "text": "se acordar doendo?",
+   "words": [
+    {
+     "word": "se",
+     "start": 9.57,
+     "end": 9.63
+    },
+    {
+     "word": "acordar",
+     "start": 9.63,
+     "end": 10.03
+    },
+    {
+     "word": "doendo?",
+     "start": 10.03,
+     "end": 10.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.77,
+   "end": 11.6,
+   "text": "Não, muita",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 10.77,
+     "end": 10.87
+    },
+    {
+     "word": "muita",
+     "start": 10.97,
+     "end": 11.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.83,
+   "end": 12.97,
+   "text": "100%, a gente vai",
+   "words": [
+    {
+     "word": "100%,",
+     "start": 11.83,
+     "end": 12.45
+    },
+    {
+     "word": "a",
+     "start": 12.45,
+     "end": 12.61
+    },
+    {
+     "word": "gente",
+     "start": 12.61,
+     "end": 12.71
+    },
+    {
+     "word": "vai",
+     "start": 12.71,
+     "end": 12.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.01,
+   "end": 13.53,
+   "text": "vou ficar igual",
+   "words": [
+    {
+     "word": "vou",
+     "start": 13.01,
+     "end": 13.19
+    },
+    {
+     "word": "ficar",
+     "start": 13.19,
+     "end": 13.37
+    },
+    {
+     "word": "igual",
+     "start": 13.37,
+     "end": 13.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.57,
+   "end": 14.31,
+   "text": "a galinha amanhã",
+   "words": [
+    {
+     "word": "a",
+     "start": 13.57,
+     "end": 13.69
+    },
+    {
+     "word": "galinha",
+     "start": 13.69,
+     "end": 13.93
+    },
+    {
+     "word": "amanhã",
+     "start": 13.93,
+     "end": 14.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.35,
+   "end": 15.19,
+   "text": "ficar igual um dinossaurinho",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 14.35,
+     "end": 14.45
+    },
+    {
+     "word": "igual",
+     "start": 14.45,
+     "end": 14.59
+    },
+    {
+     "word": "um",
+     "start": 14.59,
+     "end": 14.69
+    },
+    {
+     "word": "dinossaurinho",
+     "start": 14.69,
+     "end": 15.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.23,
+   "end": 16.57,
+   "text": "mano, com o braço assim, e ainda tendo",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 15.23,
+     "end": 15.35
+    },
+    {
+     "word": "com",
+     "start": 15.47,
+     "end": 15.52
+    },
+    {
+     "word": "o",
+     "start": 15.52,
+     "end": 15.57
+    },
+    {
+     "word": "braço",
+     "start": 15.57,
+     "end": 15.69
+    },
+    {
+     "word": "assim,",
+     "start": 15.69,
+     "end": 15.89
+    },
+    {
+     "word": "e",
+     "start": 16.27,
+     "end": 16.33
+    },
+    {
+     "word": "ainda",
+     "start": 16.33,
+     "end": 16.43
+    },
+    {
+     "word": "tendo",
+     "start": 16.43,
+     "end": 16.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.61,
+   "end": 18.0,
+   "text": "que segurar um tripé, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.61,
+     "end": 16.67
+    },
+    {
+     "word": "segurar",
+     "start": 16.67,
+     "end": 16.95
+    },
+    {
+     "word": "um",
+     "start": 16.95,
+     "end": 17.05
+    },
+    {
+     "word": "tripé,",
+     "start": 17.05,
+     "end": 17.39
+    },
+    {
+     "word": "mano",
+     "start": 17.51,
+     "end": 18.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.75,
+   "end": 19.93,
+   "text": "tô ferrado, mano",
+   "words": [
+    {
+     "word": "tô",
+     "start": 18.75,
+     "end": 18.87
+    },
+    {
+     "word": "ferrado,",
+     "start": 18.87,
+     "end": 19.47
+    },
+    {
+     "word": "mano",
+     "start": 19.57,
+     "end": 19.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.97,
+   "end": 20.52,
+   "text": "nossa, amanhã eu vou",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 19.97,
+     "end": 20.17
+    },
+    {
+     "word": "amanhã",
+     "start": 20.25,
+     "end": 20.37
+    },
+    {
+     "word": "eu",
+     "start": 20.37,
+     "end": 20.47
+    },
+    {
+     "word": "vou",
+     "start": 20.47,
+     "end": 20.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.53,
+   "end": 21.09,
+   "text": "te dar um tripé",
+   "words": [
+    {
+     "word": "te",
+     "start": 20.53,
+     "end": 20.59
+    },
+    {
+     "word": "dar",
+     "start": 20.59,
+     "end": 20.69
+    },
+    {
+     "word": "um",
+     "start": 20.69,
+     "end": 20.77
+    },
+    {
+     "word": "tripé",
+     "start": 20.77,
+     "end": 21.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.13,
+   "end": 21.91,
+   "text": "não vai ter como",
+   "words": [
+    {
+     "word": "não",
+     "start": 21.13,
+     "end": 21.27
+    },
+    {
+     "word": "vai",
+     "start": 21.27,
+     "end": 21.59
+    },
+    {
+     "word": "ter",
+     "start": 21.59,
+     "end": 21.73
+    },
+    {
+     "word": "como",
+     "start": 21.73,
+     "end": 21.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.95,
+   "end": 22.63,
+   "text": "não, você levanta",
+   "words": [
+    {
+     "word": "não,",
+     "start": 21.95,
+     "end": 22.11
+    },
+    {
+     "word": "você",
+     "start": 22.19,
+     "end": 22.27
+    },
+    {
+     "word": "levanta",
+     "start": 22.27,
+     "end": 22.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.67,
+   "end": 23.76,
+   "text": "a mão Ou eu vou comprar",
+   "words": [
+    {
+     "word": "a",
+     "start": 22.67,
+     "end": 22.73
+    },
+    {
+     "word": "mão",
+     "start": 22.73,
+     "end": 22.78
+    },
+    {
+     "word": "Ou",
+     "start": 23.12,
+     "end": 23.36
+    },
+    {
+     "word": "eu",
+     "start": 23.36,
+     "end": 23.44
+    },
+    {
+     "word": "vou",
+     "start": 23.44,
+     "end": 23.52
+    },
+    {
+     "word": "comprar",
+     "start": 23.52,
+     "end": 23.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.8,
+   "end": 25.25,
+   "text": "um Cataflam, mano",
+   "words": [
+    {
+     "word": "um",
+     "start": 23.8,
+     "end": 24.06
+    },
+    {
+     "word": "Cataflam,",
+     "start": 24.06,
+     "end": 24.648
+    },
+    {
+     "word": "mano",
+     "start": 24.648,
+     "end": 25.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.44,
+   "end": 26.89,
+   "text": "vou na farmácia comprar um Cataflam",
+   "words": [
+    {
+     "word": "vou",
+     "start": 25.44,
+     "end": 25.54
+    },
+    {
+     "word": "na",
+     "start": 25.54,
+     "end": 25.64
+    },
+    {
+     "word": "farmácia",
+     "start": 25.64,
+     "end": 25.88
+    },
+    {
+     "word": "comprar",
+     "start": 25.88,
+     "end": 26.06
+    },
+    {
+     "word": "um",
+     "start": 26.06,
+     "end": 26.16
+    },
+    {
+     "word": "Cataflam",
+     "start": 26.16,
+     "end": 26.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.73,
+   "end": 28.54,
+   "text": "Que é Cataflam?",
+   "words": [
+    {
+     "word": "Que",
+     "start": 27.73,
+     "end": 27.79
+    },
+    {
+     "word": "é",
+     "start": 27.79,
+     "end": 27.89
+    },
+    {
+     "word": "Cataflam?",
+     "start": 27.89,
+     "end": 28.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.71,
+   "end": 29.31,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 28.71,
+     "end": 29.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.31,
+   "end": 31.44,
+   "text": "spray muscular",
+   "words": [
+    {
+     "word": "spray",
+     "start": 30.31,
+     "end": 30.79
+    },
+    {
+     "word": "muscular",
+     "start": 30.79,
+     "end": 31.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.54,
+   "end": 33.28,
+   "text": "chama Cataflam",
+   "words": [
+    {
+     "word": "chama",
+     "start": 32.54,
+     "end": 32.72
+    },
+    {
+     "word": "Cataflam",
+     "start": 32.72,
+     "end": 33.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.32,
+   "end": 34.54,
+   "text": "Salonpas. Deve ser",
+   "words": [
+    {
+     "word": "Salonpas.",
+     "start": 33.32,
+     "end": 33.92
+    },
+    {
+     "word": "Deve",
+     "start": 34.1,
+     "end": 34.48
+    },
+    {
+     "word": "ser",
+     "start": 34.48,
+     "end": 34.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.58,
+   "end": 35.12,
+   "text": "alguma coisa",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 34.58,
+     "end": 34.78
+    },
+    {
+     "word": "coisa",
+     "start": 34.78,
+     "end": 35.12
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.16,
+   "end": 35.66,
+   "text": "Aqui vai ser alguma",
+   "words": [
+    {
+     "word": "Aqui",
+     "start": 35.16,
+     "end": 35.24
+    },
+    {
+     "word": "vai",
+     "start": 35.24,
+     "end": 35.36
+    },
+    {
+     "word": "ser",
+     "start": 35.36,
+     "end": 35.5
+    },
+    {
+     "word": "alguma",
+     "start": 35.5,
+     "end": 35.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.7,
+   "end": 37.67,
+   "text": "outra coisa. Aqui vai ser",
+   "words": [
+    {
+     "word": "outra",
+     "start": 35.7,
+     "end": 35.94
+    },
+    {
+     "word": "coisa.",
+     "start": 35.94,
+     "end": 36.1
+    },
+    {
+     "word": "Aqui",
+     "start": 36.16,
+     "end": 36.21
+    },
+    {
+     "word": "vai",
+     "start": 36.21,
+     "end": 36.32
+    },
+    {
+     "word": "ser",
+     "start": 36.32,
+     "end": 37.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.91,
+   "end": 43.97,
+   "text": "Eu fiz uns 50",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 42.91,
+     "end": 43.13
+    },
+    {
+     "word": "fiz",
+     "start": 43.13,
+     "end": 43.35
+    },
+    {
+     "word": "uns",
+     "start": 43.35,
+     "end": 43.51
+    },
+    {
+     "word": "50",
+     "start": 43.51,
+     "end": 43.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.01,
+   "end": 45.5,
+   "text": "e eu nem faço exercício, mano",
+   "words": [
+    {
+     "word": "e",
+     "start": 44.01,
+     "end": 44.09
+    },
+    {
+     "word": "eu",
+     "start": 44.09,
+     "end": 44.15
+    },
+    {
+     "word": "nem",
+     "start": 44.15,
+     "end": 44.27
+    },
+    {
+     "word": "faço",
+     "start": 44.27,
+     "end": 44.49
+    },
+    {
+     "word": "exercício,",
+     "start": 44.49,
+     "end": 44.95
+    },
+    {
+     "word": "mano",
+     "start": 45.05,
+     "end": 45.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.29,
+   "end": 51.89,
+   "text": "Se tu saísse",
+   "words": [
+    {
+     "word": "Se",
+     "start": 51.29,
+     "end": 51.47
+    },
+    {
+     "word": "tu",
+     "start": 51.47,
+     "end": 51.55
+    },
+    {
+     "word": "saísse",
+     "start": 51.55,
+     "end": 51.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.93,
+   "end": 52.52,
+   "text": "na porrada, eu",
+   "words": [
+    {
+     "word": "na",
+     "start": 51.93,
+     "end": 52.01
+    },
+    {
+     "word": "porrada,",
+     "start": 52.01,
+     "end": 52.39
+    },
+    {
+     "word": "eu",
+     "start": 52.47,
+     "end": 52.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.51,
+   "end": 54.26,
+   "text": "acabaria com você",
+   "words": [
+    {
+     "word": "acabaria",
+     "start": 52.51,
+     "end": 53.09
+    },
+    {
+     "word": "com",
+     "start": 53.09,
+     "end": 53.29
+    },
+    {
+     "word": "você",
+     "start": 53.29,
+     "end": 54.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.45,
+   "end": 57.99,
+   "text": "Obrigado, eu fiz",
+   "words": [
+    {
+     "word": "Obrigado,",
+     "start": 57.45,
+     "end": 57.77
+    },
+    {
+     "word": "eu",
+     "start": 57.81,
+     "end": 57.87
+    },
+    {
+     "word": "fiz",
+     "start": 57.87,
+     "end": 57.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.03,
+   "end": 59.51,
+   "text": "caratê, assisti duas",
+   "words": [
+    {
+     "word": "caratê,",
+     "start": 58.03,
+     "end": 58.49
+    },
+    {
+     "word": "assisti",
+     "start": 58.73,
+     "end": 59.21
+    },
+    {
+     "word": "duas",
+     "start": 59.21,
+     "end": 59.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 59.55,
+   "end": 60.33,
+   "text": "vezes Cobra Kai",
+   "words": [
+    {
+     "word": "vezes",
+     "start": 59.55,
+     "end": 59.81
+    },
+    {
+     "word": "Cobra",
+     "start": 59.81,
+     "end": 60.15
+    },
+    {
+     "word": "Kai",
+     "start": 60.15,
+     "end": 60.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.37,
+   "end": 60.89,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 60.37,
+     "end": 60.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.93,
+   "end": 62.55,
+   "text": "É relevante falar",
+   "words": [
+    {
+     "word": "É",
+     "start": 60.93,
+     "end": 61.19
+    },
+    {
+     "word": "relevante",
+     "start": 61.19,
+     "end": 62.39
+    },
+    {
+     "word": "falar",
+     "start": 62.39,
+     "end": 62.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.59,
+   "end": 63.19,
+   "text": "que assistiu Cobra",
+   "words": [
+    {
+     "word": "que",
+     "start": 62.59,
+     "end": 62.75
+    },
+    {
+     "word": "assistiu",
+     "start": 62.75,
+     "end": 62.97
+    },
+    {
+     "word": "Cobra",
+     "start": 62.97,
+     "end": 63.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.23,
+   "end": 63.93,
+   "text": "Kai também, né?",
+   "words": [
+    {
+     "word": "Kai",
+     "start": 63.23,
+     "end": 63.41
+    },
+    {
+     "word": "também,",
+     "start": 63.41,
+     "end": 63.67
+    },
+    {
+     "word": "né?",
+     "start": 63.81,
+     "end": 63.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.97,
+   "end": 64.57,
+   "text": "E",
+   "words": [
+    {
+     "word": "E",
+     "start": 63.97,
+     "end": 64.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.97,
+   "end": 67.21,
+   "text": "assisti Karate Kid",
+   "words": [
+    {
+     "word": "assisti",
+     "start": 65.97,
+     "end": 66.49
+    },
+    {
+     "word": "Karate",
+     "start": 66.49,
+     "end": 66.93
+    },
+    {
+     "word": "Kid",
+     "start": 66.93,
+     "end": 67.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 67.25,
+   "end": 67.86,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 67.25,
+     "end": 67.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.08,
+   "end": 68.8,
+   "text": "Importante botar",
+   "words": [
+    {
+     "word": "Importante",
+     "start": 68.08,
+     "end": 68.48
+    },
+    {
+     "word": "botar",
+     "start": 68.48,
+     "end": 68.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.84,
+   "end": 69.77,
+   "text": "isso no currículo",
+   "words": [
+    {
+     "word": "isso",
+     "start": 68.84,
+     "end": 68.94
+    },
+    {
+     "word": "no",
+     "start": 68.94,
+     "end": 69.08
+    },
+    {
+     "word": "currículo",
+     "start": 69.08,
+     "end": 69.77
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
