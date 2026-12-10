@@ -1,0 +1,519 @@
+{
+ "segments": [
+  {
+   "start": 2.12,
+   "end": 3.3,
+   "text": "Eu já decidi, tá mano?",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 2.12,
+     "end": 2.26
+    },
+    {
+     "word": "já",
+     "start": 2.26,
+     "end": 2.44
+    },
+    {
+     "word": "decidi,",
+     "start": 2.44,
+     "end": 2.94
+    },
+    {
+     "word": "tá",
+     "start": 3.06,
+     "end": 3.12
+    },
+    {
+     "word": "mano?",
+     "start": 3.12,
+     "end": 3.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.34,
+   "end": 3.82,
+   "text": "Acho que eu vou",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 3.34,
+     "end": 3.44
+    },
+    {
+     "word": "que",
+     "start": 3.44,
+     "end": 3.56
+    },
+    {
+     "word": "eu",
+     "start": 3.56,
+     "end": 3.68
+    },
+    {
+     "word": "vou",
+     "start": 3.68,
+     "end": 3.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.86,
+   "end": 4.44,
+   "text": "ligar um pouco",
+   "words": [
+    {
+     "word": "ligar",
+     "start": 3.86,
+     "end": 4.32
+    },
+    {
+     "word": "um",
+     "start": 4.32,
+     "end": 4.37
+    },
+    {
+     "word": "pouco",
+     "start": 4.37,
+     "end": 4.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.48,
+   "end": 5.79,
+   "text": "no teclado aqui, dar",
+   "words": [
+    {
+     "word": "no",
+     "start": 4.48,
+     "end": 4.58
+    },
+    {
+     "word": "teclado",
+     "start": 4.58,
+     "end": 4.92
+    },
+    {
+     "word": "aqui,",
+     "start": 4.92,
+     "end": 5.14
+    },
+    {
+     "word": "dar",
+     "start": 5.51,
+     "end": 5.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.83,
+   "end": 6.65,
+   "text": "umas aulas aqui, tá",
+   "words": [
+    {
+     "word": "umas",
+     "start": 5.83,
+     "end": 6.01
+    },
+    {
+     "word": "aulas",
+     "start": 6.01,
+     "end": 6.31
+    },
+    {
+     "word": "aqui,",
+     "start": 6.31,
+     "end": 6.55
+    },
+    {
+     "word": "tá",
+     "start": 6.55,
+     "end": 6.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.69,
+   "end": 7.29,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 6.69,
+     "end": 7.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.56,
+   "end": 8.47,
+   "text": "Vou primeiro aqui",
+   "words": [
+    {
+     "word": "Vou",
+     "start": 7.56,
+     "end": 7.7
+    },
+    {
+     "word": "primeiro",
+     "start": 7.7,
+     "end": 7.96
+    },
+    {
+     "word": "aqui",
+     "start": 7.96,
+     "end": 8.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.64,
+   "end": 13.62,
+   "text": "Mano, por que você tá jogando no teclado?",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 12.64,
+     "end": 12.8
+    },
+    {
+     "word": "por",
+     "start": 12.84,
+     "end": 12.89
+    },
+    {
+     "word": "que",
+     "start": 12.89,
+     "end": 12.94
+    },
+    {
+     "word": "você",
+     "start": 12.94,
+     "end": 13.02
+    },
+    {
+     "word": "tá",
+     "start": 13.02,
+     "end": 13.07
+    },
+    {
+     "word": "jogando",
+     "start": 13.07,
+     "end": 13.26
+    },
+    {
+     "word": "no",
+     "start": 13.26,
+     "end": 13.36
+    },
+    {
+     "word": "teclado?",
+     "start": 13.36,
+     "end": 13.62
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.66,
+   "end": 14.16,
+   "text": "No controle você",
+   "words": [
+    {
+     "word": "No",
+     "start": 13.66,
+     "end": 13.76
+    },
+    {
+     "word": "controle",
+     "start": 13.76,
+     "end": 14.08
+    },
+    {
+     "word": "você",
+     "start": 14.08,
+     "end": 14.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.2,
+   "end": 14.74,
+   "text": "é um dos piores",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.2,
+     "end": 14.26
+    },
+    {
+     "word": "um",
+     "start": 14.26,
+     "end": 14.36
+    },
+    {
+     "word": "dos",
+     "start": 14.36,
+     "end": 14.48
+    },
+    {
+     "word": "piores",
+     "start": 14.48,
+     "end": 14.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.78,
+   "end": 15.77,
+   "text": "do Brasil, no teclado você deve",
+   "words": [
+    {
+     "word": "do",
+     "start": 14.78,
+     "end": 14.92
+    },
+    {
+     "word": "Brasil,",
+     "start": 14.92,
+     "end": 15.16
+    },
+    {
+     "word": "no",
+     "start": 15.26,
+     "end": 15.31
+    },
+    {
+     "word": "teclado",
+     "start": 15.31,
+     "end": 15.64
+    },
+    {
+     "word": "você",
+     "start": 15.64,
+     "end": 15.72
+    },
+    {
+     "word": "deve",
+     "start": 15.72,
+     "end": 15.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.8,
+   "end": 16.83,
+   "text": "ser pior ainda",
+   "words": [
+    {
+     "word": "ser",
+     "start": 15.8,
+     "end": 15.96
+    },
+    {
+     "word": "pior",
+     "start": 15.96,
+     "end": 16.34
+    },
+    {
+     "word": "ainda",
+     "start": 16.34,
+     "end": 16.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.08,
+   "end": 17.56,
+   "text": "talvez pra te",
+   "words": [
+    {
+     "word": "talvez",
+     "start": 17.08,
+     "end": 17.28
+    },
+    {
+     "word": "pra",
+     "start": 17.28,
+     "end": 17.5
+    },
+    {
+     "word": "te",
+     "start": 17.5,
+     "end": 17.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.6,
+   "end": 18.23,
+   "text": "mostrar como é",
+   "words": [
+    {
+     "word": "mostrar",
+     "start": 17.6,
+     "end": 17.96
+    },
+    {
+     "word": "como",
+     "start": 17.96,
+     "end": 18.18
+    },
+    {
+     "word": "é",
+     "start": 18.18,
+     "end": 18.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.26,
+   "end": 19.29,
+   "text": "que se faz essa",
+   "words": [
+    {
+     "word": "que",
+     "start": 18.26,
+     "end": 18.28
+    },
+    {
+     "word": "se",
+     "start": 18.28,
+     "end": 18.38
+    },
+    {
+     "word": "faz",
+     "start": 18.38,
+     "end": 18.58
+    },
+    {
+     "word": "essa",
+     "start": 18.58,
+     "end": 19.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.54,
+   "end": 20.49,
+   "text": "esse jogo",
+   "words": [
+    {
+     "word": "esse",
+     "start": 19.54,
+     "end": 20.02
+    },
+    {
+     "word": "jogo",
+     "start": 20.02,
+     "end": 20.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.27,
+   "end": 25.38,
+   "text": "Meio, só fazer",
+   "words": [
+    {
+     "word": "Meio,",
+     "start": 24.27,
+     "end": 24.59
+    },
+    {
+     "word": "só",
+     "start": 24.73,
+     "end": 24.89
+    },
+    {
+     "word": "fazer",
+     "start": 24.89,
+     "end": 25.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.03,
+   "end": 34.55,
+   "text": "Mano, sai desse",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 34.03,
+     "end": 34.29
+    },
+    {
+     "word": "sai",
+     "start": 34.31,
+     "end": 34.43
+    },
+    {
+     "word": "desse",
+     "start": 34.43,
+     "end": 34.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.59,
+   "end": 35.31,
+   "text": "teclado, Falco",
+   "words": [
+    {
+     "word": "teclado,",
+     "start": 34.59,
+     "end": 34.95
+    },
+    {
+     "word": "Falco",
+     "start": 35.07,
+     "end": 35.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.35,
+   "end": 36.14,
+   "text": "por favor, mano",
+   "words": [
+    {
+     "word": "por",
+     "start": 35.35,
+     "end": 35.43
+    },
+    {
+     "word": "favor,",
+     "start": 35.43,
+     "end": 35.71
+    },
+    {
+     "word": "mano",
+     "start": 35.79,
+     "end": 36.14
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
