@@ -1,0 +1,239 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.73,
+   "text": "Não tem nada aqui, você",
+   "words": [
+    {
+     "word": "Não",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "word": "tem",
+     "start": 0.12,
+     "end": 0.17
+    },
+    {
+     "word": "nada",
+     "start": 0.17,
+     "end": 0.41
+    },
+    {
+     "word": "aqui,",
+     "start": 0.41,
+     "end": 0.63
+    },
+    {
+     "word": "você",
+     "start": 0.67,
+     "end": 0.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 0.77,
+   "end": 1.69,
+   "text": "arrumou confusão",
+   "words": [
+    {
+     "word": "arrumou",
+     "start": 0.77,
+     "end": 1.09
+    },
+    {
+     "word": "confusão",
+     "start": 1.09,
+     "end": 1.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.73,
+   "end": 2.33,
+   "text": "hein?",
+   "words": [
+    {
+     "word": "hein?",
+     "start": 1.73,
+     "end": 2.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.99,
+   "end": 6.88,
+   "text": "Que isso",
+   "words": [
+    {
+     "word": "Que",
+     "start": 5.99,
+     "end": 6.31
+    },
+    {
+     "word": "isso",
+     "start": 6.31,
+     "end": 6.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.29,
+   "end": 11.96,
+   "text": "E esse voo silencioso?",
+   "words": [
+    {
+     "word": "E",
+     "start": 10.29,
+     "end": 10.61
+    },
+    {
+     "word": "esse",
+     "start": 10.61,
+     "end": 10.93
+    },
+    {
+     "word": "voo",
+     "start": 10.93,
+     "end": 11.05
+    },
+    {
+     "word": "silencioso?",
+     "start": 11.05,
+     "end": 11.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.47,
+   "end": 14.57,
+   "text": "Aquele que cai igual",
+   "words": [
+    {
+     "word": "Aquele",
+     "start": 13.47,
+     "end": 13.61
+    },
+    {
+     "word": "que",
+     "start": 13.61,
+     "end": 13.81
+    },
+    {
+     "word": "cai",
+     "start": 13.81,
+     "end": 14.07
+    },
+    {
+     "word": "igual",
+     "start": 14.35,
+     "end": 14.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.61,
+   "end": 15.09,
+   "text": "bomba, só faz",
+   "words": [
+    {
+     "word": "bomba,",
+     "start": 14.61,
+     "end": 14.85
+    },
+    {
+     "word": "só",
+     "start": 14.89,
+     "end": 14.97
+    },
+    {
+     "word": "faz",
+     "start": 14.97,
+     "end": 15.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.13,
+   "end": 24.54,
+   "text": "barulho depois, mano",
+   "words": [
+    {
+     "word": "barulho",
+     "start": 15.13,
+     "end": 15.41
+    },
+    {
+     "word": "depois,",
+     "start": 15.41,
+     "end": 15.65
+    },
+    {
+     "word": "mano",
+     "start": 24.24,
+     "end": 24.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.25,
+   "end": 26.44,
+   "text": "Que isso, mano!",
+   "words": [
+    {
+     "word": "Que",
+     "start": 25.25,
+     "end": 25.75
+    },
+    {
+     "word": "isso,",
+     "start": 25.75,
+     "end": 26.03
+    },
+    {
+     "word": "mano!",
+     "start": 26.13,
+     "end": 26.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.25,
+   "end": 72.68,
+   "text": "É a posição, mano",
+   "words": [
+    {
+     "word": "É",
+     "start": 71.25,
+     "end": 71.35
+    },
+    {
+     "word": "a",
+     "start": 71.35,
+     "end": 71.53
+    },
+    {
+     "word": "posição,",
+     "start": 71.53,
+     "end": 71.97
+    },
+    {
+     "word": "mano",
+     "start": 72.33,
+     "end": 72.68
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
