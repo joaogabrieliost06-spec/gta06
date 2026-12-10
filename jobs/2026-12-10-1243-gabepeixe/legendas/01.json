@@ -1,0 +1,1038 @@
+{
+ "segments": [
+  {
+   "start": 1.96,
+   "end": 2.96,
+   "text": "Mano, mais um dia",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.96,
+     "end": 2.24
+    },
+    {
+     "word": "mais",
+     "start": 2.28,
+     "end": 2.48
+    },
+    {
+     "word": "um",
+     "start": 2.48,
+     "end": 2.62
+    },
+    {
+     "word": "dia",
+     "start": 2.62,
+     "end": 2.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.0,
+   "end": 3.78,
+   "text": "tem um saco aqui",
+   "words": [
+    {
+     "word": "tem",
+     "start": 3.0,
+     "end": 3.16
+    },
+    {
+     "word": "um",
+     "start": 3.16,
+     "end": 3.3
+    },
+    {
+     "word": "saco",
+     "start": 3.3,
+     "end": 3.7
+    },
+    {
+     "word": "aqui",
+     "start": 3.7,
+     "end": 3.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.82,
+   "end": 5.11,
+   "text": "pra eu trocar de toalha",
+   "words": [
+    {
+     "word": "pra",
+     "start": 3.82,
+     "end": 3.94
+    },
+    {
+     "word": "eu",
+     "start": 3.94,
+     "end": 4.02
+    },
+    {
+     "word": "trocar",
+     "start": 4.02,
+     "end": 4.26
+    },
+    {
+     "word": "de",
+     "start": 4.26,
+     "end": 4.4
+    },
+    {
+     "word": "toalha",
+     "start": 4.4,
+     "end": 5.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.46,
+   "end": 7.05,
+   "text": "Mano, é um desperdício",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 5.46,
+     "end": 5.62
+    },
+    {
+     "word": "é",
+     "start": 5.62,
+     "end": 5.74
+    },
+    {
+     "word": "um",
+     "start": 5.74,
+     "end": 5.82
+    },
+    {
+     "word": "desperdício",
+     "start": 5.82,
+     "end": 7.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.34,
+   "end": 8.66,
+   "text": "É um desperdício",
+   "words": [
+    {
+     "word": "É",
+     "start": 7.34,
+     "end": 7.74
+    },
+    {
+     "word": "um",
+     "start": 7.74,
+     "end": 7.84
+    },
+    {
+     "word": "desperdício",
+     "start": 7.84,
+     "end": 8.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.7,
+   "end": 9.92,
+   "text": "pra mim, vou trocar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 8.7,
+     "end": 9.04
+    },
+    {
+     "word": "mim,",
+     "start": 9.04,
+     "end": 9.22
+    },
+    {
+     "word": "vou",
+     "start": 9.28,
+     "end": 9.48
+    },
+    {
+     "word": "trocar",
+     "start": 9.48,
+     "end": 9.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.96,
+   "end": 10.98,
+   "text": "toalha todo dia",
+   "words": [
+    {
+     "word": "toalha",
+     "start": 9.96,
+     "end": 10.34
+    },
+    {
+     "word": "todo",
+     "start": 10.34,
+     "end": 10.52
+    },
+    {
+     "word": "dia",
+     "start": 10.52,
+     "end": 10.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.02,
+   "end": 11.72,
+   "text": "Com todo respeito",
+   "words": [
+    {
+     "word": "Com",
+     "start": 11.02,
+     "end": 11.24
+    },
+    {
+     "word": "todo",
+     "start": 11.24,
+     "end": 11.38
+    },
+    {
+     "word": "respeito",
+     "start": 11.38,
+     "end": 11.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.76,
+   "end": 12.36,
+   "text": "do mundo",
+   "words": [
+    {
+     "word": "do",
+     "start": 11.76,
+     "end": 11.84
+    },
+    {
+     "word": "mundo",
+     "start": 11.84,
+     "end": 12.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.72,
+   "end": 13.7,
+   "text": "Não existe uma vida",
+   "words": [
+    {
+     "word": "Não",
+     "start": 12.72,
+     "end": 12.88
+    },
+    {
+     "word": "existe",
+     "start": 12.88,
+     "end": 13.1
+    },
+    {
+     "word": "uma",
+     "start": 13.1,
+     "end": 13.32
+    },
+    {
+     "word": "vida",
+     "start": 13.32,
+     "end": 13.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.74,
+   "end": 14.7,
+   "text": "que eu troco",
+   "words": [
+    {
+     "word": "que",
+     "start": 13.74,
+     "end": 14.4
+    },
+    {
+     "word": "eu",
+     "start": 14.4,
+     "end": 14.5
+    },
+    {
+     "word": "troco",
+     "start": 14.5,
+     "end": 14.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.74,
+   "end": 15.5,
+   "text": "de toalha dessa",
+   "words": [
+    {
+     "word": "de",
+     "start": 14.74,
+     "end": 14.86
+    },
+    {
+     "word": "toalha",
+     "start": 14.86,
+     "end": 15.24
+    },
+    {
+     "word": "dessa",
+     "start": 15.24,
+     "end": 15.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.54,
+   "end": 16.7,
+   "text": "maneira que eles me",
+   "words": [
+    {
+     "word": "maneira",
+     "start": 15.54,
+     "end": 15.88
+    },
+    {
+     "word": "que",
+     "start": 15.88,
+     "end": 16.16
+    },
+    {
+     "word": "eles",
+     "start": 16.16,
+     "end": 16.58
+    },
+    {
+     "word": "me",
+     "start": 16.58,
+     "end": 16.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.74,
+   "end": 17.75,
+   "text": "põem aqui, mano",
+   "words": [
+    {
+     "word": "põem",
+     "start": 16.74,
+     "end": 17.04
+    },
+    {
+     "word": "aqui,",
+     "start": 17.04,
+     "end": 17.24
+    },
+    {
+     "word": "mano",
+     "start": 17.34,
+     "end": 17.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.45,
+   "end": 19.47,
+   "text": "Acho isso loucura, mano",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 18.45,
+     "end": 18.67
+    },
+    {
+     "word": "isso",
+     "start": 18.67,
+     "end": 18.79
+    },
+    {
+     "word": "loucura,",
+     "start": 18.79,
+     "end": 19.15
+    },
+    {
+     "word": "mano",
+     "start": 19.27,
+     "end": 19.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.51,
+   "end": 19.99,
+   "text": "Isso é",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 19.51,
+     "end": 19.59
+    },
+    {
+     "word": "é",
+     "start": 19.59,
+     "end": 19.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.03,
+   "end": 21.09,
+   "text": "Tão escravizando",
+   "words": [
+    {
+     "word": "Tão",
+     "start": 20.03,
+     "end": 20.49
+    },
+    {
+     "word": "escravizando",
+     "start": 20.49,
+     "end": 21.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.13,
+   "end": 21.89,
+   "text": "nesse hotel aqui",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 21.13,
+     "end": 21.33
+    },
+    {
+     "word": "hotel",
+     "start": 21.33,
+     "end": 21.57
+    },
+    {
+     "word": "aqui",
+     "start": 21.57,
+     "end": 21.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.93,
+   "end": 22.53,
+   "text": "mandando lavar",
+   "words": [
+    {
+     "word": "mandando",
+     "start": 21.93,
+     "end": 22.35
+    },
+    {
+     "word": "lavar",
+     "start": 22.35,
+     "end": 22.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.57,
+   "end": 23.54,
+   "text": "toalha todo dia",
+   "words": [
+    {
+     "word": "toalha",
+     "start": 22.57,
+     "end": 22.89
+    },
+    {
+     "word": "todo",
+     "start": 22.89,
+     "end": 23.07
+    },
+    {
+     "word": "dia",
+     "start": 23.07,
+     "end": 23.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.23,
+   "end": 24.87,
+   "text": "Imagina",
+   "words": [
+    {
+     "word": "Imagina",
+     "start": 24.23,
+     "end": 24.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.91,
+   "end": 25.71,
+   "text": "Ah, tomei um banho",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 24.91,
+     "end": 25.05
+    },
+    {
+     "word": "tomei",
+     "start": 25.11,
+     "end": 25.37
+    },
+    {
+     "word": "um",
+     "start": 25.37,
+     "end": 25.45
+    },
+    {
+     "word": "banho",
+     "start": 25.45,
+     "end": 25.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.75,
+   "end": 26.29,
+   "text": "troca toalha",
+   "words": [
+    {
+     "word": "troca",
+     "start": 25.75,
+     "end": 25.91
+    },
+    {
+     "word": "toalha",
+     "start": 25.91,
+     "end": 26.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.33,
+   "end": 27.05,
+   "text": "Um banho, troca",
+   "words": [
+    {
+     "word": "Um",
+     "start": 26.33,
+     "end": 26.53
+    },
+    {
+     "word": "banho,",
+     "start": 26.53,
+     "end": 26.83
+    },
+    {
+     "word": "troca",
+     "start": 26.93,
+     "end": 27.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.09,
+   "end": 27.61,
+   "text": "toalha, mano",
+   "words": [
+    {
+     "word": "toalha,",
+     "start": 27.09,
+     "end": 27.35
+    },
+    {
+     "word": "mano",
+     "start": 27.47,
+     "end": 27.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.65,
+   "end": 28.62,
+   "text": "Isso é loucura, pô",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 27.65,
+     "end": 27.73
+    },
+    {
+     "word": "é",
+     "start": 27.73,
+     "end": 27.78
+    },
+    {
+     "word": "loucura,",
+     "start": 27.78,
+     "end": 28.13
+    },
+    {
+     "word": "pô",
+     "start": 28.23,
+     "end": 28.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.06,
+   "end": 29.8,
+   "text": "Quem que faz isso?",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 29.06,
+     "end": 29.26
+    },
+    {
+     "word": "que",
+     "start": 29.26,
+     "end": 29.34
+    },
+    {
+     "word": "faz",
+     "start": 29.34,
+     "end": 29.54
+    },
+    {
+     "word": "isso?",
+     "start": 29.54,
+     "end": 29.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.84,
+   "end": 30.32,
+   "text": "Eu nunca vi",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 29.84,
+     "end": 29.96
+    },
+    {
+     "word": "nunca",
+     "start": 29.96,
+     "end": 30.2
+    },
+    {
+     "word": "vi",
+     "start": 30.2,
+     "end": 30.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.36,
+   "end": 31.14,
+   "text": "um hotel",
+   "words": [
+    {
+     "word": "um",
+     "start": 30.36,
+     "end": 30.48
+    },
+    {
+     "word": "hotel",
+     "start": 30.48,
+     "end": 31.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.18,
+   "end": 32.14,
+   "text": "Eu já fiquei",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 31.18,
+     "end": 31.26
+    },
+    {
+     "word": "já",
+     "start": 31.26,
+     "end": 31.36
+    },
+    {
+     "word": "fiquei",
+     "start": 31.36,
+     "end": 32.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.18,
+   "end": 32.8,
+   "text": "em vários hotéis",
+   "words": [
+    {
+     "word": "em",
+     "start": 32.18,
+     "end": 32.32
+    },
+    {
+     "word": "vários",
+     "start": 32.32,
+     "end": 32.52
+    },
+    {
+     "word": "hotéis",
+     "start": 32.52,
+     "end": 32.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.84,
+   "end": 33.61,
+   "text": "em vários lugares",
+   "words": [
+    {
+     "word": "em",
+     "start": 32.84,
+     "end": 32.92
+    },
+    {
+     "word": "vários",
+     "start": 32.92,
+     "end": 33.04
+    },
+    {
+     "word": "lugares",
+     "start": 33.04,
+     "end": 33.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.66,
+   "end": 34.5,
+   "text": "Nunca me deram tanta",
+   "words": [
+    {
+     "word": "Nunca",
+     "start": 33.66,
+     "end": 34.02
+    },
+    {
+     "word": "me",
+     "start": 34.02,
+     "end": 34.14
+    },
+    {
+     "word": "deram",
+     "start": 34.14,
+     "end": 34.38
+    },
+    {
+     "word": "tanta",
+     "start": 34.38,
+     "end": 34.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.54,
+   "end": 35.14,
+   "text": "toalha como deram",
+   "words": [
+    {
+     "word": "toalha",
+     "start": 34.54,
+     "end": 34.82
+    },
+    {
+     "word": "como",
+     "start": 34.82,
+     "end": 34.98
+    },
+    {
+     "word": "deram",
+     "start": 34.98,
+     "end": 35.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.18,
+   "end": 35.83,
+   "text": "nesse lugar",
+   "words": [
+    {
+     "word": "nesse",
+     "start": 35.18,
+     "end": 35.36
+    },
+    {
+     "word": "lugar",
+     "start": 35.36,
+     "end": 35.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.67,
+   "end": 37.59,
+   "text": "Isso é loucura",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 36.67,
+     "end": 37.01
+    },
+    {
+     "word": "é",
+     "start": 37.01,
+     "end": 37.07
+    },
+    {
+     "word": "loucura",
+     "start": 37.07,
+     "end": 37.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.63,
+   "end": 38.55,
+   "text": "Para mim isso é uma loucura",
+   "words": [
+    {
+     "word": "Para",
+     "start": 37.63,
+     "end": 37.73
+    },
+    {
+     "word": "mim",
+     "start": 37.73,
+     "end": 37.87
+    },
+    {
+     "word": "isso",
+     "start": 37.87,
+     "end": 37.99
+    },
+    {
+     "word": "é",
+     "start": 37.99,
+     "end": 38.05
+    },
+    {
+     "word": "uma",
+     "start": 38.05,
+     "end": 38.13
+    },
+    {
+     "word": "loucura",
+     "start": 38.13,
+     "end": 38.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.59,
+   "end": 39.3,
+   "text": "Já ligou aqui, já",
+   "words": [
+    {
+     "word": "Já",
+     "start": 38.59,
+     "end": 38.69
+    },
+    {
+     "word": "ligou",
+     "start": 38.69,
+     "end": 39.01
+    },
+    {
+     "word": "aqui,",
+     "start": 39.01,
+     "end": 39.19
+    },
+    {
+     "word": "já",
+     "start": 39.25,
+     "end": 39.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.33,
+   "end": 40.5,
+   "text": "vem senha do Wi-Fi",
+   "words": [
+    {
+     "word": "vem",
+     "start": 39.33,
+     "end": 39.47
+    },
+    {
+     "word": "senha",
+     "start": 39.47,
+     "end": 39.79
+    },
+    {
+     "word": "do",
+     "start": 39.79,
+     "end": 39.85
+    },
+    {
+     "word": "Wi-Fi",
+     "start": 39.85,
+     "end": 40.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.61,
+   "end": 41.65,
+   "text": "Essa TV é maneirinha",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 40.61,
+     "end": 40.81
+    },
+    {
+     "word": "TV",
+     "start": 40.81,
+     "end": 41.07
+    },
+    {
+     "word": "é",
+     "start": 41.07,
+     "end": 41.27
+    },
+    {
+     "word": "maneirinha",
+     "start": 41.27,
+     "end": 41.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.69,
+   "end": 42.39,
+   "text": "Fizeram um sistema",
+   "words": [
+    {
+     "word": "Fizeram",
+     "start": 41.69,
+     "end": 41.99
+    },
+    {
+     "word": "um",
+     "start": 41.99,
+     "end": 42.09
+    },
+    {
+     "word": "sistema",
+     "start": 42.09,
+     "end": 42.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.43,
+   "end": 42.95,
+   "text": "que eu nunca tinha",
+   "words": [
+    {
+     "word": "que",
+     "start": 42.43,
+     "end": 42.59
+    },
+    {
+     "word": "eu",
+     "start": 42.59,
+     "end": 42.67
+    },
+    {
+     "word": "nunca",
+     "start": 42.67,
+     "end": 42.83
+    },
+    {
+     "word": "tinha",
+     "start": 42.83,
+     "end": 42.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.99,
+   "end": 43.74,
+   "text": "visto isso",
+   "words": [
+    {
+     "word": "visto",
+     "start": 42.99,
+     "end": 43.27
+    },
+    {
+     "word": "isso",
+     "start": 43.27,
+     "end": 43.74
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
