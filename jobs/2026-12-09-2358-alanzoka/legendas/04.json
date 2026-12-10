@@ -1,0 +1,844 @@
+{
+ "segments": [
+  {
+   "start": 0.71,
+   "end": 2.01,
+   "text": "Não, deu hit, deu",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 0.71,
+     "end": 1.01
+    },
+    {
+     "word": "deu",
+     "start": 1.09,
+     "end": 1.19
+    },
+    {
+     "word": "hit,",
+     "start": 1.19,
+     "end": 1.41
+    },
+    {
+     "word": "deu",
+     "start": 1.63,
+     "end": 2.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.05,
+   "end": 4.28,
+   "text": "deu ret, lag",
+   "words": [
+    {
+     "word": "deu",
+     "start": 2.05,
+     "end": 2.57
+    },
+    {
+     "word": "ret,",
+     "start": 2.69,
+     "end": 3.05
+    },
+    {
+     "word": "lag",
+     "start": 3.41,
+     "end": 4.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.84,
+   "end": 6.34,
+   "text": "sei lá o nome",
+   "words": [
+    {
+     "word": "sei",
+     "start": 5.84,
+     "end": 6.06
+    },
+    {
+     "word": "lá",
+     "start": 6.06,
+     "end": 6.14
+    },
+    {
+     "word": "o",
+     "start": 6.14,
+     "end": 6.22
+    },
+    {
+     "word": "nome",
+     "start": 6.22,
+     "end": 6.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.38,
+   "end": 6.98,
+   "text": "que deu",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.38,
+     "end": 6.5
+    },
+    {
+     "word": "deu",
+     "start": 6.5,
+     "end": 6.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.12,
+   "end": 7.73,
+   "text": "coisa",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 7.12,
+     "end": 7.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.71,
+   "end": 14.33,
+   "text": "lag, lag marker",
+   "words": [
+    {
+     "word": "lag,",
+     "start": 12.71,
+     "end": 13.09
+    },
+    {
+     "word": "lag",
+     "start": 13.41,
+     "end": 13.67
+    },
+    {
+     "word": "marker",
+     "start": 13.67,
+     "end": 14.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.37,
+   "end": 14.82,
+   "text": "como é que",
+   "words": [
+    {
+     "word": "como",
+     "start": 14.37,
+     "end": 14.51
+    },
+    {
+     "word": "é",
+     "start": 14.69,
+     "end": 14.77
+    },
+    {
+     "word": "que",
+     "start": 14.77,
+     "end": 14.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.83,
+   "end": 15.35,
+   "text": "é o nome, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.83,
+     "end": 14.85
+    },
+    {
+     "word": "o",
+     "start": 14.85,
+     "end": 14.9
+    },
+    {
+     "word": "nome,",
+     "start": 14.9,
+     "end": 15.13
+    },
+    {
+     "word": "mano",
+     "start": 15.19,
+     "end": 15.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.39,
+   "end": 16.29,
+   "text": "quando não registra",
+   "words": [
+    {
+     "word": "quando",
+     "start": 15.39,
+     "end": 15.61
+    },
+    {
+     "word": "não",
+     "start": 15.61,
+     "end": 15.89
+    },
+    {
+     "word": "registra",
+     "start": 15.89,
+     "end": 16.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.33,
+   "end": 16.84,
+   "text": "o bagulho, não",
+   "words": [
+    {
+     "word": "o",
+     "start": 16.33,
+     "end": 16.43
+    },
+    {
+     "word": "bagulho,",
+     "start": 16.43,
+     "end": 16.73
+    },
+    {
+     "word": "não",
+     "start": 16.79,
+     "end": 16.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.87,
+   "end": 18.54,
+   "text": "é lag, é, cara",
+   "words": [
+    {
+     "word": "é",
+     "start": 16.87,
+     "end": 16.95
+    },
+    {
+     "word": "lag,",
+     "start": 16.95,
+     "end": 17.23
+    },
+    {
+     "word": "é,",
+     "start": 17.67,
+     "end": 17.73
+    },
+    {
+     "word": "cara",
+     "start": 18.07,
+     "end": 18.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.53,
+   "end": 21.91,
+   "text": "eu esqueci a palavra, velho, tem uma, tem",
+   "words": [
+    {
+     "word": "eu",
+     "start": 20.53,
+     "end": 20.57
+    },
+    {
+     "word": "esqueci",
+     "start": 20.57,
+     "end": 20.83
+    },
+    {
+     "word": "a",
+     "start": 20.83,
+     "end": 20.95
+    },
+    {
+     "word": "palavra,",
+     "start": 20.95,
+     "end": 21.29
+    },
+    {
+     "word": "velho,",
+     "start": 21.49,
+     "end": 21.54
+    },
+    {
+     "word": "tem",
+     "start": 21.63,
+     "end": 21.68
+    },
+    {
+     "word": "uma,",
+     "start": 21.68,
+     "end": 21.79
+    },
+    {
+     "word": "tem",
+     "start": 21.79,
+     "end": 21.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.95,
+   "end": 22.76,
+   "text": "uma palavra, tá",
+   "words": [
+    {
+     "word": "uma",
+     "start": 21.95,
+     "end": 22.13
+    },
+    {
+     "word": "palavra,",
+     "start": 22.13,
+     "end": 22.57
+    },
+    {
+     "word": "tá",
+     "start": 22.71,
+     "end": 22.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.75,
+   "end": 23.45,
+   "text": "ligado, input lag",
+   "words": [
+    {
+     "word": "ligado,",
+     "start": 22.75,
+     "end": 22.89
+    },
+    {
+     "word": "input",
+     "start": 22.93,
+     "end": 23.21
+    },
+    {
+     "word": "lag",
+     "start": 23.21,
+     "end": 23.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.49,
+   "end": 24.43,
+   "text": "não, é outra",
+   "words": [
+    {
+     "word": "não,",
+     "start": 23.49,
+     "end": 23.73
+    },
+    {
+     "word": "é",
+     "start": 23.93,
+     "end": 24.21
+    },
+    {
+     "word": "outra",
+     "start": 24.21,
+     "end": 24.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.47,
+   "end": 25.07,
+   "text": "palavra",
+   "words": [
+    {
+     "word": "palavra",
+     "start": 24.47,
+     "end": 25.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.4,
+   "end": 26.35,
+   "text": "ó, ah",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 25.4,
+     "end": 25.56
+    },
+    {
+     "word": "ah",
+     "start": 25.9,
+     "end": 26.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.51,
+   "end": 32.11,
+   "text": "deu",
+   "words": [
+    {
+     "word": "deu",
+     "start": 31.51,
+     "end": 32.11
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.18,
+   "end": 34.5,
+   "text": "é, cara, eu esqueci",
+   "words": [
+    {
+     "word": "é,",
+     "start": 33.18,
+     "end": 33.44
+    },
+    {
+     "word": "cara,",
+     "start": 33.76,
+     "end": 33.94
+    },
+    {
+     "word": "eu",
+     "start": 34.02,
+     "end": 34.14
+    },
+    {
+     "word": "esqueci",
+     "start": 34.14,
+     "end": 34.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.54,
+   "end": 35.69,
+   "text": "literalmente esqueci, mano",
+   "words": [
+    {
+     "word": "literalmente",
+     "start": 34.54,
+     "end": 34.9
+    },
+    {
+     "word": "esqueci,",
+     "start": 34.9,
+     "end": 35.22
+    },
+    {
+     "word": "mano",
+     "start": 35.32,
+     "end": 35.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.9,
+   "end": 37.5,
+   "text": "eu",
+   "words": [
+    {
+     "word": "eu",
+     "start": 36.9,
+     "end": 37.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.39,
+   "end": 43.24,
+   "text": "esqueci, não, não é",
+   "words": [
+    {
+     "word": "esqueci,",
+     "start": 41.39,
+     "end": 42.27
+    },
+    {
+     "word": "não,",
+     "start": 42.57,
+     "end": 42.71
+    },
+    {
+     "word": "não",
+     "start": 42.77,
+     "end": 42.85
+    },
+    {
+     "word": "é",
+     "start": 42.85,
+     "end": 43.24
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.16,
+   "end": 45.38,
+   "text": "é, não registrou",
+   "words": [
+    {
+     "word": "é,",
+     "start": 44.16,
+     "end": 44.42
+    },
+    {
+     "word": "não",
+     "start": 44.62,
+     "end": 44.72
+    },
+    {
+     "word": "registrou",
+     "start": 44.72,
+     "end": 45.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 45.42,
+   "end": 46.18,
+   "text": "pô, não registrou",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 45.42,
+     "end": 45.52
+    },
+    {
+     "word": "não",
+     "start": 45.6,
+     "end": 45.68
+    },
+    {
+     "word": "registrou",
+     "start": 45.68,
+     "end": 46.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.22,
+   "end": 47.37,
+   "text": "o meu, não, deu",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.22,
+     "end": 46.36
+    },
+    {
+     "word": "meu,",
+     "start": 46.36,
+     "end": 46.48
+    },
+    {
+     "word": "não,",
+     "start": 46.7,
+     "end": 46.84
+    },
+    {
+     "word": "deu",
+     "start": 46.98,
+     "end": 47.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.11,
+   "end": 48.71,
+   "text": "mano, esqueci",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 48.11,
+     "end": 48.41
+    },
+    {
+     "word": "esqueci",
+     "start": 48.53,
+     "end": 48.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.75,
+   "end": 49.45,
+   "text": "a palavra, eu juro",
+   "words": [
+    {
+     "word": "a",
+     "start": 48.75,
+     "end": 48.83
+    },
+    {
+     "word": "palavra,",
+     "start": 48.83,
+     "end": 49.11
+    },
+    {
+     "word": "eu",
+     "start": 49.25,
+     "end": 49.33
+    },
+    {
+     "word": "juro",
+     "start": 49.33,
+     "end": 49.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.49,
+   "end": 50.41,
+   "text": "pra você, não é nenhuma dessas",
+   "words": [
+    {
+     "word": "pra",
+     "start": 49.49,
+     "end": 49.57
+    },
+    {
+     "word": "você,",
+     "start": 49.57,
+     "end": 49.73
+    },
+    {
+     "word": "não",
+     "start": 49.81,
+     "end": 49.89
+    },
+    {
+     "word": "é",
+     "start": 49.89,
+     "end": 50.03
+    },
+    {
+     "word": "nenhuma",
+     "start": 50.03,
+     "end": 50.27
+    },
+    {
+     "word": "dessas",
+     "start": 50.27,
+     "end": 50.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.45,
+   "end": 50.92,
+   "text": "palavras que eu tava",
+   "words": [
+    {
+     "word": "palavras",
+     "start": 50.45,
+     "end": 50.69
+    },
+    {
+     "word": "que",
+     "start": 50.69,
+     "end": 50.81
+    },
+    {
+     "word": "eu",
+     "start": 50.81,
+     "end": 50.87
+    },
+    {
+     "word": "tava",
+     "start": 50.87,
+     "end": 50.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.91,
+   "end": 51.68,
+   "text": "procurando",
+   "words": [
+    {
+     "word": "procurando",
+     "start": 50.91,
+     "end": 51.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.57,
+   "end": 53.45,
+   "text": "Mas eu vou lembrar",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 52.57,
+     "end": 52.95
+    },
+    {
+     "word": "eu",
+     "start": 52.95,
+     "end": 53.09
+    },
+    {
+     "word": "vou",
+     "start": 53.09,
+     "end": 53.23
+    },
+    {
+     "word": "lembrar",
+     "start": 53.23,
+     "end": 53.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.49,
+   "end": 55.32,
+   "text": "um dia dessa palavra, mano É",
+   "words": [
+    {
+     "word": "um",
+     "start": 53.49,
+     "end": 53.59
+    },
+    {
+     "word": "dia",
+     "start": 53.59,
+     "end": 53.75
+    },
+    {
+     "word": "dessa",
+     "start": 53.75,
+     "end": 53.91
+    },
+    {
+     "word": "palavra,",
+     "start": 53.91,
+     "end": 54.27
+    },
+    {
+     "word": "mano",
+     "start": 54.33,
+     "end": 54.57
+    },
+    {
+     "word": "É",
+     "start": 54.57,
+     "end": 55.32
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.16,
+   "end": 60.01,
+   "text": "uma palavra dupla",
+   "words": [
+    {
+     "word": "uma",
+     "start": 58.16,
+     "end": 58.28
+    },
+    {
+     "word": "palavra",
+     "start": 58.28,
+     "end": 58.74
+    },
+    {
+     "word": "dupla",
+     "start": 58.74,
+     "end": 60.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.61,
+   "end": 61.73,
+   "text": "Específica Que hit",
+   "words": [
+    {
+     "word": "Específica",
+     "start": 60.61,
+     "end": 60.99
+    },
+    {
+     "word": "Que",
+     "start": 61.39,
+     "end": 61.59
+    },
+    {
+     "word": "hit",
+     "start": 61.59,
+     "end": 61.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 61.77,
+   "end": 62.66,
+   "text": "marker, cara",
+   "words": [
+    {
+     "word": "marker,",
+     "start": 61.77,
+     "end": 62.11
+    },
+    {
+     "word": "cara",
+     "start": 62.27,
+     "end": 62.66
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}

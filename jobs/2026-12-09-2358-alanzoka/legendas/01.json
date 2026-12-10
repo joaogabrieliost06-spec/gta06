@@ -1,0 +1,437 @@
+{
+ "segments": [
+  {
+   "start": 0.17,
+   "end": 1.96,
+   "text": "Ai, papai",
+   "words": [
+    {
+     "word": "Ai,",
+     "start": 0.17,
+     "end": 0.61
+    },
+    {
+     "word": "papai",
+     "start": 0.87,
+     "end": 1.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.13,
+   "end": 4.18,
+   "text": "ai",
+   "words": [
+    {
+     "word": "ai",
+     "start": 3.13,
+     "end": 4.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.66,
+   "end": 8.29,
+   "text": "nice",
+   "words": [
+    {
+     "word": "nice",
+     "start": 7.66,
+     "end": 8.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.62,
+   "end": 11.3,
+   "text": "os haters podem",
+   "words": [
+    {
+     "word": "os",
+     "start": 10.62,
+     "end": 10.7
+    },
+    {
+     "word": "haters",
+     "start": 10.7,
+     "end": 10.98
+    },
+    {
+     "word": "podem",
+     "start": 10.98,
+     "end": 11.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.34,
+   "end": 12.41,
+   "text": "chorar, cara",
+   "words": [
+    {
+     "word": "chorar,",
+     "start": 11.34,
+     "end": 11.84
+    },
+    {
+     "word": "cara",
+     "start": 11.94,
+     "end": 12.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.85,
+   "end": 14.93,
+   "text": "e os true podem mamar",
+   "words": [
+    {
+     "word": "e",
+     "start": 12.85,
+     "end": 12.91
+    },
+    {
+     "word": "os",
+     "start": 12.91,
+     "end": 13.09
+    },
+    {
+     "word": "true",
+     "start": 13.09,
+     "end": 13.25
+    },
+    {
+     "word": "podem",
+     "start": 13.37,
+     "end": 14.09
+    },
+    {
+     "word": "mamar",
+     "start": 14.09,
+     "end": 14.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.97,
+   "end": 15.57,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 14.97,
+     "end": 15.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.93,
+   "end": 16.76,
+   "text": "porque GG",
+   "words": [
+    {
+     "word": "porque",
+     "start": 15.93,
+     "end": 16.15
+    },
+    {
+     "word": "GG",
+     "start": 16.15,
+     "end": 16.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.56,
+   "end": 24.79,
+   "text": "mais um ainda, mano",
+   "words": [
+    {
+     "word": "mais",
+     "start": 23.56,
+     "end": 23.78
+    },
+    {
+     "word": "um",
+     "start": 23.78,
+     "end": 24.0
+    },
+    {
+     "word": "ainda,",
+     "start": 24.0,
+     "end": 24.26
+    },
+    {
+     "word": "mano",
+     "start": 24.4,
+     "end": 24.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.79,
+   "end": 27.31,
+   "text": "ai, o cara errou",
+   "words": [
+    {
+     "word": "ai,",
+     "start": 26.79,
+     "end": 26.95
+    },
+    {
+     "word": "o",
+     "start": 27.05,
+     "end": 27.1
+    },
+    {
+     "word": "cara",
+     "start": 27.1,
+     "end": 27.17
+    },
+    {
+     "word": "errou",
+     "start": 27.17,
+     "end": 27.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.35,
+   "end": 28.28,
+   "text": "a bola, velho",
+   "words": [
+    {
+     "word": "a",
+     "start": 27.35,
+     "end": 27.47
+    },
+    {
+     "word": "bola,",
+     "start": 27.47,
+     "end": 27.65
+    },
+    {
+     "word": "velho",
+     "start": 27.77,
+     "end": 28.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.68,
+   "end": 40.27,
+   "text": "Saiu, ele desistiu",
+   "words": [
+    {
+     "word": "Saiu,",
+     "start": 38.68,
+     "end": 39.12
+    },
+    {
+     "word": "ele",
+     "start": 39.12,
+     "end": 39.38
+    },
+    {
+     "word": "desistiu",
+     "start": 39.38,
+     "end": 40.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.05,
+   "end": 47.36,
+   "text": "cara, eu quase morri, mano",
+   "words": [
+    {
+     "word": "cara,",
+     "start": 46.05,
+     "end": 46.19
+    },
+    {
+     "word": "eu",
+     "start": 46.27,
+     "end": 46.33
+    },
+    {
+     "word": "quase",
+     "start": 46.33,
+     "end": 46.47
+    },
+    {
+     "word": "morri,",
+     "start": 46.47,
+     "end": 46.85
+    },
+    {
+     "word": "mano",
+     "start": 46.95,
+     "end": 47.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.81,
+   "end": 48.93,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 47.81,
+     "end": 48.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 48.97,
+   "end": 52.18,
+   "text": "deve ter sido os haters",
+   "words": [
+    {
+     "word": "deve",
+     "start": 48.97,
+     "end": 51.14
+    },
+    {
+     "word": "ter",
+     "start": 51.14,
+     "end": 51.26
+    },
+    {
+     "word": "sido",
+     "start": 51.26,
+     "end": 51.48
+    },
+    {
+     "word": "os",
+     "start": 51.48,
+     "end": 51.64
+    },
+    {
+     "word": "haters",
+     "start": 51.64,
+     "end": 52.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.22,
+   "end": 53.05,
+   "text": "velho, que loucura",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 52.22,
+     "end": 52.32
+    },
+    {
+     "word": "que",
+     "start": 52.36,
+     "end": 52.42
+    },
+    {
+     "word": "loucura",
+     "start": 52.42,
+     "end": 53.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.16,
+   "end": 53.76,
+   "text": "hum",
+   "words": [
+    {
+     "word": "hum",
+     "start": 53.16,
+     "end": 53.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.98,
+   "end": 54.92,
+   "text": "caralho, engasguei",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 53.98,
+     "end": 54.34
+    },
+    {
+     "word": "engasguei",
+     "start": 54.42,
+     "end": 54.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.96,
+   "end": 55.56,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 54.96,
+     "end": 55.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.33,
+   "end": 58.03,
+   "text": "nossa, que horror",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 57.33,
+     "end": 57.59
+    },
+    {
+     "word": "que",
+     "start": 57.67,
+     "end": 57.75
+    },
+    {
+     "word": "horror",
+     "start": 57.75,
+     "end": 58.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.07,
+   "end": 58.67,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 58.07,
+     "end": 58.67
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
