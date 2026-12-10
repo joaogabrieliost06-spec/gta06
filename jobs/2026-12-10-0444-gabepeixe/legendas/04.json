@@ -1,0 +1,1332 @@
+{
+ "segments": [
+  {
+   "start": 0.07,
+   "end": 0.71,
+   "text": "esse carro tem",
+   "words": [
+    {
+     "word": "esse",
+     "start": 0.07,
+     "end": 0.39
+    },
+    {
+     "word": "carro",
+     "start": 0.39,
+     "end": 0.59
+    },
+    {
+     "word": "tem",
+     "start": 0.59,
+     "end": 0.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.75,
+   "end": 1.23,
+   "text": "que ter assinatura",
+   "words": [
+    {
+     "word": "que",
+     "start": 0.75,
+     "end": 0.81
+    },
+    {
+     "word": "ter",
+     "start": 0.81,
+     "end": 0.93
+    },
+    {
+     "word": "assinatura",
+     "start": 0.93,
+     "end": 1.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.27,
+   "end": 2.57,
+   "text": "do Ricardinho, mano",
+   "words": [
+    {
+     "word": "do",
+     "start": 1.27,
+     "end": 1.41
+    },
+    {
+     "word": "Ricardinho,",
+     "start": 1.41,
+     "end": 1.93
+    },
+    {
+     "word": "mano",
+     "start": 2.21,
+     "end": 2.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.61,
+   "end": 4.05,
+   "text": "esse carro, o Ricardinho tá",
+   "words": [
+    {
+     "word": "esse",
+     "start": 2.61,
+     "end": 2.63
+    },
+    {
+     "word": "carro,",
+     "start": 2.63,
+     "end": 2.83
+    },
+    {
+     "word": "o",
+     "start": 2.91,
+     "end": 3.63
+    },
+    {
+     "word": "Ricardinho",
+     "start": 3.63,
+     "end": 3.97
+    },
+    {
+     "word": "tá",
+     "start": 3.97,
+     "end": 4.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.09,
+   "end": 5.52,
+   "text": "em São Paulo, né",
+   "words": [
+    {
+     "word": "em",
+     "start": 4.09,
+     "end": 4.25
+    },
+    {
+     "word": "São",
+     "start": 4.25,
+     "end": 4.57
+    },
+    {
+     "word": "Paulo,",
+     "start": 4.57,
+     "end": 4.91
+    },
+    {
+     "word": "né",
+     "start": 5.11,
+     "end": 5.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.73,
+   "end": 6.43,
+   "text": "esse carro tem",
+   "words": [
+    {
+     "word": "esse",
+     "start": 5.73,
+     "end": 6.13
+    },
+    {
+     "word": "carro",
+     "start": 6.13,
+     "end": 6.33
+    },
+    {
+     "word": "tem",
+     "start": 6.33,
+     "end": 6.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.47,
+   "end": 6.99,
+   "text": "que ter assinatura",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.47,
+     "end": 6.55
+    },
+    {
+     "word": "ter",
+     "start": 6.55,
+     "end": 6.65
+    },
+    {
+     "word": "assinatura",
+     "start": 6.65,
+     "end": 6.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.03,
+   "end": 7.63,
+   "text": "do",
+   "words": [
+    {
+     "word": "do",
+     "start": 7.03,
+     "end": 7.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.14,
+   "end": 10.31,
+   "text": "Kobata",
+   "words": [
+    {
+     "word": "Kobata",
+     "start": 8.14,
+     "end": 10.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.65,
+   "end": 13.37,
+   "text": "também, obviamente, ele tem que deixar",
+   "words": [
+    {
+     "word": "também,",
+     "start": 11.65,
+     "end": 11.95
+    },
+    {
+     "word": "obviamente,",
+     "start": 12.35,
+     "end": 12.75
+    },
+    {
+     "word": "ele",
+     "start": 12.95,
+     "end": 13.05
+    },
+    {
+     "word": "tem",
+     "start": 13.05,
+     "end": 13.13
+    },
+    {
+     "word": "que",
+     "start": 13.13,
+     "end": 13.21
+    },
+    {
+     "word": "deixar",
+     "start": 13.21,
+     "end": 13.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.41,
+   "end": 14.5,
+   "text": "assinatura dele ali",
+   "words": [
+    {
+     "word": "assinatura",
+     "start": 13.41,
+     "end": 13.85
+    },
+    {
+     "word": "dele",
+     "start": 13.85,
+     "end": 14.05
+    },
+    {
+     "word": "ali",
+     "start": 14.05,
+     "end": 14.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.78,
+   "end": 15.71,
+   "text": "no painel, tá",
+   "words": [
+    {
+     "word": "no",
+     "start": 14.78,
+     "end": 15.08
+    },
+    {
+     "word": "painel,",
+     "start": 15.08,
+     "end": 15.54
+    },
+    {
+     "word": "tá",
+     "start": 15.66,
+     "end": 15.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.7,
+   "end": 16.69,
+   "text": "ligado, não tem",
+   "words": [
+    {
+     "word": "ligado,",
+     "start": 15.7,
+     "end": 16.0
+    },
+    {
+     "word": "não",
+     "start": 16.39,
+     "end": 16.61
+    },
+    {
+     "word": "tem",
+     "start": 16.61,
+     "end": 16.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.73,
+   "end": 17.5,
+   "text": "nem perigo",
+   "words": [
+    {
+     "word": "nem",
+     "start": 16.73,
+     "end": 16.87
+    },
+    {
+     "word": "perigo",
+     "start": 16.87,
+     "end": 17.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.85,
+   "end": 18.61,
+   "text": "mano, eu já imaginei",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 17.85,
+     "end": 17.99
+    },
+    {
+     "word": "eu",
+     "start": 18.09,
+     "end": 18.17
+    },
+    {
+     "word": "já",
+     "start": 18.17,
+     "end": 18.25
+    },
+    {
+     "word": "imaginei",
+     "start": 18.25,
+     "end": 18.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.65,
+   "end": 19.27,
+   "text": "esse carro com livery",
+   "words": [
+    {
+     "word": "esse",
+     "start": 18.65,
+     "end": 18.79
+    },
+    {
+     "word": "carro",
+     "start": 18.79,
+     "end": 19.01
+    },
+    {
+     "word": "com",
+     "start": 19.01,
+     "end": 19.119
+    },
+    {
+     "word": "livery",
+     "start": 19.119,
+     "end": 19.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.31,
+   "end": 20.32,
+   "text": "japonesa",
+   "words": [
+    {
+     "word": "japonesa",
+     "start": 19.31,
+     "end": 20.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.53,
+   "end": 22.42,
+   "text": "não tem nem jeito",
+   "words": [
+    {
+     "word": "não",
+     "start": 21.53,
+     "end": 21.63
+    },
+    {
+     "word": "tem",
+     "start": 21.63,
+     "end": 21.79
+    },
+    {
+     "word": "nem",
+     "start": 21.79,
+     "end": 21.91
+    },
+    {
+     "word": "jeito",
+     "start": 21.91,
+     "end": 22.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.51,
+   "end": 23.21,
+   "text": "mano, eu juro",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 22.51,
+     "end": 22.69
+    },
+    {
+     "word": "eu",
+     "start": 22.81,
+     "end": 23.05
+    },
+    {
+     "word": "juro",
+     "start": 23.05,
+     "end": 23.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.25,
+   "end": 24.02,
+   "text": "pra vocês",
+   "words": [
+    {
+     "word": "pra",
+     "start": 23.25,
+     "end": 23.33
+    },
+    {
+     "word": "vocês",
+     "start": 23.33,
+     "end": 24.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.7,
+   "end": 26.55,
+   "text": "eu, eu, Gabriel",
+   "words": [
+    {
+     "word": "eu,",
+     "start": 24.7,
+     "end": 25.18
+    },
+    {
+     "word": "eu,",
+     "start": 25.48,
+     "end": 25.78
+    },
+    {
+     "word": "Gabriel",
+     "start": 25.98,
+     "end": 26.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.6,
+   "end": 27.28,
+   "text": "por mais bizarro",
+   "words": [
+    {
+     "word": "por",
+     "start": 26.6,
+     "end": 26.72
+    },
+    {
+     "word": "mais",
+     "start": 26.72,
+     "end": 26.94
+    },
+    {
+     "word": "bizarro",
+     "start": 26.94,
+     "end": 27.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.32,
+   "end": 28.11,
+   "text": "que pareça",
+   "words": [
+    {
+     "word": "que",
+     "start": 27.32,
+     "end": 27.44
+    },
+    {
+     "word": "pareça",
+     "start": 27.44,
+     "end": 28.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.79,
+   "end": 29.67,
+   "text": "pelo momento de ser",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 28.79,
+     "end": 28.99
+    },
+    {
+     "word": "momento",
+     "start": 28.99,
+     "end": 29.37
+    },
+    {
+     "word": "de",
+     "start": 29.37,
+     "end": 29.53
+    },
+    {
+     "word": "ser",
+     "start": 29.53,
+     "end": 29.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.71,
+   "end": 30.52,
+   "text": "no Japão",
+   "words": [
+    {
+     "word": "no",
+     "start": 29.71,
+     "end": 29.83
+    },
+    {
+     "word": "Japão",
+     "start": 29.83,
+     "end": 30.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.84,
+   "end": 31.53,
+   "text": "tá ligado",
+   "words": [
+    {
+     "word": "tá",
+     "start": 30.84,
+     "end": 30.92
+    },
+    {
+     "word": "ligado",
+     "start": 30.92,
+     "end": 31.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.71,
+   "end": 34.68,
+   "text": "Eu botaria uma",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 32.71,
+     "end": 33.27
+    },
+    {
+     "word": "botaria",
+     "start": 33.27,
+     "end": 33.77
+    },
+    {
+     "word": "uma",
+     "start": 33.77,
+     "end": 34.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.09,
+   "end": 36.33,
+   "text": "plotagem Escrita",
+   "words": [
+    {
+     "word": "plotagem",
+     "start": 35.09,
+     "end": 35.73
+    },
+    {
+     "word": "Escrita",
+     "start": 35.73,
+     "end": 36.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.37,
+   "end": 36.89,
+   "text": "com a livery",
+   "words": [
+    {
+     "word": "com",
+     "start": 36.37,
+     "end": 36.61
+    },
+    {
+     "word": "a",
+     "start": 36.61,
+     "end": 36.67
+    },
+    {
+     "word": "livery",
+     "start": 36.67,
+     "end": 36.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.93,
+   "end": 39.29,
+   "text": "em preta E",
+   "words": [
+    {
+     "word": "em",
+     "start": 36.93,
+     "end": 37.59
+    },
+    {
+     "word": "preta",
+     "start": 37.8,
+     "end": 38.22
+    },
+    {
+     "word": "E",
+     "start": 38.5,
+     "end": 39.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.63,
+   "end": 42.33,
+   "text": "botaria uma sakura",
+   "words": [
+    {
+     "word": "botaria",
+     "start": 40.63,
+     "end": 41.61
+    },
+    {
+     "word": "uma",
+     "start": 41.61,
+     "end": 41.79
+    },
+    {
+     "word": "sakura",
+     "start": 41.79,
+     "end": 42.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.37,
+   "end": 43.96,
+   "text": "Na parte da traseira",
+   "words": [
+    {
+     "word": "Na",
+     "start": 42.37,
+     "end": 42.89
+    },
+    {
+     "word": "parte",
+     "start": 43.1,
+     "end": 43.38
+    },
+    {
+     "word": "da",
+     "start": 43.38,
+     "end": 43.52
+    },
+    {
+     "word": "traseira",
+     "start": 43.52,
+     "end": 43.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.0,
+   "end": 44.64,
+   "text": "Uma livery de",
+   "words": [
+    {
+     "word": "Uma",
+     "start": 44.0,
+     "end": 44.24
+    },
+    {
+     "word": "livery",
+     "start": 44.24,
+     "end": 44.56
+    },
+    {
+     "word": "de",
+     "start": 44.56,
+     "end": 44.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.68,
+   "end": 45.82,
+   "text": "uma sakura Com",
+   "words": [
+    {
+     "word": "uma",
+     "start": 44.68,
+     "end": 44.76
+    },
+    {
+     "word": "sakura",
+     "start": 44.76,
+     "end": 45.22
+    },
+    {
+     "word": "Com",
+     "start": 45.22,
+     "end": 45.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.86,
+   "end": 46.74,
+   "text": "umas pétalas caindo",
+   "words": [
+    {
+     "word": "umas",
+     "start": 45.86,
+     "end": 46.02
+    },
+    {
+     "word": "pétalas",
+     "start": 46.02,
+     "end": 46.42
+    },
+    {
+     "word": "caindo",
+     "start": 46.42,
+     "end": 46.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.78,
+   "end": 47.51,
+   "text": "E",
+   "words": [
+    {
+     "word": "E",
+     "start": 46.78,
+     "end": 47.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.11,
+   "end": 49.6,
+   "text": "eu não tô nem zoando Por ser",
+   "words": [
+    {
+     "word": "eu",
+     "start": 48.11,
+     "end": 48.17
+    },
+    {
+     "word": "não",
+     "start": 48.17,
+     "end": 48.27
+    },
+    {
+     "word": "tô",
+     "start": 48.27,
+     "end": 48.33
+    },
+    {
+     "word": "nem",
+     "start": 48.33,
+     "end": 48.47
+    },
+    {
+     "word": "zoando",
+     "start": 48.47,
+     "end": 48.79
+    },
+    {
+     "word": "Por",
+     "start": 48.84,
+     "end": 49.36
+    },
+    {
+     "word": "ser",
+     "start": 49.36,
+     "end": 49.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.64,
+   "end": 50.77,
+   "text": "daqui, tá",
+   "words": [
+    {
+     "word": "daqui,",
+     "start": 49.64,
+     "end": 50.06
+    },
+    {
+     "word": "tá",
+     "start": 50.12,
+     "end": 50.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.02,
+   "end": 51.48,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 51.02,
+     "end": 51.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.52,
+   "end": 53.06,
+   "text": "Por ser daqui",
+   "words": [
+    {
+     "word": "Por",
+     "start": 51.52,
+     "end": 51.6
+    },
+    {
+     "word": "ser",
+     "start": 51.6,
+     "end": 52.76
+    },
+    {
+     "word": "daqui",
+     "start": 52.76,
+     "end": 53.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.1,
+   "end": 54.63,
+   "text": "o carro daqui Tipo",
+   "words": [
+    {
+     "word": "o",
+     "start": 53.1,
+     "end": 53.2
+    },
+    {
+     "word": "carro",
+     "start": 53.2,
+     "end": 53.34
+    },
+    {
+     "word": "daqui",
+     "start": 53.34,
+     "end": 53.64
+    },
+    {
+     "word": "Tipo",
+     "start": 53.64,
+     "end": 54.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.66,
+   "end": 57.52,
+   "text": "ele ficaria branco",
+   "words": [
+    {
+     "word": "ele",
+     "start": 56.66,
+     "end": 56.78
+    },
+    {
+     "word": "ficaria",
+     "start": 56.78,
+     "end": 57.12
+    },
+    {
+     "word": "branco",
+     "start": 57.12,
+     "end": 57.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.56,
+   "end": 59.3,
+   "text": "Uma sakura na parte",
+   "words": [
+    {
+     "word": "Uma",
+     "start": 57.56,
+     "end": 58.06
+    },
+    {
+     "word": "sakura",
+     "start": 58.34,
+     "end": 58.9
+    },
+    {
+     "word": "na",
+     "start": 58.9,
+     "end": 59.06
+    },
+    {
+     "word": "parte",
+     "start": 59.06,
+     "end": 59.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.34,
+   "end": 60.97,
+   "text": "de trás Umas pétalas",
+   "words": [
+    {
+     "word": "de",
+     "start": 59.34,
+     "end": 59.5
+    },
+    {
+     "word": "trás",
+     "start": 59.5,
+     "end": 59.84
+    },
+    {
+     "word": "Umas",
+     "start": 59.84,
+     "end": 60.52
+    },
+    {
+     "word": "pétalas",
+     "start": 60.63,
+     "end": 60.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.01,
+   "end": 62.35,
+   "text": "caindo E escrito",
+   "words": [
+    {
+     "word": "caindo",
+     "start": 61.01,
+     "end": 61.43
+    },
+    {
+     "word": "E",
+     "start": 61.43,
+     "end": 61.97
+    },
+    {
+     "word": "escrito",
+     "start": 61.97,
+     "end": 62.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.39,
+   "end": 62.93,
+   "text": "em alguma livery",
+   "words": [
+    {
+     "word": "em",
+     "start": 62.39,
+     "end": 62.57
+    },
+    {
+     "word": "alguma",
+     "start": 62.57,
+     "end": 62.65
+    },
+    {
+     "word": "livery",
+     "start": 62.65,
+     "end": 62.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.97,
+   "end": 64.41,
+   "text": "alguma parada em japonês Talvez",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 62.97,
+     "end": 63.13
+    },
+    {
+     "word": "parada",
+     "start": 63.13,
+     "end": 63.41
+    },
+    {
+     "word": "em",
+     "start": 63.41,
+     "end": 63.51
+    },
+    {
+     "word": "japonês",
+     "start": 63.51,
+     "end": 63.97
+    },
+    {
+     "word": "Talvez",
+     "start": 63.97,
+     "end": 64.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.45,
+   "end": 64.99,
+   "text": "não tão grande",
+   "words": [
+    {
+     "word": "não",
+     "start": 64.45,
+     "end": 64.59
+    },
+    {
+     "word": "tão",
+     "start": 64.59,
+     "end": 64.73
+    },
+    {
+     "word": "grande",
+     "start": 64.73,
+     "end": 64.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.03,
+   "end": 65.84,
+   "text": "na real Eu",
+   "words": [
+    {
+     "word": "na",
+     "start": 65.03,
+     "end": 65.13
+    },
+    {
+     "word": "real",
+     "start": 65.13,
+     "end": 65.33
+    },
+    {
+     "word": "Eu",
+     "start": 65.33,
+     "end": 65.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.88,
+   "end": 66.44,
+   "text": "escreveria alguma",
+   "words": [
+    {
+     "word": "escreveria",
+     "start": 65.88,
+     "end": 66.32
+    },
+    {
+     "word": "alguma",
+     "start": 66.32,
+     "end": 66.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.48,
+   "end": 68.32,
+   "text": "coisa talvez pro lado Onde a galera bota",
+   "words": [
+    {
+     "word": "coisa",
+     "start": 66.48,
+     "end": 66.7
+    },
+    {
+     "word": "talvez",
+     "start": 66.7,
+     "end": 66.92
+    },
+    {
+     "word": "pro",
+     "start": 66.92,
+     "end": 67.22
+    },
+    {
+     "word": "lado",
+     "start": 67.22,
+     "end": 67.42
+    },
+    {
+     "word": "Onde",
+     "start": 67.42,
+     "end": 67.88
+    },
+    {
+     "word": "a",
+     "start": 67.88,
+     "end": 68.0
+    },
+    {
+     "word": "galera",
+     "start": 68.0,
+     "end": 68.14
+    },
+    {
+     "word": "bota",
+     "start": 68.14,
+     "end": 68.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.36,
+   "end": 69.43,
+   "text": "os adesivos Tipo",
+   "words": [
+    {
+     "word": "os",
+     "start": 68.36,
+     "end": 68.48
+    },
+    {
+     "word": "adesivos",
+     "start": 68.48,
+     "end": 68.84
+    },
+    {
+     "word": "Tipo",
+     "start": 68.84,
+     "end": 69.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.66,
+   "end": 70.12,
+   "text": "nessa região",
+   "words": [
+    {
+     "word": "nessa",
+     "start": 69.66,
+     "end": 69.84
+    },
+    {
+     "word": "região",
+     "start": 69.84,
+     "end": 70.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.16,
+   "end": 70.88,
+   "text": "do carro aqui assim",
+   "words": [
+    {
+     "word": "do",
+     "start": 70.16,
+     "end": 70.32
+    },
+    {
+     "word": "carro",
+     "start": 70.32,
+     "end": 70.52
+    },
+    {
+     "word": "aqui",
+     "start": 70.52,
+     "end": 70.66
+    },
+    {
+     "word": "assim",
+     "start": 70.66,
+     "end": 70.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 70.92,
+   "end": 71.57,
+   "text": "ó Tá ligado?",
+   "words": [
+    {
+     "word": "ó",
+     "start": 70.92,
+     "end": 70.96
+    },
+    {
+     "word": "Tá",
+     "start": 70.96,
+     "end": 71.06
+    },
+    {
+     "word": "ligado?",
+     "start": 71.06,
+     "end": 71.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 74.77,
+   "end": 76.0,
+   "text": "Ia ser muito foda",
+   "words": [
+    {
+     "word": "Ia",
+     "start": 74.77,
+     "end": 75.17
+    },
+    {
+     "word": "ser",
+     "start": 75.17,
+     "end": 75.23
+    },
+    {
+     "word": "muito",
+     "start": 75.23,
+     "end": 75.45
+    },
+    {
+     "word": "foda",
+     "start": 75.45,
+     "end": 76.0
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
