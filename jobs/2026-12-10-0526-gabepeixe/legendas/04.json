@@ -1,0 +1,1446 @@
+{
+ "segments": [
+  {
+   "start": 0.42,
+   "end": 1.02,
+   "text": "Dourada",
+   "words": [
+    {
+     "word": "Dourada",
+     "start": 0.42,
+     "end": 1.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.47,
+   "end": 2.61,
+   "text": "escrita chamada GT",
+   "words": [
+    {
+     "word": "escrita",
+     "start": 1.47,
+     "end": 1.71
+    },
+    {
+     "word": "chamada",
+     "start": 1.71,
+     "end": 2.21
+    },
+    {
+     "word": "GT",
+     "start": 2.21,
+     "end": 2.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.65,
+   "end": 3.86,
+   "text": "-R, sei lá",
+   "words": [
+    {
+     "word": "-R,",
+     "start": 2.65,
+     "end": 3.21
+    },
+    {
+     "word": "sei",
+     "start": 3.58,
+     "end": 3.78
+    },
+    {
+     "word": "lá",
+     "start": 3.78,
+     "end": 3.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.9,
+   "end": 4.84,
+   "text": "o que, sei lá o que, sei lá o que, será",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.9,
+     "end": 4.0
+    },
+    {
+     "word": "que,",
+     "start": 4.0,
+     "end": 4.06
+    },
+    {
+     "word": "sei",
+     "start": 4.16,
+     "end": 4.21
+    },
+    {
+     "word": "lá",
+     "start": 4.21,
+     "end": 4.28
+    },
+    {
+     "word": "o",
+     "start": 4.28,
+     "end": 4.34
+    },
+    {
+     "word": "que,",
+     "start": 4.34,
+     "end": 4.4
+    },
+    {
+     "word": "sei",
+     "start": 4.46,
+     "end": 4.52
+    },
+    {
+     "word": "lá",
+     "start": 4.52,
+     "end": 4.58
+    },
+    {
+     "word": "o",
+     "start": 4.58,
+     "end": 4.64
+    },
+    {
+     "word": "que,",
+     "start": 4.64,
+     "end": 4.72
+    },
+    {
+     "word": "será",
+     "start": 4.78,
+     "end": 4.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.88,
+   "end": 5.38,
+   "text": "que para deixar",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.88,
+     "end": 5.02
+    },
+    {
+     "word": "para",
+     "start": 5.02,
+     "end": 5.18
+    },
+    {
+     "word": "deixar",
+     "start": 5.18,
+     "end": 5.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.42,
+   "end": 5.98,
+   "text": "o Black vale",
+   "words": [
+    {
+     "word": "o",
+     "start": 5.42,
+     "end": 5.6
+    },
+    {
+     "word": "Black",
+     "start": 5.6,
+     "end": 5.8
+    },
+    {
+     "word": "vale",
+     "start": 5.8,
+     "end": 5.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.02,
+   "end": 6.82,
+   "text": "a pena pintar?",
+   "words": [
+    {
+     "word": "a",
+     "start": 6.02,
+     "end": 6.12
+    },
+    {
+     "word": "pena",
+     "start": 6.12,
+     "end": 6.26
+    },
+    {
+     "word": "pintar?",
+     "start": 6.26,
+     "end": 6.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.86,
+   "end": 7.44,
+   "text": "Porque a galera falou assim",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 6.86,
+     "end": 6.92
+    },
+    {
+     "word": "a",
+     "start": 6.92,
+     "end": 7.04
+    },
+    {
+     "word": "galera",
+     "start": 7.04,
+     "end": 7.12
+    },
+    {
+     "word": "falou",
+     "start": 7.12,
+     "end": 7.32
+    },
+    {
+     "word": "assim",
+     "start": 7.32,
+     "end": 7.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.48,
+   "end": 8.12,
+   "text": "que aquilo ali",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.48,
+     "end": 7.6
+    },
+    {
+     "word": "aquilo",
+     "start": 7.6,
+     "end": 7.96
+    },
+    {
+     "word": "ali",
+     "start": 7.96,
+     "end": 8.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.16,
+   "end": 8.77,
+   "text": "é o que",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.16,
+     "end": 8.62
+    },
+    {
+     "word": "o",
+     "start": 8.62,
+     "end": 8.72
+    },
+    {
+     "word": "que",
+     "start": 8.72,
+     "end": 8.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.78,
+   "end": 9.3,
+   "text": "dá o charme",
+   "words": [
+    {
+     "word": "dá",
+     "start": 8.78,
+     "end": 8.88
+    },
+    {
+     "word": "o",
+     "start": 8.88,
+     "end": 9.06
+    },
+    {
+     "word": "charme",
+     "start": 9.06,
+     "end": 9.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.34,
+   "end": 9.89,
+   "text": "do carro, é",
+   "words": [
+    {
+     "word": "do",
+     "start": 9.34,
+     "end": 9.48
+    },
+    {
+     "word": "carro,",
+     "start": 9.48,
+     "end": 9.74
+    },
+    {
+     "word": "é",
+     "start": 9.84,
+     "end": 9.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.9,
+   "end": 11.1,
+   "text": "o modelo do carro. Não",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.9,
+     "end": 10.0
+    },
+    {
+     "word": "modelo",
+     "start": 10.0,
+     "end": 10.34
+    },
+    {
+     "word": "do",
+     "start": 10.34,
+     "end": 10.54
+    },
+    {
+     "word": "carro.",
+     "start": 10.54,
+     "end": 10.78
+    },
+    {
+     "word": "Não",
+     "start": 10.94,
+     "end": 11.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.14,
+   "end": 11.8,
+   "text": "com certeza, aquele",
+   "words": [
+    {
+     "word": "com",
+     "start": 11.14,
+     "end": 11.28
+    },
+    {
+     "word": "certeza,",
+     "start": 11.28,
+     "end": 11.54
+    },
+    {
+     "word": "aquele",
+     "start": 11.66,
+     "end": 11.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.84,
+   "end": 12.94,
+   "text": "ali é bonito, ele",
+   "words": [
+    {
+     "word": "ali",
+     "start": 11.84,
+     "end": 12.0
+    },
+    {
+     "word": "é",
+     "start": 12.0,
+     "end": 12.08
+    },
+    {
+     "word": "bonito,",
+     "start": 12.08,
+     "end": 12.38
+    },
+    {
+     "word": "ele",
+     "start": 12.72,
+     "end": 12.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.98,
+   "end": 13.6,
+   "text": "é bonito",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.98,
+     "end": 13.16
+    },
+    {
+     "word": "bonito",
+     "start": 13.16,
+     "end": 13.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.64,
+   "end": 14.6,
+   "text": "Então não pintaria",
+   "words": [
+    {
+     "word": "Então",
+     "start": 13.64,
+     "end": 13.92
+    },
+    {
+     "word": "não",
+     "start": 13.92,
+     "end": 14.06
+    },
+    {
+     "word": "pintaria",
+     "start": 14.06,
+     "end": 14.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.64,
+   "end": 15.26,
+   "text": "de jeito Eu também",
+   "words": [
+    {
+     "word": "de",
+     "start": 14.64,
+     "end": 14.84
+    },
+    {
+     "word": "jeito",
+     "start": 14.84,
+     "end": 14.92
+    },
+    {
+     "word": "Eu",
+     "start": 14.92,
+     "end": 15.1
+    },
+    {
+     "word": "também",
+     "start": 15.1,
+     "end": 15.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.3,
+   "end": 16.26,
+   "text": "não vou pintar, eu vou manter o",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.3,
+     "end": 15.44
+    },
+    {
+     "word": "vou",
+     "start": 15.44,
+     "end": 15.56
+    },
+    {
+     "word": "pintar,",
+     "start": 15.56,
+     "end": 15.82
+    },
+    {
+     "word": "eu",
+     "start": 15.9,
+     "end": 15.95
+    },
+    {
+     "word": "vou",
+     "start": 15.95,
+     "end": 16.0
+    },
+    {
+     "word": "manter",
+     "start": 16.0,
+     "end": 16.2
+    },
+    {
+     "word": "o",
+     "start": 16.2,
+     "end": 16.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.3,
+   "end": 16.98,
+   "text": "meu branco, mano",
+   "words": [
+    {
+     "word": "meu",
+     "start": 16.3,
+     "end": 16.4
+    },
+    {
+     "word": "branco,",
+     "start": 16.4,
+     "end": 16.74
+    },
+    {
+     "word": "mano",
+     "start": 16.86,
+     "end": 16.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.02,
+   "end": 18.24,
+   "text": "mas eu acho que por ser Japão",
+   "words": [
+    {
+     "word": "mas",
+     "start": 17.02,
+     "end": 17.16
+    },
+    {
+     "word": "eu",
+     "start": 17.16,
+     "end": 17.26
+    },
+    {
+     "word": "acho",
+     "start": 17.26,
+     "end": 17.38
+    },
+    {
+     "word": "que",
+     "start": 17.38,
+     "end": 17.5
+    },
+    {
+     "word": "por",
+     "start": 17.5,
+     "end": 17.68
+    },
+    {
+     "word": "ser",
+     "start": 17.68,
+     "end": 17.84
+    },
+    {
+     "word": "Japão",
+     "start": 17.84,
+     "end": 18.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.28,
+   "end": 19.99,
+   "text": "eu tenho que botar uma livery japonesa",
+   "words": [
+    {
+     "word": "eu",
+     "start": 18.28,
+     "end": 18.36
+    },
+    {
+     "word": "tenho",
+     "start": 18.36,
+     "end": 18.44
+    },
+    {
+     "word": "que",
+     "start": 18.44,
+     "end": 18.54
+    },
+    {
+     "word": "botar",
+     "start": 18.54,
+     "end": 18.74
+    },
+    {
+     "word": "uma",
+     "start": 18.74,
+     "end": 18.86
+    },
+    {
+     "word": "livery",
+     "start": 18.86,
+     "end": 19.08
+    },
+    {
+     "word": "japonesa",
+     "start": 19.08,
+     "end": 19.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.1,
+   "end": 22.06,
+   "text": "Coloca um kanjizão, kanjizão. Eu queria",
+   "words": [
+    {
+     "word": "Coloca",
+     "start": 20.1,
+     "end": 20.38
+    },
+    {
+     "word": "um",
+     "start": 20.38,
+     "end": 20.54
+    },
+    {
+     "word": "kanjizão,",
+     "start": 20.54,
+     "end": 21.04
+    },
+    {
+     "word": "kanjizão.",
+     "start": 21.3,
+     "end": 21.82
+    },
+    {
+     "word": "Eu",
+     "start": 21.82,
+     "end": 21.96
+    },
+    {
+     "word": "queria",
+     "start": 21.96,
+     "end": 22.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.1,
+   "end": 23.06,
+   "text": "botar uma sakura",
+   "words": [
+    {
+     "word": "botar",
+     "start": 22.1,
+     "end": 22.4
+    },
+    {
+     "word": "uma",
+     "start": 22.4,
+     "end": 22.52
+    },
+    {
+     "word": "sakura",
+     "start": 22.52,
+     "end": 23.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.1,
+   "end": 23.7,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 23.1,
+     "end": 23.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.12,
+   "end": 24.8,
+   "text": "Ia ficar pica",
+   "words": [
+    {
+     "word": "Ia",
+     "start": 24.12,
+     "end": 24.3
+    },
+    {
+     "word": "ficar",
+     "start": 24.3,
+     "end": 24.4
+    },
+    {
+     "word": "pica",
+     "start": 24.4,
+     "end": 24.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.84,
+   "end": 25.92,
+   "text": "também, mano. Moleque, uma sakura",
+   "words": [
+    {
+     "word": "também,",
+     "start": 24.84,
+     "end": 25.06
+    },
+    {
+     "word": "mano.",
+     "start": 25.18,
+     "end": 25.23
+    },
+    {
+     "word": "Moleque,",
+     "start": 25.23,
+     "end": 25.42
+    },
+    {
+     "word": "uma",
+     "start": 25.44,
+     "end": 25.58
+    },
+    {
+     "word": "sakura",
+     "start": 25.58,
+     "end": 25.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.96,
+   "end": 26.54,
+   "text": "na parte de trás",
+   "words": [
+    {
+     "word": "na",
+     "start": 25.96,
+     "end": 26.08
+    },
+    {
+     "word": "parte",
+     "start": 26.08,
+     "end": 26.32
+    },
+    {
+     "word": "de",
+     "start": 26.32,
+     "end": 26.46
+    },
+    {
+     "word": "trás",
+     "start": 26.46,
+     "end": 26.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.58,
+   "end": 27.56,
+   "text": "desse carro, cara",
+   "words": [
+    {
+     "word": "desse",
+     "start": 26.58,
+     "end": 26.82
+    },
+    {
+     "word": "carro,",
+     "start": 26.82,
+     "end": 27.16
+    },
+    {
+     "word": "cara",
+     "start": 27.32,
+     "end": 27.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.6,
+   "end": 28.38,
+   "text": "Ia Deixa eu ver",
+   "words": [
+    {
+     "word": "Ia",
+     "start": 27.6,
+     "end": 27.62
+    },
+    {
+     "word": "Deixa",
+     "start": 28.02,
+     "end": 28.18
+    },
+    {
+     "word": "eu",
+     "start": 28.18,
+     "end": 28.3
+    },
+    {
+     "word": "ver",
+     "start": 28.3,
+     "end": 28.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.42,
+   "end": 29.12,
+   "text": "se tem, mano, cara",
+   "words": [
+    {
+     "word": "se",
+     "start": 28.42,
+     "end": 28.52
+    },
+    {
+     "word": "tem,",
+     "start": 28.52,
+     "end": 28.68
+    },
+    {
+     "word": "mano,",
+     "start": 28.8,
+     "end": 28.85
+    },
+    {
+     "word": "cara",
+     "start": 29.0,
+     "end": 29.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.16,
+   "end": 30.18,
+   "text": "É porque são três",
+   "words": [
+    {
+     "word": "É",
+     "start": 29.16,
+     "end": 29.56
+    },
+    {
+     "word": "porque",
+     "start": 29.56,
+     "end": 29.72
+    },
+    {
+     "word": "são",
+     "start": 29.72,
+     "end": 29.94
+    },
+    {
+     "word": "três",
+     "start": 29.94,
+     "end": 30.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.22,
+   "end": 31.0,
+   "text": "camadas de quanto",
+   "words": [
+    {
+     "word": "camadas",
+     "start": 30.22,
+     "end": 30.72
+    },
+    {
+     "word": "de",
+     "start": 30.72,
+     "end": 30.9
+    },
+    {
+     "word": "quanto",
+     "start": 30.9,
+     "end": 31.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.04,
+   "end": 31.74,
+   "text": "você pede opinião",
+   "words": [
+    {
+     "word": "você",
+     "start": 31.04,
+     "end": 31.22
+    },
+    {
+     "word": "pede",
+     "start": 31.22,
+     "end": 31.44
+    },
+    {
+     "word": "opinião",
+     "start": 31.44,
+     "end": 31.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.78,
+   "end": 32.53,
+   "text": "no chat, tá?",
+   "words": [
+    {
+     "word": "no",
+     "start": 31.78,
+     "end": 31.92
+    },
+    {
+     "word": "chat,",
+     "start": 31.92,
+     "end": 32.14
+    },
+    {
+     "word": "tá?",
+     "start": 32.18,
+     "end": 32.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.78,
+   "end": 33.8,
+   "text": "Primeira, vem ideias",
+   "words": [
+    {
+     "word": "Primeira,",
+     "start": 32.78,
+     "end": 33.16
+    },
+    {
+     "word": "vem",
+     "start": 33.3,
+     "end": 33.4
+    },
+    {
+     "word": "ideias",
+     "start": 33.4,
+     "end": 33.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.84,
+   "end": 34.49,
+   "text": "de base",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.84,
+     "end": 33.94
+    },
+    {
+     "word": "base",
+     "start": 33.94,
+     "end": 34.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.53,
+   "end": 35.37,
+   "text": "É o que sustenta",
+   "words": [
+    {
+     "word": "É",
+     "start": 34.53,
+     "end": 34.75
+    },
+    {
+     "word": "o",
+     "start": 34.75,
+     "end": 34.83
+    },
+    {
+     "word": "que",
+     "start": 34.83,
+     "end": 34.91
+    },
+    {
+     "word": "sustenta",
+     "start": 34.91,
+     "end": 35.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.41,
+   "end": 36.3,
+   "text": "as próximas",
+   "words": [
+    {
+     "word": "as",
+     "start": 35.41,
+     "end": 35.55
+    },
+    {
+     "word": "próximas",
+     "start": 35.55,
+     "end": 36.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.62,
+   "end": 37.24,
+   "text": "As que vem",
+   "words": [
+    {
+     "word": "As",
+     "start": 36.62,
+     "end": 36.9
+    },
+    {
+     "word": "que",
+     "start": 36.9,
+     "end": 37.06
+    },
+    {
+     "word": "vem",
+     "start": 37.06,
+     "end": 37.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.28,
+   "end": 38.57,
+   "text": "no meio são",
+   "words": [
+    {
+     "word": "no",
+     "start": 37.28,
+     "end": 37.5
+    },
+    {
+     "word": "meio",
+     "start": 37.5,
+     "end": 38.0
+    },
+    {
+     "word": "são",
+     "start": 38.0,
+     "end": 38.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.61,
+   "end": 39.61,
+   "text": "as melhores ideias",
+   "words": [
+    {
+     "word": "as",
+     "start": 38.61,
+     "end": 38.75
+    },
+    {
+     "word": "melhores",
+     "start": 38.75,
+     "end": 39.01
+    },
+    {
+     "word": "ideias",
+     "start": 39.01,
+     "end": 39.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.65,
+   "end": 40.39,
+   "text": "Que os nomes",
+   "words": [
+    {
+     "word": "Que",
+     "start": 39.65,
+     "end": 39.97
+    },
+    {
+     "word": "os",
+     "start": 39.97,
+     "end": 40.11
+    },
+    {
+     "word": "nomes",
+     "start": 40.11,
+     "end": 40.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.43,
+   "end": 41.73,
+   "text": "de todo mundo que pensou algo",
+   "words": [
+    {
+     "word": "de",
+     "start": 40.43,
+     "end": 40.59
+    },
+    {
+     "word": "todo",
+     "start": 40.59,
+     "end": 40.71
+    },
+    {
+     "word": "mundo",
+     "start": 40.71,
+     "end": 40.91
+    },
+    {
+     "word": "que",
+     "start": 40.91,
+     "end": 41.05
+    },
+    {
+     "word": "pensou",
+     "start": 41.05,
+     "end": 41.51
+    },
+    {
+     "word": "algo",
+     "start": 41.51,
+     "end": 41.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.77,
+   "end": 42.53,
+   "text": "ou que viu algo",
+   "words": [
+    {
+     "word": "ou",
+     "start": 41.77,
+     "end": 41.99
+    },
+    {
+     "word": "que",
+     "start": 41.99,
+     "end": 42.13
+    },
+    {
+     "word": "viu",
+     "start": 42.13,
+     "end": 42.37
+    },
+    {
+     "word": "algo",
+     "start": 42.37,
+     "end": 42.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.57,
+   "end": 43.33,
+   "text": "parecido e falou",
+   "words": [
+    {
+     "word": "parecido",
+     "start": 42.57,
+     "end": 42.93
+    },
+    {
+     "word": "e",
+     "start": 42.93,
+     "end": 43.03
+    },
+    {
+     "word": "falou",
+     "start": 43.03,
+     "end": 43.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.37,
+   "end": 44.09,
+   "text": "deixa eu uma ideia. Eu já tô até",
+   "words": [
+    {
+     "word": "deixa",
+     "start": 43.37,
+     "end": 43.51
+    },
+    {
+     "word": "eu",
+     "start": 43.51,
+     "end": 43.59
+    },
+    {
+     "word": "uma",
+     "start": 43.59,
+     "end": 43.69
+    },
+    {
+     "word": "ideia.",
+     "start": 43.69,
+     "end": 43.75
+    },
+    {
+     "word": "Eu",
+     "start": 43.75,
+     "end": 43.89
+    },
+    {
+     "word": "já",
+     "start": 43.89,
+     "end": 43.95
+    },
+    {
+     "word": "tô",
+     "start": 43.95,
+     "end": 44.01
+    },
+    {
+     "word": "até",
+     "start": 44.01,
+     "end": 44.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.13,
+   "end": 44.78,
+   "text": "pesquisando",
+   "words": [
+    {
+     "word": "pesquisando",
+     "start": 44.13,
+     "end": 44.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.21,
+   "end": 45.89,
+   "text": "personalizado aqui",
+   "words": [
+    {
+     "word": "personalizado",
+     "start": 45.21,
+     "end": 45.63
+    },
+    {
+     "word": "aqui",
+     "start": 45.63,
+     "end": 45.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.93,
+   "end": 47.72,
+   "text": "galera. A terceira já é resenha total",
+   "words": [
+    {
+     "word": "galera.",
+     "start": 45.93,
+     "end": 46.07
+    },
+    {
+     "word": "A",
+     "start": 46.07,
+     "end": 46.29
+    },
+    {
+     "word": "terceira",
+     "start": 46.29,
+     "end": 46.51
+    },
+    {
+     "word": "já",
+     "start": 46.51,
+     "end": 46.71
+    },
+    {
+     "word": "é",
+     "start": 46.71,
+     "end": 46.85
+    },
+    {
+     "word": "resenha",
+     "start": 46.85,
+     "end": 47.19
+    },
+    {
+     "word": "total",
+     "start": 47.19,
+     "end": 47.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.08,
+   "end": 48.58,
+   "text": "Já vai vir",
+   "words": [
+    {
+     "word": "Já",
+     "start": 48.08,
+     "end": 48.3
+    },
+    {
+     "word": "vai",
+     "start": 48.3,
+     "end": 48.46
+    },
+    {
+     "word": "vir",
+     "start": 48.46,
+     "end": 48.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.62,
+   "end": 49.7,
+   "text": "o nome mais doido",
+   "words": [
+    {
+     "word": "o",
+     "start": 48.62,
+     "end": 48.72
+    },
+    {
+     "word": "nome",
+     "start": 48.72,
+     "end": 49.04
+    },
+    {
+     "word": "mais",
+     "start": 49.04,
+     "end": 49.298
+    },
+    {
+     "word": "doido",
+     "start": 49.298,
+     "end": 49.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.74,
+   "end": 50.58,
+   "text": "entendeu? Vai vir nome",
+   "words": [
+    {
+     "word": "entendeu?",
+     "start": 49.74,
+     "end": 49.86
+    },
+    {
+     "word": "Vai",
+     "start": 50.1,
+     "end": 50.22
+    },
+    {
+     "word": "vir",
+     "start": 50.22,
+     "end": 50.38
+    },
+    {
+     "word": "nome",
+     "start": 50.38,
+     "end": 50.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.62,
+   "end": 51.65,
+   "text": "muito doido",
+   "words": [
+    {
+     "word": "muito",
+     "start": 50.62,
+     "end": 50.98
+    },
+    {
+     "word": "doido",
+     "start": 50.98,
+     "end": 51.65
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
