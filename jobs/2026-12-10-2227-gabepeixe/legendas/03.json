@@ -1,0 +1,1158 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 0.77,
+   "text": "Ah, você acha",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 0.11,
+     "end": 0.39
+    },
+    {
+     "word": "você",
+     "start": 0.53,
+     "end": 0.71
+    },
+    {
+     "word": "acha",
+     "start": 0.71,
+     "end": 0.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.81,
+   "end": 1.85,
+   "text": "que a gente não, eu não vejo?",
+   "words": [
+    {
+     "word": "que",
+     "start": 0.81,
+     "end": 0.89
+    },
+    {
+     "word": "a",
+     "start": 0.89,
+     "end": 0.97
+    },
+    {
+     "word": "gente",
+     "start": 0.97,
+     "end": 1.05
+    },
+    {
+     "word": "não,",
+     "start": 1.05,
+     "end": 1.21
+    },
+    {
+     "word": "eu",
+     "start": 1.29,
+     "end": 1.41
+    },
+    {
+     "word": "não",
+     "start": 1.41,
+     "end": 1.51
+    },
+    {
+     "word": "vejo?",
+     "start": 1.51,
+     "end": 1.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.89,
+   "end": 2.71,
+   "text": "Pô, fulano, ai",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 1.89,
+     "end": 1.99
+    },
+    {
+     "word": "fulano,",
+     "start": 2.15,
+     "end": 2.41
+    },
+    {
+     "word": "ai",
+     "start": 2.53,
+     "end": 2.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.75,
+   "end": 3.41,
+   "text": "mas esse aqui não",
+   "words": [
+    {
+     "word": "mas",
+     "start": 2.75,
+     "end": 2.87
+    },
+    {
+     "word": "esse",
+     "start": 2.87,
+     "end": 3.07
+    },
+    {
+     "word": "aqui",
+     "start": 3.07,
+     "end": 3.27
+    },
+    {
+     "word": "não",
+     "start": 3.27,
+     "end": 3.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.45,
+   "end": 4.23,
+   "text": "é um tal carro",
+   "words": [
+    {
+     "word": "é",
+     "start": 3.45,
+     "end": 3.53
+    },
+    {
+     "word": "um",
+     "start": 3.53,
+     "end": 3.67
+    },
+    {
+     "word": "tal",
+     "start": 3.67,
+     "end": 3.85
+    },
+    {
+     "word": "carro",
+     "start": 3.85,
+     "end": 4.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.27,
+   "end": 5.19,
+   "text": "esse aqui é uma Porsche, esse",
+   "words": [
+    {
+     "word": "esse",
+     "start": 4.27,
+     "end": 4.41
+    },
+    {
+     "word": "aqui",
+     "start": 4.41,
+     "end": 4.53
+    },
+    {
+     "word": "é",
+     "start": 4.53,
+     "end": 4.59
+    },
+    {
+     "word": "uma",
+     "start": 4.59,
+     "end": 4.71
+    },
+    {
+     "word": "Porsche,",
+     "start": 4.71,
+     "end": 4.99
+    },
+    {
+     "word": "esse",
+     "start": 5.07,
+     "end": 5.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.23,
+   "end": 5.99,
+   "text": "aqui é um",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 5.23,
+     "end": 5.37
+    },
+    {
+     "word": "é",
+     "start": 5.37,
+     "end": 5.49
+    },
+    {
+     "word": "um",
+     "start": 5.49,
+     "end": 5.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.03,
+   "end": 6.63,
+   "text": "Pô",
+   "words": [
+    {
+     "word": "Pô",
+     "start": 6.03,
+     "end": 6.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.97,
+   "end": 7.77,
+   "text": "pra vagabundo",
+   "words": [
+    {
+     "word": "pra",
+     "start": 6.97,
+     "end": 7.11
+    },
+    {
+     "word": "vagabundo",
+     "start": 7.11,
+     "end": 7.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.81,
+   "end": 8.33,
+   "text": "pra eu aceitar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 7.81,
+     "end": 7.89
+    },
+    {
+     "word": "eu",
+     "start": 7.89,
+     "end": 7.99
+    },
+    {
+     "word": "aceitar",
+     "start": 7.99,
+     "end": 8.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.37,
+   "end": 9.4,
+   "text": "a crítica de alguém",
+   "words": [
+    {
+     "word": "a",
+     "start": 8.37,
+     "end": 8.61
+    },
+    {
+     "word": "crítica",
+     "start": 8.61,
+     "end": 8.79
+    },
+    {
+     "word": "de",
+     "start": 8.79,
+     "end": 8.89
+    },
+    {
+     "word": "alguém",
+     "start": 8.89,
+     "end": 9.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.63,
+   "end": 10.19,
+   "text": "o cara tem",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.63,
+     "end": 9.85
+    },
+    {
+     "word": "cara",
+     "start": 9.85,
+     "end": 10.05
+    },
+    {
+     "word": "tem",
+     "start": 10.05,
+     "end": 10.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.23,
+   "end": 11.16,
+   "text": "que ter, no mínimo",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.23,
+     "end": 10.33
+    },
+    {
+     "word": "ter,",
+     "start": 10.33,
+     "end": 10.43
+    },
+    {
+     "word": "no",
+     "start": 10.49,
+     "end": 10.59
+    },
+    {
+     "word": "mínimo",
+     "start": 10.59,
+     "end": 11.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.02,
+   "end": 13.0,
+   "text": "ter conquistado o que eu",
+   "words": [
+    {
+     "word": "ter",
+     "start": 12.02,
+     "end": 12.18
+    },
+    {
+     "word": "conquistado",
+     "start": 12.18,
+     "end": 12.66
+    },
+    {
+     "word": "o",
+     "start": 12.66,
+     "end": 12.8
+    },
+    {
+     "word": "que",
+     "start": 12.8,
+     "end": 12.95
+    },
+    {
+     "word": "eu",
+     "start": 12.95,
+     "end": 13.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.86,
+   "end": 13.57,
+   "text": "conquistei",
+   "words": [
+    {
+     "word": "conquistei",
+     "start": 12.86,
+     "end": 13.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.15,
+   "end": 14.71,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 14.15,
+     "end": 14.29
+    },
+    {
+     "word": "ligado?",
+     "start": 14.29,
+     "end": 14.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.75,
+   "end": 15.35,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 14.75,
+     "end": 15.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.56,
+   "end": 17.16,
+   "text": "verdade, a verdade",
+   "words": [
+    {
+     "word": "verdade,",
+     "start": 16.56,
+     "end": 16.84
+    },
+    {
+     "word": "a",
+     "start": 17.0,
+     "end": 17.08
+    },
+    {
+     "word": "verdade",
+     "start": 17.08,
+     "end": 17.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.2,
+   "end": 17.94,
+   "text": "tem que ser dita",
+   "words": [
+    {
+     "word": "tem",
+     "start": 17.2,
+     "end": 17.36
+    },
+    {
+     "word": "que",
+     "start": 17.36,
+     "end": 17.44
+    },
+    {
+     "word": "ser",
+     "start": 17.44,
+     "end": 17.54
+    },
+    {
+     "word": "dita",
+     "start": 17.54,
+     "end": 17.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.98,
+   "end": 18.78,
+   "text": "e pra todos vocês",
+   "words": [
+    {
+     "word": "e",
+     "start": 17.98,
+     "end": 18.06
+    },
+    {
+     "word": "pra",
+     "start": 18.06,
+     "end": 18.3
+    },
+    {
+     "word": "todos",
+     "start": 18.3,
+     "end": 18.52
+    },
+    {
+     "word": "vocês",
+     "start": 18.52,
+     "end": 18.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.82,
+   "end": 19.43,
+   "text": "na vida",
+   "words": [
+    {
+     "word": "na",
+     "start": 18.82,
+     "end": 18.96
+    },
+    {
+     "word": "vida",
+     "start": 18.96,
+     "end": 19.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.68,
+   "end": 21.3,
+   "text": "você compra um relógio novo, vem",
+   "words": [
+    {
+     "word": "você",
+     "start": 19.68,
+     "end": 19.84
+    },
+    {
+     "word": "compra",
+     "start": 19.84,
+     "end": 20.12
+    },
+    {
+     "word": "um",
+     "start": 20.12,
+     "end": 20.3
+    },
+    {
+     "word": "relógio",
+     "start": 20.3,
+     "end": 20.8
+    },
+    {
+     "word": "novo,",
+     "start": 20.8,
+     "end": 21.12
+    },
+    {
+     "word": "vem",
+     "start": 21.2,
+     "end": 21.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.34,
+   "end": 21.82,
+   "text": "um cara e fala",
+   "words": [
+    {
+     "word": "um",
+     "start": 21.34,
+     "end": 21.46
+    },
+    {
+     "word": "cara",
+     "start": 21.46,
+     "end": 21.62
+    },
+    {
+     "word": "e",
+     "start": 21.62,
+     "end": 21.72
+    },
+    {
+     "word": "fala",
+     "start": 21.72,
+     "end": 21.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.86,
+   "end": 22.43,
+   "text": "alguma coisa, você",
+   "words": [
+    {
+     "word": "alguma",
+     "start": 21.86,
+     "end": 22.06
+    },
+    {
+     "word": "coisa,",
+     "start": 22.06,
+     "end": 22.26
+    },
+    {
+     "word": "você",
+     "start": 22.38,
+     "end": 22.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.4,
+   "end": 23.1,
+   "text": "fala assim, irmão",
+   "words": [
+    {
+     "word": "fala",
+     "start": 22.4,
+     "end": 22.52
+    },
+    {
+     "word": "assim,",
+     "start": 22.52,
+     "end": 22.62
+    },
+    {
+     "word": "irmão",
+     "start": 22.7,
+     "end": 23.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.14,
+   "end": 24.65,
+   "text": "você não tem um relógio, você tá",
+   "words": [
+    {
+     "word": "você",
+     "start": 23.14,
+     "end": 23.24
+    },
+    {
+     "word": "não",
+     "start": 23.24,
+     "end": 23.36
+    },
+    {
+     "word": "tem",
+     "start": 23.36,
+     "end": 23.52
+    },
+    {
+     "word": "um",
+     "start": 23.52,
+     "end": 23.6
+    },
+    {
+     "word": "relógio,",
+     "start": 23.6,
+     "end": 23.94
+    },
+    {
+     "word": "você",
+     "start": 24.02,
+     "end": 24.44
+    },
+    {
+     "word": "tá",
+     "start": 24.59,
+     "end": 24.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.69,
+   "end": 25.51,
+   "text": "criticando aí, mano",
+   "words": [
+    {
+     "word": "criticando",
+     "start": 24.69,
+     "end": 25.23
+    },
+    {
+     "word": "aí,",
+     "start": 25.23,
+     "end": 25.33
+    },
+    {
+     "word": "mano",
+     "start": 25.43,
+     "end": 25.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.55,
+   "end": 26.19,
+   "text": "conquista o que eu",
+   "words": [
+    {
+     "word": "conquista",
+     "start": 25.55,
+     "end": 25.99
+    },
+    {
+     "word": "o",
+     "start": 25.99,
+     "end": 26.09
+    },
+    {
+     "word": "que",
+     "start": 26.09,
+     "end": 26.14
+    },
+    {
+     "word": "eu",
+     "start": 26.14,
+     "end": 26.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.17,
+   "end": 26.85,
+   "text": "conquistei, velho",
+   "words": [
+    {
+     "word": "conquistei,",
+     "start": 26.17,
+     "end": 26.61
+    },
+    {
+     "word": "velho",
+     "start": 26.75,
+     "end": 26.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.89,
+   "end": 27.51,
+   "text": "tem que ser assim",
+   "words": [
+    {
+     "word": "tem",
+     "start": 26.89,
+     "end": 26.99
+    },
+    {
+     "word": "que",
+     "start": 26.99,
+     "end": 27.09
+    },
+    {
+     "word": "ser",
+     "start": 27.09,
+     "end": 27.23
+    },
+    {
+     "word": "assim",
+     "start": 27.23,
+     "end": 27.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.55,
+   "end": 28.34,
+   "text": "velho, Porque",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 27.55,
+     "end": 27.75
+    },
+    {
+     "word": "Porque",
+     "start": 27.75,
+     "end": 28.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.62,
+   "end": 29.1,
+   "text": "se você ficar",
+   "words": [
+    {
+     "word": "se",
+     "start": 28.62,
+     "end": 28.74
+    },
+    {
+     "word": "você",
+     "start": 28.74,
+     "end": 28.9
+    },
+    {
+     "word": "ficar",
+     "start": 28.9,
+     "end": 29.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.14,
+   "end": 31.8,
+   "text": "ouvindo crítica",
+   "words": [
+    {
+     "word": "ouvindo",
+     "start": 29.14,
+     "end": 29.46
+    },
+    {
+     "word": "crítica",
+     "start": 29.46,
+     "end": 31.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.84,
+   "end": 32.82,
+   "text": "das vezes",
+   "words": [
+    {
+     "word": "das",
+     "start": 31.84,
+     "end": 32.42
+    },
+    {
+     "word": "vezes",
+     "start": 32.66,
+     "end": 32.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.86,
+   "end": 33.9,
+   "text": "uma conquista sua",
+   "words": [
+    {
+     "word": "uma",
+     "start": 32.86,
+     "end": 33.06
+    },
+    {
+     "word": "conquista",
+     "start": 33.06,
+     "end": 33.6
+    },
+    {
+     "word": "sua",
+     "start": 33.6,
+     "end": 33.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.94,
+   "end": 34.82,
+   "text": "de alguém que nunca",
+   "words": [
+    {
+     "word": "de",
+     "start": 33.94,
+     "end": 34.16
+    },
+    {
+     "word": "alguém",
+     "start": 34.16,
+     "end": 34.44
+    },
+    {
+     "word": "que",
+     "start": 34.44,
+     "end": 34.6
+    },
+    {
+     "word": "nunca",
+     "start": 34.6,
+     "end": 34.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.86,
+   "end": 35.33,
+   "text": "conquistou nada",
+   "words": [
+    {
+     "word": "conquistou",
+     "start": 34.86,
+     "end": 35.28
+    },
+    {
+     "word": "nada",
+     "start": 35.28,
+     "end": 35.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.36,
+   "end": 36.18,
+   "text": "na sua vida, qual",
+   "words": [
+    {
+     "word": "na",
+     "start": 35.36,
+     "end": 35.52
+    },
+    {
+     "word": "sua",
+     "start": 35.52,
+     "end": 35.66
+    },
+    {
+     "word": "vida,",
+     "start": 35.66,
+     "end": 35.94
+    },
+    {
+     "word": "qual",
+     "start": 36.08,
+     "end": 36.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.22,
+   "end": 37.1,
+   "text": "que é a veracidade",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.22,
+     "end": 36.3
+    },
+    {
+     "word": "é",
+     "start": 36.3,
+     "end": 36.36
+    },
+    {
+     "word": "a",
+     "start": 36.36,
+     "end": 36.56
+    },
+    {
+     "word": "veracidade",
+     "start": 36.56,
+     "end": 37.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.14,
+   "end": 37.96,
+   "text": "que te traz essa",
+   "words": [
+    {
+     "word": "que",
+     "start": 37.14,
+     "end": 37.34
+    },
+    {
+     "word": "te",
+     "start": 37.34,
+     "end": 37.6
+    },
+    {
+     "word": "traz",
+     "start": 37.6,
+     "end": 37.78
+    },
+    {
+     "word": "essa",
+     "start": 37.78,
+     "end": 37.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.0,
+   "end": 38.9,
+   "text": "informação, tá",
+   "words": [
+    {
+     "word": "informação,",
+     "start": 38.0,
+     "end": 38.48
+    },
+    {
+     "word": "tá",
+     "start": 38.84,
+     "end": 38.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.94,
+   "end": 39.4,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 38.94,
+     "end": 39.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.44,
+   "end": 40.18,
+   "text": "Porque o cara leu",
+   "words": [
+    {
+     "word": "Porque",
+     "start": 39.44,
+     "end": 39.7
+    },
+    {
+     "word": "o",
+     "start": 39.7,
+     "end": 39.8
+    },
+    {
+     "word": "cara",
+     "start": 39.8,
+     "end": 39.96
+    },
+    {
+     "word": "leu",
+     "start": 39.96,
+     "end": 40.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.22,
+   "end": 40.82,
+   "text": "três páginas",
+   "words": [
+    {
+     "word": "três",
+     "start": 40.22,
+     "end": 40.44
+    },
+    {
+     "word": "páginas",
+     "start": 40.44,
+     "end": 40.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.86,
+   "end": 42.43,
+   "text": "de Wikipédia ou",
+   "words": [
+    {
+     "word": "de",
+     "start": 40.86,
+     "end": 40.92
+    },
+    {
+     "word": "Wikipédia",
+     "start": 40.92,
+     "end": 41.6
+    },
+    {
+     "word": "ou",
+     "start": 41.6,
+     "end": 42.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.91,
+   "end": 43.61,
+   "text": "ele assistiu dois",
+   "words": [
+    {
+     "word": "ele",
+     "start": 42.91,
+     "end": 43.07
+    },
+    {
+     "word": "assistiu",
+     "start": 43.07,
+     "end": 43.41
+    },
+    {
+     "word": "dois",
+     "start": 43.41,
+     "end": 43.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.65,
+   "end": 44.29,
+   "text": "vídeos de alguém",
+   "words": [
+    {
+     "word": "vídeos",
+     "start": 43.65,
+     "end": 43.89
+    },
+    {
+     "word": "de",
+     "start": 43.89,
+     "end": 44.01
+    },
+    {
+     "word": "alguém",
+     "start": 44.01,
+     "end": 44.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.33,
+   "end": 44.93,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 44.33,
+     "end": 44.93
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
