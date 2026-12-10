@@ -1,0 +1,22 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, Yuri, Kobata, iPhone, marombas, Shibuya, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:01:24",
+   "fim": "0:02:02",
+   "titulo": "VALE MUITO A PENA COMPRAR IPHONE NO JAPÃO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:08:49",
+   "fim": "0:09:45",
+   "titulo": "VAI TER CONTEÚDO NO BAR DAS MAROMBAS?"
+  }
+ ]
+}
