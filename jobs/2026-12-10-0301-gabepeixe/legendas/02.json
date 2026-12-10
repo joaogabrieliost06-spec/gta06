@@ -1,0 +1,354 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.9,
+   "text": "Ah, galera, achei",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "galera,",
+     "start": 0.56,
+     "end": 0.68
+    },
+    {
+     "word": "achei",
+     "start": 0.8,
+     "end": 0.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.94,
+   "end": 1.63,
+   "text": "meu carro",
+   "words": [
+    {
+     "word": "meu",
+     "start": 0.94,
+     "end": 1.12
+    },
+    {
+     "word": "carro",
+     "start": 1.12,
+     "end": 1.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.54,
+   "end": 3.24,
+   "text": "pior que ele joga",
+   "words": [
+    {
+     "word": "pior",
+     "start": 2.54,
+     "end": 2.76
+    },
+    {
+     "word": "que",
+     "start": 2.76,
+     "end": 2.9
+    },
+    {
+     "word": "ele",
+     "start": 2.9,
+     "end": 3.02
+    },
+    {
+     "word": "joga",
+     "start": 3.02,
+     "end": 3.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.28,
+   "end": 4.24,
+   "text": "uma lataria pra cá",
+   "words": [
+    {
+     "word": "uma",
+     "start": 3.28,
+     "end": 3.42
+    },
+    {
+     "word": "lataria",
+     "start": 3.42,
+     "end": 3.86
+    },
+    {
+     "word": "pra",
+     "start": 3.86,
+     "end": 4.02
+    },
+    {
+     "word": "cá",
+     "start": 4.02,
+     "end": 4.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.28,
+   "end": 5.79,
+   "text": "mesmo, ó um Prelude",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 4.28,
+     "end": 4.58
+    },
+    {
+     "word": "ó",
+     "start": 4.82,
+     "end": 4.92
+    },
+    {
+     "word": "um",
+     "start": 4.92,
+     "end": 5.06
+    },
+    {
+     "word": "Prelude",
+     "start": 5.06,
+     "end": 5.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.28,
+   "end": 7.34,
+   "text": "caralho, é um Prelude aqui",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 6.28,
+     "end": 6.54
+    },
+    {
+     "word": "é",
+     "start": 6.56,
+     "end": 6.64
+    },
+    {
+     "word": "um",
+     "start": 6.64,
+     "end": 6.7
+    },
+    {
+     "word": "Prelude",
+     "start": 6.7,
+     "end": 7.06
+    },
+    {
+     "word": "aqui",
+     "start": 7.06,
+     "end": 7.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.38,
+   "end": 7.98,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 7.38,
+     "end": 7.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.79,
+   "end": 10.08,
+   "text": "caralho, é um Prelude",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 8.79,
+     "end": 9.17
+    },
+    {
+     "word": "é",
+     "start": 9.17,
+     "end": 9.25
+    },
+    {
+     "word": "um",
+     "start": 9.25,
+     "end": 9.33
+    },
+    {
+     "word": "Prelude",
+     "start": 9.33,
+     "end": 10.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.51,
+   "end": 13.15,
+   "text": "nossa, a maçaneta",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 12.51,
+     "end": 12.71
+    },
+    {
+     "word": "a",
+     "start": 12.79,
+     "end": 12.87
+    },
+    {
+     "word": "maçaneta",
+     "start": 12.87,
+     "end": 13.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.19,
+   "end": 14.04,
+   "text": "nem puxa",
+   "words": [
+    {
+     "word": "nem",
+     "start": 13.19,
+     "end": 13.37
+    },
+    {
+     "word": "puxa",
+     "start": 13.37,
+     "end": 14.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.84,
+   "end": 15.7,
+   "text": "ó um Preludizinho",
+   "words": [
+    {
+     "word": "ó",
+     "start": 14.84,
+     "end": 14.9
+    },
+    {
+     "word": "um",
+     "start": 14.9,
+     "end": 15.04
+    },
+    {
+     "word": "Preludizinho",
+     "start": 15.04,
+     "end": 15.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.74,
+   "end": 16.46,
+   "text": "viado, largado como",
+   "words": [
+    {
+     "word": "viado,",
+     "start": 15.74,
+     "end": 15.92
+    },
+    {
+     "word": "largado",
+     "start": 16.0,
+     "end": 16.32
+    },
+    {
+     "word": "como",
+     "start": 16.32,
+     "end": 16.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.5,
+   "end": 17.33,
+   "text": "se fosse nada",
+   "words": [
+    {
+     "word": "se",
+     "start": 16.5,
+     "end": 16.6
+    },
+    {
+     "word": "fosse",
+     "start": 16.6,
+     "end": 16.78
+    },
+    {
+     "word": "nada",
+     "start": 16.78,
+     "end": 17.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.27,
+   "end": 21.17,
+   "text": "Preludizinho, esse",
+   "words": [
+    {
+     "word": "Preludizinho,",
+     "start": 20.27,
+     "end": 20.89
+    },
+    {
+     "word": "esse",
+     "start": 21.05,
+     "end": 21.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.21,
+   "end": 32.59,
+   "text": "é o Si!",
+   "words": [
+    {
+     "word": "é",
+     "start": 21.21,
+     "end": 21.33
+    },
+    {
+     "word": "o",
+     "start": 21.33,
+     "end": 21.43
+    },
+    {
+     "word": "Si!",
+     "start": 21.43,
+     "end": 32.59
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

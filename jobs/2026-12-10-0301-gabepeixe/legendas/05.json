@@ -1,0 +1,653 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 2.44,
+   "text": "Beleza, valeu",
+   "words": [
+    {
+     "word": "Beleza,",
+     "start": 0.11,
+     "end": 0.47
+    },
+    {
+     "word": "valeu",
+     "start": 0.69,
+     "end": 2.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.94,
+   "end": 5.56,
+   "text": "estagiário vai dar",
+   "words": [
+    {
+     "word": "estagiário",
+     "start": 4.94,
+     "end": 5.3
+    },
+    {
+     "word": "vai",
+     "start": 5.3,
+     "end": 5.46
+    },
+    {
+     "word": "dar",
+     "start": 5.46,
+     "end": 5.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.6,
+   "end": 6.72,
+   "text": "lance no RX -7",
+   "words": [
+    {
+     "word": "lance",
+     "start": 5.6,
+     "end": 5.86
+    },
+    {
+     "word": "no",
+     "start": 5.86,
+     "end": 6.0
+    },
+    {
+     "word": "RX",
+     "start": 6.0,
+     "end": 6.26
+    },
+    {
+     "word": "-7",
+     "start": 6.26,
+     "end": 6.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.76,
+   "end": 7.36,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 6.76,
+     "end": 7.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.11,
+   "end": 8.9,
+   "text": "deixa ele",
+   "words": [
+    {
+     "word": "deixa",
+     "start": 8.11,
+     "end": 8.35
+    },
+    {
+     "word": "ele",
+     "start": 8.35,
+     "end": 8.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.26,
+   "end": 12.34,
+   "text": "vamos continuar olhando pra cá",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 11.26,
+     "end": 11.4
+    },
+    {
+     "word": "continuar",
+     "start": 11.4,
+     "end": 11.7
+    },
+    {
+     "word": "olhando",
+     "start": 11.7,
+     "end": 11.96
+    },
+    {
+     "word": "pra",
+     "start": 11.96,
+     "end": 12.1
+    },
+    {
+     "word": "cá",
+     "start": 12.1,
+     "end": 12.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.38,
+   "end": 12.98,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 12.38,
+     "end": 12.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.06,
+   "end": 14.88,
+   "text": "não vou falar nada",
+   "words": [
+    {
+     "word": "não",
+     "start": 14.06,
+     "end": 14.12
+    },
+    {
+     "word": "vou",
+     "start": 14.12,
+     "end": 14.2
+    },
+    {
+     "word": "falar",
+     "start": 14.2,
+     "end": 14.44
+    },
+    {
+     "word": "nada",
+     "start": 14.44,
+     "end": 14.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.92,
+   "end": 15.58,
+   "text": "viado, não, deixa",
+   "words": [
+    {
+     "word": "viado,",
+     "start": 14.92,
+     "end": 15.04
+    },
+    {
+     "word": "não,",
+     "start": 15.24,
+     "end": 15.32
+    },
+    {
+     "word": "deixa",
+     "start": 15.44,
+     "end": 15.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.62,
+   "end": 16.3,
+   "text": "ele dar lance",
+   "words": [
+    {
+     "word": "ele",
+     "start": 15.62,
+     "end": 15.84
+    },
+    {
+     "word": "dar",
+     "start": 15.84,
+     "end": 15.94
+    },
+    {
+     "word": "lance",
+     "start": 15.94,
+     "end": 16.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.34,
+   "end": 16.94,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 16.34,
+     "end": 16.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.19,
+   "end": 18.43,
+   "text": "eu tô falando sério",
+   "words": [
+    {
+     "word": "eu",
+     "start": 17.19,
+     "end": 17.65
+    },
+    {
+     "word": "tô",
+     "start": 17.65,
+     "end": 17.81
+    },
+    {
+     "word": "falando",
+     "start": 17.81,
+     "end": 18.05
+    },
+    {
+     "word": "sério",
+     "start": 18.05,
+     "end": 18.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.47,
+   "end": 19.37,
+   "text": "eu vou ficar putaço",
+   "words": [
+    {
+     "word": "eu",
+     "start": 18.47,
+     "end": 18.55
+    },
+    {
+     "word": "vou",
+     "start": 18.55,
+     "end": 18.65
+    },
+    {
+     "word": "ficar",
+     "start": 18.65,
+     "end": 18.83
+    },
+    {
+     "word": "putaço",
+     "start": 18.83,
+     "end": 19.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.41,
+   "end": 20.01,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 19.41,
+     "end": 20.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.39,
+   "end": 21.21,
+   "text": "eu vou ficar putaço",
+   "words": [
+    {
+     "word": "eu",
+     "start": 20.39,
+     "end": 20.43
+    },
+    {
+     "word": "vou",
+     "start": 20.43,
+     "end": 20.55
+    },
+    {
+     "word": "ficar",
+     "start": 20.55,
+     "end": 20.71
+    },
+    {
+     "word": "putaço",
+     "start": 20.71,
+     "end": 21.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.25,
+   "end": 22.39,
+   "text": "viado, porque eu mostrei o carro",
+   "words": [
+    {
+     "word": "viado,",
+     "start": 21.25,
+     "end": 21.39
+    },
+    {
+     "word": "porque",
+     "start": 21.49,
+     "end": 21.54
+    },
+    {
+     "word": "eu",
+     "start": 21.54,
+     "end": 21.61
+    },
+    {
+     "word": "mostrei",
+     "start": 21.61,
+     "end": 21.97
+    },
+    {
+     "word": "o",
+     "start": 21.97,
+     "end": 22.09
+    },
+    {
+     "word": "carro",
+     "start": 22.09,
+     "end": 22.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.43,
+   "end": 23.05,
+   "text": "tava vendo o carro",
+   "words": [
+    {
+     "word": "tava",
+     "start": 22.43,
+     "end": 22.57
+    },
+    {
+     "word": "vendo",
+     "start": 22.57,
+     "end": 22.81
+    },
+    {
+     "word": "o",
+     "start": 22.81,
+     "end": 22.95
+    },
+    {
+     "word": "carro",
+     "start": 22.95,
+     "end": 23.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.09,
+   "end": 23.61,
+   "text": "antes do cara",
+   "words": [
+    {
+     "word": "antes",
+     "start": 23.09,
+     "end": 23.33
+    },
+    {
+     "word": "do",
+     "start": 23.33,
+     "end": 23.45
+    },
+    {
+     "word": "cara",
+     "start": 23.45,
+     "end": 23.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.65,
+   "end": 24.23,
+   "text": "o cara deu lance",
+   "words": [
+    {
+     "word": "o",
+     "start": 23.65,
+     "end": 23.75
+    },
+    {
+     "word": "cara",
+     "start": 23.75,
+     "end": 23.87
+    },
+    {
+     "word": "deu",
+     "start": 23.87,
+     "end": 24.03
+    },
+    {
+     "word": "lance",
+     "start": 24.03,
+     "end": 24.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.27,
+   "end": 24.87,
+   "text": "no carro",
+   "words": [
+    {
+     "word": "no",
+     "start": 24.27,
+     "end": 24.39
+    },
+    {
+     "word": "carro",
+     "start": 24.39,
+     "end": 24.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.15,
+   "end": 26.47,
+   "text": "vai ter treta nessa viagem",
+   "words": [
+    {
+     "word": "vai",
+     "start": 25.15,
+     "end": 25.27
+    },
+    {
+     "word": "ter",
+     "start": 25.27,
+     "end": 25.51
+    },
+    {
+     "word": "treta",
+     "start": 25.51,
+     "end": 25.87
+    },
+    {
+     "word": "nessa",
+     "start": 25.87,
+     "end": 26.05
+    },
+    {
+     "word": "viagem",
+     "start": 26.05,
+     "end": 26.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.51,
+   "end": 27.11,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 26.51,
+     "end": 27.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.87,
+   "end": 28.87,
+   "text": "não tem nem perigo",
+   "words": [
+    {
+     "word": "não",
+     "start": 27.87,
+     "end": 27.99
+    },
+    {
+     "word": "tem",
+     "start": 27.99,
+     "end": 28.13
+    },
+    {
+     "word": "nem",
+     "start": 28.13,
+     "end": 28.27
+    },
+    {
+     "word": "perigo",
+     "start": 28.27,
+     "end": 28.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.91,
+   "end": 29.84,
+   "text": "não tem nem perigo",
+   "words": [
+    {
+     "word": "não",
+     "start": 28.91,
+     "end": 29.03
+    },
+    {
+     "word": "tem",
+     "start": 29.03,
+     "end": 29.15
+    },
+    {
+     "word": "nem",
+     "start": 29.15,
+     "end": 29.27
+    },
+    {
+     "word": "perigo",
+     "start": 29.27,
+     "end": 29.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.41,
+   "end": 31.29,
+   "text": "já fica de antemão",
+   "words": [
+    {
+     "word": "já",
+     "start": 30.41,
+     "end": 30.55
+    },
+    {
+     "word": "fica",
+     "start": 30.55,
+     "end": 30.81
+    },
+    {
+     "word": "de",
+     "start": 30.81,
+     "end": 30.97
+    },
+    {
+     "word": "antemão",
+     "start": 30.97,
+     "end": 31.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.33,
+   "end": 32.17,
+   "text": "já, viado, já fica",
+   "words": [
+    {
+     "word": "já,",
+     "start": 31.33,
+     "end": 31.51
+    },
+    {
+     "word": "viado,",
+     "start": 31.67,
+     "end": 31.81
+    },
+    {
+     "word": "já",
+     "start": 31.87,
+     "end": 31.95
+    },
+    {
+     "word": "fica",
+     "start": 31.95,
+     "end": 32.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.21,
+   "end": 33.18,
+   "text": "avisado",
+   "words": [
+    {
+     "word": "avisado",
+     "start": 32.21,
+     "end": 33.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.67,
+   "end": 34.27,
+   "text": "avisado",
+   "words": [
+    {
+     "word": "avisado",
+     "start": 33.67,
+     "end": 34.27
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

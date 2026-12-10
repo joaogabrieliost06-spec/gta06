@@ -1,0 +1,778 @@
+{
+ "segments": [
+  {
+   "start": 0.85,
+   "end": 1.98,
+   "text": "que começou mesmo",
+   "words": [
+    {
+     "word": "que",
+     "start": 0.85,
+     "end": 1.01
+    },
+    {
+     "word": "começou",
+     "start": 1.01,
+     "end": 1.39
+    },
+    {
+     "word": "mesmo",
+     "start": 1.39,
+     "end": 1.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.33,
+   "end": 2.91,
+   "text": "rapaziada, vamos",
+   "words": [
+    {
+     "word": "rapaziada,",
+     "start": 2.33,
+     "end": 2.75
+    },
+    {
+     "word": "vamos",
+     "start": 2.83,
+     "end": 2.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.95,
+   "end": 3.75,
+   "text": "lá, eu perguntei",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 2.95,
+     "end": 3.09
+    },
+    {
+     "word": "eu",
+     "start": 3.23,
+     "end": 3.33
+    },
+    {
+     "word": "perguntei",
+     "start": 3.33,
+     "end": 3.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.79,
+   "end": 4.72,
+   "text": "pro Cobatinha",
+   "words": [
+    {
+     "word": "pro",
+     "start": 3.79,
+     "end": 3.89
+    },
+    {
+     "word": "Cobatinha",
+     "start": 3.89,
+     "end": 4.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.03,
+   "end": 5.75,
+   "text": "Cobatinha virou",
+   "words": [
+    {
+     "word": "Cobatinha",
+     "start": 5.03,
+     "end": 5.57
+    },
+    {
+     "word": "virou",
+     "start": 5.57,
+     "end": 5.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.79,
+   "end": 6.7,
+   "text": "e falou assim, ó",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.79,
+     "end": 5.85
+    },
+    {
+     "word": "falou",
+     "start": 5.85,
+     "end": 6.03
+    },
+    {
+     "word": "assim,",
+     "start": 6.03,
+     "end": 6.25
+    },
+    {
+     "word": "ó",
+     "start": 6.39,
+     "end": 6.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.55,
+   "end": 8.37,
+   "text": "o leilão é",
+   "words": [
+    {
+     "word": "o",
+     "start": 7.55,
+     "end": 7.81
+    },
+    {
+     "word": "leilão",
+     "start": 7.81,
+     "end": 8.25
+    },
+    {
+     "word": "é",
+     "start": 8.25,
+     "end": 8.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.41,
+   "end": 8.93,
+   "text": "por ordem",
+   "words": [
+    {
+     "word": "por",
+     "start": 8.41,
+     "end": 8.59
+    },
+    {
+     "word": "ordem",
+     "start": 8.59,
+     "end": 8.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.97,
+   "end": 9.72,
+   "text": "por número",
+   "words": [
+    {
+     "word": "por",
+     "start": 8.97,
+     "end": 9.09
+    },
+    {
+     "word": "número",
+     "start": 9.09,
+     "end": 9.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.28,
+   "end": 10.86,
+   "text": "por exemplo, aqui",
+   "words": [
+    {
+     "word": "por",
+     "start": 10.28,
+     "end": 10.42
+    },
+    {
+     "word": "exemplo,",
+     "start": 10.42,
+     "end": 10.62
+    },
+    {
+     "word": "aqui",
+     "start": 10.72,
+     "end": 10.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.9,
+   "end": 12.02,
+   "text": "é 23 e tantos",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.9,
+     "end": 10.98
+    },
+    {
+     "word": "23",
+     "start": 10.98,
+     "end": 11.36
+    },
+    {
+     "word": "e",
+     "start": 11.36,
+     "end": 11.66
+    },
+    {
+     "word": "tantos",
+     "start": 11.66,
+     "end": 12.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.06,
+   "end": 13.18,
+   "text": "tá ligado, o leilão",
+   "words": [
+    {
+     "word": "tá",
+     "start": 12.06,
+     "end": 12.1
+    },
+    {
+     "word": "ligado,",
+     "start": 12.1,
+     "end": 12.4
+    },
+    {
+     "word": "o",
+     "start": 12.76,
+     "end": 12.96
+    },
+    {
+     "word": "leilão",
+     "start": 12.96,
+     "end": 13.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.22,
+   "end": 14.3,
+   "text": "é por número, então",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.22,
+     "end": 13.32
+    },
+    {
+     "word": "por",
+     "start": 13.32,
+     "end": 13.5
+    },
+    {
+     "word": "número,",
+     "start": 13.5,
+     "end": 13.84
+    },
+    {
+     "word": "então",
+     "start": 14.14,
+     "end": 14.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.34,
+   "end": 15.28,
+   "text": "assim, esses carros",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 14.34,
+     "end": 14.62
+    },
+    {
+     "word": "esses",
+     "start": 14.78,
+     "end": 14.96
+    },
+    {
+     "word": "carros",
+     "start": 14.96,
+     "end": 15.28
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.32,
+   "end": 16.06,
+   "text": "aqui não vão ser",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 15.32,
+     "end": 15.54
+    },
+    {
+     "word": "não",
+     "start": 15.54,
+     "end": 15.74
+    },
+    {
+     "word": "vão",
+     "start": 15.74,
+     "end": 15.92
+    },
+    {
+     "word": "ser",
+     "start": 15.92,
+     "end": 16.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.1,
+   "end": 17.3,
+   "text": "bidados agora, é",
+   "words": [
+    {
+     "word": "bidados",
+     "start": 16.1,
+     "end": 16.46
+    },
+    {
+     "word": "agora,",
+     "start": 16.46,
+     "end": 16.78
+    },
+    {
+     "word": "é",
+     "start": 17.22,
+     "end": 17.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.34,
+   "end": 17.88,
+   "text": "uma sequência",
+   "words": [
+    {
+     "word": "uma",
+     "start": 17.34,
+     "end": 17.46
+    },
+    {
+     "word": "sequência",
+     "start": 17.46,
+     "end": 17.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.92,
+   "end": 18.74,
+   "text": "de carros que entra",
+   "words": [
+    {
+     "word": "de",
+     "start": 17.92,
+     "end": 18.06
+    },
+    {
+     "word": "carros",
+     "start": 18.06,
+     "end": 18.36
+    },
+    {
+     "word": "que",
+     "start": 18.36,
+     "end": 18.54
+    },
+    {
+     "word": "entra",
+     "start": 18.54,
+     "end": 18.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.78,
+   "end": 20.13,
+   "text": "e a galera vai bidando eles",
+   "words": [
+    {
+     "word": "e",
+     "start": 18.78,
+     "end": 18.84
+    },
+    {
+     "word": "a",
+     "start": 18.84,
+     "end": 18.94
+    },
+    {
+     "word": "galera",
+     "start": 18.94,
+     "end": 19.08
+    },
+    {
+     "word": "vai",
+     "start": 19.08,
+     "end": 19.26
+    },
+    {
+     "word": "bidando",
+     "start": 19.26,
+     "end": 19.6
+    },
+    {
+     "word": "eles",
+     "start": 19.6,
+     "end": 20.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.55,
+   "end": 21.15,
+   "text": "entendeu",
+   "words": [
+    {
+     "word": "entendeu",
+     "start": 20.55,
+     "end": 21.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.21,
+   "end": 24.21,
+   "text": "pegou a visão, então",
+   "words": [
+    {
+     "word": "pegou",
+     "start": 23.21,
+     "end": 23.49
+    },
+    {
+     "word": "a",
+     "start": 23.49,
+     "end": 23.57
+    },
+    {
+     "word": "visão,",
+     "start": 23.57,
+     "end": 23.73
+    },
+    {
+     "word": "então",
+     "start": 24.11,
+     "end": 24.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.25,
+   "end": 24.9,
+   "text": "por exemplo",
+   "words": [
+    {
+     "word": "por",
+     "start": 24.25,
+     "end": 24.39
+    },
+    {
+     "word": "exemplo",
+     "start": 24.39,
+     "end": 24.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.29,
+   "end": 25.89,
+   "text": "os carros que estão",
+   "words": [
+    {
+     "word": "os",
+     "start": 25.29,
+     "end": 25.43
+    },
+    {
+     "word": "carros",
+     "start": 25.43,
+     "end": 25.69
+    },
+    {
+     "word": "que",
+     "start": 25.69,
+     "end": 25.79
+    },
+    {
+     "word": "estão",
+     "start": 25.79,
+     "end": 25.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.93,
+   "end": 26.73,
+   "text": "pra cá não são",
+   "words": [
+    {
+     "word": "pra",
+     "start": 25.93,
+     "end": 26.13
+    },
+    {
+     "word": "cá",
+     "start": 26.13,
+     "end": 26.31
+    },
+    {
+     "word": "não",
+     "start": 26.31,
+     "end": 26.55
+    },
+    {
+     "word": "são",
+     "start": 26.55,
+     "end": 26.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.77,
+   "end": 27.37,
+   "text": "agora",
+   "words": [
+    {
+     "word": "agora",
+     "start": 26.77,
+     "end": 27.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.9,
+   "end": 32.68,
+   "text": "ali primeiro vai",
+   "words": [
+    {
+     "word": "ali",
+     "start": 31.9,
+     "end": 32.12
+    },
+    {
+     "word": "primeiro",
+     "start": 32.12,
+     "end": 32.48
+    },
+    {
+     "word": "vai",
+     "start": 32.48,
+     "end": 32.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.72,
+   "end": 33.5,
+   "text": "os carros mais",
+   "words": [
+    {
+     "word": "os",
+     "start": 32.72,
+     "end": 33.1
+    },
+    {
+     "word": "carros",
+     "start": 33.1,
+     "end": 33.32
+    },
+    {
+     "word": "mais",
+     "start": 33.32,
+     "end": 33.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.54,
+   "end": 34.49,
+   "text": "caros, eu acho",
+   "words": [
+    {
+     "word": "caros,",
+     "start": 33.54,
+     "end": 33.9
+    },
+    {
+     "word": "eu",
+     "start": 33.96,
+     "end": 34.02
+    },
+    {
+     "word": "acho",
+     "start": 34.02,
+     "end": 34.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.57,
+   "end": 39.33,
+   "text": "o Cobata que falou",
+   "words": [
+    {
+     "word": "o",
+     "start": 38.57,
+     "end": 38.73
+    },
+    {
+     "word": "Cobata",
+     "start": 38.73,
+     "end": 39.05
+    },
+    {
+     "word": "que",
+     "start": 39.05,
+     "end": 39.17
+    },
+    {
+     "word": "falou",
+     "start": 39.17,
+     "end": 39.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.37,
+   "end": 40.0,
+   "text": "isso pra mim",
+   "words": [
+    {
+     "word": "isso",
+     "start": 39.37,
+     "end": 39.49
+    },
+    {
+     "word": "pra",
+     "start": 39.49,
+     "end": 39.59
+    },
+    {
+     "word": "mim",
+     "start": 39.59,
+     "end": 40.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.61,
+   "end": 41.33,
+   "text": "se for agora",
+   "words": [
+    {
+     "word": "se",
+     "start": 40.61,
+     "end": 40.79
+    },
+    {
+     "word": "for",
+     "start": 40.79,
+     "end": 41.07
+    },
+    {
+     "word": "agora",
+     "start": 41.07,
+     "end": 41.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.37,
+   "end": 42.37,
+   "text": "e perder, perdeu",
+   "words": [
+    {
+     "word": "e",
+     "start": 41.37,
+     "end": 41.53
+    },
+    {
+     "word": "perder,",
+     "start": 41.53,
+     "end": 41.83
+    },
+    {
+     "word": "perdeu",
+     "start": 41.91,
+     "end": 42.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.41,
+   "end": 43.48,
+   "text": "pô, é isso aí",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 42.41,
+     "end": 42.47
+    },
+    {
+     "word": "é",
+     "start": 42.67,
+     "end": 42.87
+    },
+    {
+     "word": "isso",
+     "start": 42.87,
+     "end": 43.09
+    },
+    {
+     "word": "aí",
+     "start": 43.09,
+     "end": 43.48
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
