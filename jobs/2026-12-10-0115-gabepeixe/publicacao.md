@@ -20,7 +20,7 @@
 
 ## 04: Eu vi o carro primeiro
 - **Título:** "EU VI O CARRO PRIMEIRO" 👀 gabepeixe
-- **Descrição:** O Gabe promete gastar 1 milhão de ienes só pra fazer o amigo pagar mais caro e jura que viu o carro primeiro. Créditos: gabepeixe – https://kick.com/gabepeixe
+- **Descrição:** O Gabe promete gastar meio milhão de ienes comprando dois carros e jura que viu o RX-7 primeiro, antes do amigo. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #leilao #cortesdelive #shorts #rx7
 - **Thumbnail:** Gabe apontando + texto "EU VI PRIMEIRO"
 
