@@ -1,0 +1,946 @@
+{
+ "segments": [
+  {
+   "start": 0.75,
+   "end": 1.37,
+   "text": "Tu vai colocar",
+   "words": [
+    {
+     "word": "Tu",
+     "start": 0.75,
+     "end": 0.93
+    },
+    {
+     "word": "vai",
+     "start": 0.93,
+     "end": 1.07
+    },
+    {
+     "word": "colocar",
+     "start": 1.07,
+     "end": 1.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 1.41,
+   "end": 2.73,
+   "text": "aquele capô carbono",
+   "words": [
+    {
+     "word": "aquele",
+     "start": 1.41,
+     "end": 1.67
+    },
+    {
+     "word": "capô",
+     "start": 1.67,
+     "end": 2.21
+    },
+    {
+     "word": "carbono",
+     "start": 2.21,
+     "end": 2.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.77,
+   "end": 3.64,
+   "text": "preto ou não?",
+   "words": [
+    {
+     "word": "preto",
+     "start": 2.77,
+     "end": 3.21
+    },
+    {
+     "word": "ou",
+     "start": 3.21,
+     "end": 3.27
+    },
+    {
+     "word": "não?",
+     "start": 3.27,
+     "end": 3.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.71,
+   "end": 4.85,
+   "text": "Mano, eu tava pensando em botar",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 3.71,
+     "end": 3.97
+    },
+    {
+     "word": "eu",
+     "start": 4.03,
+     "end": 4.08
+    },
+    {
+     "word": "tava",
+     "start": 4.08,
+     "end": 4.17
+    },
+    {
+     "word": "pensando",
+     "start": 4.17,
+     "end": 4.51
+    },
+    {
+     "word": "em",
+     "start": 4.51,
+     "end": 4.63
+    },
+    {
+     "word": "botar",
+     "start": 4.63,
+     "end": 4.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.89,
+   "end": 5.73,
+   "text": "o carbonão nele",
+   "words": [
+    {
+     "word": "o",
+     "start": 4.89,
+     "end": 4.99
+    },
+    {
+     "word": "carbonão",
+     "start": 4.99,
+     "end": 5.43
+    },
+    {
+     "word": "nele",
+     "start": 5.43,
+     "end": 5.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.77,
+   "end": 6.82,
+   "text": "velho, na frente",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 5.77,
+     "end": 6.01
+    },
+    {
+     "word": "na",
+     "start": 6.05,
+     "end": 6.17
+    },
+    {
+     "word": "frente",
+     "start": 6.17,
+     "end": 6.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.97,
+   "end": 7.89,
+   "text": "Pensei em botar",
+   "words": [
+    {
+     "word": "Pensei",
+     "start": 6.97,
+     "end": 7.65
+    },
+    {
+     "word": "em",
+     "start": 7.65,
+     "end": 7.75
+    },
+    {
+     "word": "botar",
+     "start": 7.75,
+     "end": 7.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.93,
+   "end": 8.57,
+   "text": "na frente e",
+   "words": [
+    {
+     "word": "na",
+     "start": 7.93,
+     "end": 8.09
+    },
+    {
+     "word": "frente",
+     "start": 8.09,
+     "end": 8.35
+    },
+    {
+     "word": "e",
+     "start": 8.35,
+     "end": 8.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.61,
+   "end": 9.74,
+   "text": "no retrovisor",
+   "words": [
+    {
+     "word": "no",
+     "start": 8.61,
+     "end": 8.89
+    },
+    {
+     "word": "retrovisor",
+     "start": 8.89,
+     "end": 9.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.49,
+   "end": 12.44,
+   "text": "Não, calma",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 11.49,
+     "end": 11.81
+    },
+    {
+     "word": "calma",
+     "start": 11.91,
+     "end": 12.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.91,
+   "end": 13.92,
+   "text": "Calma aí também, né?",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 12.91,
+     "end": 13.11
+    },
+    {
+     "word": "aí",
+     "start": 13.11,
+     "end": 13.25
+    },
+    {
+     "word": "também,",
+     "start": 13.25,
+     "end": 13.47
+    },
+    {
+     "word": "né?",
+     "start": 13.57,
+     "end": 13.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.18,
+   "end": 14.98,
+   "text": "Se a gente plotar",
+   "words": [
+    {
+     "word": "Se",
+     "start": 14.18,
+     "end": 14.38
+    },
+    {
+     "word": "a",
+     "start": 14.38,
+     "end": 14.46
+    },
+    {
+     "word": "gente",
+     "start": 14.46,
+     "end": 14.6
+    },
+    {
+     "word": "plotar",
+     "start": 14.6,
+     "end": 14.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.02,
+   "end": 16.86,
+   "text": "de carbono, fica",
+   "words": [
+    {
+     "word": "de",
+     "start": 15.02,
+     "end": 15.14
+    },
+    {
+     "word": "carbono,",
+     "start": 15.14,
+     "end": 15.54
+    },
+    {
+     "word": "fica",
+     "start": 15.8,
+     "end": 16.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.9,
+   "end": 17.79,
+   "text": "mais barato",
+   "words": [
+    {
+     "word": "mais",
+     "start": 16.9,
+     "end": 17.08
+    },
+    {
+     "word": "barato",
+     "start": 17.08,
+     "end": 17.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.07,
+   "end": 20.81,
+   "text": "Mano, eu ia fazer",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 20.07,
+     "end": 20.43
+    },
+    {
+     "word": "eu",
+     "start": 20.45,
+     "end": 20.53
+    },
+    {
+     "word": "ia",
+     "start": 20.53,
+     "end": 20.61
+    },
+    {
+     "word": "fazer",
+     "start": 20.61,
+     "end": 20.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.85,
+   "end": 21.93,
+   "text": "uma livery, aí mexer",
+   "words": [
+    {
+     "word": "uma",
+     "start": 20.85,
+     "end": 20.97
+    },
+    {
+     "word": "livery,",
+     "start": 20.97,
+     "end": 21.31
+    },
+    {
+     "word": "aí",
+     "start": 21.43,
+     "end": 21.53
+    },
+    {
+     "word": "mexer",
+     "start": 21.53,
+     "end": 21.93
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.97,
+   "end": 22.73,
+   "text": "nele, eu ia botar",
+   "words": [
+    {
+     "word": "nele,",
+     "start": 21.97,
+     "end": 22.15
+    },
+    {
+     "word": "eu",
+     "start": 22.21,
+     "end": 22.29
+    },
+    {
+     "word": "ia",
+     "start": 22.29,
+     "end": 22.41
+    },
+    {
+     "word": "botar",
+     "start": 22.41,
+     "end": 22.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.77,
+   "end": 23.37,
+   "text": "tipo",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 22.77,
+     "end": 23.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.65,
+   "end": 24.73,
+   "text": "a turbina, porque",
+   "words": [
+    {
+     "word": "a",
+     "start": 23.65,
+     "end": 23.81
+    },
+    {
+     "word": "turbina,",
+     "start": 23.81,
+     "end": 24.45
+    },
+    {
+     "word": "porque",
+     "start": 24.59,
+     "end": 24.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.77,
+   "end": 25.63,
+   "text": "ele já tem o barulho também",
+   "words": [
+    {
+     "word": "ele",
+     "start": 24.77,
+     "end": 24.87
+    },
+    {
+     "word": "já",
+     "start": 24.87,
+     "end": 25.01
+    },
+    {
+     "word": "tem",
+     "start": 25.01,
+     "end": 25.15
+    },
+    {
+     "word": "o",
+     "start": 25.15,
+     "end": 25.25
+    },
+    {
+     "word": "barulho",
+     "start": 25.25,
+     "end": 25.47
+    },
+    {
+     "word": "também",
+     "start": 25.47,
+     "end": 25.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.67,
+   "end": 26.77,
+   "text": "do psss, tá ligado?",
+   "words": [
+    {
+     "word": "do",
+     "start": 25.67,
+     "end": 25.83
+    },
+    {
+     "word": "psss,",
+     "start": 25.83,
+     "end": 26.23
+    },
+    {
+     "word": "tá",
+     "start": 26.29,
+     "end": 26.45
+    },
+    {
+     "word": "ligado?",
+     "start": 26.45,
+     "end": 26.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.81,
+   "end": 27.84,
+   "text": "Só que ia",
+   "words": [
+    {
+     "word": "Só",
+     "start": 26.81,
+     "end": 26.83
+    },
+    {
+     "word": "que",
+     "start": 26.83,
+     "end": 27.03
+    },
+    {
+     "word": "ia",
+     "start": 27.03,
+     "end": 27.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.44,
+   "end": 29.85,
+   "text": "botar... Mano, o flutter",
+   "words": [
+    {
+     "word": "botar...",
+     "start": 28.44,
+     "end": 28.8
+    },
+    {
+     "word": "Mano,",
+     "start": 28.8,
+     "end": 28.85
+    },
+    {
+     "word": "o",
+     "start": 29.02,
+     "end": 29.12
+    },
+    {
+     "word": "flutter",
+     "start": 29.12,
+     "end": 29.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.51,
+   "end": 31.47,
+   "text": "Flutter, flutter",
+   "words": [
+    {
+     "word": "Flutter,",
+     "start": 30.51,
+     "end": 30.87
+    },
+    {
+     "word": "flutter",
+     "start": 31.05,
+     "end": 31.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.51,
+   "end": 32.16,
+   "text": "que chama",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.51,
+     "end": 31.63
+    },
+    {
+     "word": "chama",
+     "start": 31.63,
+     "end": 32.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.27,
+   "end": 32.79,
+   "text": "Flutter. É muito",
+   "words": [
+    {
+     "word": "Flutter.",
+     "start": 32.27,
+     "end": 32.49
+    },
+    {
+     "word": "É",
+     "start": 32.49,
+     "end": 32.57
+    },
+    {
+     "word": "muito",
+     "start": 32.57,
+     "end": 32.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.83,
+   "end": 34.27,
+   "text": "de boa de fazer",
+   "words": [
+    {
+     "word": "de",
+     "start": 32.83,
+     "end": 33.49
+    },
+    {
+     "word": "boa",
+     "start": 33.49,
+     "end": 33.69
+    },
+    {
+     "word": "de",
+     "start": 33.69,
+     "end": 33.77
+    },
+    {
+     "word": "fazer",
+     "start": 33.77,
+     "end": 34.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.31,
+   "end": 35.25,
+   "text": "O Bata falou",
+   "words": [
+    {
+     "word": "O",
+     "start": 34.31,
+     "end": 34.47
+    },
+    {
+     "word": "Bata",
+     "start": 34.87,
+     "end": 35.09
+    },
+    {
+     "word": "falou",
+     "start": 35.09,
+     "end": 35.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.29,
+   "end": 35.85,
+   "text": "que consegue fazer",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.29,
+     "end": 35.39
+    },
+    {
+     "word": "consegue",
+     "start": 35.39,
+     "end": 35.65
+    },
+    {
+     "word": "fazer",
+     "start": 35.65,
+     "end": 35.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.89,
+   "end": 36.51,
+   "text": "pra te entregar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 35.89,
+     "end": 36.05
+    },
+    {
+     "word": "te",
+     "start": 36.05,
+     "end": 36.21
+    },
+    {
+     "word": "entregar",
+     "start": 36.21,
+     "end": 36.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.55,
+   "end": 37.2,
+   "text": "amanhã",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 36.55,
+     "end": 37.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.79,
+   "end": 40.76,
+   "text": "Seria seu, hein?",
+   "words": [
+    {
+     "word": "Seria",
+     "start": 39.79,
+     "end": 40.15
+    },
+    {
+     "word": "seu,",
+     "start": 40.15,
+     "end": 40.31
+    },
+    {
+     "word": "hein?",
+     "start": 40.43,
+     "end": 40.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.06,
+   "end": 41.88,
+   "text": "Ele consegue deixar",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 41.06,
+     "end": 41.26
+    },
+    {
+     "word": "consegue",
+     "start": 41.26,
+     "end": 41.58
+    },
+    {
+     "word": "deixar",
+     "start": 41.58,
+     "end": 41.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.92,
+   "end": 42.4,
+   "text": "o teu carro já",
+   "words": [
+    {
+     "word": "o",
+     "start": 41.92,
+     "end": 42.08
+    },
+    {
+     "word": "teu",
+     "start": 42.08,
+     "end": 42.13
+    },
+    {
+     "word": "carro",
+     "start": 42.13,
+     "end": 42.34
+    },
+    {
+     "word": "já",
+     "start": 42.34,
+     "end": 42.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.44,
+   "end": 44.21,
+   "text": "fazendo isso aí só",
+   "words": [
+    {
+     "word": "fazendo",
+     "start": 42.44,
+     "end": 42.74
+    },
+    {
+     "word": "isso",
+     "start": 42.74,
+     "end": 43.06
+    },
+    {
+     "word": "aí",
+     "start": 43.06,
+     "end": 43.3
+    },
+    {
+     "word": "só",
+     "start": 43.3,
+     "end": 44.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.46,
+   "end": 45.37,
+   "text": "pra tu já vir",
+   "words": [
+    {
+     "word": "pra",
+     "start": 44.46,
+     "end": 44.62
+    },
+    {
+     "word": "tu",
+     "start": 44.62,
+     "end": 44.78
+    },
+    {
+     "word": "já",
+     "start": 44.78,
+     "end": 44.94
+    },
+    {
+     "word": "vir",
+     "start": 44.94,
+     "end": 45.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.58,
+   "end": 50.47,
+   "text": "Não ligou o seu carro?",
+   "words": [
+    {
+     "word": "Não",
+     "start": 49.58,
+     "end": 49.76
+    },
+    {
+     "word": "ligou",
+     "start": 49.76,
+     "end": 49.9
+    },
+    {
+     "word": "o",
+     "start": 49.9,
+     "end": 49.95
+    },
+    {
+     "word": "seu",
+     "start": 49.95,
+     "end": 50.02
+    },
+    {
+     "word": "carro?",
+     "start": 50.02,
+     "end": 50.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.72,
+   "end": 52.44,
+   "text": "Não, nem liguei",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 50.72,
+     "end": 50.86
+    },
+    {
+     "word": "nem",
+     "start": 52.0,
+     "end": 52.08
+    },
+    {
+     "word": "liguei",
+     "start": 52.08,
+     "end": 52.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 52.48,
+   "end": 53.08,
+   "text": "nem liguei",
+   "words": [
+    {
+     "word": "nem",
+     "start": 52.48,
+     "end": 52.6
+    },
+    {
+     "word": "liguei",
+     "start": 52.6,
+     "end": 53.08
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
