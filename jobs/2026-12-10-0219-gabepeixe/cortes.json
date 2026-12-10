@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, leilão, RX-7, GT-R, R32, R33, R34, M-Spec, Silvia, S15, Trueno, Evo, Velozes e Furiosos, Kobata, Coringa, Ricardinho, ienes, chat, JDM",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:03:14",
+   "fim": "0:03:52",
+   "titulo": "O TEU CHAT É O GÊNIO DA PARADA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:04:08",
+   "fim": "0:04:59",
+   "titulo": "VOCÊ JÁ FATUROU MILHÕES NO JAPÃO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:09:42",
+   "fim": "0:10:28",
+   "titulo": "ACHAMOS A SILVIA DO FILME"
+  },
+  {
+   "id": "04",
+   "inicio": "0:12:53",
+   "fim": "0:13:23",
+   "titulo": "VOCÊ VAI SE ARREPENDER DEPOIS"
+  },
+  {
+   "id": "05",
+   "inicio": "0:18:34",
+   "fim": "0:19:06",
+   "titulo": "ME APEGUEI MAIS NO RX-7"
+  }
+ ]
+}
