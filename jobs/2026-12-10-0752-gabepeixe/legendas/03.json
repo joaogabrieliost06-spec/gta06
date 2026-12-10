@@ -1,0 +1,1402 @@
+{
+ "segments": [
+  {
+   "start": 1.99,
+   "end": 5.95,
+   "text": "Vai lá e tira",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 1.99,
+     "end": 5.33
+    },
+    {
+     "word": "lá",
+     "start": 5.33,
+     "end": 5.53
+    },
+    {
+     "word": "e",
+     "start": 5.53,
+     "end": 5.65
+    },
+    {
+     "word": "tira",
+     "start": 5.65,
+     "end": 5.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.99,
+   "end": 6.59,
+   "text": "fotos",
+   "words": [
+    {
+     "word": "fotos",
+     "start": 5.99,
+     "end": 6.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.86,
+   "end": 7.8,
+   "text": "O seu celular",
+   "words": [
+    {
+     "word": "O",
+     "start": 6.86,
+     "end": 7.22
+    },
+    {
+     "word": "seu",
+     "start": 7.22,
+     "end": 7.4
+    },
+    {
+     "word": "celular",
+     "start": 7.4,
+     "end": 7.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.84,
+   "end": 8.53,
+   "text": "de live",
+   "words": [
+    {
+     "word": "de",
+     "start": 7.84,
+     "end": 8.0
+    },
+    {
+     "word": "live",
+     "start": 8.0,
+     "end": 8.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.04,
+   "end": 10.43,
+   "text": "o iCloud dele",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.04,
+     "end": 9.42
+    },
+    {
+     "word": "iCloud",
+     "start": 9.42,
+     "end": 9.78
+    },
+    {
+     "word": "dele",
+     "start": 9.78,
+     "end": 10.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.58,
+   "end": 11.2,
+   "text": "é o mesmo",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.58,
+     "end": 10.84
+    },
+    {
+     "word": "o",
+     "start": 10.84,
+     "end": 10.96
+    },
+    {
+     "word": "mesmo",
+     "start": 10.96,
+     "end": 11.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.24,
+   "end": 12.05,
+   "text": "do seu",
+   "words": [
+    {
+     "word": "do",
+     "start": 11.24,
+     "end": 11.38
+    },
+    {
+     "word": "seu",
+     "start": 11.38,
+     "end": 12.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.21,
+   "end": 17.43,
+   "text": "Você não tem acesso",
+   "words": [
+    {
+     "word": "Você",
+     "start": 16.21,
+     "end": 16.73
+    },
+    {
+     "word": "não",
+     "start": 16.73,
+     "end": 16.87
+    },
+    {
+     "word": "tem",
+     "start": 16.87,
+     "end": 17.07
+    },
+    {
+     "word": "acesso",
+     "start": 17.07,
+     "end": 17.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.47,
+   "end": 19.65,
+   "text": "ao seu celular que quebrou",
+   "words": [
+    {
+     "word": "ao",
+     "start": 17.47,
+     "end": 17.63
+    },
+    {
+     "word": "seu",
+     "start": 17.63,
+     "end": 17.91
+    },
+    {
+     "word": "celular",
+     "start": 17.91,
+     "end": 19.25
+    },
+    {
+     "word": "que",
+     "start": 19.25,
+     "end": 19.43
+    },
+    {
+     "word": "quebrou",
+     "start": 19.43,
+     "end": 19.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.69,
+   "end": 20.65,
+   "text": "de nenhuma outra forma?",
+   "words": [
+    {
+     "word": "de",
+     "start": 19.69,
+     "end": 19.87
+    },
+    {
+     "word": "nenhuma",
+     "start": 19.87,
+     "end": 20.11
+    },
+    {
+     "word": "outra",
+     "start": 20.11,
+     "end": 20.41
+    },
+    {
+     "word": "forma?",
+     "start": 20.41,
+     "end": 20.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.69,
+   "end": 21.29,
+   "text": "As coisas ficam indo",
+   "words": [
+    {
+     "word": "As",
+     "start": 20.69,
+     "end": 20.81
+    },
+    {
+     "word": "coisas",
+     "start": 20.81,
+     "end": 20.89
+    },
+    {
+     "word": "ficam",
+     "start": 20.89,
+     "end": 21.17
+    },
+    {
+     "word": "indo",
+     "start": 21.17,
+     "end": 21.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.33,
+   "end": 21.97,
+   "text": "pra nuvem? Eu",
+   "words": [
+    {
+     "word": "pra",
+     "start": 21.33,
+     "end": 21.45
+    },
+    {
+     "word": "nuvem?",
+     "start": 21.45,
+     "end": 21.75
+    },
+    {
+     "word": "Eu",
+     "start": 21.91,
+     "end": 21.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.01,
+   "end": 23.37,
+   "text": "acho que... Mano, eu vou te falar, eu acho",
+   "words": [
+    {
+     "word": "acho",
+     "start": 22.01,
+     "end": 22.17
+    },
+    {
+     "word": "que...",
+     "start": 22.17,
+     "end": 22.35
+    },
+    {
+     "word": "Mano,",
+     "start": 22.35,
+     "end": 22.53
+    },
+    {
+     "word": "eu",
+     "start": 22.65,
+     "end": 22.73
+    },
+    {
+     "word": "vou",
+     "start": 22.73,
+     "end": 22.87
+    },
+    {
+     "word": "te",
+     "start": 22.87,
+     "end": 22.93
+    },
+    {
+     "word": "falar,",
+     "start": 22.93,
+     "end": 23.11
+    },
+    {
+     "word": "eu",
+     "start": 23.19,
+     "end": 23.27
+    },
+    {
+     "word": "acho",
+     "start": 23.27,
+     "end": 23.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.41,
+   "end": 24.04,
+   "text": "que não vão",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.41,
+     "end": 23.49
+    },
+    {
+     "word": "não",
+     "start": 23.49,
+     "end": 23.71
+    },
+    {
+     "word": "vão",
+     "start": 23.71,
+     "end": 24.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.47,
+   "end": 25.07,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 24.47,
+     "end": 25.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.97,
+   "end": 26.63,
+   "text": "As suas coisas não",
+   "words": [
+    {
+     "word": "As",
+     "start": 25.97,
+     "end": 26.17
+    },
+    {
+     "word": "suas",
+     "start": 26.17,
+     "end": 26.27
+    },
+    {
+     "word": "coisas",
+     "start": 26.27,
+     "end": 26.51
+    },
+    {
+     "word": "não",
+     "start": 26.51,
+     "end": 26.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.67,
+   "end": 28.04,
+   "text": "ficam indo, vão pra nuvem?",
+   "words": [
+    {
+     "word": "ficam",
+     "start": 26.67,
+     "end": 26.93
+    },
+    {
+     "word": "indo,",
+     "start": 26.93,
+     "end": 27.05
+    },
+    {
+     "word": "vão",
+     "start": 27.21,
+     "end": 27.35
+    },
+    {
+     "word": "pra",
+     "start": 27.35,
+     "end": 27.47
+    },
+    {
+     "word": "nuvem?",
+     "start": 27.47,
+     "end": 28.04
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.37,
+   "end": 32.23,
+   "text": "Aí é foda",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 30.37,
+     "end": 30.73
+    },
+    {
+     "word": "é",
+     "start": 30.73,
+     "end": 30.93
+    },
+    {
+     "word": "foda",
+     "start": 30.93,
+     "end": 32.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.27,
+   "end": 32.87,
+   "text": "Braboks",
+   "words": [
+    {
+     "word": "Braboks",
+     "start": 32.27,
+     "end": 32.87
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.08,
+   "end": 33.56,
+   "text": "Mano, qualquer",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 33.08,
+     "end": 33.4
+    },
+    {
+     "word": "qualquer",
+     "start": 33.44,
+     "end": 33.56
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.6,
+   "end": 34.36,
+   "text": "coisa, tu compra",
+   "words": [
+    {
+     "word": "coisa,",
+     "start": 33.6,
+     "end": 33.84
+    },
+    {
+     "word": "tu",
+     "start": 33.92,
+     "end": 34.0
+    },
+    {
+     "word": "compra",
+     "start": 34.0,
+     "end": 34.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.4,
+   "end": 35.4,
+   "text": "outro, leva esse",
+   "words": [
+    {
+     "word": "outro,",
+     "start": 34.4,
+     "end": 34.66
+    },
+    {
+     "word": "leva",
+     "start": 34.8,
+     "end": 34.98
+    },
+    {
+     "word": "esse",
+     "start": 34.98,
+     "end": 35.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.44,
+   "end": 36.18,
+   "text": "e depois tu vê se o tio",
+   "words": [
+    {
+     "word": "e",
+     "start": 35.44,
+     "end": 35.48
+    },
+    {
+     "word": "depois",
+     "start": 35.48,
+     "end": 35.64
+    },
+    {
+     "word": "tu",
+     "start": 35.64,
+     "end": 35.76
+    },
+    {
+     "word": "vê",
+     "start": 35.76,
+     "end": 35.88
+    },
+    {
+     "word": "se",
+     "start": 35.88,
+     "end": 36.0
+    },
+    {
+     "word": "o",
+     "start": 36.0,
+     "end": 36.12
+    },
+    {
+     "word": "tio",
+     "start": 36.12,
+     "end": 36.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.22,
+   "end": 37.1,
+   "text": "que ia comprar de tudo quando tiver",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.22,
+     "end": 36.34
+    },
+    {
+     "word": "ia",
+     "start": 36.34,
+     "end": 36.4
+    },
+    {
+     "word": "comprar",
+     "start": 36.4,
+     "end": 36.64
+    },
+    {
+     "word": "de",
+     "start": 36.64,
+     "end": 36.76
+    },
+    {
+     "word": "tudo",
+     "start": 36.76,
+     "end": 36.86
+    },
+    {
+     "word": "quando",
+     "start": 36.86,
+     "end": 37.0
+    },
+    {
+     "word": "tiver",
+     "start": 37.0,
+     "end": 37.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.14,
+   "end": 37.7,
+   "text": "no Brasil e passa",
+   "words": [
+    {
+     "word": "no",
+     "start": 37.14,
+     "end": 37.24
+    },
+    {
+     "word": "Brasil",
+     "start": 37.24,
+     "end": 37.48
+    },
+    {
+     "word": "e",
+     "start": 37.48,
+     "end": 37.6
+    },
+    {
+     "word": "passa",
+     "start": 37.6,
+     "end": 37.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.74,
+   "end": 38.5,
+   "text": "tudo pra ele",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 37.74,
+     "end": 37.98
+    },
+    {
+     "word": "pra",
+     "start": 37.98,
+     "end": 38.14
+    },
+    {
+     "word": "ele",
+     "start": 38.14,
+     "end": 38.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.54,
+   "end": 39.31,
+   "text": "Você",
+   "words": [
+    {
+     "word": "Você",
+     "start": 38.54,
+     "end": 39.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.85,
+   "end": 40.51,
+   "text": "só bota, você só",
+   "words": [
+    {
+     "word": "só",
+     "start": 39.85,
+     "end": 39.97
+    },
+    {
+     "word": "bota,",
+     "start": 39.97,
+     "end": 40.23
+    },
+    {
+     "word": "você",
+     "start": 40.27,
+     "end": 40.41
+    },
+    {
+     "word": "só",
+     "start": 40.41,
+     "end": 40.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 40.55,
+   "end": 41.9,
+   "text": "bota o seu",
+   "words": [
+    {
+     "word": "bota",
+     "start": 40.55,
+     "end": 40.83
+    },
+    {
+     "word": "o",
+     "start": 40.83,
+     "end": 41.35
+    },
+    {
+     "word": "seu",
+     "start": 41.35,
+     "end": 41.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.23,
+   "end": 42.89,
+   "text": "você consegue até",
+   "words": [
+    {
+     "word": "você",
+     "start": 42.23,
+     "end": 42.45
+    },
+    {
+     "word": "consegue",
+     "start": 42.45,
+     "end": 42.79
+    },
+    {
+     "word": "até",
+     "start": 42.79,
+     "end": 42.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.93,
+   "end": 43.73,
+   "text": "transferir seu eSIM",
+   "words": [
+    {
+     "word": "transferir",
+     "start": 42.93,
+     "end": 43.31
+    },
+    {
+     "word": "seu",
+     "start": 43.31,
+     "end": 43.43
+    },
+    {
+     "word": "eSIM",
+     "start": 43.43,
+     "end": 43.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 43.77,
+   "end": 44.66,
+   "text": "na real",
+   "words": [
+    {
+     "word": "na",
+     "start": 43.77,
+     "end": 44.19
+    },
+    {
+     "word": "real",
+     "start": 44.34,
+     "end": 44.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.7,
+   "end": 45.83,
+   "text": "seu WhatsApp e tal",
+   "words": [
+    {
+     "word": "seu",
+     "start": 44.7,
+     "end": 44.8
+    },
+    {
+     "word": "WhatsApp",
+     "start": 44.8,
+     "end": 45.16
+    },
+    {
+     "word": "e",
+     "start": 45.16,
+     "end": 45.5
+    },
+    {
+     "word": "tal",
+     "start": 45.5,
+     "end": 45.83
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.65,
+   "end": 47.25,
+   "text": "né?",
+   "words": [
+    {
+     "word": "né?",
+     "start": 46.65,
+     "end": 47.25
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.39,
+   "end": 48.16,
+   "text": "Acho que o",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 47.39,
+     "end": 47.63
+    },
+    {
+     "word": "que",
+     "start": 47.63,
+     "end": 47.75
+    },
+    {
+     "word": "o",
+     "start": 47.75,
+     "end": 48.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.27,
+   "end": 50.3,
+   "text": "celular, o",
+   "words": [
+    {
+     "word": "celular,",
+     "start": 49.27,
+     "end": 49.65
+    },
+    {
+     "word": "o",
+     "start": 49.79,
+     "end": 50.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.84,
+   "end": 51.9,
+   "text": "celular tá mais no hotel e",
+   "words": [
+    {
+     "word": "celular",
+     "start": 50.84,
+     "end": 51.0
+    },
+    {
+     "word": "tá",
+     "start": 51.0,
+     "end": 51.12
+    },
+    {
+     "word": "mais",
+     "start": 51.12,
+     "end": 51.3
+    },
+    {
+     "word": "no",
+     "start": 51.3,
+     "end": 51.38
+    },
+    {
+     "word": "hotel",
+     "start": 51.38,
+     "end": 51.7
+    },
+    {
+     "word": "e",
+     "start": 51.7,
+     "end": 51.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.94,
+   "end": 52.89,
+   "text": "ele tá com o mesmo iCloud",
+   "words": [
+    {
+     "word": "ele",
+     "start": 51.94,
+     "end": 52.02
+    },
+    {
+     "word": "tá",
+     "start": 52.02,
+     "end": 52.1
+    },
+    {
+     "word": "com",
+     "start": 52.1,
+     "end": 52.26
+    },
+    {
+     "word": "o",
+     "start": 52.26,
+     "end": 52.31
+    },
+    {
+     "word": "mesmo",
+     "start": 52.31,
+     "end": 52.4
+    },
+    {
+     "word": "iCloud",
+     "start": 52.4,
+     "end": 52.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.12,
+   "end": 53.9,
+   "text": "Ah, então tá GG",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 53.12,
+     "end": 53.3
+    },
+    {
+     "word": "então",
+     "start": 53.32,
+     "end": 53.44
+    },
+    {
+     "word": "tá",
+     "start": 53.44,
+     "end": 53.56
+    },
+    {
+     "word": "GG",
+     "start": 53.56,
+     "end": 53.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 53.94,
+   "end": 54.54,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 53.94,
+     "end": 54.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.65,
+   "end": 56.05,
+   "text": "Vixe, então ferrou",
+   "words": [
+    {
+     "word": "Vixe,",
+     "start": 54.65,
+     "end": 54.95
+    },
+    {
+     "word": "então",
+     "start": 55.27,
+     "end": 55.37
+    },
+    {
+     "word": "ferrou",
+     "start": 55.37,
+     "end": 56.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.09,
+   "end": 56.57,
+   "text": "porque pra ir",
+   "words": [
+    {
+     "word": "porque",
+     "start": 56.09,
+     "end": 56.27
+    },
+    {
+     "word": "pra",
+     "start": 56.27,
+     "end": 56.47
+    },
+    {
+     "word": "ir",
+     "start": 56.47,
+     "end": 56.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.61,
+   "end": 57.51,
+   "text": "na Apple e já",
+   "words": [
+    {
+     "word": "na",
+     "start": 56.61,
+     "end": 56.71
+    },
+    {
+     "word": "Apple",
+     "start": 56.71,
+     "end": 57.03
+    },
+    {
+     "word": "e",
+     "start": 57.03,
+     "end": 57.25
+    },
+    {
+     "word": "já",
+     "start": 57.25,
+     "end": 57.51
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.55,
+   "end": 58.29,
+   "text": "passar da Apple",
+   "words": [
+    {
+     "word": "passar",
+     "start": 57.55,
+     "end": 57.91
+    },
+    {
+     "word": "da",
+     "start": 57.91,
+     "end": 58.05
+    },
+    {
+     "word": "Apple",
+     "start": 58.05,
+     "end": 58.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.33,
+   "end": 59.15,
+   "text": "pro celular novo",
+   "words": [
+    {
+     "word": "pro",
+     "start": 58.33,
+     "end": 58.49
+    },
+    {
+     "word": "celular",
+     "start": 58.49,
+     "end": 58.75
+    },
+    {
+     "word": "novo",
+     "start": 58.75,
+     "end": 59.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.19,
+   "end": 60.13,
+   "text": "era bom ter",
+   "words": [
+    {
+     "word": "era",
+     "start": 59.19,
+     "end": 59.43
+    },
+    {
+     "word": "bom",
+     "start": 59.43,
+     "end": 59.97
+    },
+    {
+     "word": "ter",
+     "start": 59.97,
+     "end": 60.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 60.17,
+   "end": 61.5,
+   "text": "um iCloud e",
+   "words": [
+    {
+     "word": "um",
+     "start": 60.17,
+     "end": 60.31
+    },
+    {
+     "word": "iCloud",
+     "start": 60.31,
+     "end": 60.81
+    },
+    {
+     "word": "e",
+     "start": 60.81,
+     "end": 61.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.71,
+   "end": 63.37,
+   "text": "Não, pô, ele",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 62.71,
+     "end": 62.95
+    },
+    {
+     "word": "pô,",
+     "start": 63.13,
+     "end": 63.29
+    },
+    {
+     "word": "ele",
+     "start": 63.31,
+     "end": 63.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 63.41,
+   "end": 63.99,
+   "text": "compra o celular",
+   "words": [
+    {
+     "word": "compra",
+     "start": 63.41,
+     "end": 63.63
+    },
+    {
+     "word": "o",
+     "start": 63.63,
+     "end": 63.77
+    },
+    {
+     "word": "celular",
+     "start": 63.77,
+     "end": 63.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 64.03,
+   "end": 65.09,
+   "text": "e fala, eu tenho",
+   "words": [
+    {
+     "word": "e",
+     "start": 64.03,
+     "end": 64.39
+    },
+    {
+     "word": "fala,",
+     "start": 64.39,
+     "end": 64.75
+    },
+    {
+     "word": "eu",
+     "start": 64.83,
+     "end": 64.91
+    },
+    {
+     "word": "tenho",
+     "start": 64.91,
+     "end": 65.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.13,
+   "end": 65.92,
+   "text": "uma conta e ele",
+   "words": [
+    {
+     "word": "uma",
+     "start": 65.13,
+     "end": 65.35
+    },
+    {
+     "word": "conta",
+     "start": 65.35,
+     "end": 65.71
+    },
+    {
+     "word": "e",
+     "start": 65.71,
+     "end": 65.87
+    },
+    {
+     "word": "ele",
+     "start": 65.87,
+     "end": 65.92
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 65.95,
+   "end": 66.57,
+   "text": "coloca o e-mail",
+   "words": [
+    {
+     "word": "coloca",
+     "start": 65.95,
+     "end": 66.25
+    },
+    {
+     "word": "o",
+     "start": 66.25,
+     "end": 66.37
+    },
+    {
+     "word": "e-mail",
+     "start": 66.37,
+     "end": 66.57
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 66.61,
+   "end": 67.21,
+   "text": "e já",
+   "words": [
+    {
+     "word": "e",
+     "start": 66.61,
+     "end": 66.75
+    },
+    {
+     "word": "já",
+     "start": 66.75,
+     "end": 67.21
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 68.95,
+   "end": 69.91,
+   "text": "Normalmente é assim, quando compra",
+   "words": [
+    {
+     "word": "Normalmente",
+     "start": 68.95,
+     "end": 69.31
+    },
+    {
+     "word": "é",
+     "start": 69.31,
+     "end": 69.41
+    },
+    {
+     "word": "assim,",
+     "start": 69.41,
+     "end": 69.57
+    },
+    {
+     "word": "quando",
+     "start": 69.69,
+     "end": 69.77
+    },
+    {
+     "word": "compra",
+     "start": 69.77,
+     "end": 69.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 69.95,
+   "end": 70.97,
+   "text": "o celular ele aparece lá pra você",
+   "words": [
+    {
+     "word": "o",
+     "start": 69.95,
+     "end": 70.05
+    },
+    {
+     "word": "celular",
+     "start": 70.05,
+     "end": 70.25
+    },
+    {
+     "word": "ele",
+     "start": 70.25,
+     "end": 70.35
+    },
+    {
+     "word": "aparece",
+     "start": 70.35,
+     "end": 70.59
+    },
+    {
+     "word": "lá",
+     "start": 70.59,
+     "end": 70.75
+    },
+    {
+     "word": "pra",
+     "start": 70.75,
+     "end": 70.85
+    },
+    {
+     "word": "você",
+     "start": 70.85,
+     "end": 70.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 71.01,
+   "end": 71.78,
+   "text": "vincular",
+   "words": [
+    {
+     "word": "vincular",
+     "start": 71.01,
+     "end": 71.78
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
