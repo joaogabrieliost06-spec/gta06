@@ -2,7 +2,7 @@
 
 ## 01: Eu sou o toretto
 - **Título:** "EU SOU O TORETTO" 🏎️ gabepeixe
-- **Descrição:** O Coringa posta o RX-7 com uma foto em baixa qualidade e com marca d'água, defende que o carro dele é mais icônico e se declara o Toretto da galera. Créditos: gabepeixe – https://kick.com/gabepeixe
+- **Descrição:** O Gabe zoa o estagiário, que comprou um RX-7 e postou uma foto em baixa qualidade e com marca d'água. O estagiário defende que o carro dele é o mais icônico e se declara o Toretto da galera. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #cortesdelive #shorts #rx7 #velozesefuriosos
 - **Thumbnail:** RX-7 + texto "EU SOU O TORETTO"
 
