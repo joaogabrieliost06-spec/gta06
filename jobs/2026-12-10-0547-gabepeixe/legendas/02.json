@@ -1,0 +1,859 @@
+{
+ "segments": [
+  {
+   "start": 4.38,
+   "end": 5.26,
+   "text": "ideia que um filme",
+   "words": [
+    {
+     "word": "ideia",
+     "start": 4.38,
+     "end": 4.7
+    },
+    {
+     "word": "que",
+     "start": 4.7,
+     "end": 4.88
+    },
+    {
+     "word": "um",
+     "start": 4.88,
+     "end": 5.02
+    },
+    {
+     "word": "filme",
+     "start": 5.02,
+     "end": 5.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.3,
+   "end": 6.42,
+   "text": "impacta diretamente",
+   "words": [
+    {
+     "word": "impacta",
+     "start": 5.3,
+     "end": 5.8
+    },
+    {
+     "word": "diretamente",
+     "start": 5.8,
+     "end": 6.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.46,
+   "end": 8.15,
+   "text": "na economia do país?",
+   "words": [
+    {
+     "word": "na",
+     "start": 6.46,
+     "end": 6.7
+    },
+    {
+     "word": "economia",
+     "start": 6.7,
+     "end": 7.48
+    },
+    {
+     "word": "do",
+     "start": 7.48,
+     "end": 7.6
+    },
+    {
+     "word": "país?",
+     "start": 7.6,
+     "end": 8.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.22,
+   "end": 8.82,
+   "text": "O",
+   "words": [
+    {
+     "word": "O",
+     "start": 8.22,
+     "end": 8.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.71,
+   "end": 12.36,
+   "text": "Japão",
+   "words": [
+    {
+     "word": "Japão",
+     "start": 11.71,
+     "end": 12.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.69,
+   "end": 13.343,
+   "text": "O Velozes e Furiosos",
+   "words": [
+    {
+     "word": "O",
+     "start": 12.69,
+     "end": 12.83
+    },
+    {
+     "word": "Velozes",
+     "start": 12.83,
+     "end": 13.063
+    },
+    {
+     "word": "e",
+     "start": 13.063,
+     "end": 13.121
+    },
+    {
+     "word": "Furiosos",
+     "start": 13.121,
+     "end": 13.343
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.383,
+   "end": 14.37,
+   "text": "no Japão é muito",
+   "words": [
+    {
+     "word": "no",
+     "start": 13.383,
+     "end": 13.47
+    },
+    {
+     "word": "Japão",
+     "start": 13.47,
+     "end": 13.83
+    },
+    {
+     "word": "é",
+     "start": 13.83,
+     "end": 14.11
+    },
+    {
+     "word": "muito",
+     "start": 14.11,
+     "end": 14.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.41,
+   "end": 15.25,
+   "text": "marcante, né?",
+   "words": [
+    {
+     "word": "marcante,",
+     "start": 14.41,
+     "end": 14.85
+    },
+    {
+     "word": "né?",
+     "start": 14.95,
+     "end": 15.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.09,
+   "end": 21.09,
+   "text": "Eu acho que isso impacta também",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 20.09,
+     "end": 20.21
+    },
+    {
+     "word": "acho",
+     "start": 20.21,
+     "end": 20.33
+    },
+    {
+     "word": "que",
+     "start": 20.33,
+     "end": 20.43
+    },
+    {
+     "word": "isso",
+     "start": 20.43,
+     "end": 20.55
+    },
+    {
+     "word": "impacta",
+     "start": 20.55,
+     "end": 20.95
+    },
+    {
+     "word": "também",
+     "start": 20.95,
+     "end": 21.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.13,
+   "end": 22.2,
+   "text": "no processo",
+   "words": [
+    {
+     "word": "no",
+     "start": 21.13,
+     "end": 21.39
+    },
+    {
+     "word": "processo",
+     "start": 21.67,
+     "end": 22.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.11,
+   "end": 27.09,
+   "text": "Qual que foi o outro filme",
+   "words": [
+    {
+     "word": "Qual",
+     "start": 26.11,
+     "end": 26.31
+    },
+    {
+     "word": "que",
+     "start": 26.31,
+     "end": 26.43
+    },
+    {
+     "word": "foi",
+     "start": 26.43,
+     "end": 26.59
+    },
+    {
+     "word": "o",
+     "start": 26.59,
+     "end": 26.69
+    },
+    {
+     "word": "outro",
+     "start": 26.69,
+     "end": 26.87
+    },
+    {
+     "word": "filme",
+     "start": 26.87,
+     "end": 27.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.13,
+   "end": 28.15,
+   "text": "que aconteceu isso",
+   "words": [
+    {
+     "word": "que",
+     "start": 27.13,
+     "end": 27.29
+    },
+    {
+     "word": "aconteceu",
+     "start": 27.29,
+     "end": 27.83
+    },
+    {
+     "word": "isso",
+     "start": 27.83,
+     "end": 28.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.19,
+   "end": 28.79,
+   "text": "no",
+   "words": [
+    {
+     "word": "no",
+     "start": 28.19,
+     "end": 28.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.6,
+   "end": 30.39,
+   "text": "meio do país?",
+   "words": [
+    {
+     "word": "meio",
+     "start": 29.6,
+     "end": 29.7
+    },
+    {
+     "word": "do",
+     "start": 29.7,
+     "end": 29.86
+    },
+    {
+     "word": "país?",
+     "start": 29.86,
+     "end": 30.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.84,
+   "end": 42.79,
+   "text": "Gera tendência",
+   "words": [
+    {
+     "word": "Gera",
+     "start": 41.84,
+     "end": 42.28
+    },
+    {
+     "word": "tendência",
+     "start": 42.28,
+     "end": 42.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.22,
+   "end": 44.0,
+   "text": "Moleque, o carro vai",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 43.22,
+     "end": 43.56
+    },
+    {
+     "word": "o",
+     "start": 43.6,
+     "end": 43.74
+    },
+    {
+     "word": "carro",
+     "start": 43.74,
+     "end": 43.88
+    },
+    {
+     "word": "vai",
+     "start": 43.88,
+     "end": 44.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.04,
+   "end": 44.96,
+   "text": "ficar muito pica",
+   "words": [
+    {
+     "word": "ficar",
+     "start": 44.04,
+     "end": 44.24
+    },
+    {
+     "word": "muito",
+     "start": 44.24,
+     "end": 44.5
+    },
+    {
+     "word": "pica",
+     "start": 44.5,
+     "end": 44.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.0,
+   "end": 45.54,
+   "text": "Ele faz aquele",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 45.0,
+     "end": 45.18
+    },
+    {
+     "word": "faz",
+     "start": 45.18,
+     "end": 45.4
+    },
+    {
+     "word": "aquele",
+     "start": 45.4,
+     "end": 45.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.58,
+   "end": 46.38,
+   "text": "barulhinho também",
+   "words": [
+    {
+     "word": "barulhinho",
+     "start": 45.58,
+     "end": 46.0
+    },
+    {
+     "word": "também",
+     "start": 46.0,
+     "end": 46.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.42,
+   "end": 47.69,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 46.42,
+     "end": 47.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.74,
+   "end": 48.76,
+   "text": "Faz, ele faz",
+   "words": [
+    {
+     "word": "Faz,",
+     "start": 47.74,
+     "end": 48.18
+    },
+    {
+     "word": "ele",
+     "start": 48.3,
+     "end": 48.42
+    },
+    {
+     "word": "faz",
+     "start": 48.42,
+     "end": 48.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.8,
+   "end": 49.64,
+   "text": "Ele faz exatamente",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 48.8,
+     "end": 49.18
+    },
+    {
+     "word": "faz",
+     "start": 49.18,
+     "end": 49.38
+    },
+    {
+     "word": "exatamente",
+     "start": 49.38,
+     "end": 49.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.68,
+   "end": 50.4,
+   "text": "esse barulho também",
+   "words": [
+    {
+     "word": "esse",
+     "start": 49.68,
+     "end": 49.84
+    },
+    {
+     "word": "barulho",
+     "start": 49.84,
+     "end": 50.08
+    },
+    {
+     "word": "também",
+     "start": 50.08,
+     "end": 50.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.44,
+   "end": 51.04,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 50.44,
+     "end": 51.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 52.27,
+   "end": 52.99,
+   "text": "Transformers mexeu",
+   "words": [
+    {
+     "word": "Transformers",
+     "start": 52.27,
+     "end": 52.71
+    },
+    {
+     "word": "mexeu",
+     "start": 52.71,
+     "end": 52.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.03,
+   "end": 53.51,
+   "text": "com a economia",
+   "words": [
+    {
+     "word": "com",
+     "start": 53.03,
+     "end": 53.15
+    },
+    {
+     "word": "a",
+     "start": 53.15,
+     "end": 53.2
+    },
+    {
+     "word": "economia",
+     "start": 53.2,
+     "end": 53.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.55,
+   "end": 54.38,
+   "text": "do Camaro",
+   "words": [
+    {
+     "word": "do",
+     "start": 53.55,
+     "end": 53.65
+    },
+    {
+     "word": "Camaro",
+     "start": 53.65,
+     "end": 54.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.69,
+   "end": 55.17,
+   "text": "Pode crer",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 54.69,
+     "end": 54.95
+    },
+    {
+     "word": "crer",
+     "start": 54.95,
+     "end": 55.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 55.21,
+   "end": 56.95,
+   "text": "Nossa, cara, não pode",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 55.21,
+     "end": 56.03
+    },
+    {
+     "word": "cara,",
+     "start": 56.21,
+     "end": 56.35
+    },
+    {
+     "word": "não",
+     "start": 56.69,
+     "end": 56.75
+    },
+    {
+     "word": "pode",
+     "start": 56.75,
+     "end": 56.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.99,
+   "end": 57.59,
+   "text": "crer",
+   "words": [
+    {
+     "word": "crer",
+     "start": 56.99,
+     "end": 57.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 57.93,
+   "end": 58.69,
+   "text": "transforma esse",
+   "words": [
+    {
+     "word": "transforma",
+     "start": 57.93,
+     "end": 58.63
+    },
+    {
+     "word": "esse",
+     "start": 58.63,
+     "end": 58.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 58.73,
+   "end": 59.76,
+   "text": "Camaro. O",
+   "words": [
+    {
+     "word": "Camaro.",
+     "start": 58.73,
+     "end": 59.19
+    },
+    {
+     "word": "O",
+     "start": 59.19,
+     "end": 59.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.1,
+   "end": 61.76,
+   "text": "Camaro fica muito",
+   "words": [
+    {
+     "word": "Camaro",
+     "start": 61.1,
+     "end": 61.34
+    },
+    {
+     "word": "fica",
+     "start": 61.34,
+     "end": 61.5
+    },
+    {
+     "word": "muito",
+     "start": 61.5,
+     "end": 61.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.8,
+   "end": 63.41,
+   "text": "pica mesmo. O",
+   "words": [
+    {
+     "word": "pica",
+     "start": 61.8,
+     "end": 62.14
+    },
+    {
+     "word": "mesmo.",
+     "start": 62.14,
+     "end": 62.44
+    },
+    {
+     "word": "O",
+     "start": 62.44,
+     "end": 63.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.08,
+   "end": 65.16,
+   "text": "Bumblebee era",
+   "words": [
+    {
+     "word": "Bumblebee",
+     "start": 64.08,
+     "end": 65.1
+    },
+    {
+     "word": "era",
+     "start": 65.1,
+     "end": 65.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.2,
+   "end": 65.98,
+   "text": "o Camaro, né?",
+   "words": [
+    {
+     "word": "o",
+     "start": 65.2,
+     "end": 65.28
+    },
+    {
+     "word": "Camaro,",
+     "start": 65.28,
+     "end": 65.64
+    },
+    {
+     "word": "né?",
+     "start": 65.68,
+     "end": 65.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.02,
+   "end": 66.82,
+   "text": "Camaro é amarelo",
+   "words": [
+    {
+     "word": "Camaro",
+     "start": 66.02,
+     "end": 66.38
+    },
+    {
+     "word": "é",
+     "start": 66.38,
+     "end": 66.48
+    },
+    {
+     "word": "amarelo",
+     "start": 66.48,
+     "end": 66.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.86,
+   "end": 67.55,
+   "text": "O Camaro é",
+   "words": [
+    {
+     "word": "O",
+     "start": 66.86,
+     "end": 67.24
+    },
+    {
+     "word": "Camaro",
+     "start": 67.24,
+     "end": 67.5
+    },
+    {
+     "word": "é",
+     "start": 67.5,
+     "end": 67.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 67.58,
+   "end": 68.24,
+   "text": "um carro bonito",
+   "words": [
+    {
+     "word": "um",
+     "start": 67.58,
+     "end": 67.62
+    },
+    {
+     "word": "carro",
+     "start": 67.62,
+     "end": 67.74
+    },
+    {
+     "word": "bonito",
+     "start": 67.74,
+     "end": 68.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 68.28,
+   "end": 68.88,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 68.28,
+     "end": 68.88
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
