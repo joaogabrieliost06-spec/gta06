@@ -20,6 +20,6 @@
 
 ## 04: Não vi os 5 mil bits
 - **Título:** "NÃO VI OS 5 MIL BITS" 😭 alanzoka
-- **Descrição:** Focado no jogo, o Alan não viu uma doação de 5 mil bits com uma mensagem bonita de um fã de 6 anos. Ele fica desesperado pro chat avisar que ele leu. Créditos: alanzoka – https://www.twitch.tv/alanzoka
+- **Descrição:** Focado no jogo, o Alan não viu uma doação de 5 mil bits com uma mensagem bonita de um fã que acompanha ele há 6 anos. Ele fica desesperado pro chat avisar que ele leu. Créditos: alanzoka – https://www.twitch.tv/alanzoka
 - **Hashtags:** #alanzoka #twitch #bits #cortesdelive #shorts
 - **Thumbnail:** Alan triste + texto "EU NÃO VI!"
