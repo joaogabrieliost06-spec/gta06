@@ -1,0 +1,683 @@
+{
+ "segments": [
+  {
+   "start": 1.9,
+   "end": 2.66,
+   "text": "Mano, quem diria",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.9,
+     "end": 2.22
+    },
+    {
+     "word": "quem",
+     "start": 2.28,
+     "end": 2.42
+    },
+    {
+     "word": "diria",
+     "start": 2.42,
+     "end": 2.66
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.7,
+   "end": 3.74,
+   "text": "que a gente ia sair e comprar",
+   "words": [
+    {
+     "word": "que",
+     "start": 2.7,
+     "end": 2.82
+    },
+    {
+     "word": "a",
+     "start": 2.82,
+     "end": 2.9
+    },
+    {
+     "word": "gente",
+     "start": 2.9,
+     "end": 3.02
+    },
+    {
+     "word": "ia",
+     "start": 3.02,
+     "end": 3.16
+    },
+    {
+     "word": "sair",
+     "start": 3.16,
+     "end": 3.42
+    },
+    {
+     "word": "e",
+     "start": 3.42,
+     "end": 3.54
+    },
+    {
+     "word": "comprar",
+     "start": 3.54,
+     "end": 3.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.78,
+   "end": 4.77,
+   "text": "um carro, né, mano?",
+   "words": [
+    {
+     "word": "um",
+     "start": 3.78,
+     "end": 3.92
+    },
+    {
+     "word": "carro,",
+     "start": 3.92,
+     "end": 4.18
+    },
+    {
+     "word": "né,",
+     "start": 4.26,
+     "end": 4.32
+    },
+    {
+     "word": "mano?",
+     "start": 4.4,
+     "end": 4.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.91,
+   "end": 5.65,
+   "text": "Muita gente acha",
+   "words": [
+    {
+     "word": "Muita",
+     "start": 4.91,
+     "end": 5.23
+    },
+    {
+     "word": "gente",
+     "start": 5.23,
+     "end": 5.37
+    },
+    {
+     "word": "acha",
+     "start": 5.37,
+     "end": 5.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.69,
+   "end": 6.9,
+   "text": "que a gente é meio",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.69,
+     "end": 5.81
+    },
+    {
+     "word": "a",
+     "start": 5.81,
+     "end": 5.93
+    },
+    {
+     "word": "gente",
+     "start": 5.93,
+     "end": 6.03
+    },
+    {
+     "word": "é",
+     "start": 6.03,
+     "end": 6.15
+    },
+    {
+     "word": "meio",
+     "start": 6.15,
+     "end": 6.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.94,
+   "end": 7.88,
+   "text": "Ah, vamos fazer só",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 6.94,
+     "end": 7.36
+    },
+    {
+     "word": "vamos",
+     "start": 7.42,
+     "end": 7.56
+    },
+    {
+     "word": "fazer",
+     "start": 7.56,
+     "end": 7.78
+    },
+    {
+     "word": "só",
+     "start": 7.78,
+     "end": 7.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.92,
+   "end": 8.61,
+   "text": "conteúdo",
+   "words": [
+    {
+     "word": "conteúdo",
+     "start": 7.92,
+     "end": 8.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.84,
+   "end": 9.8,
+   "text": "é só conteúdo",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.84,
+     "end": 9.26
+    },
+    {
+     "word": "só",
+     "start": 9.26,
+     "end": 9.38
+    },
+    {
+     "word": "conteúdo",
+     "start": 9.38,
+     "end": 9.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.84,
+   "end": 10.68,
+   "text": "é mentira, os caras",
+   "words": [
+    {
+     "word": "é",
+     "start": 9.84,
+     "end": 9.96
+    },
+    {
+     "word": "mentira,",
+     "start": 9.96,
+     "end": 10.32
+    },
+    {
+     "word": "os",
+     "start": 10.44,
+     "end": 10.56
+    },
+    {
+     "word": "caras",
+     "start": 10.56,
+     "end": 10.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.72,
+   "end": 11.87,
+   "text": "não vão comprar nada",
+   "words": [
+    {
+     "word": "não",
+     "start": 10.72,
+     "end": 10.78
+    },
+    {
+     "word": "vão",
+     "start": 10.78,
+     "end": 10.84
+    },
+    {
+     "word": "comprar",
+     "start": 10.84,
+     "end": 11.16
+    },
+    {
+     "word": "nada",
+     "start": 11.16,
+     "end": 11.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.48,
+   "end": 13.92,
+   "text": "Irmão, a gente viajou pro Japão",
+   "words": [
+    {
+     "word": "Irmão,",
+     "start": 12.48,
+     "end": 12.58
+    },
+    {
+     "word": "a",
+     "start": 12.64,
+     "end": 12.7
+    },
+    {
+     "word": "gente",
+     "start": 12.7,
+     "end": 12.76
+    },
+    {
+     "word": "viajou",
+     "start": 12.76,
+     "end": 13.16
+    },
+    {
+     "word": "pro",
+     "start": 13.16,
+     "end": 13.28
+    },
+    {
+     "word": "Japão",
+     "start": 13.28,
+     "end": 13.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.96,
+   "end": 14.5,
+   "text": "a gente viveu",
+   "words": [
+    {
+     "word": "a",
+     "start": 13.96,
+     "end": 14.0
+    },
+    {
+     "word": "gente",
+     "start": 14.0,
+     "end": 14.12
+    },
+    {
+     "word": "viveu",
+     "start": 14.12,
+     "end": 14.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.54,
+   "end": 15.54,
+   "text": "uma experiência",
+   "words": [
+    {
+     "word": "uma",
+     "start": 14.54,
+     "end": 15.24
+    },
+    {
+     "word": "experiência",
+     "start": 15.24,
+     "end": 15.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.58,
+   "end": 16.38,
+   "text": "legal entre amigos",
+   "words": [
+    {
+     "word": "legal",
+     "start": 15.58,
+     "end": 15.9
+    },
+    {
+     "word": "entre",
+     "start": 15.9,
+     "end": 16.1
+    },
+    {
+     "word": "amigos",
+     "start": 16.1,
+     "end": 16.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.42,
+   "end": 17.51,
+   "text": "Nos divertimos",
+   "words": [
+    {
+     "word": "Nos",
+     "start": 16.42,
+     "end": 16.62
+    },
+    {
+     "word": "divertimos",
+     "start": 16.62,
+     "end": 17.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.88,
+   "end": 19.23,
+   "text": "zoamos e",
+   "words": [
+    {
+     "word": "zoamos",
+     "start": 17.88,
+     "end": 18.44
+    },
+    {
+     "word": "e",
+     "start": 18.44,
+     "end": 19.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.31,
+   "end": 21.0,
+   "text": "compramos",
+   "words": [
+    {
+     "word": "compramos",
+     "start": 20.31,
+     "end": 21.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.09,
+   "end": 21.98,
+   "text": "um carro. É",
+   "words": [
+    {
+     "word": "um",
+     "start": 21.09,
+     "end": 21.17
+    },
+    {
+     "word": "carro.",
+     "start": 21.17,
+     "end": 21.39
+    },
+    {
+     "word": "É",
+     "start": 21.39,
+     "end": 21.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.62,
+   "end": 25.69,
+   "text": "eu gosto do frio",
+   "words": [
+    {
+     "word": "eu",
+     "start": 24.62,
+     "end": 24.76
+    },
+    {
+     "word": "gosto",
+     "start": 24.76,
+     "end": 25.04
+    },
+    {
+     "word": "do",
+     "start": 25.04,
+     "end": 25.2
+    },
+    {
+     "word": "frio",
+     "start": 25.2,
+     "end": 25.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.86,
+   "end": 26.76,
+   "text": "O problema é chuva",
+   "words": [
+    {
+     "word": "O",
+     "start": 25.86,
+     "end": 26.18
+    },
+    {
+     "word": "problema",
+     "start": 26.18,
+     "end": 26.34
+    },
+    {
+     "word": "é",
+     "start": 26.34,
+     "end": 26.52
+    },
+    {
+     "word": "chuva",
+     "start": 26.52,
+     "end": 26.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.8,
+   "end": 27.59,
+   "text": "o resto tá legal",
+   "words": [
+    {
+     "word": "o",
+     "start": 26.8,
+     "end": 26.83
+    },
+    {
+     "word": "resto",
+     "start": 26.83,
+     "end": 26.92
+    },
+    {
+     "word": "tá",
+     "start": 26.92,
+     "end": 27.06
+    },
+    {
+     "word": "legal",
+     "start": 27.06,
+     "end": 27.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.39,
+   "end": 29.87,
+   "text": "Tem uma chave",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 29.39,
+     "end": 29.49
+    },
+    {
+     "word": "uma",
+     "start": 29.49,
+     "end": 29.65
+    },
+    {
+     "word": "chave",
+     "start": 29.65,
+     "end": 29.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.91,
+   "end": 31.06,
+   "text": "do nosso",
+   "words": [
+    {
+     "word": "do",
+     "start": 29.91,
+     "end": 30.09
+    },
+    {
+     "word": "nosso",
+     "start": 30.09,
+     "end": 31.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.95,
+   "end": 33.25,
+   "text": "querido Orsinha",
+   "words": [
+    {
+     "word": "querido",
+     "start": 31.95,
+     "end": 32.41
+    },
+    {
+     "word": "Orsinha",
+     "start": 32.41,
+     "end": 33.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.29,
+   "end": 34.74,
+   "text": "da van? Moleque",
+   "words": [
+    {
+     "word": "da",
+     "start": 33.29,
+     "end": 33.462
+    },
+    {
+     "word": "van?",
+     "start": 33.462,
+     "end": 33.75
+    },
+    {
+     "word": "Moleque",
+     "start": 33.75,
+     "end": 34.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.41,
+   "end": 36.35,
+   "text": "tá 7 graus aqui",
+   "words": [
+    {
+     "word": "tá",
+     "start": 35.41,
+     "end": 35.47
+    },
+    {
+     "word": "7",
+     "start": 35.47,
+     "end": 35.81
+    },
+    {
+     "word": "graus",
+     "start": 35.81,
+     "end": 36.13
+    },
+    {
+     "word": "aqui",
+     "start": 36.13,
+     "end": 36.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.39,
+   "end": 37.87,
+   "text": "ó. Tá muito frio",
+   "words": [
+    {
+     "word": "ó.",
+     "start": 36.39,
+     "end": 36.49
+    },
+    {
+     "word": "Tá",
+     "start": 36.49,
+     "end": 36.91
+    },
+    {
+     "word": "muito",
+     "start": 37.09,
+     "end": 37.51
+    },
+    {
+     "word": "frio",
+     "start": 37.51,
+     "end": 37.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.91,
+   "end": 38.51,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 37.91,
+     "end": 38.51
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

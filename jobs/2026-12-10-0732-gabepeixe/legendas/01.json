@@ -1,0 +1,454 @@
+{
+ "segments": [
+  {
+   "start": 1.03,
+   "end": 2.13,
+   "text": "Ali o Shibuya, gente?",
+   "words": [
+    {
+     "word": "Ali",
+     "start": 1.03,
+     "end": 1.23
+    },
+    {
+     "word": "o",
+     "start": 1.23,
+     "end": 1.317
+    },
+    {
+     "word": "Shibuya,",
+     "start": 1.317,
+     "end": 1.71
+    },
+    {
+     "word": "gente?",
+     "start": 1.77,
+     "end": 2.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.17,
+   "end": 2.67,
+   "text": "É, o grande",
+   "words": [
+    {
+     "word": "É,",
+     "start": 2.17,
+     "end": 2.25
+    },
+    {
+     "word": "o",
+     "start": 2.37,
+     "end": 2.42
+    },
+    {
+     "word": "grande",
+     "start": 2.42,
+     "end": 2.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.71,
+   "end": 3.44,
+   "text": "Mas a gente",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 2.71,
+     "end": 2.77
+    },
+    {
+     "word": "a",
+     "start": 2.77,
+     "end": 2.93
+    },
+    {
+     "word": "gente",
+     "start": 2.93,
+     "end": 3.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.63,
+   "end": 4.11,
+   "text": "Shibuya",
+   "words": [
+    {
+     "word": "Shibuya",
+     "start": 3.63,
+     "end": 4.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.15,
+   "end": 4.99,
+   "text": "Galera, não dá",
+   "words": [
+    {
+     "word": "Galera,",
+     "start": 4.15,
+     "end": 4.51
+    },
+    {
+     "word": "não",
+     "start": 4.67,
+     "end": 4.85
+    },
+    {
+     "word": "dá",
+     "start": 4.85,
+     "end": 4.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.03,
+   "end": 5.67,
+   "text": "pra pagar esse",
+   "words": [
+    {
+     "word": "pra",
+     "start": 5.03,
+     "end": 5.17
+    },
+    {
+     "word": "pagar",
+     "start": 5.17,
+     "end": 5.47
+    },
+    {
+     "word": "esse",
+     "start": 5.47,
+     "end": 5.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.71,
+   "end": 6.78,
+   "text": "almoço hoje, tá?",
+   "words": [
+    {
+     "word": "almoço",
+     "start": 5.71,
+     "end": 6.13
+    },
+    {
+     "word": "hoje,",
+     "start": 6.13,
+     "end": 6.39
+    },
+    {
+     "word": "tá?",
+     "start": 6.43,
+     "end": 6.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.99,
+   "end": 7.91,
+   "text": "Tô quebrado, comprei",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 6.99,
+     "end": 7.23
+    },
+    {
+     "word": "quebrado,",
+     "start": 7.23,
+     "end": 7.63
+    },
+    {
+     "word": "comprei",
+     "start": 7.71,
+     "end": 7.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.95,
+   "end": 8.55,
+   "text": "um carro",
+   "words": [
+    {
+     "word": "um",
+     "start": 7.95,
+     "end": 8.03
+    },
+    {
+     "word": "carro",
+     "start": 8.03,
+     "end": 8.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.82,
+   "end": 12.01,
+   "text": "Você tem que pagar o almoço hoje",
+   "words": [
+    {
+     "word": "Você",
+     "start": 10.82,
+     "end": 10.86
+    },
+    {
+     "word": "tem",
+     "start": 10.86,
+     "end": 11.0
+    },
+    {
+     "word": "que",
+     "start": 11.0,
+     "end": 11.06
+    },
+    {
+     "word": "pagar",
+     "start": 11.06,
+     "end": 11.24
+    },
+    {
+     "word": "o",
+     "start": 11.24,
+     "end": 11.36
+    },
+    {
+     "word": "almoço",
+     "start": 11.36,
+     "end": 11.56
+    },
+    {
+     "word": "hoje",
+     "start": 11.56,
+     "end": 12.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.74,
+   "end": 26.87,
+   "text": "Não, já saiu",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 25.74,
+     "end": 26.1
+    },
+    {
+     "word": "já",
+     "start": 26.16,
+     "end": 26.28
+    },
+    {
+     "word": "saiu",
+     "start": 26.28,
+     "end": 26.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.0,
+   "end": 31.34,
+   "text": "Tem uma Apple",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 30.0,
+     "end": 30.52
+    },
+    {
+     "word": "uma",
+     "start": 30.52,
+     "end": 31.04
+    },
+    {
+     "word": "Apple",
+     "start": 31.04,
+     "end": 31.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.38,
+   "end": 32.4,
+   "text": "a 20 minutos",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.38,
+     "end": 31.62
+    },
+    {
+     "word": "20",
+     "start": 31.62,
+     "end": 32.02
+    },
+    {
+     "word": "minutos",
+     "start": 32.02,
+     "end": 32.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.44,
+   "end": 33.5,
+   "text": "do Mascobar",
+   "words": [
+    {
+     "word": "do",
+     "start": 32.44,
+     "end": 32.72
+    },
+    {
+     "word": "Mascobar",
+     "start": 32.72,
+     "end": 33.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.54,
+   "end": 34.65,
+   "text": "E é caminho",
+   "words": [
+    {
+     "word": "E",
+     "start": 33.54,
+     "end": 34.06
+    },
+    {
+     "word": "é",
+     "start": 34.06,
+     "end": 34.16
+    },
+    {
+     "word": "caminho",
+     "start": 34.16,
+     "end": 34.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.82,
+   "end": 35.43,
+   "text": "Olha aí!",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 34.82,
+     "end": 34.92
+    },
+    {
+     "word": "aí!",
+     "start": 34.92,
+     "end": 35.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.78,
+   "end": 36.34,
+   "text": "Caminho",
+   "words": [
+    {
+     "word": "Caminho",
+     "start": 35.78,
+     "end": 36.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.38,
+   "end": 37.04,
+   "text": "Se alinhou",
+   "words": [
+    {
+     "word": "Se",
+     "start": 36.38,
+     "end": 36.48
+    },
+    {
+     "word": "alinhou",
+     "start": 36.48,
+     "end": 37.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.08,
+   "end": 38.46,
+   "text": "Vambora. Tem que sair agora",
+   "words": [
+    {
+     "word": "Vambora.",
+     "start": 37.08,
+     "end": 37.38
+    },
+    {
+     "word": "Tem",
+     "start": 37.54,
+     "end": 37.66
+    },
+    {
+     "word": "que",
+     "start": 37.66,
+     "end": 37.74
+    },
+    {
+     "word": "sair",
+     "start": 37.74,
+     "end": 37.9
+    },
+    {
+     "word": "agora",
+     "start": 37.9,
+     "end": 38.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.5,
+   "end": 39.1,
+   "text": "Bora agora",
+   "words": [
+    {
+     "word": "Bora",
+     "start": 38.5,
+     "end": 38.64
+    },
+    {
+     "word": "agora",
+     "start": 38.64,
+     "end": 39.1
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
