@@ -1,0 +1,1076 @@
+{
+ "segments": [
+  {
+   "start": 0.33,
+   "end": 0.93,
+   "text": "Cadê?",
+   "words": [
+    {
+     "word": "Cadê?",
+     "start": 0.33,
+     "end": 0.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.69,
+   "end": 2.27,
+   "text": "Esse aí é",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 1.69,
+     "end": 2.01
+    },
+    {
+     "word": "aí",
+     "start": 2.01,
+     "end": 2.19
+    },
+    {
+     "word": "é",
+     "start": 2.19,
+     "end": 2.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.31,
+   "end": 3.71,
+   "text": "o Evo 4, deixa",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.31,
+     "end": 2.47
+    },
+    {
+     "word": "Evo",
+     "start": 2.47,
+     "end": 2.77
+    },
+    {
+     "word": "4,",
+     "start": 2.77,
+     "end": 3.21
+    },
+    {
+     "word": "deixa",
+     "start": 3.61,
+     "end": 3.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.75,
+   "end": 4.35,
+   "text": "eu ver",
+   "words": [
+    {
+     "word": "eu",
+     "start": 3.75,
+     "end": 3.77
+    },
+    {
+     "word": "ver",
+     "start": 3.77,
+     "end": 4.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.04,
+   "end": 5.58,
+   "text": "não sei nem porquê",
+   "words": [
+    {
+     "word": "não",
+     "start": 5.04,
+     "end": 5.2
+    },
+    {
+     "word": "sei",
+     "start": 5.2,
+     "end": 5.34
+    },
+    {
+     "word": "nem",
+     "start": 5.34,
+     "end": 5.44
+    },
+    {
+     "word": "porquê",
+     "start": 5.44,
+     "end": 5.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.62,
+   "end": 6.12,
+   "text": "que eu tô sabendo",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.62,
+     "end": 5.74
+    },
+    {
+     "word": "eu",
+     "start": 5.74,
+     "end": 5.79
+    },
+    {
+     "word": "tô",
+     "start": 5.79,
+     "end": 5.86
+    },
+    {
+     "word": "sabendo",
+     "start": 5.86,
+     "end": 6.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.16,
+   "end": 6.8,
+   "text": "disso, mas eu acho",
+   "words": [
+    {
+     "word": "disso,",
+     "start": 6.16,
+     "end": 6.38
+    },
+    {
+     "word": "mas",
+     "start": 6.52,
+     "end": 6.6
+    },
+    {
+     "word": "eu",
+     "start": 6.6,
+     "end": 6.72
+    },
+    {
+     "word": "acho",
+     "start": 6.72,
+     "end": 6.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.84,
+   "end": 7.33,
+   "text": "que é, deixa eu",
+   "words": [
+    {
+     "word": "que",
+     "start": 6.84,
+     "end": 6.94
+    },
+    {
+     "word": "é,",
+     "start": 6.94,
+     "end": 7.08
+    },
+    {
+     "word": "deixa",
+     "start": 7.18,
+     "end": 7.28
+    },
+    {
+     "word": "eu",
+     "start": 7.28,
+     "end": 7.33
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.34,
+   "end": 8.23,
+   "text": "ver Esse",
+   "words": [
+    {
+     "word": "ver",
+     "start": 7.34,
+     "end": 7.42
+    },
+    {
+     "word": "Esse",
+     "start": 7.42,
+     "end": 8.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.08,
+   "end": 10.7,
+   "text": "é o Evo 4",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.08,
+     "end": 10.18
+    },
+    {
+     "word": "o",
+     "start": 10.18,
+     "end": 10.23
+    },
+    {
+     "word": "Evo",
+     "start": 10.23,
+     "end": 10.38
+    },
+    {
+     "word": "4",
+     "start": 10.38,
+     "end": 10.7
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.74,
+   "end": 11.3,
+   "text": "eu acho, me corrige",
+   "words": [
+    {
+     "word": "eu",
+     "start": 10.74,
+     "end": 10.86
+    },
+    {
+     "word": "acho,",
+     "start": 10.86,
+     "end": 11.0
+    },
+    {
+     "word": "me",
+     "start": 11.06,
+     "end": 11.16
+    },
+    {
+     "word": "corrige",
+     "start": 11.16,
+     "end": 11.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.34,
+   "end": 11.96,
+   "text": "se eu tiver errado",
+   "words": [
+    {
+     "word": "se",
+     "start": 11.34,
+     "end": 11.44
+    },
+    {
+     "word": "eu",
+     "start": 11.44,
+     "end": 11.52
+    },
+    {
+     "word": "tiver",
+     "start": 11.52,
+     "end": 11.64
+    },
+    {
+     "word": "errado",
+     "start": 11.64,
+     "end": 11.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.0,
+   "end": 13.43,
+   "text": "não, esse é o Evo 6",
+   "words": [
+    {
+     "word": "não,",
+     "start": 12.0,
+     "end": 12.06
+    },
+    {
+     "word": "esse",
+     "start": 12.14,
+     "end": 12.24
+    },
+    {
+     "word": "é",
+     "start": 12.24,
+     "end": 12.32
+    },
+    {
+     "word": "o",
+     "start": 12.32,
+     "end": 12.37
+    },
+    {
+     "word": "Evo",
+     "start": 12.37,
+     "end": 12.9
+    },
+    {
+     "word": "6",
+     "start": 12.9,
+     "end": 13.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.91,
+   "end": 15.22,
+   "text": "é Evo 6 isso?",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.91,
+     "end": 14.27
+    },
+    {
+     "word": "Evo",
+     "start": 14.27,
+     "end": 14.47
+    },
+    {
+     "word": "6",
+     "start": 14.47,
+     "end": 14.67
+    },
+    {
+     "word": "isso?",
+     "start": 14.67,
+     "end": 15.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.66,
+   "end": 17.3,
+   "text": "Porra, bonito esse",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 16.66,
+     "end": 16.84
+    },
+    {
+     "word": "bonito",
+     "start": 16.96,
+     "end": 17.12
+    },
+    {
+     "word": "esse",
+     "start": 17.12,
+     "end": 17.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.34,
+   "end": 17.84,
+   "text": "carro aqui, tem mó",
+   "words": [
+    {
+     "word": "carro",
+     "start": 17.34,
+     "end": 17.52
+    },
+    {
+     "word": "aqui,",
+     "start": 17.52,
+     "end": 17.66
+    },
+    {
+     "word": "tem",
+     "start": 17.72,
+     "end": 17.78
+    },
+    {
+     "word": "mó",
+     "start": 17.78,
+     "end": 17.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.88,
+   "end": 18.51,
+   "text": "bundão",
+   "words": [
+    {
+     "word": "bundão",
+     "start": 17.88,
+     "end": 18.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.72,
+   "end": 22.32,
+   "text": "Caramba, olha",
+   "words": [
+    {
+     "word": "Caramba,",
+     "start": 21.72,
+     "end": 22.04
+    },
+    {
+     "word": "olha",
+     "start": 22.04,
+     "end": 22.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.36,
+   "end": 23.36,
+   "text": "aí, ó, olha aqui",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 22.36,
+     "end": 22.54
+    },
+    {
+     "word": "ó,",
+     "start": 22.68,
+     "end": 22.73
+    },
+    {
+     "word": "olha",
+     "start": 22.82,
+     "end": 23.0
+    },
+    {
+     "word": "aqui",
+     "start": 23.0,
+     "end": 23.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.4,
+   "end": 24.0,
+   "text": "ó",
+   "words": [
+    {
+     "word": "ó",
+     "start": 23.4,
+     "end": 24.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.78,
+   "end": 25.43,
+   "text": "caralho, esse é",
+   "words": [
+    {
+     "word": "caralho,",
+     "start": 24.78,
+     "end": 25.22
+    },
+    {
+     "word": "esse",
+     "start": 25.3,
+     "end": 25.38
+    },
+    {
+     "word": "é",
+     "start": 25.38,
+     "end": 25.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.46,
+   "end": 26.4,
+   "text": "o R32, eu acho",
+   "words": [
+    {
+     "word": "o",
+     "start": 25.46,
+     "end": 25.56
+    },
+    {
+     "word": "R32,",
+     "start": 25.56,
+     "end": 25.94
+    },
+    {
+     "word": "eu",
+     "start": 26.14,
+     "end": 26.24
+    },
+    {
+     "word": "acho",
+     "start": 26.24,
+     "end": 26.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.44,
+   "end": 27.4,
+   "text": "Mano, tá bonito",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 26.44,
+     "end": 26.92
+    },
+    {
+     "word": "tá",
+     "start": 26.96,
+     "end": 27.02
+    },
+    {
+     "word": "bonito",
+     "start": 27.02,
+     "end": 27.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.44,
+   "end": 29.21,
+   "text": "GT -R32, viado",
+   "words": [
+    {
+     "word": "GT",
+     "start": 27.44,
+     "end": 27.72
+    },
+    {
+     "word": "-R32,",
+     "start": 27.72,
+     "end": 28.4
+    },
+    {
+     "word": "viado",
+     "start": 28.64,
+     "end": 29.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.84,
+   "end": 30.81,
+   "text": "ô louco",
+   "words": [
+    {
+     "word": "ô",
+     "start": 29.84,
+     "end": 29.94
+    },
+    {
+     "word": "louco",
+     "start": 29.94,
+     "end": 30.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.33,
+   "end": 33.09,
+   "text": "que isso",
+   "words": [
+    {
+     "word": "que",
+     "start": 32.33,
+     "end": 32.49
+    },
+    {
+     "word": "isso",
+     "start": 32.49,
+     "end": 33.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.13,
+   "end": 34.41,
+   "text": "somzão aqui atrás",
+   "words": [
+    {
+     "word": "somzão",
+     "start": 33.13,
+     "end": 33.39
+    },
+    {
+     "word": "aqui",
+     "start": 33.39,
+     "end": 34.05
+    },
+    {
+     "word": "atrás",
+     "start": 34.05,
+     "end": 34.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.45,
+   "end": 35.61,
+   "text": "de bandido, ó, tá",
+   "words": [
+    {
+     "word": "de",
+     "start": 34.45,
+     "end": 34.55
+    },
+    {
+     "word": "bandido,",
+     "start": 34.55,
+     "end": 34.91
+    },
+    {
+     "word": "ó,",
+     "start": 35.19,
+     "end": 35.29
+    },
+    {
+     "word": "tá",
+     "start": 35.43,
+     "end": 35.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.65,
+   "end": 36.21,
+   "text": "som de bandido aqui",
+   "words": [
+    {
+     "word": "som",
+     "start": 35.65,
+     "end": 35.79
+    },
+    {
+     "word": "de",
+     "start": 35.79,
+     "end": 35.91
+    },
+    {
+     "word": "bandido",
+     "start": 35.91,
+     "end": 36.13
+    },
+    {
+     "word": "aqui",
+     "start": 36.13,
+     "end": 36.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.25,
+   "end": 38.05,
+   "text": "atrás Irmão, esse carrinho",
+   "words": [
+    {
+     "word": "atrás",
+     "start": 36.25,
+     "end": 36.47
+    },
+    {
+     "word": "Irmão,",
+     "start": 36.47,
+     "end": 37.07
+    },
+    {
+     "word": "esse",
+     "start": 37.49,
+     "end": 37.73
+    },
+    {
+     "word": "carrinho",
+     "start": 37.73,
+     "end": 38.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.09,
+   "end": 39.37,
+   "text": "aqui também gente",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 38.09,
+     "end": 38.25
+    },
+    {
+     "word": "também",
+     "start": 38.25,
+     "end": 38.49
+    },
+    {
+     "word": "gente",
+     "start": 38.71,
+     "end": 39.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.41,
+   "end": 40.52,
+   "text": "achou uns achadinhos",
+   "words": [
+    {
+     "word": "achou",
+     "start": 39.41,
+     "end": 39.73
+    },
+    {
+     "word": "uns",
+     "start": 39.73,
+     "end": 39.89
+    },
+    {
+     "word": "achadinhos",
+     "start": 39.89,
+     "end": 40.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.59,
+   "end": 41.64,
+   "text": "é o S13",
+   "words": [
+    {
+     "word": "é",
+     "start": 40.59,
+     "end": 40.87
+    },
+    {
+     "word": "o",
+     "start": 40.87,
+     "end": 40.93
+    },
+    {
+     "word": "S13",
+     "start": 40.93,
+     "end": 41.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.09,
+   "end": 43.74,
+   "text": "Caralho, deixa eu",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 43.09,
+     "end": 43.53
+    },
+    {
+     "word": "deixa",
+     "start": 43.55,
+     "end": 43.69
+    },
+    {
+     "word": "eu",
+     "start": 43.69,
+     "end": 43.74
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.75,
+   "end": 44.29,
+   "text": "ver que anda",
+   "words": [
+    {
+     "word": "ver",
+     "start": 43.75,
+     "end": 43.83
+    },
+    {
+     "word": "que",
+     "start": 43.83,
+     "end": 43.95
+    },
+    {
+     "word": "anda",
+     "start": 43.95,
+     "end": 44.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.33,
+   "end": 45.71,
+   "text": "Mano, tá de bandido",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 44.33,
+     "end": 44.97
+    },
+    {
+     "word": "tá",
+     "start": 44.97,
+     "end": 45.05
+    },
+    {
+     "word": "de",
+     "start": 45.05,
+     "end": 45.41
+    },
+    {
+     "word": "bandido",
+     "start": 45.41,
+     "end": 45.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.75,
+   "end": 46.25,
+   "text": "mesmo esse carro",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 45.75,
+     "end": 45.97
+    },
+    {
+     "word": "esse",
+     "start": 45.97,
+     "end": 46.11
+    },
+    {
+     "word": "carro",
+     "start": 46.11,
+     "end": 46.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.29,
+   "end": 46.89,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 46.29,
+     "end": 46.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.64,
+   "end": 49.06,
+   "text": "H6 é 95 esse",
+   "words": [
+    {
+     "word": "H6",
+     "start": 47.64,
+     "end": 48.08
+    },
+    {
+     "word": "é",
+     "start": 48.08,
+     "end": 48.32
+    },
+    {
+     "word": "95",
+     "start": 48.32,
+     "end": 48.66
+    },
+    {
+     "word": "esse",
+     "start": 48.66,
+     "end": 49.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.1,
+   "end": 50.36,
+   "text": "aqui Não, esse é R32",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 49.1,
+     "end": 49.28
+    },
+    {
+     "word": "Não,",
+     "start": 49.28,
+     "end": 49.86
+    },
+    {
+     "word": "esse",
+     "start": 49.94,
+     "end": 50.06
+    },
+    {
+     "word": "é",
+     "start": 50.06,
+     "end": 50.12
+    },
+    {
+     "word": "R32",
+     "start": 50.12,
+     "end": 50.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.4,
+   "end": 51.34,
+   "text": "pode andar Esse",
+   "words": [
+    {
+     "word": "pode",
+     "start": 50.4,
+     "end": 50.6
+    },
+    {
+     "word": "andar",
+     "start": 50.6,
+     "end": 50.84
+    },
+    {
+     "word": "Esse",
+     "start": 50.84,
+     "end": 51.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.38,
+   "end": 53.61,
+   "text": "é R32 E ele",
+   "words": [
+    {
+     "word": "é",
+     "start": 51.38,
+     "end": 51.52
+    },
+    {
+     "word": "R32",
+     "start": 51.52,
+     "end": 51.92
+    },
+    {
+     "word": "E",
+     "start": 51.92,
+     "end": 52.6
+    },
+    {
+     "word": "ele",
+     "start": 52.6,
+     "end": 53.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.65,
+   "end": 54.57,
+   "text": "é duas portas, mano",
+   "words": [
+    {
+     "word": "é",
+     "start": 53.65,
+     "end": 53.71
+    },
+    {
+     "word": "duas",
+     "start": 53.71,
+     "end": 53.93
+    },
+    {
+     "word": "portas,",
+     "start": 53.93,
+     "end": 54.39
+    },
+    {
+     "word": "mano",
+     "start": 54.43,
+     "end": 54.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.61,
+   "end": 55.64,
+   "text": "Ele é bonito, hein",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 54.61,
+     "end": 54.83
+    },
+    {
+     "word": "é",
+     "start": 54.83,
+     "end": 54.91
+    },
+    {
+     "word": "bonito,",
+     "start": 54.91,
+     "end": 55.21
+    },
+    {
+     "word": "hein",
+     "start": 55.27,
+     "end": 55.64
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
