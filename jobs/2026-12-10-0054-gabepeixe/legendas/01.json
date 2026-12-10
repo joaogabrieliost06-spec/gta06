@@ -1,0 +1,1043 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.7,
+   "text": "Eu consigo saber",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.0,
+     "end": 0.1
+    },
+    {
+     "word": "consigo",
+     "start": 0.1,
+     "end": 0.36
+    },
+    {
+     "word": "saber",
+     "start": 0.36,
+     "end": 0.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.74,
+   "end": 2.0,
+   "text": "o ano dele aqui",
+   "words": [
+    {
+     "word": "o",
+     "start": 0.74,
+     "end": 1.0
+    },
+    {
+     "word": "ano",
+     "start": 1.0,
+     "end": 1.52
+    },
+    {
+     "word": "dele",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "word": "aqui",
+     "start": 1.76,
+     "end": 2.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.04,
+   "end": 2.88,
+   "text": "aparece, tipo, é",
+   "words": [
+    {
+     "word": "aparece,",
+     "start": 2.04,
+     "end": 2.38
+    },
+    {
+     "word": "tipo,",
+     "start": 2.56,
+     "end": 2.64
+    },
+    {
+     "word": "é",
+     "start": 2.78,
+     "end": 2.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.92,
+   "end": 4.39,
+   "text": "o",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.92,
+     "end": 4.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.8,
+   "end": 5.77,
+   "text": "H5",
+   "words": [
+    {
+     "word": "H5",
+     "start": 4.8,
+     "end": 5.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.61,
+   "end": 7.63,
+   "text": "é esse H5",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.61,
+     "end": 6.81
+    },
+    {
+     "word": "esse",
+     "start": 6.81,
+     "end": 7.01
+    },
+    {
+     "word": "H5",
+     "start": 7.01,
+     "end": 7.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.67,
+   "end": 8.17,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 7.67,
+     "end": 8.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.21,
+   "end": 9.1,
+   "text": "é isso",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.21,
+     "end": 8.49
+    },
+    {
+     "word": "isso",
+     "start": 8.49,
+     "end": 9.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.21,
+   "end": 10.15,
+   "text": "é ano 5 aqui",
+   "words": [
+    {
+     "word": "é",
+     "start": 9.21,
+     "end": 9.31
+    },
+    {
+     "word": "ano",
+     "start": 9.31,
+     "end": 9.79
+    },
+    {
+     "word": "5",
+     "start": 9.79,
+     "end": 10.01
+    },
+    {
+     "word": "aqui",
+     "start": 10.01,
+     "end": 10.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.19,
+   "end": 10.95,
+   "text": "do Japão, no caso",
+   "words": [
+    {
+     "word": "do",
+     "start": 10.19,
+     "end": 10.31
+    },
+    {
+     "word": "Japão,",
+     "start": 10.31,
+     "end": 10.61
+    },
+    {
+     "word": "no",
+     "start": 10.71,
+     "end": 10.79
+    },
+    {
+     "word": "caso",
+     "start": 10.79,
+     "end": 10.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.99,
+   "end": 11.82,
+   "text": "é 1993",
+   "words": [
+    {
+     "word": "é",
+     "start": 10.99,
+     "end": 11.11
+    },
+    {
+     "word": "1993",
+     "start": 11.11,
+     "end": 11.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.73,
+   "end": 13.44,
+   "text": "93",
+   "words": [
+    {
+     "word": "93",
+     "start": 12.73,
+     "end": 13.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.61,
+   "end": 15.35,
+   "text": "só para eu poder",
+   "words": [
+    {
+     "word": "só",
+     "start": 14.61,
+     "end": 14.97
+    },
+    {
+     "word": "para",
+     "start": 14.97,
+     "end": 15.11
+    },
+    {
+     "word": "eu",
+     "start": 15.11,
+     "end": 15.19
+    },
+    {
+     "word": "poder",
+     "start": 15.19,
+     "end": 15.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.39,
+   "end": 16.21,
+   "text": "aprender, o 5",
+   "words": [
+    {
+     "word": "aprender,",
+     "start": 15.39,
+     "end": 15.67
+    },
+    {
+     "word": "o",
+     "start": 15.85,
+     "end": 15.93
+    },
+    {
+     "word": "5",
+     "start": 15.93,
+     "end": 16.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.25,
+   "end": 17.19,
+   "text": "é 93 e aí",
+   "words": [
+    {
+     "word": "é",
+     "start": 16.25,
+     "end": 16.37
+    },
+    {
+     "word": "93",
+     "start": 16.37,
+     "end": 16.65
+    },
+    {
+     "word": "e",
+     "start": 16.65,
+     "end": 17.13
+    },
+    {
+     "word": "aí",
+     "start": 17.13,
+     "end": 17.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.23,
+   "end": 18.13,
+   "text": "se for para o 6 vira",
+   "words": [
+    {
+     "word": "se",
+     "start": 17.23,
+     "end": 17.43
+    },
+    {
+     "word": "for",
+     "start": 17.43,
+     "end": 17.57
+    },
+    {
+     "word": "para",
+     "start": 17.57,
+     "end": 17.75
+    },
+    {
+     "word": "o",
+     "start": 17.75,
+     "end": 17.8
+    },
+    {
+     "word": "6",
+     "start": 17.8,
+     "end": 17.91
+    },
+    {
+     "word": "vira",
+     "start": 17.91,
+     "end": 18.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.17,
+   "end": 18.75,
+   "text": "o que, só para eu entender",
+   "words": [
+    {
+     "word": "o",
+     "start": 18.17,
+     "end": 18.23
+    },
+    {
+     "word": "que,",
+     "start": 18.23,
+     "end": 18.29
+    },
+    {
+     "word": "só",
+     "start": 18.39,
+     "end": 18.47
+    },
+    {
+     "word": "para",
+     "start": 18.47,
+     "end": 18.59
+    },
+    {
+     "word": "eu",
+     "start": 18.59,
+     "end": 18.64
+    },
+    {
+     "word": "entender",
+     "start": 18.64,
+     "end": 18.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.79,
+   "end": 19.48,
+   "text": "a lógica",
+   "words": [
+    {
+     "word": "a",
+     "start": 18.79,
+     "end": 18.93
+    },
+    {
+     "word": "lógica",
+     "start": 18.93,
+     "end": 19.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.1,
+   "end": 21.59,
+   "text": "5, 93",
+   "words": [
+    {
+     "word": "5,",
+     "start": 20.1,
+     "end": 20.88
+    },
+    {
+     "word": "93",
+     "start": 21.0,
+     "end": 21.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.7,
+   "end": 23.49,
+   "text": "só",
+   "words": [
+    {
+     "word": "só",
+     "start": 21.7,
+     "end": 23.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.28,
+   "end": 24.91,
+   "text": "que daí",
+   "words": [
+    {
+     "word": "que",
+     "start": 24.28,
+     "end": 24.44
+    },
+    {
+     "word": "daí",
+     "start": 24.44,
+     "end": 24.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.2,
+   "end": 25.84,
+   "text": "às vezes você vê",
+   "words": [
+    {
+     "word": "às",
+     "start": 25.2,
+     "end": 25.34
+    },
+    {
+     "word": "vezes",
+     "start": 25.34,
+     "end": 25.46
+    },
+    {
+     "word": "você",
+     "start": 25.46,
+     "end": 25.72
+    },
+    {
+     "word": "vê",
+     "start": 25.72,
+     "end": 25.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.88,
+   "end": 26.63,
+   "text": "o 5",
+   "words": [
+    {
+     "word": "o",
+     "start": 25.88,
+     "end": 26.06
+    },
+    {
+     "word": "5",
+     "start": 26.06,
+     "end": 26.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.22,
+   "end": 28.82,
+   "text": "então",
+   "words": [
+    {
+     "word": "então",
+     "start": 28.22,
+     "end": 28.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.29,
+   "end": 31.01,
+   "text": "por exemplo, deixa",
+   "words": [
+    {
+     "word": "por",
+     "start": 30.29,
+     "end": 30.51
+    },
+    {
+     "word": "exemplo,",
+     "start": 30.51,
+     "end": 30.77
+    },
+    {
+     "word": "deixa",
+     "start": 30.95,
+     "end": 31.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.05,
+   "end": 31.82,
+   "text": "eu tentar entender",
+   "words": [
+    {
+     "word": "eu",
+     "start": 31.05,
+     "end": 31.13
+    },
+    {
+     "word": "tentar",
+     "start": 31.13,
+     "end": 31.27
+    },
+    {
+     "word": "entender",
+     "start": 31.27,
+     "end": 31.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.4,
+   "end": 41.12,
+   "text": "O alfabeto",
+   "words": [
+    {
+     "word": "O",
+     "start": 39.4,
+     "end": 40.1
+    },
+    {
+     "word": "alfabeto",
+     "start": 40.1,
+     "end": 41.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.16,
+   "end": 45.04,
+   "text": "identifica a era",
+   "words": [
+    {
+     "word": "identifica",
+     "start": 41.16,
+     "end": 41.66
+    },
+    {
+     "word": "a",
+     "start": 43.6,
+     "end": 43.74
+    },
+    {
+     "word": "era",
+     "start": 43.74,
+     "end": 45.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.08,
+   "end": 46.0,
+   "text": "Então esse",
+   "words": [
+    {
+     "word": "Então",
+     "start": 45.08,
+     "end": 45.4
+    },
+    {
+     "word": "esse",
+     "start": 45.94,
+     "end": 46.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.04,
+   "end": 46.84,
+   "text": "aqui, no",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 46.04,
+     "end": 46.28
+    },
+    {
+     "word": "no",
+     "start": 46.6,
+     "end": 46.84
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.88,
+   "end": 48.19,
+   "text": "caso, é Heisei",
+   "words": [
+    {
+     "word": "caso,",
+     "start": 46.88,
+     "end": 47.22
+    },
+    {
+     "word": "é",
+     "start": 47.22,
+     "end": 47.6
+    },
+    {
+     "word": "Heisei",
+     "start": 47.6,
+     "end": 48.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.91,
+   "end": 49.73,
+   "text": "aquilo é Reiwa",
+   "words": [
+    {
+     "word": "aquilo",
+     "start": 48.91,
+     "end": 49.31
+    },
+    {
+     "word": "é",
+     "start": 49.31,
+     "end": 49.41
+    },
+    {
+     "word": "Reiwa",
+     "start": 49.41,
+     "end": 49.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.77,
+   "end": 50.91,
+   "text": "É uma",
+   "words": [
+    {
+     "word": "É",
+     "start": 49.77,
+     "end": 50.33
+    },
+    {
+     "word": "uma",
+     "start": 50.42,
+     "end": 50.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.38,
+   "end": 54.22,
+   "text": "era diferente",
+   "words": [
+    {
+     "word": "era",
+     "start": 53.38,
+     "end": 53.62
+    },
+    {
+     "word": "diferente",
+     "start": 53.78,
+     "end": 54.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.26,
+   "end": 55.14,
+   "text": "mudou a era",
+   "words": [
+    {
+     "word": "mudou",
+     "start": 54.26,
+     "end": 54.62
+    },
+    {
+     "word": "a",
+     "start": 54.62,
+     "end": 54.76
+    },
+    {
+     "word": "era",
+     "start": 54.76,
+     "end": 55.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.18,
+   "end": 55.9,
+   "text": "sabe?",
+   "words": [
+    {
+     "word": "sabe?",
+     "start": 55.18,
+     "end": 55.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.94,
+   "end": 56.71,
+   "text": "É que quando",
+   "words": [
+    {
+     "word": "É",
+     "start": 55.94,
+     "end": 56.06
+    },
+    {
+     "word": "que",
+     "start": 56.06,
+     "end": 56.18
+    },
+    {
+     "word": "quando",
+     "start": 56.18,
+     "end": 56.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.92,
+   "end": 59.79,
+   "text": "O imperador falece",
+   "words": [
+    {
+     "word": "O",
+     "start": 57.92,
+     "end": 58.36
+    },
+    {
+     "word": "imperador",
+     "start": 58.57,
+     "end": 59.01
+    },
+    {
+     "word": "falece",
+     "start": 59.01,
+     "end": 59.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.83,
+   "end": 60.9,
+   "text": "Muda a era",
+   "words": [
+    {
+     "word": "Muda",
+     "start": 59.83,
+     "end": 60.41
+    },
+    {
+     "word": "a",
+     "start": 60.41,
+     "end": 60.51
+    },
+    {
+     "word": "era",
+     "start": 60.51,
+     "end": 60.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.65,
+   "end": 67.79,
+   "text": "Não, não, só mudaram",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 66.65,
+     "end": 66.97
+    },
+    {
+     "word": "não,",
+     "start": 67.07,
+     "end": 67.13
+    },
+    {
+     "word": "só",
+     "start": 67.23,
+     "end": 67.31
+    },
+    {
+     "word": "mudaram",
+     "start": 67.31,
+     "end": 67.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.83,
+   "end": 68.43,
+   "text": "Só mudaram",
+   "words": [
+    {
+     "word": "Só",
+     "start": 67.83,
+     "end": 67.95
+    },
+    {
+     "word": "mudaram",
+     "start": 67.95,
+     "end": 68.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.47,
+   "end": 69.07,
+   "text": "Ah, entendi",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 68.47,
+     "end": 68.61
+    },
+    {
+     "word": "entendi",
+     "start": 68.65,
+     "end": 69.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.11,
+   "end": 69.63,
+   "text": "o cara tá ficando",
+   "words": [
+    {
+     "word": "o",
+     "start": 69.11,
+     "end": 69.15
+    },
+    {
+     "word": "cara",
+     "start": 69.15,
+     "end": 69.21
+    },
+    {
+     "word": "tá",
+     "start": 69.21,
+     "end": 69.37
+    },
+    {
+     "word": "ficando",
+     "start": 69.37,
+     "end": 69.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.67,
+   "end": 70.56,
+   "text": "muito velho já",
+   "words": [
+    {
+     "word": "muito",
+     "start": 69.67,
+     "end": 69.85
+    },
+    {
+     "word": "velho",
+     "start": 69.85,
+     "end": 70.17
+    },
+    {
+     "word": "já",
+     "start": 70.17,
+     "end": 70.56
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.72,
+   "end": 71.87,
+   "text": "Então é melhor trocar",
+   "words": [
+    {
+     "word": "Então",
+     "start": 70.72,
+     "end": 70.9
+    },
+    {
+     "word": "é",
+     "start": 70.9,
+     "end": 71.0
+    },
+    {
+     "word": "melhor",
+     "start": 71.0,
+     "end": 71.18
+    },
+    {
+     "word": "trocar",
+     "start": 71.18,
+     "end": 71.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.9,
+   "end": 75.9,
+   "text": "Essa a nossa relíquia?",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 74.9,
+     "end": 74.94
+    },
+    {
+     "word": "a",
+     "start": 74.94,
+     "end": 75.16
+    },
+    {
+     "word": "nossa",
+     "start": 75.16,
+     "end": 75.24
+    },
+    {
+     "word": "relíquia?",
+     "start": 75.24,
+     "end": 75.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 75.94,
+   "end": 76.42,
+   "text": "Essa a nossa",
+   "words": [
+    {
+     "word": "Essa",
+     "start": 75.94,
+     "end": 76.26
+    },
+    {
+     "word": "a",
+     "start": 76.26,
+     "end": 76.32
+    },
+    {
+     "word": "nossa",
+     "start": 76.32,
+     "end": 76.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.46,
+   "end": 77.17,
+   "text": "relíquia",
+   "words": [
+    {
+     "word": "relíquia",
+     "start": 76.46,
+     "end": 77.17
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

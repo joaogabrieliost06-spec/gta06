@@ -1,0 +1,861 @@
+{
+ "segments": [
+  {
+   "start": 0.04,
+   "end": 1.37,
+   "text": "ó, H14",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 0.04,
+     "end": 0.28
+    },
+    {
+     "word": "H14",
+     "start": 0.4,
+     "end": 1.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.83,
+   "end": 3.41,
+   "text": "se é H14, vamos ver se eu vi",
+   "words": [
+    {
+     "word": "se",
+     "start": 1.83,
+     "end": 2.15
+    },
+    {
+     "word": "é",
+     "start": 2.15,
+     "end": 2.29
+    },
+    {
+     "word": "H14,",
+     "start": 2.29,
+     "end": 2.77
+    },
+    {
+     "word": "vamos",
+     "start": 2.93,
+     "end": 3.01
+    },
+    {
+     "word": "ver",
+     "start": 3.01,
+     "end": 3.15
+    },
+    {
+     "word": "se",
+     "start": 3.15,
+     "end": 3.23
+    },
+    {
+     "word": "eu",
+     "start": 3.23,
+     "end": 3.33
+    },
+    {
+     "word": "vi",
+     "start": 3.33,
+     "end": 3.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.45,
+   "end": 4.08,
+   "text": "certo",
+   "words": [
+    {
+     "word": "certo",
+     "start": 3.45,
+     "end": 4.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.85,
+   "end": 5.31,
+   "text": "se o 5",
+   "words": [
+    {
+     "word": "se",
+     "start": 4.85,
+     "end": 5.05
+    },
+    {
+     "word": "o",
+     "start": 5.05,
+     "end": 5.17
+    },
+    {
+     "word": "5",
+     "start": 5.17,
+     "end": 5.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.35,
+   "end": 6.17,
+   "text": "é 93, o 6",
+   "words": [
+    {
+     "word": "é",
+     "start": 5.35,
+     "end": 5.45
+    },
+    {
+     "word": "93,",
+     "start": 5.45,
+     "end": 5.69
+    },
+    {
+     "word": "o",
+     "start": 6.03,
+     "end": 6.09
+    },
+    {
+     "word": "6",
+     "start": 6.09,
+     "end": 6.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.21,
+   "end": 7.09,
+   "text": "é 94, o 7",
+   "words": [
+    {
+     "word": "é",
+     "start": 6.21,
+     "end": 6.33
+    },
+    {
+     "word": "94,",
+     "start": 6.33,
+     "end": 6.63
+    },
+    {
+     "word": "o",
+     "start": 6.97,
+     "end": 7.02
+    },
+    {
+     "word": "7",
+     "start": 7.02,
+     "end": 7.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.13,
+   "end": 7.76,
+   "text": "é 95",
+   "words": [
+    {
+     "word": "é",
+     "start": 7.13,
+     "end": 7.25
+    },
+    {
+     "word": "95",
+     "start": 7.25,
+     "end": 7.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.09,
+   "end": 9.63,
+   "text": "o 8 é 96",
+   "words": [
+    {
+     "word": "o",
+     "start": 8.09,
+     "end": 8.35
+    },
+    {
+     "word": "8",
+     "start": 8.35,
+     "end": 8.59
+    },
+    {
+     "word": "é",
+     "start": 8.59,
+     "end": 8.85
+    },
+    {
+     "word": "96",
+     "start": 8.85,
+     "end": 9.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.67,
+   "end": 11.78,
+   "text": "o 9 é 97",
+   "words": [
+    {
+     "word": "o",
+     "start": 9.67,
+     "end": 9.81
+    },
+    {
+     "word": "9",
+     "start": 9.81,
+     "end": 10.25
+    },
+    {
+     "word": "é",
+     "start": 10.25,
+     "end": 11.11
+    },
+    {
+     "word": "97",
+     "start": 11.11,
+     "end": 11.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.85,
+   "end": 13.3,
+   "text": "o 10 é 98",
+   "words": [
+    {
+     "word": "o",
+     "start": 11.85,
+     "end": 12.05
+    },
+    {
+     "word": "10",
+     "start": 12.05,
+     "end": 12.33
+    },
+    {
+     "word": "é",
+     "start": 12.33,
+     "end": 12.55
+    },
+    {
+     "word": "98",
+     "start": 12.55,
+     "end": 13.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.18,
+   "end": 15.31,
+   "text": "o 11 é 99",
+   "words": [
+    {
+     "word": "o",
+     "start": 14.18,
+     "end": 14.4
+    },
+    {
+     "word": "11",
+     "start": 14.4,
+     "end": 14.66
+    },
+    {
+     "word": "é",
+     "start": 14.66,
+     "end": 14.8
+    },
+    {
+     "word": "99",
+     "start": 14.8,
+     "end": 15.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.73,
+   "end": 19.23,
+   "text": "12 é 2000, 13 é",
+   "words": [
+    {
+     "word": "12",
+     "start": 16.73,
+     "end": 17.29
+    },
+    {
+     "word": "é",
+     "start": 17.49,
+     "end": 17.55
+    },
+    {
+     "word": "2000,",
+     "start": 17.55,
+     "end": 17.73
+    },
+    {
+     "word": "13",
+     "start": 18.11,
+     "end": 18.73
+    },
+    {
+     "word": "é",
+     "start": 19.03,
+     "end": 19.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.27,
+   "end": 20.53,
+   "text": "2001, 14 é",
+   "words": [
+    {
+     "word": "2001,",
+     "start": 19.27,
+     "end": 19.41
+    },
+    {
+     "word": "14",
+     "start": 19.63,
+     "end": 19.95
+    },
+    {
+     "word": "é",
+     "start": 20.27,
+     "end": 20.53
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.57,
+   "end": 21.17,
+   "text": "2002",
+   "words": [
+    {
+     "word": "2002",
+     "start": 20.57,
+     "end": 21.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.37,
+   "end": 22.68,
+   "text": "esse aqui é 2002",
+   "words": [
+    {
+     "word": "esse",
+     "start": 21.37,
+     "end": 21.77
+    },
+    {
+     "word": "aqui",
+     "start": 21.77,
+     "end": 21.93
+    },
+    {
+     "word": "é",
+     "start": 21.93,
+     "end": 22.03
+    },
+    {
+     "word": "2002",
+     "start": 22.03,
+     "end": 22.68
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.12,
+   "end": 24.84,
+   "text": "vê se eu aprendi",
+   "words": [
+    {
+     "word": "vê",
+     "start": 24.12,
+     "end": 24.22
+    },
+    {
+     "word": "se",
+     "start": 24.22,
+     "end": 24.3
+    },
+    {
+     "word": "eu",
+     "start": 24.3,
+     "end": 24.36
+    },
+    {
+     "word": "aprendi",
+     "start": 24.36,
+     "end": 24.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.88,
+   "end": 25.85,
+   "text": "esse aqui é 2002",
+   "words": [
+    {
+     "word": "esse",
+     "start": 24.88,
+     "end": 25.1
+    },
+    {
+     "word": "aqui",
+     "start": 25.1,
+     "end": 25.2
+    },
+    {
+     "word": "é",
+     "start": 25.2,
+     "end": 25.25
+    },
+    {
+     "word": "2002",
+     "start": 25.25,
+     "end": 25.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.97,
+   "end": 28.41,
+   "text": "esse carro aqui é 2002, GT -R",
+   "words": [
+    {
+     "word": "esse",
+     "start": 26.97,
+     "end": 27.13
+    },
+    {
+     "word": "carro",
+     "start": 27.13,
+     "end": 27.27
+    },
+    {
+     "word": "aqui",
+     "start": 27.27,
+     "end": 27.37
+    },
+    {
+     "word": "é",
+     "start": 27.37,
+     "end": 27.42
+    },
+    {
+     "word": "2002,",
+     "start": 27.42,
+     "end": 27.79
+    },
+    {
+     "word": "GT",
+     "start": 27.95,
+     "end": 28.05
+    },
+    {
+     "word": "-R",
+     "start": 28.05,
+     "end": 28.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.45,
+   "end": 29.46,
+   "text": "não dá pra levar",
+   "words": [
+    {
+     "word": "não",
+     "start": 28.45,
+     "end": 28.63
+    },
+    {
+     "word": "dá",
+     "start": 28.63,
+     "end": 28.79
+    },
+    {
+     "word": "pra",
+     "start": 28.79,
+     "end": 28.91
+    },
+    {
+     "word": "levar",
+     "start": 28.91,
+     "end": 29.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.13,
+   "end": 35.73,
+   "text": "beleza",
+   "words": [
+    {
+     "word": "beleza",
+     "start": 35.13,
+     "end": 35.73
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.49,
+   "end": 38.15,
+   "text": "tem que aprender",
+   "words": [
+    {
+     "word": "tem",
+     "start": 37.49,
+     "end": 37.71
+    },
+    {
+     "word": "que",
+     "start": 37.71,
+     "end": 37.79
+    },
+    {
+     "word": "aprender",
+     "start": 37.79,
+     "end": 38.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.19,
+   "end": 38.97,
+   "text": "não tem jeito, mano",
+   "words": [
+    {
+     "word": "não",
+     "start": 38.19,
+     "end": 38.27
+    },
+    {
+     "word": "tem",
+     "start": 38.27,
+     "end": 38.41
+    },
+    {
+     "word": "jeito,",
+     "start": 38.41,
+     "end": 38.69
+    },
+    {
+     "word": "mano",
+     "start": 38.83,
+     "end": 38.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.01,
+   "end": 39.47,
+   "text": "senão a gente fica",
+   "words": [
+    {
+     "word": "senão",
+     "start": 39.01,
+     "end": 39.15
+    },
+    {
+     "word": "a",
+     "start": 39.15,
+     "end": 39.25
+    },
+    {
+     "word": "gente",
+     "start": 39.25,
+     "end": 39.33
+    },
+    {
+     "word": "fica",
+     "start": 39.33,
+     "end": 39.47
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.51,
+   "end": 40.34,
+   "text": "de bobeira",
+   "words": [
+    {
+     "word": "de",
+     "start": 39.51,
+     "end": 39.63
+    },
+    {
+     "word": "bobeira",
+     "start": 39.63,
+     "end": 40.34
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.11,
+   "end": 45.04,
+   "text": "ó, Esse",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 44.11,
+     "end": 44.25
+    },
+    {
+     "word": "Esse",
+     "start": 44.25,
+     "end": 45.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.06,
+   "end": 47.45,
+   "text": "aqui é 11 Se",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 46.06,
+     "end": 46.24
+    },
+    {
+     "word": "é",
+     "start": 46.24,
+     "end": 46.36
+    },
+    {
+     "word": "11",
+     "start": 46.36,
+     "end": 46.72
+    },
+    {
+     "word": "Se",
+     "start": 46.72,
+     "end": 47.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.15,
+   "end": 49.17,
+   "text": "ele é 11, ele",
+   "words": [
+    {
+     "word": "ele",
+     "start": 48.15,
+     "end": 48.31
+    },
+    {
+     "word": "é",
+     "start": 48.31,
+     "end": 48.41
+    },
+    {
+     "word": "11,",
+     "start": 48.41,
+     "end": 48.73
+    },
+    {
+     "word": "ele",
+     "start": 48.91,
+     "end": 49.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.21,
+   "end": 49.81,
+   "text": "é",
+   "words": [
+    {
+     "word": "é",
+     "start": 49.21,
+     "end": 49.81
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.85,
+   "end": 50.8,
+   "text": "2001?",
+   "words": [
+    {
+     "word": "2001?",
+     "start": 49.85,
+     "end": 50.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 54.48,
+   "end": 56.49,
+   "text": "99 na real Desculpa",
+   "words": [
+    {
+     "word": "99",
+     "start": 54.48,
+     "end": 54.88
+    },
+    {
+     "word": "na",
+     "start": 54.88,
+     "end": 55.36
+    },
+    {
+     "word": "real",
+     "start": 55.36,
+     "end": 55.56
+    },
+    {
+     "word": "Desculpa",
+     "start": 55.56,
+     "end": 56.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.53,
+   "end": 58.54,
+   "text": "aquele foi 14 Nossa",
+   "words": [
+    {
+     "word": "aquele",
+     "start": 56.53,
+     "end": 57.03
+    },
+    {
+     "word": "foi",
+     "start": 57.03,
+     "end": 57.19
+    },
+    {
+     "word": "14",
+     "start": 57.19,
+     "end": 57.63
+    },
+    {
+     "word": "Nossa",
+     "start": 57.63,
+     "end": 58.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.81,
+   "end": 59.65,
+   "text": "eu tenho que fazer a conta de novo",
+   "words": [
+    {
+     "word": "eu",
+     "start": 58.81,
+     "end": 58.87
+    },
+    {
+     "word": "tenho",
+     "start": 58.87,
+     "end": 58.92
+    },
+    {
+     "word": "que",
+     "start": 58.92,
+     "end": 58.97
+    },
+    {
+     "word": "fazer",
+     "start": 58.97,
+     "end": 59.07
+    },
+    {
+     "word": "a",
+     "start": 59.07,
+     "end": 59.17
+    },
+    {
+     "word": "conta",
+     "start": 59.17,
+     "end": 59.31
+    },
+    {
+     "word": "de",
+     "start": 59.31,
+     "end": 59.45
+    },
+    {
+     "word": "novo",
+     "start": 59.45,
+     "end": 59.65
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 59.69,
+   "end": 60.29,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 59.69,
+     "end": 60.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 62.33,
+   "end": 63.02,
+   "text": "já buguei",
+   "words": [
+    {
+     "word": "já",
+     "start": 62.33,
+     "end": 62.41
+    },
+    {
+     "word": "buguei",
+     "start": 62.41,
+     "end": 63.02
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
