@@ -1,0 +1,1168 @@
+{
+ "segments": [
+  {
+   "start": 1.1,
+   "end": 1.74,
+   "text": "o corte, irmão",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.1,
+     "end": 1.26
+    },
+    {
+     "word": "corte,",
+     "start": 1.26,
+     "end": 1.62
+    },
+    {
+     "word": "irmão",
+     "start": 1.66,
+     "end": 1.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.78,
+   "end": 2.38,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 1.78,
+     "end": 2.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.46,
+   "end": 4.35,
+   "text": "366 unidades",
+   "words": [
+    {
+     "word": "366",
+     "start": 3.46,
+     "end": 3.78
+    },
+    {
+     "word": "unidades",
+     "start": 3.78,
+     "end": 4.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.34,
+   "end": 5.94,
+   "text": "Aí, ó",
+   "words": [
+    {
+     "word": "Aí,",
+     "start": 5.34,
+     "end": 5.42
+    },
+    {
+     "word": "ó",
+     "start": 5.56,
+     "end": 5.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.02,
+   "end": 7.0,
+   "text": "300 unidades?",
+   "words": [
+    {
+     "word": "300",
+     "start": 6.02,
+     "end": 6.24
+    },
+    {
+     "word": "unidades?",
+     "start": 6.24,
+     "end": 7.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.04,
+   "end": 8.61,
+   "text": "tem 366",
+   "words": [
+    {
+     "word": "tem",
+     "start": 7.04,
+     "end": 7.24
+    },
+    {
+     "word": "366",
+     "start": 7.24,
+     "end": 8.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.48,
+   "end": 11.38,
+   "text": "E já vou falar",
+   "words": [
+    {
+     "word": "E",
+     "start": 10.48,
+     "end": 10.8
+    },
+    {
+     "word": "já",
+     "start": 10.8,
+     "end": 11.04
+    },
+    {
+     "word": "vou",
+     "start": 11.04,
+     "end": 11.16
+    },
+    {
+     "word": "falar",
+     "start": 11.16,
+     "end": 11.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.42,
+   "end": 11.9,
+   "text": "para você, vai",
+   "words": [
+    {
+     "word": "para",
+     "start": 11.42,
+     "end": 11.52
+    },
+    {
+     "word": "você,",
+     "start": 11.52,
+     "end": 11.7
+    },
+    {
+     "word": "vai",
+     "start": 11.8,
+     "end": 11.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.94,
+   "end": 12.64,
+   "text": "passar de 60",
+   "words": [
+    {
+     "word": "passar",
+     "start": 11.94,
+     "end": 12.18
+    },
+    {
+     "word": "de",
+     "start": 12.18,
+     "end": 12.34
+    },
+    {
+     "word": "60",
+     "start": 12.34,
+     "end": 12.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.68,
+   "end": 13.54,
+   "text": "milhões",
+   "words": [
+    {
+     "word": "milhões",
+     "start": 12.68,
+     "end": 13.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.58,
+   "end": 14.38,
+   "text": "60 milhões?",
+   "words": [
+    {
+     "word": "60",
+     "start": 13.58,
+     "end": 13.9
+    },
+    {
+     "word": "milhões?",
+     "start": 13.9,
+     "end": 14.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.42,
+   "end": 15.0,
+   "text": "porque o start dele",
+   "words": [
+    {
+     "word": "porque",
+     "start": 14.42,
+     "end": 14.46
+    },
+    {
+     "word": "o",
+     "start": 14.46,
+     "end": 14.62
+    },
+    {
+     "word": "start",
+     "start": 14.62,
+     "end": 14.82
+    },
+    {
+     "word": "dele",
+     "start": 14.82,
+     "end": 15.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.04,
+   "end": 15.79,
+   "text": "já está 30",
+   "words": [
+    {
+     "word": "já",
+     "start": 15.04,
+     "end": 15.26
+    },
+    {
+     "word": "está",
+     "start": 15.26,
+     "end": 15.32
+    },
+    {
+     "word": "30",
+     "start": 15.32,
+     "end": 15.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.38,
+   "end": 17.18,
+   "text": "Olha aí, mano",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 16.38,
+     "end": 16.7
+    },
+    {
+     "word": "aí,",
+     "start": 16.7,
+     "end": 16.88
+    },
+    {
+     "word": "mano",
+     "start": 16.96,
+     "end": 17.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.22,
+   "end": 18.38,
+   "text": "estamos falando... Olha lá, o cara já está olhando",
+   "words": [
+    {
+     "word": "estamos",
+     "start": 17.22,
+     "end": 17.3
+    },
+    {
+     "word": "falando...",
+     "start": 17.3,
+     "end": 17.68
+    },
+    {
+     "word": "Olha",
+     "start": 17.68,
+     "end": 17.74
+    },
+    {
+     "word": "lá,",
+     "start": 17.74,
+     "end": 17.79
+    },
+    {
+     "word": "o",
+     "start": 17.82,
+     "end": 17.88
+    },
+    {
+     "word": "cara",
+     "start": 17.88,
+     "end": 17.98
+    },
+    {
+     "word": "já",
+     "start": 17.98,
+     "end": 18.1
+    },
+    {
+     "word": "está",
+     "start": 18.1,
+     "end": 18.18
+    },
+    {
+     "word": "olhando",
+     "start": 18.18,
+     "end": 18.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.42,
+   "end": 19.58,
+   "text": "o carro lá, ó. Nós estamos falando",
+   "words": [
+    {
+     "word": "o",
+     "start": 18.42,
+     "end": 18.52
+    },
+    {
+     "word": "carro",
+     "start": 18.52,
+     "end": 18.66
+    },
+    {
+     "word": "lá,",
+     "start": 18.66,
+     "end": 18.8
+    },
+    {
+     "word": "ó.",
+     "start": 18.8,
+     "end": 18.88
+    },
+    {
+     "word": "Nós",
+     "start": 19.16,
+     "end": 19.32
+    },
+    {
+     "word": "estamos",
+     "start": 19.32,
+     "end": 19.4
+    },
+    {
+     "word": "falando",
+     "start": 19.4,
+     "end": 19.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.62,
+   "end": 20.42,
+   "text": "de um leilão que eu vou sair",
+   "words": [
+    {
+     "word": "de",
+     "start": 19.62,
+     "end": 19.74
+    },
+    {
+     "word": "um",
+     "start": 19.74,
+     "end": 19.8
+    },
+    {
+     "word": "leilão",
+     "start": 19.8,
+     "end": 20.06
+    },
+    {
+     "word": "que",
+     "start": 20.06,
+     "end": 20.16
+    },
+    {
+     "word": "eu",
+     "start": 20.16,
+     "end": 20.22
+    },
+    {
+     "word": "vou",
+     "start": 20.22,
+     "end": 20.3
+    },
+    {
+     "word": "sair",
+     "start": 20.3,
+     "end": 20.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.46,
+   "end": 21.12,
+   "text": "daqui gastando 5",
+   "words": [
+    {
+     "word": "daqui",
+     "start": 20.46,
+     "end": 20.6
+    },
+    {
+     "word": "gastando",
+     "start": 20.6,
+     "end": 20.88
+    },
+    {
+     "word": "5",
+     "start": 20.88,
+     "end": 21.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.16,
+   "end": 21.8,
+   "text": "milhões de reais",
+   "words": [
+    {
+     "word": "milhões",
+     "start": 21.16,
+     "end": 21.42
+    },
+    {
+     "word": "de",
+     "start": 21.42,
+     "end": 21.58
+    },
+    {
+     "word": "reais",
+     "start": 21.58,
+     "end": 21.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.84,
+   "end": 22.93,
+   "text": "irmão. Tá louco",
+   "words": [
+    {
+     "word": "irmão.",
+     "start": 21.84,
+     "end": 21.96
+    },
+    {
+     "word": "Tá",
+     "start": 22.22,
+     "end": 22.54
+    },
+    {
+     "word": "louco",
+     "start": 22.54,
+     "end": 22.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.87,
+   "end": 25.47,
+   "text": "Cobata",
+   "words": [
+    {
+     "word": "Cobata",
+     "start": 24.87,
+     "end": 25.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.81,
+   "end": 26.41,
+   "text": "Vamos aterrissar",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 25.81,
+     "end": 26.13
+    },
+    {
+     "word": "aterrissar",
+     "start": 26.13,
+     "end": 26.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.45,
+   "end": 27.05,
+   "text": "a ideia também",
+   "words": [
+    {
+     "word": "a",
+     "start": 26.45,
+     "end": 26.55
+    },
+    {
+     "word": "ideia",
+     "start": 26.55,
+     "end": 26.63
+    },
+    {
+     "word": "também",
+     "start": 26.63,
+     "end": 27.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.09,
+   "end": 27.89,
+   "text": "Cobata. Olha aí, vocês estão",
+   "words": [
+    {
+     "word": "Cobata.",
+     "start": 27.09,
+     "end": 27.25
+    },
+    {
+     "word": "Olha",
+     "start": 27.31,
+     "end": 27.53
+    },
+    {
+     "word": "aí,",
+     "start": 27.53,
+     "end": 27.63
+    },
+    {
+     "word": "vocês",
+     "start": 27.69,
+     "end": 27.74
+    },
+    {
+     "word": "estão",
+     "start": 27.74,
+     "end": 27.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.93,
+   "end": 28.57,
+   "text": "fazendo a mente do",
+   "words": [
+    {
+     "word": "fazendo",
+     "start": 27.93,
+     "end": 28.17
+    },
+    {
+     "word": "a",
+     "start": 28.17,
+     "end": 28.31
+    },
+    {
+     "word": "mente",
+     "start": 28.31,
+     "end": 28.43
+    },
+    {
+     "word": "do",
+     "start": 28.43,
+     "end": 28.57
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.61,
+   "end": 29.25,
+   "text": "Cobata, cara",
+   "words": [
+    {
+     "word": "Cobata,",
+     "start": 28.61,
+     "end": 28.97
+    },
+    {
+     "word": "cara",
+     "start": 29.03,
+     "end": 29.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.29,
+   "end": 29.89,
+   "text": "Se eu estivesse",
+   "words": [
+    {
+     "word": "Se",
+     "start": 29.29,
+     "end": 29.53
+    },
+    {
+     "word": "eu",
+     "start": 29.53,
+     "end": 29.65
+    },
+    {
+     "word": "estivesse",
+     "start": 29.65,
+     "end": 29.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.93,
+   "end": 30.61,
+   "text": "falando isso",
+   "words": [
+    {
+     "word": "falando",
+     "start": 29.93,
+     "end": 30.21
+    },
+    {
+     "word": "isso",
+     "start": 30.21,
+     "end": 30.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.65,
+   "end": 32.17,
+   "text": "Beleza, caras",
+   "words": [
+    {
+     "word": "Beleza,",
+     "start": 30.65,
+     "end": 31.55
+    },
+    {
+     "word": "caras",
+     "start": 31.75,
+     "end": 32.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.21,
+   "end": 33.13,
+   "text": "Você é um cara",
+   "words": [
+    {
+     "word": "Você",
+     "start": 32.21,
+     "end": 32.91
+    },
+    {
+     "word": "é",
+     "start": 32.91,
+     "end": 33.03
+    },
+    {
+     "word": "um",
+     "start": 33.03,
+     "end": 33.08
+    },
+    {
+     "word": "cara",
+     "start": 33.08,
+     "end": 33.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.17,
+   "end": 34.57,
+   "text": "bem sucedido, pai",
+   "words": [
+    {
+     "word": "bem",
+     "start": 33.17,
+     "end": 33.39
+    },
+    {
+     "word": "sucedido,",
+     "start": 33.39,
+     "end": 33.93
+    },
+    {
+     "word": "pai",
+     "start": 34.27,
+     "end": 34.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.61,
+   "end": 35.38,
+   "text": "de família",
+   "words": [
+    {
+     "word": "de",
+     "start": 34.61,
+     "end": 34.75
+    },
+    {
+     "word": "família",
+     "start": 34.75,
+     "end": 35.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.47,
+   "end": 36.37,
+   "text": "O cara gasta",
+   "words": [
+    {
+     "word": "O",
+     "start": 35.47,
+     "end": 35.95
+    },
+    {
+     "word": "cara",
+     "start": 35.95,
+     "end": 36.13
+    },
+    {
+     "word": "gasta",
+     "start": 36.13,
+     "end": 36.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.41,
+   "end": 37.77,
+   "text": "com Pokémon, sei das contas",
+   "words": [
+    {
+     "word": "com",
+     "start": 36.41,
+     "end": 36.55
+    },
+    {
+     "word": "Pokémon,",
+     "start": 36.55,
+     "end": 36.99
+    },
+    {
+     "word": "sei",
+     "start": 37.25,
+     "end": 37.33
+    },
+    {
+     "word": "das",
+     "start": 37.33,
+     "end": 37.51
+    },
+    {
+     "word": "contas",
+     "start": 37.51,
+     "end": 37.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.81,
+   "end": 38.41,
+   "text": "É, o cara",
+   "words": [
+    {
+     "word": "É,",
+     "start": 37.81,
+     "end": 37.99
+    },
+    {
+     "word": "o",
+     "start": 38.19,
+     "end": 38.29
+    },
+    {
+     "word": "cara",
+     "start": 38.29,
+     "end": 38.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.45,
+   "end": 39.96,
+   "text": "que gosta de Pokémon, mano",
+   "words": [
+    {
+     "word": "que",
+     "start": 38.45,
+     "end": 38.57
+    },
+    {
+     "word": "gosta",
+     "start": 38.57,
+     "end": 38.75
+    },
+    {
+     "word": "de",
+     "start": 38.75,
+     "end": 38.89
+    },
+    {
+     "word": "Pokémon,",
+     "start": 38.89,
+     "end": 39.35
+    },
+    {
+     "word": "mano",
+     "start": 39.57,
+     "end": 39.96
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.05,
+   "end": 41.19,
+   "text": "É, foda, cara gasta",
+   "words": [
+    {
+     "word": "É,",
+     "start": 40.05,
+     "end": 40.53
+    },
+    {
+     "word": "foda,",
+     "start": 40.69,
+     "end": 40.79
+    },
+    {
+     "word": "cara",
+     "start": 40.89,
+     "end": 41.01
+    },
+    {
+     "word": "gasta",
+     "start": 41.01,
+     "end": 41.19
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 41.23,
+   "end": 42.46,
+   "text": "com Pokémon, mano",
+   "words": [
+    {
+     "word": "com",
+     "start": 41.23,
+     "end": 41.39
+    },
+    {
+     "word": "Pokémon,",
+     "start": 41.39,
+     "end": 41.79
+    },
+    {
+     "word": "mano",
+     "start": 42.11,
+     "end": 42.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.75,
+   "end": 43.63,
+   "text": "Pô, querendo mendigar",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 42.75,
+     "end": 42.87
+    },
+    {
+     "word": "querendo",
+     "start": 42.97,
+     "end": 43.25
+    },
+    {
+     "word": "mendigar",
+     "start": 43.25,
+     "end": 43.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.67,
+   "end": 44.6,
+   "text": "dinheiro, pô",
+   "words": [
+    {
+     "word": "dinheiro,",
+     "start": 43.67,
+     "end": 44.01
+    },
+    {
+     "word": "pô",
+     "start": 44.29,
+     "end": 44.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.69,
+   "end": 48.9,
+   "text": "Eu quero ser o",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 46.69,
+     "end": 47.17
+    },
+    {
+     "word": "quero",
+     "start": 47.17,
+     "end": 47.55
+    },
+    {
+     "word": "ser",
+     "start": 47.55,
+     "end": 48.05
+    },
+    {
+     "word": "o",
+     "start": 48.05,
+     "end": 48.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.27,
+   "end": 49.83,
+   "text": "Como chama aquele",
+   "words": [
+    {
+     "word": "Como",
+     "start": 49.27,
+     "end": 49.37
+    },
+    {
+     "word": "chama",
+     "start": 49.37,
+     "end": 49.63
+    },
+    {
+     "word": "aquele",
+     "start": 49.63,
+     "end": 49.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.87,
+   "end": 50.76,
+   "text": "bichinho lá aqui?",
+   "words": [
+    {
+     "word": "bichinho",
+     "start": 49.87,
+     "end": 50.21
+    },
+    {
+     "word": "lá",
+     "start": 50.21,
+     "end": 50.35
+    },
+    {
+     "word": "aqui?",
+     "start": 50.35,
+     "end": 50.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.9,
+   "end": 52.32,
+   "text": "O mascote seu?",
+   "words": [
+    {
+     "word": "O",
+     "start": 50.9,
+     "end": 51.24
+    },
+    {
+     "word": "mascote",
+     "start": 51.24,
+     "end": 51.7
+    },
+    {
+     "word": "seu?",
+     "start": 51.78,
+     "end": 52.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.36,
+   "end": 53.83,
+   "text": "É um pet seu?",
+   "words": [
+    {
+     "word": "É",
+     "start": 52.36,
+     "end": 52.62
+    },
+    {
+     "word": "um",
+     "start": 52.62,
+     "end": 53.12
+    },
+    {
+     "word": "pet",
+     "start": 53.12,
+     "end": 53.32
+    },
+    {
+     "word": "seu?",
+     "start": 53.32,
+     "end": 53.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.94,
+   "end": 55.13,
+   "text": "Um pet, um pet",
+   "words": [
+    {
+     "word": "Um",
+     "start": 53.94,
+     "end": 54.26
+    },
+    {
+     "word": "pet,",
+     "start": 54.26,
+     "end": 54.5
+    },
+    {
+     "word": "um",
+     "start": 54.6,
+     "end": 54.68
+    },
+    {
+     "word": "pet",
+     "start": 54.68,
+     "end": 55.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.9,
+   "end": 57.36,
+   "text": "Hoje eu te considero",
+   "words": [
+    {
+     "word": "Hoje",
+     "start": 55.9,
+     "end": 56.38
+    },
+    {
+     "word": "eu",
+     "start": 56.38,
+     "end": 56.84
+    },
+    {
+     "word": "te",
+     "start": 56.84,
+     "end": 56.92
+    },
+    {
+     "word": "considero",
+     "start": 56.92,
+     "end": 57.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.4,
+   "end": 58.51,
+   "text": "o meu amorzinho",
+   "words": [
+    {
+     "word": "o",
+     "start": 57.4,
+     "end": 57.54
+    },
+    {
+     "word": "meu",
+     "start": 57.54,
+     "end": 57.7
+    },
+    {
+     "word": "amorzinho",
+     "start": 57.7,
+     "end": 58.51
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
