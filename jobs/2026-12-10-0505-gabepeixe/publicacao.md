@@ -24,8 +24,8 @@
 - **Hashtags:** #gabepeixe #japao #r34 #gtr #cortesdelive #shorts
 - **Thumbnail:** Gabe com o R34 + texto "É NOSSO"
 
-## 05: 450 mil pessoas assistindo
-- **Título:** "450 MIL PESSOAS ASSISTINDO" 📈 gabepeixe
-- **Descrição:** O Gabe descobre os números da live da compra do R34: 100 mil ao vivo e quase meio milhão somando as lives. Créditos: gabepeixe – https://kick.com/gabepeixe
+## 05: 100 mil pessoas viram a compra
+- **Título:** "100 MIL PESSOAS VIRAM A COMPRA" 📈 gabepeixe
+- **Descrição:** O Gabe descobre os números da live da compra do R34: 100 mil pessoas ao vivo, e a garagem do Kobata ganhando milhares de seguidores. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #r34 #gtr #cortesdelive #shorts #kick
-- **Thumbnail:** Contador + texto "450 MIL"
+- **Thumbnail:** Contador + texto "100 MIL"
