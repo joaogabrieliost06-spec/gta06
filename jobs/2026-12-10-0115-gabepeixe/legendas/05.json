@@ -1,0 +1,782 @@
+{
+ "segments": [
+  {
+   "start": 0.99,
+   "end": 2.93,
+   "text": "vou fazer ele se ferrar, mano, eu vou fazer ele",
+   "words": [
+    {
+     "word": "vou",
+     "start": 0.99,
+     "end": 1.11
+    },
+    {
+     "word": "fazer",
+     "start": 1.11,
+     "end": 1.31
+    },
+    {
+     "word": "ele",
+     "start": 1.31,
+     "end": 1.47
+    },
+    {
+     "word": "se",
+     "start": 1.47,
+     "end": 1.53
+    },
+    {
+     "word": "ferrar,",
+     "start": 1.53,
+     "end": 1.83
+    },
+    {
+     "word": "mano,",
+     "start": 1.97,
+     "end": 2.05
+    },
+    {
+     "word": "eu",
+     "start": 2.31,
+     "end": 2.53
+    },
+    {
+     "word": "vou",
+     "start": 2.53,
+     "end": 2.67
+    },
+    {
+     "word": "fazer",
+     "start": 2.67,
+     "end": 2.85
+    },
+    {
+     "word": "ele",
+     "start": 2.85,
+     "end": 2.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.97,
+   "end": 3.93,
+   "text": "se ferrar, a gente vai fazer esse",
+   "words": [
+    {
+     "word": "se",
+     "start": 2.97,
+     "end": 3.09
+    },
+    {
+     "word": "ferrar,",
+     "start": 3.09,
+     "end": 3.29
+    },
+    {
+     "word": "a",
+     "start": 3.39,
+     "end": 3.45
+    },
+    {
+     "word": "gente",
+     "start": 3.45,
+     "end": 3.51
+    },
+    {
+     "word": "vai",
+     "start": 3.51,
+     "end": 3.65
+    },
+    {
+     "word": "fazer",
+     "start": 3.65,
+     "end": 3.85
+    },
+    {
+     "word": "esse",
+     "start": 3.85,
+     "end": 3.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.97,
+   "end": 4.92,
+   "text": "conteúdo aí, mano",
+   "words": [
+    {
+     "word": "conteúdo",
+     "start": 3.97,
+     "end": 4.33
+    },
+    {
+     "word": "aí,",
+     "start": 4.33,
+     "end": 4.51
+    },
+    {
+     "word": "mano",
+     "start": 4.59,
+     "end": 4.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.6,
+   "end": 6.6,
+   "text": "vou botar 50 mil",
+   "words": [
+    {
+     "word": "vou",
+     "start": 5.6,
+     "end": 5.76
+    },
+    {
+     "word": "botar",
+     "start": 5.76,
+     "end": 6.06
+    },
+    {
+     "word": "50",
+     "start": 6.06,
+     "end": 6.36
+    },
+    {
+     "word": "mil",
+     "start": 6.36,
+     "end": 6.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.64,
+   "end": 7.94,
+   "text": "a mais no bid",
+   "words": [
+    {
+     "word": "a",
+     "start": 6.64,
+     "end": 6.8
+    },
+    {
+     "word": "mais",
+     "start": 6.8,
+     "end": 6.98
+    },
+    {
+     "word": "no",
+     "start": 6.98,
+     "end": 7.409
+    },
+    {
+     "word": "bid",
+     "start": 7.409,
+     "end": 7.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.98,
+   "end": 8.61,
+   "text": "do carro",
+   "words": [
+    {
+     "word": "do",
+     "start": 7.98,
+     "end": 8.1
+    },
+    {
+     "word": "carro",
+     "start": 8.1,
+     "end": 8.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.01,
+   "end": 9.71,
+   "text": "fazer ele pagar mais",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 9.01,
+     "end": 9.23
+    },
+    {
+     "word": "ele",
+     "start": 9.23,
+     "end": 9.33
+    },
+    {
+     "word": "pagar",
+     "start": 9.33,
+     "end": 9.53
+    },
+    {
+     "word": "mais",
+     "start": 9.53,
+     "end": 9.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.75,
+   "end": 10.36,
+   "text": "caro",
+   "words": [
+    {
+     "word": "caro",
+     "start": 9.75,
+     "end": 10.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.51,
+   "end": 12.03,
+   "text": "mas eu também não",
+   "words": [
+    {
+     "word": "mas",
+     "start": 11.51,
+     "end": 11.71
+    },
+    {
+     "word": "eu",
+     "start": 11.71,
+     "end": 11.81
+    },
+    {
+     "word": "também",
+     "start": 11.81,
+     "end": 11.95
+    },
+    {
+     "word": "não",
+     "start": 11.95,
+     "end": 12.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.07,
+   "end": 13.09,
+   "text": "sei se eu vou levar ele ainda, eu",
+   "words": [
+    {
+     "word": "sei",
+     "start": 12.07,
+     "end": 12.19
+    },
+    {
+     "word": "se",
+     "start": 12.19,
+     "end": 12.29
+    },
+    {
+     "word": "eu",
+     "start": 12.29,
+     "end": 12.35
+    },
+    {
+     "word": "vou",
+     "start": 12.35,
+     "end": 12.43
+    },
+    {
+     "word": "levar",
+     "start": 12.43,
+     "end": 12.61
+    },
+    {
+     "word": "ele",
+     "start": 12.61,
+     "end": 12.79
+    },
+    {
+     "word": "ainda,",
+     "start": 12.79,
+     "end": 12.95
+    },
+    {
+     "word": "eu",
+     "start": 13.03,
+     "end": 13.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.13,
+   "end": 14.48,
+   "text": "preciso ter 3 carros",
+   "words": [
+    {
+     "word": "preciso",
+     "start": 13.13,
+     "end": 13.37
+    },
+    {
+     "word": "ter",
+     "start": 13.37,
+     "end": 13.57
+    },
+    {
+     "word": "3",
+     "start": 13.57,
+     "end": 13.81
+    },
+    {
+     "word": "carros",
+     "start": 13.81,
+     "end": 14.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.57,
+   "end": 15.59,
+   "text": "pra escolher, se eu",
+   "words": [
+    {
+     "word": "pra",
+     "start": 14.57,
+     "end": 15.01
+    },
+    {
+     "word": "escolher,",
+     "start": 15.01,
+     "end": 15.35
+    },
+    {
+     "word": "se",
+     "start": 15.43,
+     "end": 15.53
+    },
+    {
+     "word": "eu",
+     "start": 15.53,
+     "end": 15.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.63,
+   "end": 16.15,
+   "text": "não gostar mais",
+   "words": [
+    {
+     "word": "não",
+     "start": 15.63,
+     "end": 15.71
+    },
+    {
+     "word": "gostar",
+     "start": 15.71,
+     "end": 16.01
+    },
+    {
+     "word": "mais",
+     "start": 16.01,
+     "end": 16.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.19,
+   "end": 17.01,
+   "text": "de nenhum, eu vou",
+   "words": [
+    {
+     "word": "de",
+     "start": 16.19,
+     "end": 16.27
+    },
+    {
+     "word": "nenhum,",
+     "start": 16.27,
+     "end": 16.53
+    },
+    {
+     "word": "eu",
+     "start": 16.81,
+     "end": 16.95
+    },
+    {
+     "word": "vou",
+     "start": 16.95,
+     "end": 17.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.05,
+   "end": 17.89,
+   "text": "olhar outro RX-7",
+   "words": [
+    {
+     "word": "olhar",
+     "start": 17.05,
+     "end": 17.21
+    },
+    {
+     "word": "outro",
+     "start": 17.21,
+     "end": 17.39
+    },
+    {
+     "word": "RX-7",
+     "start": 17.61,
+     "end": 17.89
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.93,
+   "end": 18.53,
+   "text": "também",
+   "words": [
+    {
+     "word": "também",
+     "start": 17.93,
+     "end": 18.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.33,
+   "end": 20.79,
+   "text": "aqui a gente",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 20.33,
+     "end": 20.61
+    },
+    {
+     "word": "a",
+     "start": 20.61,
+     "end": 20.73
+    },
+    {
+     "word": "gente",
+     "start": 20.73,
+     "end": 20.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.83,
+   "end": 21.8,
+   "text": "é inimigo, irmão",
+   "words": [
+    {
+     "word": "é",
+     "start": 20.83,
+     "end": 20.93
+    },
+    {
+     "word": "inimigo,",
+     "start": 20.93,
+     "end": 21.25
+    },
+    {
+     "word": "irmão",
+     "start": 21.35,
+     "end": 21.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.99,
+   "end": 22.59,
+   "text": "você vai",
+   "words": [
+    {
+     "word": "você",
+     "start": 21.99,
+     "end": 22.15
+    },
+    {
+     "word": "vai",
+     "start": 22.15,
+     "end": 22.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.29,
+   "end": 23.83,
+   "text": "não, a gente",
+   "words": [
+    {
+     "word": "não,",
+     "start": 23.29,
+     "end": 23.49
+    },
+    {
+     "word": "a",
+     "start": 23.59,
+     "end": 23.77
+    },
+    {
+     "word": "gente",
+     "start": 23.77,
+     "end": 23.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.87,
+   "end": 24.91,
+   "text": "é inimigo, hoje",
+   "words": [
+    {
+     "word": "é",
+     "start": 23.87,
+     "end": 23.97
+    },
+    {
+     "word": "inimigo,",
+     "start": 23.97,
+     "end": 24.31
+    },
+    {
+     "word": "hoje",
+     "start": 24.69,
+     "end": 24.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.95,
+   "end": 25.87,
+   "text": "nós somos inimigos",
+   "words": [
+    {
+     "word": "nós",
+     "start": 24.95,
+     "end": 25.11
+    },
+    {
+     "word": "somos",
+     "start": 25.11,
+     "end": 25.33
+    },
+    {
+     "word": "inimigos",
+     "start": 25.33,
+     "end": 25.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.91,
+   "end": 26.37,
+   "text": "amanhã amigos",
+   "words": [
+    {
+     "word": "amanhã",
+     "start": 25.91,
+     "end": 26.15
+    },
+    {
+     "word": "amigos",
+     "start": 26.15,
+     "end": 26.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.41,
+   "end": 27.01,
+   "text": "de novo",
+   "words": [
+    {
+     "word": "de",
+     "start": 26.41,
+     "end": 26.57
+    },
+    {
+     "word": "novo",
+     "start": 26.57,
+     "end": 27.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.96,
+   "end": 29.62,
+   "text": "hoje nós somos",
+   "words": [
+    {
+     "word": "hoje",
+     "start": 28.96,
+     "end": 29.22
+    },
+    {
+     "word": "nós",
+     "start": 29.22,
+     "end": 29.38
+    },
+    {
+     "word": "somos",
+     "start": 29.38,
+     "end": 29.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.66,
+   "end": 30.37,
+   "text": "inimigos",
+   "words": [
+    {
+     "word": "inimigos",
+     "start": 29.66,
+     "end": 30.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.04,
+   "end": 32.54,
+   "text": "hoje nós somos",
+   "words": [
+    {
+     "word": "hoje",
+     "start": 32.04,
+     "end": 32.24
+    },
+    {
+     "word": "nós",
+     "start": 32.24,
+     "end": 32.4
+    },
+    {
+     "word": "somos",
+     "start": 32.4,
+     "end": 32.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.58,
+   "end": 33.23,
+   "text": "inimigos",
+   "words": [
+    {
+     "word": "inimigos",
+     "start": 32.58,
+     "end": 33.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.8,
+   "end": 35.95,
+   "text": "não fala com inimigo",
+   "words": [
+    {
+     "word": "não",
+     "start": 34.8,
+     "end": 34.94
+    },
+    {
+     "word": "fala",
+     "start": 34.94,
+     "end": 35.2
+    },
+    {
+     "word": "com",
+     "start": 35.2,
+     "end": 35.3
+    },
+    {
+     "word": "inimigo",
+     "start": 35.3,
+     "end": 35.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.03,
+   "end": 38.26,
+   "text": "hoje nós somos inimigos",
+   "words": [
+    {
+     "word": "hoje",
+     "start": 37.03,
+     "end": 37.23
+    },
+    {
+     "word": "nós",
+     "start": 37.23,
+     "end": 37.35
+    },
+    {
+     "word": "somos",
+     "start": 37.35,
+     "end": 37.51
+    },
+    {
+     "word": "inimigos",
+     "start": 37.51,
+     "end": 38.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.09,
+   "end": 39.98,
+   "text": "fazer um trato",
+   "words": [
+    {
+     "word": "fazer",
+     "start": 39.09,
+     "end": 39.29
+    },
+    {
+     "word": "um",
+     "start": 39.29,
+     "end": 39.43
+    },
+    {
+     "word": "trato",
+     "start": 39.43,
+     "end": 39.98
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
