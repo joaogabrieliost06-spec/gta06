@@ -1,0 +1,260 @@
+{
+ "segments": [
+  {
+   "start": 12.25,
+   "end": 13.05,
+   "text": "Braboks começa a",
+   "words": [
+    {
+     "word": "Braboks",
+     "start": 12.25,
+     "end": 12.65
+    },
+    {
+     "word": "começa",
+     "start": 12.65,
+     "end": 12.85
+    },
+    {
+     "word": "a",
+     "start": 12.85,
+     "end": 13.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.09,
+   "end": 13.91,
+   "text": "pular com a gente",
+   "words": [
+    {
+     "word": "pular",
+     "start": 13.09,
+     "end": 13.21
+    },
+    {
+     "word": "com",
+     "start": 13.21,
+     "end": 13.47
+    },
+    {
+     "word": "a",
+     "start": 13.47,
+     "end": 13.59
+    },
+    {
+     "word": "gente",
+     "start": 13.59,
+     "end": 13.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.95,
+   "end": 16.13,
+   "text": "eu fui lá cair",
+   "words": [
+    {
+     "word": "eu",
+     "start": 13.95,
+     "end": 14.01
+    },
+    {
+     "word": "fui",
+     "start": 14.01,
+     "end": 15.83
+    },
+    {
+     "word": "lá",
+     "start": 15.83,
+     "end": 15.97
+    },
+    {
+     "word": "cair",
+     "start": 15.97,
+     "end": 16.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.17,
+   "end": 16.99,
+   "text": "no teu casaco",
+   "words": [
+    {
+     "word": "no",
+     "start": 16.17,
+     "end": 16.29
+    },
+    {
+     "word": "teu",
+     "start": 16.29,
+     "end": 16.43
+    },
+    {
+     "word": "casaco",
+     "start": 16.43,
+     "end": 16.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.03,
+   "end": 17.72,
+   "text": "mano, eu vi",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 17.03,
+     "end": 17.15
+    },
+    {
+     "word": "eu",
+     "start": 17.17,
+     "end": 17.27
+    },
+    {
+     "word": "vi",
+     "start": 17.27,
+     "end": 17.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.23,
+   "end": 18.95,
+   "text": "cê pulou, cê foi",
+   "words": [
+    {
+     "word": "cê",
+     "start": 18.23,
+     "end": 18.33
+    },
+    {
+     "word": "pulou,",
+     "start": 18.33,
+     "end": 18.69
+    },
+    {
+     "word": "cê",
+     "start": 18.77,
+     "end": 18.87
+    },
+    {
+     "word": "foi",
+     "start": 18.87,
+     "end": 18.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.99,
+   "end": 19.8,
+   "text": "abraçar",
+   "words": [
+    {
+     "word": "abraçar",
+     "start": 18.99,
+     "end": 19.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.73,
+   "end": 23.17,
+   "text": "cê viu",
+   "words": [
+    {
+     "word": "cê",
+     "start": 21.73,
+     "end": 22.63
+    },
+    {
+     "word": "viu",
+     "start": 22.74,
+     "end": 23.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.33,
+   "end": 49.19,
+   "text": "Não, eu tô pensando",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 48.33,
+     "end": 48.51
+    },
+    {
+     "word": "eu",
+     "start": 48.65,
+     "end": 48.7
+    },
+    {
+     "word": "tô",
+     "start": 48.7,
+     "end": 48.75
+    },
+    {
+     "word": "pensando",
+     "start": 48.75,
+     "end": 49.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.23,
+   "end": 49.83,
+   "text": "aqui",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 49.23,
+     "end": 49.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.09,
+   "end": 51.27,
+   "text": "peraí",
+   "words": [
+    {
+     "word": "peraí",
+     "start": 50.09,
+     "end": 51.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 51.31,
+   "end": 52.14,
+   "text": "peraí, peraí",
+   "words": [
+    {
+     "word": "peraí,",
+     "start": 51.31,
+     "end": 51.55
+    },
+    {
+     "word": "peraí",
+     "start": 51.67,
+     "end": 52.14
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

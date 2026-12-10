@@ -1,0 +1,743 @@
+{
+ "segments": [
+  {
+   "start": 2.79,
+   "end": 5.17,
+   "text": "Coringadas, é zero",
+   "words": [
+    {
+     "word": "Coringadas,",
+     "start": 2.79,
+     "end": 3.51
+    },
+    {
+     "word": "é",
+     "start": 3.83,
+     "end": 4.65
+    },
+    {
+     "word": "zero",
+     "start": 4.65,
+     "end": 5.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.21,
+   "end": 6.25,
+   "text": "a chance do",
+   "words": [
+    {
+     "word": "a",
+     "start": 5.21,
+     "end": 5.83
+    },
+    {
+     "word": "chance",
+     "start": 5.83,
+     "end": 6.11
+    },
+    {
+     "word": "do",
+     "start": 6.11,
+     "end": 6.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.29,
+   "end": 6.85,
+   "text": "seu carro sair",
+   "words": [
+    {
+     "word": "seu",
+     "start": 6.29,
+     "end": 6.39
+    },
+    {
+     "word": "carro",
+     "start": 6.39,
+     "end": 6.65
+    },
+    {
+     "word": "sair",
+     "start": 6.65,
+     "end": 6.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.89,
+   "end": 7.96,
+   "text": "pra rua amanhã",
+   "words": [
+    {
+     "word": "pra",
+     "start": 6.89,
+     "end": 7.05
+    },
+    {
+     "word": "rua",
+     "start": 7.05,
+     "end": 7.29
+    },
+    {
+     "word": "amanhã",
+     "start": 7.29,
+     "end": 7.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.64,
+   "end": 11.31,
+   "text": "infelizmente. Mesmo",
+   "words": [
+    {
+     "word": "infelizmente.",
+     "start": 9.64,
+     "end": 10.46
+    },
+    {
+     "word": "Mesmo",
+     "start": 10.61,
+     "end": 11.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.35,
+   "end": 11.95,
+   "text": "pago?",
+   "words": [
+    {
+     "word": "pago?",
+     "start": 11.35,
+     "end": 11.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.01,
+   "end": 13.24,
+   "text": "Hã? Mesmo pago?",
+   "words": [
+    {
+     "word": "Hã?",
+     "start": 12.01,
+     "end": 12.21
+    },
+    {
+     "word": "Mesmo",
+     "start": 12.31,
+     "end": 12.65
+    },
+    {
+     "word": "pago?",
+     "start": 12.65,
+     "end": 13.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.31,
+   "end": 13.91,
+   "text": "Então",
+   "words": [
+    {
+     "word": "Então",
+     "start": 13.31,
+     "end": 13.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.3,
+   "end": 17.7,
+   "text": "parece que amanhã",
+   "words": [
+    {
+     "word": "parece",
+     "start": 15.3,
+     "end": 16.08
+    },
+    {
+     "word": "que",
+     "start": 16.08,
+     "end": 16.7
+    },
+    {
+     "word": "amanhã",
+     "start": 16.7,
+     "end": 17.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.74,
+   "end": 18.46,
+   "text": "não consegue fazer",
+   "words": [
+    {
+     "word": "não",
+     "start": 17.74,
+     "end": 17.88
+    },
+    {
+     "word": "consegue",
+     "start": 17.88,
+     "end": 18.24
+    },
+    {
+     "word": "fazer",
+     "start": 18.24,
+     "end": 18.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.5,
+   "end": 19.49,
+   "text": "o pagamento",
+   "words": [
+    {
+     "word": "o",
+     "start": 18.5,
+     "end": 18.62
+    },
+    {
+     "word": "pagamento",
+     "start": 18.62,
+     "end": 19.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.14,
+   "end": 26.0,
+   "text": "Confirma com ele",
+   "words": [
+    {
+     "word": "Confirma",
+     "start": 25.14,
+     "end": 25.7
+    },
+    {
+     "word": "com",
+     "start": 25.7,
+     "end": 25.86
+    },
+    {
+     "word": "ele",
+     "start": 25.86,
+     "end": 26.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.04,
+   "end": 26.74,
+   "text": "de novo pra te",
+   "words": [
+    {
+     "word": "de",
+     "start": 26.04,
+     "end": 26.18
+    },
+    {
+     "word": "novo",
+     "start": 26.18,
+     "end": 26.4
+    },
+    {
+     "word": "pra",
+     "start": 26.4,
+     "end": 26.62
+    },
+    {
+     "word": "te",
+     "start": 26.62,
+     "end": 26.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.78,
+   "end": 27.4,
+   "text": "explicar certinho",
+   "words": [
+    {
+     "word": "explicar",
+     "start": 26.78,
+     "end": 27.04
+    },
+    {
+     "word": "certinho",
+     "start": 27.04,
+     "end": 27.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.44,
+   "end": 28.6,
+   "text": "os detalhes. O",
+   "words": [
+    {
+     "word": "os",
+     "start": 27.44,
+     "end": 27.54
+    },
+    {
+     "word": "detalhes.",
+     "start": 27.54,
+     "end": 28.04
+    },
+    {
+     "word": "O",
+     "start": 28.22,
+     "end": 28.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.64,
+   "end": 29.88,
+   "text": "seu, ele falou",
+   "words": [
+    {
+     "word": "seu,",
+     "start": 28.64,
+     "end": 29.04
+    },
+    {
+     "word": "ele",
+     "start": 29.1,
+     "end": 29.64
+    },
+    {
+     "word": "falou",
+     "start": 29.64,
+     "end": 29.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.92,
+   "end": 31.14,
+   "text": "que vai, o",
+   "words": [
+    {
+     "word": "que",
+     "start": 29.92,
+     "end": 30.16
+    },
+    {
+     "word": "vai,",
+     "start": 30.16,
+     "end": 30.7
+    },
+    {
+     "word": "o",
+     "start": 30.9,
+     "end": 31.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.18,
+   "end": 32.02,
+   "text": "seu, do Gabe Peixe",
+   "words": [
+    {
+     "word": "seu,",
+     "start": 31.18,
+     "end": 31.4
+    },
+    {
+     "word": "do",
+     "start": 31.4,
+     "end": 31.52
+    },
+    {
+     "word": "Gabe",
+     "start": 31.52,
+     "end": 31.82
+    },
+    {
+     "word": "Peixe",
+     "start": 31.82,
+     "end": 32.02
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.06,
+   "end": 32.52,
+   "text": "ele vai fazer",
+   "words": [
+    {
+     "word": "ele",
+     "start": 32.06,
+     "end": 32.2
+    },
+    {
+     "word": "vai",
+     "start": 32.2,
+     "end": 32.32
+    },
+    {
+     "word": "fazer",
+     "start": 32.32,
+     "end": 32.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.56,
+   "end": 34.74,
+   "text": "uma revisão pra sair",
+   "words": [
+    {
+     "word": "uma",
+     "start": 32.56,
+     "end": 33.1
+    },
+    {
+     "word": "revisão",
+     "start": 33.1,
+     "end": 34.4
+    },
+    {
+     "word": "pra",
+     "start": 34.4,
+     "end": 34.54
+    },
+    {
+     "word": "sair",
+     "start": 34.54,
+     "end": 34.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.78,
+   "end": 35.7,
+   "text": "pra rua amanhã. Tá",
+   "words": [
+    {
+     "word": "pra",
+     "start": 34.78,
+     "end": 34.9
+    },
+    {
+     "word": "rua",
+     "start": 34.9,
+     "end": 35.12
+    },
+    {
+     "word": "amanhã.",
+     "start": 35.12,
+     "end": 35.5
+    },
+    {
+     "word": "Tá",
+     "start": 35.5,
+     "end": 35.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.74,
+   "end": 37.12,
+   "text": "bom? Beleza?",
+   "words": [
+    {
+     "word": "bom?",
+     "start": 35.74,
+     "end": 35.96
+    },
+    {
+     "word": "Beleza?",
+     "start": 36.11,
+     "end": 37.12
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.22,
+   "end": 39.29,
+   "text": "Beleza?",
+   "words": [
+    {
+     "word": "Beleza?",
+     "start": 38.22,
+     "end": 39.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.54,
+   "end": 41.72,
+   "text": "vamos ver o resultado da revisão",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 40.54,
+     "end": 40.74
+    },
+    {
+     "word": "ver",
+     "start": 40.74,
+     "end": 40.88
+    },
+    {
+     "word": "o",
+     "start": 40.88,
+     "end": 40.94
+    },
+    {
+     "word": "resultado",
+     "start": 40.94,
+     "end": 41.24
+    },
+    {
+     "word": "da",
+     "start": 41.24,
+     "end": 41.34
+    },
+    {
+     "word": "revisão",
+     "start": 41.34,
+     "end": 41.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.76,
+   "end": 42.26,
+   "text": "também, né?",
+   "words": [
+    {
+     "word": "também,",
+     "start": 41.76,
+     "end": 42.02
+    },
+    {
+     "word": "né?",
+     "start": 42.08,
+     "end": 42.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.3,
+   "end": 42.88,
+   "text": "Claro, claro",
+   "words": [
+    {
+     "word": "Claro,",
+     "start": 42.3,
+     "end": 42.58
+    },
+    {
+     "word": "claro",
+     "start": 42.72,
+     "end": 42.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.92,
+   "end": 43.4,
+   "text": "com certeza",
+   "words": [
+    {
+     "word": "com",
+     "start": 42.92,
+     "end": 43.055
+    },
+    {
+     "word": "certeza",
+     "start": 43.055,
+     "end": 43.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.44,
+   "end": 44.54,
+   "text": "Se for ruim pro carro, eu quero",
+   "words": [
+    {
+     "word": "Se",
+     "start": 43.44,
+     "end": 43.56
+    },
+    {
+     "word": "for",
+     "start": 43.56,
+     "end": 43.7
+    },
+    {
+     "word": "ruim",
+     "start": 43.7,
+     "end": 43.92
+    },
+    {
+     "word": "pro",
+     "start": 43.92,
+     "end": 44.08
+    },
+    {
+     "word": "carro,",
+     "start": 44.08,
+     "end": 44.3
+    },
+    {
+     "word": "eu",
+     "start": 44.34,
+     "end": 44.44
+    },
+    {
+     "word": "quero",
+     "start": 44.44,
+     "end": 44.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.58,
+   "end": 45.28,
+   "text": "nem fazer besteira",
+   "words": [
+    {
+     "word": "nem",
+     "start": 44.58,
+     "end": 44.68
+    },
+    {
+     "word": "fazer",
+     "start": 44.68,
+     "end": 44.88
+    },
+    {
+     "word": "besteira",
+     "start": 44.88,
+     "end": 45.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.32,
+   "end": 45.92,
+   "text": "não",
+   "words": [
+    {
+     "word": "não",
+     "start": 45.32,
+     "end": 45.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.4,
+   "end": 48.92,
+   "text": "Se vocês",
+   "words": [
+    {
+     "word": "Se",
+     "start": 48.4,
+     "end": 48.68
+    },
+    {
+     "word": "vocês",
+     "start": 48.68,
+     "end": 48.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.96,
+   "end": 49.98,
+   "text": "quiserem ir amanhã",
+   "words": [
+    {
+     "word": "quiserem",
+     "start": 48.96,
+     "end": 49.58
+    },
+    {
+     "word": "ir",
+     "start": 49.58,
+     "end": 49.72
+    },
+    {
+     "word": "amanhã",
+     "start": 49.72,
+     "end": 49.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 50.02,
+   "end": 51.23,
+   "text": "de manhã pra acompanhar",
+   "words": [
+    {
+     "word": "de",
+     "start": 50.02,
+     "end": 50.08
+    },
+    {
+     "word": "manhã",
+     "start": 50.08,
+     "end": 50.32
+    },
+    {
+     "word": "pra",
+     "start": 50.32,
+     "end": 50.44
+    },
+    {
+     "word": "acompanhar",
+     "start": 50.44,
+     "end": 51.23
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
