@@ -1,0 +1,877 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.54,
+   "text": "A mulher tá",
+   "words": [
+    {
+     "word": "A",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "word": "mulher",
+     "start": 0.22,
+     "end": 0.44
+    },
+    {
+     "word": "tá",
+     "start": 0.44,
+     "end": 0.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 0.58,
+   "end": 1.54,
+   "text": "rodando um pião aqui",
+   "words": [
+    {
+     "word": "rodando",
+     "start": 0.58,
+     "end": 0.92
+    },
+    {
+     "word": "um",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "word": "pião",
+     "start": 1.06,
+     "end": 1.36
+    },
+    {
+     "word": "aqui",
+     "start": 1.36,
+     "end": 1.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.58,
+   "end": 2.98,
+   "text": "na minha frente, mano!",
+   "words": [
+    {
+     "word": "na",
+     "start": 1.58,
+     "end": 1.7
+    },
+    {
+     "word": "minha",
+     "start": 1.7,
+     "end": 1.84
+    },
+    {
+     "word": "frente,",
+     "start": 1.84,
+     "end": 2.16
+    },
+    {
+     "word": "mano!",
+     "start": 2.42,
+     "end": 2.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.02,
+   "end": 4.16,
+   "text": "Eu acho que foi bom tá",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 3.02,
+     "end": 3.3
+    },
+    {
+     "word": "acho",
+     "start": 3.3,
+     "end": 3.5
+    },
+    {
+     "word": "que",
+     "start": 3.5,
+     "end": 3.62
+    },
+    {
+     "word": "foi",
+     "start": 3.62,
+     "end": 3.78
+    },
+    {
+     "word": "bom",
+     "start": 3.78,
+     "end": 4.06
+    },
+    {
+     "word": "tá",
+     "start": 4.06,
+     "end": 4.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.2,
+   "end": 5.31,
+   "text": "indo pra outro caminho",
+   "words": [
+    {
+     "word": "indo",
+     "start": 4.2,
+     "end": 4.34
+    },
+    {
+     "word": "pra",
+     "start": 4.34,
+     "end": 4.5
+    },
+    {
+     "word": "outro",
+     "start": 4.5,
+     "end": 4.64
+    },
+    {
+     "word": "caminho",
+     "start": 4.64,
+     "end": 5.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.98,
+   "end": 7.42,
+   "text": "A ideia do soco",
+   "words": [
+    {
+     "word": "A",
+     "start": 5.98,
+     "end": 6.42
+    },
+    {
+     "word": "ideia",
+     "start": 6.42,
+     "end": 6.74
+    },
+    {
+     "word": "do",
+     "start": 6.74,
+     "end": 6.96
+    },
+    {
+     "word": "soco",
+     "start": 6.96,
+     "end": 7.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.46,
+   "end": 8.31,
+   "text": "da parada",
+   "words": [
+    {
+     "word": "da",
+     "start": 7.46,
+     "end": 7.54
+    },
+    {
+     "word": "parada",
+     "start": 7.54,
+     "end": 8.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.06,
+   "end": 10.29,
+   "text": "começou assim Agora",
+   "words": [
+    {
+     "word": "começou",
+     "start": 9.06,
+     "end": 9.26
+    },
+    {
+     "word": "assim",
+     "start": 9.26,
+     "end": 9.58
+    },
+    {
+     "word": "Agora",
+     "start": 9.58,
+     "end": 10.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.33,
+   "end": 10.85,
+   "text": "tem uma mulher",
+   "words": [
+    {
+     "word": "tem",
+     "start": 10.33,
+     "end": 10.53
+    },
+    {
+     "word": "uma",
+     "start": 10.53,
+     "end": 10.65
+    },
+    {
+     "word": "mulher",
+     "start": 10.65,
+     "end": 10.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.89,
+   "end": 11.75,
+   "text": "de cabeça pra baixo",
+   "words": [
+    {
+     "word": "de",
+     "start": 10.89,
+     "end": 11.03
+    },
+    {
+     "word": "cabeça",
+     "start": 11.03,
+     "end": 11.35
+    },
+    {
+     "word": "pra",
+     "start": 11.35,
+     "end": 11.57
+    },
+    {
+     "word": "baixo",
+     "start": 11.57,
+     "end": 11.75
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.79,
+   "end": 12.69,
+   "text": "atrás de você nesse",
+   "words": [
+    {
+     "word": "atrás",
+     "start": 11.79,
+     "end": 12.01
+    },
+    {
+     "word": "de",
+     "start": 12.01,
+     "end": 12.23
+    },
+    {
+     "word": "você",
+     "start": 12.23,
+     "end": 12.51
+    },
+    {
+     "word": "nesse",
+     "start": 12.51,
+     "end": 12.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.73,
+   "end": 14.06,
+   "text": "momento Essa",
+   "words": [
+    {
+     "word": "momento",
+     "start": 12.73,
+     "end": 13.13
+    },
+    {
+     "word": "Essa",
+     "start": 13.13,
+     "end": 14.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.5,
+   "end": 15.36,
+   "text": "é a parada Essa",
+   "words": [
+    {
+     "word": "é",
+     "start": 14.5,
+     "end": 14.6
+    },
+    {
+     "word": "a",
+     "start": 14.6,
+     "end": 14.74
+    },
+    {
+     "word": "parada",
+     "start": 14.74,
+     "end": 15.16
+    },
+    {
+     "word": "Essa",
+     "start": 15.16,
+     "end": 15.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.4,
+   "end": 17.72,
+   "text": "a parada, tinha",
+   "words": [
+    {
+     "word": "a",
+     "start": 15.4,
+     "end": 17.24
+    },
+    {
+     "word": "parada,",
+     "start": 17.24,
+     "end": 17.36
+    },
+    {
+     "word": "tinha",
+     "start": 17.64,
+     "end": 17.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.76,
+   "end": 18.65,
+   "text": "visto não",
+   "words": [
+    {
+     "word": "visto",
+     "start": 17.76,
+     "end": 18.1
+    },
+    {
+     "word": "não",
+     "start": 18.1,
+     "end": 18.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.74,
+   "end": 22.8,
+   "text": "Mano, a mulher virou",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 21.74,
+     "end": 22.18
+    },
+    {
+     "word": "a",
+     "start": 22.3,
+     "end": 22.35
+    },
+    {
+     "word": "mulher",
+     "start": 22.35,
+     "end": 22.52
+    },
+    {
+     "word": "virou",
+     "start": 22.52,
+     "end": 22.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.84,
+   "end": 23.69,
+   "text": "um pião",
+   "words": [
+    {
+     "word": "um",
+     "start": 22.84,
+     "end": 23.02
+    },
+    {
+     "word": "pião",
+     "start": 23.02,
+     "end": 23.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.66,
+   "end": 25.88,
+   "text": "Era tudo, era só",
+   "words": [
+    {
+     "word": "Era",
+     "start": 24.66,
+     "end": 25.1
+    },
+    {
+     "word": "tudo,",
+     "start": 25.1,
+     "end": 25.38
+    },
+    {
+     "word": "era",
+     "start": 25.5,
+     "end": 25.66
+    },
+    {
+     "word": "só",
+     "start": 25.66,
+     "end": 25.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.92,
+   "end": 26.64,
+   "text": "do chute",
+   "words": [
+    {
+     "word": "do",
+     "start": 25.92,
+     "end": 26.08
+    },
+    {
+     "word": "chute",
+     "start": 26.08,
+     "end": 26.64
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.68,
+   "end": 27.26,
+   "text": "da academia",
+   "words": [
+    {
+     "word": "da",
+     "start": 26.68,
+     "end": 26.86
+    },
+    {
+     "word": "academia",
+     "start": 26.86,
+     "end": 27.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.3,
+   "end": 28.3,
+   "text": "Estagiário, não para",
+   "words": [
+    {
+     "word": "Estagiário,",
+     "start": 27.3,
+     "end": 27.86
+    },
+    {
+     "word": "não",
+     "start": 28.0,
+     "end": 28.05
+    },
+    {
+     "word": "para",
+     "start": 28.05,
+     "end": 28.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.34,
+   "end": 28.88,
+   "text": "de bater esse",
+   "words": [
+    {
+     "word": "de",
+     "start": 28.34,
+     "end": 28.48
+    },
+    {
+     "word": "bater",
+     "start": 28.48,
+     "end": 28.76
+    },
+    {
+     "word": "esse",
+     "start": 28.76,
+     "end": 28.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.92,
+   "end": 30.49,
+   "text": "pandeiro, mano Ela",
+   "words": [
+    {
+     "word": "pandeiro,",
+     "start": 28.92,
+     "end": 29.4
+    },
+    {
+     "word": "mano",
+     "start": 29.48,
+     "end": 29.6
+    },
+    {
+     "word": "Ela",
+     "start": 29.6,
+     "end": 30.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.74,
+   "end": 31.55,
+   "text": "virou peão e ela",
+   "words": [
+    {
+     "word": "virou",
+     "start": 30.74,
+     "end": 31.12
+    },
+    {
+     "word": "peão",
+     "start": 31.12,
+     "end": 31.38
+    },
+    {
+     "word": "e",
+     "start": 31.38,
+     "end": 31.5
+    },
+    {
+     "word": "ela",
+     "start": 31.5,
+     "end": 31.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.56,
+   "end": 32.19,
+   "text": "passou!",
+   "words": [
+    {
+     "word": "passou!",
+     "start": 31.56,
+     "end": 32.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.43,
+   "end": 38.06,
+   "text": "Porradaria!",
+   "words": [
+    {
+     "word": "Porradaria!",
+     "start": 37.43,
+     "end": 38.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.38,
+   "end": 39.14,
+   "text": "Não é boa hora",
+   "words": [
+    {
+     "word": "Não",
+     "start": 38.38,
+     "end": 38.66
+    },
+    {
+     "word": "é",
+     "start": 38.66,
+     "end": 38.8
+    },
+    {
+     "word": "boa",
+     "start": 38.8,
+     "end": 38.98
+    },
+    {
+     "word": "hora",
+     "start": 38.98,
+     "end": 39.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.18,
+   "end": 40.21,
+   "text": "de sair fora não!",
+   "words": [
+    {
+     "word": "de",
+     "start": 39.18,
+     "end": 39.28
+    },
+    {
+     "word": "sair",
+     "start": 39.28,
+     "end": 39.46
+    },
+    {
+     "word": "fora",
+     "start": 39.46,
+     "end": 39.74
+    },
+    {
+     "word": "não!",
+     "start": 39.74,
+     "end": 40.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.56,
+   "end": 42.28,
+   "text": "Tomei um susto",
+   "words": [
+    {
+     "word": "Tomei",
+     "start": 41.56,
+     "end": 41.94
+    },
+    {
+     "word": "um",
+     "start": 41.94,
+     "end": 42.02
+    },
+    {
+     "word": "susto",
+     "start": 42.02,
+     "end": 42.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.32,
+   "end": 42.88,
+   "text": "a mulher veio quase",
+   "words": [
+    {
+     "word": "a",
+     "start": 42.32,
+     "end": 42.38
+    },
+    {
+     "word": "mulher",
+     "start": 42.38,
+     "end": 42.54
+    },
+    {
+     "word": "veio",
+     "start": 42.54,
+     "end": 42.68
+    },
+    {
+     "word": "quase",
+     "start": 42.68,
+     "end": 42.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.92,
+   "end": 44.21,
+   "text": "com a bunda na minha cara!",
+   "words": [
+    {
+     "word": "com",
+     "start": 42.92,
+     "end": 43.06
+    },
+    {
+     "word": "a",
+     "start": 43.06,
+     "end": 43.14
+    },
+    {
+     "word": "bunda",
+     "start": 43.14,
+     "end": 43.38
+    },
+    {
+     "word": "na",
+     "start": 43.38,
+     "end": 43.48
+    },
+    {
+     "word": "minha",
+     "start": 43.48,
+     "end": 43.62
+    },
+    {
+     "word": "cara!",
+     "start": 43.62,
+     "end": 44.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.62,
+   "end": 45.75,
+   "text": "Mas acho que acabou!",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 44.62,
+     "end": 45.0
+    },
+    {
+     "word": "acho",
+     "start": 45.0,
+     "end": 45.18
+    },
+    {
+     "word": "que",
+     "start": 45.18,
+     "end": 45.24
+    },
+    {
+     "word": "acabou!",
+     "start": 45.24,
+     "end": 45.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.92,
+   "end": 46.73,
+   "text": "Acabou, acabou",
+   "words": [
+    {
+     "word": "Acabou,",
+     "start": 45.92,
+     "end": 46.3
+    },
+    {
+     "word": "acabou",
+     "start": 46.34,
+     "end": 46.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.41,
+   "end": 49.203,
+   "text": "Vamos tomar um chute",
+   "words": [
+    {
+     "word": "Vamos",
+     "start": 48.41,
+     "end": 48.75
+    },
+    {
+     "word": "tomar",
+     "start": 48.75,
+     "end": 48.91
+    },
+    {
+     "word": "um",
+     "start": 48.91,
+     "end": 49.03
+    },
+    {
+     "word": "chute",
+     "start": 49.03,
+     "end": 49.203
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.243,
+   "end": 49.77,
+   "text": "na bunda pra sair",
+   "words": [
+    {
+     "word": "na",
+     "start": 49.243,
+     "end": 49.35
+    },
+    {
+     "word": "bunda",
+     "start": 49.35,
+     "end": 49.57
+    },
+    {
+     "word": "pra",
+     "start": 49.59,
+     "end": 49.71
+    },
+    {
+     "word": "sair",
+     "start": 49.71,
+     "end": 49.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.81,
+   "end": 50.5,
+   "text": "daqui!",
+   "words": [
+    {
+     "word": "daqui!",
+     "start": 49.81,
+     "end": 50.5
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
