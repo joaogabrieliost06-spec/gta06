@@ -1,0 +1,668 @@
+{
+ "segments": [
+  {
+   "start": 3.91,
+   "end": 5.03,
+   "text": "Pô, sopinha do Olive",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 3.91,
+     "end": 4.13
+    },
+    {
+     "word": "sopinha",
+     "start": 4.33,
+     "end": 4.79
+    },
+    {
+     "word": "do",
+     "start": 4.79,
+     "end": 4.89
+    },
+    {
+     "word": "Olive",
+     "start": 4.89,
+     "end": 5.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.07,
+   "end": 6.28,
+   "text": "Garden, lá, boa",
+   "words": [
+    {
+     "word": "Garden,",
+     "start": 5.07,
+     "end": 5.47
+    },
+    {
+     "word": "lá,",
+     "start": 5.51,
+     "end": 5.71
+    },
+    {
+     "word": "boa",
+     "start": 5.83,
+     "end": 6.28
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.03,
+   "end": 8.24,
+   "text": "não tomou? Não?",
+   "words": [
+    {
+     "word": "não",
+     "start": 7.03,
+     "end": 7.19
+    },
+    {
+     "word": "tomou?",
+     "start": 7.19,
+     "end": 7.81
+    },
+    {
+     "word": "Não?",
+     "start": 7.81,
+     "end": 8.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.37,
+   "end": 9.07,
+   "text": "Não? Era bom",
+   "words": [
+    {
+     "word": "Não?",
+     "start": 8.37,
+     "end": 8.61
+    },
+    {
+     "word": "Era",
+     "start": 8.61,
+     "end": 8.93
+    },
+    {
+     "word": "bom",
+     "start": 8.93,
+     "end": 9.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.11,
+   "end": 11.93,
+   "text": "pra caramba. Eu gosto",
+   "words": [
+    {
+     "word": "pra",
+     "start": 9.11,
+     "end": 9.25
+    },
+    {
+     "word": "caramba.",
+     "start": 9.25,
+     "end": 9.75
+    },
+    {
+     "word": "Eu",
+     "start": 9.75,
+     "end": 10.15
+    },
+    {
+     "word": "gosto",
+     "start": 10.15,
+     "end": 11.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.97,
+   "end": 12.55,
+   "text": "de sopa de ervilha",
+   "words": [
+    {
+     "word": "de",
+     "start": 11.97,
+     "end": 12.05
+    },
+    {
+     "word": "sopa",
+     "start": 12.05,
+     "end": 12.19
+    },
+    {
+     "word": "de",
+     "start": 12.19,
+     "end": 12.33
+    },
+    {
+     "word": "ervilha",
+     "start": 12.33,
+     "end": 12.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.59,
+   "end": 13.19,
+   "text": "na real",
+   "words": [
+    {
+     "word": "na",
+     "start": 12.59,
+     "end": 12.71
+    },
+    {
+     "word": "real",
+     "start": 12.71,
+     "end": 13.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.21,
+   "end": 18.94,
+   "text": "Que",
+   "words": [
+    {
+     "word": "Que",
+     "start": 18.21,
+     "end": 18.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.68,
+   "end": 23.85,
+   "text": "choro, mano",
+   "words": [
+    {
+     "word": "choro,",
+     "start": 22.68,
+     "end": 23.2
+    },
+    {
+     "word": "mano",
+     "start": 23.44,
+     "end": 23.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.76,
+   "end": 25.7,
+   "text": "Ervilha é o bagulho",
+   "words": [
+    {
+     "word": "Ervilha",
+     "start": 24.76,
+     "end": 25.2
+    },
+    {
+     "word": "é",
+     "start": 25.2,
+     "end": 25.38
+    },
+    {
+     "word": "o",
+     "start": 25.38,
+     "end": 25.5
+    },
+    {
+     "word": "bagulho",
+     "start": 25.5,
+     "end": 25.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.74,
+   "end": 26.24,
+   "text": "mais escroto",
+   "words": [
+    {
+     "word": "mais",
+     "start": 25.74,
+     "end": 25.96
+    },
+    {
+     "word": "escroto",
+     "start": 25.96,
+     "end": 26.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.28,
+   "end": 27.87,
+   "text": "possível. Mais o quê?",
+   "words": [
+    {
+     "word": "possível.",
+     "start": 26.28,
+     "end": 26.8
+    },
+    {
+     "word": "Mais",
+     "start": 26.8,
+     "end": 27.34
+    },
+    {
+     "word": "o",
+     "start": 27.34,
+     "end": 27.54
+    },
+    {
+     "word": "quê?",
+     "start": 27.54,
+     "end": 27.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.96,
+   "end": 28.52,
+   "text": "Escroto possível. Bom",
+   "words": [
+    {
+     "word": "Escroto",
+     "start": 27.96,
+     "end": 28.26
+    },
+    {
+     "word": "possível.",
+     "start": 28.26,
+     "end": 28.31
+    },
+    {
+     "word": "Bom",
+     "start": 28.31,
+     "end": 28.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.56,
+   "end": 29.42,
+   "text": "demais ervilha",
+   "words": [
+    {
+     "word": "demais",
+     "start": 28.56,
+     "end": 28.94
+    },
+    {
+     "word": "ervilha",
+     "start": 28.94,
+     "end": 29.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.46,
+   "end": 30.79,
+   "text": "velho. É uma",
+   "words": [
+    {
+     "word": "velho.",
+     "start": 29.46,
+     "end": 29.6
+    },
+    {
+     "word": "É",
+     "start": 29.6,
+     "end": 30.2
+    },
+    {
+     "word": "uma",
+     "start": 30.45,
+     "end": 30.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.83,
+   "end": 31.67,
+   "text": "das únicas verduras",
+   "words": [
+    {
+     "word": "das",
+     "start": 30.83,
+     "end": 31.05
+    },
+    {
+     "word": "únicas",
+     "start": 31.05,
+     "end": 31.35
+    },
+    {
+     "word": "verduras",
+     "start": 31.35,
+     "end": 31.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.71,
+   "end": 32.42,
+   "text": "que eu gosto",
+   "words": [
+    {
+     "word": "que",
+     "start": 31.71,
+     "end": 31.85
+    },
+    {
+     "word": "eu",
+     "start": 31.85,
+     "end": 31.91
+    },
+    {
+     "word": "gosto",
+     "start": 31.91,
+     "end": 32.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.08,
+   "end": 35.82,
+   "text": "assim, quase uma",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 35.08,
+     "end": 35.22
+    },
+    {
+     "word": "quase",
+     "start": 35.52,
+     "end": 35.7
+    },
+    {
+     "word": "uma",
+     "start": 35.7,
+     "end": 35.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.86,
+   "end": 36.34,
+   "text": "das únicas verduras",
+   "words": [
+    {
+     "word": "das",
+     "start": 35.86,
+     "end": 35.98
+    },
+    {
+     "word": "únicas",
+     "start": 35.98,
+     "end": 36.22
+    },
+    {
+     "word": "verduras",
+     "start": 36.22,
+     "end": 36.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.38,
+   "end": 39.1,
+   "text": "Caramba",
+   "words": [
+    {
+     "word": "Caramba",
+     "start": 36.38,
+     "end": 39.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.14,
+   "end": 39.78,
+   "text": "Mano, ervilha",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 39.14,
+     "end": 39.38
+    },
+    {
+     "word": "ervilha",
+     "start": 39.42,
+     "end": 39.78
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.82,
+   "end": 40.98,
+   "text": "é ervilha. Tem um gosto da ervilha",
+   "words": [
+    {
+     "word": "é",
+     "start": 39.82,
+     "end": 39.84
+    },
+    {
+     "word": "ervilha.",
+     "start": 39.84,
+     "end": 40.1
+    },
+    {
+     "word": "Tem",
+     "start": 40.18,
+     "end": 40.36
+    },
+    {
+     "word": "um",
+     "start": 40.36,
+     "end": 40.46
+    },
+    {
+     "word": "gosto",
+     "start": 40.46,
+     "end": 40.66
+    },
+    {
+     "word": "da",
+     "start": 40.66,
+     "end": 40.78
+    },
+    {
+     "word": "ervilha",
+     "start": 40.78,
+     "end": 40.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.02,
+   "end": 41.8,
+   "text": "Como é que eu vou explicar o gosto",
+   "words": [
+    {
+     "word": "Como",
+     "start": 41.02,
+     "end": 41.1
+    },
+    {
+     "word": "é",
+     "start": 41.1,
+     "end": 41.2
+    },
+    {
+     "word": "que",
+     "start": 41.2,
+     "end": 41.25
+    },
+    {
+     "word": "eu",
+     "start": 41.25,
+     "end": 41.3
+    },
+    {
+     "word": "vou",
+     "start": 41.3,
+     "end": 41.35
+    },
+    {
+     "word": "explicar",
+     "start": 41.35,
+     "end": 41.56
+    },
+    {
+     "word": "o",
+     "start": 41.56,
+     "end": 41.7
+    },
+    {
+     "word": "gosto",
+     "start": 41.7,
+     "end": 41.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.84,
+   "end": 43.43,
+   "text": "da ervilha? Não é tipo",
+   "words": [
+    {
+     "word": "da",
+     "start": 41.84,
+     "end": 41.96
+    },
+    {
+     "word": "ervilha?",
+     "start": 41.96,
+     "end": 42.14
+    },
+    {
+     "word": "Não",
+     "start": 42.22,
+     "end": 42.28
+    },
+    {
+     "word": "é",
+     "start": 42.28,
+     "end": 42.42
+    },
+    {
+     "word": "tipo",
+     "start": 42.42,
+     "end": 43.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.45,
+   "end": 46.97,
+   "text": "Quem gosta",
+   "words": [
+    {
+     "word": "Quem",
+     "start": 46.45,
+     "end": 46.73
+    },
+    {
+     "word": "gosta",
+     "start": 46.73,
+     "end": 46.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.01,
+   "end": 47.61,
+   "text": "de ervilha aí",
+   "words": [
+    {
+     "word": "de",
+     "start": 47.01,
+     "end": 47.17
+    },
+    {
+     "word": "ervilha",
+     "start": 47.17,
+     "end": 47.51
+    },
+    {
+     "word": "aí",
+     "start": 47.51,
+     "end": 47.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.65,
+   "end": 48.33,
+   "text": "rapaziada?",
+   "words": [
+    {
+     "word": "rapaziada?",
+     "start": 47.65,
+     "end": 48.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.37,
+   "end": 49.4,
+   "text": "É raro, né?",
+   "words": [
+    {
+     "word": "É",
+     "start": 48.37,
+     "end": 48.65
+    },
+    {
+     "word": "raro,",
+     "start": 48.65,
+     "end": 49.05
+    },
+    {
+     "word": "né?",
+     "start": 49.07,
+     "end": 49.4
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
