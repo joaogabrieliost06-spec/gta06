@@ -1,0 +1,800 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.97,
+   "text": "Obrigado aí, viu?",
+   "words": [
+    {
+     "word": "Obrigado",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": "aí,",
+     "start": 0.42,
+     "end": 0.54
+    },
+    {
+     "word": "viu?",
+     "start": 0.6,
+     "end": 0.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.12,
+   "end": 3.23,
+   "text": "Caramba",
+   "words": [
+    {
+     "word": "Caramba",
+     "start": 2.12,
+     "end": 3.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.32,
+   "end": 4.14,
+   "text": "agora o nosso Alan",
+   "words": [
+    {
+     "word": "agora",
+     "start": 3.32,
+     "end": 3.54
+    },
+    {
+     "word": "o",
+     "start": 3.54,
+     "end": 3.76
+    },
+    {
+     "word": "nosso",
+     "start": 3.76,
+     "end": 3.94
+    },
+    {
+     "word": "Alan",
+     "start": 3.94,
+     "end": 4.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.18,
+   "end": 5.07,
+   "text": "estagiário",
+   "words": [
+    {
+     "word": "estagiário",
+     "start": 4.18,
+     "end": 5.07
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.46,
+   "end": 5.97,
+   "text": "tá?",
+   "words": [
+    {
+     "word": "tá?",
+     "start": 5.46,
+     "end": 5.97
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.01,
+   "end": 7.23,
+   "text": "comprou um RX-7",
+   "words": [
+    {
+     "word": "comprou",
+     "start": 6.01,
+     "end": 6.41
+    },
+    {
+     "word": "um",
+     "start": 6.41,
+     "end": 6.53
+    },
+    {
+     "word": "RX-7",
+     "start": 6.53,
+     "end": 7.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.27,
+   "end": 8.22,
+   "text": "e colocou",
+   "words": [
+    {
+     "word": "e",
+     "start": 7.27,
+     "end": 7.77
+    },
+    {
+     "word": "colocou",
+     "start": 7.82,
+     "end": 8.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.26,
+   "end": 9.7,
+   "text": "simplesmente na quarta foto dele",
+   "words": [
+    {
+     "word": "simplesmente",
+     "start": 8.26,
+     "end": 8.68
+    },
+    {
+     "word": "na",
+     "start": 8.68,
+     "end": 8.98
+    },
+    {
+     "word": "quarta",
+     "start": 8.98,
+     "end": 9.32
+    },
+    {
+     "word": "foto",
+     "start": 9.32,
+     "end": 9.58
+    },
+    {
+     "word": "dele",
+     "start": 9.58,
+     "end": 9.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.74,
+   "end": 12.0,
+   "text": "uma foto com direito",
+   "words": [
+    {
+     "word": "uma",
+     "start": 9.74,
+     "end": 9.9
+    },
+    {
+     "word": "foto",
+     "start": 9.9,
+     "end": 10.2
+    },
+    {
+     "word": "com",
+     "start": 10.2,
+     "end": 10.44
+    },
+    {
+     "word": "direito",
+     "start": 10.44,
+     "end": 12.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.04,
+   "end": 12.95,
+   "text": "de imagem",
+   "words": [
+    {
+     "word": "de",
+     "start": 12.04,
+     "end": 12.34
+    },
+    {
+     "word": "imagem",
+     "start": 12.34,
+     "end": 12.95
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.28,
+   "end": 14.13,
+   "text": "marca d´água",
+   "words": [
+    {
+     "word": "marca",
+     "start": 13.28,
+     "end": 13.48
+    },
+    {
+     "word": "d´água",
+     "start": 13.48,
+     "end": 14.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.22,
+   "end": 16.5,
+   "text": "a foto tá em 230p e ele",
+   "words": [
+    {
+     "word": "a",
+     "start": 14.22,
+     "end": 14.3
+    },
+    {
+     "word": "foto",
+     "start": 14.3,
+     "end": 14.54
+    },
+    {
+     "word": "tá",
+     "start": 14.54,
+     "end": 14.66
+    },
+    {
+     "word": "em",
+     "start": 14.66,
+     "end": 14.78
+    },
+    {
+     "word": "230p",
+     "start": 14.78,
+     "end": 15.88
+    },
+    {
+     "word": "e",
+     "start": 15.88,
+     "end": 16.38
+    },
+    {
+     "word": "ele",
+     "start": 16.38,
+     "end": 16.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.54,
+   "end": 17.02,
+   "text": "só tacou",
+   "words": [
+    {
+     "word": "só",
+     "start": 16.54,
+     "end": 16.74
+    },
+    {
+     "word": "tacou",
+     "start": 16.74,
+     "end": 17.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.06,
+   "end": 18.05,
+   "text": "no carrossel, tá?",
+   "words": [
+    {
+     "word": "no",
+     "start": 17.06,
+     "end": 17.16
+    },
+    {
+     "word": "carrossel,",
+     "start": 17.16,
+     "end": 17.64
+    },
+    {
+     "word": "tá?",
+     "start": 17.72,
+     "end": 18.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.21,
+   "end": 19.26,
+   "text": "Não, e detalhe",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 18.21,
+     "end": 18.47
+    },
+    {
+     "word": "e",
+     "start": 18.49,
+     "end": 18.57
+    },
+    {
+     "word": "detalhe",
+     "start": 18.57,
+     "end": 19.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.35,
+   "end": 20.15,
+   "text": "só pra que fique",
+   "words": [
+    {
+     "word": "só",
+     "start": 19.35,
+     "end": 19.41
+    },
+    {
+     "word": "pra",
+     "start": 19.41,
+     "end": 19.55
+    },
+    {
+     "word": "que",
+     "start": 19.55,
+     "end": 19.91
+    },
+    {
+     "word": "fique",
+     "start": 19.91,
+     "end": 20.15
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.19,
+   "end": 21.13,
+   "text": "de exemplo, tem",
+   "words": [
+    {
+     "word": "de",
+     "start": 20.19,
+     "end": 20.37
+    },
+    {
+     "word": "exemplo,",
+     "start": 20.37,
+     "end": 20.75
+    },
+    {
+     "word": "tem",
+     "start": 20.93,
+     "end": 21.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.17,
+   "end": 22.45,
+   "text": "um, tem um",
+   "words": [
+    {
+     "word": "um,",
+     "start": 21.17,
+     "end": 21.53
+    },
+    {
+     "word": "tem",
+     "start": 21.53,
+     "end": 22.13
+    },
+    {
+     "word": "um",
+     "start": 22.13,
+     "end": 22.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.49,
+   "end": 23.59,
+   "text": "é mais da RX-7",
+   "words": [
+    {
+     "word": "é",
+     "start": 22.49,
+     "end": 22.69
+    },
+    {
+     "word": "mais",
+     "start": 22.69,
+     "end": 22.99
+    },
+    {
+     "word": "da",
+     "start": 22.99,
+     "end": 23.11
+    },
+    {
+     "word": "RX-7",
+     "start": 23.11,
+     "end": 23.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.63,
+   "end": 24.79,
+   "text": "que é muito mais icônico",
+   "words": [
+    {
+     "word": "que",
+     "start": 23.63,
+     "end": 23.83
+    },
+    {
+     "word": "é",
+     "start": 23.83,
+     "end": 23.93
+    },
+    {
+     "word": "muito",
+     "start": 23.93,
+     "end": 24.15
+    },
+    {
+     "word": "mais",
+     "start": 24.15,
+     "end": 24.35
+    },
+    {
+     "word": "icônico",
+     "start": 24.35,
+     "end": 24.79
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.83,
+   "end": 25.7,
+   "text": "do que esse aqui",
+   "words": [
+    {
+     "word": "do",
+     "start": 24.83,
+     "end": 24.97
+    },
+    {
+     "word": "que",
+     "start": 24.97,
+     "end": 25.09
+    },
+    {
+     "word": "esse",
+     "start": 25.09,
+     "end": 25.27
+    },
+    {
+     "word": "aqui",
+     "start": 25.27,
+     "end": 25.7
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.75,
+   "end": 26.89,
+   "text": "não, não é que é mais icônico",
+   "words": [
+    {
+     "word": "não,",
+     "start": 25.75,
+     "end": 25.87
+    },
+    {
+     "word": "não",
+     "start": 25.89,
+     "end": 26.01
+    },
+    {
+     "word": "é",
+     "start": 26.01,
+     "end": 26.06
+    },
+    {
+     "word": "que",
+     "start": 26.06,
+     "end": 26.11
+    },
+    {
+     "word": "é",
+     "start": 26.11,
+     "end": 26.17
+    },
+    {
+     "word": "mais",
+     "start": 26.17,
+     "end": 26.33
+    },
+    {
+     "word": "icônico",
+     "start": 26.33,
+     "end": 26.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.93,
+   "end": 27.69,
+   "text": "icônico que eu falo",
+   "words": [
+    {
+     "word": "icônico",
+     "start": 26.93,
+     "end": 27.35
+    },
+    {
+     "word": "que",
+     "start": 27.35,
+     "end": 27.45
+    },
+    {
+     "word": "eu",
+     "start": 27.45,
+     "end": 27.53
+    },
+    {
+     "word": "falo",
+     "start": 27.53,
+     "end": 27.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.73,
+   "end": 28.91,
+   "text": "é porque ele é todo preto, igual",
+   "words": [
+    {
+     "word": "é",
+     "start": 27.73,
+     "end": 27.81
+    },
+    {
+     "word": "porque",
+     "start": 27.81,
+     "end": 28.01
+    },
+    {
+     "word": "ele",
+     "start": 28.01,
+     "end": 28.15
+    },
+    {
+     "word": "é",
+     "start": 28.15,
+     "end": 28.21
+    },
+    {
+     "word": "todo",
+     "start": 28.21,
+     "end": 28.41
+    },
+    {
+     "word": "preto,",
+     "start": 28.41,
+     "end": 28.79
+    },
+    {
+     "word": "igual",
+     "start": 28.85,
+     "end": 28.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.95,
+   "end": 29.76,
+   "text": "o do estagiário, tá",
+   "words": [
+    {
+     "word": "o",
+     "start": 28.95,
+     "end": 29.07
+    },
+    {
+     "word": "do",
+     "start": 29.07,
+     "end": 29.15
+    },
+    {
+     "word": "estagiário,",
+     "start": 29.15,
+     "end": 29.61
+    },
+    {
+     "word": "tá",
+     "start": 29.71,
+     "end": 29.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.73,
+   "end": 30.27,
+   "text": "ligado?",
+   "words": [
+    {
+     "word": "ligado?",
+     "start": 29.73,
+     "end": 30.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 30.31,
+   "end": 31.36,
+   "text": "Que é o do Velozes",
+   "words": [
+    {
+     "word": "Que",
+     "start": 30.31,
+     "end": 30.53
+    },
+    {
+     "word": "é",
+     "start": 30.53,
+     "end": 30.59
+    },
+    {
+     "word": "o",
+     "start": 30.59,
+     "end": 30.74
+    },
+    {
+     "word": "do",
+     "start": 30.74,
+     "end": 30.79
+    },
+    {
+     "word": "Velozes",
+     "start": 30.79,
+     "end": 31.36
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.78,
+   "end": 37.85,
+   "text": "Sou o Toretto",
+   "words": [
+    {
+     "word": "Sou",
+     "start": 36.78,
+     "end": 37.1
+    },
+    {
+     "word": "o",
+     "start": 37.1,
+     "end": 37.22
+    },
+    {
+     "word": "Toretto",
+     "start": 37.22,
+     "end": 37.85
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.57,
+   "end": 39.53,
+   "text": "Toretto das Laranjeiras",
+   "words": [
+    {
+     "word": "Toretto",
+     "start": 38.57,
+     "end": 38.99
+    },
+    {
+     "word": "das",
+     "start": 38.99,
+     "end": 39.14
+    },
+    {
+     "word": "Laranjeiras",
+     "start": 39.14,
+     "end": 39.53
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 39.57,
+   "end": 46.41,
+   "text": "Caramba, pegou",
+   "words": [
+    {
+     "word": "Caramba,",
+     "start": 39.57,
+     "end": 46.11
+    },
+    {
+     "word": "pegou",
+     "start": 46.11,
+     "end": 46.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 46.45,
+   "end": 47.61,
+   "text": "o celular, tá felizinho, né",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.45,
+     "end": 46.53
+    },
+    {
+     "word": "celular,",
+     "start": 46.53,
+     "end": 46.75
+    },
+    {
+     "word": "tá",
+     "start": 46.83,
+     "end": 46.89
+    },
+    {
+     "word": "felizinho,",
+     "start": 46.89,
+     "end": 47.43
+    },
+    {
+     "word": "né",
+     "start": 47.45,
+     "end": 47.61
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 47.65,
+   "end": 49.96,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 47.65,
+     "end": 49.96
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
