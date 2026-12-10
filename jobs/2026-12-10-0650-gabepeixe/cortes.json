@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, Coringa, Barião, Yuri, ervilha, R34, RX-7, drift, couro, chat",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:01:20",
+   "fim": "0:02:16",
+   "titulo": "QUEM GOSTA DE ERVILHA?"
+  },
+  {
+   "id": "02",
+   "inicio": "0:04:22",
+   "fim": "0:05:00",
+   "titulo": "SORTEIO DE UM R34 NO BRASIL?"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:37",
+   "fim": "0:11:35",
+   "titulo": "COURO VERMELHO OU MARROM?"
+  },
+  {
+   "id": "04",
+   "inicio": "0:13:18",
+   "fim": "0:14:42",
+   "titulo": "O CÂMERA ATRAVESSOU NA FRENTE DO DRIFT"
+  }
+ ]
+}
