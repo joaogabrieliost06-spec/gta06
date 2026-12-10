@@ -1,0 +1,694 @@
+{
+ "segments": [
+  {
+   "start": 1.07,
+   "end": 1.9,
+   "text": "Estou louco!",
+   "words": [
+    {
+     "word": "Estou",
+     "start": 1.07,
+     "end": 1.15
+    },
+    {
+     "word": "louco!",
+     "start": 1.15,
+     "end": 1.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.39,
+   "end": 3.6,
+   "text": "Caraca, Kobata",
+   "words": [
+    {
+     "word": "Caraca,",
+     "start": 2.39,
+     "end": 2.87
+    },
+    {
+     "word": "Kobata",
+     "start": 3.09,
+     "end": 3.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.77,
+   "end": 6.5,
+   "text": "Olha!",
+   "words": [
+    {
+     "word": "Olha!",
+     "start": 5.77,
+     "end": 6.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.12,
+   "end": 11.85,
+   "text": "Nossa!",
+   "words": [
+    {
+     "word": "Nossa!",
+     "start": 11.12,
+     "end": 11.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.62,
+   "end": 15.58,
+   "text": "Acelera, acelera",
+   "words": [
+    {
+     "word": "Acelera,",
+     "start": 14.62,
+     "end": 15.1
+    },
+    {
+     "word": "acelera",
+     "start": 15.28,
+     "end": 15.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.62,
+   "end": 16.27,
+   "text": "acelera!",
+   "words": [
+    {
+     "word": "acelera!",
+     "start": 15.62,
+     "end": 16.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.33,
+   "end": 22.27,
+   "text": "Oi, irmão!",
+   "words": [
+    {
+     "word": "Oi,",
+     "start": 21.33,
+     "end": 21.81
+    },
+    {
+     "word": "irmão!",
+     "start": 21.95,
+     "end": 22.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.31,
+   "end": 22.94,
+   "text": "Oi, irmão!",
+   "words": [
+    {
+     "word": "Oi,",
+     "start": 22.31,
+     "end": 22.43
+    },
+    {
+     "word": "irmão!",
+     "start": 22.47,
+     "end": 22.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.02,
+   "end": 34.42,
+   "text": "Pode dar",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 32.02,
+     "end": 32.28
+    },
+    {
+     "word": "dar",
+     "start": 32.28,
+     "end": 34.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.46,
+   "end": 35.58,
+   "text": "um... o Kobata falou",
+   "words": [
+    {
+     "word": "um...",
+     "start": 34.46,
+     "end": 34.76
+    },
+    {
+     "word": "o",
+     "start": 34.76,
+     "end": 35.08
+    },
+    {
+     "word": "Kobata",
+     "start": 35.08,
+     "end": 35.46
+    },
+    {
+     "word": "falou",
+     "start": 35.46,
+     "end": 35.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.62,
+   "end": 36.76,
+   "text": "que você pode dar uma aceleradinha",
+   "words": [
+    {
+     "word": "que",
+     "start": 35.62,
+     "end": 35.76
+    },
+    {
+     "word": "você",
+     "start": 35.76,
+     "end": 35.81
+    },
+    {
+     "word": "pode",
+     "start": 35.81,
+     "end": 36.0
+    },
+    {
+     "word": "dar",
+     "start": 36.0,
+     "end": 36.08
+    },
+    {
+     "word": "uma",
+     "start": 36.08,
+     "end": 36.18
+    },
+    {
+     "word": "aceleradinha",
+     "start": 36.18,
+     "end": 36.76
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.8,
+   "end": 37.4,
+   "text": "viu, pai?",
+   "words": [
+    {
+     "word": "viu,",
+     "start": 36.8,
+     "end": 36.9
+    },
+    {
+     "word": "pai?",
+     "start": 36.96,
+     "end": 37.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 38.55,
+   "end": 39.11,
+   "text": "Falou que você pode",
+   "words": [
+    {
+     "word": "Falou",
+     "start": 38.55,
+     "end": 38.87
+    },
+    {
+     "word": "que",
+     "start": 38.87,
+     "end": 38.93
+    },
+    {
+     "word": "você",
+     "start": 38.93,
+     "end": 38.99
+    },
+    {
+     "word": "pode",
+     "start": 38.99,
+     "end": 39.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.15,
+   "end": 39.71,
+   "text": "dar uma aceleradinha",
+   "words": [
+    {
+     "word": "dar",
+     "start": 39.15,
+     "end": 39.25
+    },
+    {
+     "word": "uma",
+     "start": 39.25,
+     "end": 39.3
+    },
+    {
+     "word": "aceleradinha",
+     "start": 39.3,
+     "end": 39.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.75,
+   "end": 40.52,
+   "text": "de leve, mano",
+   "words": [
+    {
+     "word": "de",
+     "start": 39.75,
+     "end": 39.87
+    },
+    {
+     "word": "leve,",
+     "start": 39.87,
+     "end": 40.09
+    },
+    {
+     "word": "mano",
+     "start": 40.11,
+     "end": 40.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.81,
+   "end": 44.59,
+   "text": "O farol lá atrás",
+   "words": [
+    {
+     "word": "O",
+     "start": 43.81,
+     "end": 44.03
+    },
+    {
+     "word": "farol",
+     "start": 44.05,
+     "end": 44.33
+    },
+    {
+     "word": "lá",
+     "start": 44.33,
+     "end": 44.45
+    },
+    {
+     "word": "atrás",
+     "start": 44.45,
+     "end": 44.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 44.63,
+   "end": 45.29,
+   "text": "Agora eu quero ver",
+   "words": [
+    {
+     "word": "Agora",
+     "start": 44.63,
+     "end": 44.87
+    },
+    {
+     "word": "eu",
+     "start": 44.87,
+     "end": 45.05
+    },
+    {
+     "word": "quero",
+     "start": 45.05,
+     "end": 45.17
+    },
+    {
+     "word": "ver",
+     "start": 45.17,
+     "end": 45.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.33,
+   "end": 46.4,
+   "text": "o farol Tá",
+   "words": [
+    {
+     "word": "o",
+     "start": 45.33,
+     "end": 45.41
+    },
+    {
+     "word": "farol",
+     "start": 45.41,
+     "end": 45.75
+    },
+    {
+     "word": "Tá",
+     "start": 45.75,
+     "end": 46.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.46,
+   "end": 47.61,
+   "text": "ligado, pô",
+   "words": [
+    {
+     "word": "ligado,",
+     "start": 46.46,
+     "end": 46.84
+    },
+    {
+     "word": "pô",
+     "start": 46.9,
+     "end": 47.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.67,
+   "end": 51.14,
+   "text": "Dá daí, pô",
+   "words": [
+    {
+     "word": "Dá",
+     "start": 50.67,
+     "end": 50.85
+    },
+    {
+     "word": "daí,",
+     "start": 50.85,
+     "end": 50.99
+    },
+    {
+     "word": "pô",
+     "start": 51.09,
+     "end": 51.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.17,
+   "end": 52.16,
+   "text": "dá daí O cara",
+   "words": [
+    {
+     "word": "dá",
+     "start": 51.17,
+     "end": 51.19
+    },
+    {
+     "word": "daí",
+     "start": 51.19,
+     "end": 51.35
+    },
+    {
+     "word": "O",
+     "start": 51.35,
+     "end": 51.79
+    },
+    {
+     "word": "cara",
+     "start": 52.1,
+     "end": 52.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.2,
+   "end": 52.92,
+   "text": "até parou, velho",
+   "words": [
+    {
+     "word": "até",
+     "start": 52.2,
+     "end": 52.36
+    },
+    {
+     "word": "parou,",
+     "start": 52.36,
+     "end": 52.76
+    },
+    {
+     "word": "velho",
+     "start": 52.8,
+     "end": 52.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.96,
+   "end": 54.0,
+   "text": "Com o carrinho",
+   "words": [
+    {
+     "word": "Com",
+     "start": 52.96,
+     "end": 53.16
+    },
+    {
+     "word": "o",
+     "start": 53.16,
+     "end": 53.38
+    },
+    {
+     "word": "carrinho",
+     "start": 53.38,
+     "end": 54.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 54.04,
+   "end": 56.2,
+   "text": "da polícia É",
+   "words": [
+    {
+     "word": "da",
+     "start": 54.04,
+     "end": 55.58
+    },
+    {
+     "word": "polícia",
+     "start": 55.58,
+     "end": 56.08
+    },
+    {
+     "word": "É",
+     "start": 56.08,
+     "end": 56.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 56.24,
+   "end": 57.69,
+   "text": "o carrinho da polícia, né Meu",
+   "words": [
+    {
+     "word": "o",
+     "start": 56.24,
+     "end": 56.32
+    },
+    {
+     "word": "carrinho",
+     "start": 56.32,
+     "end": 56.4
+    },
+    {
+     "word": "da",
+     "start": 56.4,
+     "end": 56.46
+    },
+    {
+     "word": "polícia,",
+     "start": 56.46,
+     "end": 56.84
+    },
+    {
+     "word": "né",
+     "start": 56.88,
+     "end": 56.98
+    },
+    {
+     "word": "Meu",
+     "start": 56.98,
+     "end": 57.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 60.15,
+   "end": 61.94,
+   "text": "Deus, que frio Cadê?",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 60.15,
+     "end": 60.31
+    },
+    {
+     "word": "que",
+     "start": 60.41,
+     "end": 60.49
+    },
+    {
+     "word": "frio",
+     "start": 60.49,
+     "end": 60.95
+    },
+    {
+     "word": "Cadê?",
+     "start": 61.38,
+     "end": 61.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 61.98,
+   "end": 63.05,
+   "text": "Um tapinha, um tapinha não",
+   "words": [
+    {
+     "word": "Um",
+     "start": 61.98,
+     "end": 62.08
+    },
+    {
+     "word": "tapinha,",
+     "start": 62.08,
+     "end": 62.34
+    },
+    {
+     "word": "um",
+     "start": 62.36,
+     "end": 62.41
+    },
+    {
+     "word": "tapinha",
+     "start": 62.41,
+     "end": 62.7
+    },
+    {
+     "word": "não",
+     "start": 62.7,
+     "end": 63.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 64.4,
+   "end": 65.33,
+   "text": "Mano, que foda, né",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 64.4,
+     "end": 64.72
+    },
+    {
+     "word": "que",
+     "start": 64.72,
+     "end": 64.944
+    },
+    {
+     "word": "foda,",
+     "start": 64.944,
+     "end": 65.28
+    },
+    {
+     "word": "né",
+     "start": 65.28,
+     "end": 65.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 65.36,
+   "end": 65.96,
+   "text": "Tem vários",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 65.36,
+     "end": 65.54
+    },
+    {
+     "word": "vários",
+     "start": 65.54,
+     "end": 65.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 66.0,
+   "end": 67.29,
+   "text": "detalhezão, né, mano",
+   "words": [
+    {
+     "word": "detalhezão,",
+     "start": 66.0,
+     "end": 66.68
+    },
+    {
+     "word": "né,",
+     "start": 66.74,
+     "end": 66.84
+    },
+    {
+     "word": "mano",
+     "start": 66.9,
+     "end": 67.29
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}

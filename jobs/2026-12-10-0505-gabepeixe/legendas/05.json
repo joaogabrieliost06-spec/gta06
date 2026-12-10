@@ -1,0 +1,540 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 1.83,
+   "text": "Caraca, 79 mil",
+   "words": [
+    {
+     "word": "Caraca,",
+     "start": 0.11,
+     "end": 0.51
+    },
+    {
+     "word": "79",
+     "start": 0.81,
+     "end": 1.27
+    },
+    {
+     "word": "mil",
+     "start": 1.27,
+     "end": 1.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.87,
+   "end": 2.6,
+   "text": "pessoas!",
+   "words": [
+    {
+     "word": "pessoas!",
+     "start": 1.87,
+     "end": 2.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.01,
+   "end": 8.01,
+   "text": "mano, tinha 100 mil",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 7.01,
+     "end": 7.09
+    },
+    {
+     "word": "tinha",
+     "start": 7.23,
+     "end": 7.37
+    },
+    {
+     "word": "100",
+     "start": 7.37,
+     "end": 7.63
+    },
+    {
+     "word": "mil",
+     "start": 7.63,
+     "end": 8.01
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.05,
+   "end": 9.05,
+   "text": "mano, 100 mil, mano",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 8.05,
+     "end": 8.11
+    },
+    {
+     "word": "100",
+     "start": 8.17,
+     "end": 8.37
+    },
+    {
+     "word": "mil,",
+     "start": 8.37,
+     "end": 8.61
+    },
+    {
+     "word": "mano",
+     "start": 8.61,
+     "end": 9.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.09,
+   "end": 10.45,
+   "text": "Juntando as lives tudo eu acho",
+   "words": [
+    {
+     "word": "Juntando",
+     "start": 9.09,
+     "end": 9.79
+    },
+    {
+     "word": "as",
+     "start": 9.79,
+     "end": 9.91
+    },
+    {
+     "word": "lives",
+     "start": 9.91,
+     "end": 10.09
+    },
+    {
+     "word": "tudo",
+     "start": 10.09,
+     "end": 10.27
+    },
+    {
+     "word": "eu",
+     "start": 10.27,
+     "end": 10.37
+    },
+    {
+     "word": "acho",
+     "start": 10.37,
+     "end": 10.45
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.49,
+   "end": 11.17,
+   "text": "que tinha quase 150",
+   "words": [
+    {
+     "word": "que",
+     "start": 10.49,
+     "end": 10.55
+    },
+    {
+     "word": "tinha",
+     "start": 10.55,
+     "end": 10.67
+    },
+    {
+     "word": "quase",
+     "start": 10.67,
+     "end": 10.91
+    },
+    {
+     "word": "150",
+     "start": 10.91,
+     "end": 11.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.21,
+   "end": 12.5,
+   "text": "mil pessoas, mano",
+   "words": [
+    {
+     "word": "mil",
+     "start": 11.21,
+     "end": 11.51
+    },
+    {
+     "word": "pessoas,",
+     "start": 11.51,
+     "end": 11.93
+    },
+    {
+     "word": "mano",
+     "start": 11.93,
+     "end": 12.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.75,
+   "end": 15.19,
+   "text": "75 mil seguidores",
+   "words": [
+    {
+     "word": "75",
+     "start": 13.75,
+     "end": 14.39
+    },
+    {
+     "word": "mil",
+     "start": 14.39,
+     "end": 14.95
+    },
+    {
+     "word": "seguidores",
+     "start": 14.95,
+     "end": 15.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.23,
+   "end": 15.98,
+   "text": "no Kobata já, hein",
+   "words": [
+    {
+     "word": "no",
+     "start": 15.23,
+     "end": 15.35
+    },
+    {
+     "word": "Kobata",
+     "start": 15.35,
+     "end": 15.63
+    },
+    {
+     "word": "já,",
+     "start": 15.63,
+     "end": 15.79
+    },
+    {
+     "word": "hein",
+     "start": 15.81,
+     "end": 15.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.02,
+   "end": 17.08,
+   "text": "Olha aí ó, galera",
+   "words": [
+    {
+     "word": "Olha",
+     "start": 16.02,
+     "end": 16.46
+    },
+    {
+     "word": "aí",
+     "start": 16.46,
+     "end": 16.62
+    },
+    {
+     "word": "ó,",
+     "start": 16.62,
+     "end": 16.72
+    },
+    {
+     "word": "galera",
+     "start": 16.74,
+     "end": 17.08
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.12,
+   "end": 17.66,
+   "text": "vamos tentar pegar",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 17.12,
+     "end": 17.24
+    },
+    {
+     "word": "tentar",
+     "start": 17.24,
+     "end": 17.48
+    },
+    {
+     "word": "pegar",
+     "start": 17.48,
+     "end": 17.66
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.7,
+   "end": 18.26,
+   "text": "os 80 mil",
+   "words": [
+    {
+     "word": "os",
+     "start": 17.7,
+     "end": 17.82
+    },
+    {
+     "word": "80",
+     "start": 17.82,
+     "end": 18.02
+    },
+    {
+     "word": "mil",
+     "start": 18.02,
+     "end": 18.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.3,
+   "end": 19.17,
+   "text": "lá, mano",
+   "words": [
+    {
+     "word": "lá,",
+     "start": 18.3,
+     "end": 18.44
+    },
+    {
+     "word": "mano",
+     "start": 18.5,
+     "end": 19.17
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.32,
+   "end": 20.4,
+   "text": "Foda 100",
+   "words": [
+    {
+     "word": "Foda",
+     "start": 19.32,
+     "end": 19.7
+    },
+    {
+     "word": "100",
+     "start": 19.7,
+     "end": 20.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.44,
+   "end": 21.76,
+   "text": "mil no Kobata hoje",
+   "words": [
+    {
+     "word": "mil",
+     "start": 20.44,
+     "end": 20.7
+    },
+    {
+     "word": "no",
+     "start": 20.7,
+     "end": 20.86
+    },
+    {
+     "word": "Kobata",
+     "start": 20.86,
+     "end": 21.36
+    },
+    {
+     "word": "hoje",
+     "start": 21.36,
+     "end": 21.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.8,
+   "end": 23.14,
+   "text": "vixe, 100 mil",
+   "words": [
+    {
+     "word": "vixe,",
+     "start": 21.8,
+     "end": 22.58
+    },
+    {
+     "word": "100",
+     "start": 22.8,
+     "end": 23.02
+    },
+    {
+     "word": "mil",
+     "start": 23.02,
+     "end": 23.14
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.18,
+   "end": 24.03,
+   "text": "no Kobata",
+   "words": [
+    {
+     "word": "no",
+     "start": 23.18,
+     "end": 23.32
+    },
+    {
+     "word": "Kobata",
+     "start": 23.32,
+     "end": 24.03
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.38,
+   "end": 25.2,
+   "text": "E na hora",
+   "words": [
+    {
+     "word": "E",
+     "start": 24.38,
+     "end": 24.62
+    },
+    {
+     "word": "na",
+     "start": 24.62,
+     "end": 25.14
+    },
+    {
+     "word": "hora",
+     "start": 25.14,
+     "end": 25.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.24,
+   "end": 27.02,
+   "text": "que a gente tá tentando pra Bidá",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.24,
+     "end": 25.34
+    },
+    {
+     "word": "a",
+     "start": 25.34,
+     "end": 25.42
+    },
+    {
+     "word": "gente",
+     "start": 25.42,
+     "end": 25.5
+    },
+    {
+     "word": "tá",
+     "start": 25.5,
+     "end": 25.64
+    },
+    {
+     "word": "tentando",
+     "start": 25.64,
+     "end": 26.02
+    },
+    {
+     "word": "pra",
+     "start": 26.02,
+     "end": 26.5
+    },
+    {
+     "word": "Bidá",
+     "start": 26.5,
+     "end": 27.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.06,
+   "end": 28.59,
+   "text": "o Kobata clicou 71",
+   "words": [
+    {
+     "word": "o",
+     "start": 27.06,
+     "end": 27.38
+    },
+    {
+     "word": "Kobata",
+     "start": 27.53,
+     "end": 27.85
+    },
+    {
+     "word": "clicou",
+     "start": 27.85,
+     "end": 28.21
+    },
+    {
+     "word": "71",
+     "start": 28.21,
+     "end": 28.59
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.63,
+   "end": 29.49,
+   "text": "Chega aqui",
+   "words": [
+    {
+     "word": "Chega",
+     "start": 28.63,
+     "end": 29.31
+    },
+    {
+     "word": "aqui",
+     "start": 29.31,
+     "end": 29.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.53,
+   "end": 30.28,
+   "text": "Coringa!",
+   "words": [
+    {
+     "word": "Coringa!",
+     "start": 29.53,
+     "end": 30.28
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
