@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, leilão, RX-7, GT-R, R32, R33, R34, Silvia, S14, 180SX, Evo, Tom's, Kobata, Coringa, Ricardo, ienes, chat, JDM, Velozes e Furiosos",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:04:32",
+   "fim": "0:04:55",
+   "titulo": "VOCÊ INVEJOU MINHA CONQUISTA"
+  },
+  {
+   "id": "02",
+   "inicio": "0:10:43",
+   "fim": "0:11:11",
+   "titulo": "EU TENHO OLHO HORRÍVEL PRA CARRO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:12:38",
+   "fim": "0:13:13",
+   "titulo": "NÃO GOSTEI DO R32"
+  },
+  {
+   "id": "04",
+   "inicio": "0:14:42",
+   "fim": "0:15:36",
+   "titulo": "CONSCIÊNCIA FINANCEIRA, GALERA"
+  },
+  {
+   "id": "05",
+   "inicio": "0:17:27",
+   "fim": "0:18:20",
+   "titulo": "É O QUE MEU BOLSO PODE PAGAR"
+  }
+ ]
+}
