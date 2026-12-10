@@ -1,0 +1,34 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, leilão, lance, RX-7, GT-R, R34, Skyline, Porsche, 911, Ferrari, G63, Kobata, Coringa, Ricardo, ACF, Robertinho, estagiário, Dubai, ienes, chat, JDM",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:08:23",
+   "fim": "0:09:21",
+   "titulo": "TEM GENTE QUE COMPRA CARRO SEM VER"
+  },
+  {
+   "id": "02",
+   "inicio": "0:09:20",
+   "fim": "0:09:59",
+   "titulo": "PARECE QUE EU TÔ NUM FILME"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:57",
+   "fim": "0:11:54",
+   "titulo": "ELE VAI LARGAR A PORSCHE PELO R34"
+  },
+  {
+   "id": "04",
+   "inicio": "0:16:53",
+   "fim": "0:17:31",
+   "titulo": "ELES TRABALHAM PRA RICOS DE DUBAI"
+  }
+ ]
+}
