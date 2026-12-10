@@ -1,0 +1,503 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.98,
+   "text": "O cara é",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.0,
+     "end": 4.38
+    },
+    {
+     "word": "cara",
+     "start": 4.38,
+     "end": 4.82
+    },
+    {
+     "word": "é",
+     "start": 4.82,
+     "end": 5.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.02,
+   "end": 7.06,
+   "text": "grande fundador e",
+   "words": [
+    {
+     "word": "grande",
+     "start": 6.02,
+     "end": 6.36
+    },
+    {
+     "word": "fundador",
+     "start": 6.36,
+     "end": 6.98
+    },
+    {
+     "word": "e",
+     "start": 6.98,
+     "end": 7.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.1,
+   "end": 7.96,
+   "text": "é bronze, velho",
+   "words": [
+    {
+     "word": "é",
+     "start": 7.1,
+     "end": 7.22
+    },
+    {
+     "word": "bronze,",
+     "start": 7.22,
+     "end": 7.62
+    },
+    {
+     "word": "velho",
+     "start": 7.78,
+     "end": 7.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.0,
+   "end": 9.23,
+   "text": "lol",
+   "words": [
+    {
+     "word": "lol",
+     "start": 8.0,
+     "end": 9.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.56,
+   "end": 10.49,
+   "text": "horroroso",
+   "words": [
+    {
+     "word": "horroroso",
+     "start": 9.56,
+     "end": 10.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.63,
+   "end": 11.52,
+   "text": "horroroso",
+   "words": [
+    {
+     "word": "horroroso",
+     "start": 10.63,
+     "end": 11.52
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.19,
+   "end": 14.09,
+   "text": "meu Deus, vou perder",
+   "words": [
+    {
+     "word": "meu",
+     "start": 13.19,
+     "end": 13.37
+    },
+    {
+     "word": "Deus,",
+     "start": 13.37,
+     "end": 13.49
+    },
+    {
+     "word": "vou",
+     "start": 13.63,
+     "end": 13.71
+    },
+    {
+     "word": "perder",
+     "start": 13.71,
+     "end": 14.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.13,
+   "end": 14.73,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 14.13,
+     "end": 14.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.73,
+   "end": 18.69,
+   "text": "chat, mamei, mamei",
+   "words": [
+    {
+     "word": "chat,",
+     "start": 17.73,
+     "end": 17.91
+    },
+    {
+     "word": "mamei,",
+     "start": 18.05,
+     "end": 18.35
+    },
+    {
+     "word": "mamei",
+     "start": 18.45,
+     "end": 18.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.73,
+   "end": 19.31,
+   "text": "mamei, a build desse",
+   "words": [
+    {
+     "word": "mamei,",
+     "start": 18.73,
+     "end": 18.99
+    },
+    {
+     "word": "a",
+     "start": 19.01,
+     "end": 19.09
+    },
+    {
+     "word": "build",
+     "start": 19.09,
+     "end": 19.19
+    },
+    {
+     "word": "desse",
+     "start": 19.19,
+     "end": 19.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.35,
+   "end": 20.7,
+   "text": "cara é insana, velho",
+   "words": [
+    {
+     "word": "cara",
+     "start": 19.35,
+     "end": 19.51
+    },
+    {
+     "word": "é",
+     "start": 19.51,
+     "end": 19.61
+    },
+    {
+     "word": "insana,",
+     "start": 19.61,
+     "end": 19.91
+    },
+    {
+     "word": "velho",
+     "start": 20.01,
+     "end": 20.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.47,
+   "end": 24.92,
+   "text": "Fogo, mano, fogo",
+   "words": [
+    {
+     "word": "Fogo,",
+     "start": 23.47,
+     "end": 23.87
+    },
+    {
+     "word": "mano,",
+     "start": 23.87,
+     "end": 24.09
+    },
+    {
+     "word": "fogo",
+     "start": 24.25,
+     "end": 24.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.96,
+   "end": 25.94,
+   "text": "fogo me mata",
+   "words": [
+    {
+     "word": "fogo",
+     "start": 24.96,
+     "end": 25.42
+    },
+    {
+     "word": "me",
+     "start": 25.42,
+     "end": 25.5
+    },
+    {
+     "word": "mata",
+     "start": 25.5,
+     "end": 25.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.98,
+   "end": 26.71,
+   "text": "meu Deus",
+   "words": [
+    {
+     "word": "meu",
+     "start": 25.98,
+     "end": 26.06
+    },
+    {
+     "word": "Deus",
+     "start": 26.06,
+     "end": 26.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.01,
+   "end": 28.27,
+   "text": "meu Deus, mamei",
+   "words": [
+    {
+     "word": "meu",
+     "start": 27.01,
+     "end": 27.25
+    },
+    {
+     "word": "Deus,",
+     "start": 27.25,
+     "end": 27.53
+    },
+    {
+     "word": "mamei",
+     "start": 27.79,
+     "end": 28.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.31,
+   "end": 29.48,
+   "text": "fogo",
+   "words": [
+    {
+     "word": "fogo",
+     "start": 28.31,
+     "end": 29.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.98,
+   "end": 30.96,
+   "text": "me mata, mano",
+   "words": [
+    {
+     "word": "me",
+     "start": 29.98,
+     "end": 30.1
+    },
+    {
+     "word": "mata,",
+     "start": 30.1,
+     "end": 30.52
+    },
+    {
+     "word": "mano",
+     "start": 30.64,
+     "end": 30.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.0,
+   "end": 32.44,
+   "text": "O cara tava seguindo",
+   "words": [
+    {
+     "word": "O",
+     "start": 31.0,
+     "end": 31.48
+    },
+    {
+     "word": "cara",
+     "start": 31.76,
+     "end": 31.88
+    },
+    {
+     "word": "tava",
+     "start": 31.88,
+     "end": 32.08
+    },
+    {
+     "word": "seguindo",
+     "start": 32.08,
+     "end": 32.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.48,
+   "end": 33.37,
+   "text": "meta, mano",
+   "words": [
+    {
+     "word": "meta,",
+     "start": 32.48,
+     "end": 32.82
+    },
+    {
+     "word": "mano",
+     "start": 32.98,
+     "end": 33.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.59,
+   "end": 34.73,
+   "text": "a meta, eu jogo",
+   "words": [
+    {
+     "word": "a",
+     "start": 33.59,
+     "end": 33.75
+    },
+    {
+     "word": "meta,",
+     "start": 33.75,
+     "end": 34.05
+    },
+    {
+     "word": "eu",
+     "start": 34.15,
+     "end": 34.55
+    },
+    {
+     "word": "jogo",
+     "start": 34.55,
+     "end": 34.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.77,
+   "end": 35.56,
+   "text": "off meta, né, eu",
+   "words": [
+    {
+     "word": "off",
+     "start": 34.77,
+     "end": 34.97
+    },
+    {
+     "word": "meta,",
+     "start": 34.97,
+     "end": 35.27
+    },
+    {
+     "word": "né,",
+     "start": 35.35,
+     "end": 35.43
+    },
+    {
+     "word": "eu",
+     "start": 35.51,
+     "end": 35.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.53,
+   "end": 36.82,
+   "text": "sou diferente Eu",
+   "words": [
+    {
+     "word": "sou",
+     "start": 35.53,
+     "end": 35.59
+    },
+    {
+     "word": "diferente",
+     "start": 35.59,
+     "end": 36.05
+    },
+    {
+     "word": "Eu",
+     "start": 36.05,
+     "end": 36.82
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.45,
+   "end": 39.5,
+   "text": "jogo off meta",
+   "words": [
+    {
+     "word": "jogo",
+     "start": 38.45,
+     "end": 38.69
+    },
+    {
+     "word": "off",
+     "start": 38.69,
+     "end": 38.91
+    },
+    {
+     "word": "meta",
+     "start": 38.91,
+     "end": 39.5
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
