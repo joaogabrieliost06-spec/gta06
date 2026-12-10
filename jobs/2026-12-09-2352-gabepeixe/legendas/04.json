@@ -1,0 +1,552 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 1.27,
+   "text": "Eu botei um",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 0.01,
+     "end": 0.25
+    },
+    {
+     "word": "botei",
+     "start": 0.25,
+     "end": 0.57
+    },
+    {
+     "word": "um",
+     "start": 0.57,
+     "end": 1.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.31,
+   "end": 2.11,
+   "text": "Oh, justo",
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 1.31,
+     "end": 1.65
+    },
+    {
+     "word": "justo",
+     "start": 1.67,
+     "end": 2.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.15,
+   "end": 2.65,
+   "text": "o dinheiro compra",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.15,
+     "end": 2.25
+    },
+    {
+     "word": "dinheiro",
+     "start": 2.25,
+     "end": 2.39
+    },
+    {
+     "word": "compra",
+     "start": 2.39,
+     "end": 2.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.69,
+   "end": 3.21,
+   "text": "tudo vai",
+   "words": [
+    {
+     "word": "tudo",
+     "start": 2.69,
+     "end": 2.95
+    },
+    {
+     "word": "vai",
+     "start": 3.09,
+     "end": 3.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.25,
+   "end": 4.76,
+   "text": "ter um carro de mil cavalos, mano",
+   "words": [
+    {
+     "word": "ter",
+     "start": 3.25,
+     "end": 3.35
+    },
+    {
+     "word": "um",
+     "start": 3.35,
+     "end": 3.45
+    },
+    {
+     "word": "carro",
+     "start": 3.45,
+     "end": 3.69
+    },
+    {
+     "word": "de",
+     "start": 3.69,
+     "end": 3.83
+    },
+    {
+     "word": "mil",
+     "start": 3.83,
+     "end": 4.01
+    },
+    {
+     "word": "cavalos,",
+     "start": 4.01,
+     "end": 4.71
+    },
+    {
+     "word": "mano",
+     "start": 4.71,
+     "end": 4.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.79,
+   "end": 5.45,
+   "text": "Eu tenho um carro",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 4.79,
+     "end": 4.97
+    },
+    {
+     "word": "tenho",
+     "start": 4.97,
+     "end": 5.11
+    },
+    {
+     "word": "um",
+     "start": 5.11,
+     "end": 5.29
+    },
+    {
+     "word": "carro",
+     "start": 5.29,
+     "end": 5.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.49,
+   "end": 6.01,
+   "text": "que eu não entendo",
+   "words": [
+    {
+     "word": "que",
+     "start": 5.49,
+     "end": 5.63
+    },
+    {
+     "word": "eu",
+     "start": 5.63,
+     "end": 5.69
+    },
+    {
+     "word": "não",
+     "start": 5.69,
+     "end": 5.77
+    },
+    {
+     "word": "entendo",
+     "start": 5.77,
+     "end": 6.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.05,
+   "end": 6.91,
+   "text": "nada sobre ele",
+   "words": [
+    {
+     "word": "nada",
+     "start": 6.05,
+     "end": 6.37
+    },
+    {
+     "word": "sobre",
+     "start": 6.37,
+     "end": 6.69
+    },
+    {
+     "word": "ele",
+     "start": 6.69,
+     "end": 6.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.95,
+   "end": 8.25,
+   "text": "E vai aparecer",
+   "words": [
+    {
+     "word": "E",
+     "start": 6.95,
+     "end": 7.31
+    },
+    {
+     "word": "vai",
+     "start": 7.31,
+     "end": 7.51
+    },
+    {
+     "word": "aparecer",
+     "start": 7.51,
+     "end": 8.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.29,
+   "end": 11.01,
+   "text": "Aí vai ter gente",
+   "words": [
+    {
+     "word": "Aí",
+     "start": 8.29,
+     "end": 10.67
+    },
+    {
+     "word": "vai",
+     "start": 10.73,
+     "end": 10.81
+    },
+    {
+     "word": "ter",
+     "start": 10.81,
+     "end": 10.96
+    },
+    {
+     "word": "gente",
+     "start": 10.96,
+     "end": 11.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.81,
+   "end": 12.11,
+   "text": "comentar Como pode",
+   "words": [
+    {
+     "word": "comentar",
+     "start": 10.81,
+     "end": 11.35
+    },
+    {
+     "word": "Como",
+     "start": 11.35,
+     "end": 11.73
+    },
+    {
+     "word": "pode",
+     "start": 11.73,
+     "end": 12.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.15,
+   "end": 12.73,
+   "text": "o cara não entende",
+   "words": [
+    {
+     "word": "o",
+     "start": 12.15,
+     "end": 12.19
+    },
+    {
+     "word": "cara",
+     "start": 12.19,
+     "end": 12.29
+    },
+    {
+     "word": "não",
+     "start": 12.29,
+     "end": 12.43
+    },
+    {
+     "word": "entende",
+     "start": 12.43,
+     "end": 12.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.77,
+   "end": 13.37,
+   "text": "nada e comprou",
+   "words": [
+    {
+     "word": "nada",
+     "start": 12.77,
+     "end": 13.03
+    },
+    {
+     "word": "e",
+     "start": 13.03,
+     "end": 13.13
+    },
+    {
+     "word": "comprou",
+     "start": 13.13,
+     "end": 13.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.41,
+   "end": 14.54,
+   "text": "uma máquina dessa",
+   "words": [
+    {
+     "word": "uma",
+     "start": 13.41,
+     "end": 13.57
+    },
+    {
+     "word": "máquina",
+     "start": 13.57,
+     "end": 13.89
+    },
+    {
+     "word": "dessa",
+     "start": 13.89,
+     "end": 14.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.74,
+   "end": 30.54,
+   "text": "Você sabe qual",
+   "words": [
+    {
+     "word": "Você",
+     "start": 29.74,
+     "end": 30.18
+    },
+    {
+     "word": "sabe",
+     "start": 30.18,
+     "end": 30.38
+    },
+    {
+     "word": "qual",
+     "start": 30.38,
+     "end": 30.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.58,
+   "end": 31.63,
+   "text": "que é o motor do seu carro?",
+   "words": [
+    {
+     "word": "que",
+     "start": 30.58,
+     "end": 30.6
+    },
+    {
+     "word": "é",
+     "start": 30.6,
+     "end": 30.66
+    },
+    {
+     "word": "o",
+     "start": 30.66,
+     "end": 30.71
+    },
+    {
+     "word": "motor",
+     "start": 30.71,
+     "end": 30.86
+    },
+    {
+     "word": "do",
+     "start": 30.86,
+     "end": 31.0
+    },
+    {
+     "word": "seu",
+     "start": 31.0,
+     "end": 31.14
+    },
+    {
+     "word": "carro?",
+     "start": 31.14,
+     "end": 31.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.26,
+   "end": 33.66,
+   "text": "Mano, não sei nada do carro",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 32.26,
+     "end": 32.7
+    },
+    {
+     "word": "não",
+     "start": 32.72,
+     "end": 32.82
+    },
+    {
+     "word": "sei",
+     "start": 32.82,
+     "end": 33.02
+    },
+    {
+     "word": "nada",
+     "start": 33.02,
+     "end": 33.3
+    },
+    {
+     "word": "do",
+     "start": 33.3,
+     "end": 33.48
+    },
+    {
+     "word": "carro",
+     "start": 33.48,
+     "end": 33.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.7,
+   "end": 34.52,
+   "text": "Vai aprender tudo",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 33.7,
+     "end": 33.92
+    },
+    {
+     "word": "aprender",
+     "start": 33.92,
+     "end": 34.26
+    },
+    {
+     "word": "tudo",
+     "start": 34.26,
+     "end": 34.52
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.56,
+   "end": 35.97,
+   "text": "então. Cara, quero aprender",
+   "words": [
+    {
+     "word": "então.",
+     "start": 34.56,
+     "end": 34.7
+    },
+    {
+     "word": "Cara,",
+     "start": 35.03,
+     "end": 35.33
+    },
+    {
+     "word": "quero",
+     "start": 35.51,
+     "end": 35.67
+    },
+    {
+     "word": "aprender",
+     "start": 35.67,
+     "end": 35.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.01,
+   "end": 36.73,
+   "text": "tudo. Nossa",
+   "words": [
+    {
+     "word": "tudo.",
+     "start": 36.01,
+     "end": 36.11
+    },
+    {
+     "word": "Nossa",
+     "start": 36.15,
+     "end": 36.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.77,
+   "end": 38.64,
+   "text": "frio pra caralho!",
+   "words": [
+    {
+     "word": "frio",
+     "start": 36.77,
+     "end": 37.25
+    },
+    {
+     "word": "pra",
+     "start": 37.25,
+     "end": 37.57
+    },
+    {
+     "word": "caralho!",
+     "start": 37.57,
+     "end": 38.64
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

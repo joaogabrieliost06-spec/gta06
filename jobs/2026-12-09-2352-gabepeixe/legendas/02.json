@@ -1,0 +1,730 @@
+{
+ "segments": [
+  {
+   "start": 0.11,
+   "end": 0.83,
+   "text": "E aí, meu guerreiro",
+   "words": [
+    {
+     "word": "E",
+     "start": 0.11,
+     "end": 0.31
+    },
+    {
+     "word": "aí,",
+     "start": 0.31,
+     "end": 0.37
+    },
+    {
+     "word": "meu",
+     "start": 0.45,
+     "end": 0.5
+    },
+    {
+     "word": "guerreiro",
+     "start": 0.5,
+     "end": 0.83
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 0.87,
+   "end": 1.53,
+   "text": "na paz, mano?",
+   "words": [
+    {
+     "word": "na",
+     "start": 0.87,
+     "end": 0.95
+    },
+    {
+     "word": "paz,",
+     "start": 0.95,
+     "end": 1.25
+    },
+    {
+     "word": "mano?",
+     "start": 1.33,
+     "end": 1.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.57,
+   "end": 2.21,
+   "text": "Como é que cê tá?",
+   "words": [
+    {
+     "word": "Como",
+     "start": 1.57,
+     "end": 1.71
+    },
+    {
+     "word": "é",
+     "start": 1.71,
+     "end": 1.76
+    },
+    {
+     "word": "que",
+     "start": 1.76,
+     "end": 1.81
+    },
+    {
+     "word": "cê",
+     "start": 1.81,
+     "end": 1.93
+    },
+    {
+     "word": "tá?",
+     "start": 1.93,
+     "end": 2.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.25,
+   "end": 3.04,
+   "text": "Tranquilo, mano?",
+   "words": [
+    {
+     "word": "Tranquilo,",
+     "start": 2.25,
+     "end": 2.57
+    },
+    {
+     "word": "mano?",
+     "start": 2.67,
+     "end": 3.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.09,
+   "end": 4.05,
+   "text": "Como é que tá? Na paz?",
+   "words": [
+    {
+     "word": "Como",
+     "start": 3.09,
+     "end": 3.17
+    },
+    {
+     "word": "é",
+     "start": 3.17,
+     "end": 3.25
+    },
+    {
+     "word": "que",
+     "start": 3.25,
+     "end": 3.33
+    },
+    {
+     "word": "tá?",
+     "start": 3.33,
+     "end": 3.39
+    },
+    {
+     "word": "Na",
+     "start": 3.55,
+     "end": 3.67
+    },
+    {
+     "word": "paz?",
+     "start": 3.67,
+     "end": 4.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.09,
+   "end": 5.62,
+   "text": "aí é meu subarinho, ó",
+   "words": [
+    {
+     "word": "aí",
+     "start": 4.09,
+     "end": 4.23
+    },
+    {
+     "word": "é",
+     "start": 4.23,
+     "end": 4.39
+    },
+    {
+     "word": "meu",
+     "start": 4.39,
+     "end": 4.55
+    },
+    {
+     "word": "subarinho,",
+     "start": 4.55,
+     "end": 5.09
+    },
+    {
+     "word": "ó",
+     "start": 5.15,
+     "end": 5.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.88,
+   "end": 8.34,
+   "text": "Quanto é que cê",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 6.88,
+     "end": 7.2
+    },
+    {
+     "word": "é",
+     "start": 7.2,
+     "end": 7.32
+    },
+    {
+     "word": "que",
+     "start": 7.32,
+     "end": 8.24
+    },
+    {
+     "word": "cê",
+     "start": 8.24,
+     "end": 8.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.38,
+   "end": 8.96,
+   "text": "quer esse subarinho",
+   "words": [
+    {
+     "word": "quer",
+     "start": 8.38,
+     "end": 8.52
+    },
+    {
+     "word": "esse",
+     "start": 8.52,
+     "end": 8.64
+    },
+    {
+     "word": "subarinho",
+     "start": 8.64,
+     "end": 8.96
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.0,
+   "end": 9.65,
+   "text": "aí?",
+   "words": [
+    {
+     "word": "aí?",
+     "start": 9.0,
+     "end": 9.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.85,
+   "end": 12.71,
+   "text": "Quanto é que cê quer esse",
+   "words": [
+    {
+     "word": "Quanto",
+     "start": 11.85,
+     "end": 12.17
+    },
+    {
+     "word": "é",
+     "start": 12.17,
+     "end": 12.22
+    },
+    {
+     "word": "que",
+     "start": 12.22,
+     "end": 12.39
+    },
+    {
+     "word": "cê",
+     "start": 12.39,
+     "end": 12.51
+    },
+    {
+     "word": "quer",
+     "start": 12.51,
+     "end": 12.59
+    },
+    {
+     "word": "esse",
+     "start": 12.59,
+     "end": 12.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.75,
+   "end": 13.29,
+   "text": "subarinho aqui",
+   "words": [
+    {
+     "word": "subarinho",
+     "start": 12.75,
+     "end": 13.13
+    },
+    {
+     "word": "aqui",
+     "start": 13.13,
+     "end": 13.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.33,
+   "end": 13.81,
+   "text": "Jorge? Seis milha",
+   "words": [
+    {
+     "word": "Jorge?",
+     "start": 13.33,
+     "end": 13.35
+    },
+    {
+     "word": "Seis",
+     "start": 13.47,
+     "end": 13.63
+    },
+    {
+     "word": "milha",
+     "start": 13.63,
+     "end": 13.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.85,
+   "end": 14.47,
+   "text": "paga, pô",
+   "words": [
+    {
+     "word": "paga,",
+     "start": 13.85,
+     "end": 14.27
+    },
+    {
+     "word": "pô",
+     "start": 14.35,
+     "end": 14.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.51,
+   "end": 15.33,
+   "text": "Porra, tamo aí, seis",
+   "words": [
+    {
+     "word": "Porra,",
+     "start": 14.51,
+     "end": 14.83
+    },
+    {
+     "word": "tamo",
+     "start": 14.99,
+     "end": 15.07
+    },
+    {
+     "word": "aí,",
+     "start": 15.07,
+     "end": 15.13
+    },
+    {
+     "word": "seis",
+     "start": 15.25,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.37,
+   "end": 16.02,
+   "text": "milha?",
+   "words": [
+    {
+     "word": "milha?",
+     "start": 15.37,
+     "end": 16.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 16.19,
+   "end": 16.98,
+   "text": "Seis milha?",
+   "words": [
+    {
+     "word": "Seis",
+     "start": 16.19,
+     "end": 16.35
+    },
+    {
+     "word": "milha?",
+     "start": 16.35,
+     "end": 16.98
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.59,
+   "end": 19.67,
+   "text": "Calma aí, pô, calma",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 18.59,
+     "end": 18.91
+    },
+    {
+     "word": "aí,",
+     "start": 18.91,
+     "end": 19.11
+    },
+    {
+     "word": "pô,",
+     "start": 19.31,
+     "end": 19.41
+    },
+    {
+     "word": "calma",
+     "start": 19.41,
+     "end": 19.67
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.71,
+   "end": 21.02,
+   "text": "aí, seis milha?",
+   "words": [
+    {
+     "word": "aí,",
+     "start": 19.71,
+     "end": 19.91
+    },
+    {
+     "word": "seis",
+     "start": 20.09,
+     "end": 20.29
+    },
+    {
+     "word": "milha?",
+     "start": 20.29,
+     "end": 21.02
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.62,
+   "end": 23.22,
+   "text": "Caralho",
+   "words": [
+    {
+     "word": "Caralho",
+     "start": 22.62,
+     "end": 23.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.19,
+   "end": 25.75,
+   "text": "legal, que show",
+   "words": [
+    {
+     "word": "legal,",
+     "start": 25.19,
+     "end": 25.21
+    },
+    {
+     "word": "que",
+     "start": 25.43,
+     "end": 25.49
+    },
+    {
+     "word": "show",
+     "start": 25.49,
+     "end": 25.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.79,
+   "end": 26.53,
+   "text": "Cê gostou",
+   "words": [
+    {
+     "word": "Cê",
+     "start": 25.79,
+     "end": 26.23
+    },
+    {
+     "word": "gostou",
+     "start": 26.23,
+     "end": 26.53
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.57,
+   "end": 27.46,
+   "text": "da customização?",
+   "words": [
+    {
+     "word": "da",
+     "start": 26.57,
+     "end": 26.65
+    },
+    {
+     "word": "customização?",
+     "start": 26.65,
+     "end": 27.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.83,
+   "end": 28.31,
+   "text": "Caralho, ficou",
+   "words": [
+    {
+     "word": "Caralho,",
+     "start": 27.83,
+     "end": 28.15
+    },
+    {
+     "word": "ficou",
+     "start": 28.19,
+     "end": 28.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.35,
+   "end": 29.14,
+   "text": "maneiro, hein?",
+   "words": [
+    {
+     "word": "maneiro,",
+     "start": 28.35,
+     "end": 28.77
+    },
+    {
+     "word": "hein?",
+     "start": 28.79,
+     "end": 29.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.57,
+   "end": 31.09,
+   "text": "Legal daqui",
+   "words": [
+    {
+     "word": "Legal",
+     "start": 30.57,
+     "end": 30.87
+    },
+    {
+     "word": "daqui",
+     "start": 30.87,
+     "end": 31.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.13,
+   "end": 31.88,
+   "text": "no Japão",
+   "words": [
+    {
+     "word": "no",
+     "start": 31.13,
+     "end": 31.31
+    },
+    {
+     "word": "Japão",
+     "start": 31.31,
+     "end": 31.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.09,
+   "end": 33.92,
+   "text": "cê faz o emplacamento",
+   "words": [
+    {
+     "word": "cê",
+     "start": 32.09,
+     "end": 32.17
+    },
+    {
+     "word": "faz",
+     "start": 32.17,
+     "end": 32.39
+    },
+    {
+     "word": "o",
+     "start": 32.39,
+     "end": 32.55
+    },
+    {
+     "word": "emplacamento",
+     "start": 32.55,
+     "end": 33.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.03,
+   "end": 34.51,
+   "text": "dá pra cê pedir",
+   "words": [
+    {
+     "word": "dá",
+     "start": 34.03,
+     "end": 34.11
+    },
+    {
+     "word": "pra",
+     "start": 34.11,
+     "end": 34.23
+    },
+    {
+     "word": "cê",
+     "start": 34.23,
+     "end": 34.33
+    },
+    {
+     "word": "pedir",
+     "start": 34.33,
+     "end": 34.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.55,
+   "end": 35.29,
+   "text": "essa placa aqui",
+   "words": [
+    {
+     "word": "essa",
+     "start": 34.55,
+     "end": 34.77
+    },
+    {
+     "word": "placa",
+     "start": 34.77,
+     "end": 35.09
+    },
+    {
+     "word": "aqui",
+     "start": 35.09,
+     "end": 35.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.33,
+   "end": 37.25,
+   "text": "ó, fluorescente. Isso",
+   "words": [
+    {
+     "word": "ó,",
+     "start": 35.33,
+     "end": 35.47
+    },
+    {
+     "word": "fluorescente.",
+     "start": 35.65,
+     "end": 36.69
+    },
+    {
+     "word": "Isso",
+     "start": 36.69,
+     "end": 37.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.29,
+   "end": 37.94,
+   "text": "é maneiro",
+   "words": [
+    {
+     "word": "é",
+     "start": 37.29,
+     "end": 37.37
+    },
+    {
+     "word": "maneiro",
+     "start": 37.37,
+     "end": 37.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.77,
+   "end": 42.66,
+   "text": "Maneiro mesmo",
+   "words": [
+    {
+     "word": "Maneiro",
+     "start": 41.77,
+     "end": 42.19
+    },
+    {
+     "word": "mesmo",
+     "start": 42.19,
+     "end": 42.66
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
