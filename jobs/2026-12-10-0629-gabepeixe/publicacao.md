@@ -1,10 +1,10 @@
 # Cortes: gabepeixe, jantar depois do leilão (10/12/2026, bloco das 06:29 UTC)
 
-## 01: Um comprou rx-7, o outro comprou gt-r
-- **Título:** "UM COMPROU RX-7, O OUTRO COMPROU GT-R" 😂 gabepeixe
-- **Descrição:** Na chegada ao restaurante, a galera zoa a compra de cada um no leilão: um levou um RX-7, o outro um GT-R. Créditos: gabepeixe – https://kick.com/gabepeixe
+## 01: O braboks pulou no abraço
+- **Título:** "O BRABOKS PULOU NO ABRAÇO" 😂 gabepeixe
+- **Descrição:** Na chegada ao restaurante, o Braboks se empolga, pula e sai abraçando a galera. Créditos: gabepeixe – https://kick.com/gabepeixe
 - **Hashtags:** #gabepeixe #japao #cortesdelive #shorts #jdm #leilao
-- **Thumbnail:** Grupo rindo + texto "RX-7 OU GT-R?"
+- **Thumbnail:** Grupo rindo + texto "PULOU NO ABRAÇO"
 
 ## 02: As palavras japonesas que vêm do inglês
 - **Título:** "AS PALAVRAS JAPONESAS QUE VÊM DO INGLÊS" 🇯🇵 gabepeixe
