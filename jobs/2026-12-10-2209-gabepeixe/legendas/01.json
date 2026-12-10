@@ -1,0 +1,469 @@
+{
+ "segments": [
+  {
+   "start": 2.2,
+   "end": 3.22,
+   "text": "Obrigado, meu amigo",
+   "words": [
+    {
+     "word": "Obrigado,",
+     "start": 2.2,
+     "end": 2.8
+    },
+    {
+     "word": "meu",
+     "start": 2.84,
+     "end": 2.92
+    },
+    {
+     "word": "amigo",
+     "start": 2.92,
+     "end": 3.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.26,
+   "end": 3.86,
+   "text": "Obrigado",
+   "words": [
+    {
+     "word": "Obrigado",
+     "start": 3.26,
+     "end": 3.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.07,
+   "end": 8.62,
+   "text": "Eu vou pro Brasil. Desculpa? Eu vou",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 8.07,
+     "end": 8.19
+    },
+    {
+     "word": "vou",
+     "start": 8.19,
+     "end": 8.37
+    },
+    {
+     "word": "pro",
+     "start": 8.37,
+     "end": 8.42
+    },
+    {
+     "word": "Brasil.",
+     "start": 8.42,
+     "end": 8.47
+    },
+    {
+     "word": "Desculpa?",
+     "start": 8.47,
+     "end": 8.52
+    },
+    {
+     "word": "Eu",
+     "start": 8.52,
+     "end": 8.57
+    },
+    {
+     "word": "vou",
+     "start": 8.57,
+     "end": 8.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.511,
+   "end": 9.7,
+   "text": "pro Brasil. Você?",
+   "words": [
+    {
+     "word": "pro",
+     "start": 8.511,
+     "end": 8.53
+    },
+    {
+     "word": "Brasil.",
+     "start": 8.53,
+     "end": 8.79
+    },
+    {
+     "word": "Você?",
+     "start": 9.15,
+     "end": 9.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.87,
+   "end": 10.47,
+   "text": "Quando?",
+   "words": [
+    {
+     "word": "Quando?",
+     "start": 9.87,
+     "end": 10.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.33,
+   "end": 13.13,
+   "text": "Um dia, um dia",
+   "words": [
+    {
+     "word": "Um",
+     "start": 11.33,
+     "end": 11.87
+    },
+    {
+     "word": "dia,",
+     "start": 11.87,
+     "end": 12.09
+    },
+    {
+     "word": "um",
+     "start": 12.09,
+     "end": 13.07
+    },
+    {
+     "word": "dia",
+     "start": 13.07,
+     "end": 13.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.17,
+   "end": 13.69,
+   "text": "O Brasil",
+   "words": [
+    {
+     "word": "O",
+     "start": 13.17,
+     "end": 13.51
+    },
+    {
+     "word": "Brasil",
+     "start": 13.51,
+     "end": 13.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.73,
+   "end": 14.62,
+   "text": "é muito bom",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.73,
+     "end": 13.89
+    },
+    {
+     "word": "muito",
+     "start": 13.89,
+     "end": 14.05
+    },
+    {
+     "word": "bom",
+     "start": 14.05,
+     "end": 14.62
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.15,
+   "end": 17.4,
+   "text": "Eu gosto do Neymar",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 16.15,
+     "end": 16.45
+    },
+    {
+     "word": "gosto",
+     "start": 16.45,
+     "end": 16.65
+    },
+    {
+     "word": "do",
+     "start": 16.65,
+     "end": 16.79
+    },
+    {
+     "word": "Neymar",
+     "start": 16.79,
+     "end": 17.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.56,
+   "end": 20.51,
+   "text": "Neymar, um grande",
+   "words": [
+    {
+     "word": "Neymar,",
+     "start": 18.56,
+     "end": 19.16
+    },
+    {
+     "word": "um",
+     "start": 19.16,
+     "end": 19.82
+    },
+    {
+     "word": "grande",
+     "start": 19.82,
+     "end": 20.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.55,
+   "end": 21.09,
+   "text": "jogador de soccer",
+   "words": [
+    {
+     "word": "jogador",
+     "start": 20.55,
+     "end": 20.77
+    },
+    {
+     "word": "de",
+     "start": 20.77,
+     "end": 20.91
+    },
+    {
+     "word": "soccer",
+     "start": 20.91,
+     "end": 21.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.13,
+   "end": 22.6,
+   "text": "Meu outro amigo",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 21.13,
+     "end": 21.81
+    },
+    {
+     "word": "outro",
+     "start": 21.96,
+     "end": 22.32
+    },
+    {
+     "word": "amigo",
+     "start": 22.32,
+     "end": 22.6
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.64,
+   "end": 23.61,
+   "text": "é",
+   "words": [
+    {
+     "word": "é",
+     "start": 22.64,
+     "end": 23.61
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.02,
+   "end": 25.14,
+   "text": "fã do Neymar",
+   "words": [
+    {
+     "word": "fã",
+     "start": 24.02,
+     "end": 24.56
+    },
+    {
+     "word": "do",
+     "start": 24.56,
+     "end": 24.8
+    },
+    {
+     "word": "Neymar",
+     "start": 24.8,
+     "end": 25.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.18,
+   "end": 25.7,
+   "text": "Você sabe?",
+   "words": [
+    {
+     "word": "Você",
+     "start": 25.18,
+     "end": 25.6
+    },
+    {
+     "word": "sabe?",
+     "start": 25.6,
+     "end": 25.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.74,
+   "end": 28.13,
+   "text": "De que país ele é?",
+   "words": [
+    {
+     "word": "De",
+     "start": 25.74,
+     "end": 26.51
+    },
+    {
+     "word": "que",
+     "start": 26.51,
+     "end": 27.28
+    },
+    {
+     "word": "país",
+     "start": 27.28,
+     "end": 27.58
+    },
+    {
+     "word": "ele",
+     "start": 27.58,
+     "end": 27.74
+    },
+    {
+     "word": "é?",
+     "start": 27.74,
+     "end": 28.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.32,
+   "end": 32.27,
+   "text": "Brasil? Seu amigo é",
+   "words": [
+    {
+     "word": "Brasil?",
+     "start": 29.32,
+     "end": 29.68
+    },
+    {
+     "word": "Seu",
+     "start": 30.08,
+     "end": 31.32
+    },
+    {
+     "word": "amigo",
+     "start": 31.32,
+     "end": 31.52
+    },
+    {
+     "word": "é",
+     "start": 31.52,
+     "end": 32.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.81,
+   "end": 33.44,
+   "text": "do Brasil?",
+   "words": [
+    {
+     "word": "do",
+     "start": 32.81,
+     "end": 32.93
+    },
+    {
+     "word": "Brasil?",
+     "start": 32.93,
+     "end": 33.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.01,
+   "end": 37.01,
+   "text": "Obrigado meu amigo",
+   "words": [
+    {
+     "word": "Obrigado",
+     "start": 36.01,
+     "end": 36.41
+    },
+    {
+     "word": "meu",
+     "start": 36.41,
+     "end": 36.51
+    },
+    {
+     "word": "amigo",
+     "start": 36.51,
+     "end": 37.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.05,
+   "end": 37.88,
+   "text": "tenha um bom dia",
+   "words": [
+    {
+     "word": "tenha",
+     "start": 37.05,
+     "end": 37.15
+    },
+    {
+     "word": "um",
+     "start": 37.15,
+     "end": 37.27
+    },
+    {
+     "word": "bom",
+     "start": 37.27,
+     "end": 37.33
+    },
+    {
+     "word": "dia",
+     "start": 37.33,
+     "end": 37.88
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
