@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, leilão, GT-R, R34, RX-7, Kobata, Coringa, Ricardo, Braboks, Renato Garcia, iPhone, bateria, chat, JDM, Kick",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:04:05",
+   "fim": "0:04:46",
+   "titulo": "UM COMPROU GT-R, O OUTRO COMPROU IPHONE"
+  },
+  {
+   "id": "02",
+   "inicio": "0:05:39",
+   "fim": "0:07:05",
+   "titulo": "O R34 LIGOU!"
+  },
+  {
+   "id": "03",
+   "inicio": "0:08:11",
+   "fim": "0:09:22",
+   "titulo": "OLHA O RONCO DO R34"
+  },
+  {
+   "id": "04",
+   "inicio": "0:12:22",
+   "fim": "0:13:13",
+   "titulo": "É MUITO MELHOR QUANDO É NOSSO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:19:15",
+   "fim": "0:19:46",
+   "titulo": "450 MIL PESSOAS ASSISTINDO"
+  }
+ ]
+}
