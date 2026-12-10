@@ -1,0 +1,964 @@
+{
+ "segments": [
+  {
+   "start": 0.36,
+   "end": 1.42,
+   "text": "Meu irmão, já falei",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 0.36,
+     "end": 0.58
+    },
+    {
+     "word": "irmão,",
+     "start": 0.58,
+     "end": 0.8
+    },
+    {
+     "word": "já",
+     "start": 0.88,
+     "end": 1.14
+    },
+    {
+     "word": "falei",
+     "start": 1.14,
+     "end": 1.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.46,
+   "end": 2.49,
+   "text": "pra você, cara",
+   "words": [
+    {
+     "word": "pra",
+     "start": 1.46,
+     "end": 1.58
+    },
+    {
+     "word": "você,",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "word": "cara",
+     "start": 2.02,
+     "end": 2.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.86,
+   "end": 7.2,
+   "text": "para de ser",
+   "words": [
+    {
+     "word": "para",
+     "start": 2.86,
+     "end": 2.94
+    },
+    {
+     "word": "de",
+     "start": 2.94,
+     "end": 3.36
+    },
+    {
+     "word": "ser",
+     "start": 3.36,
+     "end": 7.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.24,
+   "end": 9.05,
+   "text": "um cara ansioso",
+   "words": [
+    {
+     "word": "um",
+     "start": 7.24,
+     "end": 7.6
+    },
+    {
+     "word": "cara",
+     "start": 7.6,
+     "end": 7.84
+    },
+    {
+     "word": "ansioso",
+     "start": 7.84,
+     "end": 9.05
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.48,
+   "end": 10.95,
+   "text": "eu tô falando pra você, o Kobata",
+   "words": [
+    {
+     "word": "eu",
+     "start": 9.48,
+     "end": 9.5
+    },
+    {
+     "word": "tô",
+     "start": 9.5,
+     "end": 9.6
+    },
+    {
+     "word": "falando",
+     "start": 9.6,
+     "end": 9.72
+    },
+    {
+     "word": "pra",
+     "start": 9.72,
+     "end": 9.84
+    },
+    {
+     "word": "você,",
+     "start": 9.84,
+     "end": 10.0
+    },
+    {
+     "word": "o",
+     "start": 10.1,
+     "end": 10.16
+    },
+    {
+     "word": "Kobata",
+     "start": 10.16,
+     "end": 10.95
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.05,
+   "end": 11.97,
+   "text": "eu e o Coringa",
+   "words": [
+    {
+     "word": "eu",
+     "start": 11.05,
+     "end": 11.51
+    },
+    {
+     "word": "e",
+     "start": 11.51,
+     "end": 11.61
+    },
+    {
+     "word": "o",
+     "start": 11.61,
+     "end": 11.69
+    },
+    {
+     "word": "Coringa",
+     "start": 11.69,
+     "end": 11.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.01,
+   "end": 12.55,
+   "text": "eles tem uma novidade",
+   "words": [
+    {
+     "word": "eles",
+     "start": 12.01,
+     "end": 12.11
+    },
+    {
+     "word": "tem",
+     "start": 12.11,
+     "end": 12.19
+    },
+    {
+     "word": "uma",
+     "start": 12.19,
+     "end": 12.29
+    },
+    {
+     "word": "novidade",
+     "start": 12.29,
+     "end": 12.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.59,
+   "end": 13.32,
+   "text": "pra você, que",
+   "words": [
+    {
+     "word": "pra",
+     "start": 12.59,
+     "end": 12.73
+    },
+    {
+     "word": "você,",
+     "start": 12.73,
+     "end": 13.01
+    },
+    {
+     "word": "que",
+     "start": 13.27,
+     "end": 13.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.29,
+   "end": 13.91,
+   "text": "é maneira pra você",
+   "words": [
+    {
+     "word": "é",
+     "start": 13.29,
+     "end": 13.37
+    },
+    {
+     "word": "maneira",
+     "start": 13.37,
+     "end": 13.59
+    },
+    {
+     "word": "pra",
+     "start": 13.59,
+     "end": 13.73
+    },
+    {
+     "word": "você",
+     "start": 13.73,
+     "end": 13.91
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 13.95,
+   "end": 14.57,
+   "text": "e sua galera, só",
+   "words": [
+    {
+     "word": "e",
+     "start": 13.95,
+     "end": 14.07
+    },
+    {
+     "word": "sua",
+     "start": 14.07,
+     "end": 14.15
+    },
+    {
+     "word": "galera,",
+     "start": 14.15,
+     "end": 14.35
+    },
+    {
+     "word": "só",
+     "start": 14.47,
+     "end": 14.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.61,
+   "end": 15.33,
+   "text": "isso, e ele",
+   "words": [
+    {
+     "word": "isso,",
+     "start": 14.61,
+     "end": 14.87
+    },
+    {
+     "word": "e",
+     "start": 15.19,
+     "end": 15.24
+    },
+    {
+     "word": "ele",
+     "start": 15.24,
+     "end": 15.33
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.37,
+   "end": 16.11,
+   "text": "confirmou, o Kobata",
+   "words": [
+    {
+     "word": "confirmou,",
+     "start": 15.37,
+     "end": 15.91
+    },
+    {
+     "word": "o",
+     "start": 15.97,
+     "end": 16.02
+    },
+    {
+     "word": "Kobata",
+     "start": 16.02,
+     "end": 16.11
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.15,
+   "end": 16.85,
+   "text": "tá sabendo",
+   "words": [
+    {
+     "word": "tá",
+     "start": 16.15,
+     "end": 16.29
+    },
+    {
+     "word": "sabendo",
+     "start": 16.29,
+     "end": 16.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.89,
+   "end": 17.59,
+   "text": "perfeito, só isso",
+   "words": [
+    {
+     "word": "perfeito,",
+     "start": 16.89,
+     "end": 17.19
+    },
+    {
+     "word": "só",
+     "start": 17.25,
+     "end": 17.33
+    },
+    {
+     "word": "isso",
+     "start": 17.33,
+     "end": 17.59
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.63,
+   "end": 18.75,
+   "text": "Por que",
+   "words": [
+    {
+     "word": "Por",
+     "start": 17.63,
+     "end": 18.69
+    },
+    {
+     "word": "que",
+     "start": 18.69,
+     "end": 18.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.79,
+   "end": 19.47,
+   "text": "a gente parou aqui?",
+   "words": [
+    {
+     "word": "a",
+     "start": 18.79,
+     "end": 18.91
+    },
+    {
+     "word": "gente",
+     "start": 18.91,
+     "end": 18.97
+    },
+    {
+     "word": "parou",
+     "start": 18.97,
+     "end": 19.23
+    },
+    {
+     "word": "aqui?",
+     "start": 19.23,
+     "end": 19.47
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.51,
+   "end": 20.21,
+   "text": "esperando os",
+   "words": [
+    {
+     "word": "esperando",
+     "start": 19.51,
+     "end": 19.91
+    },
+    {
+     "word": "os",
+     "start": 19.91,
+     "end": 20.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.25,
+   "end": 20.79,
+   "text": "meninos, cadê eles",
+   "words": [
+    {
+     "word": "meninos,",
+     "start": 20.25,
+     "end": 20.47
+    },
+    {
+     "word": "cadê",
+     "start": 20.59,
+     "end": 20.69
+    },
+    {
+     "word": "eles",
+     "start": 20.69,
+     "end": 20.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.83,
+   "end": 21.43,
+   "text": "tão ali",
+   "words": [
+    {
+     "word": "tão",
+     "start": 20.83,
+     "end": 20.89
+    },
+    {
+     "word": "ali",
+     "start": 20.89,
+     "end": 21.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.05,
+   "end": 23.26,
+   "text": "ô, Coringa",
+   "words": [
+    {
+     "word": "ô,",
+     "start": 22.05,
+     "end": 22.23
+    },
+    {
+     "word": "Coringa",
+     "start": 22.49,
+     "end": 23.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.26,
+   "end": 25.32,
+   "text": "calma",
+   "words": [
+    {
+     "word": "calma",
+     "start": 24.26,
+     "end": 25.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.36,
+   "end": 26.16,
+   "text": "aí que eu vou",
+   "words": [
+    {
+     "word": "aí",
+     "start": 25.36,
+     "end": 25.46
+    },
+    {
+     "word": "que",
+     "start": 25.46,
+     "end": 25.54
+    },
+    {
+     "word": "eu",
+     "start": 25.54,
+     "end": 25.64
+    },
+    {
+     "word": "vou",
+     "start": 25.64,
+     "end": 26.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.2,
+   "end": 27.38,
+   "text": "falar da novidade",
+   "words": [
+    {
+     "word": "falar",
+     "start": 26.2,
+     "end": 26.9
+    },
+    {
+     "word": "da",
+     "start": 26.9,
+     "end": 26.98
+    },
+    {
+     "word": "novidade",
+     "start": 26.98,
+     "end": 27.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.42,
+   "end": 28.13,
+   "text": "ô, Coringa",
+   "words": [
+    {
+     "word": "ô,",
+     "start": 27.42,
+     "end": 27.5
+    },
+    {
+     "word": "Coringa",
+     "start": 27.56,
+     "end": 28.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.63,
+   "end": 29.32,
+   "text": "chega aqui",
+   "words": [
+    {
+     "word": "chega",
+     "start": 28.63,
+     "end": 28.81
+    },
+    {
+     "word": "aqui",
+     "start": 28.81,
+     "end": 29.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.53,
+   "end": 30.07,
+   "text": "fica aqui, fica",
+   "words": [
+    {
+     "word": "fica",
+     "start": 29.53,
+     "end": 29.69
+    },
+    {
+     "word": "aqui,",
+     "start": 29.69,
+     "end": 29.87
+    },
+    {
+     "word": "fica",
+     "start": 29.89,
+     "end": 30.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.11,
+   "end": 31.42,
+   "text": "aqui, fica aqui",
+   "words": [
+    {
+     "word": "aqui,",
+     "start": 30.11,
+     "end": 30.27
+    },
+    {
+     "word": "fica",
+     "start": 30.27,
+     "end": 30.45
+    },
+    {
+     "word": "aqui",
+     "start": 30.45,
+     "end": 31.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.69,
+   "end": 32.19,
+   "text": "rapidinho",
+   "words": [
+    {
+     "word": "rapidinho",
+     "start": 31.69,
+     "end": 32.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.23,
+   "end": 33.22,
+   "text": "ô, Coringa, Olha só",
+   "words": [
+    {
+     "word": "ô,",
+     "start": 32.23,
+     "end": 32.39
+    },
+    {
+     "word": "Coringa,",
+     "start": 32.45,
+     "end": 32.65
+    },
+    {
+     "word": "Olha",
+     "start": 32.67,
+     "end": 32.77
+    },
+    {
+     "word": "só",
+     "start": 32.77,
+     "end": 33.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.95,
+   "end": 36.67,
+   "text": "prepara o esquema",
+   "words": [
+    {
+     "word": "prepara",
+     "start": 35.95,
+     "end": 36.43
+    },
+    {
+     "word": "o",
+     "start": 36.43,
+     "end": 36.48
+    },
+    {
+     "word": "esquema",
+     "start": 36.48,
+     "end": 36.67
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.71,
+   "end": 37.31,
+   "text": "da novidade para",
+   "words": [
+    {
+     "word": "da",
+     "start": 36.71,
+     "end": 36.81
+    },
+    {
+     "word": "novidade",
+     "start": 36.81,
+     "end": 37.19
+    },
+    {
+     "word": "para",
+     "start": 37.19,
+     "end": 37.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.35,
+   "end": 38.1,
+   "text": "o Gabe Peixe",
+   "words": [
+    {
+     "word": "o",
+     "start": 37.35,
+     "end": 37.407
+    },
+    {
+     "word": "Gabe",
+     "start": 37.407,
+     "end": 37.55
+    },
+    {
+     "word": "Peixe",
+     "start": 37.55,
+     "end": 38.1
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.31,
+   "end": 39.15,
+   "text": "Calma, vou contar",
+   "words": [
+    {
+     "word": "Calma,",
+     "start": 38.31,
+     "end": 38.63
+    },
+    {
+     "word": "vou",
+     "start": 38.63,
+     "end": 38.68
+    },
+    {
+     "word": "contar",
+     "start": 38.68,
+     "end": 39.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.19,
+   "end": 39.97,
+   "text": "Não, mas prepara",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 39.19,
+     "end": 39.37
+    },
+    {
+     "word": "mas",
+     "start": 39.47,
+     "end": 39.61
+    },
+    {
+     "word": "prepara",
+     "start": 39.61,
+     "end": 39.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.01,
+   "end": 40.49,
+   "text": "aquele esquema",
+   "words": [
+    {
+     "word": "aquele",
+     "start": 40.01,
+     "end": 40.21
+    },
+    {
+     "word": "esquema",
+     "start": 40.21,
+     "end": 40.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.53,
+   "end": 41.23,
+   "text": "da novidade para o Gabe Peixe",
+   "words": [
+    {
+     "word": "da",
+     "start": 40.53,
+     "end": 40.63
+    },
+    {
+     "word": "novidade",
+     "start": 40.63,
+     "end": 40.79
+    },
+    {
+     "word": "para",
+     "start": 40.79,
+     "end": 40.87
+    },
+    {
+     "word": "o",
+     "start": 40.87,
+     "end": 40.97
+    },
+    {
+     "word": "Gabe",
+     "start": 40.97,
+     "end": 41.03
+    },
+    {
+     "word": "Peixe",
+     "start": 41.03,
+     "end": 41.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 41.27,
+   "end": 42.29,
+   "text": "Daquele dia que a gente falou, lembra?",
+   "words": [
+    {
+     "word": "Daquele",
+     "start": 41.27,
+     "end": 41.53
+    },
+    {
+     "word": "dia",
+     "start": 41.53,
+     "end": 41.61
+    },
+    {
+     "word": "que",
+     "start": 41.61,
+     "end": 41.75
+    },
+    {
+     "word": "a",
+     "start": 41.75,
+     "end": 41.81
+    },
+    {
+     "word": "gente",
+     "start": 41.81,
+     "end": 41.96
+    },
+    {
+     "word": "falou,",
+     "start": 41.96,
+     "end": 42.01
+    },
+    {
+     "word": "lembra?",
+     "start": 42.07,
+     "end": 42.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.33,
+   "end": 42.93,
+   "text": "Tá bom",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 42.33,
+     "end": 42.41
+    },
+    {
+     "word": "bom",
+     "start": 42.41,
+     "end": 42.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.51,
+   "end": 43.99,
+   "text": "Para a gente fazer",
+   "words": [
+    {
+     "word": "Para",
+     "start": 43.51,
+     "end": 43.67
+    },
+    {
+     "word": "a",
+     "start": 43.67,
+     "end": 43.79
+    },
+    {
+     "word": "gente",
+     "start": 43.79,
+     "end": 43.85
+    },
+    {
+     "word": "fazer",
+     "start": 43.85,
+     "end": 43.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.03,
+   "end": 45.02,
+   "text": "junto ali na frente",
+   "words": [
+    {
+     "word": "junto",
+     "start": 44.03,
+     "end": 44.25
+    },
+    {
+     "word": "ali",
+     "start": 44.25,
+     "end": 44.41
+    },
+    {
+     "word": "na",
+     "start": 44.41,
+     "end": 44.53
+    },
+    {
+     "word": "frente",
+     "start": 44.53,
+     "end": 45.02
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
