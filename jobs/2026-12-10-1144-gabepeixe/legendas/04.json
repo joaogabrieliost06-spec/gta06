@@ -1,0 +1,980 @@
+{
+ "segments": [
+  {
+   "start": 1.69,
+   "end": 2.27,
+   "text": "Mano, estou",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.69,
+     "end": 2.21
+    },
+    {
+     "word": "estou",
+     "start": 2.21,
+     "end": 2.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.31,
+   "end": 3.3,
+   "text": "derretendo o calor",
+   "words": [
+    {
+     "word": "derretendo",
+     "start": 2.31,
+     "end": 2.77
+    },
+    {
+     "word": "o",
+     "start": 2.77,
+     "end": 2.85
+    },
+    {
+     "word": "calor",
+     "start": 2.85,
+     "end": 3.3
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.43,
+   "end": 6.45,
+   "text": "Mano, caramba, estou",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 5.43,
+     "end": 5.95
+    },
+    {
+     "word": "caramba,",
+     "start": 6.09,
+     "end": 6.37
+    },
+    {
+     "word": "estou",
+     "start": 6.39,
+     "end": 6.45
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.49,
+   "end": 7.75,
+   "text": "fedendo a laranja",
+   "words": [
+    {
+     "word": "fedendo",
+     "start": 6.49,
+     "end": 7.31
+    },
+    {
+     "word": "a",
+     "start": 7.31,
+     "end": 7.41
+    },
+    {
+     "word": "laranja",
+     "start": 7.41,
+     "end": 7.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.79,
+   "end": 9.5,
+   "text": "pura Bem",
+   "words": [
+    {
+     "word": "pura",
+     "start": 7.79,
+     "end": 8.49
+    },
+    {
+     "word": "Bem",
+     "start": 8.49,
+     "end": 9.5
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.98,
+   "end": 10.69,
+   "text": "amigos",
+   "words": [
+    {
+     "word": "amigos",
+     "start": 9.98,
+     "end": 10.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.59,
+   "end": 12.72,
+   "text": "e o feedback",
+   "words": [
+    {
+     "word": "e",
+     "start": 11.59,
+     "end": 11.93
+    },
+    {
+     "word": "o",
+     "start": 11.93,
+     "end": 11.99
+    },
+    {
+     "word": "feedback",
+     "start": 11.99,
+     "end": 12.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.01,
+   "end": 14.85,
+   "text": "Mano, eu queria",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 14.01,
+     "end": 14.53
+    },
+    {
+     "word": "eu",
+     "start": 14.63,
+     "end": 14.68
+    },
+    {
+     "word": "queria",
+     "start": 14.68,
+     "end": 14.85
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.89,
+   "end": 15.35,
+   "text": "saber porque",
+   "words": [
+    {
+     "word": "saber",
+     "start": 14.89,
+     "end": 15.19
+    },
+    {
+     "word": "porque",
+     "start": 15.19,
+     "end": 15.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 15.39,
+   "end": 16.09,
+   "text": "o estagiário colocou",
+   "words": [
+    {
+     "word": "o",
+     "start": 15.39,
+     "end": 15.57
+    },
+    {
+     "word": "estagiário",
+     "start": 15.57,
+     "end": 15.89
+    },
+    {
+     "word": "colocou",
+     "start": 15.89,
+     "end": 16.09
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.13,
+   "end": 17.23,
+   "text": "na cabeça Que esse",
+   "words": [
+    {
+     "word": "na",
+     "start": 16.13,
+     "end": 16.33
+    },
+    {
+     "word": "cabeça",
+     "start": 16.33,
+     "end": 16.69
+    },
+    {
+     "word": "Que",
+     "start": 16.69,
+     "end": 17.13
+    },
+    {
+     "word": "esse",
+     "start": 17.13,
+     "end": 17.23
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.27,
+   "end": 17.74,
+   "text": "rolê ia ser",
+   "words": [
+    {
+     "word": "rolê",
+     "start": 17.27,
+     "end": 17.55
+    },
+    {
+     "word": "ia",
+     "start": 17.55,
+     "end": 17.69
+    },
+    {
+     "word": "ser",
+     "start": 17.69,
+     "end": 17.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.77,
+   "end": 18.63,
+   "text": "o rolê mais top",
+   "words": [
+    {
+     "word": "o",
+     "start": 17.77,
+     "end": 17.83
+    },
+    {
+     "word": "rolê",
+     "start": 17.83,
+     "end": 18.03
+    },
+    {
+     "word": "mais",
+     "start": 18.03,
+     "end": 18.31
+    },
+    {
+     "word": "top",
+     "start": 18.31,
+     "end": 18.63
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.67,
+   "end": 19.82,
+   "text": "que a gente ia dar no Japão",
+   "words": [
+    {
+     "word": "que",
+     "start": 18.67,
+     "end": 18.79
+    },
+    {
+     "word": "a",
+     "start": 18.79,
+     "end": 18.85
+    },
+    {
+     "word": "gente",
+     "start": 18.85,
+     "end": 18.95
+    },
+    {
+     "word": "ia",
+     "start": 18.95,
+     "end": 19.11
+    },
+    {
+     "word": "dar",
+     "start": 19.11,
+     "end": 19.16
+    },
+    {
+     "word": "no",
+     "start": 19.16,
+     "end": 19.31
+    },
+    {
+     "word": "Japão",
+     "start": 19.31,
+     "end": 19.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.59,
+   "end": 21.78,
+   "text": "Mano, de verdade",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 20.59,
+     "end": 21.11
+    },
+    {
+     "word": "de",
+     "start": 21.11,
+     "end": 21.21
+    },
+    {
+     "word": "verdade",
+     "start": 21.21,
+     "end": 21.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.87,
+   "end": 23.6,
+   "text": "tenho uma questão",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 21.87,
+     "end": 22.03
+    },
+    {
+     "word": "uma",
+     "start": 22.03,
+     "end": 22.91
+    },
+    {
+     "word": "questão",
+     "start": 22.91,
+     "end": 23.6
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.79,
+   "end": 25.75,
+   "text": "Ele bateu até",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 24.79,
+     "end": 25.31
+    },
+    {
+     "word": "bateu",
+     "start": 25.31,
+     "end": 25.67
+    },
+    {
+     "word": "até",
+     "start": 25.67,
+     "end": 25.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.79,
+   "end": 26.81,
+   "text": "o final, de",
+   "words": [
+    {
+     "word": "o",
+     "start": 25.79,
+     "end": 26.15
+    },
+    {
+     "word": "final,",
+     "start": 26.15,
+     "end": 26.35
+    },
+    {
+     "word": "de",
+     "start": 26.51,
+     "end": 26.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.85,
+   "end": 27.7,
+   "text": "um ponto que eu",
+   "words": [
+    {
+     "word": "um",
+     "start": 26.85,
+     "end": 27.35
+    },
+    {
+     "word": "ponto",
+     "start": 27.35,
+     "end": 27.55
+    },
+    {
+     "word": "que",
+     "start": 27.55,
+     "end": 27.65
+    },
+    {
+     "word": "eu",
+     "start": 27.65,
+     "end": 27.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.71,
+   "end": 28.31,
+   "text": "pensei",
+   "words": [
+    {
+     "word": "pensei",
+     "start": 27.71,
+     "end": 28.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.57,
+   "end": 29.35,
+   "text": "vamos comer um baita",
+   "words": [
+    {
+     "word": "vamos",
+     "start": 28.57,
+     "end": 28.73
+    },
+    {
+     "word": "comer",
+     "start": 28.73,
+     "end": 28.99
+    },
+    {
+     "word": "um",
+     "start": 28.99,
+     "end": 29.15
+    },
+    {
+     "word": "baita",
+     "start": 29.15,
+     "end": 29.35
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 29.39,
+   "end": 30.81,
+   "text": "sanduíche, amassar",
+   "words": [
+    {
+     "word": "sanduíche,",
+     "start": 29.39,
+     "end": 30.03
+    },
+    {
+     "word": "amassar",
+     "start": 30.33,
+     "end": 30.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.85,
+   "end": 31.65,
+   "text": "uma coquinha zero",
+   "words": [
+    {
+     "word": "uma",
+     "start": 30.85,
+     "end": 30.99
+    },
+    {
+     "word": "coquinha",
+     "start": 30.99,
+     "end": 31.27
+    },
+    {
+     "word": "zero",
+     "start": 31.27,
+     "end": 31.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.69,
+   "end": 33.17,
+   "text": "Pô, quer o chute?",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 31.69,
+     "end": 32.35
+    },
+    {
+     "word": "quer",
+     "start": 32.49,
+     "end": 32.69
+    },
+    {
+     "word": "o",
+     "start": 32.69,
+     "end": 32.85
+    },
+    {
+     "word": "chute?",
+     "start": 32.85,
+     "end": 33.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.21,
+   "end": 34.37,
+   "text": "Toma o chute nada",
+   "words": [
+    {
+     "word": "Toma",
+     "start": 33.21,
+     "end": 33.43
+    },
+    {
+     "word": "o",
+     "start": 33.43,
+     "end": 33.49
+    },
+    {
+     "word": "chute",
+     "start": 33.49,
+     "end": 33.77
+    },
+    {
+     "word": "nada",
+     "start": 34.21,
+     "end": 34.37
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 34.41,
+   "end": 35.15,
+   "text": "o pau quebrou",
+   "words": [
+    {
+     "word": "o",
+     "start": 34.41,
+     "end": 34.57
+    },
+    {
+     "word": "pau",
+     "start": 34.57,
+     "end": 34.67
+    },
+    {
+     "word": "quebrou",
+     "start": 34.67,
+     "end": 35.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.19,
+   "end": 36.24,
+   "text": "música de Naruto",
+   "words": [
+    {
+     "word": "música",
+     "start": 35.19,
+     "end": 35.41
+    },
+    {
+     "word": "de",
+     "start": 35.41,
+     "end": 35.53
+    },
+    {
+     "word": "Naruto",
+     "start": 35.53,
+     "end": 36.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.83,
+   "end": 37.8,
+   "text": "Laranjada, soco",
+   "words": [
+    {
+     "word": "Laranjada,",
+     "start": 36.83,
+     "end": 37.19
+    },
+    {
+     "word": "soco",
+     "start": 37.19,
+     "end": 37.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.47,
+   "end": 39.08,
+   "text": "Bíceps",
+   "words": [
+    {
+     "word": "Bíceps",
+     "start": 38.47,
+     "end": 39.08
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.15,
+   "end": 41.26,
+   "text": "Mano, aí",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 40.15,
+     "end": 40.51
+    },
+    {
+     "word": "aí",
+     "start": 40.79,
+     "end": 41.26
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.8,
+   "end": 43.41,
+   "text": "Desculpa",
+   "words": [
+    {
+     "word": "Desculpa",
+     "start": 42.8,
+     "end": 43.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.61,
+   "end": 44.49,
+   "text": "mano, o tapa",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 43.61,
+     "end": 43.81
+    },
+    {
+     "word": "o",
+     "start": 44.01,
+     "end": 44.21
+    },
+    {
+     "word": "tapa",
+     "start": 44.21,
+     "end": 44.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.53,
+   "end": 45.03,
+   "text": "também foi quase",
+   "words": [
+    {
+     "word": "também",
+     "start": 44.53,
+     "end": 44.67
+    },
+    {
+     "word": "foi",
+     "start": 44.67,
+     "end": 44.85
+    },
+    {
+     "word": "quase",
+     "start": 44.85,
+     "end": 45.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.07,
+   "end": 45.69,
+   "text": "o soco na cara",
+   "words": [
+    {
+     "word": "o",
+     "start": 45.07,
+     "end": 45.17
+    },
+    {
+     "word": "soco",
+     "start": 45.17,
+     "end": 45.39
+    },
+    {
+     "word": "na",
+     "start": 45.39,
+     "end": 45.51
+    },
+    {
+     "word": "cara",
+     "start": 45.51,
+     "end": 45.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.73,
+   "end": 46.47,
+   "text": "Eu nunca tomei",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 45.73,
+     "end": 45.97
+    },
+    {
+     "word": "nunca",
+     "start": 45.97,
+     "end": 46.21
+    },
+    {
+     "word": "tomei",
+     "start": 46.21,
+     "end": 46.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.51,
+   "end": 47.69,
+   "text": "o soco na cara desse jeito Nunca",
+   "words": [
+    {
+     "word": "o",
+     "start": 46.51,
+     "end": 46.53
+    },
+    {
+     "word": "soco",
+     "start": 46.53,
+     "end": 46.67
+    },
+    {
+     "word": "na",
+     "start": 46.67,
+     "end": 46.73
+    },
+    {
+     "word": "cara",
+     "start": 46.73,
+     "end": 46.91
+    },
+    {
+     "word": "desse",
+     "start": 46.91,
+     "end": 47.11
+    },
+    {
+     "word": "jeito",
+     "start": 47.11,
+     "end": 47.33
+    },
+    {
+     "word": "Nunca",
+     "start": 47.33,
+     "end": 47.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.73,
+   "end": 48.55,
+   "text": "na minha vida Já",
+   "words": [
+    {
+     "word": "na",
+     "start": 47.73,
+     "end": 47.81
+    },
+    {
+     "word": "minha",
+     "start": 47.81,
+     "end": 47.93
+    },
+    {
+     "word": "vida",
+     "start": 47.93,
+     "end": 48.19
+    },
+    {
+     "word": "Já",
+     "start": 48.19,
+     "end": 48.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.59,
+   "end": 49.09,
+   "text": "briguei uma vez",
+   "words": [
+    {
+     "word": "briguei",
+     "start": 48.59,
+     "end": 48.89
+    },
+    {
+     "word": "uma",
+     "start": 48.89,
+     "end": 48.97
+    },
+    {
+     "word": "vez",
+     "start": 48.97,
+     "end": 49.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.13,
+   "end": 49.82,
+   "text": "na minha vida",
+   "words": [
+    {
+     "word": "na",
+     "start": 49.13,
+     "end": 49.21
+    },
+    {
+     "word": "minha",
+     "start": 49.21,
+     "end": 49.31
+    },
+    {
+     "word": "vida",
+     "start": 49.31,
+     "end": 49.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.41,
+   "end": 50.95,
+   "text": "Mano, foi um",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 50.41,
+     "end": 50.77
+    },
+    {
+     "word": "foi",
+     "start": 50.77,
+     "end": 50.89
+    },
+    {
+     "word": "um",
+     "start": 50.89,
+     "end": 50.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 50.99,
+   "end": 51.994,
+   "text": "cara com o dobro",
+   "words": [
+    {
+     "word": "cara",
+     "start": 50.99,
+     "end": 51.17
+    },
+    {
+     "word": "com",
+     "start": 51.17,
+     "end": 51.67
+    },
+    {
+     "word": "o",
+     "start": 51.67,
+     "end": 51.761
+    },
+    {
+     "word": "dobro",
+     "start": 51.761,
+     "end": 51.994
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.034,
+   "end": 52.74,
+   "text": "do tamanho",
+   "words": [
+    {
+     "word": "do",
+     "start": 52.034,
+     "end": 52.17
+    },
+    {
+     "word": "tamanho",
+     "start": 52.17,
+     "end": 52.74
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
