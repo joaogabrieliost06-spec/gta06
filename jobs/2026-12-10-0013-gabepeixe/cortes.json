@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Coringa, Brabox, Tiago, Kobata, Yuri, estagiário, leilão, Japão, GT-R, R34, R35, Miata, NSX, Senna, Honda, Chevette, tripé, crachá, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:15",
+   "fim": "0:00:43",
+   "titulo": "IGUAL CRIANÇA INDO NA LOJA DE BRINQUEDO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:07:35",
+   "fim": "0:08:10",
+   "titulo": "O SITE DO LEILÃO É SECRETO"
+  },
+  {
+   "id": "03",
+   "inicio": "0:11:10",
+   "fim": "0:11:52",
+   "titulo": "VOU COMPRAR UNS 4, 5 CARROS"
+  },
+  {
+   "id": "04",
+   "inicio": "0:17:33",
+   "fim": "0:18:25",
+   "titulo": "AQUI UM R35 É TIPO UM CHEVETTE"
+  },
+  {
+   "id": "05",
+   "inicio": "0:19:08",
+   "fim": "0:20:00",
+   "titulo": "ESSE É O NSX DO SENNA"
+  }
+ ]
+}
