@@ -1,0 +1,1904 @@
+{
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 1.13,
+   "text": "Pô, mano, papo reto",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 0.01,
+     "end": 0.25
+    },
+    {
+     "word": "mano,",
+     "start": 0.29,
+     "end": 0.43
+    },
+    {
+     "word": "papo",
+     "start": 0.55,
+     "end": 0.85
+    },
+    {
+     "word": "reto",
+     "start": 0.85,
+     "end": 1.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.17,
+   "end": 1.97,
+   "text": "é a maior felicidade",
+   "words": [
+    {
+     "word": "é",
+     "start": 1.17,
+     "end": 1.29
+    },
+    {
+     "word": "a",
+     "start": 1.29,
+     "end": 1.37
+    },
+    {
+     "word": "maior",
+     "start": 1.37,
+     "end": 1.49
+    },
+    {
+     "word": "felicidade",
+     "start": 1.49,
+     "end": 1.97
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.01,
+   "end": 3.29,
+   "text": "que uma pessoa pode",
+   "words": [
+    {
+     "word": "que",
+     "start": 2.01,
+     "end": 2.21
+    },
+    {
+     "word": "uma",
+     "start": 2.21,
+     "end": 2.69
+    },
+    {
+     "word": "pessoa",
+     "start": 2.69,
+     "end": 3.05
+    },
+    {
+     "word": "pode",
+     "start": 3.05,
+     "end": 3.29
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.33,
+   "end": 4.49,
+   "text": "ter, é um cara",
+   "words": [
+    {
+     "word": "ter,",
+     "start": 3.33,
+     "end": 3.59
+    },
+    {
+     "word": "é",
+     "start": 3.75,
+     "end": 4.17
+    },
+    {
+     "word": "um",
+     "start": 4.17,
+     "end": 4.29
+    },
+    {
+     "word": "cara",
+     "start": 4.29,
+     "end": 4.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.53,
+   "end": 5.01,
+   "text": "que cresceu",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.53,
+     "end": 4.69
+    },
+    {
+     "word": "cresceu",
+     "start": 4.69,
+     "end": 5.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.05,
+   "end": 5.87,
+   "text": "assistindo um filme",
+   "words": [
+    {
+     "word": "assistindo",
+     "start": 5.05,
+     "end": 5.47
+    },
+    {
+     "word": "um",
+     "start": 5.47,
+     "end": 5.65
+    },
+    {
+     "word": "filme",
+     "start": 5.65,
+     "end": 5.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.91,
+   "end": 6.79,
+   "text": "e tem um carro",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.91,
+     "end": 6.23
+    },
+    {
+     "word": "tem",
+     "start": 6.23,
+     "end": 6.41
+    },
+    {
+     "word": "um",
+     "start": 6.41,
+     "end": 6.57
+    },
+    {
+     "word": "carro",
+     "start": 6.57,
+     "end": 6.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.83,
+   "end": 7.94,
+   "text": "da hora, tá ligado?",
+   "words": [
+    {
+     "word": "da",
+     "start": 6.83,
+     "end": 6.99
+    },
+    {
+     "word": "hora,",
+     "start": 6.99,
+     "end": 7.21
+    },
+    {
+     "word": "tá",
+     "start": 7.37,
+     "end": 7.42
+    },
+    {
+     "word": "ligado?",
+     "start": 7.42,
+     "end": 7.94
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.65,
+   "end": 10.03,
+   "text": "Acho que você é muito massa, tá?",
+   "words": [
+    {
+     "word": "Acho",
+     "start": 8.65,
+     "end": 8.85
+    },
+    {
+     "word": "que",
+     "start": 8.85,
+     "end": 8.9
+    },
+    {
+     "word": "você",
+     "start": 8.9,
+     "end": 9.03
+    },
+    {
+     "word": "é",
+     "start": 9.03,
+     "end": 9.17
+    },
+    {
+     "word": "muito",
+     "start": 9.17,
+     "end": 9.37
+    },
+    {
+     "word": "massa,",
+     "start": 9.37,
+     "end": 9.63
+    },
+    {
+     "word": "tá?",
+     "start": 9.79,
+     "end": 10.03
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.07,
+   "end": 10.88,
+   "text": "Pô, tudo bem, você",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 10.07,
+     "end": 10.31
+    },
+    {
+     "word": "tudo",
+     "start": 10.43,
+     "end": 10.53
+    },
+    {
+     "word": "bem,",
+     "start": 10.53,
+     "end": 10.73
+    },
+    {
+     "word": "você",
+     "start": 10.83,
+     "end": 10.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.87,
+   "end": 11.86,
+   "text": "fala, pô, peixão",
+   "words": [
+    {
+     "word": "fala,",
+     "start": 10.87,
+     "end": 11.03
+    },
+    {
+     "word": "pô,",
+     "start": 11.15,
+     "end": 11.21
+    },
+    {
+     "word": "peixão",
+     "start": 11.27,
+     "end": 11.86
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 12.73,
+   "end": 14.01,
+   "text": "é um R34, né",
+   "words": [
+    {
+     "word": "é",
+     "start": 12.73,
+     "end": 12.87
+    },
+    {
+     "word": "um",
+     "start": 12.87,
+     "end": 12.97
+    },
+    {
+     "word": "R34,",
+     "start": 12.97,
+     "end": 13.61
+    },
+    {
+     "word": "né",
+     "start": 13.91,
+     "end": 14.01
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.05,
+   "end": 14.87,
+   "text": "bicho, é um R34",
+   "words": [
+    {
+     "word": "bicho,",
+     "start": 14.05,
+     "end": 14.23
+    },
+    {
+     "word": "é",
+     "start": 14.31,
+     "end": 14.37
+    },
+    {
+     "word": "um",
+     "start": 14.37,
+     "end": 14.42
+    },
+    {
+     "word": "R34",
+     "start": 14.42,
+     "end": 14.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.91,
+   "end": 15.99,
+   "text": "não é o GT-R, obviamente",
+   "words": [
+    {
+     "word": "não",
+     "start": 14.91,
+     "end": 14.99
+    },
+    {
+     "word": "é",
+     "start": 14.99,
+     "end": 15.13
+    },
+    {
+     "word": "o",
+     "start": 15.13,
+     "end": 15.18
+    },
+    {
+     "word": "GT-R,",
+     "start": 15.18,
+     "end": 15.57
+    },
+    {
+     "word": "obviamente",
+     "start": 15.61,
+     "end": 15.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.03,
+   "end": 16.71,
+   "text": "igual o do Coringa",
+   "words": [
+    {
+     "word": "igual",
+     "start": 16.03,
+     "end": 16.11
+    },
+    {
+     "word": "o",
+     "start": 16.11,
+     "end": 16.21
+    },
+    {
+     "word": "do",
+     "start": 16.21,
+     "end": 16.29
+    },
+    {
+     "word": "Coringa",
+     "start": 16.29,
+     "end": 16.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 16.75,
+   "end": 17.77,
+   "text": "que o do Coringa",
+   "words": [
+    {
+     "word": "que",
+     "start": 16.75,
+     "end": 16.77
+    },
+    {
+     "word": "o",
+     "start": 16.77,
+     "end": 16.85
+    },
+    {
+     "word": "do",
+     "start": 16.85,
+     "end": 16.91
+    },
+    {
+     "word": "Coringa",
+     "start": 16.91,
+     "end": 17.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.81,
+   "end": 18.58,
+   "text": "é o top",
+   "words": [
+    {
+     "word": "é",
+     "start": 17.81,
+     "end": 17.87
+    },
+    {
+     "word": "o",
+     "start": 17.87,
+     "end": 17.95
+    },
+    {
+     "word": "top",
+     "start": 17.95,
+     "end": 18.58
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.15,
+   "end": 19.88,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 19.15,
+     "end": 19.27
+    },
+    {
+     "word": "ligado?",
+     "start": 19.27,
+     "end": 19.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.95,
+   "end": 21.25,
+   "text": "Mas o meu GT-T",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 19.95,
+     "end": 20.27
+    },
+    {
+     "word": "o",
+     "start": 20.27,
+     "end": 20.41
+    },
+    {
+     "word": "meu",
+     "start": 20.41,
+     "end": 20.53
+    },
+    {
+     "word": "GT-T",
+     "start": 20.53,
+     "end": 21.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.29,
+   "end": 21.81,
+   "text": "pô, fui ver",
+   "words": [
+    {
+     "word": "pô,",
+     "start": 21.29,
+     "end": 21.43
+    },
+    {
+     "word": "fui",
+     "start": 21.51,
+     "end": 21.65
+    },
+    {
+     "word": "ver",
+     "start": 21.65,
+     "end": 21.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.85,
+   "end": 22.51,
+   "text": "assim, eu comecei",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 21.85,
+     "end": 22.07
+    },
+    {
+     "word": "eu",
+     "start": 22.19,
+     "end": 22.29
+    },
+    {
+     "word": "comecei",
+     "start": 22.29,
+     "end": 22.51
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 22.55,
+   "end": 23.17,
+   "text": "a dar uma pesquisada",
+   "words": [
+    {
+     "word": "a",
+     "start": 22.55,
+     "end": 22.65
+    },
+    {
+     "word": "dar",
+     "start": 22.65,
+     "end": 22.7
+    },
+    {
+     "word": "uma",
+     "start": 22.7,
+     "end": 22.81
+    },
+    {
+     "word": "pesquisada",
+     "start": 22.81,
+     "end": 23.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.21,
+   "end": 23.79,
+   "text": "melhor, porque eu",
+   "words": [
+    {
+     "word": "melhor,",
+     "start": 23.21,
+     "end": 23.47
+    },
+    {
+     "word": "porque",
+     "start": 23.67,
+     "end": 23.73
+    },
+    {
+     "word": "eu",
+     "start": 23.73,
+     "end": 23.79
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.83,
+   "end": 24.71,
+   "text": "não tinha",
+   "words": [
+    {
+     "word": "não",
+     "start": 23.83,
+     "end": 24.23
+    },
+    {
+     "word": "tinha",
+     "start": 24.23,
+     "end": 24.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.75,
+   "end": 25.57,
+   "text": "conhecimento, acho",
+   "words": [
+    {
+     "word": "conhecimento,",
+     "start": 24.75,
+     "end": 25.39
+    },
+    {
+     "word": "acho",
+     "start": 25.49,
+     "end": 25.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.61,
+   "end": 26.21,
+   "text": "que muita gente não",
+   "words": [
+    {
+     "word": "que",
+     "start": 25.61,
+     "end": 25.71
+    },
+    {
+     "word": "muita",
+     "start": 25.71,
+     "end": 25.89
+    },
+    {
+     "word": "gente",
+     "start": 25.89,
+     "end": 26.09
+    },
+    {
+     "word": "não",
+     "start": 26.09,
+     "end": 26.21
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 26.25,
+   "end": 27.27,
+   "text": "tem conhecimento",
+   "words": [
+    {
+     "word": "tem",
+     "start": 26.25,
+     "end": 26.47
+    },
+    {
+     "word": "conhecimento",
+     "start": 26.47,
+     "end": 27.27
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 27.31,
+   "end": 28.4,
+   "text": "a fundo do carro",
+   "words": [
+    {
+     "word": "a",
+     "start": 27.31,
+     "end": 27.49
+    },
+    {
+     "word": "fundo",
+     "start": 27.49,
+     "end": 27.71
+    },
+    {
+     "word": "do",
+     "start": 27.71,
+     "end": 27.85
+    },
+    {
+     "word": "carro",
+     "start": 27.85,
+     "end": 28.4
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.78,
+   "end": 30.06,
+   "text": "tá ligado? Por exemplo, esse",
+   "words": [
+    {
+     "word": "tá",
+     "start": 28.78,
+     "end": 28.86
+    },
+    {
+     "word": "ligado?",
+     "start": 28.86,
+     "end": 29.1
+    },
+    {
+     "word": "Por",
+     "start": 29.1,
+     "end": 29.3
+    },
+    {
+     "word": "exemplo,",
+     "start": 29.3,
+     "end": 29.52
+    },
+    {
+     "word": "esse",
+     "start": 29.88,
+     "end": 30.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.1,
+   "end": 30.56,
+   "text": "modelo da",
+   "words": [
+    {
+     "word": "modelo",
+     "start": 30.1,
+     "end": 30.44
+    },
+    {
+     "word": "da",
+     "start": 30.44,
+     "end": 30.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.6,
+   "end": 32.19,
+   "text": "minha versão",
+   "words": [
+    {
+     "word": "minha",
+     "start": 30.6,
+     "end": 30.74
+    },
+    {
+     "word": "versão",
+     "start": 30.74,
+     "end": 32.19
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.48,
+   "end": 33.2,
+   "text": "Leigamente falando",
+   "words": [
+    {
+     "word": "Leigamente",
+     "start": 32.48,
+     "end": 32.92
+    },
+    {
+     "word": "falando",
+     "start": 32.92,
+     "end": 33.2
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 33.24,
+   "end": 35.07,
+   "text": "assim Ele tem",
+   "words": [
+    {
+     "word": "assim",
+     "start": 33.24,
+     "end": 33.6
+    },
+    {
+     "word": "Ele",
+     "start": 34.01,
+     "end": 34.65
+    },
+    {
+     "word": "tem",
+     "start": 34.65,
+     "end": 35.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.11,
+   "end": 36.74,
+   "text": "por exemplo",
+   "words": [
+    {
+     "word": "por",
+     "start": 35.11,
+     "end": 36.11
+    },
+    {
+     "word": "exemplo",
+     "start": 36.11,
+     "end": 36.74
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 37.75,
+   "end": 38.73,
+   "text": "Ele é um motor",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 37.75,
+     "end": 38.27
+    },
+    {
+     "word": "é",
+     "start": 38.27,
+     "end": 38.37
+    },
+    {
+     "word": "um",
+     "start": 38.37,
+     "end": 38.45
+    },
+    {
+     "word": "motor",
+     "start": 38.45,
+     "end": 38.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.77,
+   "end": 40.07,
+   "text": "que é single turbo",
+   "words": [
+    {
+     "word": "que",
+     "start": 38.77,
+     "end": 38.99
+    },
+    {
+     "word": "é",
+     "start": 38.99,
+     "end": 39.25
+    },
+    {
+     "word": "single",
+     "start": 39.25,
+     "end": 39.61
+    },
+    {
+     "word": "turbo",
+     "start": 39.61,
+     "end": 40.07
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.11,
+   "end": 42.43,
+   "text": "Mas ele é 2.5",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 40.11,
+     "end": 40.75
+    },
+    {
+     "word": "ele",
+     "start": 41.09,
+     "end": 41.49
+    },
+    {
+     "word": "é",
+     "start": 41.49,
+     "end": 41.69
+    },
+    {
+     "word": "2.5",
+     "start": 41.69,
+     "end": 42.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.47,
+   "end": 42.93,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 42.47,
+     "end": 42.55
+    },
+    {
+     "word": "ligado?",
+     "start": 42.55,
+     "end": 42.93
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 42.97,
+   "end": 43.99,
+   "text": "Por exemplo, o GTR",
+   "words": [
+    {
+     "word": "Por",
+     "start": 42.97,
+     "end": 43.17
+    },
+    {
+     "word": "exemplo,",
+     "start": 43.17,
+     "end": 43.31
+    },
+    {
+     "word": "o",
+     "start": 43.45,
+     "end": 43.55
+    },
+    {
+     "word": "GTR",
+     "start": 43.55,
+     "end": 43.99
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.03,
+   "end": 46.31,
+   "text": "Ele é um motor 2.6, e ele",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 44.03,
+     "end": 44.17
+    },
+    {
+     "word": "é",
+     "start": 44.17,
+     "end": 44.25
+    },
+    {
+     "word": "um",
+     "start": 44.25,
+     "end": 44.31
+    },
+    {
+     "word": "motor",
+     "start": 44.31,
+     "end": 44.51
+    },
+    {
+     "word": "2.6,",
+     "start": 44.51,
+     "end": 45.29
+    },
+    {
+     "word": "e",
+     "start": 45.29,
+     "end": 46.11
+    },
+    {
+     "word": "ele",
+     "start": 46.17,
+     "end": 46.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 46.35,
+   "end": 47.77,
+   "text": "é biturbo, né mano?",
+   "words": [
+    {
+     "word": "é",
+     "start": 46.35,
+     "end": 46.55
+    },
+    {
+     "word": "biturbo,",
+     "start": 46.55,
+     "end": 47.33
+    },
+    {
+     "word": "né",
+     "start": 47.37,
+     "end": 47.49
+    },
+    {
+     "word": "mano?",
+     "start": 47.49,
+     "end": 47.77
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 47.81,
+   "end": 48.75,
+   "text": "O barulho da turbina",
+   "words": [
+    {
+     "word": "O",
+     "start": 47.81,
+     "end": 47.918
+    },
+    {
+     "word": "barulho",
+     "start": 47.918,
+     "end": 48.35
+    },
+    {
+     "word": "da",
+     "start": 48.35,
+     "end": 48.51
+    },
+    {
+     "word": "turbina",
+     "start": 48.51,
+     "end": 48.75
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 48.79,
+   "end": 49.39,
+   "text": "é um pouco maior",
+   "words": [
+    {
+     "word": "é",
+     "start": 48.79,
+     "end": 48.89
+    },
+    {
+     "word": "um",
+     "start": 48.89,
+     "end": 48.97
+    },
+    {
+     "word": "pouco",
+     "start": 48.97,
+     "end": 49.13
+    },
+    {
+     "word": "maior",
+     "start": 49.13,
+     "end": 49.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 49.43,
+   "end": 50.8,
+   "text": "Tá ligado?",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 49.43,
+     "end": 50.15
+    },
+    {
+     "word": "ligado?",
+     "start": 50.15,
+     "end": 50.8
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 53.6,
+   "end": 54.38,
+   "text": "Nossa, esse negócio",
+   "words": [
+    {
+     "word": "Nossa,",
+     "start": 53.6,
+     "end": 54.08
+    },
+    {
+     "word": "esse",
+     "start": 54.12,
+     "end": 54.2
+    },
+    {
+     "word": "negócio",
+     "start": 54.2,
+     "end": 54.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.42,
+   "end": 55.5,
+   "text": "fica espetando o pé",
+   "words": [
+    {
+     "word": "fica",
+     "start": 54.42,
+     "end": 54.64
+    },
+    {
+     "word": "espetando",
+     "start": 54.64,
+     "end": 55.14
+    },
+    {
+     "word": "o",
+     "start": 55.14,
+     "end": 55.3
+    },
+    {
+     "word": "pé",
+     "start": 55.3,
+     "end": 55.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 55.54,
+   "end": 56.14,
+   "text": "mano",
+   "words": [
+    {
+     "word": "mano",
+     "start": 55.54,
+     "end": 56.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.06,
+   "end": 58.34,
+   "text": "Mas aí, curiosidade",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 57.06,
+     "end": 57.62
+    },
+    {
+     "word": "aí,",
+     "start": 57.62,
+     "end": 57.84
+    },
+    {
+     "word": "curiosidade",
+     "start": 58.0,
+     "end": 58.34
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.38,
+   "end": 59.22,
+   "text": "que vocês não sabem",
+   "words": [
+    {
+     "word": "que",
+     "start": 58.38,
+     "end": 58.54
+    },
+    {
+     "word": "vocês",
+     "start": 58.54,
+     "end": 58.72
+    },
+    {
+     "word": "não",
+     "start": 58.72,
+     "end": 58.86
+    },
+    {
+     "word": "sabem",
+     "start": 58.86,
+     "end": 59.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.26,
+   "end": 59.93,
+   "text": "tá mano?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 59.26,
+     "end": 59.4
+    },
+    {
+     "word": "mano?",
+     "start": 59.4,
+     "end": 59.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.52,
+   "end": 61.4,
+   "text": "Curiosidade que vocês não sabem",
+   "words": [
+    {
+     "word": "Curiosidade",
+     "start": 60.52,
+     "end": 60.92
+    },
+    {
+     "word": "que",
+     "start": 60.92,
+     "end": 61.02
+    },
+    {
+     "word": "vocês",
+     "start": 61.02,
+     "end": 61.12
+    },
+    {
+     "word": "não",
+     "start": 61.12,
+     "end": 61.26
+    },
+    {
+     "word": "sabem",
+     "start": 61.26,
+     "end": 61.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.44,
+   "end": 62.2,
+   "text": "Sabia que no filme",
+   "words": [
+    {
+     "word": "Sabia",
+     "start": 61.44,
+     "end": 61.7
+    },
+    {
+     "word": "que",
+     "start": 61.7,
+     "end": 61.8
+    },
+    {
+     "word": "no",
+     "start": 61.8,
+     "end": 61.96
+    },
+    {
+     "word": "filme",
+     "start": 61.96,
+     "end": 62.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 62.24,
+   "end": 63.66,
+   "text": "foi usado o GT-T, mano?",
+   "words": [
+    {
+     "word": "foi",
+     "start": 62.24,
+     "end": 62.46
+    },
+    {
+     "word": "usado",
+     "start": 62.46,
+     "end": 62.8
+    },
+    {
+     "word": "o",
+     "start": 62.8,
+     "end": 63.08
+    },
+    {
+     "word": "GT-T,",
+     "start": 63.08,
+     "end": 63.5
+    },
+    {
+     "word": "mano?",
+     "start": 63.56,
+     "end": 63.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.7,
+   "end": 64.45,
+   "text": "Eu",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 63.7,
+     "end": 64.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.15,
+   "end": 65.95,
+   "text": "pelo menos vi isso",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 65.15,
+     "end": 65.35
+    },
+    {
+     "word": "menos",
+     "start": 65.35,
+     "end": 65.57
+    },
+    {
+     "word": "vi",
+     "start": 65.57,
+     "end": 65.71
+    },
+    {
+     "word": "isso",
+     "start": 65.71,
+     "end": 65.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 65.99,
+   "end": 66.51,
+   "text": "posso estar passando",
+   "words": [
+    {
+     "word": "posso",
+     "start": 65.99,
+     "end": 66.17
+    },
+    {
+     "word": "estar",
+     "start": 66.17,
+     "end": 66.27
+    },
+    {
+     "word": "passando",
+     "start": 66.27,
+     "end": 66.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 66.55,
+   "end": 67.55,
+   "text": "fake news Pra vocês",
+   "words": [
+    {
+     "word": "fake",
+     "start": 66.55,
+     "end": 66.81
+    },
+    {
+     "word": "news",
+     "start": 66.81,
+     "end": 67.03
+    },
+    {
+     "word": "Pra",
+     "start": 67.03,
+     "end": 67.17
+    },
+    {
+     "word": "vocês",
+     "start": 67.17,
+     "end": 67.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 67.59,
+   "end": 68.62,
+   "text": "no filme é",
+   "words": [
+    {
+     "word": "no",
+     "start": 67.59,
+     "end": 67.67
+    },
+    {
+     "word": "filme",
+     "start": 67.67,
+     "end": 68.01
+    },
+    {
+     "word": "é",
+     "start": 68.01,
+     "end": 68.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 68.66,
+   "end": 69.9,
+   "text": "o GT-T também, mano",
+   "words": [
+    {
+     "word": "o",
+     "start": 68.66,
+     "end": 68.76
+    },
+    {
+     "word": "GT-T",
+     "start": 68.76,
+     "end": 69.18
+    },
+    {
+     "word": "também,",
+     "start": 69.18,
+     "end": 69.54
+    },
+    {
+     "word": "mano",
+     "start": 69.54,
+     "end": 69.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 69.94,
+   "end": 70.69,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 69.94,
+     "end": 70.08
+    },
+    {
+     "word": "ligado?",
+     "start": 70.08,
+     "end": 70.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 70.83,
+   "end": 71.29,
+   "text": "Eu acho que parece",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 70.83,
+     "end": 70.93
+    },
+    {
+     "word": "acho",
+     "start": 70.93,
+     "end": 71.05
+    },
+    {
+     "word": "que",
+     "start": 71.05,
+     "end": 71.15
+    },
+    {
+     "word": "parece",
+     "start": 71.15,
+     "end": 71.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 71.33,
+   "end": 71.97,
+   "text": "que eles só tinham",
+   "words": [
+    {
+     "word": "que",
+     "start": 71.33,
+     "end": 71.51
+    },
+    {
+     "word": "eles",
+     "start": 71.51,
+     "end": 71.63
+    },
+    {
+     "word": "só",
+     "start": 71.63,
+     "end": 71.79
+    },
+    {
+     "word": "tinham",
+     "start": 71.79,
+     "end": 71.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 72.01,
+   "end": 73.61,
+   "text": "um GTR No filme",
+   "words": [
+    {
+     "word": "um",
+     "start": 72.01,
+     "end": 72.49
+    },
+    {
+     "word": "GTR",
+     "start": 72.49,
+     "end": 72.97
+    },
+    {
+     "word": "No",
+     "start": 72.97,
+     "end": 73.09
+    },
+    {
+     "word": "filme",
+     "start": 73.09,
+     "end": 73.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 73.65,
+   "end": 74.77,
+   "text": "que era um usado",
+   "words": [
+    {
+     "word": "que",
+     "start": 73.65,
+     "end": 74.05
+    },
+    {
+     "word": "era",
+     "start": 74.05,
+     "end": 74.19
+    },
+    {
+     "word": "um",
+     "start": 74.19,
+     "end": 74.39
+    },
+    {
+     "word": "usado",
+     "start": 74.39,
+     "end": 74.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 74.81,
+   "end": 76.45,
+   "text": "só E eles usavam",
+   "words": [
+    {
+     "word": "só",
+     "start": 74.81,
+     "end": 75.13
+    },
+    {
+     "word": "E",
+     "start": 75.13,
+     "end": 75.81
+    },
+    {
+     "word": "eles",
+     "start": 75.81,
+     "end": 76.13
+    },
+    {
+     "word": "usavam",
+     "start": 76.13,
+     "end": 76.45
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 76.49,
+   "end": 77.66,
+   "text": "o GT-T como",
+   "words": [
+    {
+     "word": "o",
+     "start": 76.49,
+     "end": 76.65
+    },
+    {
+     "word": "GT-T",
+     "start": 76.65,
+     "end": 77.09
+    },
+    {
+     "word": "como",
+     "start": 77.09,
+     "end": 77.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 78.59,
+   "end": 80.36,
+   "text": "padrão, com body kit",
+   "words": [
+    {
+     "word": "padrão,",
+     "start": 78.59,
+     "end": 79.35
+    },
+    {
+     "word": "com",
+     "start": 79.47,
+     "end": 79.53
+    },
+    {
+     "word": "body",
+     "start": 79.53,
+     "end": 79.77
+    },
+    {
+     "word": "kit",
+     "start": 79.77,
+     "end": 80.36
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 80.41,
+   "end": 82.21,
+   "text": "Me desculpa se eu estiver passando",
+   "words": [
+    {
+     "word": "Me",
+     "start": 80.41,
+     "end": 81.19
+    },
+    {
+     "word": "desculpa",
+     "start": 81.19,
+     "end": 81.69
+    },
+    {
+     "word": "se",
+     "start": 81.69,
+     "end": 81.81
+    },
+    {
+     "word": "eu",
+     "start": 81.81,
+     "end": 81.87
+    },
+    {
+     "word": "estiver",
+     "start": 81.87,
+     "end": 81.97
+    },
+    {
+     "word": "passando",
+     "start": 81.97,
+     "end": 82.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 82.25,
+   "end": 83.84,
+   "text": "desinformação Peço",
+   "words": [
+    {
+     "word": "desinformação",
+     "start": 82.25,
+     "end": 82.85
+    },
+    {
+     "word": "Peço",
+     "start": 82.85,
+     "end": 83.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 83.97,
+   "end": 84.47,
+   "text": "perdão aí",
+   "words": [
+    {
+     "word": "perdão",
+     "start": 83.97,
+     "end": 84.37
+    },
+    {
+     "word": "aí",
+     "start": 84.37,
+     "end": 84.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 84.51,
+   "end": 85.17,
+   "text": "aos conhecedores",
+   "words": [
+    {
+     "word": "aos",
+     "start": 84.51,
+     "end": 84.65
+    },
+    {
+     "word": "conhecedores",
+     "start": 84.65,
+     "end": 85.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 85.21,
+   "end": 86.21,
+   "text": "De carro, porque eu",
+   "words": [
+    {
+     "word": "De",
+     "start": 85.21,
+     "end": 85.33
+    },
+    {
+     "word": "carro,",
+     "start": 85.33,
+     "end": 85.59
+    },
+    {
+     "word": "porque",
+     "start": 85.83,
+     "end": 86.15
+    },
+    {
+     "word": "eu",
+     "start": 86.15,
+     "end": 86.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.25,
+   "end": 86.71,
+   "text": "sei que agora vai",
+   "words": [
+    {
+     "word": "sei",
+     "start": 86.25,
+     "end": 86.35
+    },
+    {
+     "word": "que",
+     "start": 86.35,
+     "end": 86.45
+    },
+    {
+     "word": "agora",
+     "start": 86.45,
+     "end": 86.61
+    },
+    {
+     "word": "vai",
+     "start": 86.61,
+     "end": 86.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 86.75,
+   "end": 87.21,
+   "text": "ter Muita gente",
+   "words": [
+    {
+     "word": "ter",
+     "start": 86.75,
+     "end": 86.85
+    },
+    {
+     "word": "Muita",
+     "start": 86.85,
+     "end": 87.13
+    },
+    {
+     "word": "gente",
+     "start": 87.13,
+     "end": 87.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 87.25,
+   "end": 88.16,
+   "text": "que conhece carro",
+   "words": [
+    {
+     "word": "que",
+     "start": 87.25,
+     "end": 87.37
+    },
+    {
+     "word": "conhece",
+     "start": 87.37,
+     "end": 87.69
+    },
+    {
+     "word": "carro",
+     "start": 87.69,
+     "end": 88.16
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
