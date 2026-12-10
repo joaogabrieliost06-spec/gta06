@@ -1,0 +1,769 @@
+{
+ "segments": [
+  {
+   "start": 0.62,
+   "end": 1.32,
+   "text": "Vocês não acharam",
+   "words": [
+    {
+     "word": "Vocês",
+     "start": 0.62,
+     "end": 0.8
+    },
+    {
+     "word": "não",
+     "start": 0.8,
+     "end": 1.04
+    },
+    {
+     "word": "acharam",
+     "start": 1.04,
+     "end": 1.32
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.36,
+   "end": 3.9,
+   "text": "esse S15 bonito",
+   "words": [
+    {
+     "word": "esse",
+     "start": 1.36,
+     "end": 1.52
+    },
+    {
+     "word": "S15",
+     "start": 1.52,
+     "end": 3.42
+    },
+    {
+     "word": "bonito",
+     "start": 3.42,
+     "end": 3.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.94,
+   "end": 4.46,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 3.94,
+     "end": 4.46
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.5,
+   "end": 5.22,
+   "text": "Eu achei o S15",
+   "words": [
+    {
+     "word": "Eu",
+     "start": 4.5,
+     "end": 4.72
+    },
+    {
+     "word": "achei",
+     "start": 4.72,
+     "end": 4.88
+    },
+    {
+     "word": "o",
+     "start": 4.88,
+     "end": 4.96
+    },
+    {
+     "word": "S15",
+     "start": 4.96,
+     "end": 5.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.26,
+   "end": 6.13,
+   "text": "bonito, pô",
+   "words": [
+    {
+     "word": "bonito,",
+     "start": 5.26,
+     "end": 5.62
+    },
+    {
+     "word": "pô",
+     "start": 5.72,
+     "end": 6.13
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.48,
+   "end": 7.4,
+   "text": "mas assim, eu acho",
+   "words": [
+    {
+     "word": "mas",
+     "start": 6.48,
+     "end": 6.74
+    },
+    {
+     "word": "assim,",
+     "start": 6.74,
+     "end": 7.0
+    },
+    {
+     "word": "eu",
+     "start": 7.22,
+     "end": 7.28
+    },
+    {
+     "word": "acho",
+     "start": 7.28,
+     "end": 7.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.44,
+   "end": 8.1,
+   "text": "que eu, mano, não",
+   "words": [
+    {
+     "word": "que",
+     "start": 7.44,
+     "end": 7.54
+    },
+    {
+     "word": "eu,",
+     "start": 7.54,
+     "end": 7.64
+    },
+    {
+     "word": "mano,",
+     "start": 7.78,
+     "end": 7.98
+    },
+    {
+     "word": "não",
+     "start": 8.04,
+     "end": 8.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.14,
+   "end": 9.04,
+   "text": "é sacanagem, eu me",
+   "words": [
+    {
+     "word": "é",
+     "start": 8.14,
+     "end": 8.24
+    },
+    {
+     "word": "sacanagem,",
+     "start": 8.24,
+     "end": 8.72
+    },
+    {
+     "word": "eu",
+     "start": 8.88,
+     "end": 8.96
+    },
+    {
+     "word": "me",
+     "start": 8.96,
+     "end": 9.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.08,
+   "end": 9.8,
+   "text": "apeguei mais no RX",
+   "words": [
+    {
+     "word": "apeguei",
+     "start": 9.08,
+     "end": 9.38
+    },
+    {
+     "word": "mais",
+     "start": 9.38,
+     "end": 9.54
+    },
+    {
+     "word": "no",
+     "start": 9.54,
+     "end": 9.64
+    },
+    {
+     "word": "RX",
+     "start": 9.64,
+     "end": 9.8
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.84,
+   "end": 10.38,
+   "text": "-7 do que",
+   "words": [
+    {
+     "word": "-7",
+     "start": 9.84,
+     "end": 10.14
+    },
+    {
+     "word": "do",
+     "start": 10.14,
+     "end": 10.3
+    },
+    {
+     "word": "que",
+     "start": 10.3,
+     "end": 10.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.42,
+   "end": 10.94,
+   "text": "no Silvia",
+   "words": [
+    {
+     "word": "no",
+     "start": 10.42,
+     "end": 10.56
+    },
+    {
+     "word": "Silvia",
+     "start": 10.56,
+     "end": 10.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.98,
+   "end": 11.63,
+   "text": "por enquanto",
+   "words": [
+    {
+     "word": "por",
+     "start": 10.98,
+     "end": 11.04
+    },
+    {
+     "word": "enquanto",
+     "start": 11.04,
+     "end": 11.63
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.42,
+   "end": 13.24,
+   "text": "parece que o RX",
+   "words": [
+    {
+     "word": "parece",
+     "start": 12.42,
+     "end": 12.86
+    },
+    {
+     "word": "que",
+     "start": 12.86,
+     "end": 13.02
+    },
+    {
+     "word": "o",
+     "start": 13.02,
+     "end": 13.07
+    },
+    {
+     "word": "RX",
+     "start": 13.07,
+     "end": 13.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.28,
+   "end": 14.08,
+   "text": "-7 ele tá mais",
+   "words": [
+    {
+     "word": "-7",
+     "start": 13.28,
+     "end": 13.56
+    },
+    {
+     "word": "ele",
+     "start": 13.56,
+     "end": 13.68
+    },
+    {
+     "word": "tá",
+     "start": 13.68,
+     "end": 13.8
+    },
+    {
+     "word": "mais",
+     "start": 13.8,
+     "end": 14.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.12,
+   "end": 15.26,
+   "text": "inteiro, é isso",
+   "words": [
+    {
+     "word": "inteiro,",
+     "start": 14.12,
+     "end": 14.88
+    },
+    {
+     "word": "é",
+     "start": 15.1,
+     "end": 15.2
+    },
+    {
+     "word": "isso",
+     "start": 15.2,
+     "end": 15.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 15.3,
+   "end": 16.03,
+   "text": "que eu quero dizer",
+   "words": [
+    {
+     "word": "que",
+     "start": 15.3,
+     "end": 15.38
+    },
+    {
+     "word": "eu",
+     "start": 15.38,
+     "end": 15.43
+    },
+    {
+     "word": "quero",
+     "start": 15.43,
+     "end": 15.56
+    },
+    {
+     "word": "dizer",
+     "start": 15.56,
+     "end": 16.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.17,
+   "end": 16.71,
+   "text": "eu tenho medo",
+   "words": [
+    {
+     "word": "eu",
+     "start": 16.17,
+     "end": 16.45
+    },
+    {
+     "word": "tenho",
+     "start": 16.45,
+     "end": 16.59
+    },
+    {
+     "word": "medo",
+     "start": 16.59,
+     "end": 16.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.75,
+   "end": 17.31,
+   "text": "de levar um carro",
+   "words": [
+    {
+     "word": "de",
+     "start": 16.75,
+     "end": 16.83
+    },
+    {
+     "word": "levar",
+     "start": 16.83,
+     "end": 17.07
+    },
+    {
+     "word": "um",
+     "start": 17.07,
+     "end": 17.17
+    },
+    {
+     "word": "carro",
+     "start": 17.17,
+     "end": 17.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.35,
+   "end": 18.27,
+   "text": "lá pra lá, eu",
+   "words": [
+    {
+     "word": "lá",
+     "start": 17.35,
+     "end": 17.49
+    },
+    {
+     "word": "pra",
+     "start": 17.49,
+     "end": 17.63
+    },
+    {
+     "word": "lá,",
+     "start": 17.63,
+     "end": 17.79
+    },
+    {
+     "word": "eu",
+     "start": 18.15,
+     "end": 18.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.31,
+   "end": 18.97,
+   "text": "vou ter o Cobatinha",
+   "words": [
+    {
+     "word": "vou",
+     "start": 18.31,
+     "end": 18.45
+    },
+    {
+     "word": "ter",
+     "start": 18.45,
+     "end": 18.57
+    },
+    {
+     "word": "o",
+     "start": 18.57,
+     "end": 18.65
+    },
+    {
+     "word": "Cobatinha",
+     "start": 18.65,
+     "end": 18.97
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.01,
+   "end": 19.59,
+   "text": "aqui no Japão",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 19.01,
+     "end": 19.11
+    },
+    {
+     "word": "no",
+     "start": 19.11,
+     "end": 19.21
+    },
+    {
+     "word": "Japão",
+     "start": 19.21,
+     "end": 19.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.63,
+   "end": 20.65,
+   "text": "lá no Brasil, meu irmão, eu tenho",
+   "words": [
+    {
+     "word": "lá",
+     "start": 19.63,
+     "end": 19.69
+    },
+    {
+     "word": "no",
+     "start": 19.69,
+     "end": 19.79
+    },
+    {
+     "word": "Brasil,",
+     "start": 19.79,
+     "end": 20.15
+    },
+    {
+     "word": "meu",
+     "start": 20.31,
+     "end": 20.36
+    },
+    {
+     "word": "irmão,",
+     "start": 20.36,
+     "end": 20.47
+    },
+    {
+     "word": "eu",
+     "start": 20.55,
+     "end": 20.6
+    },
+    {
+     "word": "tenho",
+     "start": 20.6,
+     "end": 20.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.69,
+   "end": 22.12,
+   "text": "o seu Joberson",
+   "words": [
+    {
+     "word": "o",
+     "start": 20.69,
+     "end": 21.07
+    },
+    {
+     "word": "seu",
+     "start": 21.07,
+     "end": 21.21
+    },
+    {
+     "word": "Joberson",
+     "start": 21.21,
+     "end": 22.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.85,
+   "end": 24.0,
+   "text": "da funilaria",
+   "words": [
+    {
+     "word": "da",
+     "start": 22.85,
+     "end": 23.05
+    },
+    {
+     "word": "funilaria",
+     "start": 23.05,
+     "end": 24.0
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.73,
+   "end": 25.78,
+   "text": "isso que é foda",
+   "words": [
+    {
+     "word": "isso",
+     "start": 24.73,
+     "end": 24.99
+    },
+    {
+     "word": "que",
+     "start": 24.99,
+     "end": 25.09
+    },
+    {
+     "word": "é",
+     "start": 25.09,
+     "end": 25.19
+    },
+    {
+     "word": "foda",
+     "start": 25.19,
+     "end": 25.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.7,
+   "end": 28.84,
+   "text": "é isso que é foda, mano, eu",
+   "words": [
+    {
+     "word": "é",
+     "start": 27.7,
+     "end": 27.82
+    },
+    {
+     "word": "isso",
+     "start": 27.82,
+     "end": 28.0
+    },
+    {
+     "word": "que",
+     "start": 28.0,
+     "end": 28.12
+    },
+    {
+     "word": "é",
+     "start": 28.12,
+     "end": 28.24
+    },
+    {
+     "word": "foda,",
+     "start": 28.24,
+     "end": 28.48
+    },
+    {
+     "word": "mano,",
+     "start": 28.6,
+     "end": 28.66
+    },
+    {
+     "word": "eu",
+     "start": 28.76,
+     "end": 28.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.88,
+   "end": 29.4,
+   "text": "acho que o RX",
+   "words": [
+    {
+     "word": "acho",
+     "start": 28.88,
+     "end": 29.06
+    },
+    {
+     "word": "que",
+     "start": 29.06,
+     "end": 29.16
+    },
+    {
+     "word": "o",
+     "start": 29.16,
+     "end": 29.22
+    },
+    {
+     "word": "RX",
+     "start": 29.22,
+     "end": 29.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.44,
+   "end": 30.32,
+   "text": "-7 em questão",
+   "words": [
+    {
+     "word": "-7",
+     "start": 29.44,
+     "end": 29.82
+    },
+    {
+     "word": "em",
+     "start": 29.82,
+     "end": 30.08
+    },
+    {
+     "word": "questão",
+     "start": 30.08,
+     "end": 30.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.36,
+   "end": 31.1,
+   "text": "de coisa tá melhor",
+   "words": [
+    {
+     "word": "de",
+     "start": 30.36,
+     "end": 30.5
+    },
+    {
+     "word": "coisa",
+     "start": 30.5,
+     "end": 30.68
+    },
+    {
+     "word": "tá",
+     "start": 30.68,
+     "end": 30.84
+    },
+    {
+     "word": "melhor",
+     "start": 30.84,
+     "end": 31.1
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.14,
+   "end": 32.15,
+   "text": "do que",
+   "words": [
+    {
+     "word": "do",
+     "start": 31.14,
+     "end": 31.34
+    },
+    {
+     "word": "que",
+     "start": 31.34,
+     "end": 32.15
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

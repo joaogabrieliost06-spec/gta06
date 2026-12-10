@@ -1,0 +1,789 @@
+{
+ "segments": [
+  {
+   "start": 1.67,
+   "end": 2.93,
+   "text": "Mano, é aquilo ali é um Silvia, né?",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.67,
+     "end": 1.73
+    },
+    {
+     "word": "é",
+     "start": 1.79,
+     "end": 1.84
+    },
+    {
+     "word": "aquilo",
+     "start": 1.84,
+     "end": 1.99
+    },
+    {
+     "word": "ali",
+     "start": 1.99,
+     "end": 2.11
+    },
+    {
+     "word": "é",
+     "start": 2.11,
+     "end": 2.17
+    },
+    {
+     "word": "um",
+     "start": 2.17,
+     "end": 2.23
+    },
+    {
+     "word": "Silvia,",
+     "start": 2.23,
+     "end": 2.55
+    },
+    {
+     "word": "né?",
+     "start": 2.63,
+     "end": 2.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 3.09,
+   "end": 3.69,
+   "text": "Azul",
+   "words": [
+    {
+     "word": "Azul",
+     "start": 3.09,
+     "end": 3.69
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.33,
+   "end": 6.85,
+   "text": "Mas aquela",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 6.33,
+     "end": 6.65
+    },
+    {
+     "word": "aquela",
+     "start": 6.65,
+     "end": 6.85
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.89,
+   "end": 7.83,
+   "text": "personalização ali",
+   "words": [
+    {
+     "word": "personalização",
+     "start": 6.89,
+     "end": 7.47
+    },
+    {
+     "word": "ali",
+     "start": 7.47,
+     "end": 7.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.87,
+   "end": 8.48,
+   "text": "ela é a",
+   "words": [
+    {
+     "word": "ela",
+     "start": 7.87,
+     "end": 8.03
+    },
+    {
+     "word": "é",
+     "start": 8.03,
+     "end": 8.43
+    },
+    {
+     "word": "a",
+     "start": 8.43,
+     "end": 8.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.51,
+   "end": 9.3,
+   "text": "do filme, né?",
+   "words": [
+    {
+     "word": "do",
+     "start": 8.51,
+     "end": 8.63
+    },
+    {
+     "word": "filme,",
+     "start": 8.63,
+     "end": 8.91
+    },
+    {
+     "word": "né?",
+     "start": 8.97,
+     "end": 9.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.27,
+   "end": 11.39,
+   "text": "Ó o que você",
+   "words": [
+    {
+     "word": "Ó",
+     "start": 10.27,
+     "end": 10.45
+    },
+    {
+     "word": "o",
+     "start": 10.45,
+     "end": 11.05
+    },
+    {
+     "word": "que",
+     "start": 11.05,
+     "end": 11.33
+    },
+    {
+     "word": "você",
+     "start": 11.33,
+     "end": 11.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.43,
+   "end": 12.06,
+   "text": "queria aí",
+   "words": [
+    {
+     "word": "queria",
+     "start": 11.43,
+     "end": 11.65
+    },
+    {
+     "word": "aí",
+     "start": 11.65,
+     "end": 12.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.31,
+   "end": 14.05,
+   "text": "Aquela personalização é",
+   "words": [
+    {
+     "word": "Aquela",
+     "start": 13.31,
+     "end": 13.63
+    },
+    {
+     "word": "personalização",
+     "start": 13.63,
+     "end": 13.95
+    },
+    {
+     "word": "é",
+     "start": 13.95,
+     "end": 14.05
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.09,
+   "end": 14.81,
+   "text": "do filme, pô",
+   "words": [
+    {
+     "word": "do",
+     "start": 14.09,
+     "end": 14.17
+    },
+    {
+     "word": "filme,",
+     "start": 14.17,
+     "end": 14.45
+    },
+    {
+     "word": "pô",
+     "start": 14.55,
+     "end": 14.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.85,
+   "end": 15.66,
+   "text": "Pô, eu tô louco",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 14.85,
+     "end": 15.05
+    },
+    {
+     "word": "eu",
+     "start": 15.09,
+     "end": 15.14
+    },
+    {
+     "word": "tô",
+     "start": 15.14,
+     "end": 15.19
+    },
+    {
+     "word": "louco",
+     "start": 15.19,
+     "end": 15.66
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.83,
+   "end": 18.65,
+   "text": "Não é do Velozes",
+   "words": [
+    {
+     "word": "Não",
+     "start": 17.83,
+     "end": 18.15
+    },
+    {
+     "word": "é",
+     "start": 18.15,
+     "end": 18.23
+    },
+    {
+     "word": "do",
+     "start": 18.23,
+     "end": 18.31
+    },
+    {
+     "word": "Velozes",
+     "start": 18.31,
+     "end": 18.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.69,
+   "end": 19.47,
+   "text": "aquela porra, eu tô maluco",
+   "words": [
+    {
+     "word": "aquela",
+     "start": 18.69,
+     "end": 18.81
+    },
+    {
+     "word": "porra,",
+     "start": 18.81,
+     "end": 19.09
+    },
+    {
+     "word": "eu",
+     "start": 19.17,
+     "end": 19.22
+    },
+    {
+     "word": "tô",
+     "start": 19.22,
+     "end": 19.27
+    },
+    {
+     "word": "maluco",
+     "start": 19.27,
+     "end": 19.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.51,
+   "end": 20.11,
+   "text": "É",
+   "words": [
+    {
+     "word": "É",
+     "start": 19.51,
+     "end": 20.11
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.28,
+   "end": 21.18,
+   "text": "É do Velozes, né?",
+   "words": [
+    {
+     "word": "É",
+     "start": 20.28,
+     "end": 20.42
+    },
+    {
+     "word": "do",
+     "start": 20.42,
+     "end": 20.52
+    },
+    {
+     "word": "Velozes,",
+     "start": 20.52,
+     "end": 20.92
+    },
+    {
+     "word": "né?",
+     "start": 20.98,
+     "end": 21.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.22,
+   "end": 21.82,
+   "text": "Ele",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 21.22,
+     "end": 21.82
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.57,
+   "end": 23.27,
+   "text": "fez uma réplica",
+   "words": [
+    {
+     "word": "fez",
+     "start": 22.57,
+     "end": 22.77
+    },
+    {
+     "word": "uma",
+     "start": 22.77,
+     "end": 22.93
+    },
+    {
+     "word": "réplica",
+     "start": 22.93,
+     "end": 23.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.31,
+   "end": 23.87,
+   "text": "azul",
+   "words": [
+    {
+     "word": "azul",
+     "start": 23.31,
+     "end": 23.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.91,
+   "end": 24.51,
+   "text": "Pô",
+   "words": [
+    {
+     "word": "Pô",
+     "start": 23.91,
+     "end": 24.51
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.71,
+   "end": 25.23,
+   "text": "tá bem legal",
+   "words": [
+    {
+     "word": "tá",
+     "start": 24.71,
+     "end": 24.83
+    },
+    {
+     "word": "bem",
+     "start": 24.83,
+     "end": 25.03
+    },
+    {
+     "word": "legal",
+     "start": 25.03,
+     "end": 25.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.27,
+   "end": 26.12,
+   "text": "a réplica, hein?",
+   "words": [
+    {
+     "word": "a",
+     "start": 25.27,
+     "end": 25.47
+    },
+    {
+     "word": "réplica,",
+     "start": 25.47,
+     "end": 25.79
+    },
+    {
+     "word": "hein?",
+     "start": 25.79,
+     "end": 26.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.47,
+   "end": 27.22,
+   "text": "Tem um monte",
+   "words": [
+    {
+     "word": "Tem",
+     "start": 26.47,
+     "end": 26.61
+    },
+    {
+     "word": "um",
+     "start": 26.61,
+     "end": 26.73
+    },
+    {
+     "word": "monte",
+     "start": 26.73,
+     "end": 27.22
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.76,
+   "end": 28.34,
+   "text": "Rapaz, tem",
+   "words": [
+    {
+     "word": "Rapaz,",
+     "start": 27.76,
+     "end": 28.08
+    },
+    {
+     "word": "tem",
+     "start": 28.26,
+     "end": 28.34
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.38,
+   "end": 29.12,
+   "text": "uns negocinhos aqui",
+   "words": [
+    {
+     "word": "uns",
+     "start": 28.38,
+     "end": 28.58
+    },
+    {
+     "word": "negocinhos",
+     "start": 28.58,
+     "end": 28.98
+    },
+    {
+     "word": "aqui",
+     "start": 28.98,
+     "end": 29.12
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.16,
+   "end": 30.01,
+   "text": "mesmo, hein?",
+   "words": [
+    {
+     "word": "mesmo,",
+     "start": 29.16,
+     "end": 29.62
+    },
+    {
+     "word": "hein?",
+     "start": 29.68,
+     "end": 30.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.45,
+   "end": 31.31,
+   "text": "Ó, aquilo ali é um",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 30.45,
+     "end": 30.69
+    },
+    {
+     "word": "aquilo",
+     "start": 30.85,
+     "end": 30.99
+    },
+    {
+     "word": "ali",
+     "start": 30.99,
+     "end": 31.13
+    },
+    {
+     "word": "é",
+     "start": 31.13,
+     "end": 31.19
+    },
+    {
+     "word": "um",
+     "start": 31.19,
+     "end": 31.31
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.35,
+   "end": 32.27,
+   "text": "Mano, esse",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 31.35,
+     "end": 31.65
+    },
+    {
+     "word": "esse",
+     "start": 31.77,
+     "end": 32.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.31,
+   "end": 33.46,
+   "text": "Isso é um 33?",
+   "words": [
+    {
+     "word": "Isso",
+     "start": 32.31,
+     "end": 32.71
+    },
+    {
+     "word": "é",
+     "start": 32.71,
+     "end": 32.81
+    },
+    {
+     "word": "um",
+     "start": 32.81,
+     "end": 32.87
+    },
+    {
+     "word": "33?",
+     "start": 32.87,
+     "end": 33.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.75,
+   "end": 34.35,
+   "text": "É um",
+   "words": [
+    {
+     "word": "É",
+     "start": 33.75,
+     "end": 33.87
+    },
+    {
+     "word": "um",
+     "start": 33.87,
+     "end": 34.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.31,
+   "end": 35.91,
+   "text": "Pô, mano, com esse",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 35.31,
+     "end": 35.57
+    },
+    {
+     "word": "mano,",
+     "start": 35.59,
+     "end": 35.65
+    },
+    {
+     "word": "com",
+     "start": 35.71,
+     "end": 35.81
+    },
+    {
+     "word": "esse",
+     "start": 35.81,
+     "end": 35.91
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.95,
+   "end": 36.72,
+   "text": "aerofólio?",
+   "words": [
+    {
+     "word": "aerofólio?",
+     "start": 35.95,
+     "end": 36.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.57,
+   "end": 38.58,
+   "text": "É, esse é aerofólio",
+   "words": [
+    {
+     "word": "É,",
+     "start": 37.57,
+     "end": 37.81
+    },
+    {
+     "word": "esse",
+     "start": 37.93,
+     "end": 38.03
+    },
+    {
+     "word": "é",
+     "start": 38.03,
+     "end": 38.11
+    },
+    {
+     "word": "aerofólio",
+     "start": 38.11,
+     "end": 38.58
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.85,
+   "end": 41.64,
+   "text": "Achou um?",
+   "words": [
+    {
+     "word": "Achou",
+     "start": 40.85,
+     "end": 41.21
+    },
+    {
+     "word": "um?",
+     "start": 41.21,
+     "end": 41.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.41,
+   "end": 43.37,
+   "text": "Moleque, essa Silvia",
+   "words": [
+    {
+     "word": "Moleque,",
+     "start": 42.41,
+     "end": 42.77
+    },
+    {
+     "word": "essa",
+     "start": 42.91,
+     "end": 43.118
+    },
+    {
+     "word": "Silvia",
+     "start": 43.118,
+     "end": 43.37
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.41,
+   "end": 44.4,
+   "text": "aqui tá show!",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 43.41,
+     "end": 43.59
+    },
+    {
+     "word": "tá",
+     "start": 43.59,
+     "end": 43.75
+    },
+    {
+     "word": "show!",
+     "start": 43.75,
+     "end": 44.4
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
