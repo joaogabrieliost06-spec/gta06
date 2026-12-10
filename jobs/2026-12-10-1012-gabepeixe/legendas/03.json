@@ -1,0 +1,848 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.41,
+   "text": "Meu negócio acho que vai",
+   "words": [
+    {
+     "word": "Meu",
+     "start": 0.0,
+     "end": 0.62
+    },
+    {
+     "word": "negócio",
+     "start": 0.62,
+     "end": 2.84
+    },
+    {
+     "word": "acho",
+     "start": 3.05,
+     "end": 3.29
+    },
+    {
+     "word": "que",
+     "start": 3.29,
+     "end": 3.35
+    },
+    {
+     "word": "vai",
+     "start": 3.35,
+     "end": 3.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.45,
+   "end": 4.84,
+   "text": "ser diferente, velho",
+   "words": [
+    {
+     "word": "ser",
+     "start": 3.45,
+     "end": 3.55
+    },
+    {
+     "word": "diferente,",
+     "start": 3.55,
+     "end": 3.99
+    },
+    {
+     "word": "velho",
+     "start": 4.05,
+     "end": 4.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.94,
+   "end": 6.64,
+   "text": "Você tem que pagar",
+   "words": [
+    {
+     "word": "Você",
+     "start": 5.94,
+     "end": 6.02
+    },
+    {
+     "word": "tem",
+     "start": 6.02,
+     "end": 6.18
+    },
+    {
+     "word": "que",
+     "start": 6.18,
+     "end": 6.28
+    },
+    {
+     "word": "pagar",
+     "start": 6.28,
+     "end": 6.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.68,
+   "end": 7.78,
+   "text": "mano. Não, eu vou",
+   "words": [
+    {
+     "word": "mano.",
+     "start": 6.68,
+     "end": 6.8
+    },
+    {
+     "word": "Não,",
+     "start": 7.2,
+     "end": 7.52
+    },
+    {
+     "word": "eu",
+     "start": 7.58,
+     "end": 7.68
+    },
+    {
+     "word": "vou",
+     "start": 7.68,
+     "end": 7.78
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.82,
+   "end": 8.72,
+   "text": "ter que pagar, na verdade eu",
+   "words": [
+    {
+     "word": "ter",
+     "start": 7.82,
+     "end": 7.9
+    },
+    {
+     "word": "que",
+     "start": 7.9,
+     "end": 7.98
+    },
+    {
+     "word": "pagar,",
+     "start": 7.98,
+     "end": 8.28
+    },
+    {
+     "word": "na",
+     "start": 8.34,
+     "end": 8.46
+    },
+    {
+     "word": "verdade",
+     "start": 8.46,
+     "end": 8.64
+    },
+    {
+     "word": "eu",
+     "start": 8.64,
+     "end": 8.72
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.76,
+   "end": 10.0,
+   "text": "vou mandar uma mensagem pro",
+   "words": [
+    {
+     "word": "vou",
+     "start": 8.76,
+     "end": 8.9
+    },
+    {
+     "word": "mandar",
+     "start": 8.9,
+     "end": 9.1
+    },
+    {
+     "word": "uma",
+     "start": 9.1,
+     "end": 9.26
+    },
+    {
+     "word": "mensagem",
+     "start": 9.26,
+     "end": 9.62
+    },
+    {
+     "word": "pro",
+     "start": 9.62,
+     "end": 10.0
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.04,
+   "end": 10.5,
+   "text": "eu vou até pedir",
+   "words": [
+    {
+     "word": "eu",
+     "start": 10.04,
+     "end": 10.14
+    },
+    {
+     "word": "vou",
+     "start": 10.14,
+     "end": 10.19
+    },
+    {
+     "word": "até",
+     "start": 10.19,
+     "end": 10.28
+    },
+    {
+     "word": "pedir",
+     "start": 10.28,
+     "end": 10.5
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.54,
+   "end": 12.3,
+   "text": "aqui. Pô, Gabe, vou",
+   "words": [
+    {
+     "word": "aqui.",
+     "start": 10.54,
+     "end": 10.78
+    },
+    {
+     "word": "Pô,",
+     "start": 10.78,
+     "end": 11.26
+    },
+    {
+     "word": "Gabe,",
+     "start": 11.34,
+     "end": 11.64
+    },
+    {
+     "word": "vou",
+     "start": 11.76,
+     "end": 12.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 12.34,
+   "end": 13.06,
+   "text": "te falar, mano, acho",
+   "words": [
+    {
+     "word": "te",
+     "start": 12.34,
+     "end": 12.44
+    },
+    {
+     "word": "falar,",
+     "start": 12.44,
+     "end": 12.68
+    },
+    {
+     "word": "mano,",
+     "start": 12.8,
+     "end": 12.9
+    },
+    {
+     "word": "acho",
+     "start": 13.0,
+     "end": 13.06
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.1,
+   "end": 13.88,
+   "text": "que tu pegou, hein",
+   "words": [
+    {
+     "word": "que",
+     "start": 13.1,
+     "end": 13.18
+    },
+    {
+     "word": "tu",
+     "start": 13.18,
+     "end": 13.28
+    },
+    {
+     "word": "pegou,",
+     "start": 13.28,
+     "end": 13.74
+    },
+    {
+     "word": "hein",
+     "start": 13.8,
+     "end": 13.88
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 13.92,
+   "end": 14.52,
+   "text": "velho",
+   "words": [
+    {
+     "word": "velho",
+     "start": 13.92,
+     "end": 14.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.68,
+   "end": 16.35,
+   "text": "nessa foto sua. É",
+   "words": [
+    {
+     "word": "nessa",
+     "start": 14.68,
+     "end": 14.94
+    },
+    {
+     "word": "foto",
+     "start": 14.94,
+     "end": 15.26
+    },
+    {
+     "word": "sua.",
+     "start": 15.26,
+     "end": 15.6
+    },
+    {
+     "word": "É",
+     "start": 15.6,
+     "end": 16.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.37,
+   "end": 18.16,
+   "text": "mesmo? Ficou ruim?",
+   "words": [
+    {
+     "word": "mesmo?",
+     "start": 17.37,
+     "end": 17.53
+    },
+    {
+     "word": "Ficou",
+     "start": 17.63,
+     "end": 17.73
+    },
+    {
+     "word": "ruim?",
+     "start": 17.73,
+     "end": 18.16
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.72,
+   "end": 19.86,
+   "text": "Pô, tu, com todo",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 18.72,
+     "end": 18.96
+    },
+    {
+     "word": "tu,",
+     "start": 19.14,
+     "end": 19.28
+    },
+    {
+     "word": "com",
+     "start": 19.54,
+     "end": 19.7
+    },
+    {
+     "word": "todo",
+     "start": 19.7,
+     "end": 19.86
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 19.9,
+   "end": 20.69,
+   "text": "respeito",
+   "words": [
+    {
+     "word": "respeito",
+     "start": 19.9,
+     "end": 20.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.93,
+   "end": 21.71,
+   "text": "tu postou uma foto",
+   "words": [
+    {
+     "word": "tu",
+     "start": 20.93,
+     "end": 21.03
+    },
+    {
+     "word": "postou",
+     "start": 21.03,
+     "end": 21.39
+    },
+    {
+     "word": "uma",
+     "start": 21.39,
+     "end": 21.51
+    },
+    {
+     "word": "foto",
+     "start": 21.51,
+     "end": 21.71
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.75,
+   "end": 22.41,
+   "text": "que tu comprou",
+   "words": [
+    {
+     "word": "que",
+     "start": 21.75,
+     "end": 21.91
+    },
+    {
+     "word": "tu",
+     "start": 21.91,
+     "end": 22.05
+    },
+    {
+     "word": "comprou",
+     "start": 22.05,
+     "end": 22.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.45,
+   "end": 23.38,
+   "text": "o R34",
+   "words": [
+    {
+     "word": "o",
+     "start": 22.45,
+     "end": 22.59
+    },
+    {
+     "word": "R34",
+     "start": 22.59,
+     "end": 23.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.73,
+   "end": 24.23,
+   "text": "mas a foto só",
+   "words": [
+    {
+     "word": "mas",
+     "start": 23.73,
+     "end": 23.83
+    },
+    {
+     "word": "a",
+     "start": 23.83,
+     "end": 23.95
+    },
+    {
+     "word": "foto",
+     "start": 23.95,
+     "end": 24.15
+    },
+    {
+     "word": "só",
+     "start": 24.15,
+     "end": 24.23
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.27,
+   "end": 24.91,
+   "text": "dá pra ver tu",
+   "words": [
+    {
+     "word": "dá",
+     "start": 24.27,
+     "end": 24.37
+    },
+    {
+     "word": "pra",
+     "start": 24.37,
+     "end": 24.49
+    },
+    {
+     "word": "ver",
+     "start": 24.49,
+     "end": 24.65
+    },
+    {
+     "word": "tu",
+     "start": 24.65,
+     "end": 24.91
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.95,
+   "end": 25.55,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 24.95,
+     "end": 25.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 25.66,
+   "end": 26.58,
+   "text": "a de frente",
+   "words": [
+    {
+     "word": "a",
+     "start": 25.66,
+     "end": 25.76
+    },
+    {
+     "word": "de",
+     "start": 25.76,
+     "end": 25.96
+    },
+    {
+     "word": "frente",
+     "start": 25.96,
+     "end": 26.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.62,
+   "end": 27.42,
+   "text": "O fotógrafo tá aí",
+   "words": [
+    {
+     "word": "O",
+     "start": 26.62,
+     "end": 26.84
+    },
+    {
+     "word": "fotógrafo",
+     "start": 26.84,
+     "end": 27.22
+    },
+    {
+     "word": "tá",
+     "start": 27.22,
+     "end": 27.36
+    },
+    {
+     "word": "aí",
+     "start": 27.36,
+     "end": 27.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 27.46,
+   "end": 28.42,
+   "text": "atrás, mano. Não, tu",
+   "words": [
+    {
+     "word": "atrás,",
+     "start": 27.46,
+     "end": 27.68
+    },
+    {
+     "word": "mano.",
+     "start": 27.78,
+     "end": 27.86
+    },
+    {
+     "word": "Não,",
+     "start": 27.86,
+     "end": 28.04
+    },
+    {
+     "word": "tu",
+     "start": 28.32,
+     "end": 28.42
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 28.46,
+   "end": 29.46,
+   "text": "só errou na ordem",
+   "words": [
+    {
+     "word": "só",
+     "start": 28.46,
+     "end": 28.68
+    },
+    {
+     "word": "errou",
+     "start": 28.68,
+     "end": 28.88
+    },
+    {
+     "word": "na",
+     "start": 28.88,
+     "end": 29.08
+    },
+    {
+     "word": "ordem",
+     "start": 29.08,
+     "end": 29.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.5,
+   "end": 30.1,
+   "text": "cara",
+   "words": [
+    {
+     "word": "cara",
+     "start": 29.5,
+     "end": 30.1
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 31.84,
+   "end": 32.52,
+   "text": "A segunda volta",
+   "words": [
+    {
+     "word": "A",
+     "start": 31.84,
+     "end": 31.96
+    },
+    {
+     "word": "segunda",
+     "start": 31.96,
+     "end": 32.22
+    },
+    {
+     "word": "volta",
+     "start": 32.22,
+     "end": 32.52
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 32.56,
+   "end": 33.55,
+   "text": "tudo. Tá melhor",
+   "words": [
+    {
+     "word": "tudo.",
+     "start": 32.56,
+     "end": 32.8
+    },
+    {
+     "word": "Tá",
+     "start": 32.86,
+     "end": 32.98
+    },
+    {
+     "word": "melhor",
+     "start": 32.98,
+     "end": 33.55
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.96,
+   "end": 34.58,
+   "text": "É, também achei",
+   "words": [
+    {
+     "word": "É,",
+     "start": 33.96,
+     "end": 34.08
+    },
+    {
+     "word": "também",
+     "start": 34.22,
+     "end": 34.4
+    },
+    {
+     "word": "achei",
+     "start": 34.4,
+     "end": 34.58
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.62,
+   "end": 35.2,
+   "text": "Dá pra trocar, cara",
+   "words": [
+    {
+     "word": "Dá",
+     "start": 34.62,
+     "end": 34.66
+    },
+    {
+     "word": "pra",
+     "start": 34.66,
+     "end": 34.76
+    },
+    {
+     "word": "trocar,",
+     "start": 34.76,
+     "end": 35.04
+    },
+    {
+     "word": "cara",
+     "start": 35.08,
+     "end": 35.2
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.24,
+   "end": 35.89,
+   "text": "Dá pra trocar, cara",
+   "words": [
+    {
+     "word": "Dá",
+     "start": 35.24,
+     "end": 35.3
+    },
+    {
+     "word": "pra",
+     "start": 35.3,
+     "end": 35.4
+    },
+    {
+     "word": "trocar,",
+     "start": 35.4,
+     "end": 35.78
+    },
+    {
+     "word": "cara",
+     "start": 35.84,
+     "end": 35.89
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 35.92,
+   "end": 37.3,
+   "text": "Se eu não souber",
+   "words": [
+    {
+     "word": "Se",
+     "start": 35.92,
+     "end": 36.84
+    },
+    {
+     "word": "eu",
+     "start": 36.84,
+     "end": 36.96
+    },
+    {
+     "word": "não",
+     "start": 36.96,
+     "end": 37.01
+    },
+    {
+     "word": "souber",
+     "start": 37.01,
+     "end": 37.3
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 37.34,
+   "end": 38.33,
+   "text": "trocar, eu vou trocar tudo",
+   "words": [
+    {
+     "word": "trocar,",
+     "start": 37.34,
+     "end": 37.56
+    },
+    {
+     "word": "eu",
+     "start": 37.6,
+     "end": 37.66
+    },
+    {
+     "word": "vou",
+     "start": 37.66,
+     "end": 37.74
+    },
+    {
+     "word": "trocar",
+     "start": 37.74,
+     "end": 37.86
+    },
+    {
+     "word": "tudo",
+     "start": 37.86,
+     "end": 38.33
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
