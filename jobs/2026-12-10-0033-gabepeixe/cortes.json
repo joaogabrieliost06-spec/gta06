@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Coringa, Brabox, Tiago, Toretto, leilão, Japão, Nagoya, GT-R, R35, Nismo, Silvia, S15, S2000, Miata, Lexus, Camaro, Dodge, Subaru, Supra, Accord, JDM, viado, mano",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:00:58",
+   "fim": "0:01:45",
+   "titulo": "DIZEM QUE EU SOU PARECIDO COM O TORETTO"
+  },
+  {
+   "id": "02",
+   "inicio": "0:02:24",
+   "fim": "0:03:04",
+   "titulo": "O LEILÃO MAIS ABSURDO QUE EU JÁ VI"
+  },
+  {
+   "id": "03",
+   "inicio": "0:04:39",
+   "fim": "0:05:06",
+   "titulo": "CAMARO É CARRO DE POBRE QUE QUER SER RICO?"
+  },
+  {
+   "id": "04",
+   "inicio": "0:11:32",
+   "fim": "0:12:32",
+   "titulo": "QUANTO VALE ESSE GT-R NISMO?"
+  },
+  {
+   "id": "05",
+   "inicio": "0:14:28",
+   "fim": "0:15:35",
+   "titulo": "ACHAMOS O S15"
+  }
+ ]
+}
