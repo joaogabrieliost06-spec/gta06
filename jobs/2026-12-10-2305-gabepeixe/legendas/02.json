@@ -1,0 +1,912 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.18,
+   "text": "O Yuri foi cagar",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "word": "Yuri",
+     "start": 0.18,
+     "end": 0.3
+    },
+    {
+     "word": "foi",
+     "start": 0.3,
+     "end": 0.56
+    },
+    {
+     "word": "cagar",
+     "start": 0.56,
+     "end": 1.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.22,
+   "end": 1.82,
+   "text": "mano?",
+   "words": [
+    {
+     "word": "mano?",
+     "start": 1.22,
+     "end": 1.82
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 2.5,
+   "end": 3.38,
+   "text": "Tô preocupado com",
+   "words": [
+    {
+     "word": "Tô",
+     "start": 2.5,
+     "end": 2.82
+    },
+    {
+     "word": "preocupado",
+     "start": 2.82,
+     "end": 3.28
+    },
+    {
+     "word": "com",
+     "start": 3.28,
+     "end": 3.38
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 3.42,
+   "end": 3.96,
+   "text": "o Yuri, ele pediu",
+   "words": [
+    {
+     "word": "o",
+     "start": 3.42,
+     "end": 3.48
+    },
+    {
+     "word": "Yuri,",
+     "start": 3.48,
+     "end": 3.6
+    },
+    {
+     "word": "ele",
+     "start": 3.66,
+     "end": 3.74
+    },
+    {
+     "word": "pediu",
+     "start": 3.74,
+     "end": 3.96
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.0,
+   "end": 4.77,
+   "text": "remédio",
+   "words": [
+    {
+     "word": "remédio",
+     "start": 4.0,
+     "end": 4.77
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 4.97,
+   "end": 5.63,
+   "text": "ele pediu",
+   "words": [
+    {
+     "word": "ele",
+     "start": 4.97,
+     "end": 5.35
+    },
+    {
+     "word": "pediu",
+     "start": 5.35,
+     "end": 5.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 5.67,
+   "end": 6.46,
+   "text": "os colírios, ele",
+   "words": [
+    {
+     "word": "os",
+     "start": 5.67,
+     "end": 5.81
+    },
+    {
+     "word": "colírios,",
+     "start": 5.81,
+     "end": 6.17
+    },
+    {
+     "word": "ele",
+     "start": 6.41,
+     "end": 6.46
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 6.47,
+   "end": 6.99,
+   "text": "pediu remédio",
+   "words": [
+    {
+     "word": "pediu",
+     "start": 6.47,
+     "end": 6.67
+    },
+    {
+     "word": "remédio",
+     "start": 6.67,
+     "end": 6.99
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 7.03,
+   "end": 7.74,
+   "text": "de gripe",
+   "words": [
+    {
+     "word": "de",
+     "start": 7.03,
+     "end": 7.15
+    },
+    {
+     "word": "gripe",
+     "start": 7.15,
+     "end": 7.74
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 8.12,
+   "end": 9.8,
+   "text": "ele pediu, ele sumiu",
+   "words": [
+    {
+     "word": "ele",
+     "start": 8.12,
+     "end": 8.3
+    },
+    {
+     "word": "pediu,",
+     "start": 8.3,
+     "end": 8.7
+    },
+    {
+     "word": "ele",
+     "start": 8.96,
+     "end": 9.44
+    },
+    {
+     "word": "sumiu",
+     "start": 9.44,
+     "end": 9.8
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 9.84,
+   "end": 10.44,
+   "text": "do nada, ele foi",
+   "words": [
+    {
+     "word": "do",
+     "start": 9.84,
+     "end": 9.96
+    },
+    {
+     "word": "nada,",
+     "start": 9.96,
+     "end": 10.18
+    },
+    {
+     "word": "ele",
+     "start": 10.3,
+     "end": 10.36
+    },
+    {
+     "word": "foi",
+     "start": 10.36,
+     "end": 10.44
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 10.48,
+   "end": 11.28,
+   "text": "cagar, pô, certeza",
+   "words": [
+    {
+     "word": "cagar,",
+     "start": 10.48,
+     "end": 10.74
+    },
+    {
+     "word": "pô,",
+     "start": 10.9,
+     "end": 10.98
+    },
+    {
+     "word": "certeza",
+     "start": 11.1,
+     "end": 11.28
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 11.32,
+   "end": 12.13,
+   "text": "que ele foi cagar",
+   "words": [
+    {
+     "word": "que",
+     "start": 11.32,
+     "end": 11.5
+    },
+    {
+     "word": "ele",
+     "start": 11.5,
+     "end": 11.56
+    },
+    {
+     "word": "foi",
+     "start": 11.56,
+     "end": 11.64
+    },
+    {
+     "word": "cagar",
+     "start": 11.64,
+     "end": 12.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.2,
+   "end": 14.84,
+   "text": "absoluta certeza",
+   "words": [
+    {
+     "word": "absoluta",
+     "start": 14.2,
+     "end": 14.68
+    },
+    {
+     "word": "certeza",
+     "start": 14.68,
+     "end": 14.84
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 14.88,
+   "end": 15.54,
+   "text": "que ele foi cagar",
+   "words": [
+    {
+     "word": "que",
+     "start": 14.88,
+     "end": 15.04
+    },
+    {
+     "word": "ele",
+     "start": 15.04,
+     "end": 15.1
+    },
+    {
+     "word": "foi",
+     "start": 15.1,
+     "end": 15.2
+    },
+    {
+     "word": "cagar",
+     "start": 15.2,
+     "end": 15.54
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 15.58,
+   "end": 16.18,
+   "text": "pô",
+   "words": [
+    {
+     "word": "pô",
+     "start": 15.58,
+     "end": 16.18
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.02,
+   "end": 17.76,
+   "text": "tenho absoluta",
+   "words": [
+    {
+     "word": "tenho",
+     "start": 17.02,
+     "end": 17.16
+    },
+    {
+     "word": "absoluta",
+     "start": 17.16,
+     "end": 17.76
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 17.8,
+   "end": 18.27,
+   "text": "certeza que ele foi",
+   "words": [
+    {
+     "word": "certeza",
+     "start": 17.8,
+     "end": 17.98
+    },
+    {
+     "word": "que",
+     "start": 17.98,
+     "end": 18.14
+    },
+    {
+     "word": "ele",
+     "start": 18.14,
+     "end": 18.22
+    },
+    {
+     "word": "foi",
+     "start": 18.22,
+     "end": 18.27
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 18.3,
+   "end": 18.9,
+   "text": "cagar",
+   "words": [
+    {
+     "word": "cagar",
+     "start": 18.3,
+     "end": 18.9
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 20.45,
+   "end": 21.43,
+   "text": "é imoralmente",
+   "words": [
+    {
+     "word": "é",
+     "start": 20.45,
+     "end": 20.61
+    },
+    {
+     "word": "imoralmente",
+     "start": 20.61,
+     "end": 21.43
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 21.47,
+   "end": 22.41,
+   "text": "impossível ele não",
+   "words": [
+    {
+     "word": "impossível",
+     "start": 21.47,
+     "end": 22.21
+    },
+    {
+     "word": "ele",
+     "start": 22.21,
+     "end": 22.35
+    },
+    {
+     "word": "não",
+     "start": 22.35,
+     "end": 22.41
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 22.45,
+   "end": 23.4,
+   "text": "ter ido cagar, pô",
+   "words": [
+    {
+     "word": "ter",
+     "start": 22.45,
+     "end": 22.53
+    },
+    {
+     "word": "ido",
+     "start": 22.53,
+     "end": 22.63
+    },
+    {
+     "word": "cagar,",
+     "start": 22.63,
+     "end": 22.87
+    },
+    {
+     "word": "pô",
+     "start": 22.99,
+     "end": 23.4
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 23.61,
+   "end": 24.13,
+   "text": "mano, eu tô muito",
+   "words": [
+    {
+     "word": "mano,",
+     "start": 23.61,
+     "end": 23.75
+    },
+    {
+     "word": "eu",
+     "start": 23.81,
+     "end": 23.89
+    },
+    {
+     "word": "tô",
+     "start": 23.89,
+     "end": 23.97
+    },
+    {
+     "word": "muito",
+     "start": 23.97,
+     "end": 24.13
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.17,
+   "end": 24.69,
+   "text": "animado com o",
+   "words": [
+    {
+     "word": "animado",
+     "start": 24.17,
+     "end": 24.51
+    },
+    {
+     "word": "com",
+     "start": 24.51,
+     "end": 24.63
+    },
+    {
+     "word": "o",
+     "start": 24.63,
+     "end": 24.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 24.73,
+   "end": 25.33,
+   "text": "meu carro",
+   "words": [
+    {
+     "word": "meu",
+     "start": 24.73,
+     "end": 24.77
+    },
+    {
+     "word": "carro",
+     "start": 24.77,
+     "end": 25.33
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 26.84,
+   "end": 28.29,
+   "text": "e o carro, o carro foi, ae",
+   "words": [
+    {
+     "word": "e",
+     "start": 26.84,
+     "end": 26.86
+    },
+    {
+     "word": "o",
+     "start": 26.86,
+     "end": 26.98
+    },
+    {
+     "word": "carro,",
+     "start": 26.98,
+     "end": 27.16
+    },
+    {
+     "word": "o",
+     "start": 27.24,
+     "end": 27.36
+    },
+    {
+     "word": "carro",
+     "start": 27.36,
+     "end": 27.56
+    },
+    {
+     "word": "foi,",
+     "start": 27.56,
+     "end": 27.74
+    },
+    {
+     "word": "ae",
+     "start": 27.82,
+     "end": 28.29
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 29.09,
+   "end": 29.69,
+   "text": "ae, ae",
+   "words": [
+    {
+     "word": "ae,",
+     "start": 29.09,
+     "end": 29.19
+    },
+    {
+     "word": "ae",
+     "start": 29.19,
+     "end": 29.69
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 33.96,
+   "end": 34.6,
+   "text": "Foi cagar né?",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 33.96,
+     "end": 34.18
+    },
+    {
+     "word": "cagar",
+     "start": 34.18,
+     "end": 34.38
+    },
+    {
+     "word": "né?",
+     "start": 34.38,
+     "end": 34.6
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 34.64,
+   "end": 36.63,
+   "text": "Foi cagar né?",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 34.64,
+     "end": 35.0
+    },
+    {
+     "word": "cagar",
+     "start": 35.0,
+     "end": 36.3
+    },
+    {
+     "word": "né?",
+     "start": 36.3,
+     "end": 36.63
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 36.67,
+   "end": 38.22,
+   "text": "Foi cagar né?",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 36.67,
+     "end": 37.05
+    },
+    {
+     "word": "cagar",
+     "start": 37.05,
+     "end": 37.71
+    },
+    {
+     "word": "né?",
+     "start": 37.71,
+     "end": 38.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 38.89,
+   "end": 39.49,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 38.89,
+     "end": 39.49
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 41.58,
+   "end": 42.37,
+   "text": "Cagou né?",
+   "words": [
+    {
+     "word": "Cagou",
+     "start": 41.58,
+     "end": 42.04
+    },
+    {
+     "word": "né?",
+     "start": 42.04,
+     "end": 42.37
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 42.54,
+   "end": 43.26,
+   "text": "Cagou né?",
+   "words": [
+    {
+     "word": "Cagou",
+     "start": 42.54,
+     "end": 42.96
+    },
+    {
+     "word": "né?",
+     "start": 42.96,
+     "end": 43.26
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 44.56,
+   "end": 45.19,
+   "text": "Cagou né?",
+   "words": [
+    {
+     "word": "Cagou",
+     "start": 44.56,
+     "end": 44.86
+    },
+    {
+     "word": "né?",
+     "start": 44.86,
+     "end": 45.19
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 49.94,
+   "end": 50.64,
+   "text": "Como que é esse",
+   "words": [
+    {
+     "word": "Como",
+     "start": 49.94,
+     "end": 50.28
+    },
+    {
+     "word": "que",
+     "start": 50.28,
+     "end": 50.48
+    },
+    {
+     "word": "é",
+     "start": 50.48,
+     "end": 50.54
+    },
+    {
+     "word": "esse",
+     "start": 50.54,
+     "end": 50.64
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 50.68,
+   "end": 51.35,
+   "text": "remédio aqui?",
+   "words": [
+    {
+     "word": "remédio",
+     "start": 50.68,
+     "end": 51.0
+    },
+    {
+     "word": "aqui?",
+     "start": 51.0,
+     "end": 51.35
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 51.68,
+   "end": 52.75,
+   "text": "Foi cagar né?",
+   "words": [
+    {
+     "word": "Foi",
+     "start": 51.68,
+     "end": 52.02
+    },
+    {
+     "word": "cagar",
+     "start": 52.02,
+     "end": 52.36
+    },
+    {
+     "word": "né?",
+     "start": 52.36,
+     "end": 52.75
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 55.36,
+   "end": 56.22,
+   "text": "Fala pra mim",
+   "words": [
+    {
+     "word": "Fala",
+     "start": 55.36,
+     "end": 55.82
+    },
+    {
+     "word": "pra",
+     "start": 56.0,
+     "end": 56.12
+    },
+    {
+     "word": "mim",
+     "start": 56.12,
+     "end": 56.22
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 56.26,
+   "end": 57.09,
+   "text": "que foi cagar",
+   "words": [
+    {
+     "word": "que",
+     "start": 56.26,
+     "end": 56.42
+    },
+    {
+     "word": "foi",
+     "start": 56.42,
+     "end": 56.56
+    },
+    {
+     "word": "cagar",
+     "start": 56.56,
+     "end": 57.09
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 57.41,
+   "end": 58.31,
+   "text": "aqui é o",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 57.41,
+     "end": 57.61
+    },
+    {
+     "word": "é",
+     "start": 57.61,
+     "end": 57.75
+    },
+    {
+     "word": "o",
+     "start": 57.75,
+     "end": 58.31
+    }
+   ],
+   "pos": 0.6
+  },
+  {
+   "start": 58.35,
+   "end": 60.16,
+   "text": "Esse aqui é Vianão",
+   "words": [
+    {
+     "word": "Esse",
+     "start": 58.35,
+     "end": 58.63
+    },
+    {
+     "word": "aqui",
+     "start": 58.63,
+     "end": 58.81
+    },
+    {
+     "word": "é",
+     "start": 58.81,
+     "end": 59.09
+    },
+    {
+     "word": "Vianão",
+     "start": 59.09,
+     "end": 60.16
+    }
+   ],
+   "pos": 0.6
+  }
+ ]
+}
