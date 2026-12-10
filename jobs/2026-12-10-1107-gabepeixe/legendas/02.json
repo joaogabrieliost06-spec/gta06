@@ -1,0 +1,840 @@
+{
+ "segments": [
+  {
+   "start": 0.7,
+   "end": 1.16,
+   "text": "Moleque",
+   "words": [
+    {
+     "word": "Moleque",
+     "start": 0.7,
+     "end": 1.16
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.2,
+   "end": 2.14,
+   "text": "o estagiário não faz",
+   "words": [
+    {
+     "word": "o",
+     "start": 1.2,
+     "end": 1.38
+    },
+    {
+     "word": "estagiário",
+     "start": 1.38,
+     "end": 1.82
+    },
+    {
+     "word": "não",
+     "start": 1.82,
+     "end": 1.94
+    },
+    {
+     "word": "faz",
+     "start": 1.94,
+     "end": 2.14
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.18,
+   "end": 4.22,
+   "text": "50 nunca, nunca",
+   "words": [
+    {
+     "word": "50",
+     "start": 2.18,
+     "end": 2.5
+    },
+    {
+     "word": "nunca,",
+     "start": 2.5,
+     "end": 3.0
+    },
+    {
+     "word": "nunca",
+     "start": 3.4,
+     "end": 4.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.26,
+   "end": 5.0,
+   "text": "Mano",
+   "words": [
+    {
+     "word": "Mano",
+     "start": 4.26,
+     "end": 5.0
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.04,
+   "end": 6.73,
+   "text": "acho que a tua",
+   "words": [
+    {
+     "word": "acho",
+     "start": 5.04,
+     "end": 5.1
+    },
+    {
+     "word": "que",
+     "start": 5.1,
+     "end": 5.92
+    },
+    {
+     "word": "a",
+     "start": 5.92,
+     "end": 6.68
+    },
+    {
+     "word": "tua",
+     "start": 6.68,
+     "end": 6.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.76,
+   "end": 7.71,
+   "text": "apanha, eu acho",
+   "words": [
+    {
+     "word": "apanha,",
+     "start": 6.76,
+     "end": 7.12
+    },
+    {
+     "word": "eu",
+     "start": 7.14,
+     "end": 7.24
+    },
+    {
+     "word": "acho",
+     "start": 7.24,
+     "end": 7.71
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.76,
+   "end": 9.22,
+   "text": "se tu não fizer",
+   "words": [
+    {
+     "word": "se",
+     "start": 8.76,
+     "end": 8.86
+    },
+    {
+     "word": "tu",
+     "start": 8.86,
+     "end": 8.94
+    },
+    {
+     "word": "não",
+     "start": 8.94,
+     "end": 9.04
+    },
+    {
+     "word": "fizer",
+     "start": 9.04,
+     "end": 9.22
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.26,
+   "end": 10.15,
+   "text": "a tua apanha",
+   "words": [
+    {
+     "word": "a",
+     "start": 9.26,
+     "end": 9.4
+    },
+    {
+     "word": "tua",
+     "start": 9.4,
+     "end": 9.46
+    },
+    {
+     "word": "apanha",
+     "start": 9.46,
+     "end": 10.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.16,
+   "end": 19.88,
+   "text": "Deus, não tem tanta",
+   "words": [
+    {
+     "word": "Deus,",
+     "start": 19.16,
+     "end": 19.56
+    },
+    {
+     "word": "não",
+     "start": 19.66,
+     "end": 19.74
+    },
+    {
+     "word": "tem",
+     "start": 19.74,
+     "end": 19.82
+    },
+    {
+     "word": "tanta",
+     "start": 19.82,
+     "end": 19.88
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 19.92,
+   "end": 20.72,
+   "text": "gente falando",
+   "words": [
+    {
+     "word": "gente",
+     "start": 19.92,
+     "end": 20.04
+    },
+    {
+     "word": "falando",
+     "start": 20.04,
+     "end": 20.72
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 20.76,
+   "end": 21.92,
+   "text": "velho, que loucura Meu Deus",
+   "words": [
+    {
+     "word": "velho,",
+     "start": 20.76,
+     "end": 20.96
+    },
+    {
+     "word": "que",
+     "start": 21.0,
+     "end": 21.12
+    },
+    {
+     "word": "loucura",
+     "start": 21.12,
+     "end": 21.58
+    },
+    {
+     "word": "Meu",
+     "start": 21.58,
+     "end": 21.78
+    },
+    {
+     "word": "Deus",
+     "start": 21.78,
+     "end": 21.92
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 21.96,
+   "end": 22.98,
+   "text": "do céu, que rolê",
+   "words": [
+    {
+     "word": "do",
+     "start": 21.96,
+     "end": 22.1
+    },
+    {
+     "word": "céu,",
+     "start": 22.1,
+     "end": 22.32
+    },
+    {
+     "word": "que",
+     "start": 22.42,
+     "end": 22.56
+    },
+    {
+     "word": "rolê",
+     "start": 22.56,
+     "end": 22.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 23.02,
+   "end": 23.87,
+   "text": "é esse, mano?",
+   "words": [
+    {
+     "word": "é",
+     "start": 23.02,
+     "end": 23.14
+    },
+    {
+     "word": "esse,",
+     "start": 23.14,
+     "end": 23.42
+    },
+    {
+     "word": "mano?",
+     "start": 23.5,
+     "end": 23.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.0,
+   "end": 24.54,
+   "text": "E é fila",
+   "words": [
+    {
+     "word": "E",
+     "start": 24.0,
+     "end": 24.06
+    },
+    {
+     "word": "é",
+     "start": 24.06,
+     "end": 24.26
+    },
+    {
+     "word": "fila",
+     "start": 24.26,
+     "end": 24.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 24.58,
+   "end": 25.56,
+   "text": "pra apanhar Tu não",
+   "words": [
+    {
+     "word": "pra",
+     "start": 24.58,
+     "end": 24.7
+    },
+    {
+     "word": "apanhar",
+     "start": 24.7,
+     "end": 25.12
+    },
+    {
+     "word": "Tu",
+     "start": 25.12,
+     "end": 25.5
+    },
+    {
+     "word": "não",
+     "start": 25.5,
+     "end": 25.56
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.6,
+   "end": 26.25,
+   "text": "queria vir?",
+   "words": [
+    {
+     "word": "queria",
+     "start": 25.6,
+     "end": 25.8
+    },
+    {
+     "word": "vir?",
+     "start": 25.8,
+     "end": 26.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 35.51,
+   "end": 36.25,
+   "text": "Parabéns, estagiário",
+   "words": [
+    {
+     "word": "Parabéns,",
+     "start": 35.51,
+     "end": 35.91
+    },
+    {
+     "word": "estagiário",
+     "start": 35.95,
+     "end": 36.25
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 36.29,
+   "end": 36.9,
+   "text": "Good job!",
+   "words": [
+    {
+     "word": "Good",
+     "start": 36.29,
+     "end": 36.57
+    },
+    {
+     "word": "job!",
+     "start": 36.57,
+     "end": 36.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 38.75,
+   "end": 39.36,
+   "text": "Parabéns!",
+   "words": [
+    {
+     "word": "Parabéns!",
+     "start": 38.75,
+     "end": 39.36
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 39.78,
+   "end": 40.38,
+   "text": "Acabou, cara",
+   "words": [
+    {
+     "word": "Acabou,",
+     "start": 39.78,
+     "end": 40.14
+    },
+    {
+     "word": "cara",
+     "start": 40.2,
+     "end": 40.38
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 40.42,
+   "end": 41.73,
+   "text": "é dois... é dois!",
+   "words": [
+    {
+     "word": "é",
+     "start": 40.42,
+     "end": 40.44
+    },
+    {
+     "word": "dois...",
+     "start": 40.44,
+     "end": 40.82
+    },
+    {
+     "word": "é",
+     "start": 40.82,
+     "end": 41.24
+    },
+    {
+     "word": "dois!",
+     "start": 41.24,
+     "end": 41.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 43.59,
+   "end": 44.49,
+   "text": "É dois só",
+   "words": [
+    {
+     "word": "É",
+     "start": 43.59,
+     "end": 43.95
+    },
+    {
+     "word": "dois",
+     "start": 43.95,
+     "end": 44.19
+    },
+    {
+     "word": "só",
+     "start": 44.19,
+     "end": 44.49
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 44.53,
+   "end": 45.9,
+   "text": "agora tu vai apanhar, irmão, vem!",
+   "words": [
+    {
+     "word": "agora",
+     "start": 44.53,
+     "end": 44.63
+    },
+    {
+     "word": "tu",
+     "start": 44.63,
+     "end": 44.75
+    },
+    {
+     "word": "vai",
+     "start": 44.75,
+     "end": 44.83
+    },
+    {
+     "word": "apanhar,",
+     "start": 44.83,
+     "end": 45.19
+    },
+    {
+     "word": "irmão,",
+     "start": 45.33,
+     "end": 45.43
+    },
+    {
+     "word": "vem!",
+     "start": 45.51,
+     "end": 45.9
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 45.97,
+   "end": 46.55,
+   "text": "Vem que tu vai",
+   "words": [
+    {
+     "word": "Vem",
+     "start": 45.97,
+     "end": 46.33
+    },
+    {
+     "word": "que",
+     "start": 46.33,
+     "end": 46.41
+    },
+    {
+     "word": "tu",
+     "start": 46.41,
+     "end": 46.47
+    },
+    {
+     "word": "vai",
+     "start": 46.47,
+     "end": 46.55
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.59,
+   "end": 47.24,
+   "text": "apanhar!",
+   "words": [
+    {
+     "word": "apanhar!",
+     "start": 46.59,
+     "end": 47.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.67,
+   "end": 48.67,
+   "text": "Vem! Tu não queria esse",
+   "words": [
+    {
+     "word": "Vem!",
+     "start": 47.67,
+     "end": 47.87
+    },
+    {
+     "word": "Tu",
+     "start": 48.01,
+     "end": 48.23
+    },
+    {
+     "word": "não",
+     "start": 48.23,
+     "end": 48.35
+    },
+    {
+     "word": "queria",
+     "start": 48.35,
+     "end": 48.53
+    },
+    {
+     "word": "esse",
+     "start": 48.53,
+     "end": 48.67
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.71,
+   "end": 49.31,
+   "text": "rolê?",
+   "words": [
+    {
+     "word": "rolê?",
+     "start": 48.71,
+     "end": 49.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.65,
+   "end": 50.26,
+   "text": "Vem!",
+   "words": [
+    {
+     "word": "Vem!",
+     "start": 49.65,
+     "end": 50.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.05,
+   "end": 52.79,
+   "text": "Vai apanhando",
+   "words": [
+    {
+     "word": "Vai",
+     "start": 52.05,
+     "end": 52.41
+    },
+    {
+     "word": "apanhando",
+     "start": 52.41,
+     "end": 52.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.83,
+   "end": 53.31,
+   "text": "representou",
+   "words": [
+    {
+     "word": "representou",
+     "start": 52.83,
+     "end": 53.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.35,
+   "end": 53.98,
+   "text": "a galera!",
+   "words": [
+    {
+     "word": "a",
+     "start": 53.35,
+     "end": 53.47
+    },
+    {
+     "word": "galera!",
+     "start": 53.47,
+     "end": 53.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 54.87,
+   "end": 56.05,
+   "text": "O pior que ele não conseguiu fazer",
+   "words": [
+    {
+     "word": "O",
+     "start": 54.87,
+     "end": 55.07
+    },
+    {
+     "word": "pior",
+     "start": 55.07,
+     "end": 55.13
+    },
+    {
+     "word": "que",
+     "start": 55.13,
+     "end": 55.21
+    },
+    {
+     "word": "ele",
+     "start": 55.21,
+     "end": 55.31
+    },
+    {
+     "word": "não",
+     "start": 55.31,
+     "end": 55.41
+    },
+    {
+     "word": "conseguiu",
+     "start": 55.41,
+     "end": 55.73
+    },
+    {
+     "word": "fazer",
+     "start": 55.73,
+     "end": 56.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.09,
+   "end": 56.77,
+   "text": "que eu venho aqui",
+   "words": [
+    {
+     "word": "que",
+     "start": 56.09,
+     "end": 56.11
+    },
+    {
+     "word": "eu",
+     "start": 56.11,
+     "end": 56.21
+    },
+    {
+     "word": "venho",
+     "start": 56.21,
+     "end": 56.35
+    },
+    {
+     "word": "aqui",
+     "start": 56.35,
+     "end": 56.77
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 56.81,
+   "end": 57.41,
+   "text": "Não conseguiu?",
+   "words": [
+    {
+     "word": "Não",
+     "start": 56.81,
+     "end": 56.97
+    },
+    {
+     "word": "conseguiu?",
+     "start": 56.97,
+     "end": 57.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 57.45,
+   "end": 58.16,
+   "text": "Conseguiu, mano!",
+   "words": [
+    {
+     "word": "Conseguiu,",
+     "start": 57.45,
+     "end": 57.79
+    },
+    {
+     "word": "mano!",
+     "start": 57.85,
+     "end": 58.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 63.1,
+   "end": 63.98,
+   "text": "O bicho vai",
+   "words": [
+    {
+     "word": "O",
+     "start": 63.1,
+     "end": 63.46
+    },
+    {
+     "word": "bicho",
+     "start": 63.46,
+     "end": 63.82
+    },
+    {
+     "word": "vai",
+     "start": 63.82,
+     "end": 63.98
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 64.02,
+   "end": 64.73,
+   "text": "lá pra ele",
+   "words": [
+    {
+     "word": "lá",
+     "start": 64.02,
+     "end": 64.16
+    },
+    {
+     "word": "pra",
+     "start": 64.16,
+     "end": 64.3
+    },
+    {
+     "word": "ele",
+     "start": 64.3,
+     "end": 64.73
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
