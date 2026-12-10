@@ -1,0 +1,1003 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.05,
+   "text": "Calma aí, que tu tá carregando",
+   "words": [
+    {
+     "word": "Calma",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": "aí,",
+     "start": 0.16,
+     "end": 0.24
+    },
+    {
+     "word": "que",
+     "start": 0.3,
+     "end": 0.36
+    },
+    {
+     "word": "tu",
+     "start": 0.36,
+     "end": 0.41
+    },
+    {
+     "word": "tá",
+     "start": 0.41,
+     "end": 0.46
+    },
+    {
+     "word": "carregando",
+     "start": 0.46,
+     "end": 1.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 1.28,
+   "end": 1.88,
+   "text": "mostrado?",
+   "words": [
+    {
+     "word": "mostrado?",
+     "start": 1.28,
+     "end": 1.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.16,
+   "end": 2.83,
+   "text": "Sim Esse é",
+   "words": [
+    {
+     "word": "Sim",
+     "start": 2.16,
+     "end": 2.48
+    },
+    {
+     "word": "Esse",
+     "start": 2.48,
+     "end": 2.78
+    },
+    {
+     "word": "é",
+     "start": 2.78,
+     "end": 2.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.84,
+   "end": 4.35,
+   "text": "o R32. Mentira, né?",
+   "words": [
+    {
+     "word": "o",
+     "start": 2.84,
+     "end": 2.88
+    },
+    {
+     "word": "R32.",
+     "start": 2.88,
+     "end": 3.26
+    },
+    {
+     "word": "Mentira,",
+     "start": 3.26,
+     "end": 3.96
+    },
+    {
+     "word": "né?",
+     "start": 4.02,
+     "end": 4.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.72,
+   "end": 5.35,
+   "text": "Mas, assim, tá",
+   "words": [
+    {
+     "word": "Mas,",
+     "start": 4.72,
+     "end": 4.9
+    },
+    {
+     "word": "assim,",
+     "start": 5.02,
+     "end": 5.22
+    },
+    {
+     "word": "tá",
+     "start": 5.3,
+     "end": 5.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.36,
+   "end": 6.24,
+   "text": "totalmente",
+   "words": [
+    {
+     "word": "totalmente",
+     "start": 5.36,
+     "end": 6.24
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.28,
+   "end": 6.84,
+   "text": "tem que montar",
+   "words": [
+    {
+     "word": "tem",
+     "start": 6.28,
+     "end": 6.58
+    },
+    {
+     "word": "que",
+     "start": 6.58,
+     "end": 6.66
+    },
+    {
+     "word": "montar",
+     "start": 6.66,
+     "end": 6.84
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.88,
+   "end": 7.48,
+   "text": "inteiro",
+   "words": [
+    {
+     "word": "inteiro",
+     "start": 6.88,
+     "end": 7.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.28,
+   "end": 10.21,
+   "text": "Original, mas tá",
+   "words": [
+    {
+     "word": "Original,",
+     "start": 9.28,
+     "end": 9.64
+    },
+    {
+     "word": "mas",
+     "start": 9.96,
+     "end": 10.16
+    },
+    {
+     "word": "tá",
+     "start": 10.16,
+     "end": 10.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.22,
+   "end": 11.05,
+   "text": "pouco rodado",
+   "words": [
+    {
+     "word": "pouco",
+     "start": 10.22,
+     "end": 10.42
+    },
+    {
+     "word": "rodado",
+     "start": 10.42,
+     "end": 11.05
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.27,
+   "end": 12.5,
+   "text": "Pelas fotos aqui, tá",
+   "words": [
+    {
+     "word": "Pelas",
+     "start": 11.27,
+     "end": 11.89
+    },
+    {
+     "word": "fotos",
+     "start": 11.89,
+     "end": 12.15
+    },
+    {
+     "word": "aqui,",
+     "start": 12.15,
+     "end": 12.33
+    },
+    {
+     "word": "tá",
+     "start": 12.45,
+     "end": 12.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.47,
+   "end": 13.62,
+   "text": "muito bem conservado",
+   "words": [
+    {
+     "word": "muito",
+     "start": 12.47,
+     "end": 12.69
+    },
+    {
+     "word": "bem",
+     "start": 12.69,
+     "end": 12.85
+    },
+    {
+     "word": "conservado",
+     "start": 12.85,
+     "end": 13.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.81,
+   "end": 18.46,
+   "text": "Volante na direita",
+   "words": [
+    {
+     "word": "Volante",
+     "start": 16.81,
+     "end": 17.51
+    },
+    {
+     "word": "na",
+     "start": 17.51,
+     "end": 17.63
+    },
+    {
+     "word": "direita",
+     "start": 17.63,
+     "end": 18.46
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.04,
+   "end": 21.32,
+   "text": "Ele é de 91",
+   "words": [
+    {
+     "word": "Ele",
+     "start": 20.04,
+     "end": 20.4
+    },
+    {
+     "word": "é",
+     "start": 20.4,
+     "end": 20.5
+    },
+    {
+     "word": "de",
+     "start": 20.5,
+     "end": 20.58
+    },
+    {
+     "word": "91",
+     "start": 20.58,
+     "end": 21.32
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.36,
+   "end": 22.13,
+   "text": "dá pra andar",
+   "words": [
+    {
+     "word": "dá",
+     "start": 21.36,
+     "end": 21.42
+    },
+    {
+     "word": "pra",
+     "start": 21.42,
+     "end": 21.58
+    },
+    {
+     "word": "andar",
+     "start": 21.58,
+     "end": 22.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.79,
+   "end": 25.47,
+   "text": "Obrigado, Pabllo",
+   "words": [
+    {
+     "word": "Obrigado,",
+     "start": 24.79,
+     "end": 25.15
+    },
+    {
+     "word": "Pabllo",
+     "start": 25.27,
+     "end": 25.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.51,
+   "end": 26.13,
+   "text": "pelo que quiser ir",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 25.51,
+     "end": 25.63
+    },
+    {
+     "word": "que",
+     "start": 25.63,
+     "end": 25.79
+    },
+    {
+     "word": "quiser",
+     "start": 25.79,
+     "end": 26.01
+    },
+    {
+     "word": "ir",
+     "start": 26.01,
+     "end": 26.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.17,
+   "end": 26.73,
+   "text": "montando, meu Deus",
+   "words": [
+    {
+     "word": "montando,",
+     "start": 26.17,
+     "end": 26.49
+    },
+    {
+     "word": "meu",
+     "start": 26.53,
+     "end": 26.67
+    },
+    {
+     "word": "Deus",
+     "start": 26.67,
+     "end": 26.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.77,
+   "end": 27.39,
+   "text": "abençoe, cara",
+   "words": [
+    {
+     "word": "abençoe,",
+     "start": 26.77,
+     "end": 27.21
+    },
+    {
+     "word": "cara",
+     "start": 27.25,
+     "end": 27.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.43,
+   "end": 29.15,
+   "text": "Ó, R34 só tem o do Renato",
+   "words": [
+    {
+     "word": "Ó,",
+     "start": 27.43,
+     "end": 27.73
+    },
+    {
+     "word": "R34",
+     "start": 27.81,
+     "end": 28.23
+    },
+    {
+     "word": "só",
+     "start": 28.23,
+     "end": 28.61
+    },
+    {
+     "word": "tem",
+     "start": 28.61,
+     "end": 28.77
+    },
+    {
+     "word": "o",
+     "start": 28.77,
+     "end": 28.83
+    },
+    {
+     "word": "do",
+     "start": 28.83,
+     "end": 28.89
+    },
+    {
+     "word": "Renato",
+     "start": 28.89,
+     "end": 29.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.19,
+   "end": 29.79,
+   "text": "no Brasil, se não",
+   "words": [
+    {
+     "word": "no",
+     "start": 29.19,
+     "end": 29.33
+    },
+    {
+     "word": "Brasil,",
+     "start": 29.33,
+     "end": 29.57
+    },
+    {
+     "word": "se",
+     "start": 29.65,
+     "end": 29.73
+    },
+    {
+     "word": "não",
+     "start": 29.73,
+     "end": 29.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.83,
+   "end": 30.43,
+   "text": "me engano É",
+   "words": [
+    {
+     "word": "me",
+     "start": 29.83,
+     "end": 29.97
+    },
+    {
+     "word": "engano",
+     "start": 29.97,
+     "end": 30.23
+    },
+    {
+     "word": "É",
+     "start": 30.23,
+     "end": 30.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.47,
+   "end": 31.5,
+   "text": "o único que",
+   "words": [
+    {
+     "word": "o",
+     "start": 30.47,
+     "end": 30.57
+    },
+    {
+     "word": "único",
+     "start": 30.57,
+     "end": 30.69
+    },
+    {
+     "word": "que",
+     "start": 30.69,
+     "end": 31.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.33,
+   "end": 33.99,
+   "text": "Pô, 67",
+   "words": [
+    {
+     "word": "Pô,",
+     "start": 33.33,
+     "end": 33.69
+    },
+    {
+     "word": "67",
+     "start": 33.77,
+     "end": 33.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 34.03,
+   "end": 35.07,
+   "text": "mil rodadas é novo",
+   "words": [
+    {
+     "word": "mil",
+     "start": 34.03,
+     "end": 34.47
+    },
+    {
+     "word": "rodadas",
+     "start": 34.47,
+     "end": 34.73
+    },
+    {
+     "word": "é",
+     "start": 34.73,
+     "end": 34.87
+    },
+    {
+     "word": "novo",
+     "start": 34.87,
+     "end": 35.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.11,
+   "end": 36.04,
+   "text": "no carro É",
+   "words": [
+    {
+     "word": "no",
+     "start": 35.11,
+     "end": 35.23
+    },
+    {
+     "word": "carro",
+     "start": 35.23,
+     "end": 35.49
+    },
+    {
+     "word": "É",
+     "start": 35.49,
+     "end": 36.04
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.08,
+   "end": 36.79,
+   "text": "novo, pô?",
+   "words": [
+    {
+     "word": "novo,",
+     "start": 36.08,
+     "end": 36.26
+    },
+    {
+     "word": "pô?",
+     "start": 36.36,
+     "end": 36.79
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.92,
+   "end": 38.89,
+   "text": "Tá bonito demais",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 37.92,
+     "end": 38.02
+    },
+    {
+     "word": "bonito",
+     "start": 38.02,
+     "end": 38.36
+    },
+    {
+     "word": "demais",
+     "start": 38.36,
+     "end": 38.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.0,
+   "end": 40.39,
+   "text": "meu que tem 76",
+   "words": [
+    {
+     "word": "meu",
+     "start": 39.0,
+     "end": 39.02
+    },
+    {
+     "word": "que",
+     "start": 39.02,
+     "end": 39.24
+    },
+    {
+     "word": "tem",
+     "start": 39.24,
+     "end": 39.42
+    },
+    {
+     "word": "76",
+     "start": 39.42,
+     "end": 40.39
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.48,
+   "end": 42.02,
+   "text": "é quase zero",
+   "words": [
+    {
+     "word": "é",
+     "start": 40.48,
+     "end": 41.04
+    },
+    {
+     "word": "quase",
+     "start": 41.04,
+     "end": 41.68
+    },
+    {
+     "word": "zero",
+     "start": 41.68,
+     "end": 42.02
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 42.06,
+   "end": 43.3,
+   "text": "É novo, é novo",
+   "words": [
+    {
+     "word": "É",
+     "start": 42.06,
+     "end": 42.24
+    },
+    {
+     "word": "novo,",
+     "start": 42.24,
+     "end": 42.76
+    },
+    {
+     "word": "é",
+     "start": 42.82,
+     "end": 42.94
+    },
+    {
+     "word": "novo",
+     "start": 42.94,
+     "end": 43.3
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.34,
+   "end": 43.94,
+   "text": "mesmo",
+   "words": [
+    {
+     "word": "mesmo",
+     "start": 43.34,
+     "end": 43.94
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 45.5,
+   "end": 47.03,
+   "text": "Ah, automático?",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 45.5,
+     "end": 45.94
+    },
+    {
+     "word": "automático?",
+     "start": 46.02,
+     "end": 47.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.12,
+   "end": 47.72,
+   "text": "Paia",
+   "words": [
+    {
+     "word": "Paia",
+     "start": 47.12,
+     "end": 47.72
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.31,
+   "end": 49.44,
+   "text": "Automático é paia",
+   "words": [
+    {
+     "word": "Automático",
+     "start": 48.31,
+     "end": 48.75
+    },
+    {
+     "word": "é",
+     "start": 48.75,
+     "end": 48.89
+    },
+    {
+     "word": "paia",
+     "start": 48.89,
+     "end": 49.44
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 49.79,
+   "end": 50.9,
+   "text": "Automático é paia",
+   "words": [
+    {
+     "word": "Automático",
+     "start": 49.79,
+     "end": 50.23
+    },
+    {
+     "word": "é",
+     "start": 50.23,
+     "end": 50.37
+    },
+    {
+     "word": "paia",
+     "start": 50.37,
+     "end": 50.9
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 51.64,
+   "end": 52.68,
+   "text": "Nossa senhora",
+   "words": [
+    {
+     "word": "Nossa",
+     "start": 51.64,
+     "end": 51.84
+    },
+    {
+     "word": "senhora",
+     "start": 51.84,
+     "end": 52.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 52.72,
+   "end": 53.38,
+   "text": "melhor nem ter",
+   "words": [
+    {
+     "word": "melhor",
+     "start": 52.72,
+     "end": 52.86
+    },
+    {
+     "word": "nem",
+     "start": 52.86,
+     "end": 53.08
+    },
+    {
+     "word": "ter",
+     "start": 53.08,
+     "end": 53.38
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 53.42,
+   "end": 54.41,
+   "text": "Melhor nem ter aqui",
+   "words": [
+    {
+     "word": "Melhor",
+     "start": 53.42,
+     "end": 53.72
+    },
+    {
+     "word": "nem",
+     "start": 53.72,
+     "end": 53.82
+    },
+    {
+     "word": "ter",
+     "start": 53.82,
+     "end": 53.96
+    },
+    {
+     "word": "aqui",
+     "start": 53.96,
+     "end": 54.41
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 58.68,
+   "end": 59.76,
+   "text": "Que isso? A graça é dirigir",
+   "words": [
+    {
+     "word": "Que",
+     "start": 58.68,
+     "end": 58.92
+    },
+    {
+     "word": "isso?",
+     "start": 58.92,
+     "end": 59.16
+    },
+    {
+     "word": "A",
+     "start": 59.16,
+     "end": 59.26
+    },
+    {
+     "word": "graça",
+     "start": 59.26,
+     "end": 59.48
+    },
+    {
+     "word": "é",
+     "start": 59.48,
+     "end": 59.58
+    },
+    {
+     "word": "dirigir",
+     "start": 59.58,
+     "end": 59.76
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 59.8,
+   "end": 60.4,
+   "text": "no manual",
+   "words": [
+    {
+     "word": "no",
+     "start": 59.8,
+     "end": 59.86
+    },
+    {
+     "word": "manual",
+     "start": 59.86,
+     "end": 60.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 60.74,
+   "end": 61.54,
+   "text": "A graça é dirigir",
+   "words": [
+    {
+     "word": "A",
+     "start": 60.74,
+     "end": 60.94
+    },
+    {
+     "word": "graça",
+     "start": 60.94,
+     "end": 61.2
+    },
+    {
+     "word": "é",
+     "start": 61.2,
+     "end": 61.3
+    },
+    {
+     "word": "dirigir",
+     "start": 61.3,
+     "end": 61.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 61.58,
+   "end": 62.57,
+   "text": "no manual, velho",
+   "words": [
+    {
+     "word": "no",
+     "start": 61.58,
+     "end": 61.68
+    },
+    {
+     "word": "manual,",
+     "start": 61.68,
+     "end": 61.96
+    },
+    {
+     "word": "velho",
+     "start": 62.1,
+     "end": 62.57
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
