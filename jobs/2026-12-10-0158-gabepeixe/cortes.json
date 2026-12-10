@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, leilão, RX-7, GT-R, R32, R33, R34, V-Spec, M-Spec, Silvia, Ferrari, Lamborghini, AMG, Kick, Coringa, Ricardo, ienes, dólares, chat, JDM",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:09:40",
+   "fim": "0:10:24",
+   "titulo": "VOCÊ TEM MAIS DINHEIRO QUE EU"
+  },
+  {
+   "id": "02",
+   "inicio": "0:14:01",
+   "fim": "0:14:54",
+   "titulo": "ESSE CARRO VALE 880 MIL DÓLARES"
+  },
+  {
+   "id": "03",
+   "inicio": "0:15:49",
+   "fim": "0:16:54",
+   "titulo": "R34 OU FERRARI?"
+  },
+  {
+   "id": "04",
+   "inicio": "0:17:18",
+   "fim": "0:18:17",
+   "titulo": "VOU SAIR DAQUI GASTANDO 5 MILHÕES"
+  },
+  {
+   "id": "05",
+   "inicio": "0:19:05",
+   "fim": "0:19:53",
+   "titulo": "NÃO VOU DAR UM PASSO MAIOR QUE A PERNA"
+  }
+ ]
+}
