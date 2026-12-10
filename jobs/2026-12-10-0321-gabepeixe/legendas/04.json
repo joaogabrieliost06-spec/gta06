@@ -1,0 +1,736 @@
+{
+ "segments": [
+  {
+   "start": 1.58,
+   "end": 2.44,
+   "text": "Mano, eu preciso",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "word": "eu",
+     "start": 2.06,
+     "end": 2.14
+    },
+    {
+     "word": "preciso",
+     "start": 2.14,
+     "end": 2.44
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.48,
+   "end": 2.98,
+   "text": "que o Coringa",
+   "words": [
+    {
+     "word": "que",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "word": "o",
+     "start": 2.64,
+     "end": 2.74
+    },
+    {
+     "word": "Coringa",
+     "start": 2.74,
+     "end": 2.98
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 3.02,
+   "end": 4.26,
+   "text": "consiga, e aí eu",
+   "words": [
+    {
+     "word": "consiga,",
+     "start": 3.02,
+     "end": 3.58
+    },
+    {
+     "word": "e",
+     "start": 3.72,
+     "end": 4.12
+    },
+    {
+     "word": "aí",
+     "start": 4.12,
+     "end": 4.2
+    },
+    {
+     "word": "eu",
+     "start": 4.2,
+     "end": 4.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.3,
+   "end": 4.92,
+   "text": "preciso fazer ele",
+   "words": [
+    {
+     "word": "preciso",
+     "start": 4.3,
+     "end": 4.58
+    },
+    {
+     "word": "fazer",
+     "start": 4.58,
+     "end": 4.82
+    },
+    {
+     "word": "ele",
+     "start": 4.82,
+     "end": 4.92
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.96,
+   "end": 5.78,
+   "text": "ligar pro ACF",
+   "words": [
+    {
+     "word": "ligar",
+     "start": 4.96,
+     "end": 5.2
+    },
+    {
+     "word": "pro",
+     "start": 5.2,
+     "end": 5.32
+    },
+    {
+     "word": "ACF",
+     "start": 5.32,
+     "end": 5.78
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 5.82,
+   "end": 7.18,
+   "text": "e negociar comigo",
+   "words": [
+    {
+     "word": "e",
+     "start": 5.82,
+     "end": 6.38
+    },
+    {
+     "word": "negociar",
+     "start": 6.38,
+     "end": 6.9
+    },
+    {
+     "word": "comigo",
+     "start": 6.9,
+     "end": 7.18
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.22,
+   "end": 7.69,
+   "text": "pra ver se eu",
+   "words": [
+    {
+     "word": "pra",
+     "start": 7.22,
+     "end": 7.42
+    },
+    {
+     "word": "ver",
+     "start": 7.42,
+     "end": 7.54
+    },
+    {
+     "word": "se",
+     "start": 7.54,
+     "end": 7.64
+    },
+    {
+     "word": "eu",
+     "start": 7.64,
+     "end": 7.69
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.72,
+   "end": 8.42,
+   "text": "pego o carro dele",
+   "words": [
+    {
+     "word": "pego",
+     "start": 7.72,
+     "end": 7.94
+    },
+    {
+     "word": "o",
+     "start": 7.94,
+     "end": 8.02
+    },
+    {
+     "word": "carro",
+     "start": 8.02,
+     "end": 8.16
+    },
+    {
+     "word": "dele",
+     "start": 8.16,
+     "end": 8.42
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.46,
+   "end": 9.06,
+   "text": "viado",
+   "words": [
+    {
+     "word": "viado",
+     "start": 8.46,
+     "end": 9.06
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.42,
+   "end": 10.5,
+   "text": "eu só preciso disso",
+   "words": [
+    {
+     "word": "eu",
+     "start": 9.42,
+     "end": 9.6
+    },
+    {
+     "word": "só",
+     "start": 9.6,
+     "end": 9.72
+    },
+    {
+     "word": "preciso",
+     "start": 9.72,
+     "end": 10.04
+    },
+    {
+     "word": "disso",
+     "start": 10.04,
+     "end": 10.5
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.54,
+   "end": 11.35,
+   "text": "senão ferrou",
+   "words": [
+    {
+     "word": "senão",
+     "start": 10.54,
+     "end": 10.7
+    },
+    {
+     "word": "ferrou",
+     "start": 10.7,
+     "end": 11.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.43,
+   "end": 17.08,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 16.43,
+     "end": 16.51
+    },
+    {
+     "word": "ligado?",
+     "start": 16.51,
+     "end": 17.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.51,
+   "end": 23.48,
+   "text": "Se o estagiário pegou",
+   "words": [
+    {
+     "word": "Se",
+     "start": 22.51,
+     "end": 22.57
+    },
+    {
+     "word": "o",
+     "start": 22.57,
+     "end": 22.62
+    },
+    {
+     "word": "estagiário",
+     "start": 22.62,
+     "end": 22.83
+    },
+    {
+     "word": "pegou",
+     "start": 22.83,
+     "end": 23.48
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 25.99,
+   "end": 26.61,
+   "text": "não falo com ele",
+   "words": [
+    {
+     "word": "não",
+     "start": 25.99,
+     "end": 26.11
+    },
+    {
+     "word": "falo",
+     "start": 26.11,
+     "end": 26.39
+    },
+    {
+     "word": "com",
+     "start": 26.39,
+     "end": 26.51
+    },
+    {
+     "word": "ele",
+     "start": 26.51,
+     "end": 26.61
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.65,
+   "end": 27.83,
+   "text": "pelo resto da viagem, nem ano",
+   "words": [
+    {
+     "word": "pelo",
+     "start": 26.65,
+     "end": 26.85
+    },
+    {
+     "word": "resto",
+     "start": 26.85,
+     "end": 27.07
+    },
+    {
+     "word": "da",
+     "start": 27.07,
+     "end": 27.21
+    },
+    {
+     "word": "viagem,",
+     "start": 27.21,
+     "end": 27.51
+    },
+    {
+     "word": "nem",
+     "start": 27.65,
+     "end": 27.73
+    },
+    {
+     "word": "ano",
+     "start": 27.73,
+     "end": 27.83
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.87,
+   "end": 28.47,
+   "text": "novo",
+   "words": [
+    {
+     "word": "novo",
+     "start": 27.87,
+     "end": 28.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.37,
+   "end": 30.93,
+   "text": "tomara que ele tenha",
+   "words": [
+    {
+     "word": "tomara",
+     "start": 30.37,
+     "end": 30.65
+    },
+    {
+     "word": "que",
+     "start": 30.65,
+     "end": 30.75
+    },
+    {
+     "word": "ele",
+     "start": 30.75,
+     "end": 30.85
+    },
+    {
+     "word": "tenha",
+     "start": 30.85,
+     "end": 30.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.97,
+   "end": 31.73,
+   "text": "perdido, se ele foi",
+   "words": [
+    {
+     "word": "perdido,",
+     "start": 30.97,
+     "end": 31.37
+    },
+    {
+     "word": "se",
+     "start": 31.51,
+     "end": 31.56
+    },
+    {
+     "word": "ele",
+     "start": 31.56,
+     "end": 31.63
+    },
+    {
+     "word": "foi",
+     "start": 31.63,
+     "end": 31.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.77,
+   "end": 32.31,
+   "text": "dar lance naquele",
+   "words": [
+    {
+     "word": "dar",
+     "start": 31.77,
+     "end": 31.87
+    },
+    {
+     "word": "lance",
+     "start": 31.87,
+     "end": 32.11
+    },
+    {
+     "word": "naquele",
+     "start": 32.11,
+     "end": 32.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.35,
+   "end": 32.95,
+   "text": "carro",
+   "words": [
+    {
+     "word": "carro",
+     "start": 32.35,
+     "end": 32.95
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 35.11,
+   "end": 36.15,
+   "text": "eu também, eu achei",
+   "words": [
+    {
+     "word": "eu",
+     "start": 35.11,
+     "end": 35.21
+    },
+    {
+     "word": "também,",
+     "start": 35.21,
+     "end": 35.39
+    },
+    {
+     "word": "eu",
+     "start": 35.53,
+     "end": 36.03
+    },
+    {
+     "word": "achei",
+     "start": 36.03,
+     "end": 36.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.19,
+   "end": 37.2,
+   "text": "que o leilão era depois, né, que",
+   "words": [
+    {
+     "word": "que",
+     "start": 36.19,
+     "end": 36.29
+    },
+    {
+     "word": "o",
+     "start": 36.29,
+     "end": 36.35
+    },
+    {
+     "word": "leilão",
+     "start": 36.35,
+     "end": 36.51
+    },
+    {
+     "word": "era",
+     "start": 36.51,
+     "end": 36.63
+    },
+    {
+     "word": "depois,",
+     "start": 36.63,
+     "end": 36.93
+    },
+    {
+     "word": "né,",
+     "start": 37.07,
+     "end": 37.12
+    },
+    {
+     "word": "que",
+     "start": 37.15,
+     "end": 37.2
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.21,
+   "end": 37.93,
+   "text": "o Kobat tinha falado",
+   "words": [
+    {
+     "word": "o",
+     "start": 37.21,
+     "end": 37.41
+    },
+    {
+     "word": "Kobat",
+     "start": 37.41,
+     "end": 37.71
+    },
+    {
+     "word": "tinha",
+     "start": 37.71,
+     "end": 37.81
+    },
+    {
+     "word": "falado",
+     "start": 37.81,
+     "end": 37.93
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 37.97,
+   "end": 38.86,
+   "text": "pra mim que era depois",
+   "words": [
+    {
+     "word": "pra",
+     "start": 37.97,
+     "end": 38.09
+    },
+    {
+     "word": "mim",
+     "start": 38.09,
+     "end": 38.14
+    },
+    {
+     "word": "que",
+     "start": 38.14,
+     "end": 38.23
+    },
+    {
+     "word": "era",
+     "start": 38.23,
+     "end": 38.31
+    },
+    {
+     "word": "depois",
+     "start": 38.31,
+     "end": 38.86
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 39.47,
+   "end": 39.99,
+   "text": "eu vou levar esse",
+   "words": [
+    {
+     "word": "eu",
+     "start": 39.47,
+     "end": 39.61
+    },
+    {
+     "word": "vou",
+     "start": 39.61,
+     "end": 39.69
+    },
+    {
+     "word": "levar",
+     "start": 39.69,
+     "end": 39.87
+    },
+    {
+     "word": "esse",
+     "start": 39.87,
+     "end": 39.99
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 40.03,
+   "end": 40.68,
+   "text": "aqui então",
+   "words": [
+    {
+     "word": "aqui",
+     "start": 40.03,
+     "end": 40.21
+    },
+    {
+     "word": "então",
+     "start": 40.21,
+     "end": 40.68
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 46.39,
+   "end": 47.07,
+   "text": "não tem uma energia",
+   "words": [
+    {
+     "word": "não",
+     "start": 46.39,
+     "end": 46.51
+    },
+    {
+     "word": "tem",
+     "start": 46.51,
+     "end": 46.67
+    },
+    {
+     "word": "uma",
+     "start": 46.67,
+     "end": 46.85
+    },
+    {
+     "word": "energia",
+     "start": 46.85,
+     "end": 47.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 47.11,
+   "end": 48.26,
+   "text": "positiva, mano, eu",
+   "words": [
+    {
+     "word": "positiva,",
+     "start": 47.11,
+     "end": 47.67
+    },
+    {
+     "word": "mano,",
+     "start": 48.01,
+     "end": 48.13
+    },
+    {
+     "word": "eu",
+     "start": 48.21,
+     "end": 48.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 48.25,
+   "end": 49.04,
+   "text": "vou levar esse aqui",
+   "words": [
+    {
+     "word": "vou",
+     "start": 48.25,
+     "end": 48.31
+    },
+    {
+     "word": "levar",
+     "start": 48.31,
+     "end": 48.45
+    },
+    {
+     "word": "esse",
+     "start": 48.45,
+     "end": 48.61
+    },
+    {
+     "word": "aqui",
+     "start": 48.61,
+     "end": 49.04
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}

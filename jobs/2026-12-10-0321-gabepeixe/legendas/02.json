@@ -1,0 +1,484 @@
+{
+ "segments": [
+  {
+   "start": 0.75,
+   "end": 1.39,
+   "text": "Mano, eu imagino",
+   "words": [
+    {
+     "word": "Mano,",
+     "start": 0.75,
+     "end": 1.01
+    },
+    {
+     "word": "eu",
+     "start": 1.01,
+     "end": 1.09
+    },
+    {
+     "word": "imagino",
+     "start": 1.09,
+     "end": 1.39
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.43,
+   "end": 2.15,
+   "text": "que nessa sala deve",
+   "words": [
+    {
+     "word": "que",
+     "start": 1.43,
+     "end": 1.55
+    },
+    {
+     "word": "nessa",
+     "start": 1.55,
+     "end": 1.73
+    },
+    {
+     "word": "sala",
+     "start": 1.73,
+     "end": 1.99
+    },
+    {
+     "word": "deve",
+     "start": 1.99,
+     "end": 2.15
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.19,
+   "end": 2.87,
+   "text": "ter umas 250",
+   "words": [
+    {
+     "word": "ter",
+     "start": 2.19,
+     "end": 2.33
+    },
+    {
+     "word": "umas",
+     "start": 2.33,
+     "end": 2.51
+    },
+    {
+     "word": "250",
+     "start": 2.51,
+     "end": 2.87
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 2.91,
+   "end": 4.73,
+   "text": "pessoas, e a gente",
+   "words": [
+    {
+     "word": "pessoas,",
+     "start": 2.91,
+     "end": 3.91
+    },
+    {
+     "word": "e",
+     "start": 4.29,
+     "end": 4.57
+    },
+    {
+     "word": "a",
+     "start": 4.57,
+     "end": 4.67
+    },
+    {
+     "word": "gente",
+     "start": 4.67,
+     "end": 4.73
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 4.77,
+   "end": 5.41,
+   "text": "achando aqui que era",
+   "words": [
+    {
+     "word": "achando",
+     "start": 4.77,
+     "end": 5.11
+    },
+    {
+     "word": "aqui",
+     "start": 5.11,
+     "end": 5.23
+    },
+    {
+     "word": "que",
+     "start": 5.23,
+     "end": 5.35
+    },
+    {
+     "word": "era",
+     "start": 5.35,
+     "end": 5.41
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 5.45,
+   "end": 6.24,
+   "text": "só a gente",
+   "words": [
+    {
+     "word": "só",
+     "start": 5.45,
+     "end": 5.65
+    },
+    {
+     "word": "a",
+     "start": 5.65,
+     "end": 5.81
+    },
+    {
+     "word": "gente",
+     "start": 5.81,
+     "end": 6.24
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 6.43,
+   "end": 7.18,
+   "text": "dando lance",
+   "words": [
+    {
+     "word": "dando",
+     "start": 6.43,
+     "end": 6.59
+    },
+    {
+     "word": "lance",
+     "start": 6.59,
+     "end": 7.18
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 7.44,
+   "end": 8.54,
+   "text": "deve ter umas 500",
+   "words": [
+    {
+     "word": "deve",
+     "start": 7.44,
+     "end": 7.58
+    },
+    {
+     "word": "ter",
+     "start": 7.58,
+     "end": 7.72
+    },
+    {
+     "word": "umas",
+     "start": 7.72,
+     "end": 7.84
+    },
+    {
+     "word": "500",
+     "start": 7.84,
+     "end": 8.54
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 8.58,
+   "end": 9.04,
+   "text": "cabines",
+   "words": [
+    {
+     "word": "cabines",
+     "start": 8.58,
+     "end": 9.04
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 9.08,
+   "end": 10.68,
+   "text": "pela quantidade de carro ali, só",
+   "words": [
+    {
+     "word": "pela",
+     "start": 9.08,
+     "end": 9.24
+    },
+    {
+     "word": "quantidade",
+     "start": 9.24,
+     "end": 9.48
+    },
+    {
+     "word": "de",
+     "start": 9.48,
+     "end": 9.7
+    },
+    {
+     "word": "carro",
+     "start": 9.7,
+     "end": 9.88
+    },
+    {
+     "word": "ali,",
+     "start": 9.88,
+     "end": 10.06
+    },
+    {
+     "word": "só",
+     "start": 10.5,
+     "end": 10.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 10.72,
+   "end": 11.42,
+   "text": "comprando carro e",
+   "words": [
+    {
+     "word": "comprando",
+     "start": 10.72,
+     "end": 11.12
+    },
+    {
+     "word": "carro",
+     "start": 11.12,
+     "end": 11.36
+    },
+    {
+     "word": "e",
+     "start": 11.36,
+     "end": 11.42
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 11.46,
+   "end": 12.57,
+   "text": "a gente aqui de otário",
+   "words": [
+    {
+     "word": "a",
+     "start": 11.46,
+     "end": 11.54
+    },
+    {
+     "word": "gente",
+     "start": 11.54,
+     "end": 11.68
+    },
+    {
+     "word": "aqui",
+     "start": 11.68,
+     "end": 11.84
+    },
+    {
+     "word": "de",
+     "start": 11.84,
+     "end": 11.94
+    },
+    {
+     "word": "otário",
+     "start": 11.94,
+     "end": 12.57
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 14.9,
+   "end": 15.55,
+   "text": "tá ligado?",
+   "words": [
+    {
+     "word": "tá",
+     "start": 14.9,
+     "end": 15.0
+    },
+    {
+     "word": "ligado?",
+     "start": 15.0,
+     "end": 15.55
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 17.67,
+   "end": 18.17,
+   "text": "E aí os caras",
+   "words": [
+    {
+     "word": "E",
+     "start": 17.67,
+     "end": 17.83
+    },
+    {
+     "word": "aí",
+     "start": 17.83,
+     "end": 17.89
+    },
+    {
+     "word": "os",
+     "start": 17.89,
+     "end": 17.99
+    },
+    {
+     "word": "caras",
+     "start": 17.99,
+     "end": 18.17
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.21,
+   "end": 18.81,
+   "text": "botam num painel",
+   "words": [
+    {
+     "word": "botam",
+     "start": 18.21,
+     "end": 18.43
+    },
+    {
+     "word": "num",
+     "start": 18.43,
+     "end": 18.53
+    },
+    {
+     "word": "painel",
+     "start": 18.53,
+     "end": 18.81
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 18.85,
+   "end": 19.7,
+   "text": "gigante",
+   "words": [
+    {
+     "word": "gigante",
+     "start": 18.85,
+     "end": 19.7
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 28.47,
+   "end": 29.68,
+   "text": "ele pagou um milhão",
+   "words": [
+    {
+     "word": "ele",
+     "start": 28.47,
+     "end": 28.67
+    },
+    {
+     "word": "pagou",
+     "start": 28.67,
+     "end": 29.01
+    },
+    {
+     "word": "um",
+     "start": 29.01,
+     "end": 29.09
+    },
+    {
+     "word": "milhão",
+     "start": 29.09,
+     "end": 29.68
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 30.7,
+   "end": 31.43,
+   "text": "nossa, mano, e",
+   "words": [
+    {
+     "word": "nossa,",
+     "start": 30.7,
+     "end": 31.1
+    },
+    {
+     "word": "mano,",
+     "start": 31.26,
+     "end": 31.31
+    },
+    {
+     "word": "e",
+     "start": 31.38,
+     "end": 31.43
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 31.4,
+   "end": 32.06,
+   "text": "a gente achando aqui",
+   "words": [
+    {
+     "word": "a",
+     "start": 31.4,
+     "end": 31.48
+    },
+    {
+     "word": "gente",
+     "start": 31.48,
+     "end": 31.6
+    },
+    {
+     "word": "achando",
+     "start": 31.6,
+     "end": 31.92
+    },
+    {
+     "word": "aqui",
+     "start": 31.92,
+     "end": 32.06
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 32.1,
+   "end": 32.83,
+   "text": "que",
+   "words": [
+    {
+     "word": "que",
+     "start": 32.1,
+     "end": 32.83
+    }
+   ],
+   "pos": 0.76
+  }
+ ]
+}
