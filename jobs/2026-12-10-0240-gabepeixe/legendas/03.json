@@ -1,0 +1,767 @@
+{
+ "segments": [
+  {
+   "start": 0.71,
+   "end": 1.65,
+   "text": "Não, galera, tipo",
+   "words": [
+    {
+     "word": "Não,",
+     "start": 0.71,
+     "end": 0.97
+    },
+    {
+     "word": "galera,",
+     "start": 1.15,
+     "end": 1.35
+    },
+    {
+     "word": "tipo",
+     "start": 1.53,
+     "end": 1.65
+    }
+   ],
+   "pos": 0.76
+  },
+  {
+   "start": 1.69,
+   "end": 2.29,
+   "text": "assim",
+   "words": [
+    {
+     "word": "assim",
+     "start": 1.69,
+     "end": 2.29
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 2.45,
+   "end": 4.08,
+   "text": "RX-7 é um carro",
+   "words": [
+    {
+     "word": "RX-7",
+     "start": 2.45,
+     "end": 2.87
+    },
+    {
+     "word": "é",
+     "start": 2.87,
+     "end": 3.39
+    },
+    {
+     "word": "um",
+     "start": 3.7,
+     "end": 3.8
+    },
+    {
+     "word": "carro",
+     "start": 3.8,
+     "end": 4.08
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 4.12,
+   "end": 5.73,
+   "text": "que eu gosto dele",
+   "words": [
+    {
+     "word": "que",
+     "start": 4.12,
+     "end": 4.44
+    },
+    {
+     "word": "eu",
+     "start": 4.44,
+     "end": 4.8
+    },
+    {
+     "word": "gosto",
+     "start": 4.8,
+     "end": 5.16
+    },
+    {
+     "word": "dele",
+     "start": 5.16,
+     "end": 5.73
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 6.19,
+   "end": 7.17,
+   "text": "eu acho ele bonito",
+   "words": [
+    {
+     "word": "eu",
+     "start": 6.19,
+     "end": 6.55
+    },
+    {
+     "word": "acho",
+     "start": 6.55,
+     "end": 6.73
+    },
+    {
+     "word": "ele",
+     "start": 6.73,
+     "end": 6.87
+    },
+    {
+     "word": "bonito",
+     "start": 6.87,
+     "end": 7.17
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 7.21,
+   "end": 8.15,
+   "text": "porque ele tá no Velozes",
+   "words": [
+    {
+     "word": "porque",
+     "start": 7.21,
+     "end": 7.39
+    },
+    {
+     "word": "ele",
+     "start": 7.39,
+     "end": 7.53
+    },
+    {
+     "word": "tá",
+     "start": 7.53,
+     "end": 7.65
+    },
+    {
+     "word": "no",
+     "start": 7.65,
+     "end": 7.79
+    },
+    {
+     "word": "Velozes",
+     "start": 7.79,
+     "end": 8.15
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 8.19,
+   "end": 9.03,
+   "text": "a Silvia também tá",
+   "words": [
+    {
+     "word": "a",
+     "start": 8.19,
+     "end": 8.297
+    },
+    {
+     "word": "Silvia",
+     "start": 8.297,
+     "end": 8.67
+    },
+    {
+     "word": "também",
+     "start": 8.67,
+     "end": 8.89
+    },
+    {
+     "word": "tá",
+     "start": 8.89,
+     "end": 9.03
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.07,
+   "end": 10.13,
+   "text": "no Velozes, são",
+   "words": [
+    {
+     "word": "no",
+     "start": 9.07,
+     "end": 9.19
+    },
+    {
+     "word": "Velozes,",
+     "start": 9.19,
+     "end": 9.63
+    },
+    {
+     "word": "são",
+     "start": 9.95,
+     "end": 10.13
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 10.17,
+   "end": 11.27,
+   "text": "carros legais Evo",
+   "words": [
+    {
+     "word": "carros",
+     "start": 10.17,
+     "end": 10.45
+    },
+    {
+     "word": "legais",
+     "start": 10.45,
+     "end": 10.83
+    },
+    {
+     "word": "Evo",
+     "start": 11.01,
+     "end": 11.27
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 11.31,
+   "end": 12.01,
+   "text": "levaria também",
+   "words": [
+    {
+     "word": "levaria",
+     "start": 11.31,
+     "end": 11.73
+    },
+    {
+     "word": "também",
+     "start": 11.73,
+     "end": 12.01
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.05,
+   "end": 12.59,
+   "text": "dependendo de como",
+   "words": [
+    {
+     "word": "dependendo",
+     "start": 12.05,
+     "end": 12.35
+    },
+    {
+     "word": "de",
+     "start": 12.35,
+     "end": 12.45
+    },
+    {
+     "word": "como",
+     "start": 12.45,
+     "end": 12.59
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 12.63,
+   "end": 13.26,
+   "text": "fosse",
+   "words": [
+    {
+     "word": "fosse",
+     "start": 12.63,
+     "end": 13.26
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 13.49,
+   "end": 14.89,
+   "text": "aquele R32 que tá",
+   "words": [
+    {
+     "word": "aquele",
+     "start": 13.49,
+     "end": 13.81
+    },
+    {
+     "word": "R32",
+     "start": 13.81,
+     "end": 14.39
+    },
+    {
+     "word": "que",
+     "start": 14.39,
+     "end": 14.77
+    },
+    {
+     "word": "tá",
+     "start": 14.77,
+     "end": 14.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 14.93,
+   "end": 16.23,
+   "text": "lá com o Kobata",
+   "words": [
+    {
+     "word": "lá",
+     "start": 14.93,
+     "end": 15.09
+    },
+    {
+     "word": "com",
+     "start": 15.09,
+     "end": 15.37
+    },
+    {
+     "word": "o",
+     "start": 15.37,
+     "end": 15.63
+    },
+    {
+     "word": "Kobata",
+     "start": 15.63,
+     "end": 16.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 16.27,
+   "end": 17.43,
+   "text": "eu não gostei dele",
+   "words": [
+    {
+     "word": "eu",
+     "start": 16.27,
+     "end": 16.33
+    },
+    {
+     "word": "não",
+     "start": 16.33,
+     "end": 16.49
+    },
+    {
+     "word": "gostei",
+     "start": 16.49,
+     "end": 17.05
+    },
+    {
+     "word": "dele",
+     "start": 17.05,
+     "end": 17.43
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 17.47,
+   "end": 18.07,
+   "text": "tipo",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 17.47,
+     "end": 18.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 18.33,
+   "end": 19.21,
+   "text": "ele tá muito bem",
+   "words": [
+    {
+     "word": "ele",
+     "start": 18.33,
+     "end": 18.49
+    },
+    {
+     "word": "tá",
+     "start": 18.49,
+     "end": 18.63
+    },
+    {
+     "word": "muito",
+     "start": 18.63,
+     "end": 18.93
+    },
+    {
+     "word": "bem",
+     "start": 18.93,
+     "end": 19.21
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.25,
+   "end": 20.81,
+   "text": "muito legal, muito",
+   "words": [
+    {
+     "word": "muito",
+     "start": 19.25,
+     "end": 19.55
+    },
+    {
+     "word": "legal,",
+     "start": 19.55,
+     "end": 19.95
+    },
+    {
+     "word": "muito",
+     "start": 20.19,
+     "end": 20.81
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 20.85,
+   "end": 21.64,
+   "text": "inteirinho",
+   "words": [
+    {
+     "word": "inteirinho",
+     "start": 20.85,
+     "end": 21.64
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 21.91,
+   "end": 22.89,
+   "text": "eu não gostei dele",
+   "words": [
+    {
+     "word": "eu",
+     "start": 21.91,
+     "end": 22.05
+    },
+    {
+     "word": "não",
+     "start": 22.05,
+     "end": 22.15
+    },
+    {
+     "word": "gostei",
+     "start": 22.15,
+     "end": 22.55
+    },
+    {
+     "word": "dele",
+     "start": 22.55,
+     "end": 22.89
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 22.93,
+   "end": 23.47,
+   "text": "tipo",
+   "words": [
+    {
+     "word": "tipo",
+     "start": 22.93,
+     "end": 23.47
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 23.51,
+   "end": 24.35,
+   "text": "muita coisa pra eu",
+   "words": [
+    {
+     "word": "muita",
+     "start": 23.51,
+     "end": 23.83
+    },
+    {
+     "word": "coisa",
+     "start": 23.83,
+     "end": 24.11
+    },
+    {
+     "word": "pra",
+     "start": 24.11,
+     "end": 24.27
+    },
+    {
+     "word": "eu",
+     "start": 24.27,
+     "end": 24.35
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.39,
+   "end": 25.07,
+   "text": "mexer naquele carro",
+   "words": [
+    {
+     "word": "mexer",
+     "start": 24.39,
+     "end": 24.75
+    },
+    {
+     "word": "naquele",
+     "start": 24.75,
+     "end": 24.95
+    },
+    {
+     "word": "carro",
+     "start": 24.95,
+     "end": 25.07
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 25.11,
+   "end": 26.25,
+   "text": "pra eu gostar do carro, tá ligado?",
+   "words": [
+    {
+     "word": "pra",
+     "start": 25.11,
+     "end": 25.23
+    },
+    {
+     "word": "eu",
+     "start": 25.23,
+     "end": 25.33
+    },
+    {
+     "word": "gostar",
+     "start": 25.33,
+     "end": 25.57
+    },
+    {
+     "word": "do",
+     "start": 25.57,
+     "end": 25.65
+    },
+    {
+     "word": "carro,",
+     "start": 25.65,
+     "end": 25.91
+    },
+    {
+     "word": "tá",
+     "start": 25.97,
+     "end": 26.03
+    },
+    {
+     "word": "ligado?",
+     "start": 26.03,
+     "end": 26.25
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.29,
+   "end": 27.23,
+   "text": "Tipo, ele é muito",
+   "words": [
+    {
+     "word": "Tipo,",
+     "start": 26.29,
+     "end": 26.87
+    },
+    {
+     "word": "ele",
+     "start": 26.89,
+     "end": 26.95
+    },
+    {
+     "word": "é",
+     "start": 26.95,
+     "end": 27.03
+    },
+    {
+     "word": "muito",
+     "start": 27.03,
+     "end": 27.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.27,
+   "end": 28.23,
+   "text": "forte, muito pica",
+   "words": [
+    {
+     "word": "forte,",
+     "start": 27.27,
+     "end": 27.67
+    },
+    {
+     "word": "muito",
+     "start": 27.81,
+     "end": 27.97
+    },
+    {
+     "word": "pica",
+     "start": 27.97,
+     "end": 28.23
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 28.27,
+   "end": 29.14,
+   "text": "Mas não é o carro que eu",
+   "words": [
+    {
+     "word": "Mas",
+     "start": 28.27,
+     "end": 28.47
+    },
+    {
+     "word": "não",
+     "start": 28.47,
+     "end": 28.63
+    },
+    {
+     "word": "é",
+     "start": 28.63,
+     "end": 28.75
+    },
+    {
+     "word": "o",
+     "start": 28.75,
+     "end": 28.83
+    },
+    {
+     "word": "carro",
+     "start": 28.83,
+     "end": 28.99
+    },
+    {
+     "word": "que",
+     "start": 28.99,
+     "end": 29.09
+    },
+    {
+     "word": "eu",
+     "start": 29.09,
+     "end": 29.14
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 29.15,
+   "end": 30.4,
+   "text": "gostei ainda Que eu",
+   "words": [
+    {
+     "word": "gostei",
+     "start": 29.15,
+     "end": 29.53
+    },
+    {
+     "word": "ainda",
+     "start": 29.53,
+     "end": 29.81
+    },
+    {
+     "word": "Que",
+     "start": 29.81,
+     "end": 30.35
+    },
+    {
+     "word": "eu",
+     "start": 30.35,
+     "end": 30.4
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 30.41,
+   "end": 31.09,
+   "text": "falei, tipo assim",
+   "words": [
+    {
+     "word": "falei,",
+     "start": 30.41,
+     "end": 30.59
+    },
+    {
+     "word": "tipo",
+     "start": 30.69,
+     "end": 30.77
+    },
+    {
+     "word": "assim",
+     "start": 30.77,
+     "end": 31.09
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 31.13,
+   "end": 31.88,
+   "text": "porra",
+   "words": [
+    {
+     "word": "porra",
+     "start": 31.13,
+     "end": 31.88
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.34,
+   "end": 33.83,
+   "text": "que foda Tá ligado?",
+   "words": [
+    {
+     "word": "que",
+     "start": 32.34,
+     "end": 32.66
+    },
+    {
+     "word": "foda",
+     "start": 32.66,
+     "end": 33.12
+    },
+    {
+     "word": "Tá",
+     "start": 33.12,
+     "end": 33.26
+    },
+    {
+     "word": "ligado?",
+     "start": 33.26,
+     "end": 33.83
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
