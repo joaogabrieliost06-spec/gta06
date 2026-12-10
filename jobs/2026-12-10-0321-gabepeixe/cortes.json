@@ -1,0 +1,40 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "gabepeixe, Gabe, Japão, leilão, lance, RX-7, GT-R, R32, R34, Silvia, S14, Kobata, Kobatinha, Coringa, Ricardinho, ACF, Tiago, Braboks, estagiário, ienes, chat, JDM",
+ "idioma": "pt",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:05:26",
+   "fim": "0:06:17",
+   "titulo": "O CORINGA PERDEU TODOS OS LANCES"
+  },
+  {
+   "id": "02",
+   "inicio": "0:06:36",
+   "fim": "0:07:09",
+   "titulo": "TINHA 500 CABINES DANDO LANCE"
+  },
+  {
+   "id": "03",
+   "inicio": "0:10:14",
+   "fim": "0:10:59",
+   "titulo": "SE ELE ESCOLHEU, É CARRO BOM"
+  },
+  {
+   "id": "04",
+   "inicio": "0:11:20",
+   "fim": "0:12:10",
+   "titulo": "NÃO FALO COM ELE NEM NO ANO NOVO"
+  },
+  {
+   "id": "05",
+   "inicio": "0:16:05",
+   "fim": "0:16:51",
+   "titulo": "EU NÃO SABIA QUE O LEILÃO ERA AGORA"
+  }
+ ]
+}
